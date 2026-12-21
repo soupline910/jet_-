@@ -1,0 +1,644 @@
+{
+  "version": 1,
+  "units": "m",
+  "dimensions": "mm",
+  "placement": "Translation only; no mesh scaling",
+  "engines": [
+    {
+      "id": "turbojet",
+      "name": "Turbojet",
+      "ko": "터보제트",
+      "defaultVariant": "c3",
+      "report": "Turbojet/C5_Integrated_Core/README_KO.md",
+      "description": "압축기 · 디퓨저 · 연소실 / C3 기준과 C5 조건부 후보",
+      "variants": [
+        {
+          "id": "c3",
+          "label": "C3 · 기존 국부 수정본",
+          "revision": "C3",
+          "states": [
+            "static"
+          ],
+          "sourceHash": "bdf6aa250309b77f3f68e3e2fbf6dc84f057f31976bced4c83e860defb4cb900",
+          "models": {
+            "static": {
+              "cutaway": "turbojet::c3::static::cutaway"
+            }
+          },
+          "note": "기존 표시용 절개 모델입니다. 전체 형상·유체영역은 C5 후보에서 선택하세요."
+        },
+        {
+          "id": "minimal_change",
+          "label": "C5 · 최소 변경안",
+          "revision": "C5-R1.3",
+          "states": [
+            "static"
+          ],
+          "sourceHash": "4efaf0a9392704611e7d11cc54700beeff8bbe1e4c341bf5e0fe0059f56ce2da",
+          "models": {
+            "static": {
+              "physical": "turbojet::minimal_change::static::physical",
+              "cutaway": "turbojet::minimal_change::static::cutaway",
+              "fluid": "turbojet::minimal_change::static::fluid"
+            }
+          },
+          "note": "미검증 설계 후보. 터빈 맵과 압축기 맵이 없어 자립 운전점·추력을 확정하지 않았습니다."
+        },
+        {
+          "id": "performance_candidate",
+          "label": "C5 · 성능 우선 후보",
+          "revision": "C5-R1.3",
+          "states": [
+            "static"
+          ],
+          "sourceHash": "4efaf0a9392704611e7d11cc54700beeff8bbe1e4c341bf5e0fe0059f56ce2da",
+          "models": {
+            "static": {
+              "physical": "turbojet::performance_candidate::static::physical",
+              "cutaway": "turbojet::performance_candidate::static::cutaway",
+              "fluid": "turbojet::performance_candidate::static::fluid"
+            }
+          },
+          "note": "미검증 설계 후보. 터빈 맵과 압축기 맵이 없어 자립 운전점·추력을 확정하지 않았습니다."
+        }
+      ]
+    },
+    {
+      "id": "valveless",
+      "name": "Valveless",
+      "ko": "무밸브 펄스제트",
+      "defaultVariant": "minimum_change",
+      "report": "Valveless/C5_Integrated_Pulsejet/README_KO.md",
+      "description": "흡입관 · 연소실 · 배기관 / 무밸브 가스 교환",
+      "variants": [
+        {
+          "id": "minimum_change",
+          "label": "P5 · 최소 변경안",
+          "revision": "P5-R1",
+          "states": [
+            "open"
+          ],
+          "sourceHash": "abb802ff587a17f38d548d365171625064bcc04f59b475b85d60a0306cccaafa",
+          "models": {
+            "open": {
+              "fluid": "valveless::minimum_change::open::fluid",
+              "physical": "valveless::minimum_change::open::physical",
+              "cutaway": "valveless::minimum_change::open::cutaway"
+            }
+          },
+          "note": "냉간 해석 후보. 음향 에너지 게이트 실패. 자립 연소·평균 추력·고온 수명은 입증하지 않았습니다."
+        },
+        {
+          "id": "acoustic_layout",
+          "label": "P5 · 음향 배치 후보",
+          "revision": "P5-R1",
+          "states": [
+            "open"
+          ],
+          "sourceHash": "abb802ff587a17f38d548d365171625064bcc04f59b475b85d60a0306cccaafa",
+          "models": {
+            "open": {
+              "fluid": "valveless::acoustic_layout::open::fluid",
+              "physical": "valveless::acoustic_layout::open::physical",
+              "cutaway": "valveless::acoustic_layout::open::cutaway"
+            }
+          },
+          "note": "냉간 해석 후보. 음향 에너지 게이트 실패. 자립 연소·평균 추력·고온 수명은 입증하지 않았습니다."
+        }
+      ]
+    },
+    {
+      "id": "valved",
+      "name": "Valved",
+      "ko": "밸브 펄스제트",
+      "defaultVariant": "minimum_change",
+      "report": "Valved/C5_Integrated_Pulsejet/README_KO.md",
+      "description": "흡입부 · 리드 밸브 · 연소실 · 배기관",
+      "variants": [
+        {
+          "id": "minimum_change",
+          "label": "P5 · 최소 변경안",
+          "revision": "P5-R1",
+          "states": [
+            "lifted",
+            "closed"
+          ],
+          "sourceHash": "d630e9327610a5fa5f3f35a21a99c85a76565dac515d06cd6e14ccb84904b959",
+          "models": {
+            "closed": {
+              "fluid": "valved::minimum_change::closed::fluid",
+              "physical": "valved::minimum_change::closed::physical",
+              "cutaway": "valved::minimum_change::closed::cutaway"
+            },
+            "lifted": {
+              "fluid": "valved::minimum_change::lifted::fluid",
+              "physical": "valved::minimum_change::lifted::physical",
+              "cutaway": "valved::minimum_change::lifted::cutaway"
+            }
+          },
+          "note": "냉간 해석 후보. 음향 에너지 게이트 실패. 자립 연소·평균 추력·고온 수명은 입증하지 않았습니다."
+        },
+        {
+          "id": "acoustic_layout",
+          "label": "P5 · 음향 배치 후보",
+          "revision": "P5-R1",
+          "states": [
+            "lifted",
+            "closed"
+          ],
+          "sourceHash": "d630e9327610a5fa5f3f35a21a99c85a76565dac515d06cd6e14ccb84904b959",
+          "models": {
+            "closed": {
+              "fluid": "valved::acoustic_layout::closed::fluid",
+              "physical": "valved::acoustic_layout::closed::physical",
+              "cutaway": "valved::acoustic_layout::closed::cutaway"
+            },
+            "lifted": {
+              "fluid": "valved::acoustic_layout::lifted::fluid",
+              "physical": "valved::acoustic_layout::lifted::physical",
+              "cutaway": "valved::acoustic_layout::lifted::cutaway"
+            }
+          },
+          "note": "냉간 해석 후보. 음향 에너지 게이트 실패. 자립 연소·평균 추력·고온 수명은 입증하지 않았습니다."
+        }
+      ]
+    }
+  ],
+  "models": {
+    "turbojet::c3::static::cutaway": {
+      "id": "turbojet::c3::static::cutaway",
+      "engine": "turbojet",
+      "variant": "c3",
+      "state": "static",
+      "role": "cutaway",
+      "path": "ThreeJS/assets/C3_local_fuel_clearance.glb",
+      "filename": "C3_local_fuel_clearance.glb",
+      "blend": "Turbojet/C3_Simulation/01_geometry/corrected_variant/C3_local_fuel_clearance.blend",
+      "sha256": "05b7832ed44476742a770f1d6aeccdc07ff977ed4f91a122c85d90048aa6cf13",
+      "blend_sha256": "bdf6aa250309b77f3f68e3e2fbf6dc84f057f31976bced4c83e860defb4cb900",
+      "bytes": 1551008,
+      "meshCount": 61,
+      "boundsSizeM": [
+        0.6500000308733433,
+        0.19800002431832914,
+        0.18000000854954123
+      ]
+    },
+    "turbojet::minimal_change::static::physical": {
+      "id": "turbojet::minimal_change::static::physical",
+      "engine": "turbojet",
+      "variant": "minimal_change",
+      "state": "static",
+      "role": "physical",
+      "path": "Turbojet/C5_Integrated_Core/06_geometry/candidate/minimal_change/minimal_change_physical_full360.glb",
+      "filename": "minimal_change_physical_full360.glb",
+      "blend": "Turbojet/C5_Integrated_Core/06_geometry/candidate/minimal_change/minimal_change_physical_full360.blend",
+      "sha256": "e0a0fec4cf1bc2afd1b0fd4a5631b497e7016042b899490e95f019b90f32dd0b",
+      "blend_sha256": "3c03b24a81e0c194603318b1f0d9ba45fd9f30846348005a32beb65a4babf107",
+      "bytes": 4128044,
+      "meshCount": 43,
+      "boundsSizeM": [
+        0.6499999761581421,
+        0.18000000715255737,
+        0.18000000715255737
+      ]
+    },
+    "turbojet::minimal_change::static::cutaway": {
+      "id": "turbojet::minimal_change::static::cutaway",
+      "engine": "turbojet",
+      "variant": "minimal_change",
+      "state": "static",
+      "role": "cutaway",
+      "path": "Turbojet/C5_Integrated_Core/06_geometry/candidate/minimal_change/minimal_change_presentation_cutaway.glb",
+      "filename": "minimal_change_presentation_cutaway.glb",
+      "blend": "Turbojet/C5_Integrated_Core/06_geometry/candidate/minimal_change/minimal_change_presentation_cutaway.blend",
+      "sha256": "0a385ea261017067d41b061cf5af3ad3071a1a54564cc4c17df09a33d9280bf1",
+      "blend_sha256": "5390fca0c5ffb535904d934b430a71fb963d22635223c4b5d6402eee206ab829",
+      "bytes": 2458144,
+      "meshCount": 38,
+      "boundsSizeM": [
+        0.6499999761581421,
+        0.18000000715255737,
+        0.09000000357627869
+      ]
+    },
+    "turbojet::minimal_change::static::fluid": {
+      "id": "turbojet::minimal_change::static::fluid",
+      "engine": "turbojet",
+      "variant": "minimal_change",
+      "state": "static",
+      "role": "fluid",
+      "path": "Turbojet/C5_Integrated_Core/06_geometry/candidate/minimal_change/minimal_change_fluid_full_annulus.glb",
+      "filename": "minimal_change_fluid_full_annulus.glb",
+      "blend": "Turbojet/C5_Integrated_Core/06_geometry/candidate/minimal_change/minimal_change_fluid_full_annulus.blend",
+      "sha256": "b1cd631be3b9d511a8884fe4d5ee9ef43d809158a4a6612fff5141ba9bcabef2",
+      "blend_sha256": "22984aa95d06e932f2b1b9a2f2e253a7b599b98bac2027b1307f2605988de4d9",
+      "bytes": 3672572,
+      "meshCount": 2,
+      "boundsSizeM": [
+        0.3513000011444092,
+        0.1679999977350235,
+        0.1679999977350235
+      ]
+    },
+    "turbojet::performance_candidate::static::physical": {
+      "id": "turbojet::performance_candidate::static::physical",
+      "engine": "turbojet",
+      "variant": "performance_candidate",
+      "state": "static",
+      "role": "physical",
+      "path": "Turbojet/C5_Integrated_Core/06_geometry/candidate/performance_candidate/performance_candidate_physical_full360.glb",
+      "filename": "performance_candidate_physical_full360.glb",
+      "blend": "Turbojet/C5_Integrated_Core/06_geometry/candidate/performance_candidate/performance_candidate_physical_full360.blend",
+      "sha256": "ef5e9e7ffe29970a25604d1e24993327f40664da355564f660bf071b2ea4f804",
+      "blend_sha256": "5806b4b3e79b3b455e3a20b7b759b7dcacf81a38e29099b539be839ecf64b983",
+      "bytes": 5373348,
+      "meshCount": 54,
+      "boundsSizeM": [
+        0.6499999761581421,
+        0.2540000081062317,
+        0.2540000081062317
+      ]
+    },
+    "turbojet::performance_candidate::static::cutaway": {
+      "id": "turbojet::performance_candidate::static::cutaway",
+      "engine": "turbojet",
+      "variant": "performance_candidate",
+      "state": "static",
+      "role": "cutaway",
+      "path": "Turbojet/C5_Integrated_Core/06_geometry/candidate/performance_candidate/performance_candidate_presentation_cutaway.glb",
+      "filename": "performance_candidate_presentation_cutaway.glb",
+      "blend": "Turbojet/C5_Integrated_Core/06_geometry/candidate/performance_candidate/performance_candidate_presentation_cutaway.blend",
+      "sha256": "4db9e4d9a7b2d2ab2a05e271c5684e098e4b858f70506f0973d6f0c09835a264",
+      "blend_sha256": "9eb6369062cca88b67bebdcb9f488f0a152f7289e292ba330f2a87311f2a9db2",
+      "bytes": 3137292,
+      "meshCount": 46,
+      "boundsSizeM": [
+        0.6499999761581421,
+        0.2540000081062317,
+        0.12700000405311584
+      ]
+    },
+    "turbojet::performance_candidate::static::fluid": {
+      "id": "turbojet::performance_candidate::static::fluid",
+      "engine": "turbojet",
+      "variant": "performance_candidate",
+      "state": "static",
+      "role": "fluid",
+      "path": "Turbojet/C5_Integrated_Core/06_geometry/candidate/performance_candidate/performance_candidate_fluid_full_annulus.glb",
+      "filename": "performance_candidate_fluid_full_annulus.glb",
+      "blend": "Turbojet/C5_Integrated_Core/06_geometry/candidate/performance_candidate/performance_candidate_fluid_full_annulus.blend",
+      "sha256": "4e481e96edbe169272b342cb89c935e6cb110ed17791d8e0dbe6d03ca8ec66ab",
+      "blend_sha256": "93d0b3da27370d9a720500346f32b572b4c574ee73271595fe6bb7a791704972",
+      "bytes": 4233668,
+      "meshCount": 1,
+      "boundsSizeM": [
+        0.29099997878074646,
+        0.24799999594688416,
+        0.24799999594688416
+      ]
+    },
+    "valveless::minimum_change::open::fluid": {
+      "id": "valveless::minimum_change::open::fluid",
+      "engine": "valveless",
+      "variant": "minimum_change",
+      "state": "open",
+      "role": "fluid",
+      "path": "Valveless/C5_Integrated_Pulsejet/06_geometry/candidate/minimum_change/minimum_change_open_fluid_full360.glb",
+      "filename": "minimum_change_open_fluid_full360.glb",
+      "blend": "Valveless/C5_Integrated_Pulsejet/06_geometry/candidate/minimum_change/minimum_change_open_fluid_full360.blend",
+      "sha256": "6981224c0643e685b5e96a711c05bb5cea47cfa66485fe4f8c528e986c9327b4",
+      "blend_sha256": "dc090dbc5da1827f1f238dbf279fdf710033106967dfb9406b809812b13b505c",
+      "bytes": 1575512,
+      "meshCount": 1,
+      "boundsSizeM": [
+        1.3944999761879444,
+        0.13600000739097595,
+        0.2654999941587448
+      ]
+    },
+    "valveless::minimum_change::open::physical": {
+      "id": "valveless::minimum_change::open::physical",
+      "engine": "valveless",
+      "variant": "minimum_change",
+      "state": "open",
+      "role": "physical",
+      "path": "Valveless/C5_Integrated_Pulsejet/06_geometry/candidate/minimum_change/minimum_change_open_physical_full360.glb",
+      "filename": "minimum_change_open_physical_full360.glb",
+      "blend": "Valveless/C5_Integrated_Pulsejet/06_geometry/candidate/minimum_change/minimum_change_open_physical_full360.blend",
+      "sha256": "9e9a8f1d684019e567f138a617212bd549eee652da0977bfb79d91f98926cd2d",
+      "blend_sha256": "1fdcdc8e20a442b7d6b9596afd23efc16fdf73fb12ba44d50d3a3fe544fce7ea",
+      "bytes": 3434884,
+      "meshCount": 2,
+      "boundsSizeM": [
+        1.3974999762140214,
+        0.14099998772144318,
+        0.27250000834465027
+      ]
+    },
+    "valveless::minimum_change::open::cutaway": {
+      "id": "valveless::minimum_change::open::cutaway",
+      "engine": "valveless",
+      "variant": "minimum_change",
+      "state": "open",
+      "role": "cutaway",
+      "path": "Valveless/C5_Integrated_Pulsejet/06_geometry/candidate/minimum_change/minimum_change_open_presentation_cutaway.glb",
+      "filename": "minimum_change_open_presentation_cutaway.glb",
+      "blend": "Valveless/C5_Integrated_Pulsejet/06_geometry/candidate/minimum_change/minimum_change_open_presentation_cutaway.blend",
+      "sha256": "786b97c59f9e8dce145a87f6a9960eae6a5cadda9dfd7c0180e22dc79da3999f",
+      "blend_sha256": "6cfcf02ef8a0e5a23e95bc98585881b7a32d9e3387440a49f31f2ad4e8b570b5",
+      "bytes": 1546496,
+      "meshCount": 2,
+      "boundsSizeM": [
+        1.3974999762140214,
+        0.14099998772144318,
+        0.27250000834465027
+      ]
+    },
+    "valveless::acoustic_layout::open::fluid": {
+      "id": "valveless::acoustic_layout::open::fluid",
+      "engine": "valveless",
+      "variant": "acoustic_layout",
+      "state": "open",
+      "role": "fluid",
+      "path": "Valveless/C5_Integrated_Pulsejet/06_geometry/candidate/acoustic_layout/acoustic_layout_open_fluid_full360.glb",
+      "filename": "acoustic_layout_open_fluid_full360.glb",
+      "blend": "Valveless/C5_Integrated_Pulsejet/06_geometry/candidate/acoustic_layout/acoustic_layout_open_fluid_full360.blend",
+      "sha256": "b1d1538f64664d7daa8e8f8eb0eebe405af6aff4407f07f6afd4a888adbbcdde",
+      "blend_sha256": "c9a928570a5f0dfabc1324661be39f89a6cb2b7def0bd87a6616513ce07d978d",
+      "bytes": 1576228,
+      "meshCount": 1,
+      "boundsSizeM": [
+        1.3944999761879444,
+        0.13600000739097595,
+        0.2654999941587448
+      ]
+    },
+    "valveless::acoustic_layout::open::physical": {
+      "id": "valveless::acoustic_layout::open::physical",
+      "engine": "valveless",
+      "variant": "acoustic_layout",
+      "state": "open",
+      "role": "physical",
+      "path": "Valveless/C5_Integrated_Pulsejet/06_geometry/candidate/acoustic_layout/acoustic_layout_open_physical_full360.glb",
+      "filename": "acoustic_layout_open_physical_full360.glb",
+      "blend": "Valveless/C5_Integrated_Pulsejet/06_geometry/candidate/acoustic_layout/acoustic_layout_open_physical_full360.blend",
+      "sha256": "b5436e8299c187e833218acca8eef38df48956f6af820a11366ad27f4fa475f1",
+      "blend_sha256": "fdb90c0e1013937e3da40ebcc3371d1ccd2e7dcc2aca7326593205cd9c366cef",
+      "bytes": 3435024,
+      "meshCount": 2,
+      "boundsSizeM": [
+        1.3974999762140214,
+        0.14099998772144318,
+        0.27250000834465027
+      ]
+    },
+    "valveless::acoustic_layout::open::cutaway": {
+      "id": "valveless::acoustic_layout::open::cutaway",
+      "engine": "valveless",
+      "variant": "acoustic_layout",
+      "state": "open",
+      "role": "cutaway",
+      "path": "Valveless/C5_Integrated_Pulsejet/06_geometry/candidate/acoustic_layout/acoustic_layout_open_presentation_cutaway.glb",
+      "filename": "acoustic_layout_open_presentation_cutaway.glb",
+      "blend": "Valveless/C5_Integrated_Pulsejet/06_geometry/candidate/acoustic_layout/acoustic_layout_open_presentation_cutaway.blend",
+      "sha256": "2738ac444b71cb999baec77bcc459cca1c8445711942e1e1d38d5aed6e1fd9dd",
+      "blend_sha256": "3701fe92972ab300935ea021fbdd6215350cd0e8b81913239983fb956e31dabd",
+      "bytes": 1546856,
+      "meshCount": 2,
+      "boundsSizeM": [
+        1.3974999762140214,
+        0.14099998772144318,
+        0.27250000834465027
+      ]
+    },
+    "valved::minimum_change::closed::fluid": {
+      "id": "valved::minimum_change::closed::fluid",
+      "engine": "valved",
+      "variant": "minimum_change",
+      "state": "closed",
+      "role": "fluid",
+      "path": "Valved/C5_Integrated_Pulsejet/06_geometry/candidate/minimum_change/minimum_change_closed_fluid_full360.glb",
+      "filename": "minimum_change_closed_fluid_full360.glb",
+      "blend": "Valved/C5_Integrated_Pulsejet/06_geometry/candidate/minimum_change/minimum_change_closed_fluid_full360.blend",
+      "sha256": "fb8fecc11072e73b5ae96dd40b393774774f48913d5d63bfd587a727ba3db54b",
+      "blend_sha256": "477a7be9373c7e7c90fa30abbde96cf5ad6faa199fd73c42199965ad9764a370",
+      "bytes": 211220,
+      "meshCount": 2,
+      "boundsSizeM": [
+        1.100000023841858,
+        0.12599998712539673,
+        0.10199999809265137
+      ]
+    },
+    "valved::minimum_change::closed::physical": {
+      "id": "valved::minimum_change::closed::physical",
+      "engine": "valved",
+      "variant": "minimum_change",
+      "state": "closed",
+      "role": "physical",
+      "path": "Valved/C5_Integrated_Pulsejet/06_geometry/candidate/minimum_change/minimum_change_closed_physical_full360.glb",
+      "filename": "minimum_change_closed_physical_full360.glb",
+      "blend": "Valved/C5_Integrated_Pulsejet/06_geometry/candidate/minimum_change/minimum_change_closed_physical_full360.blend",
+      "sha256": "49d30575df869a1a125e26b3594b6731035802021c0663bf645937ba49ec0792",
+      "blend_sha256": "b9396b6c144468fe3338cf78aeefdf336308d2c73f83c5f846d15cb141a4bf11",
+      "bytes": 349520,
+      "meshCount": 20,
+      "boundsSizeM": [
+        1.100000023841858,
+        0.13600000739097595,
+        0.11999999731779099
+      ]
+    },
+    "valved::minimum_change::closed::cutaway": {
+      "id": "valved::minimum_change::closed::cutaway",
+      "engine": "valved",
+      "variant": "minimum_change",
+      "state": "closed",
+      "role": "cutaway",
+      "path": "Valved/C5_Integrated_Pulsejet/06_geometry/candidate/minimum_change/minimum_change_closed_presentation_cutaway.glb",
+      "filename": "minimum_change_closed_presentation_cutaway.glb",
+      "blend": "Valved/C5_Integrated_Pulsejet/06_geometry/candidate/minimum_change/minimum_change_closed_presentation_cutaway.blend",
+      "sha256": "3a4ca3e19c692ec4fbb76c5cae0282e00a6194dfd34c5fb1776647c57c1224cc",
+      "blend_sha256": "f658cc1d68a2541d6a9ea19c2f78cc7fb78037261cfbf75846885c5ff8ff4624",
+      "bytes": 209124,
+      "meshCount": 20,
+      "boundsSizeM": [
+        1.100000023841858,
+        0.13600000739097595,
+        0.11999999731779099
+      ]
+    },
+    "valved::minimum_change::lifted::fluid": {
+      "id": "valved::minimum_change::lifted::fluid",
+      "engine": "valved",
+      "variant": "minimum_change",
+      "state": "lifted",
+      "role": "fluid",
+      "path": "Valved/C5_Integrated_Pulsejet/06_geometry/candidate/minimum_change/minimum_change_lifted_fluid_full360.glb",
+      "filename": "minimum_change_lifted_fluid_full360.glb",
+      "blend": "Valved/C5_Integrated_Pulsejet/06_geometry/candidate/minimum_change/minimum_change_lifted_fluid_full360.blend",
+      "sha256": "dad82c6d8d3c059f1680a6e5e35cc4d1afab490e3be0d50c37a7dd55cb90c023",
+      "blend_sha256": "6a16922ad186bc8984339f4b4f0d6bfdcfa206d015b814ac9a376feafd200e1f",
+      "bytes": 270832,
+      "meshCount": 1,
+      "boundsSizeM": [
+        1.100000023841858,
+        0.12599998712539673,
+        0.10199999809265137
+      ]
+    },
+    "valved::minimum_change::lifted::physical": {
+      "id": "valved::minimum_change::lifted::physical",
+      "engine": "valved",
+      "variant": "minimum_change",
+      "state": "lifted",
+      "role": "physical",
+      "path": "Valved/C5_Integrated_Pulsejet/06_geometry/candidate/minimum_change/minimum_change_lifted_physical_full360.glb",
+      "filename": "minimum_change_lifted_physical_full360.glb",
+      "blend": "Valved/C5_Integrated_Pulsejet/06_geometry/candidate/minimum_change/minimum_change_lifted_physical_full360.blend",
+      "sha256": "3dfd0b5ebfe3f8ad1fd730093e3fa27a1bce8f5ad7aa86c42f7489282ac2f260",
+      "blend_sha256": "f68c271a842caef33f3612a71e4abd020bb3ff33788eeb425db6aa2949f7a8c0",
+      "bytes": 378884,
+      "meshCount": 20,
+      "boundsSizeM": [
+        1.100000023841858,
+        0.13600000739097595,
+        0.11999999731779099
+      ]
+    },
+    "valved::minimum_change::lifted::cutaway": {
+      "id": "valved::minimum_change::lifted::cutaway",
+      "engine": "valved",
+      "variant": "minimum_change",
+      "state": "lifted",
+      "role": "cutaway",
+      "path": "Valved/C5_Integrated_Pulsejet/06_geometry/candidate/minimum_change/minimum_change_lifted_presentation_cutaway.glb",
+      "filename": "minimum_change_lifted_presentation_cutaway.glb",
+      "blend": "Valved/C5_Integrated_Pulsejet/06_geometry/candidate/minimum_change/minimum_change_lifted_presentation_cutaway.blend",
+      "sha256": "4b08f51282a1d3c5499a07c93bc65fac2c5b477444c14fa47ee002294a6f2953",
+      "blend_sha256": "f7319020bad79a022cf430ed0a76d3ebf6b723aceb6eee0fd51603253d0db1fe",
+      "bytes": 238488,
+      "meshCount": 20,
+      "boundsSizeM": [
+        1.100000023841858,
+        0.13600000739097595,
+        0.11999999731779099
+      ]
+    },
+    "valved::acoustic_layout::closed::fluid": {
+      "id": "valved::acoustic_layout::closed::fluid",
+      "engine": "valved",
+      "variant": "acoustic_layout",
+      "state": "closed",
+      "role": "fluid",
+      "path": "Valved/C5_Integrated_Pulsejet/06_geometry/candidate/acoustic_layout/acoustic_layout_closed_fluid_full360.glb",
+      "filename": "acoustic_layout_closed_fluid_full360.glb",
+      "blend": "Valved/C5_Integrated_Pulsejet/06_geometry/candidate/acoustic_layout/acoustic_layout_closed_fluid_full360.blend",
+      "sha256": "b5d8f166cf413e4b7f13ff55acd9f20ef98b5a0d399baff586a26e09137504c8",
+      "blend_sha256": "8f1df462ce29df7840003072d053bfcfe4f812688e3e1cd21eae9ef1f3e243bb",
+      "bytes": 209772,
+      "meshCount": 2,
+      "boundsSizeM": [
+        1.25,
+        0.12599998712539673,
+        0.10199999809265137
+      ]
+    },
+    "valved::acoustic_layout::closed::physical": {
+      "id": "valved::acoustic_layout::closed::physical",
+      "engine": "valved",
+      "variant": "acoustic_layout",
+      "state": "closed",
+      "role": "physical",
+      "path": "Valved/C5_Integrated_Pulsejet/06_geometry/candidate/acoustic_layout/acoustic_layout_closed_physical_full360.glb",
+      "filename": "acoustic_layout_closed_physical_full360.glb",
+      "blend": "Valved/C5_Integrated_Pulsejet/06_geometry/candidate/acoustic_layout/acoustic_layout_closed_physical_full360.blend",
+      "sha256": "c6757e057649084290eedaf6cc9ae28c1f757606f75652d4f6a0b272af233d57",
+      "blend_sha256": "d9443bc135220e2d8b294b291ffb03b28538ec83998c7adc25a330bfcece8357",
+      "bytes": 343068,
+      "meshCount": 20,
+      "boundsSizeM": [
+        1.25,
+        0.13600000739097595,
+        0.11999999731779099
+      ]
+    },
+    "valved::acoustic_layout::closed::cutaway": {
+      "id": "valved::acoustic_layout::closed::cutaway",
+      "engine": "valved",
+      "variant": "acoustic_layout",
+      "state": "closed",
+      "role": "cutaway",
+      "path": "Valved/C5_Integrated_Pulsejet/06_geometry/candidate/acoustic_layout/acoustic_layout_closed_presentation_cutaway.glb",
+      "filename": "acoustic_layout_closed_presentation_cutaway.glb",
+      "blend": "Valved/C5_Integrated_Pulsejet/06_geometry/candidate/acoustic_layout/acoustic_layout_closed_presentation_cutaway.blend",
+      "sha256": "e0ff283a03b95fa0973824ee97f9f8bef9ce282532b87d49772213c0f90d8f98",
+      "blend_sha256": "d070c52bc2d9f2587391bae1e94b005845b370b43e19ae5b773e9189e4d5d1b1",
+      "bytes": 205960,
+      "meshCount": 20,
+      "boundsSizeM": [
+        1.25,
+        0.13600000739097595,
+        0.11999999731779099
+      ]
+    },
+    "valved::acoustic_layout::lifted::fluid": {
+      "id": "valved::acoustic_layout::lifted::fluid",
+      "engine": "valved",
+      "variant": "acoustic_layout",
+      "state": "lifted",
+      "role": "fluid",
+      "path": "Valved/C5_Integrated_Pulsejet/06_geometry/candidate/acoustic_layout/acoustic_layout_lifted_fluid_full360.glb",
+      "filename": "acoustic_layout_lifted_fluid_full360.glb",
+      "blend": "Valved/C5_Integrated_Pulsejet/06_geometry/candidate/acoustic_layout/acoustic_layout_lifted_fluid_full360.blend",
+      "sha256": "09146f8d4b223b3dd512ca3b8c79f798de05c1bcc2fd10a9e29768ad4ef2846f",
+      "blend_sha256": "19ae6f47fd85d964a86d15803a101257dc9a132187fb61d1447ef4da8fb37b94",
+      "bytes": 269384,
+      "meshCount": 1,
+      "boundsSizeM": [
+        1.25,
+        0.12599998712539673,
+        0.10199999809265137
+      ]
+    },
+    "valved::acoustic_layout::lifted::physical": {
+      "id": "valved::acoustic_layout::lifted::physical",
+      "engine": "valved",
+      "variant": "acoustic_layout",
+      "state": "lifted",
+      "role": "physical",
+      "path": "Valved/C5_Integrated_Pulsejet/06_geometry/candidate/acoustic_layout/acoustic_layout_lifted_physical_full360.glb",
+      "filename": "acoustic_layout_lifted_physical_full360.glb",
+      "blend": "Valved/C5_Integrated_Pulsejet/06_geometry/candidate/acoustic_layout/acoustic_layout_lifted_physical_full360.blend",
+      "sha256": "16bd729fe9339a68bebc4e10b8b3f3b944e058cd6662d65c2709aa290d7410db",
+      "blend_sha256": "0501fb239782e0741bc9e7caa293538695a8b3ea8831c4bf74c931770f4d57de",
+      "bytes": 372436,
+      "meshCount": 20,
+      "boundsSizeM": [
+        1.25,
+        0.13600000739097595,
+        0.11999999731779099
+      ]
+    },
+    "valved::acoustic_layout::lifted::cutaway": {
+      "id": "valved::acoustic_layout::lifted::cutaway",
+      "engine": "valved",
+      "variant": "acoustic_layout",
+      "state": "lifted",
+      "role": "cutaway",
+      "path": "Valved/C5_Integrated_Pulsejet/06_geometry/candidate/acoustic_layout/acoustic_layout_lifted_presentation_cutaway.glb",
+      "filename": "acoustic_layout_lifted_presentation_cutaway.glb",
+      "blend": "Valved/C5_Integrated_Pulsejet/06_geometry/candidate/acoustic_layout/acoustic_layout_lifted_presentation_cutaway.blend",
+      "sha256": "ea0d6dfb26670ac705db16e4c47c331a51d3927b3759c8df6453fc07d41c81ad",
+      "blend_sha256": "520d754ba2dc0dd1b5a7e4449ca7f1fb11fbec178bb9247eba5fd5e8259a21cb",
+      "bytes": 235324,
+      "meshCount": 20,
+      "boundsSizeM": [
+        1.25,
+        0.13600000739097595,
+        0.11999999731779099
+      ]
+    }
+  }
+}
