@@ -1,0 +1,109 @@
+{
+  "schema": "C6-independent-source-matched-endpoint-energy-v1",
+  "utc": "2026-10-23T15:17:45.532351+00:00",
+  "code_sha256": "b19e0489194278690b4cb22efd8e9c7878e4fc4e7b637e8c3dbd4ac731568dbb",
+  "addendum_sha256": "b447a468b0ef8a96f3b661a608e3568f05e8d703a3f13496c76afe131aa4fc43",
+  "source_path": "Shared/C6_Verification/sources/OpenFOAM_v1912/applications/solvers/compressible/rhoPimpleFoam/EEqn.H",
+  "source_sha256": "540e93491eaed429d143c6a52a0eba6bc2999f2947cb5d2d0aff8887d722a181",
+  "independent_raw_replay_path": "Valved/C6_Verification/independent_checks/raw_replay.json",
+  "independent_raw_replay_sha256": "7991c6bbc939bb94212b4de1b6000a7bbf2f15daa1f136274aee9ebfc27623ee",
+  "cases": [
+    {
+      "case_id": "C6_IND_Valved_coarse",
+      "candidate": "minimum_change",
+      "history_path": "Valved/C6_Verification/independent_checks/coarse_history.csv",
+      "history_sha256": "a1c31c0238602cb49606dcbb491ef9cbb5e90fbdc66bef69a552274d2d9ccd01",
+      "source_matched_energy_residual_J": -0.0001933962102463327,
+      "source_matched_gauge_residual_J": 3.1535359597240476e-06,
+      "historical_integrated_normal_viscous_out_J": 0.0,
+      "gross_enthalpy_denominator_J": 4.448120822652758,
+      "initial_acoustic_denominator_J": 2.5523481290678795e-05,
+      "conventional_relative": 4.347818280057321e-05,
+      "acoustic_scale_relative": 0.12355430373346925,
+      "historical_gauge_residual_J": 3.1535359597240476e-06,
+      "source_plus_visc_minus_historical_J": 0.0,
+      "conventional_gate": "PASS",
+      "acoustic_scale_gate": "FAIL",
+      "four_statuses": {
+        "execution": "COMPLETED",
+        "numerical": "FAIL",
+        "model_applicability": "CONDITIONAL",
+        "experimental_validation": "NOT_AVAILABLE"
+      }
+    },
+    {
+      "case_id": "C6_IND_Valved_medium",
+      "candidate": "minimum_change",
+      "history_path": "Valved/C6_Verification/independent_checks/medium_history.csv",
+      "history_sha256": "0e05b984d823f4eb0f485106b7465641c72f8becbcf15ce5c375508552b7349e",
+      "source_matched_energy_residual_J": -0.00018523439212725368,
+      "source_matched_gauge_residual_J": 2.8637772842503975e-06,
+      "historical_integrated_normal_viscous_out_J": 0.0,
+      "gross_enthalpy_denominator_J": 4.5346321054065095,
+      "initial_acoustic_denominator_J": 2.552338823979388e-05,
+      "conventional_relative": 4.08488247384841e-05,
+      "acoustic_scale_relative": 0.11220208137513034,
+      "historical_gauge_residual_J": 2.8637772842503975e-06,
+      "source_plus_visc_minus_historical_J": 0.0,
+      "conventional_gate": "PASS",
+      "acoustic_scale_gate": "FAIL",
+      "four_statuses": {
+        "execution": "COMPLETED",
+        "numerical": "FAIL",
+        "model_applicability": "CONDITIONAL",
+        "experimental_validation": "NOT_AVAILABLE"
+      }
+    },
+    {
+      "case_id": "C6_IND_Valved_fine",
+      "candidate": "minimum_change",
+      "history_path": "Valved/C6_Verification/independent_checks/fine_history.csv",
+      "history_sha256": "5e25d2bf499fa8c387f925c7013bdd9b4399fa2fb6195f6b1d156adc737f4003",
+      "source_matched_energy_residual_J": -0.0002363224181085033,
+      "source_matched_gauge_residual_J": 2.9309295886678282e-06,
+      "historical_integrated_normal_viscous_out_J": 0.0,
+      "gross_enthalpy_denominator_J": 4.5915617320438376,
+      "initial_acoustic_denominator_J": 2.552334562720418e-05,
+      "conventional_relative": 5.1468853496892725e-05,
+      "acoustic_scale_relative": 0.11483328367202311,
+      "historical_gauge_residual_J": 2.9309295886678282e-06,
+      "source_plus_visc_minus_historical_J": 0.0,
+      "conventional_gate": "PASS",
+      "acoustic_scale_gate": "FAIL",
+      "four_statuses": {
+        "execution": "COMPLETED",
+        "numerical": "FAIL",
+        "model_applicability": "CONDITIONAL",
+        "experimental_validation": "NOT_AVAILABLE"
+      }
+    },
+    {
+      "case_id": "C6_IND_Valved_medium_half_dt",
+      "candidate": "minimum_change",
+      "history_path": "Valved/C6_Verification/independent_checks/medium_half_dt_history.csv",
+      "history_sha256": "c9c5e78d28d84699f3ba9a465e76952d5c2fe0b73579001307f933303ce2b91f",
+      "source_matched_energy_residual_J": -0.00018469570115214884,
+      "source_matched_gauge_residual_J": 1.4081532805469506e-06,
+      "historical_integrated_normal_viscous_out_J": 0.0,
+      "gross_enthalpy_denominator_J": 4.526377555381185,
+      "initial_acoustic_denominator_J": 2.552338823979388e-05,
+      "conventional_relative": 4.0804307394236995e-05,
+      "acoustic_scale_relative": 0.05517109512723231,
+      "historical_gauge_residual_J": 1.4081532805469506e-06,
+      "source_plus_visc_minus_historical_J": 0.0,
+      "conventional_gate": "PASS",
+      "acoustic_scale_gate": "FAIL",
+      "four_statuses": {
+        "execution": "COMPLETED",
+        "numerical": "FAIL",
+        "model_applicability": "CONDITIONAL",
+        "experimental_validation": "NOT_AVAILABLE"
+      }
+    }
+  ],
+  "limits": [
+    "Reconstructed boundary primitive endpoint fluxes are not actual implicit/interpolated substep face fluxes.",
+    "The no-viscous-work ledger matches terms present in saved OpenFOAM v1912 h equation; historical normal-viscous ledger is retained separately.",
+    "No model adequacy or experimental validation follows from energy arithmetic."
+  ]
+}

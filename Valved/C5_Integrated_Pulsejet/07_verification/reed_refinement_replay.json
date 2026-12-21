@@ -1,0 +1,120 @@
+{
+  "records": [
+    {
+      "family": "benchmark_baseline",
+      "requested_dt_us": 40,
+      "rms_tip_m": 0.001763056720849952,
+      "retained_mass_in_kg": 0.0005818085860723876,
+      "retained_mass_reverse_kg": 0.00014300284240702265,
+      "total_contact_energy_J": 0.26855914461479113,
+      "projection_frequency_Hz": 150.0,
+      "projection_phase_deg": -143.9174217290334
+    },
+    {
+      "family": "benchmark_baseline",
+      "requested_dt_us": 20,
+      "rms_tip_m": 0.0017631741060184258,
+      "retained_mass_in_kg": 0.0005821281330564732,
+      "retained_mass_reverse_kg": 0.0001433933243749771,
+      "total_contact_energy_J": 0.26862827640416936,
+      "projection_frequency_Hz": 150.0,
+      "projection_phase_deg": -143.92945797246594
+    },
+    {
+      "family": "benchmark_baseline",
+      "requested_dt_us": 10,
+      "rms_tip_m": 0.0017631654126269369,
+      "retained_mass_in_kg": 0.0005822448683472191,
+      "retained_mass_reverse_kg": 0.00014351802354225704,
+      "total_contact_energy_J": 0.26863351137597447,
+      "projection_frequency_Hz": 150.0,
+      "projection_phase_deg": -143.93013470317163
+    },
+    {
+      "family": "network_oneway_baseline",
+      "requested_dt_us": 40,
+      "rms_tip_m": 3.024733461497669e-07,
+      "retained_mass_in_kg": 6.672060647537923e-09,
+      "retained_mass_reverse_kg": 6.666080805216443e-09,
+      "total_contact_energy_J": 3.294898846821714e-09,
+      "projection_frequency_Hz": 100.0,
+      "projection_phase_deg": -12.328091108167238
+    },
+    {
+      "family": "network_oneway_baseline",
+      "requested_dt_us": 20,
+      "rms_tip_m": 3.0257355339467994e-07,
+      "retained_mass_in_kg": 6.669801959350357e-09,
+      "retained_mass_reverse_kg": 6.676098895634178e-09,
+      "total_contact_energy_J": 3.3004155736253643e-09,
+      "projection_frequency_Hz": 100.0,
+      "projection_phase_deg": -11.990882336065757
+    },
+    {
+      "family": "network_oneway_baseline",
+      "requested_dt_us": 10,
+      "rms_tip_m": 3.0250363583423324e-07,
+      "retained_mass_in_kg": 6.669634730177487e-09,
+      "retained_mass_reverse_kg": 6.6699215214195675e-09,
+      "total_contact_energy_J": 3.3019825341273303e-09,
+      "projection_frequency_Hz": 100.0,
+      "projection_phase_deg": -11.984923958778825
+    }
+  ],
+  "comparisons": [
+    {
+      "family": "benchmark_baseline",
+      "dt_us": 40,
+      "relative_changes": {
+        "rms_tip_m": 6.16458196187601e-05,
+        "retained_mass_in_kg": 0.0007493106398170919,
+        "retained_mass_reverse_kg": 0.003589661580607711,
+        "total_contact_energy_J": 0.0002768335223793007
+      },
+      "projection_phase_change_deg": 0.012712974138224808,
+      "producer_2percent_metric_pass": true,
+      "F_5percent_amplitude_5deg_phase_pass": true
+    },
+    {
+      "family": "benchmark_baseline",
+      "dt_us": 20,
+      "relative_changes": {
+        "rms_tip_m": 4.930559224123674e-06,
+        "retained_mass_in_kg": 0.00020049174684404797,
+        "retained_mass_reverse_kg": 0.0008688746138093068,
+        "total_contact_energy_J": 1.9487411597634568e-05
+      },
+      "projection_phase_change_deg": 0.0006767307056918526,
+      "producer_2percent_metric_pass": true,
+      "F_5percent_amplitude_5deg_phase_pass": true
+    },
+    {
+      "family": "network_oneway_baseline",
+      "dt_us": 40,
+      "relative_changes": {
+        "rms_tip_m": 0.00010012998482745334,
+        "retained_mass_in_kg": 0.0003637256699320132,
+        "retained_mass_reverse_kg": 0.0005758262958252445,
+        "total_contact_energy_J": 0.002145283093536557
+      },
+      "projection_phase_change_deg": 0.34316714938842097,
+      "producer_2percent_metric_pass": true,
+      "F_5percent_amplitude_5deg_phase_pass": true
+    },
+    {
+      "family": "network_oneway_baseline",
+      "dt_us": 20,
+      "relative_changes": {
+        "rms_tip_m": 0.00023112965321518255,
+        "retained_mass_in_kg": 2.5073213097123767e-05,
+        "retained_mass_reverse_kg": 0.0009261539576998703,
+        "total_contact_energy_J": 0.0004745514204787061
+      },
+      "projection_phase_change_deg": 0.005958377286930272,
+      "producer_2percent_metric_pass": true,
+      "F_5percent_amplitude_5deg_phase_pass": true
+    }
+  ],
+  "all_pass": true,
+  "scope": "Same prescribed pressure histories. Raw cumulative flows/work already independently quadrature-replayed. Network100Hz finite-window projection is a numerical comparison, not measured flame phase or a periodic engine mode."
+}

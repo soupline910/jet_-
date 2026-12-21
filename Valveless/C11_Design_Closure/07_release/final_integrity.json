@@ -1,0 +1,55 @@
+{
+  "utc": "2026-11-15T12:10:42.541932+00:00",
+  "scope": "Fresh extraction of delivered archive, all 115 file hashes, fresh primary executions and separate independent numeric replay; no physical engine validation",
+  "archive_sha256": "00c18cf47dcb551a45b353c4b3566c259482b32458b73722ab52169ed537fe28",
+  "manifest_files_verified": 115,
+  "reviewed_documents_unchanged": true,
+  "commands": [
+    {
+      "script": [
+        "02_nozzle_envelope/code/run_envelope.py"
+      ],
+      "exit_code": 0,
+      "wall_s": 0.6328055740000309,
+      "stderr": "",
+      "stdout": "{\n  \"states_sonic\": 20,\n  \"capacity_cases\": 480,\n  \"choked_cases\": 180,\n  \"unchoked_cases\": 156,\n  \"reverse_or_no_forward_outside_scope\": 144,\n  \"reference_293K_2bar_gauge\": [\n    {\n      \"SKU\": \"B-28-SS\",\n      \"physical_bore_mm\": 0.7111999999999999,\n      \"T0_K_assumed\": 293.15,\n      \"p0_Pa_abs_assumed\": 301325.0,\n      \"pb_Pa_abs_assumed\": 100000.0,\n      \"critical_ratio\": 0.5769158455174447,\n      \"p_critical_Pa_abs\": 173839.16715054406,\n      \"mdot_g_s_model\": 0.29616615507367583,\n      \"regime\": \"IDEAL_CHOKED\"\n    },\n    {\n      \"SKU\": \"B-39-SS\",\n      \"physical_bore_mm\": 0.9905999999999999,\n      \"T0_K_assumed\": 293.15,\n      \"p0_Pa_abs_assumed\": 301325.0,\n      \"pb_Pa_abs_assumed\": 100000.0,\n      \"critical_ratio\": 0.5769158455174447,\n      \"p_critical_Pa_abs\": 173839.16715054406,\n      \"mdot_g_s_model\": 0.5730419994920372,\n      \"regime\": \"IDEAL_CHOKED\"\n    },\n    {\n      \"SKU\": \"B-55-SS\",\n      \"physical_bore_mm\": 1.397,\n      \"T0_K_assumed\": 293.15,\n      \"p0_Pa_abs_assumed\": 301325.0,\n      \"pb_Pa_abs_assumed\": 100000.0,\n      \"critical_ratio\": 0.5769158455174447,\n      \"p_critical_Pa_abs\": 173839.16715054406,\n      \"mdot_g_s_model\": 1.1311331989489812,\n      \"regime\": \"IDEAL_CHOKED\"\n    }\n  ],\n  \"temperature_flux_ratio_573_over_293_at_2bar_gauge\": 0.7008500669757135,\n  \"scope\": \"quasistatic ideal restriction capacity. p0 is local upstream stagnation pressure; not regulator dial pressure. Air-inferred CdA transferred to propane is unvalidated. No line, dynamic chamber, combustion or metal temperature solved.\",\n  \"actual_required_fuel_kg_s\": null,\n  \"actual_backpressure_Pa_abs\": null,\n  \"actual_joint_temperature_K\": null,\n  \"complete_hardware_choice\": null\n}\n"
+    },
+    {
+      "script": [
+        "03_identifiability/run_demonstration.py"
+      ],
+      "exit_code": 0,
+      "wall_s": 0.1404574399998637,
+      "stderr": "",
+      "stdout": "{\n  \"acoustic_scaling\": [\n    {\n      \"pressure_amplitude_choice_Pa\": 100.0,\n      \"pressure_amplitude_over_ambient\": 0.0009869232667160128,\n      \"frequency_Hz\": 61.525217057451286,\n      \"internal_cycle_mean_acoustic_energy_J\": 0.0001919248167741385,\n      \"inlet_volume_flow_amplitude_m3_s_proxy\": 0.001067025358610966,\n      \"linear_signed_massflow_mean_kg_s\": 0.0,\n      \"linear_positive_half_cycle_mean_kg_s_proxy\": 0.0004089724089104139,\n      \"analytic_positive_half_cycle_kg_s_proxy\": 0.0004089724289594103,\n      \"actual_fresh_air_or_fuel_demand\": null\n    },\n    {\n      \"pressure_amplitude_choice_Pa\": 200.0,\n      \"pressure_amplitude_over_ambient\": 0.0019738465334320256,\n      \"frequency_Hz\": 61.525217057451286,\n      \"internal_cycle_mean_acoustic_energy_J\": 0.000767699267096554,\n      \"inlet_volume_flow_amplitude_m3_s_proxy\": 0.002134050717221932,\n      \"linear_signed_massflow_mean_kg_s\": 0.0,\n      \"linear_positive_half_cycle_mean_kg_s_proxy\": 0.0008179448178208278,\n      \"analytic_positive_half_cycle_kg_s_proxy\": 0.0008179448579188206,\n      \"actual_fresh_air_or_fuel_demand\": null\n    },\n    {\n      \"pressure_amplitude_choice_Pa\": 400.0,\n      \"pressure_amplitude_over_ambient\": 0.003947693066864051,\n      \"frequency_Hz\": 61.525217057451286,\n      \"internal_cycle_mean_acoustic_energy_J\": 0.003070797068386216,\n      \"inlet_volume_flow_amplitude_m3_s_proxy\": 0.004268101434443864,\n      \"linear_signed_massflow_mean_kg_s\": 0.0,\n      \"linear_positive_half_cycle_mean_kg_s_proxy\": 0.0016358896356416556,\n      \"analytic_positive_half_cycle_kg_s_proxy\": 0.0016358897158376413,\n      \"actual_fresh_air_or_fuel_demand\": null\n    }\n  ],\n  \"thermal_counterexamples\": [\n    {\n      \"C10_case\": \"primary_central_L30_q025\",\n      \"mass_flow_kg_s_assumed\": 0.00025,\n      \"ID_m_assumed\": 0.004,\n      \"cold_length_m_assumed\": 0.3,\n      \"block_peak_C_model\": 20.00006612190913,\n      \"fuel_out_peak_on_C_model\": 194.20376350433378,\n      \"property_clamp_used\": \"False\",\n      \"actual_measurements\": false,\n      \"not_a_joint_temperature_prediction\": true\n    },\n    {\n      \"C10_case\": \"primary_central_L30_q050\",\n      \"mass_flow_kg_s_assumed\": 0.0005,\n      \"ID_m_assumed\": 0.004,\n      \"cold_length_m_assumed\": 0.3,\n      \"block_peak_C_model\": 20.000065273494158,\n      \"fuel_out_peak_on_C_model\": 111.68343612626688,\n      \"property_clamp_used\": \"False\",\n      \"actual_measurements\": false,\n      \"not_a_joint_temperature_prediction\": true\n    },\n    {\n      \"C10_case\": \"rad_bypass_F010\",\n      \"mass_flow_kg_s_assumed\": 0.0005,\n      \"ID_m_assumed\": 0.004,\n      \"cold_length_m_assumed\": 0.3,\n      \"block_peak_C_model\": 72.75935201655409,\n      \"fuel_out_peak_on_C_model\": 133.3801981376145,\n      \"property_clamp_used\": \"False\",\n      \"actual_measurements\": false,\n      \"not_a_joint_temperature_prediction\": true\n    },\n    {\n      \"C10_case\": \"adverse_L30_q025\",\n      \"mass_flow_kg_s_assumed\": 0.00025,\n      \"ID_m_assumed\": 0.004,\n      \"cold_length_m_assumed\": 0.3,\n      \"block_peak_C_model\": 286.99633441962976,\n      \"fuel_out_peak_on_C_model\": 402.57424498933506,\n      \"property_clamp_used\": \"True\",\n      \"actual_measurements\": false,\n      \"not_a_joint_temperature_prediction\": true\n    }\n  ],\n  \"numerical_verdict\": \"PASS\"\n}\n"
+    },
+    {
+      "script": [
+        "06_independent/code/audit_nozzle.py",
+        "--revision",
+        "r1"
+      ],
+      "exit_code": 0,
+      "wall_s": 0.5128794279999056,
+      "stderr": "",
+      "stdout": "{\n  \"failures\": 0,\n  \"entropy_failure_rows\": 0,\n  \"regimes\": {\n    \"IDEAL_CHOKED\": 180,\n    \"IDEAL_UNCHOKED\": 156,\n    \"OUT_OF_SCOPE_REVERSE_OR_NO_FORWARD\": 144\n  },\n  \"independent_nozzle_error\": 1.5299215070848812e-11,\n  \"reference\": {\n    \"293K_2bar_gauge_assumed\": {\n      \"local_p0_Pa_abs\": 301325.0,\n      \"critical_ratio\": 0.5769158455174433,\n      \"critical_p_Pa_abs\": 173839.16715054362,\n      \"critical_T_K\": 274.82726707805546,\n      \"G_kg_m2_s\": 814.1931852143646,\n      \"mdot_g_s_model\": {\n        \"B-28-SS\": 0.29616615507367783,\n        \"B-39-SS\": 0.5730419994920412,\n        \"B-55-SS\": 1.1311331989489888\n      }\n    },\n    \"temperature_flux_ratio_573_over_293\": 0.7008500669757088\n  }\n}\n"
+    },
+    {
+      "script": [
+        "06_independent/code/audit_identifiability.py",
+        "--revision",
+        "r1"
+      ],
+      "exit_code": 0,
+      "wall_s": 0.06072180399996796,
+      "stderr": "",
+      "stdout": "{\n  \"numerical_verdict\": \"PASS\",\n  \"checks\": 2273,\n  \"failure_count\": 0,\n  \"unit_energy_J_Pa2\": 1.919248167741385e-08,\n  \"positive_mean_quadrature_relative_error\": 4.902285588581634e-08,\n  \"central_vs_rad_changed_assumptions\": {\n    \"cold_hot_view_factor\": {\n      \"central\": 0.0,\n      \"radiation\": 0.1\n    },\n    \"block_hot_view_factor\": {\n      \"central\": 0.0,\n      \"radiation\": 0.1\n    }\n  }\n}\n"
+    }
+  ],
+  "raw_numeric_tables_byte_identical": true,
+  "independent_replays_zero_failures": true,
+  "wall_s": 1.3805775770001674,
+  "integrity_status": "PASS",
+  "actual_required_flow_backpressure_or_joint_temperature_obtained": false,
+  "fabrication_release": false
+}

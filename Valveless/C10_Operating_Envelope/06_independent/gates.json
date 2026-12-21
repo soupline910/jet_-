@@ -1,0 +1,27 @@
+{
+  "schema": "C10-independent-predeclared-gates-v1",
+  "frozen_before_C10_primary_outputs": true,
+  "date_utc": "2026-10-31",
+  "scope": "Independent algorithm/raw-ledger consistency; not physical qualification",
+  "gates": {
+    "baseline_and_source_hashes": "EXACT_MATCH",
+    "C9_subset_enumeration": "EXACT_SAME_MINIMUM_SET_AND_RETAINED_ORIGINAL_FAIL",
+    "geometric_volume_relative_difference": 1e-8,
+    "primary_numeric_refinement_claim": "MUST_MEET_PRIMARY_PREDECLARED_GATE",
+    "independent_acoustic_frequency_relative_difference": 0.005,
+    "independent_inventory_dynamic_residual_relative": 0.001,
+    "independent_energy_dynamic_residual_relative": 0.005,
+    "independent_harmonic_amplitude_relative_difference": 0.005,
+    "independent_NASA_h_relative_to_dynamic_energy_scale": 1e-7,
+    "independent_NASA_s_absolute_J_kg_K": 1e-5,
+    "independent_element_mass_fraction_absolute": 1e-10,
+    "independent_isentropic_entropy_absolute_J_kg_K": 1e-4,
+    "independent_sonic_flux_relative_difference": 0.001,
+    "pressure_frame_units_and_donor_selection": "EXACT_CONSISTENCY",
+    "actual_demand_pressure_temperature_missing": "RETAIN_MISSING_INPUT",
+    "historical_FAILs": "RETAIN_WITH_SCOPE",
+    "hardware_connection_hot_rating_and_price": "SOURCE_SPECIFIC_OR_UNRESOLVED"
+  },
+  "normalization": "Use dynamic storage/exchange/throughput scales, never a large arbitrary absolute internal energy to hide an imbalance. Zero denominators require explicit absolute tolerance and scope.",
+  "applicability": "A gate applies only where the required raw states/metadata and compatible model assumptions are present. Absent raw fields remain UNVERIFIABLE, not PASS. Shared EOS/NASA coefficients are declared."
+}

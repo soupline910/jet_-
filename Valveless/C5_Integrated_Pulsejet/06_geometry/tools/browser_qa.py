@@ -1,0 +1,25 @@
+"""Offline file:// browser QA and GLB download integrity, no HTTP runtime."""
+import argparse,json,hashlib,threading,functools,atexit
+from http.server import ThreadingHTTPServer,SimpleHTTPRequestHandler
+from pathlib import Path
+from playwright.sync_api import sync_playwright
+p=argparse.ArgumentParser();p.add_argument('--root',required=True);a=p.parse_args();root=Path(a.root);cfg=json.loads((root/'normalized_geometry.json').read_bytes());engine=cfg['engine'];out=root/'qa';checks=[];errors=[];external=[]
+class QuietHandler(SimpleHTTPRequestHandler):
+ def log_message(self,*args):pass
+server=ThreadingHTTPServer(('127.0.0.1',0),functools.partial(QuietHandler,directory=str(root/'viewer/dist')));threading.Thread(target=server.serve_forever,daemon=True).start();atexit.register(server.shutdown);origin=f'http://127.0.0.1:{server.server_port}/';url=origin+'index.html'
+with sync_playwright() as p:
+ browser=p.chromium.launch(executable_path='/usr/bin/chromium',headless=True,args=['--no-sandbox','--use-gl=angle','--use-angle=swiftshader','--enable-unsafe-swiftshader'])
+ context=browser.new_context(viewport={'width':1440,'height':960},device_scale_factor=1,accept_downloads=True);page=context.new_page();page.on('pageerror',lambda e:errors.append(str(e)));page.on('request',lambda req:external.append(req.url) if not req.url.startswith((origin,'data:','blob:')) else None)
+ page.goto(url,wait_until='load',timeout=120000);context.set_offline(True);page.wait_for_function('window.__C5_QA?.ready===true',timeout=90000)
+ for variant in ['acoustic_layout','minimum_change','baseline']:
+  page.locator('[data-variant="'+variant+'"]').click();page.wait_for_function('(v)=>window.__C5_QA?.ready&&window.__C5_QA.variant===v',arg=variant)
+  for state in (['closed','lifted'] if engine=='Valved' and variant!='baseline' else ['open']):
+   if engine=='Valved' and variant!='baseline':page.locator('#state').select_option(state);page.wait_for_function('(s)=>window.__C5_QA?.ready&&window.__C5_QA.state===s',arg=state)
+   for role in (['cutaway'] if variant=='baseline' else ['physical','cutaway','fluid']):
+    page.locator('#role').select_option(role);page.wait_for_function('([v,r])=>window.__C5_QA?.ready&&window.__C5_QA.variant===v&&window.__C5_QA.role===r',arg=[variant,role],timeout=90000);page.wait_for_timeout(120);statecheck=page.evaluate('window.__C5_QA');assert statecheck['meshCount']>0;assert statecheck['cameraFit']['fits'],statecheck;assert statecheck['parametersSHA']==cfg['parameters_sha256'];checks.append(statecheck)
+ page.locator('[data-variant="acoustic_layout"]').click();page.wait_for_function("window.__C5_QA?.ready&&window.__C5_QA.variant==='acoustic_layout'");page.locator('#role').select_option('cutaway');page.wait_for_function("window.__C5_QA?.ready&&window.__C5_QA.role==='cutaway'");page.wait_for_timeout(300);page.screenshot(path=str(out/'viewer_desktop.png'))
+ page.locator('#hide-case').check();page.locator('#explode').check();page.wait_for_timeout(100);checks.append({'display_toggle_state':page.evaluate('window.__C5_QA')});page.locator('#reset').click();page.locator('#role').select_option('fluid');page.wait_for_function("window.__C5_QA?.ready&&window.__C5_QA.role==='fluid'");page.wait_for_timeout(250);page.screenshot(path=str(out/'viewer_actual_gas.png'))
+ with page.expect_download() as dl:page.locator('#download').click()
+ download=dl.value;data=Path(download.path()).read_bytes();expected=root/'candidate/acoustic_layout'/download.suggested_filename;assert hashlib.sha256(data).hexdigest()==hashlib.sha256(expected.read_bytes()).hexdigest();checks.append({'download_filename':download.suggested_filename,'download_bytes':len(data),'download_sha256_matches_export':True})
+ context.close();mobile=browser.new_context(viewport={'width':390,'height':844},is_mobile=True,has_touch=True,device_scale_factor=1);page=mobile.new_page();page.on('pageerror',lambda e:errors.append(str(e)));page.on('request',lambda req:external.append(req.url) if not req.url.startswith((origin,'data:','blob:')) else None);page.goto(url,timeout=120000);mobile.set_offline(True);page.wait_for_function('window.__C5_QA?.ready',timeout=90000);page.wait_for_timeout(300);page.screenshot(path=str(out/'viewer_mobile.png'),full_page=True);overflow=page.evaluate('document.documentElement.scrollWidth>innerWidth');mobile_state=page.evaluate('window.__C5_QA');assert mobile_state['cameraFit']['fits'],mobile_state;checks.append({'mobile_state':mobile_state,'horizontal_overflow':overflow});mobile.close();browser.close()
+report={'engine':engine,'parameters_sha256':cfg['parameters_sha256'],'url':url,'file_scheme_tested':False,'file_scheme_limitation':'Managed Chromium policy blocks file URLs (ERR_BLOCKED_BY_ADMINISTRATOR); local HTTP used without changing policy','offline_after_initial_html_load':True,'external_runtime_requests':external,'page_errors':errors,'checks':checks,'passed':not errors and not external and not overflow};(out/'browser_qa.json').write_text(json.dumps(report,indent=2)+'\n');assert report['passed'];print('OFFLINE_BROWSER_QA_PASS',engine,len(checks))

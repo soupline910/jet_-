@@ -1,0 +1,270 @@
+{
+  "schema": "C6-independent-low-order-endpoint-replay-v1",
+  "utc": "2026-10-23T16:16:22.171337+00:00",
+  "engine": "Valveless",
+  "candidate": "minimum_change",
+  "boundary": "fixed_open",
+  "four_statuses": {
+    "execution": "COMPLETED",
+    "numerical": "PASS",
+    "model_applicability": "CONDITIONAL",
+    "experimental_validation": "NOT_AVAILABLE"
+  },
+  "cells": 218,
+  "faces": 219,
+  "steps": 12000,
+  "dt_s": 1e-05,
+  "duration_s": 0.12000000000000001,
+  "coefficient_checks": {
+    "C": {
+      "status": "PASS",
+      "max_absolute_difference": 0.0,
+      "rtol": 1e-08,
+      "atol": 1e-09
+    },
+    "M": {
+      "status": "PASS",
+      "max_absolute_difference": 0.0,
+      "rtol": 1e-08,
+      "atol": 1e-09
+    },
+    "R": {
+      "status": "PASS",
+      "max_absolute_difference": 0.0,
+      "rtol": 1e-08,
+      "atol": 1e-09
+    },
+    "B": {
+      "status": "PASS",
+      "max_absolute_difference": 0.0,
+      "rtol": 0,
+      "atol": 0
+    }
+  },
+  "mode_transfer": [
+    {
+      "qoi": "fundamental_Hz",
+      "independent": 61.525155321963936,
+      "producer": 61.525155321940495,
+      "historical": 61.52515532194073,
+      "producer_comparison": {
+        "status": "PASS",
+        "max_absolute_difference": 2.3440804852725705e-11,
+        "rtol": 1e-08,
+        "atol": 1e-09
+      },
+      "historical_comparison": {
+        "status": "PASS",
+        "max_absolute_difference": 2.3206325749924872e-11,
+        "rtol": 1e-08,
+        "atol": 1e-09
+      }
+    },
+    {
+      "qoi": "damped_fundamental_Hz",
+      "independent": 61.505447017512,
+      "producer": 61.50544701742332,
+      "historical": 61.50544701808277,
+      "producer_comparison": {
+        "status": "PASS",
+        "max_absolute_difference": 8.86757334228605e-11,
+        "rtol": 1e-08,
+        "atol": 1e-09
+      },
+      "historical_comparison": {
+        "status": "PASS",
+        "max_absolute_difference": 5.707718742087309e-10,
+        "rtol": 1e-08,
+        "atol": 1e-09
+      }
+    },
+    {
+      "qoi": "modal_decay_s_inv",
+      "independent": 9.782753922784181,
+      "producer": 9.78275392161055,
+      "historical": 9.782753922069142,
+      "producer_comparison": {
+        "status": "PASS",
+        "max_absolute_difference": 1.1736318583643879e-09,
+        "rtol": 1e-08,
+        "atol": 1e-09
+      },
+      "historical_comparison": {
+        "status": "PASS",
+        "max_absolute_difference": 7.150386949206222e-10,
+        "rtol": 1e-08,
+        "atol": 1e-09
+      }
+    },
+    {
+      "qoi": "tail_over_inlet_phase_deg",
+      "independent": -7.3683300676819945,
+      "producer": -7.368330067681616,
+      "historical": -7.368330067681616,
+      "producer_comparison": {
+        "status": "PASS",
+        "max_absolute_difference": 3.7836400679225335e-13,
+        "rtol": 1e-08,
+        "atol": 1e-09
+      },
+      "historical_comparison": {
+        "status": "PASS",
+        "max_absolute_difference": 3.7836400679225335e-13,
+        "rtol": 1e-08,
+        "atol": 1e-09
+      }
+    },
+    {
+      "qoi": "tail_over_inlet_amplitude_ratio",
+      "independent": 1.6393423156456324,
+      "producer": 1.6393423156456166,
+      "historical": 1.6393423156456166,
+      "producer_comparison": {
+        "status": "PASS",
+        "max_absolute_difference": 1.5765166949677223e-14,
+        "rtol": 1e-08,
+        "atol": 1e-09
+      },
+      "historical_comparison": {
+        "status": "PASS",
+        "max_absolute_difference": 1.5765166949677223e-14,
+        "rtol": 1e-08,
+        "atol": 1e-09
+      }
+    }
+  ],
+  "endpoint": {
+    "scaled_state_L2_over_initial": 1.8791338165584454e-13,
+    "scaled_state_status": "PASS",
+    "p": {
+      "status": "PASS",
+      "max_absolute_difference": 1.6417089909737115e-11,
+      "rtol": 1e-08,
+      "atol": 1e-09
+    },
+    "q": {
+      "status": "PASS",
+      "max_absolute_difference": 7.838781707070197e-17,
+      "rtol": 1e-08,
+      "atol": 1e-09
+    },
+    "energy_J": {
+      "status": "PASS",
+      "max_absolute_difference": 3.3995667338051344e-18,
+      "rtol": 1e-08,
+      "atol": 1e-09
+    },
+    "chamber_average_Pa": {
+      "status": "PASS",
+      "max_absolute_difference": 1.8003376567321538e-12,
+      "rtol": 1e-08,
+      "atol": 1e-09
+    },
+    "inlet_mouth_Q_m3_s": {
+      "status": "PASS",
+      "max_absolute_difference": 2.83044529654497e-17,
+      "rtol": 1e-08,
+      "atol": 1e-09
+    },
+    "tail_mouth_Q_m3_s": {
+      "status": "PASS",
+      "max_absolute_difference": 2.6159765543001812e-17,
+      "rtol": 1e-08,
+      "atol": 1e-09
+    }
+  },
+  "scalar_history": {
+    "energy_ledger_arithmetic": {
+      "status": "PASS",
+      "max_absolute_difference": 0.0,
+      "rtol": 1e-08,
+      "atol": 1e-09
+    },
+    "mass_ledger_arithmetic": {
+      "status": "PASS",
+      "max_absolute_difference": 0.0,
+      "rtol": 1e-08,
+      "atol": 1e-09
+    },
+    "cumulative_internal_loss_J": {
+      "status": "PASS",
+      "max_absolute_difference": 0.0,
+      "rtol": 1e-08,
+      "atol": 1e-09
+    },
+    "cumulative_radiation_loss_J": {
+      "status": "PASS",
+      "max_absolute_difference": 0.0,
+      "rtol": 1e-08,
+      "atol": 1e-09
+    },
+    "cumulative_Rayleigh_work_J": {
+      "status": "PASS",
+      "max_absolute_difference": 0.0,
+      "rtol": 1e-08,
+      "atol": 1e-09
+    },
+    "cumulative_outward_acoustic_mass_kg": {
+      "status": "PASS",
+      "max_absolute_difference": 0.0,
+      "rtol": 1e-08,
+      "atol": 1e-09
+    }
+  },
+  "gates": {
+    "coverage": "PASS",
+    "zero_forcing": "PASS",
+    "coefficient_signs": "PASS",
+    "passive_operator": "PASS",
+    "coefficient_C": "PASS",
+    "coefficient_M": "PASS",
+    "coefficient_R": "PASS",
+    "coefficient_B": "PASS",
+    "mode_fundamental_Hz": "PASS",
+    "mode_damped_fundamental_Hz": "PASS",
+    "mode_modal_decay_s_inv": "PASS",
+    "mode_tail_over_inlet_phase_deg": "PASS",
+    "mode_tail_over_inlet_amplitude_ratio": "PASS",
+    "endpoint": "PASS",
+    "scalar_history_arithmetic": "PASS"
+  },
+  "own_scalar_energy_maximum_residual_over_initial": 4.972606693670134e-13,
+  "producer_execution_manifest": "Valveless/C6_Verification/postprocess/execution_manifest.json",
+  "producer_execution_evidence_limit": "Manifest and saved coverage; no separate stdout transcript from in-process call. Independent calculation proves bounded endpoint equivalence, not original intermediate full-state execution.",
+  "provenance": [
+    {
+      "path": "Valveless/C6_Verification/postprocess/low_order/minimum_change_fixed_open_recomputed.npz",
+      "sha256": "2b9a8395a710ba182533d2a32f10be3edddc4206ad9cc08a509778fd2ac22cad",
+      "bytes": 54886
+    },
+    {
+      "path": "Valveless/C6_Verification/postprocess/low_order/minimum_change_fixed_open_recomputed.csv",
+      "sha256": "d5b6c45aa1df17c0077f4f6adf3873dff44293a22c0b999de3278c6d6f9a240d",
+      "bytes": 8284440
+    },
+    {
+      "path": "Valveless/C6_Verification/postprocess/low_order/minimum_change_fixed_open_mesh.json",
+      "sha256": "b6627ccae42c5c181685e0387acba8a19c1b03eaa0e6a011d814b5b71269f416",
+      "bytes": 199990
+    },
+    {
+      "path": "Valveless/C6_Verification/postprocess/low_order/mode_transfer_recomputed.csv",
+      "sha256": "ab9524c4073b4c6d2142644de787b2f61d0075cb6128e19cbb640e757df4d00e",
+      "bytes": 2016
+    },
+    {
+      "path": "Valveless/C6_Verification/postprocess/execution_manifest.json",
+      "sha256": "faa05e0f342fdf2d4282c1a36fb3c727c09d97b44f5fb4db541e8e70dc13c624",
+      "bytes": 7034
+    }
+  ],
+  "contract_sha256": "9ba42d23e7322643ed03f07dab89d1ba0a0431dd88342add5790c168de13127a",
+  "code_sha256": "05f20507546e302c364b662c4cc48da14e47872fab71448d7f2a25e08954f7d4",
+  "wall_s": 0.39087617399491137,
+  "process_max_rss_KiB": 70380,
+  "limits": [
+    "Only selected minimum_change fixed_open case in each engine; no independence claim for other candidate/boundary rows.",
+    "Saved archive has initial/final states only. Scalar step-term arithmetic does not independently reconstruct unsaved intermediate fields.",
+    "Shared linear acoustic model and NumPy/SciPy numerical kernels are not experimental engine validation, FSI closure, self-oscillation or mean transport."
+  ]
+}

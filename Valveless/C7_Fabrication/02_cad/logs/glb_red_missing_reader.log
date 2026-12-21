@@ -1,0 +1,25 @@
+unittest.case.FunctionTestCase (test_glb_world_transform_preserves_si_coordinates) ... FAIL
+unittest.case.FunctionTestCase (test_gltf_to_blender_y_up_is_rotation_without_scale) ... FAIL
+
+======================================================================
+FAIL: unittest.case.FunctionTestCase (test_glb_world_transform_preserves_si_coordinates)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/workspace/rocket-planer/Valveless/C7_Fabrication/02_cad/tests/test_glb_contract.py", line 15, in test_glb_world_transform_preserves_si_coordinates
+    assert importlib.util.find_spec('glb_reader') is not None, 'C7 GLB reader is missing'
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError: C7 GLB reader is missing
+
+======================================================================
+FAIL: unittest.case.FunctionTestCase (test_gltf_to_blender_y_up_is_rotation_without_scale)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/workspace/rocket-planer/Valveless/C7_Fabrication/02_cad/tests/test_glb_contract.py", line 43, in test_gltf_to_blender_y_up_is_rotation_without_scale
+    assert importlib.util.find_spec('verify_glb') is not None, 'C7 GLB verification module is missing'
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError: C7 GLB verification module is missing
+
+----------------------------------------------------------------------
+Ran 2 tests in 0.001s
+
+FAILED (failures=2)

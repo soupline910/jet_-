@@ -1,0 +1,80 @@
+{
+  "actual_team": [
+    {
+      "agent": "/root/c8_fuel_evidence",
+      "role": "연료 근거",
+      "owner": "01_fuels",
+      "model_requested_and_accepted": "gpt-6.1-sol",
+      "reasoning_effort_requested_and_accepted": "max",
+      "fork_turns": "none",
+      "status": "COMPLETED"
+    },
+    {
+      "agent": "/root/c8_injector_evidence",
+      "role": "분사기 근거",
+      "owner": "02_injectors",
+      "model_requested_and_accepted": "gpt-6.1-sol",
+      "reasoning_effort_requested_and_accepted": "max",
+      "fork_turns": "none",
+      "status": "COMPLETED"
+    },
+    {
+      "agent": "/root/c8_thermochemistry",
+      "role": "열역학·기화 시뮬레이션",
+      "owner": "03_thermochemistry",
+      "model_requested_and_accepted": "gpt-6.1-sol",
+      "reasoning_effort_requested_and_accepted": "max",
+      "fork_turns": "none",
+      "status": "COMPLETED"
+    },
+    {
+      "agent": "/root/c8_feed_simulation",
+      "role": "공급 동특성 시뮬레이션",
+      "owner": "04_feed_dynamics",
+      "model_requested_and_accepted": "gpt-6.1-sol",
+      "reasoning_effort_requested_and_accepted": "max",
+      "fork_turns": "none",
+      "status": "COMPLETED"
+    },
+    {
+      "agent": "/root/c8_feasibility",
+      "role": "제작성·비용·선정",
+      "owner": "05_selection",
+      "model_requested_and_accepted": "gpt-6.1-sol",
+      "reasoning_effort_requested_and_accepted": "max",
+      "fork_turns": "none",
+      "status": "COMPLETED"
+    },
+    {
+      "agent": "/root/c8_independent",
+      "role": "독립 검산",
+      "owner": "06_independent",
+      "model_requested_and_accepted": "gpt-6.1-sol",
+      "reasoning_effort_requested_and_accepted": "max",
+      "fork_turns": "none",
+      "status": "COMPLETED"
+    },
+    {
+      "agent": "/root/c8_final_review",
+      "role": "새 문맥의 최종 종합 검토",
+      "owner": "07_release/fresh_review",
+      "model_requested_and_accepted": "gpt-6.1-sol",
+      "reasoning_effort_requested_and_accepted": "max",
+      "fork_turns": "none",
+      "status": "COMPLETED"
+    }
+  ],
+  "lead": {
+    "agent": "/root",
+    "ownership": [
+      "00_basis",
+      "07_release",
+      "README_KO.md",
+      "REPORT_KO.md"
+    ],
+    "responsibilities": "공통 입력 승인·실행 스케줄·통합·최종 판정"
+  },
+  "external_autonomous_service_used": false,
+  "settings_note": "spawn_agent 도구에 실제 요청하여 수락된 설정만 기재; 서비스 내부 추론 동작 보증을 뜻하지 않음",
+  "updated_utc": "2026-10-30T09:51:59.877350+00:00"
+}

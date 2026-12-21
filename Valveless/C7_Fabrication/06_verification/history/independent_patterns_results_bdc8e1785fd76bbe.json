@@ -1,0 +1,1164 @@
+{
+  "schema": "c7_independent_pattern_audit_v1",
+  "code_sha256": "aaed92d6d23f428f54effc5b5ede80b6644a1d5fe50ed2b2fb8f2ee8d0cee07f",
+  "source_status": "Root frozen master controls thickness/trim; inherited C5 main gas dimensions independently establish neutral pattern references",
+  "root_master_sha256": "8ca402aa73bad6076f3a043d9ae8d182d15407c93b94ac2c8b6397743f480146",
+  "inputs": [
+    {
+      "path": "Valveless/C5_Integrated_Pulsejet/shared/parameters.json",
+      "sha256": "abb802ff587a17f38d548d365171625064bcc04f59b475b85d60a0306cccaafa"
+    },
+    {
+      "path": "Valveless/C7_Fabrication/04_manufacturing/manufacturing_proposal.json",
+      "sha256": "2e9918bc00706e8dca8d020f981432176d37f5d3e0de5fc6d486dd815efbefa2"
+    },
+    {
+      "path": "Valveless/C7_Fabrication/01_parameters/master.json",
+      "sha256": "8ca402aa73bad6076f3a043d9ae8d182d15407c93b94ac2c8b6397743f480146"
+    },
+    {
+      "path": "Valveless/C7_Fabrication/04_manufacturing/patterns/chamber.dxf",
+      "sha256": "8ed9bb27635d3cdf3480a9a3d0cff6b3ca2108fd74a3c8de95cdbf758abe4866"
+    },
+    {
+      "path": "Valveless/C7_Fabrication/04_manufacturing/patterns/chamber.svg",
+      "sha256": "41a2fe0f0bf5405941f1a236b2dfbd5bbf8db8a26f5dd46d6786b402124a4867"
+    },
+    {
+      "path": "Valveless/C7_Fabrication/04_manufacturing/patterns/inlet.dxf",
+      "sha256": "e029a9f82d41264dc7f2b739d05fad33e130a4fbe925e7c1c5e29560d443b199"
+    },
+    {
+      "path": "Valveless/C7_Fabrication/04_manufacturing/patterns/inlet.svg",
+      "sha256": "b9ed6ab67579fab5b7e0b34c8dd6bc4a44c54cd8fe2e9ed59240f1db3753c31f"
+    },
+    {
+      "path": "Valveless/C7_Fabrication/04_manufacturing/patterns/tail.dxf",
+      "sha256": "8ca115a45198bb313d6fe2ec9893bd45c9a8f25989b7dda856d6febd5ad67f10"
+    },
+    {
+      "path": "Valveless/C7_Fabrication/04_manufacturing/patterns/tail.svg",
+      "sha256": "37f17d1d92475a4697dce4963ffdfb610136a8ea4571bfd47ab6978240d4fe1b"
+    },
+    {
+      "path": "Valveless/C7_Fabrication/04_manufacturing/patterns/inlet_cone.dxf",
+      "sha256": "935d7cab37cd25ac0eb8a2cd88a837221cd09c7fe76e9f0f6a1640eb306d8d4e"
+    },
+    {
+      "path": "Valveless/C7_Fabrication/04_manufacturing/patterns/inlet_cone.svg",
+      "sha256": "b101ebadd9f8ebf6ffc29be2e2d42a10443f783395b623a7fbef58665d198c8a"
+    },
+    {
+      "path": "Valveless/C7_Fabrication/04_manufacturing/patterns/rear_cone.dxf",
+      "sha256": "5ef3b0714b0b1cce946cb11a215dd82eb262f70bfc35e5478639ef3ac0bde955"
+    },
+    {
+      "path": "Valveless/C7_Fabrication/04_manufacturing/patterns/rear_cone.svg",
+      "sha256": "d2dfb32476a8d196724ef6dafa30820b9dde9a19cc75db7aae29ea0249abff03"
+    }
+  ],
+  "checks": [
+    {
+      "id": "chamber.DXF_INSUNITS",
+      "actual": 4,
+      "expected": 4,
+      "tolerance": 0,
+      "status": "PASS"
+    },
+    {
+      "id": "chamber.net_perimeter_mm",
+      "actual": 1313.1415323639999,
+      "expected": 1313.141532364883,
+      "tolerance": 0.1,
+      "status": "PASS"
+    },
+    {
+      "id": "chamber.net_area_mm2",
+      "actual": 106971.2298546,
+      "expected": 106971.22985473243,
+      "tolerance": 131.3141532364883,
+      "status": "PASS"
+    },
+    {
+      "id": "chamber.net_edge_length[0]_mm",
+      "actual": 300.0,
+      "expected": 299.99999999999994,
+      "tolerance": 0.1,
+      "status": "PASS"
+    },
+    {
+      "id": "chamber.net_edge_length[1]_mm",
+      "actual": 300.0,
+      "expected": 299.99999999999994,
+      "tolerance": 0.1,
+      "status": "PASS"
+    },
+    {
+      "id": "chamber.net_edge_length[2]_mm",
+      "actual": 356.570766182,
+      "expected": 356.5707661824415,
+      "tolerance": 0.1,
+      "status": "PASS"
+    },
+    {
+      "id": "chamber.net_edge_length[3]_mm",
+      "actual": 356.570766182,
+      "expected": 356.5707661824415,
+      "tolerance": 0.1,
+      "status": "PASS"
+    },
+    {
+      "id": "chamber.blank_area_mm2",
+      "actual": 110946.65445169198,
+      "expected": 110946.65445182708,
+      "tolerance": 133.7141532364,
+      "status": "PASS"
+    },
+    {
+      "id": "chamber.svg_x_mm_per_viewbox_unit",
+      "actual": 1.0,
+      "expected": 1,
+      "tolerance": 0.001,
+      "status": "PASS"
+    },
+    {
+      "id": "chamber.svg_y_mm_per_viewbox_unit",
+      "actual": 1.0,
+      "expected": 1,
+      "tolerance": 0.001,
+      "status": "PASS"
+    },
+    {
+      "id": "chamber.svg_dxf_perimeter_#176cc4_mm",
+      "actual": 1337.1415323639999,
+      "expected": 1337.1415323639999,
+      "tolerance": 0.1,
+      "status": "PASS"
+    },
+    {
+      "id": "chamber.svg_closed_#176cc4",
+      "actual": 1,
+      "expected": 1,
+      "tolerance": 0,
+      "status": "PASS"
+    },
+    {
+      "id": "chamber.svg_dxf_perimeter_black_mm",
+      "actual": 1313.1415323639999,
+      "expected": 1313.1415323639999,
+      "tolerance": 0.1,
+      "status": "PASS"
+    },
+    {
+      "id": "chamber.svg_closed_black",
+      "actual": 1,
+      "expected": 1,
+      "tolerance": 0,
+      "status": "PASS"
+    },
+    {
+      "id": "inlet.DXF_INSUNITS",
+      "actual": 4,
+      "expected": 4,
+      "tolerance": 0,
+      "status": "PASS"
+    },
+    {
+      "id": "inlet.net_perimeter_mm",
+      "actual": 614.46900494,
+      "expected": 614.4690049407732,
+      "tolerance": 0.1,
+      "status": "PASS"
+    },
+    {
+      "id": "inlet.net_area_mm2",
+      "actual": 22902.210444599998,
+      "expected": 22902.210444669585,
+      "tolerance": 61.44690049407732,
+      "status": "PASS"
+    },
+    {
+      "id": "inlet.net_edge_length[0]_mm",
+      "actual": 127.23450247,
+      "expected": 127.23450247038662,
+      "tolerance": 0.1,
+      "status": "PASS"
+    },
+    {
+      "id": "inlet.net_edge_length[1]_mm",
+      "actual": 127.23450247,
+      "expected": 127.23450247038662,
+      "tolerance": 0.1,
+      "status": "PASS"
+    },
+    {
+      "id": "inlet.net_edge_length[2]_mm",
+      "actual": 180.0,
+      "expected": 179.99999999999994,
+      "tolerance": 0.1,
+      "status": "PASS"
+    },
+    {
+      "id": "inlet.net_edge_length[3]_mm",
+      "actual": 180.0,
+      "expected": 179.99999999999994,
+      "tolerance": 0.1,
+      "status": "PASS"
+    },
+    {
+      "id": "inlet.blank_area_mm2",
+      "actual": 24781.61745942,
+      "expected": 24781.617459491903,
+      "tolerance": 63.846900494,
+      "status": "PASS"
+    },
+    {
+      "id": "inlet.svg_x_mm_per_viewbox_unit",
+      "actual": 1.0,
+      "expected": 1,
+      "tolerance": 0.001,
+      "status": "PASS"
+    },
+    {
+      "id": "inlet.svg_y_mm_per_viewbox_unit",
+      "actual": 1.0,
+      "expected": 1,
+      "tolerance": 0.001,
+      "status": "PASS"
+    },
+    {
+      "id": "inlet.svg_dxf_perimeter_#176cc4_mm",
+      "actual": 638.46900494,
+      "expected": 638.46900494,
+      "tolerance": 0.1,
+      "status": "PASS"
+    },
+    {
+      "id": "inlet.svg_closed_#176cc4",
+      "actual": 1,
+      "expected": 1,
+      "tolerance": 0,
+      "status": "PASS"
+    },
+    {
+      "id": "inlet.svg_dxf_perimeter_black_mm",
+      "actual": 614.46900494,
+      "expected": 614.46900494,
+      "tolerance": 0.1,
+      "status": "PASS"
+    },
+    {
+      "id": "inlet.svg_closed_black",
+      "actual": 1,
+      "expected": 1,
+      "tolerance": 0,
+      "status": "PASS"
+    },
+    {
+      "id": "tail.DXF_INSUNITS",
+      "actual": 4,
+      "expected": 4,
+      "tolerance": 0,
+      "status": "PASS"
+    },
+    {
+      "id": "tail.net_perimeter_mm",
+      "actual": 2930.132711084,
+      "expected": 2930.132711084365,
+      "tolerance": 0.1,
+      "status": "PASS"
+    },
+    {
+      "id": "tail.net_area_mm2",
+      "actual": 242334.60331605,
+      "expected": 242334.60331628268,
+      "tolerance": 293.0132711084365,
+      "status": "PASS"
+    },
+    {
+      "id": "tail.net_edge_length[0]_mm",
+      "actual": 190.066355542,
+      "expected": 190.0663555421825,
+      "tolerance": 0.1,
+      "status": "PASS"
+    },
+    {
+      "id": "tail.net_edge_length[1]_mm",
+      "actual": 190.066355542,
+      "expected": 190.0663555421825,
+      "tolerance": 0.1,
+      "status": "PASS"
+    },
+    {
+      "id": "tail.net_edge_length[2]_mm",
+      "actual": 1275.0,
+      "expected": 1275.0,
+      "tolerance": 0.1,
+      "status": "PASS"
+    },
+    {
+      "id": "tail.net_edge_length[3]_mm",
+      "actual": 1275.0,
+      "expected": 1275.0,
+      "tolerance": 0.1,
+      "status": "PASS"
+    },
+    {
+      "id": "tail.blank_area_mm2",
+      "actual": 251161.001449302,
+      "expected": 251161.00144953578,
+      "tolerance": 295.4132711084,
+      "status": "PASS"
+    },
+    {
+      "id": "tail.svg_x_mm_per_viewbox_unit",
+      "actual": 1.0,
+      "expected": 1,
+      "tolerance": 0.001,
+      "status": "PASS"
+    },
+    {
+      "id": "tail.svg_y_mm_per_viewbox_unit",
+      "actual": 1.0,
+      "expected": 1,
+      "tolerance": 0.001,
+      "status": "PASS"
+    },
+    {
+      "id": "tail.svg_dxf_perimeter_#176cc4_mm",
+      "actual": 2954.132711084,
+      "expected": 2954.132711084,
+      "tolerance": 0.1,
+      "status": "PASS"
+    },
+    {
+      "id": "tail.svg_closed_#176cc4",
+      "actual": 1,
+      "expected": 1,
+      "tolerance": 0,
+      "status": "PASS"
+    },
+    {
+      "id": "tail.svg_dxf_perimeter_black_mm",
+      "actual": 2930.132711084,
+      "expected": 2930.132711084,
+      "tolerance": 0.1,
+      "status": "PASS"
+    },
+    {
+      "id": "tail.svg_closed_black",
+      "actual": 1,
+      "expected": 1,
+      "tolerance": 0,
+      "status": "PASS"
+    },
+    {
+      "id": "inlet_cone.DXF_INSUNITS",
+      "actual": 4,
+      "expected": 4,
+      "tolerance": 0,
+      "status": "PASS"
+    },
+    {
+      "id": "inlet_cone.net_perimeter_mm",
+      "actual": 642.8987685499739,
+      "expected": 642.8987685495936,
+      "tolerance": 0.1,
+      "status": "PASS"
+    },
+    {
+      "id": "inlet_cone.net_area_mm2",
+      "actual": 19144.443328263467,
+      "expected": 19144.443328199577,
+      "tolerance": 64.28987685495936,
+      "status": "PASS"
+    },
+    {
+      "id": "inlet_cone.net_edge_length[0]_mm",
+      "actual": 78.94460082899406,
+      "expected": 78.94460082868244,
+      "tolerance": 0.1,
+      "status": "PASS"
+    },
+    {
+      "id": "inlet_cone.net_edge_length[1]_mm",
+      "actual": 78.94460082899406,
+      "expected": 78.94460082868244,
+      "tolerance": 0.1,
+      "status": "PASS"
+    },
+    {
+      "id": "inlet_cone.net_edge_length[2]_mm",
+      "actual": 127.83665158915258,
+      "expected": 127.83665159008696,
+      "tolerance": 0.1,
+      "status": "PASS"
+    },
+    {
+      "id": "inlet_cone.net_edge_length[3]_mm",
+      "actual": 357.1729153028332,
+      "expected": 357.1729153021418,
+      "tolerance": 0.1,
+      "status": "PASS"
+    },
+    {
+      "id": "inlet_cone.sector_radius[0]_mm",
+      "actual": 44.005310227,
+      "expected": 44.005310227456576,
+      "tolerance": 0.1,
+      "status": "PASS"
+    },
+    {
+      "id": "inlet_cone.sector_angle[0]_deg",
+      "actual": 166.44583495400002,
+      "expected": 166.44583495348965,
+      "tolerance": 0.01,
+      "status": "PASS"
+    },
+    {
+      "id": "inlet_cone.sector_radius[1]_mm",
+      "actual": 122.949911056,
+      "expected": 122.949911056139,
+      "tolerance": 0.1,
+      "status": "PASS"
+    },
+    {
+      "id": "inlet_cone.sector_angle[1]_deg",
+      "actual": 166.44583495400002,
+      "expected": 166.44583495348965,
+      "tolerance": 0.01,
+      "status": "PASS"
+    },
+    {
+      "id": "inlet_cone.svg_x_mm_per_viewbox_unit",
+      "actual": 1.0,
+      "expected": 1,
+      "tolerance": 0.001,
+      "status": "PASS"
+    },
+    {
+      "id": "inlet_cone.svg_y_mm_per_viewbox_unit",
+      "actual": 1.0,
+      "expected": 1,
+      "tolerance": 0.001,
+      "status": "PASS"
+    },
+    {
+      "id": "inlet_cone.svg_dxf_perimeter_#176cc4_mm",
+      "actual": 667.0530127044717,
+      "expected": 667.0530126800398,
+      "tolerance": 0.1,
+      "status": "PASS"
+    },
+    {
+      "id": "inlet_cone.svg_closed_#176cc4",
+      "actual": 1,
+      "expected": 1,
+      "tolerance": 0,
+      "status": "PASS"
+    },
+    {
+      "id": "inlet_cone.svg_dxf_perimeter_black_mm",
+      "actual": 642.8987685521008,
+      "expected": 642.8987685499739,
+      "tolerance": 0.1,
+      "status": "PASS"
+    },
+    {
+      "id": "inlet_cone.svg_closed_black",
+      "actual": 1,
+      "expected": 1,
+      "tolerance": 0,
+      "status": "PASS"
+    },
+    {
+      "id": "rear_cone.DXF_INSUNITS",
+      "actual": 4,
+      "expected": 4,
+      "tolerance": 0,
+      "status": "PASS"
+    },
+    {
+      "id": "rear_cone.net_perimeter_mm",
+      "actual": 652.596078271075,
+      "expected": 652.5960782707991,
+      "tolerance": 0.1,
+      "status": "PASS"
+    },
+    {
+      "id": "rear_cone.net_area_mm2",
+      "actual": 14313.0383370592,
+      "expected": 14313.038337044112,
+      "tolerance": 65.25960782707992,
+      "status": "PASS"
+    },
+    {
+      "id": "rear_cone.net_edge_length[0]_mm",
+      "actual": 52.22307918900641,
+      "expected": 52.22307918918609,
+      "tolerance": 0.1,
+      "status": "PASS"
+    },
+    {
+      "id": "rear_cone.net_edge_length[1]_mm",
+      "actual": 52.22307918900641,
+      "expected": 52.22307918918609,
+      "tolerance": 0.1,
+      "status": "PASS"
+    },
+    {
+      "id": "rear_cone.net_edge_length[2]_mm",
+      "actual": 190.82275462634146,
+      "expected": 190.82275462608396,
+      "tolerance": 0.1,
+      "status": "PASS"
+    },
+    {
+      "id": "rear_cone.net_edge_length[3]_mm",
+      "actual": 357.3271652667207,
+      "expected": 357.32716526634306,
+      "tolerance": 0.1,
+      "status": "PASS"
+    },
+    {
+      "id": "rear_cone.sector_radius[0]_mm",
+      "actual": 59.850377462,
+      "expected": 59.85037746217571,
+      "tolerance": 0.1,
+      "status": "PASS"
+    },
+    {
+      "id": "rear_cone.sector_angle[0]_deg",
+      "actual": 182.67785332000003,
+      "expected": 182.6778533192172,
+      "tolerance": 0.01,
+      "status": "PASS"
+    },
+    {
+      "id": "rear_cone.sector_radius[1]_mm",
+      "actual": 112.073456651,
+      "expected": 112.07345665136181,
+      "tolerance": 0.1,
+      "status": "PASS"
+    },
+    {
+      "id": "rear_cone.sector_angle[1]_deg",
+      "actual": 182.67785332000003,
+      "expected": 182.6778533192172,
+      "tolerance": 0.01,
+      "status": "PASS"
+    },
+    {
+      "id": "rear_cone.svg_x_mm_per_viewbox_unit",
+      "actual": 1.0,
+      "expected": 1,
+      "tolerance": 0.001,
+      "status": "PASS"
+    },
+    {
+      "id": "rear_cone.svg_y_mm_per_viewbox_unit",
+      "actual": 1.0,
+      "expected": 1,
+      "tolerance": 0.001,
+      "status": "PASS"
+    },
+    {
+      "id": "rear_cone.svg_dxf_perimeter_#176cc4_mm",
+      "actual": 676.6797427628172,
+      "expected": 676.6797427692608,
+      "tolerance": 0.1,
+      "status": "PASS"
+    },
+    {
+      "id": "rear_cone.svg_closed_#176cc4",
+      "actual": 1,
+      "expected": 1,
+      "tolerance": 0,
+      "status": "PASS"
+    },
+    {
+      "id": "rear_cone.svg_dxf_perimeter_black_mm",
+      "actual": 652.5960781794771,
+      "expected": 652.596078271075,
+      "tolerance": 0.1,
+      "status": "PASS"
+    },
+    {
+      "id": "rear_cone.svg_closed_black",
+      "actual": 1,
+      "expected": 1,
+      "tolerance": 0,
+      "status": "PASS"
+    }
+  ],
+  "parts": [
+    {
+      "part": "chamber",
+      "expected": {
+        "kind": "rectangle",
+        "net_lengths_mm": [
+          299.99999999999994,
+          299.99999999999994,
+          356.5707661824415,
+          356.5707661824415
+        ],
+        "net_area_mm2": 106971.22985473243,
+        "net_perimeter_mm": 1313.141532364883,
+        "blank_area_mm2": 110946.65445182708
+      },
+      "net_DXF": {
+        "curve_count": 4,
+        "area_mm2": 106971.2298546,
+        "perimeter_mm": 1313.1415323639999,
+        "maximum_endpoint_gap_mm": 0.0
+      },
+      "blank_DXF": {
+        "curve_count": 4,
+        "area_mm2": 110946.65445169198,
+        "perimeter_mm": 1337.1415323639999,
+        "maximum_endpoint_gap_mm": 0.0
+      },
+      "SVG_shapes": [
+        {
+          "stroke": "#176cc4",
+          "perimeter_mm": 1337.1415323639999,
+          "closed": true
+        },
+        {
+          "stroke": "black",
+          "perimeter_mm": 1313.1415323639999,
+          "closed": true
+        }
+      ],
+      "SVG_text_bounds": [
+        {
+          "text": "chamber: MID-SURFACE PATTERN, mm, SCALE 1:1",
+          "bbox_px": [
+            38.4605,
+            21.0444,
+            276.964,
+            10.752
+          ],
+          "clip_outside_page_mm": 0.0,
+          "status": "PASS"
+        },
+        {
+          "text": "Black: nominal net | Blue: 3 mm trim stock",
+          "bbox_px": [
+            38.8218,
+            44.8706,
+            210.574,
+            10.5933
+          ],
+          "clip_outside_page_mm": 0.0,
+          "status": "PASS"
+        },
+        {
+          "text": "PROPOSED: kerf and weld shrinkage UNCALIBRATED",
+          "bbox_px": [
+            38.8218,
+            59.9357,
+            259.053,
+            10.6356
+          ],
+          "clip_outside_page_mm": 0.0,
+          "status": "PASS"
+        },
+        {
+          "text": "Net axial x wrap = 300.000000 x 356.570766; nominal normal wall 1.500",
+          "bbox_px": [
+            38.8218,
+            1521.04,
+            352.541,
+            10.5827
+          ],
+          "clip_outside_page_mm": 0.0,
+          "status": "PASS"
+        },
+        {
+          "text": "Blank axial x wrap = 306.000000 x 362.570766; butt seam, no overlap",
+          "bbox_px": [
+            38.8218,
+            1536.16,
+            339.387,
+            10.5827
+          ],
+          "clip_outside_page_mm": 0.0,
+          "status": "PASS"
+        },
+        {
+          "text": "P001: drill nominal hole6 AFTER FORMING at X245, top +Z; see part drawing.",
+          "bbox_px": [
+            38.8218,
+            1551.28,
+            375.854,
+            10.5827
+          ],
+          "clip_outside_page_mm": 0.0,
+          "status": "PASS"
+        },
+        {
+          "text": "Final fit from coupon.",
+          "bbox_px": [
+            38.8218,
+            1566.34,
+            104.493,
+            10.6356
+          ],
+          "clip_outside_page_mm": 0.0,
+          "status": "PASS"
+        },
+        {
+          "text": "100 mm check. Print 100%; no fit-to-page.",
+          "bbox_px": [
+            38.7371,
+            1664.61,
+            205.494,
+            10.6356
+          ],
+          "clip_outside_page_mm": 0.0,
+          "status": "PASS"
+        }
+      ]
+    },
+    {
+      "part": "inlet",
+      "expected": {
+        "kind": "rectangle",
+        "net_lengths_mm": [
+          179.99999999999994,
+          179.99999999999994,
+          127.23450247038662,
+          127.23450247038662
+        ],
+        "net_area_mm2": 22902.210444669585,
+        "net_perimeter_mm": 614.4690049407732,
+        "blank_area_mm2": 24781.617459491903
+      },
+      "net_DXF": {
+        "curve_count": 4,
+        "area_mm2": 22902.210444599998,
+        "perimeter_mm": 614.46900494,
+        "maximum_endpoint_gap_mm": 0.0
+      },
+      "blank_DXF": {
+        "curve_count": 4,
+        "area_mm2": 24781.61745942,
+        "perimeter_mm": 638.46900494,
+        "maximum_endpoint_gap_mm": 0.0
+      },
+      "SVG_shapes": [
+        {
+          "stroke": "#176cc4",
+          "perimeter_mm": 638.46900494,
+          "closed": true
+        },
+        {
+          "stroke": "black",
+          "perimeter_mm": 614.46900494,
+          "closed": true
+        }
+      ],
+      "SVG_text_bounds": [
+        {
+          "text": "inlet: MID-SURFACE PATTERN, mm, SCALE 1:1",
+          "bbox_px": [
+            38.7386,
+            21.0444,
+            250.961,
+            10.752
+          ],
+          "clip_outside_page_mm": 0.0,
+          "status": "PASS"
+        },
+        {
+          "text": "Black: nominal net | Blue: 3 mm trim stock",
+          "bbox_px": [
+            38.8218,
+            44.8706,
+            210.574,
+            10.5933
+          ],
+          "clip_outside_page_mm": 0.0,
+          "status": "PASS"
+        },
+        {
+          "text": "PROPOSED: kerf and weld shrinkage UNCALIBRATED",
+          "bbox_px": [
+            38.8218,
+            59.9357,
+            259.053,
+            10.6356
+          ],
+          "clip_outside_page_mm": 0.0,
+          "status": "PASS"
+        },
+        {
+          "text": "Net axial x wrap = 180.000000 x 127.234502; nominal normal wall 1.500",
+          "bbox_px": [
+            38.8218,
+            654.261,
+            352.541,
+            10.5827
+          ],
+          "clip_outside_page_mm": 0.0,
+          "status": "PASS"
+        },
+        {
+          "text": "Blank axial x wrap = 186.000000 x 133.234502; butt seam, no overlap",
+          "bbox_px": [
+            38.8218,
+            669.379,
+            339.387,
+            10.5827
+          ],
+          "clip_outside_page_mm": 0.0,
+          "status": "PASS"
+        },
+        {
+          "text": "100 mm check. Print 100%; no fit-to-page.",
+          "bbox_px": [
+            38.7371,
+            767.594,
+            205.494,
+            10.6356
+          ],
+          "clip_outside_page_mm": 0.0,
+          "status": "PASS"
+        }
+      ]
+    },
+    {
+      "part": "tail",
+      "expected": {
+        "kind": "rectangle",
+        "net_lengths_mm": [
+          1275.0,
+          1275.0,
+          190.0663555421825,
+          190.0663555421825
+        ],
+        "net_area_mm2": 242334.60331628268,
+        "net_perimeter_mm": 2930.132711084365,
+        "blank_area_mm2": 251161.00144953578
+      },
+      "net_DXF": {
+        "curve_count": 4,
+        "area_mm2": 242334.60331605,
+        "perimeter_mm": 2930.132711084,
+        "maximum_endpoint_gap_mm": 0.0
+      },
+      "blank_DXF": {
+        "curve_count": 4,
+        "area_mm2": 251161.001449302,
+        "perimeter_mm": 2954.132711084,
+        "maximum_endpoint_gap_mm": 0.0
+      },
+      "SVG_shapes": [
+        {
+          "stroke": "#176cc4",
+          "perimeter_mm": 2954.132711084,
+          "closed": true
+        },
+        {
+          "stroke": "black",
+          "perimeter_mm": 2930.132711084,
+          "closed": true
+        }
+      ],
+      "SVG_text_bounds": [
+        {
+          "text": "tail: MID-SURFACE PATTERN, mm, SCALE 1:1",
+          "bbox_px": [
+            37.9888,
+            21.0444,
+            244.2,
+            10.752
+          ],
+          "clip_outside_page_mm": 0.0,
+          "status": "PASS"
+        },
+        {
+          "text": "Black: nominal net | Blue: 3 mm trim stock",
+          "bbox_px": [
+            38.8218,
+            44.8706,
+            210.574,
+            10.5933
+          ],
+          "clip_outside_page_mm": 0.0,
+          "status": "PASS"
+        },
+        {
+          "text": "PROPOSED: kerf and weld shrinkage UNCALIBRATED",
+          "bbox_px": [
+            38.8218,
+            59.9357,
+            259.053,
+            10.6356
+          ],
+          "clip_outside_page_mm": 0.0,
+          "status": "PASS"
+        },
+        {
+          "text": "Net axial x wrap = 1275.000000 x 190.066356; nominal normal wall 1.500",
+          "bbox_px": [
+            38.8218,
+            891.736,
+            358.594,
+            10.5827
+          ],
+          "clip_outside_page_mm": 0.0,
+          "status": "PASS"
+        },
+        {
+          "text": "Blank axial x wrap = 1281.000000 x 196.066356; butt seam, no overlap",
+          "bbox_px": [
+            38.8218,
+            906.854,
+            345.44,
+            10.5827
+          ],
+          "clip_outside_page_mm": 0.0,
+          "status": "PASS"
+        },
+        {
+          "text": "100 mm check. Print 100%; no fit-to-page.",
+          "bbox_px": [
+            38.7371,
+            1005.07,
+            205.494,
+            10.6356
+          ],
+          "clip_outside_page_mm": 0.0,
+          "status": "PASS"
+        }
+      ]
+    },
+    {
+      "part": "inlet_cone",
+      "expected": {
+        "kind": "sector",
+        "net_radii_mm": [
+          44.005310227456576,
+          122.949911056139
+        ],
+        "net_angle_deg": 166.44583495348965,
+        "net_lengths_mm": [
+          78.94460082868244,
+          78.94460082868244,
+          127.83665159008696,
+          357.1729153021418
+        ],
+        "net_area_mm2": 19144.443328199577,
+        "net_perimeter_mm": 642.8987685495936
+      },
+      "net_DXF": {
+        "curve_count": 4,
+        "area_mm2": 19144.443328263467,
+        "perimeter_mm": 642.8987685499739,
+        "maximum_endpoint_gap_mm": 8.428936047036375e-10
+      },
+      "blank_DXF": {
+        "curve_count": 4,
+        "area_mm2": 21109.28783102848,
+        "perimeter_mm": 667.0530126800398,
+        "maximum_endpoint_gap_mm": 7.866828366843421e-10
+      },
+      "SVG_shapes": [
+        {
+          "stroke": "#176cc4",
+          "perimeter_mm": 667.0530127044717,
+          "closed": true
+        },
+        {
+          "stroke": "black",
+          "perimeter_mm": 642.8987685521008,
+          "closed": true
+        }
+      ],
+      "SVG_text_bounds": [
+        {
+          "text": "inlet_cone: MID-SURFACE PATTERN, mm, SCALE 1:1",
+          "bbox_px": [
+            38.7386,
+            21.0444,
+            283.749,
+            11.0544
+          ],
+          "clip_outside_page_mm": 0.0,
+          "status": "PASS"
+        },
+        {
+          "text": "Black: nominal net | Blue: 3 mm trim stock",
+          "bbox_px": [
+            38.8218,
+            44.8706,
+            210.574,
+            10.5933
+          ],
+          "clip_outside_page_mm": 0.0,
+          "status": "PASS"
+        },
+        {
+          "text": "PROPOSED: kerf and weld shrinkage UNCALIBRATED",
+          "bbox_px": [
+            38.8218,
+            59.9357,
+            259.053,
+            10.6356
+          ],
+          "clip_outside_page_mm": 0.0,
+          "status": "PASS"
+        },
+        {
+          "text": "Net sector Ri 44.005310, Ro 122.949911, angle 166.445835 deg",
+          "bbox_px": [
+            38.8218,
+            1098.52,
+            309.162,
+            10.5827
+          ],
+          "clip_outside_page_mm": 0.0,
+          "status": "PASS"
+        },
+        {
+          "text": "3 mm offset blank: trim both seam edges and both axial ends after forming",
+          "bbox_px": [
+            38.2715,
+            1113.58,
+            373.06,
+            10.6356
+          ],
+          "clip_outside_page_mm": 0.0,
+          "status": "PASS"
+        },
+        {
+          "text": "100 mm check. Print 100%; no fit-to-page.",
+          "bbox_px": [
+            38.7371,
+            1211.85,
+            205.494,
+            10.6356
+          ],
+          "clip_outside_page_mm": 0.0,
+          "status": "PASS"
+        }
+      ]
+    },
+    {
+      "part": "rear_cone",
+      "expected": {
+        "kind": "sector",
+        "net_radii_mm": [
+          59.85037746217571,
+          112.07345665136181
+        ],
+        "net_angle_deg": 182.6778533192172,
+        "net_lengths_mm": [
+          52.22307918918609,
+          52.22307918918609,
+          190.82275462608396,
+          357.32716526634306
+        ],
+        "net_area_mm2": 14313.038337044112,
+        "net_perimeter_mm": 652.5960782707991
+      },
+      "net_DXF": {
+        "curve_count": 4,
+        "area_mm2": 14313.0383370592,
+        "perimeter_mm": 652.596078271075,
+        "maximum_endpoint_gap_mm": 1.1050697214854515e-09
+      },
+      "blank_DXF": {
+        "curve_count": 4,
+        "area_mm2": 16306.906729365579,
+        "perimeter_mm": 676.6797427692608,
+        "maximum_endpoint_gap_mm": 4.766139930661666e-10
+      },
+      "SVG_shapes": [
+        {
+          "stroke": "#176cc4",
+          "perimeter_mm": 676.6797427628172,
+          "closed": true
+        },
+        {
+          "stroke": "black",
+          "perimeter_mm": 652.5960781794771,
+          "closed": true
+        }
+      ],
+      "SVG_text_bounds": [
+        {
+          "text": "rear_cone: MID-SURFACE PATTERN, mm, SCALE 1:1",
+          "bbox_px": [
+            38.8233,
+            21.4798,
+            282.116,
+            10.619
+          ],
+          "clip_outside_page_mm": 0.0,
+          "status": "PASS"
+        },
+        {
+          "text": "Black: nominal net | Blue: 3 mm trim stock",
+          "bbox_px": [
+            38.8218,
+            44.8706,
+            210.574,
+            10.5933
+          ],
+          "clip_outside_page_mm": 0.0,
+          "status": "PASS"
+        },
+        {
+          "text": "PROPOSED: kerf and weld shrinkage UNCALIBRATED",
+          "bbox_px": [
+            38.8218,
+            59.9357,
+            259.053,
+            10.6356
+          ],
+          "clip_outside_page_mm": 0.0,
+          "status": "PASS"
+        },
+        {
+          "text": "Net sector Ri 59.850377, Ro 112.073457, angle 182.677853 deg",
+          "bbox_px": [
+            38.8218,
+            1020.54,
+            309.162,
+            10.5827
+          ],
+          "clip_outside_page_mm": 0.0,
+          "status": "PASS"
+        },
+        {
+          "text": "3 mm offset blank: trim both seam edges and both axial ends after forming",
+          "bbox_px": [
+            38.2715,
+            1035.61,
+            373.06,
+            10.6356
+          ],
+          "clip_outside_page_mm": 0.0,
+          "status": "PASS"
+        },
+        {
+          "text": "100 mm check. Print 100%; no fit-to-page.",
+          "bbox_px": [
+            38.7371,
+            1133.88,
+            205.494,
+            10.6356
+          ],
+          "clip_outside_page_mm": 0.0,
+          "status": "PASS"
+        }
+      ]
+    }
+  ],
+  "geometry_status": "PASS",
+  "text_clipping_count": 0,
+  "scope": "Digital path/scale arithmetic; process, kerf, shrinkage and plastic forming remain uncalibrated"
+}

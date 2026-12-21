@@ -1,0 +1,132 @@
+{
+  "observed_utc": "2026-10-23T00:26:36.946011+00:00",
+  "logical_CPUs": 5,
+  "approx_memory_GiB": 17.6,
+  "CFD_max_parallel_serial_processes": 2,
+  "actual_cases": [
+    {
+      "case": "coarse",
+      "solver_cpu_seconds": 165.01,
+      "solver_wall_seconds": 186.0,
+      "exit_and_timestamp": {
+        "started_utc": "2026-10-22T23:53:05.423600+00:00",
+        "ended_utc": "2026-10-22T23:56:12.341443+00:00",
+        "codes": {
+          "blockMesh": 0,
+          "checkMesh": 0,
+          "initialize": 0,
+          "solver": 0
+        }
+      },
+      "log_sha256": "ed0ffadb766ef4476c98277f1d8260d505d4708c8aac699270ae06b328e59210",
+      "files": 4828,
+      "bytes": 289723299
+    },
+    {
+      "case": "fine",
+      "solver_cpu_seconds": 694.32,
+      "solver_wall_seconds": 867.0,
+      "exit_and_timestamp": {
+        "started_utc": "2026-10-22T23:56:42.025081+00:00",
+        "ended_utc": "2026-10-23T00:11:14.219271+00:00",
+        "codes": {
+          "blockMesh": 0,
+          "checkMesh": 0,
+          "initialize": 0,
+          "solver": 0
+        }
+      },
+      "log_sha256": "ee1d446b5108632bad6a6e90a03d5199e4db69a6edbcf5160d2d233b77590d0f",
+      "files": 4828,
+      "bytes": 1207304174
+    },
+    {
+      "case": "medium",
+      "solver_cpu_seconds": 306.32,
+      "solver_wall_seconds": 451.0,
+      "exit_and_timestamp": {
+        "started_utc": "2026-10-22T23:53:05.423935+00:00",
+        "ended_utc": "2026-10-23T00:00:38.324117+00:00",
+        "codes": {
+          "blockMesh": 0,
+          "checkMesh": 0,
+          "initialize": 0,
+          "solver": 0
+        }
+      },
+      "log_sha256": "8f734eacd6a511ae71fd3aeac2046d588c428b448d44a1badfce09764fd8ab5a",
+      "files": 4828,
+      "bytes": 572416954
+    },
+    {
+      "case": "medium_half_dt",
+      "solver_cpu_seconds": 634.08,
+      "solver_wall_seconds": 691.0,
+      "exit_and_timestamp": {
+        "started_utc": "2026-10-23T00:01:42.095475+00:00",
+        "ended_utc": "2026-10-23T00:13:16.055876+00:00",
+        "codes": {
+          "blockMesh": 0,
+          "checkMesh": 0,
+          "initialize": 0,
+          "solver": 0
+        }
+      },
+      "log_sha256": "a3fed1cfb85162b4256460c1ecde177dc0e75f67c170f2ab1558635360c92b8d",
+      "files": 4828,
+      "bytes": 629368098
+    }
+  ],
+  "total_solver_CPU_seconds": 1799.73,
+  "stored_CFD_bytes": 2698812525,
+  "free_disk_bytes": 19665563648,
+  "numerical_reproduction": [
+    {
+      "stage": "system",
+      "command": [
+        "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python",
+        "/workspace/rocket-planer/Valveless/C5_Integrated_Pulsejet/02_system/acoustic_network.py",
+        "--parameters",
+        "/workspace/rocket-planer/Valveless/C5_Integrated_Pulsejet/shared/parameters.json",
+        "--out",
+        "/workspace/work/p5/root_reproduction_R2/Valveless/system"
+      ],
+      "exit_code": 0,
+      "wall_seconds": 50.89743947982788
+    },
+    {
+      "stage": "thermal",
+      "command": [
+        "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python",
+        "/workspace/rocket-planer/Valveless/C5_Integrated_Pulsejet/05_combustion_thermal/combustion_thermal_model.py",
+        "--parameters",
+        "/workspace/rocket-planer/Valveless/C5_Integrated_Pulsejet/shared/parameters.json",
+        "--acoustic-dir",
+        "/workspace/work/p5/root_reproduction_R2/Valveless/system",
+        "--acoustic-code",
+        "/workspace/rocket-planer/Valveless/C5_Integrated_Pulsejet/02_system/acoustic_network.py",
+        "--out",
+        "/workspace/work/p5/root_reproduction_R2/Valveless/thermal"
+      ],
+      "exit_code": 0,
+      "wall_seconds": 0.741018533706665
+    },
+    {
+      "stage": "structure",
+      "command": [
+        "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python",
+        "/workspace/rocket-planer/Valveless/C5_Integrated_Pulsejet/04_valve_structure/code/structure_screen.py",
+        "--shared",
+        "/workspace/rocket-planer/Valveless/C5_Integrated_Pulsejet/shared/parameters.json",
+        "--out",
+        "/workspace/work/p5/root_reproduction_R2/Valveless/structure"
+      ],
+      "exit_code": 0,
+      "wall_seconds": 0.036141395568847656
+    }
+  ],
+  "paid_external_compute_started": false,
+  "monetary_compute_charge_quote": null,
+  "budget_note": "No cloud/HPC rental action was started. Local runtime is measured; KRW manufacturing/fuel/instrument/test cost was not quoted. Historical500000KRW is not a current acceptance test.",
+  "software": "Blender4.3.2,OpenFOAMv1912,Python3.12.14; exact observed versions are in00_audit/software_resources.json"
+}

@@ -1,0 +1,30 @@
+{
+  "id": "valveless::legacy_saved_display",
+  "command": [
+    "/usr/bin/blender",
+    "--background",
+    "--factory-startup",
+    "-t",
+    "1",
+    "--python-exit-code",
+    "1",
+    "--python",
+    "/workspace/rocket-planer/Turbojet/C6_Verification/geometry/blender_extract.py",
+    "--",
+    "--blend",
+    "/workspace/rocket-planer/Valveless/01_valveless_concept.blend",
+    "--out",
+    "/workspace/rocket-planer/Valveless/C6_Verification/geometry/fresh_blend/legacy_saved_display_double_unit_scale",
+    "--source-unit-m",
+    "0.001",
+    "--bvh-audit"
+  ],
+  "execution": "COMPLETED",
+  "exit_code": 0,
+  "elapsed_s": 1.0669138700031908,
+  "engine": "Valveless",
+  "output": "Valveless/C6_Verification/geometry/fresh_blend/legacy_saved_display_double_unit_scale",
+  "numerical": "NOT_ASSESSED",
+  "model_applicability": "UNDETERMINED",
+  "experimental_validation": "NOT_AVAILABLE"
+}

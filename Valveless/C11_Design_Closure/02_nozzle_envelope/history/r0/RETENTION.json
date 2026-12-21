@@ -1,0 +1,62 @@
+{
+  "utc": "2026-11-15T11:55:32.446031+00:00",
+  "finding": "F-NZ-001",
+  "valid": true,
+  "issue": "R0 author PASS covered only sonic state entropy; some unchoked native Cantera.SP states exceed predeclared entropy_error_over_R<=1e-10. Forward rows not gated.",
+  "R0_status": "INCOMPLETE_AUTHOR_CHECKS; INDEPENDENT_FORWARD_ENTROPY_FAIL",
+  "revision_action": "Keep physical model and gates; explicit high-precision temperature root for identical isentropic state equation; gate every forward state, continuity, scaling and frozen baseline",
+  "files": [
+    {
+      "path": "code/run_envelope.py",
+      "sha256": "d05866fc3178f7de7f6d2264da7e06e48dc5e4000468fe2910709ac06a36bc38"
+    },
+    {
+      "path": "inputs.json",
+      "sha256": "8a4e225dc2fd0d96f6cb1524b3a1a4de06729ca706a46e1ba27fe9f48a8247e9"
+    },
+    {
+      "path": "results/capacity_envelope.csv",
+      "sha256": "8d168423a5d28cf4ba2017ef0a0e35a544b90ce395a8ea2f1a7e02c76dd277fe"
+    },
+    {
+      "path": "results/checks.json",
+      "sha256": "7ce5433ff8ed65b03dad4689753d4336c5daef7d4f0e3a63a9192d8eb22a9b02"
+    },
+    {
+      "path": "results/constant_cp_analytic.json",
+      "sha256": "a98f9f6f9df0af5ce2490938da8e7048834bb8a4b85807df1d55d91e20a56dd7"
+    },
+    {
+      "path": "results/gates_frozen.json",
+      "sha256": "26d8c3363caa8787079645ed87d767f838d1075218c0cd19a0f959b98cf2259b"
+    },
+    {
+      "path": "results/inputs_frozen.json",
+      "sha256": "8a4e225dc2fd0d96f6cb1524b3a1a4de06729ca706a46e1ba27fe9f48a8247e9"
+    },
+    {
+      "path": "results/property_model.json",
+      "sha256": "28d49ef659fa4a4ae3e1c51e3ffa697de9271f1f30b3e4099c67603856b5250c"
+    },
+    {
+      "path": "results/run_receipt.json",
+      "sha256": "d5ee9c00924dee366963d5a34c2554e1ff56707a55a1d129076f7b7295fc395a"
+    },
+    {
+      "path": "results/sonic_states.json",
+      "sha256": "5a98d37f70be662ec68fd5621706b546eda161b664ec0d129a73a9af366dfc3e"
+    },
+    {
+      "path": "results/stderr.log",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "results/stdout.log",
+      "sha256": "1d7885c292eba1a89a514642b476fcbe9b33da19b9cb5a9491cea2e6681b4476"
+    },
+    {
+      "path": "results/summary.json",
+      "sha256": "1d7885c292eba1a89a514642b476fcbe9b33da19b9cb5a9491cea2e6681b4476"
+    }
+  ]
+}

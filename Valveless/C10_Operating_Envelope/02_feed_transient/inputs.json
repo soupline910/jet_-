@@ -1,0 +1,121 @@
+{
+  "revision": "C10-FEED-R1-PREAUDIT-BOOKKEEPING",
+  "scope": "Forced-response diagnostic; no measured engine waveform and no self-excited combustion prediction",
+  "units": "SI; all pressure Pa absolute",
+  "ambient_p_Pa_abs": 101325.0,
+  "T_K": 293.15,
+  "gas": "pure propane, assumed vapor; actual composition unknown",
+  "property_source": "../../C9_Component_Selection/04_system_simulation/results_r0/properties.json",
+  "catalog_source": "../../C9_Component_Selection/01_injector_catalog/air_curves.json",
+  "catalog_model_source": "../../C9_Component_Selection/04_system_simulation/results_r0/catalog_models.json",
+  "candidates": [
+    "B-28-SS",
+    "B-39-SS",
+    "B-55-SS"
+  ],
+  "meter_area_model": "C9 own-SKU all14 CdA interpolation versus donor pressure, transferred from air to propane without gas calibration; no reverse calibration",
+  "source_boundary": "constant pressure, ideal zero-impedance regulator limit; actual GOK droop and dynamic impedance unknown",
+  "hose": {
+    "L_m": 1.5,
+    "ID_m": 0.0063,
+    "roughness_m_assumed": 1.5e-06,
+    "K_assumed": 5.0
+  },
+  "lance": {
+    "L_m": 0.35,
+    "ID_m": 0.004,
+    "roughness_m_assumed": 1.5e-06,
+    "K_assumed": 0.0
+  },
+  "lance_length_sensitivity_m": [
+    0.15,
+    0.35,
+    0.55
+  ],
+  "lance_bore_sensitivity_m": [
+    0.003,
+    0.004
+  ],
+  "layout_definitions": {
+    "near_tip": "constant source -> distributed hose -> distributed lance -> nonlinear B meter -> prescribed chamber",
+    "cold_remote": "constant source -> distributed hose -> nonlinear B meter -> distributed lance -> pressure-release outlet at prescribed chamber"
+  },
+  "terminal_geometry_limit": "cold_remote outlet is full-bore pressure-release idealization, no added exit orifice. Actual exit loss, jets, fittings and hot geometry remain unmeasured.",
+  "mean_flow_solution": "positive q root of source pressure, stationary isothermal p-squared Darcy line losses and nonlinear meter; neither required flow nor downstream tip pressure is independently imposed",
+  "acoustic_model": "distributed small-amplitude isentropic linear acoustics with constant sound speed, linearized quasisteady Darcy friction and nonlinear algebraic metering; mean convection and second-order thermal/kinetic terms omitted",
+  "static_total_pressure_limit": "node pressure used as quiescent reservoir-equivalent nozzle donor pressure; neglected stagnation correction bounded using measured-in-model Mach; actual static/total pressure mapping is not closed",
+  "backflow_limit": "signed propane displacement model only. Reverse terminal flow indicates ingress potential; hot gas species, temperature, mixing, reaction and flashback are not modeled.",
+  "forcing": {
+    "shape": "p_b=p_ambient*(1+a*ramp*sin(2*pi*f*t)); ramp=(1-cos(pi*t/(2/f)))/2 for first2cycles",
+    "frequencies_Hz": [
+      50.0,
+      100.0,
+      180.0
+    ],
+    "amplitudes_fraction": [
+      0.01,
+      0.05
+    ],
+    "actual_engine_trace": null
+  },
+  "source_gauge_Pa_sensitivity": [
+    50000.0,
+    200000.0
+  ],
+  "main_mesh_hose_edges": 60,
+  "spatial_hose_edges": [
+    30,
+    60,
+    120
+  ],
+  "CFL_main": 0.4,
+  "time_CFL_refinement": [
+    0.4,
+    0.2,
+    0.1
+  ],
+  "period_windows": [
+    30,
+    60,
+    120
+  ],
+  "analysis_cycles": 10,
+  "ramp_cycles": 2,
+  "analytic_sweep_Hz": {
+    "min": 20.0,
+    "max": 500.0,
+    "points": 961
+  },
+  "pilot_accepted_steps_total": 200,
+  "pilot_wall_limit_s": 180.0,
+  "case_wall_limit_s": 1800.0,
+  "campaign_wall_limit_s": 7200.0,
+  "storage_policy": "scalar diagnostics at all accepted steps in last20cycles; pressure/edge-flow full state only selected final-cycle snapshots; compressed npz, no original output overwrite",
+  "resource_estimate": {
+    "solver_wall_s": 900,
+    "peak_RSS_MiB": 512,
+    "output_MiB": 180,
+    "basis": "Unmeasured pre-pilot estimate for46 main +12 refinement +11532 analytic-transfer rows; root serial pilot needed before campaign."
+  },
+  "excluded_claims": [
+    "actual fuel demand",
+    "actual chamber backpressure",
+    "hot-use rating",
+    "full CFD",
+    "flashback safety",
+    "regulator performance",
+    "self-excited operation",
+    "thrust",
+    "600s hot endurance",
+    "coupled thermal feed prediction"
+  ],
+  "catalog_calibration_input_source": "../../C9_Component_Selection/04_system_simulation/input_proposal.json",
+  "shared_parameters_source": "../00_basis/common_parameters.json",
+  "full_run_extrema_policy": "All accepted time steps including ramp and discarded earlier windows; raw last20 cycles remain independently integrable.",
+  "mean_flow_comparison_targets_kg_s": [
+    0.00025,
+    0.0005,
+    0.0012
+  ],
+  "comparison_targets_role": "Shared thermal/selection comparison only; not imposed flow and not actual engine demand."
+}

@@ -1,0 +1,46 @@
+{
+  "revision": "C11-NOZZLE-R0",
+  "source": "C9 air-calibrated effective areas; pure ideal-gas propane NASA7 thermodynamics; neither is actual propane injector calibration",
+  "ambient_p_Pa_abs": 101325.0,
+  "fuel_species": "C3H8",
+  "stagnation_T_K": [
+    293.15,
+    373.15,
+    473.15,
+    573.15
+  ],
+  "stagnation_gauge_pressure_bar": [
+    0.5,
+    1.0,
+    2.0,
+    3.0,
+    4.0
+  ],
+  "backpressure_bar_abs": [
+    0.5,
+    1.0,
+    1.5,
+    2.0,
+    2.5,
+    3.0,
+    4.0,
+    5.0
+  ],
+  "temperature_scenarios_are_not_measured_or_bounds": true,
+  "pressure_scenarios_are_not_measured_or_bounds": true,
+  "source_effective_area": "Valveless/C9_Component_Selection/04_system_simulation/results_r0/catalog_models.json",
+  "SKUs": [
+    "B-28-SS",
+    "B-39-SS",
+    "B-55-SS"
+  ],
+  "air_to_propane_effective_area_transfer": "UNVALIDATED",
+  "metering_plane": "p0/T0 are stagnation state immediately upstream of effective restriction; regulator gauge pressure is not assumed equal",
+  "CdA_interpolation": "piecewise linear in absolute pressure using all14 C9 air-data knots, no extrapolation",
+  "near_ratio_for_continuity": 0.999999,
+  "property_domain": "T>=200K for propane NASA7; no reactions; one-way ideal nozzle; pb>=p0 only marked reverse-flow boundary outside scope",
+  "full_engine_solver": false,
+  "target_actual_fuel_kg_s": null,
+  "actual_pb_Pa_abs": null,
+  "actual_Tjoint_K": null
+}

@@ -1,0 +1,20 @@
+unittest.case.FunctionTestCase (test_eight_separate_valid_positive_solids) ... ok
+unittest.case.FunctionTestCase (test_exact_main_volume_matches_independent_analytic_total) ... ok
+unittest.case.FunctionTestCase (test_fluid_is_single_domain_and_cap_is_physical) ... FAIL
+unittest.case.FunctionTestCase (test_return_is_exact_half_torus_with_leftmost_x_four_point_five) ... ok
+unittest.case.FunctionTestCase (test_separate_mouth_caps_are_faces_and_wall_is_open_shell) ... ok
+unittest.case.FunctionTestCase (test_service_has_no_duplicate_metal_and_no_lower_wall_hole) ... ok
+
+======================================================================
+FAIL: unittest.case.FunctionTestCase (test_fluid_is_single_domain_and_cap_is_physical)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/workspace/rocket-planer/Valveless/C7_Fabrication/02_cad/tests/test_geometry.py", line 57, in test_fluid_is_single_domain_and_cap_is_physical
+    assert abs(fluid.Volume() - result['analytic_fluid_volume_mm3']) < 1e-5
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError
+
+----------------------------------------------------------------------
+Ran 6 tests in 1.722s
+
+FAILED (failures=1)

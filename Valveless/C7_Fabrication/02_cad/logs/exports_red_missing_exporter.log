@@ -1,0 +1,44 @@
+unittest.case.FunctionTestCase (test_absolute_tessellation_is_closed_and_below_chord_limit) ... FAIL
+unittest.case.FunctionTestCase (test_step_roundtrip_preserves_eight_part_bodies_and_boundary_roles) ... FAIL
+unittest.case.FunctionTestCase (test_tetrahedron_mesh_metrics_and_reversed_orientation) ... FAIL
+
+======================================================================
+FAIL: unittest.case.FunctionTestCase (test_absolute_tessellation_is_closed_and_below_chord_limit)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/workspace/rocket-planer/Valveless/C7_Fabrication/02_cad/tests/test_exports.py", line 50, in test_absolute_tessellation_is_closed_and_below_chord_limit
+    e = exporter()
+        ^^^^^^^^^^
+  File "/workspace/rocket-planer/Valveless/C7_Fabrication/02_cad/tests/test_exports.py", line 16, in exporter
+    assert importlib.util.find_spec('export_cad') is not None, 'C7 exact exporter is missing'
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError: C7 exact exporter is missing
+
+======================================================================
+FAIL: unittest.case.FunctionTestCase (test_step_roundtrip_preserves_eight_part_bodies_and_boundary_roles)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/workspace/rocket-planer/Valveless/C7_Fabrication/02_cad/tests/test_exports.py", line 33, in test_step_roundtrip_preserves_eight_part_bodies_and_boundary_roles
+    e = exporter()
+        ^^^^^^^^^^
+  File "/workspace/rocket-planer/Valveless/C7_Fabrication/02_cad/tests/test_exports.py", line 16, in exporter
+    assert importlib.util.find_spec('export_cad') is not None, 'C7 exact exporter is missing'
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError: C7 exact exporter is missing
+
+======================================================================
+FAIL: unittest.case.FunctionTestCase (test_tetrahedron_mesh_metrics_and_reversed_orientation)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/workspace/rocket-planer/Valveless/C7_Fabrication/02_cad/tests/test_exports.py", line 22, in test_tetrahedron_mesh_metrics_and_reversed_orientation
+    e = exporter()
+        ^^^^^^^^^^
+  File "/workspace/rocket-planer/Valveless/C7_Fabrication/02_cad/tests/test_exports.py", line 16, in exporter
+    assert importlib.util.find_spec('export_cad') is not None, 'C7 exact exporter is missing'
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError: C7 exact exporter is missing
+
+----------------------------------------------------------------------
+Ran 3 tests in 0.001s
+
+FAILED (failures=3)

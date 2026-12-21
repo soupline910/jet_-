@@ -1,0 +1,22 @@
+{
+  "schema": "C8_feed_predeclared_gates_v1",
+  "threshold_status": "FROZEN_BY_ROOT_BEFORE_NUMERICAL_EXECUTION",
+  "scope": "numerical/model verification, not hot-engine performance or pressure-system release",
+  "gates": [
+    {"id": "F01_properties", "criterion": "three fuels and reverse air have finite R>0, cp>R, gamma>1 and exact shared air composition; data-file hash recorded", "required": true},
+    {"id": "F02_choke", "criterion": "analytic choked flux, critical pressure continuity and both-side near-critical finite-difference slope agree; max relative flux/continuity error <=1e-7 and near-critical scaled slope <=1e-3", "required": true},
+    {"id": "F03_signed", "criterion": "zero pressure difference produces exactly zero; donor-swapped antisymmetry with same gas/state <=1e-12 relative; reverse air donor mass/enthalpy/gamma retained, no clipped negative samples", "required": true},
+    {"id": "F04_zero_storage", "criterion": "zero-storage equal boundary mass flux residual <=1e-12; donor h0 versus modeled exit h+KE relative residual <=1e-12 using max(abs(h0),cp*T0) denominator", "required": true},
+    {"id": "F05_ports", "criterion": "single versus four independent identical-local-state ports at equal sum(CdA) max relative mdot discrepancy <=1e-12", "required": true},
+    {"id": "F06_steady", "criterion": "two-choked analytic equilibrium pressure and temperature relative error <=1e-10; separately mean-backpressure general equilibrium normalized qin-qout residual <=1e-10", "required": true},
+    {"id": "F07_domain", "criterion": "at every accepted state and RK stage pure-propane plenum m>0,T>0 and ps-pplenum>0,pplenum-pb>0; report minimum absolute/normalized margins, otherwise INVALID not clipped", "required": true},
+    {"id": "F08_algebraic_conservation", "criterion": "same-integrator RK4 augmented mass/energy integral residuals <=1e-10; identified as algebraic implementation check, not independent quadrature", "required": true},
+    {"id": "F09_independent_quadrature", "criterion": "independent composite Simpson quadrature of raw accepted-time boundary mass/absolute-reference energy AND reference-shifted sensible-energy flux gives normalized residual <=1e-7 at finest resolution; respective denominators in inputs; all resolutions retained", "required": true},
+    {"id": "F10_refinement", "criterion": "resolution sequence400/800/1600: finest1600 versus medium800 last10cycle mdot,p,T waveform relative RMS and mean discrepancies <=0.002; coarse400 also reported, no monotonic-order claim at choking kink", "required": true},
+    {"id": "F11_periodic_window", "criterion": "finest last10 versus preceding10 net-mdot mean and AC-RMS drift <=0.001; 30 then60 then120 cycles allowed; if all fail label nonperiodic and do not present periodic sizing", "required_for": "periodic claim"},
+    {"id": "F12_quasi_refinement", "criterion": "quasi sampled phase means/ACRMS medium800 versus fine1600 <=0.002 relative to max(abs(mean),flow_ref*1e-6); reverse/choke fractions absolute discrepancy <=0.005; frequency invariance mean/ACRMS <=1e-10", "required": true},
+    {"id": "F13_liquid_and_actuator", "criterion": "liquid small-perturbation derivative agrees with 1/(2*mean_delta_p) <=1e-7 relative; exact first-order sine/square-wave formulas retain dimensional delay limits and no hardware claim", "required": true},
+    {"id": "F14_scope", "criterion": "all tables/plots state screening scale and no exact bore/SKU; normalized effective area given only no-reversal cases, reverse cases null/UNRELEASED, gross fuel is not retained/burned fuel; actual targetflow/backpressure/Cd/atomization/performance not silently assigned", "required": true},
+    {"id": "F15_manufacturer_holdout", "criterion": "fit CdA on predefined50psig air point only; air reference70F/14.7psia and outlet14.7psia retained; report each heldout residual at5/10/20/25/80/100psig. Acceptance as useful limited benchmark only if max heldout relative error <=0.10. Exceedance means model inadequacy for this catalog curve, never adjust threshold/fitpoint after seeing errors and never claim hardware certification", "required_for": "catalog-curve agreement claim"}
+  ]
+}

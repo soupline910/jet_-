@@ -1,0 +1,83 @@
+{
+  "parameters_sha256": "d630e9327610a5fa5f3f35a21a99c85a76565dac515d06cd6e14ccb84904b959",
+  "engine_kind": "valved",
+  "output": "/workspace/work/p5/root_reproduction_R3/Valved",
+  "execution_status": "PASS",
+  "note": "Execution completion is separate from scientific gates; FAIL/INSUFFICIENT in reproduced results are preserved.",
+  "stages": [
+    {
+      "stage": "system",
+      "command": [
+        "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python",
+        "/workspace/rocket-planer/Valved/C5_Integrated_Pulsejet/02_system/acoustic_network.py",
+        "--parameters",
+        "/workspace/rocket-planer/Valved/C5_Integrated_Pulsejet/shared/parameters.json",
+        "--out",
+        "/workspace/work/p5/root_reproduction_R3/Valved/system"
+      ],
+      "exit_code": 0,
+      "wall_seconds": 57.641968965530396
+    },
+    {
+      "stage": "thermal",
+      "command": [
+        "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python",
+        "/workspace/rocket-planer/Valved/C5_Integrated_Pulsejet/05_combustion_thermal/combustion_thermal_model.py",
+        "--parameters",
+        "/workspace/rocket-planer/Valved/C5_Integrated_Pulsejet/shared/parameters.json",
+        "--acoustic-dir",
+        "/workspace/work/p5/root_reproduction_R3/Valved/system",
+        "--acoustic-code",
+        "/workspace/rocket-planer/Valved/C5_Integrated_Pulsejet/02_system/acoustic_network.py",
+        "--out",
+        "/workspace/work/p5/root_reproduction_R3/Valved/thermal"
+      ],
+      "exit_code": 0,
+      "wall_seconds": 0.972074031829834
+    },
+    {
+      "stage": "structure",
+      "command": [
+        "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python",
+        "/workspace/rocket-planer/Valved/C5_Integrated_Pulsejet/04_valve_structure/code/structure_screen.py",
+        "--input",
+        "/workspace/rocket-planer/Valved/C5_Integrated_Pulsejet/04_valve_structure/inputs/tube_structure_model.json",
+        "--shared",
+        "/workspace/rocket-planer/Valved/C5_Integrated_Pulsejet/shared/parameters.json",
+        "--out",
+        "/workspace/work/p5/root_reproduction_R3/Valved/structure"
+      ],
+      "exit_code": 0,
+      "wall_seconds": 0.0300140380859375
+    },
+    {
+      "stage": "reed",
+      "command": [
+        "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python",
+        "/workspace/rocket-planer/Valved/C5_Integrated_Pulsejet/04_valve_structure/code/reed_model.py",
+        "--shared",
+        "/workspace/rocket-planer/Valved/C5_Integrated_Pulsejet/shared/parameters.json",
+        "--network-csv",
+        "/workspace/work/p5/root_reproduction_R3/Valved/system/minimum_change__fixed_open.csv",
+        "--network-upstream-column",
+        "valve_upstream_p_prime_Pa",
+        "--network-downstream-column",
+        "valve_downstream_p_prime_Pa",
+        "--network-interfaces",
+        "/workspace/work/p5/root_reproduction_R3/Valved/system/minimum_change__fixed_open__interfaces.json",
+        "--out",
+        "/workspace/work/p5/root_reproduction_R3/Valved/reed"
+      ],
+      "exit_code": 0,
+      "wall_seconds": 22.089566946029663
+    }
+  ],
+  "numerical_scalar_checks": 54,
+  "numerical_scalar_failures": 0,
+  "byte_compared_CSVs": 72,
+  "byte_identical_CSVs": 72,
+  "numerical_comparison_status": "PASS",
+  "current_primary_solver_sha256": "808d74fd842cff84fc1b2864bc8ebe6e13c25cfc9cbbb8fc35a63ab4d9fef7e4",
+  "replayed_solver_sha256": "808d74fd842cff84fc1b2864bc8ebe6e13c25cfc9cbbb8fc35a63ab4d9fef7e4",
+  "scope": "Fresh processes, same released code and assumptions. Independent physical validation is not claimed. Scientific FAIL/INSUFFICIENT remain unchanged."
+}

@@ -1,0 +1,33 @@
+{
+  "scope": "C11 local work",
+  "root": {
+    "task": "system integration, primary numerical work and release",
+    "model_configuration": "not exposed; not inferred"
+  },
+  "agents": [
+    {
+      "task_name": "/root/c11_evidence",
+      "requested_model": "gpt-6.1-sol",
+      "requested_reasoning_effort": "max",
+      "fork_turns": "none",
+      "role": "primary literature and geometry comparison",
+      "owns": "01_external_evidence",
+      "dependencies": "C7 master read only",
+      "completion": "4 primary full-text connector extracts, URLs/page/condition/transfer limits and source inventory"
+    },
+    {
+      "task_name": "/root/c11_independent",
+      "requested_model": "gpt-6.1-sol",
+      "requested_reasoning_effort": "max",
+      "fork_turns": "none",
+      "role": "independent verification; not a primary calculation author",
+      "owns": "06_independent",
+      "dependencies": "root raw states, property coefficients and frozen contracts",
+      "completion": "independent NASA7 and raw acoustic/thermal checks, findings and residual limitations"
+    }
+  ],
+  "shared_parameters_authority": "root only; per-module frozen inputs and contracts",
+  "separate_external_autonomous_service": false,
+  "tool_internal_models": "not observed or claimed",
+  "separate_gpt_6_astra_review": "not performed or claimed"
+}

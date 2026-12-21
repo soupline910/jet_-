@@ -1,0 +1,138 @@
+{
+  "schema": "C6-pulse-qoi-v1",
+  "declared_utc": "2026-10-23T15:05:01.046744+00:00",
+  "baseline_commit": "4074f119b0a5ab248ac49bd7eab3a0234c9f9a41",
+  "author_role": "C6 pulse primary calculation; independent checker separately owned",
+  "scope": "saved-C5 cold surrogate and linear acoustic recomputation; no physical changes",
+  "fixed_conventions": {
+    "frame": "stationary laboratory; mesh velocity w=0",
+    "pressure": "absolute p; pprime=p-p0",
+    "flux_sign": "outward of CFD gas CV positive; network branches chamber to mouths positive",
+    "full_circle_scaling": "2*pi/sin(5deg) from original polygonal wedge manifest; not 72 imposed on actual planar volume",
+    "time_window_s": [
+      0,
+      0.02
+    ],
+    "saved_interval_s": 5e-05,
+    "quadrature": "trapezoid of every saved output; endpoint estimate, not internal backward/PIMPLE stage ledger",
+    "sources": "zero combustion/shaft/moving-wall source in historical cold surrogate",
+    "normalization": "no signed-net-flow denominator"
+  },
+  "qoi": {
+    "mass": {
+      "unit": "kg",
+      "numerator": "M(tf)-M(t0)+integral(sum outward phi)dt",
+      "denominator": "integral(sum abs outward phi)dt, kg",
+      "threshold": 0.005,
+      "threshold_source": "C5 07_verification/ACCEPTANCE_KO.md",
+      "invalidity": "zero gross flux -> no relative PASS; state nonzero absolute floor before any new test"
+    },
+    "total_energy": {
+      "unit": "J",
+      "storage": "integral rho*(cv*T+0.5*abs(U)^2)dV",
+      "outward_flux": "sum phi*(cp*T+K)+conductive heat outward-viscous traction dot U",
+      "numerator": "Delta storage + integral(outward energy flux)dt",
+      "denominator": "h0*integral(sum abs phi)dt",
+      "threshold": 0.01,
+      "threshold_source": "historical conventional ledger; not an acoustic-error scale"
+    },
+    "ambient_energy_G": {
+      "unit": "J",
+      "storage": "integral [cv*rho*(T-T0)-R*T0*(rho-rho0)+rho*K]dV",
+      "equivalent": "E-h0*M minus its uniform ambient constant; h0=cp*T0",
+      "outward_flux": "sum phi*(cp*(T-T0)+K)+heat_out-viscous traction dot U",
+      "numerator": "Delta G+integral(outward G flux)dt",
+      "denominator": "initial positive quadratic Ea",
+      "threshold": 0.01,
+      "threshold_source": "historical CFD_gauge_acoustic_energy, preserved without reinterpretation",
+      "meaning": "thermodynamic energy/mass residual on acoustic scale; not identically quadratic acoustic energy"
+    },
+    "quadratic_acoustic_Ea": {
+      "unit": "J",
+      "storage": "integral [pprime^2/(2*gamma*p0)+rho0*abs(U)^2/2]dV",
+      "outward_linear_flux": "integral pprime*U dot n dA",
+      "threshold": null,
+      "meaning": "positive small-signal norm; entropy/mean-flow/nonlinear/viscous terms must be derived before treating as an exact nonlinear invariant",
+      "invalidity": "no engineering PASS from comparing Ea to G"
+    },
+    "entropy_diagnostic": {
+      "unit": "J",
+      "specific_entropy": "sprime=cv*ln(T/T0)-R*ln(rho/rho0)",
+      "exact_difference": "G - T0*integral rho*sprime dV = relative available-energy diagnostic",
+      "threshold": null,
+      "meaning": "diagnostic separation only, never replaces historical FAIL"
+    },
+    "saved_initialization": {
+      "ideal_strict_tolerance": "max(1e-8*abs(pprime_ideal),1e-9 Pa)",
+      "serialized_exact": "compare saved p/T to float(format(ideal_absolute,.14g)); separate exact-equality count",
+      "roundtrip_candidate": "format .17g absolute pressure and T is offline new-version demonstration, never exact historical reproduction",
+      "threshold_source": "C5 frozen contract + original cold_case.py"
+    },
+    "finite_window": {
+      "pressure": "actual gas chamber volume average pprime, Pa",
+      "windows_s": [
+        0.01,
+        0.015,
+        0.02
+      ],
+      "reference_frequency_Hz": 100,
+      "projection": "integral pprime*exp(-i*2*pi*100*t)dt/window with no amplitude fit or time shift",
+      "rms": "sqrt(integral pprime^2 dt/window)",
+      "threshold": null,
+      "meaning": "finite-record diagnostic only; no fitted mode/decay or GCI claim"
+    },
+    "network": {
+      "energy": "0.5*sum(C*pprime^2)+0.5*sum(M*Qprime^2)",
+      "mass": "rho0*sum(C*pprime) minus entropy correction under imposed heating",
+      "gate_source": "02_system/NUMERICAL_GATES_KO.md and shared system.predeclared_gates",
+      "recompute": "frozen root + original producer functions; own recomputation not independent validation",
+      "comparisons": "rtol 1e-8, SI atol 1e-9; retain different model domains"
+    },
+    "valve": {
+      "force_area": "pressure-weighted modal area",
+      "swept_area": "integral actual moving leaf shape; not force area unless identical work-consistent generalized coordinate",
+      "linear_limit_tip_over_L": 0.05,
+      "connector_limit": "only massless source-free valve has cancelling two-port signed mass; energy cancels only without storage/heat/solid work/internal energy source",
+      "finite_storage": "dMv/dt+sum outward mdot=Sm; dEv/dt+sum FEout=Qext-Wgas_to_solid+SE",
+      "moving_CV_flux": "rho E*(u-w).n+p*u.n = rho htotal*(u-w).n+p*w.n",
+      "invalidity": "no calibration/nonlinear contact/GCL/coupled actual geometry -> no resolved FSI/hot claim"
+    }
+  },
+  "solver_attempt_policy": {
+    "selected": "coarse minimum_change historical cold wedge per engine",
+    "exact_attempts_max": 1,
+    "targeted_variant_max": 2,
+    "pilot": "200 accepted steps or 180s, first",
+    "full_case_deadline_s": 1800,
+    "variants": [
+      {
+        "id": "dt_half",
+        "one_change": "deltaT 2e-6 -> 1e-6 only; same geometry/BC/initial saved fields/end time"
+      },
+      {
+        "id": "outer8",
+        "one_change": "nOuterCorrectors 4 -> 8 only; same dt/geometry/BC/initial saved fields/end time"
+      }
+    ],
+    "admission": "root sequential queue; no run until current cgroup and disk incremental admission succeeds",
+    "gates": "same historical thresholds; bounded pilot cannot establish 20ms ledger"
+  },
+  "analytic_benchmark_candidate": {
+    "geometry": "uniform 1m periodic straight tube D=0.05m; no engine geometry",
+    "equations": "inviscid isentropic Euler exact right-running simple wave before gradient catastrophe",
+    "initial_pressure": "p0+1Pa*cos(2*pi*x/L)",
+    "state": "rho=rho0*(p/p0)^(1/gamma); T=T0*(p/p0)^((gamma-1)/gamma); u=2*(sqrt(gamma*R*T)-c0)/(gamma-1)",
+    "reference": "x=xi+(u_initial(xi)+c_initial(xi))*t modulo L; invert monotone characteristic map",
+    "comparison": "cell averages by fixed Gauss quadrature, no phase/amplitude fit; analytic nonzero scales",
+    "thresholds": {
+      "p_L2_relative": 0.01,
+      "u_L2_relative": 0.01,
+      "G_relative_initial_Ea": 0.01,
+      "mass_relative_initial_rho_perturbation_L1": 0.005
+    },
+    "refinement": "50,100,200 axial cells; dt sensitivity separately; exact reference only until queued native solver run",
+    "meaning": "mathematical verification, no experimental engine validation"
+  },
+  "engine": "Valved",
+  "source_parameters": "Valved/C5_Integrated_Pulsejet/shared/parameters.json"
+}

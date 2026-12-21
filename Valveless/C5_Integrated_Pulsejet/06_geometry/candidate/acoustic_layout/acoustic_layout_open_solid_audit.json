@@ -1,0 +1,116 @@
+{
+  "parameters_sha256": "abb802ff587a17f38d548d365171625064bcc04f59b475b85d60a0306cccaafa",
+  "revision": "P5-R1",
+  "variant": "acoustic_layout",
+  "engine_kind": "valveless",
+  "reed_state": "open",
+  "coordinate_units": "m",
+  "scene_scale_length": 1,
+  "source_original_coordinate_transform": "original Blender units*0.001 = SI m",
+  "scope": "Conditional geometry only. No hot running, thrust, atomization, acoustic tuning or fabrication validation.",
+  "interface": {
+    "main_bore": {
+      "status": "Error.NoError",
+      "volume_m3": 0.008173832332218136,
+      "surface_area_m2": 0.467672666774654,
+      "triangles": 26112,
+      "boundary_components": 1,
+      "component_volumes_m3": [
+        0.008173832332218136
+      ]
+    },
+    "outer_envelope": {
+      "status": "Error.NoError",
+      "volume_m3": 0.00974631403532468,
+      "surface_area_m2": 0.5143595312392926,
+      "triangles": 26112,
+      "boundary_components": 1,
+      "component_volumes_m3": [
+        0.00974631403532468
+      ]
+    },
+    "fuel_interface": {
+      "axis_start_m": [
+        0.245,
+        -0.09,
+        0.254
+      ],
+      "axis_end_m": [
+        0.245,
+        -0.09,
+        0.28
+      ],
+      "outer_radius_m": 0.003,
+      "inner_radius_m": 0.0015,
+      "open_tip_in_main_gas_m": 0.002,
+      "physical_lumen_connected": true,
+      "atomizer_selected": false,
+      "fuel_flow_validated": false,
+      "service_boundary_cap_is_physical_wall": true,
+      "cold_cap_fitted": true,
+      "cold_cap_thickness_m": 0.001,
+      "cap_scope": "removable physical cold-test service seal, not working fuel hardware"
+    },
+    "gas_components_expected": 1,
+    "mouths": [
+      {
+        "tag": "inlet_mouth",
+        "normal": [
+          1,
+          0,
+          0
+        ],
+        "x_m": 0.84,
+        "center_y_m": -0.09,
+        "center_z_m": 0.2,
+        "radius_m": 0.0195
+      },
+      {
+        "tag": "tail_mouth",
+        "normal": [
+          1,
+          0,
+          0
+        ],
+        "x_m": 1.4,
+        "center_y_m": 0.09,
+        "center_z_m": 0.2,
+        "radius_m": 0.0295
+      }
+    ],
+    "analytic_section_areas_m2": {
+      "inlet": 0.001194590606527519,
+      "chamber": 0.009852034561657593,
+      "tail": 0.002733971006786517
+    }
+  },
+  "fluid": {
+    "status": "Error.NoError",
+    "volume_m3": 0.008173960248027558,
+    "surface_area_m2": 0.46795436312492683,
+    "triangles": 26966,
+    "boundary_components": 1,
+    "component_volumes_m3": [
+      0.008173960248027558
+    ]
+  },
+  "metal": {
+    "status": "Error.NoError",
+    "volume_m3": 0.0015729474766694792,
+    "surface_area_m2": 0.9748564858317459,
+    "triangles": 53268,
+    "boundary_components": 1,
+    "component_volumes_m3": [
+      0.0015729474766694792
+    ]
+  },
+  "fluid_metal_residual_intersection_m3": 3.1828875995274814e-21,
+  "solid_backend": "manifold3d3.5.1",
+  "solid_kernel_pass": true,
+  "predeclared_gates": {
+    "fluid_metal_intersection_max_m3": "max(1e-15,fluid_volume*1e-9)",
+    "expected_positive_fluid_components": 1,
+    "all_part_signed_volume_positive": true,
+    "all_solid_status_NoError": true
+  }
+}

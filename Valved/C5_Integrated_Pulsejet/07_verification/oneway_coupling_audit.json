@@ -1,0 +1,59 @@
+{
+  "shared_sha256": "d630e9327610a5fa5f3f35a21a99c85a76565dac515d06cd6e14ccb84904b959",
+  "A_raw_state_sha256": "2a4b0e760ed851859061fb4e72e0803533dfd07810247215ac3be814bbe6435e",
+  "C_raw_trace_sha256": "6e45876db7b0da9a0f6658d2c8fccbb1c801cbc61bebf43bbadc474692ea13c2",
+  "consumed_pressure_trace_sha256": "f107122184aee1bb092c62fa7829fc567c62ccb8481f95f2b2f539476548f602",
+  "current_A_pressure_trace_sha256": "f107122184aee1bb092c62fa7829fc567c62ccb8481f95f2b2f539476548f602",
+  "pressure_trace_byte_equal": true,
+  "planes": [
+    {
+      "name": "valve_upstream",
+      "coordinate_xyz_m": [
+        0.08925,
+        0.0,
+        0.185
+      ],
+      "expected_x_m": 0.08925,
+      "coordinate_pass": true,
+      "consumed_plane_equals_final_A": true
+    },
+    {
+      "name": "valve_downstream",
+      "coordinate_xyz_m": [
+        0.09075,
+        0.0,
+        0.185
+      ],
+      "expected_x_m": 0.09075,
+      "coordinate_pass": true,
+      "consumed_plane_equals_final_A": true
+    }
+  ],
+  "raw_face_index": 26,
+  "raw_face": {
+    "id": 26,
+    "source": 27,
+    "target": 28,
+    "label": "inlet_internal",
+    "branch": "inlet",
+    "source_half_inertance": 0.7091688976896063,
+    "target_half_inertance": 0.5226207970375936,
+    "end_inertance": 0.0,
+    "inertance": 1.2317896947271998,
+    "internal_resistance": 24.635793894543994,
+    "radiation_resistance": 0.0,
+    "resistance": 24.635793894543994
+  },
+  "upstream_raw_face_index": 27,
+  "upstream_gross_seat_acoustic_mass_kg": 2.815450376094772e-05,
+  "seat_flow_note": "Downstream and upstream finite-volume faces differ by the explicit port-bank cell compressive storage",
+  "network_gross_seat_acoustic_mass_kg": 2.8166944443517808e-05,
+  "reed_gross_transferred_mass_kg": 1.3346808523973687e-08,
+  "reed_to_network_gross_mass_ratio": 0.0004738465171732623,
+  "relative_L2_flow_mismatch": 1.0000068359191088,
+  "network_net_linear_acoustic_mass_kg": -6.300280202920697e-07,
+  "reed_net_mass_trapezoid_kg": -3.0797710494234673e-12,
+  "C_independent_cumulative_net_mass_kg": -2.867912420770007e-13,
+  "status": "INSUFFICIENT_TWO_WAY_COUPLING",
+  "scope": "Identical seat-plane pressure is passed one-way. Fixed-open acoustic rho0Q and moving-reed reservoir mass flux differ and do not close coupled flow/work/swept volume or reaction."
+}

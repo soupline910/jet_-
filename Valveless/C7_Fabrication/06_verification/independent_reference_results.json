@@ -1,0 +1,283 @@
+{
+  "schema": "c7_independent_reference_results_v1",
+  "created_utc": "2026-10-30T08:21:04.032092+00:00",
+  "code_sha256": "df88ee7de9a906b210091626df2ce22bfed9c8fbeea31e3a2c34ecece5c422b7",
+  "input_sha256": {
+    "Valveless/C5_Integrated_Pulsejet/shared/parameters.json": "abb802ff587a17f38d548d365171625064bcc04f59b475b85d60a0306cccaafa",
+    "Valveless/C7_Fabrication/00_basis/BASELINE.json": "35d490c13d606a915e894718c5b438007d5d66c23eab44c66ef3651b69e6de42"
+  },
+  "independence": "Python standard library only; no C5/C6/C7 producer modules imported",
+  "baseline_preservation": [
+    {
+      "path": "Valveless/C5_Integrated_Pulsejet/shared/parameters.json",
+      "expected_sha256": "abb802ff587a17f38d548d365171625064bcc04f59b475b85d60a0306cccaafa",
+      "actual_sha256": "abb802ff587a17f38d548d365171625064bcc04f59b475b85d60a0306cccaafa",
+      "status": "PASS"
+    },
+    {
+      "path": "Valveless/C5_Integrated_Pulsejet/06_geometry/candidate/minimum_change/minimum_change_open_physical_full360.blend",
+      "expected_sha256": "1fdcdc8e20a442b7d6b9596afd23efc16fdf73fb12ba44d50d3a3fe544fce7ea",
+      "actual_sha256": "1fdcdc8e20a442b7d6b9596afd23efc16fdf73fb12ba44d50d3a3fe544fce7ea",
+      "status": "PASS"
+    },
+    {
+      "path": "Valveless/C6_Verification/REPORT_KO.md",
+      "expected_sha256": "9b106bf87e2fd5b70af315adb08b49adb3166ea8c1db677a8e6f099474a5fbed",
+      "actual_sha256": "9b106bf87e2fd5b70af315adb08b49adb3166ea8c1db677a8e6f099474a5fbed",
+      "status": "PASS"
+    },
+    {
+      "path": "Valveless/C6_Verification/geometry/REPORT_KO.md",
+      "expected_sha256": "2e6e05089cda4757cfa23b8e8bb96c7bab2c370cfeee4491c0f2936b3c69f8b0",
+      "actual_sha256": "2e6e05089cda4757cfa23b8e8bb96c7bab2c370cfeee4491c0f2936b3c69f8b0",
+      "status": "PASS"
+    },
+    {
+      "path": "Shared/C6_Verification/review_log/astra_round3.json",
+      "expected_sha256": "b217eeb64a9afcca32ac25e4a25c847a2c07373614b6d9b4d77675cf0d2fb842",
+      "actual_sha256": "b217eeb64a9afcca32ac25e4a25c847a2c07373614b6d9b4d77675cf0d2fb842",
+      "status": "PASS"
+    },
+    {
+      "path": "Shared/C6_Verification/artifact_manifest.json",
+      "expected_sha256": "6421183f4289ffb724c66da165f8a89d4786b7987d825cca378564150c583e83",
+      "actual_sha256": "6421183f4289ffb724c66da165f8a89d4786b7987d825cca378564150c583e83",
+      "status": "PASS"
+    }
+  ],
+  "arithmetic_selfchecks": [
+    {
+      "id": "cylinder_known_volume",
+      "actual": 37.69911184307752,
+      "expected": 37.69911184307752,
+      "absolute_difference": 0.0,
+      "tolerance": 1e-07,
+      "status": "PASS"
+    },
+    {
+      "id": "frustum_known_volume",
+      "actual": 54.45427266222308,
+      "expected": 54.45427266222308,
+      "absolute_difference": 0.0,
+      "tolerance": 1e-07,
+      "status": "PASS"
+    },
+    {
+      "id": "frustum_1_3_4_large_arc",
+      "actual": 18.84955592153876,
+      "expected": 18.84955592153876,
+      "absolute_difference": 0.0,
+      "tolerance": 1e-07,
+      "status": "PASS"
+    },
+    {
+      "id": "frustum_1_3_4_small_arc",
+      "actual": 6.283185307179586,
+      "expected": 6.283185307179586,
+      "absolute_difference": 0.0,
+      "tolerance": 1e-07,
+      "status": "PASS"
+    },
+    {
+      "id": "frustum_1_3_4_area",
+      "actual": 56.19851784832582,
+      "expected": 56.198517848325814,
+      "absolute_difference": 7.105427357601002e-15,
+      "tolerance": 1e-07,
+      "status": "PASS"
+    },
+    {
+      "id": "frustum_56_19.5_70_large_arc",
+      "actual": 351.85837720205683,
+      "expected": 351.85837720205683,
+      "absolute_difference": 0.0,
+      "tolerance": 1e-07,
+      "status": "PASS"
+    },
+    {
+      "id": "frustum_56_19.5_70_small_arc",
+      "actual": 122.52211349000194,
+      "expected": 122.52211349000193,
+      "absolute_difference": 1.4210854715202004e-14,
+      "tolerance": 1e-07,
+      "status": "PASS"
+    },
+    {
+      "id": "frustum_56_19.5_70_area",
+      "actual": 18724.88923929953,
+      "expected": 18724.88923929953,
+      "absolute_difference": 0.0,
+      "tolerance": 1.872488923929953e-06,
+      "status": "PASS"
+    },
+    {
+      "id": "frustum_29.5_56_45_large_arc",
+      "actual": 351.85837720205683,
+      "expected": 351.85837720205683,
+      "absolute_difference": 0.0,
+      "tolerance": 1e-07,
+      "status": "PASS"
+    },
+    {
+      "id": "frustum_29.5_56_45_small_arc",
+      "actual": 185.35396656179782,
+      "expected": 185.3539665617978,
+      "absolute_difference": 2.842170943040401e-14,
+      "tolerance": 1e-07,
+      "status": "PASS"
+    },
+    {
+      "id": "frustum_29.5_56_45_area",
+      "actual": 14027.441384894017,
+      "expected": 14027.441384894017,
+      "absolute_difference": 0.0,
+      "tolerance": 1.4027441384894018e-06,
+      "status": "PASS"
+    },
+    {
+      "id": "half_torus_pappus",
+      "actual": 29.608813203268074,
+      "expected": 29.608813203268074,
+      "absolute_difference": 0.0,
+      "tolerance": 1e-07,
+      "status": "PASS"
+    }
+  ],
+  "nominal_reference": {
+    "identity": "C5.minimum_change ideal analytic nominal gas path",
+    "not_measurements": true,
+    "provenance": "C5 parameters design choice; exact analytic integration of six regular segments",
+    "lengths_mm": {
+      "inlet_straight": 179.99999999999994,
+      "inlet_transition": 70.00000000000006,
+      "chamber": 299.99999999999994,
+      "rear_transition": 45.000000000000014,
+      "return_bend": 282.7433388230814,
+      "tail_straight": 1275.0
+    },
+    "inlet_mouth_to_tail_mouth_centerline_mm": 2152.7433388230816,
+    "gas_diameters_mm": {
+      "chamber": 112.0,
+      "inlet": 39.0,
+      "tail": 59.0
+    },
+    "mouth_outward_normals": {
+      "inlet": [
+        1,
+        0,
+        0
+      ],
+      "tail": [
+        1,
+        0,
+        0
+      ]
+    },
+    "parts": {
+      "inlet_straight": {
+        "volume_mm3": 215026.3091749533,
+        "lateral_area_mm2": 22053.98042820034
+      },
+      "inlet_transition": {
+        "volume_mm3": 337802.36807112076,
+        "lateral_area_mm2": 18724.88923929954,
+        "slant_mm": 78.94460082868244,
+        "dr_dx": -0.521428571428571
+      },
+      "chamber": {
+        "volume_mm3": 2955610.3684972767,
+        "lateral_area_mm2": 105557.51316061703
+      },
+      "rear_transition": {
+        "volume_mm3": 266638.7494826168,
+        "lateral_area_mm2": 14027.441384894018,
+        "slant_mm": 52.22307918918609,
+        "dr_dx": 0.5888888888888887
+      },
+      "return_bend": {
+        "centerline_length_mm": 282.7433388230814,
+        "volume_mm3": 773012.0907043213,
+        "lateral_area_mm2": 52407.59936978449,
+        "developability": "nondevelopable; no exact strain-free single flat sheet"
+      },
+      "tail_straight": {
+        "volume_mm3": 3485813.03365281,
+        "lateral_area_mm2": 236326.3073662922
+      }
+    },
+    "main_gaspath_volume_excluding_service_mm3": 8033902.919583099,
+    "main_gaspath_volume_excluding_service_m3": 0.0080339029195831,
+    "main_gas_wall_area_excluding_ports_and_mouths_mm2": 449097.7309490876,
+    "cone_thickness_and_ideal_development": {
+      "inlet_transition": {
+        "inner_surface_development_only": {
+          "kind": "annular_sector",
+          "outer_sector_radius_mm": 121.120483463184,
+          "inner_sector_radius_mm": 42.175882634501576,
+          "sector_angle_rad": 2.905027846169457,
+          "sector_angle_deg": 166.44583495348965,
+          "large_arc_length_mm": 351.8583772020568,
+          "small_arc_length_mm": 122.52211349000193,
+          "slant_mm": 78.94460082868244,
+          "neutral_surface_area_mm2": 18724.889239299537,
+          "allowances_included": false
+        },
+        "normal_thickness_from_1mm_radial_offset_mm": 0.8866977508937812,
+        "radial_offset_for_1mm_normal_sheet_mm": 1.1277800118383197,
+        "neutral_radial_offset_for_1mm_normal_sheet_K0p5_mm": 0.5638900059191598,
+        "neutral_development_for_1mm_normal_sheet_K0p5": {
+          "kind": "annular_sector",
+          "outer_sector_radius_mm": 122.34010185848734,
+          "inner_sector_radius_mm": 43.395501029804905,
+          "sector_angle_rad": 2.905027846169457,
+          "sector_angle_deg": 166.44583495348965,
+          "large_arc_length_mm": 355.4014026021135,
+          "small_arc_length_mm": 126.0651388900586,
+          "slant_mm": 78.94460082868244,
+          "neutral_surface_area_mm2": 19004.5919652329,
+          "allowances_included": false
+        },
+        "note": "K=0.5 is an explicit ideal mid-surface assumption, not an experimentally calibrated bend allowance; junction trims are not included"
+      },
+      "rear_transition": {
+        "inner_surface_development_only": {
+          "kind": "annular_sector",
+          "outer_sector_radius_mm": 110.35820507903475,
+          "inner_sector_radius_mm": 58.135125889848666,
+          "sector_angle_rad": 3.188330010895592,
+          "sector_angle_deg": 182.6778533192172,
+          "large_arc_length_mm": 351.85837720205683,
+          "small_arc_length_mm": 185.35396656179782,
+          "slant_mm": 52.22307918918609,
+          "neutral_surface_area_mm2": 14027.44138489402,
+          "allowances_included": false
+        },
+        "normal_thickness_from_1mm_radial_offset_mm": 0.8616879873547982,
+        "radial_offset_for_1mm_normal_sheet_mm": 1.1605128708708017,
+        "neutral_radial_offset_for_1mm_normal_sheet_K0p5_mm": 0.5802564354354008,
+        "neutral_development_for_1mm_normal_sheet_K0p5": {
+          "kind": "annular_sector",
+          "outer_sector_radius_mm": 111.50170612725279,
+          "inner_sector_radius_mm": 59.278626938066694,
+          "sector_angle_rad": 3.188330010895592,
+          "sector_angle_deg": 182.6778533192172,
+          "large_arc_length_mm": 355.50423591158096,
+          "small_arc_length_mm": 188.99982527132192,
+          "slant_mm": 52.22307918918609,
+          "neutral_surface_area_mm2": 14217.839352994084,
+          "allowances_included": false
+        },
+        "note": "K=0.5 is an explicit ideal mid-surface assumption, not an experimentally calibrated bend allowance; junction trims are not included"
+      }
+    },
+    "excluded": [
+      "service-lumen Boolean union and cap",
+      "wall mass",
+      "actual measured geometry",
+      "weld beads",
+      "fabrication allowances",
+      "hot deformation"
+    ]
+  },
+  "hot_engine_release": "MISSING_INPUT; not assessed by these geometry calculations"
+}

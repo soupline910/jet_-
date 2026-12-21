@@ -1,0 +1,21 @@
+{
+  "revision": "C10-C-R1",
+  "state": "FAILED_EXCEPTION",
+  "pilot": true,
+  "started_UTC": "2026-10-31T23:26:36Z",
+  "code_sha256": "7bbc0cf21c215167e4da7088010ed38a89f47d03899766d10e0783bee38554f6",
+  "input_sha256": "a6499f6223fc9af57e98f66f3131596bbf6198f4477e74ec4b57edcbe21d124e",
+  "gate_contract_sha256": "4f4d7dbd8322a5db358774fb78cd2142fbf743abd75959ba9c9f7e5c7e7e03c5",
+  "common_parameters_sha256_at_preparation": "97d609dc57f54d1a244efed78118b35069c32d69d47b9ec2ad329d8c0e346434",
+  "case_count_expected": 1,
+  "stage": "refinement",
+  "active_case": null,
+  "completed_primary_cases": 1,
+  "wall_limit_s": 180,
+  "case_wall_limit_s": 1800.0,
+  "wall_seconds": 0.03632393300358672,
+  "peak_RSS_MiB": 48.08203125,
+  "exception_type": "TypeError",
+  "exception": "Object of type bool is not JSON serializable",
+  "traceback": "Traceback (most recent call last):\n  File \"/workspace/rocket-planer/Valveless/C10_Operating_Envelope/03_thermal_interface/thermal_fv.py\", line 288, in main\n    (out/'results.json').write_text(json.dumps(status,indent=2,ensure_ascii=False)+'\\n')\n                                    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/opt/codex/runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/json/__init__.py\", line 238, in dumps\n    **kw).encode(obj)\n          ^^^^^^^^^^^\n  File \"/opt/codex/runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/json/encoder.py\", line 202, in encode\n    chunks = list(chunks)\n             ^^^^^^^^^^^^\n  File \"/opt/codex/runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/json/encoder.py\", line 432, in _iterencode\n    yield from _iterencode_dict(o, _current_indent_level)\n  File \"/opt/codex/runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/json/encoder.py\", line 406, in _iterencode_dict\n    yield from chunks\n  File \"/opt/codex/runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/json/encoder.py\", line 326, in _iterencode_list\n    yield from chunks\n  File \"/opt/codex/runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/json/encoder.py\", line 406, in _iterencode_dict\n    yield from chunks\n  File \"/opt/codex/runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/json/encoder.py\", line 406, in _iterencode_dict\n    yield from chunks\n  File \"/opt/codex/runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/json/encoder.py\", line 439, in _iterencode\n    o = _default(o)\n        ^^^^^^^^^^^\n  File \"/opt/codex/runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/json/encoder.py\", line 180, in default\n    raise TypeError(f'Object of type {o.__class__.__name__} '\nTypeError: Object of type bool is not JSON serializable\n"
+}

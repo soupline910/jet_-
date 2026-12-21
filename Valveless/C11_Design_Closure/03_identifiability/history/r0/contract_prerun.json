@@ -1,0 +1,12 @@
+{
+  "scope": "Homogeneity demonstration of stored passive cold-air mode, plus raw C10 thermal scenario comparison; neither predicts actual engine operating conditions",
+  "pressure_amplitude_Pa_choices": [100.0, 200.0, 400.0],
+  "selection": {"profile": "cold_air_293", "mode": 1},
+  "periodic_samples": 8192,
+  "ambient_p_Pa_abs": 101325.0,
+  "R_air_J_kg_K": 287.05,
+  "gamma_air": 1.4,
+  "temperature_K": 293.15,
+  "gates": {"quadratic_scaling_relative_error": 1e-9, "sinusoidal_signed_mean_over_amplitude": 1e-9, "sinusoidal_gross_flow_quadrature_relative_error": 1e-6},
+  "claim_limits": ["internal acoustic stored energy excludes exterior end inertance", "linear signed massflow mean zero does not imply zero fresh-air exchange in a reacting nonlinear engine", "positive-half-cycle mass proxy is not measured fresh oxygen or actual fuel demand", "thermal extrema across assumed cases are not a certified bound or confidence interval"]
+}

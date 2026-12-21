@@ -1,0 +1,60 @@
+{
+  "parameters_sha256": "abb802ff587a17f38d548d365171625064bcc04f59b475b85d60a0306cccaafa",
+  "engine_kind": "valveless",
+  "output": "/workspace/work/p5/root_reproduction_R2/Valveless",
+  "execution_status": "PASS",
+  "note": "Execution completion is separate from scientific gates; FAIL/INSUFFICIENT in reproduced results are preserved.",
+  "stages": [
+    {
+      "stage": "system",
+      "command": [
+        "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python",
+        "/workspace/rocket-planer/Valveless/C5_Integrated_Pulsejet/02_system/acoustic_network.py",
+        "--parameters",
+        "/workspace/rocket-planer/Valveless/C5_Integrated_Pulsejet/shared/parameters.json",
+        "--out",
+        "/workspace/work/p5/root_reproduction_R2/Valveless/system"
+      ],
+      "exit_code": 0,
+      "wall_seconds": 50.89743947982788
+    },
+    {
+      "stage": "thermal",
+      "command": [
+        "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python",
+        "/workspace/rocket-planer/Valveless/C5_Integrated_Pulsejet/05_combustion_thermal/combustion_thermal_model.py",
+        "--parameters",
+        "/workspace/rocket-planer/Valveless/C5_Integrated_Pulsejet/shared/parameters.json",
+        "--acoustic-dir",
+        "/workspace/work/p5/root_reproduction_R2/Valveless/system",
+        "--acoustic-code",
+        "/workspace/rocket-planer/Valveless/C5_Integrated_Pulsejet/02_system/acoustic_network.py",
+        "--out",
+        "/workspace/work/p5/root_reproduction_R2/Valveless/thermal"
+      ],
+      "exit_code": 0,
+      "wall_seconds": 0.741018533706665
+    },
+    {
+      "stage": "structure",
+      "command": [
+        "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python",
+        "/workspace/rocket-planer/Valveless/C5_Integrated_Pulsejet/04_valve_structure/code/structure_screen.py",
+        "--shared",
+        "/workspace/rocket-planer/Valveless/C5_Integrated_Pulsejet/shared/parameters.json",
+        "--out",
+        "/workspace/work/p5/root_reproduction_R2/Valveless/structure"
+      ],
+      "exit_code": 0,
+      "wall_seconds": 0.036141395568847656
+    }
+  ],
+  "numerical_scalar_checks": 27,
+  "numerical_scalar_failures": 0,
+  "byte_compared_CSVs": 11,
+  "byte_identical_CSVs": 11,
+  "numerical_comparison_status": "PASS",
+  "current_primary_solver_sha256": "d1b607edd96d84cb2de81967c69832a12852134459e6f275135b87e1f7f2e87f",
+  "replayed_solver_sha256": "d1b607edd96d84cb2de81967c69832a12852134459e6f275135b87e1f7f2e87f",
+  "scope": "Fresh processes, same released code and assumptions. Independent physical validation is not claimed. Scientific FAIL/INSUFFICIENT remain unchanged."
+}

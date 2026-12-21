@@ -1,0 +1,16 @@
+{
+  "revision": "THERMO_SEED_R1",
+  "reason": "146-species ethanol Gibbs TP2000 K seed fails from unburned reactants although the same mathematical problem converges from the completed base-model product composition.",
+  "original_script_sha256": "fe5527a44ab6b65321dfdbd5c2ce551b8c29fc98ad5b7c8ffc572faa4c6bf23d",
+  "diagnostic_path": "results/expanded_seed_diagnostic.json",
+  "diagnostic_sha256": "149a77fcd031079b920a9fce5516b42e39e3c189eeb37235d8c9e55302a9d1fc",
+  "diagnostic_outcomes": {
+    "original_reactant_Gibbs": "failed reproducibly; 2000 steps; error645.4317740193594",
+    "baseline_product_Gibbs": "converged; max element mass-fraction change1.4375167722846527e-12",
+    "original_reactant_VCS": "converged; max element mass-fraction change2.220446049250313e-16"
+  },
+  "single_numerical_change": "Expanded-species sensitivity TP seed maps the corresponding completed base phase-correct product X into the expanded species set, then uses the original Gibbs TP2000 K and HP target procedure. Base/tight/VCS cases retain reactant seed.",
+  "unchanged": ["fuel data", "species selection rule", "grid", "Gibbs solver", "HP enthalpy targets", "relative tolerance", "max iterations", "pre-run acceptance gates"],
+  "failure_preservation": "Original failed pilot and exact R0 code/input are retained. Per-state exception records permit remaining planned states to finish; any solver failure makes the numerical campaign fail. Missing baseline sensitivity comparison is also a failure.",
+  "scope": "Numerical initialization repair; no empirical calibration or physical model validation."
+}

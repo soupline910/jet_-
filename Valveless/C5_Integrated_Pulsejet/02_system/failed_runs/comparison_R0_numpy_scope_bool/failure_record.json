@@ -1,0 +1,7 @@
+{
+  "stage": "appendix JSON output serialization",
+  "error": "TypeError: Object of type bool is not JSON serializable",
+  "cause": "NumPy bool from endpoint scope comparisons retained in nested scope_checks",
+  "primary_solver_and_histories_modified": false,
+  "remedy": "cast scope booleans and NumPy scalar JSON handler"
+}

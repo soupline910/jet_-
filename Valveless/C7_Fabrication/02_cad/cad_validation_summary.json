@@ -1,0 +1,41 @@
+{
+  "schema": "c7_cad_validation_summary_v1",
+  "master_sha256": "8ca402aa73bad6076f3a043d9ae8d182d15407c93b94ac2c8b6397743f480146",
+  "revision": "C7-VL-MC-S15-R1",
+  "status": "PASS_NOMINAL_DIGITAL_GEOMETRY",
+  "executed_generator_source_hashes_still_match": {
+    "parameters.py": true,
+    "geometry.py": true,
+    "export_cad.py": true,
+    "generate.py": true,
+    "blender_exports.py": true,
+    "glb_reader.py": true,
+    "verify_glb.py": true
+  },
+  "exact_step_readback_pass": true,
+  "analytic_geometry_pass": true,
+  "fresh_blender_reopen_pass": true,
+  "full_glb_oriented_triangle_comparison_pass": true,
+  "analytic_chord_bound_pass": true,
+  "preview_visual_qa_pass": true,
+  "test_runs": {
+    "root_current_master_suite": {
+      "passed": 19,
+      "failed": 0,
+      "receipt": "../07_release/jobs/CAD_TESTS_MASTER_R1.json"
+    },
+    "analytic_chord_unit_suite": {
+      "passed": 4,
+      "failed": 0,
+      "log": "logs/chord_bound_green.log"
+    }
+  },
+  "physical_part_count": 8,
+  "fluid_wall_and_computational_mouth_roles_separate": true,
+  "unit_conversion": "STEP mm *0.001=Blender/GLB SI m; invert recorded Y-up rotation once",
+  "maximum_chord_bound_including_export_budget_mm": 0.008987696656314974,
+  "finite_trimmed_face_hausdorff": "NOT_ASSESSED",
+  "independent_verification": "See ../06_verification; producer checks are not labeled independent execution.",
+  "fabrication_process_released": false,
+  "functional_hot_engine_released": false
+}

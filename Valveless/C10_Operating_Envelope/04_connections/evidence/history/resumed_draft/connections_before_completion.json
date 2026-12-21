@@ -1,0 +1,777 @@
+{
+  "schema_version": 1,
+  "revision": "C10-D-R1",
+  "fixed_gates": "PLAN_KO.md",
+  "status": "DOCUMENTARY_COMPARISON_CONDITIONAL_NO_PURCHASE_NO_HOT_RELEASE",
+  "actual_required_fuel_kg_s": null,
+  "actual_chamber_pressure_trace": null,
+  "actual_hardware_temperature_trace": null,
+  "full_chain_assembled_and_tested": false,
+  "full_chain_documentary_fit": false,
+  "threads": {
+    "G3_8_RH": {
+      "designation": "G 3/8; ISO 228-1 parallel (standard interpretation of OEM G mark)",
+      "tpi": 19,
+      "pitch_mm": 1.3368421052631578,
+      "direction": "RH (no LH suffix; delivered label/drawing still check)",
+      "nominal_male_diameter_reference_mm": 16.66,
+      "reference_only_not_inspection_tolerance": true,
+      "seal_principle": "thread is retention; separate matching sealing element/seat required",
+      "source_ids": [
+        "D08",
+        "D04"
+      ]
+    },
+    "G3_8_LH": {
+      "designation": "G 3/8 LH; parallel left-hand gas ball-cone family",
+      "tpi": 19,
+      "pitch_mm": 1.3368421052631578,
+      "direction": "LH",
+      "thread_pitch_is_standard_mapping_not_measured": true,
+      "seal_principle": "OEM LPG ball-cone family, internal taper in coupling nut; exact cone angle/radius/seal drawing not recovered",
+      "source_ids": [
+        "D02",
+        "D08",
+        "C9_H03",
+        "C9_H12"
+      ]
+    },
+    "NPT1_8": {
+      "designation": "1/8-27 NPT, ASME B1.20.1",
+      "tpi": 27,
+      "pitch_mm": 0.9407407407407407,
+      "direction": "RH standard convention; actual item drawing check",
+      "tapered": true,
+      "thread_angle_deg": 60,
+      "seal_principle": "tapered threads + compatible specified thread sealant; seat/washer does not substitute",
+      "source_ids": [
+        "D08",
+        "D04",
+        "C9_B02"
+      ]
+    },
+    "NPT3_8": {
+      "designation": "3/8-18 NPT, ASME B1.20.1",
+      "tpi": 18,
+      "pitch_mm": 1.411111111111111,
+      "direction": "RH",
+      "tapered": true,
+      "thread_angle_deg": 60,
+      "seal_principle": "tapered threads + compatible specified thread sealant",
+      "source_ids": [
+        "D08",
+        "D04"
+      ]
+    },
+    "GOK_KombA": {
+      "designation": "W21.8 x 1/14 LH; EN16129 G.5",
+      "tpi": 14,
+      "pitch_mm": 1.8142857142857143,
+      "direction": "LH",
+      "sex": "coupling nut (female thread)",
+      "seat": "exact drawing/inner pin and supplied seal not confirmed by text",
+      "seal": "PA appears in adjacent text row; not assigned as confirmed exact SKU seal",
+      "source_ids": [
+        "C9_H05",
+        "C9_H03"
+      ]
+    },
+    "DK305_inlet": {
+      "designation": "L-W22.5-14山",
+      "tpi_from_designation": 14,
+      "pitch_mm_if_14TPI": 1.8142857142857143,
+      "sex": null,
+      "seat": null,
+      "seal": null,
+      "source_ids": [
+        "C9_H06"
+      ]
+    },
+    "DK305_outlet": {
+      "designation": "L-M16 x 1.5",
+      "pitch_mm": 1.5,
+      "direction": "LH",
+      "sex": null,
+      "seat": null,
+      "seal": null,
+      "source_ids": [
+        "C9_H06"
+      ]
+    }
+  },
+  "components": [
+    {
+      "id": "C_ACTUAL",
+      "manufacturer": null,
+      "sku": null,
+      "role": "composition-verified propane vapor source and cylinder valve",
+      "pressure_rating_bar": null,
+      "temperature_range_C": null,
+      "ports": [
+        {
+          "id": "out",
+          "designation": null,
+          "sex": null,
+          "seat": null,
+          "seal": null
+        }
+      ],
+      "LPG_evidence": "actual cylinder/valve/vapor withdrawal/composition missing",
+      "dynamic_evidence": null,
+      "landed_price_KRW": null,
+      "source_ids": [
+        "C9_H13"
+      ],
+      "selection": "MISSING_AS_BUILT_INPUT"
+    },
+    {
+      "id": "R_GOK",
+      "manufacturer": "GOK",
+      "sku": "M50-V 01 542 16 / 0154216",
+      "role": "wide-range conditional LPG regulator",
+      "pressure_rating_bar": 16,
+      "outlet_nominal_bar": [
+        0.5,
+        4
+      ],
+      "minimum_inlet_note": "p >= pd +1.5bar; pd nominal versus loaded unresolved",
+      "temperature_range_C": null,
+      "temperature_note": "C03 is researching current exact manual; C9 inherited page has -20..+50C ambient family; delivered scope must match",
+      "ports": [
+        {
+          "id": "in",
+          "thread_ref": "GOK_KombA"
+        },
+        {
+          "id": "out",
+          "designation": "G3/8 LH-KN",
+          "thread_ref": "G3_8_LH",
+          "sex": "male",
+          "seat": "ball nipple / mating internal cone family; exact angle/radius not recovered",
+          "seal": "not thread-sealed"
+        }
+      ],
+      "LPG_evidence": "manufacturer vapor LPG use, exact article identified",
+      "dynamic_evidence": "12kg/h nominal; no load/droop/lock-up/transient/reverse curve recovered",
+      "display_price": {
+        "value": 69.9,
+        "currency": "EUR",
+        "tax": "German19%VAT included",
+        "scope": "foreign displayed price excludes shipping; not KRW landed"
+      },
+      "landed_price_KRW": null,
+      "source_ids": [
+        "C9_H03",
+        "C9_H04",
+        "C9_H05",
+        "C9_H15",
+        "D02"
+      ],
+      "selection": "CONDITIONAL_NO_DOMESTIC_CYLINDER_FIT"
+    },
+    {
+      "id": "H_GOK",
+      "manufacturer": "GOK",
+      "sku": "0450200 / 04 502 00",
+      "role": "regulated-side rubber hose",
+      "pressure_rating_bar": 10,
+      "temperature_range_C": [
+        -30,
+        70
+      ],
+      "temperature_scope": "manufacturer PS10bar rubber-hose family manual04 40050d06.2022; exact0450200rubber6.3mm/L1.5m agrees with productpage; deliverytag/variant must be checked",
+      "inside_diameter_mm": 6.3,
+      "length_m": 1.5,
+      "ports": [
+        {
+          "id": "in",
+          "thread_ref": "G3_8_LH",
+          "sex": "female coupling nut",
+          "seat": "internal cone family",
+          "seal": "seat seal; no G-thread seal assumption"
+        },
+        {
+          "id": "out",
+          "thread_ref": "G3_8_LH",
+          "sex": "female coupling nut",
+          "seat": "internal cone family",
+          "seal": "seat seal; exact cone geometry not recovered"
+        }
+      ],
+      "LPG_evidence": "manual LPG gas phase; explicitly forbids unregulated cylinder-direct and liquid-phase use",
+      "dynamic_evidence": "no installed pulse/thermal-cycle or reverse qualification",
+      "landed_price_KRW": null,
+      "source_ids": [
+        "C9_H12",
+        "D01",
+        "D02"
+      ],
+      "selection": "CONDITIONAL_COLD_REGULATED_SIDE"
+    },
+    {
+      "id": "V_BURKERT",
+      "manufacturer": "Bürkert",
+      "sku": "6027 PO19 article322103",
+      "role": "normally closed24VDC gas automatic shutoff",
+      "pressure_rating_bar": 6,
+      "pressure_scope": "0..6bar gasDC exact ordering row; do not transfer10barAC or15barNBR",
+      "medium_temperature_range_C": [
+        0,
+        125
+      ],
+      "ambient_maximum_C": 55,
+      "internal_seals": "FKM/FKM; not automatically a pipe-port seal",
+      "ports": [
+        {
+          "id": "in",
+          "thread_ref": "G3_8_RH",
+          "sex": "female",
+          "seat": null,
+          "seal": "mating adapter/seal not specified"
+        },
+        {
+          "id": "out",
+          "thread_ref": "G3_8_RH",
+          "sex": "female",
+          "seat": null,
+          "seal": "mating adapter/seal not specified"
+        }
+      ],
+      "LPG_evidence": "gas-family1..3 family media; exactPO19fuel-gas variant; delivered approval/label required",
+      "dynamic_evidence": "family closing50..80ms/openDC20..30ms at catalogfootnote20C6baroutlet; no actual propane reverse/oscillation data",
+      "LPG_mass_curve": null,
+      "landed_price_KRW": null,
+      "source_ids": [
+        "C9_H11"
+      ],
+      "selection": "CONDITIONAL_COLD_SHUTOFF_NOT_FLAME_ARRESTOR"
+    },
+    {
+      "id": "A_RS",
+      "manufacturer": "Swagelok",
+      "sku": "SS-6-A-6RS",
+      "role": "candidate G3/8male-to3/8FNPT transition",
+      "material": "316SS",
+      "ambient_catalog_pressure_psig": 5800,
+      "ambient_catalog_pressure_bar": 400,
+      "pressure_scope": "catalog MS01-147 ambient rating, total interface rating limited by weaker mate, gasket, temperature and sealant",
+      "body_material_maximum_C": 537,
+      "assembly_temperature_note": "537C is fitting material only. Proposed RS-FKM gasket family −15..204C and NPTsealant may impose lower limits.",
+      "ports": [
+        {
+          "id": "g",
+          "thread_ref": "G3_8_RH",
+          "sex": "male",
+          "seat": "straight shoulder for RS gasket; requires proper counterface",
+          "seal": "candidate SS-6-RS-2V; Burkert counterface suitability unresolved"
+        },
+        {
+          "id": "npt",
+          "thread_ref": "NPT3_8",
+          "sex": "female",
+          "seal": "specified compatible tapered-thread sealant required"
+        }
+      ],
+      "reference_dimensions_catalog_mm": {
+        "A": 35.8,
+        "B": 11.9,
+        "C": 21.8,
+        "E": 7.9
+      },
+      "dimensions_note": "catalog letter dimensions only; no port spotface/engagement inferred from extraction",
+      "LPG_evidence": "numeric fitting data; no exact assembled LPG approval or propane chemical-compatibility guarantee recovered",
+      "dynamic_evidence": null,
+      "landed_price_KRW": null,
+      "source_ids": [
+        "D04",
+        "D05",
+        "D08"
+      ],
+      "selection": "EXACT_SKU_IDENTIFIED_BURKERT_SEAL_PENDING"
+    },
+    {
+      "id": "G_RS",
+      "manufacturer": "Swagelok",
+      "sku": "SS-6-RS-2V",
+      "role": "candidate3/8RSbonded gasket",
+      "material": "stainless outer/FKMinner",
+      "temperature_range_C": [
+        -15,
+        204
+      ],
+      "temperature_scope": "MS01-147 RS-FKM gasket family; exact item confirmsSS/FKM; not proof of a Burkertcounterface",
+      "ports": [],
+      "LPG_evidence": "exact item gas/fluid general description only; actual fuel compatibility and compression/counterface required",
+      "dynamic_evidence": null,
+      "landed_price_KRW": null,
+      "source_ids": [
+        "D04",
+        "D06"
+      ],
+      "selection": "EXACT_SEAL_SKU_COUNTERFACE_PENDING"
+    },
+    {
+      "id": "A_RB",
+      "manufacturer": "Swagelok",
+      "sku": "SS-6-RB-2",
+      "role": "candidate3/8MNPT-to1/8FNPT reducing bushing",
+      "material": "316SS",
+      "ambient_catalog_pressure_psig": 9200,
+      "ambient_catalog_pressure_bar": 633,
+      "pressure_scope": "MS01-147316SSambient; no assembly rating implied",
+      "body_material_maximum_C": 537,
+      "assembly_temperature_note": "limited by sealant and mated components; no assembled LPG hot rating recovered",
+      "ports": [
+        {
+          "id": "male",
+          "thread_ref": "NPT3_8",
+          "sex": "male",
+          "seal": "specified compatible tapered-thread sealant"
+        },
+        {
+          "id": "female",
+          "thread_ref": "NPT1_8",
+          "sex": "female",
+          "seal": "specified compatible tapered-thread sealant"
+        }
+      ],
+      "LPG_evidence": "standard thread/material data; not product-specific LPG/transient approval",
+      "dynamic_evidence": null,
+      "landed_price_KRW": null,
+      "source_ids": [
+        "D04",
+        "D07",
+        "D08"
+      ],
+      "selection": "EXACT_SKU_THREAD_MATCH_ONLY"
+    },
+    {
+      "id": "B28",
+      "manufacturer": "O'Keefe Controls",
+      "sku": "B-28-SS",
+      "role": "cold interchangeable calibration restrictor",
+      "material": "303SS",
+      "bore_mm": 0.7112,
+      "Cv_catalog": 0.018,
+      "pressure_rating_psig": 4000,
+      "temperature_range_C": null,
+      "ports": [
+        {
+          "id": "in",
+          "thread_ref": "NPT1_8",
+          "sex": "male",
+          "seal": "LPG/temperature-compatible specified thread sealant required"
+        },
+        {
+          "id": "out",
+          "thread_ref": "NPT1_8",
+          "sex": "male",
+          "seal": "LPG/temperature-compatible specified thread sealant required"
+        }
+      ],
+      "LPG_evidence": "manufacturer propane conversion0.80 fromair; not fullassembly LPGhot qualification",
+      "dynamic_evidence": "Generic per-bore steadyair table; bidirectional usable does not establish equalCd or reverse/flameblocking",
+      "display_price": {
+        "value": 25.95,
+        "currency": "$ symbol (ISO currency unspecified)",
+        "scope": "foreign display; USD budget assumption only; excludes delivery/tax/customcalibration"
+      },
+      "landed_price_KRW": null,
+      "source_ids": [
+        "C9_B02",
+        "C9_G01",
+        "C9_P02",
+        "C9_P03",
+        "C9_P04"
+      ],
+      "selection": "CONDITIONAL_COLD_CALIBRATION_NOT_HOT_TIP"
+    },
+    {
+      "id": "B39",
+      "manufacturer": "O'Keefe Controls",
+      "sku": "B-39-SS",
+      "role": "cold interchangeable calibration restrictor",
+      "material": "303SS",
+      "bore_mm": 0.9906,
+      "Cv_catalog": 0.033,
+      "pressure_rating_psig": 4000,
+      "temperature_range_C": null,
+      "ports": [
+        {
+          "id": "in",
+          "thread_ref": "NPT1_8",
+          "sex": "male",
+          "seal": "LPG/temperature-compatible specified thread sealant required"
+        },
+        {
+          "id": "out",
+          "thread_ref": "NPT1_8",
+          "sex": "male",
+          "seal": "LPG/temperature-compatible specified thread sealant required"
+        }
+      ],
+      "LPG_evidence": "manufacturer propane conversion0.80 fromair; not fullassembly LPGhot qualification",
+      "dynamic_evidence": "Generic per-bore steadyair table; bidirectional usable does not establish equalCd or reverse/flameblocking",
+      "display_price": {
+        "value": 25.95,
+        "currency": "$ symbol (ISO currency unspecified)",
+        "scope": "foreign display; USD budget assumption only; excludes delivery/tax/customcalibration"
+      },
+      "landed_price_KRW": null,
+      "source_ids": [
+        "C9_B03",
+        "C9_G01",
+        "C9_P02",
+        "C9_P03",
+        "C9_P04"
+      ],
+      "selection": "CONDITIONAL_COLD_CALIBRATION_NOT_HOT_TIP"
+    },
+    {
+      "id": "B55",
+      "manufacturer": "O'Keefe Controls",
+      "sku": "B-55-SS",
+      "role": "cold interchangeable calibration restrictor",
+      "material": "303SS",
+      "bore_mm": 1.397,
+      "Cv_catalog": 0.068,
+      "pressure_rating_psig": 4000,
+      "temperature_range_C": null,
+      "ports": [
+        {
+          "id": "in",
+          "thread_ref": "NPT1_8",
+          "sex": "male",
+          "seal": "LPG/temperature-compatible specified thread sealant required"
+        },
+        {
+          "id": "out",
+          "thread_ref": "NPT1_8",
+          "sex": "male",
+          "seal": "LPG/temperature-compatible specified thread sealant required"
+        }
+      ],
+      "LPG_evidence": "manufacturer propane conversion0.80 fromair; not fullassembly LPGhot qualification",
+      "dynamic_evidence": "Generic per-bore steadyair table; bidirectional usable does not establish equalCd or reverse/flameblocking",
+      "display_price": {
+        "value": 25.95,
+        "currency": "$ symbol (ISO currency unspecified)",
+        "scope": "foreign display; USD budget assumption only; excludes delivery/tax/customcalibration"
+      },
+      "landed_price_KRW": null,
+      "source_ids": [
+        "C9_B05",
+        "C9_G01",
+        "C9_P02",
+        "C9_P03",
+        "C9_P04"
+      ],
+      "selection": "CONDITIONAL_COLD_CALIBRATION_NOT_HOT_TIP"
+    },
+    {
+      "id": "R_DK",
+      "manufacturer": "대광",
+      "sku": "DK305",
+      "role": "lower-pressure budget quote comparison",
+      "outlet_nominal_MPa": [
+        0.01,
+        0.1
+      ],
+      "outlet_nominal_bar": [
+        0.1,
+        1
+      ],
+      "capacity_catalog": "2000L/h at0.05MPa; L standard/actual/T unspecified",
+      "pressure_rating_bar": null,
+      "temperature_range_C": null,
+      "ports": [
+        {
+          "id": "in",
+          "thread_ref": "DK305_inlet"
+        },
+        {
+          "id": "out",
+          "thread_ref": "DK305_outlet"
+        }
+      ],
+      "LPG_evidence": "manufacturer exactLPGregulator; actualvalve/seat/approval/matinghose pending",
+      "dynamic_evidence": "no droop/lock-up/hot/inletmin/reverse data",
+      "korean_display_price_ex_VAT_KRW": 39100,
+      "korean_price_incl_assumed10pctVAT_and_basic_shipping_KRW": 46010,
+      "landed_price_KRW": null,
+      "source_ids": [
+        "C9_H06",
+        "C9_H07"
+      ],
+      "selection": "CONDITIONAL_LOW_PRESSURE_PRICE_CANDIDATE"
+    },
+    {
+      "id": "M_ALT",
+      "manufacturer": "Swagelok",
+      "sku": "SS-2MG4",
+      "role": "bounded metering alternative to fixedTypeB",
+      "material": "316SS",
+      "ports": [
+        {
+          "id": "in",
+          "thread_ref": "NPT1_8",
+          "sex": "female",
+          "seal": "specified compatible thread sealant"
+        },
+        {
+          "id": "out",
+          "thread_ref": "NPT1_8",
+          "sex": "female",
+          "seal": "specified compatible thread sealant"
+        }
+      ],
+      "temperature_range_C": [
+        -23,
+        204
+      ],
+      "temperature_scope": "exact productpage; standardstainlessMseriesFKMseal/bodyO-rings",
+      "working_pressure_psig_family": 1000,
+      "working_pressure_bar_family": 68.9,
+      "adjustment_downstream_limit_psig_family": 500,
+      "adjustment_downstream_limit_bar_family": 34.4,
+      "Cv_max": 0.03,
+      "shutoff_rated": false,
+      "air_flow_family_points": {
+        "temperature_C": 20,
+        "pressure_drop_to_atmosphere_psi": [
+          10,
+          50,
+          100
+        ],
+        "standard_L_min": [
+          9.3,
+          25.4,
+          42.4
+        ],
+        "scope": "Mseriescatalog maximum flow; not suppliedpartcalibration nor propane curve; standard volume pressure not recovered"
+      },
+      "LPG_evidence": "explicit exact-propane compatibility not recovered in boundedsearch; no substitute by generalFKMchart",
+      "dynamic_evidence": "nitrogen shell test family; no realpropaneoscillatoryreverse/hot-engine qualification",
+      "landed_price_KRW": null,
+      "display_price": null,
+      "source_ids": [
+        "D09",
+        "D10"
+      ],
+      "selection": "BETTER_DOCUMENTED_NUMERIC_T_ALTERNATIVE_PENDING_PROPANE_COST_FLOW"
+    },
+    {
+      "id": "J_ALT",
+      "manufacturer": "RIEGLER",
+      "sku": "155103 / BE.20.4,5",
+      "role": "bounded actualpropane burnerinsert alternative",
+      "material": "brass",
+      "ports": [
+        {
+          "id": "in",
+          "designation": "M20x1.0 IT",
+          "sex": "female perITnotation",
+          "pitch_mm": 1,
+          "seat": null,
+          "seal": null
+        }
+      ],
+      "maximum_operating_pressure_bar": 1.5,
+      "consumption_kg_h": 0.05,
+      "consumption_basis": "manufacturer singlevalue with no correspondingloadedpressure/Tcurve recovered",
+      "temperature_range_C": null,
+      "LPG_evidence": "exactgas_type_propane",
+      "dynamic_evidence": null,
+      "landed_price_KRW": null,
+      "source_ids": [
+        "D11"
+      ],
+      "selection": "REJECT_HOT_AND_ENGINE_SELECTION_INSUFFICIENT_DATA"
+    }
+  ],
+  "interfaces": [
+    {
+      "id": "J01",
+      "from": "C_ACTUAL.out",
+      "to": "R_GOK.in",
+      "status": "MISSING_INPUT_NO_DIRECT_FIT",
+      "reason": "actualdomesticvalveunknown; W21.8LH GOKversus domesticcatalogW22.5LH cannot be assumed identical",
+      "needed": "actualvalveSKU/stamp, gasphasewithdrawal, vendorsectiondrawing ofsex/threadpitch/seat/nose/seal andpressure/T; inspect identification photos/measurements through qualified technician",
+      "source_ids": [
+        "C9_H03",
+        "C9_H05",
+        "C9_H06",
+        "C9_H13",
+        "C9_H14"
+      ]
+    },
+    {
+      "id": "J02",
+      "from": "R_GOK.out",
+      "to": "H_GOK.in",
+      "status": "DOCUMENTARY_FAMILY_MATCH_SEAT_DETAIL_PENDING",
+      "reason": "G3/8LHmaleKN toG3/8LHcouplingnut; ball-cone family confirmed, exactseatgeometry/material/assemblyspec/actualtagnotyetmatched",
+      "needed": "deliveredmanual/drawing that pairs0154216and0450200 coneangle/radius/sealcontactandrequiredassemblymethod; actualhosepressure/Ttag",
+      "source_ids": [
+        "D01",
+        "D02",
+        "C9_H03",
+        "C9_H12"
+      ]
+    },
+    {
+      "id": "J03_REJECT",
+      "from": "H_GOK.out",
+      "to": "V_BURKERT.in",
+      "status": "REJECT_DIRECT_CONNECTION",
+      "reason": "femaleLHcouplingnut andfemaleG(RH)port: wrongsex, oppositethreadhand anddifferentsealarchitecture",
+      "needed": "exactmaleLHball-cone-to-compatiblevalveconnector pathwithallintermediateSKU/seat/seal/pressure/T; genericG3/8nipplenotadequate",
+      "source_ids": [
+        "C9_H12",
+        "C9_H11",
+        "D02",
+        "D08"
+      ]
+    },
+    {
+      "id": "J03_CANDIDATE",
+      "from": "H_GOK.out",
+      "to": "V_BURKERT.in",
+      "status": "ADAPTER_PATH_INCOMPLETE",
+      "reason": "OEMGOKoffersG3/8LHmale-to8mmpipesocketfamilybutexact3/8SKUwasnotrecoverablefromproducttable; url1404000 belongsdisplayed1/4variant andisnotassignedto3/8. Then8mmcompression-toG3/8valvecounterfacestillunselected.",
+      "needed": "OEMexactG3/8LHmalecounterpartSKU+drawing; pipeOD/wall/material/finishandcompressioncomponents; exactmaleG3/8adapterwithmatchingportseal. Do notmixproprietaryferrules.",
+      "source_ids": [
+        "D03",
+        "D02",
+        "C9_H11"
+      ]
+    },
+    {
+      "id": "J04",
+      "from": "V_BURKERT.out",
+      "to": "A_RS.g+G_RS",
+      "status": "THREAD_MATCH_ONLY_COUNTERFACE_PENDING",
+      "reason": "G3/8RHfemale toG3/8RHmale exists; RSshouldersealneedscorrectannularflatland/spotfaceandthreadengagementon6027port. G-threadaloneisnotgas-tight.",
+      "needed": "Bürkert322103portsection/counterbore/spotfaceflatness+roughness/landwidth, permittedsealpartandadapterengagement; verifyFKMpropane+temperaturecompatibility",
+      "source_ids": [
+        "C9_H11",
+        "D04",
+        "D05",
+        "D06",
+        "D08"
+      ]
+    },
+    {
+      "id": "J05",
+      "from": "A_RS.npt",
+      "to": "A_RB.male",
+      "status": "STANDARD_THREAD_MATCH_PENDING_SEAL_AND_ASSEMBLY",
+      "reason": "3/8FNPT to3/8MNPT isstandardmatch; actualapprovedsealant/torque-engagement/leakqualificationnotselected",
+      "needed": "exactsealantSKUapprovedforactualpropanecompositionandmeasuredtemperature; assemblerworkinstructionandpressurequalificationofwholechain",
+      "source_ids": [
+        "D04",
+        "D05",
+        "D07",
+        "D08"
+      ]
+    },
+    {
+      "id": "J06",
+      "from": "A_RB.female",
+      "to": "one_of_B28_B39_B55.in",
+      "status": "STANDARD_THREAD_MATCH_PENDING_SEAL_AND_ASSEMBLY",
+      "reason": "1/8FNPT to1/8MNPT standardmatch; metertemperatureunknownandsealantnotselected",
+      "needed": "sealantSKU/temperaturerating; exactmeterassemblytemperaturefromOEMandactualcoldblockT; flowingpropane calibration",
+      "source_ids": [
+        "D04",
+        "D07",
+        "D08",
+        "C9_B02",
+        "C9_B03",
+        "C9_B05"
+      ]
+    },
+    {
+      "id": "J07",
+      "from": "one_of_B28_B39_B55.out",
+      "to": "new_cold_line_or_hot_lance",
+      "status": "MISSING_DESIGN_AND_PRODUCT",
+      "reason": "1/8MNPT outletknown; downstreamunion/tube/lance/retainingsealnotdefined. C7P007/P008closedserviceportnotfuelpath.",
+      "needed": "C03newinterfacegeometryandmetalpressure/temperaturedesign; lineID/lengthandjointSKU; completeassembledflowcalibrationandhotreversepressuretestspecification",
+      "source_ids": [
+        "C9_B02",
+        "C9_B03",
+        "C9_B05"
+      ]
+    },
+    {
+      "id": "J08_REJECT",
+      "from": "new_fuel_line",
+      "to": "C7_P007_P008",
+      "status": "REJECT_REPURPOSE_OF_CAPPED_SERVICE_STUB",
+      "reason": "originalcoldcappedservicepartsarenotanoperationalinjector/lanceinterface",
+      "needed": "separaterevisiondrawingandqualification; preserveC7original",
+      "source_ids": []
+    },
+    {
+      "id": "J09",
+      "from": "C_ACTUAL.out",
+      "to": "R_DK.in",
+      "status": "DOMESTIC_FAMILY_CANDIDATE_PENDING_ACTUAL_VALVE",
+      "reason": "DK305L-W22.5-14山matchesdomesticcatalogfamilyonly, notactualsex/seat/seal",
+      "needed": "actualvalveandDKinletsectiondrawings; vaporservicecompatibility; inletpressure/Tandloadedcurve",
+      "source_ids": [
+        "C9_H06",
+        "C9_H14"
+      ]
+    },
+    {
+      "id": "J10_REJECT",
+      "from": "R_DK.out",
+      "to": "H_GOK.in",
+      "status": "REJECT_DIRECT_CONNECTION",
+      "reason": "L-M16x1.5 versusG3/8LH19TPI(1.3368mm): differentdiameterandpitch",
+      "needed": "manufacturercompatibleexacthoseassemblyandendconnectiondrawings; noneidentified",
+      "source_ids": [
+        "C9_H06",
+        "C9_H12",
+        "D08"
+      ]
+    },
+    {
+      "id": "J11_ALT",
+      "from": "candidate_NPT_cold_line",
+      "to": "M_ALT.in/out",
+      "status": "CONDITIONAL_ALTERNATIVE_PENDING_MEDIA_AND_COST",
+      "reason": "exact1/8FNPTportsand−23..204Cassemblyrangeimproved; explicitpropanescope/actualflowandpriceunresolved",
+      "needed": "actualpropanecompatibilityandMseriesflowcalibration; newmatingNPTmaleSKUandline; separateNCshutoffremains",
+      "source_ids": [
+        "D09",
+        "D10"
+      ]
+    }
+  ],
+  "decisions": {
+    "best_verified_hot_full_chain": null,
+    "best_verified_budget_full_chain": null,
+    "cold_calibration_reference": "O'Keefe B28/B39/B55 retain conditionalperboreairreference; no needtopurchaseall",
+    "numeric_temperature_metering_alternative": "SS-2MG4 is real −23..204C, Cvmax0.03,1/8FNPT but LPG/cost/dynamic/unidentifieddemand preventsreplacementselection",
+    "widest_documented_regulator_candidate": "GOK0154216 onlyconditional; domesticcylinderjointunclosed; pdmeaningunresolved",
+    "budget_candidate": "DK305 maybelessexpensivebutonly0.1..1barnominal; noassumedextensionto4bar",
+    "exact_adapter_candidates": [
+      "SS-6-A-6RS",
+      "SS-6-RS-2V",
+      "SS-6-RB-2"
+    ],
+    "exact_adapters_are_not_full_chain_approval": true,
+    "rejected_shortcuts": [
+      "LHHosefemale→RHvalvefemale directly",
+      "Gthreadsealbythreadalone",
+      "assignGOK1404000to3/8variant",
+      "1/8NPT→BSPwithoutidentifiedadapter",
+      "bodymaterial537C→FKMsealedassembly537C",
+      "catalogsteadyair→actualpropanehighfrequencyqualification",
+      "P007/P008→hotfuelinjector"
+    ]
+  }
+}

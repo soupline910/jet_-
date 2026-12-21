@@ -1,0 +1,7 @@
+FoamFile
+{ version 2.0; format ascii; class dictionary; object controlDict; }
+application rhoPimpleFoam;
+startFrom startTime;startTime 0;stopAt endTime;endTime 0.0002;deltaT 2e-06;
+writeControl timeStep;writeInterval 1;purgeWrite 0;
+writeFormat ascii;writePrecision 17;writeCompression off;timePrecision 12;
+runTimeModifiable false;adjustTimeStep no;

@@ -1,0 +1,117 @@
+{
+  "schema": "c7_independent_findings_v1",
+  "phase": "FROZEN_MASTER_AND_INITIAL_PATTERN_REVIEW",
+  "findings": [
+    {
+      "id": "C7-IV-001",
+      "severity": "BLOCKER",
+      "gate": "HOT-FUEL/HOT-FUNCTION",
+      "release_scope": "functional_hot_engine",
+      "status": "OPEN_MISSING_INPUT",
+      "evidence": [
+        "Valveless/C5_Integrated_Pulsejet/shared/parameters.json:combustion_thermal.fuel.identity=null",
+        "Valveless/C5_Integrated_Pulsejet/shared/parameters.json:combustion_thermal.fuel.atomizer",
+        "Valveless/C6_Verification/REPORT_KO.md:VALVELESS_HOT_AUTONOMOUS=MISSING_INPUT",
+        "Valveless/C6_Verification/REPORT_KO.md:VALVELESS_THRUST_LIFE=MISSING_INPUT"
+      ],
+      "implication": "A complete functioning hot engine and its performance are unverified",
+      "required_fix": "Actual fuel, delivery, mission acceptance and operational systems, followed by applicable hot-cycle/performance evidence; keep explicit unreleased status",
+      "blocks_nominal_body_CAD": false,
+      "producer_response": null,
+      "recheck_evidence": null
+    },
+    {
+      "id": "C7-IV-002",
+      "severity": "MAJOR",
+      "gate": "HOT-LOAD/BOM",
+      "release_scope": "fabrication_process",
+      "status": "OPEN_MISSING_INPUT",
+      "evidence": [
+        "Valveless/C5_Integrated_Pulsejet/shared/parameters.json:combustion_thermal.thermal.property_provenance",
+        "Valveless/C6_Verification/geometry/REPORT_KO.md:actual hardware FE/thermal stress/life=MISSING_INPUT"
+      ],
+      "implication": "Geometry cannot establish hot wall/weld life, forming capability or manufacturing quality",
+      "required_fix": "Freeze actual material/product form, process tolerances, forming route, weld/joint/inspection, restraints and load cycles, with applicable verification evidence",
+      "blocks_nominal_body_CAD": false,
+      "producer_response": null,
+      "recheck_evidence": null
+    },
+    {
+      "id": "C7-IV-003",
+      "severity": "OBSERVATION",
+      "gate": "BASIS/CENTRELINE",
+      "release_scope": "measurement_provenance",
+      "status": "OPEN_DISCLOSURE_REQUIRED",
+      "evidence": [
+        "Valveless/C7_Fabrication/00_basis/BASELINE.json:scope",
+        "Valveless/C5_Integrated_Pulsejet/shared/parameters.json:provenance_policy"
+      ],
+      "implication": "Nominal dimensions must not be labelled measured or guaranteed as-built dimensions",
+      "required_fix": "Consistently label nominal, mesh-derived, literature and measured values; any real measurement needs method/instrument/date/specimen/uncertainty",
+      "blocks_nominal_body_CAD": false,
+      "producer_response": null,
+      "recheck_evidence": null
+    },
+    {
+      "id": "C7-IV-004",
+      "severity": "MAJOR",
+      "gate": "THICKNESS/FLAT",
+      "release_scope": "nominal_body_definition",
+      "status": "SOURCE_DECISION_ADDRESSED_CAD_RECHECK_PENDING",
+      "evidence": [
+        "Valveless/C7_Fabrication/06_verification/independent_reference_results.json:nominal_reference.cone_thickness_and_ideal_development"
+      ],
+      "implication": "A radial 1 mm cone offset would contradict a 1 mm normal sheet callout",
+      "required_fix": "Freeze normal thickness, neutral surface, end trims and butt-joint convention if 1 mm sheet is selected; quantify gas-path changes",
+      "blocks_nominal_body_CAD": false,
+      "producer_response": "Frozen master C7-VL-MC-S1-R0 declares exact normal cone offsets, X-normal end trims, geometric midsurface and explicit outer-rim steps",
+      "recheck_evidence": "independent_master_results.json:65 source checks PASS; independent_patterns_results.json:76 raw pattern checks PASS; final STEP thickness/section readback pending"
+    },
+    {
+      "id": "C7-IV-005",
+      "severity": "MINOR",
+      "gate": "FLAT/DOCUMENT",
+      "release_scope": "digital_pattern_contract",
+      "status": "CLOSED_RECHECKED",
+      "evidence": [
+        "Initial raw DXF layers CUT_NOMINAL/BLANK_TRIM/NOTES disagreed with master.fabrication.flat_pattern_layers",
+        "history/independent_patterns_results_9b069a927e0da324.json:initial raw-file hashes and contour audit"
+      ],
+      "implication": "Layer names used to select machine/reference paths could be inconsistent",
+      "required_fix": "Align raw path layers and catalog to frozen master",
+      "blocks_nominal_body_CAD": false,
+      "producer_response": "Manufacturing regenerated paths with NET_GEOMETRY/TRIM_ALLOWANCE/TEXT and aligned catalog",
+      "recheck_evidence": "independent_patterns_results.json: raw DXF layer membership checked against frozen master;76 geometry checks PASS"
+    },
+    {
+      "id": "C7-IV-006",
+      "severity": "MINOR",
+      "gate": "DOCUMENT",
+      "release_scope": "pattern_legibility",
+      "status": "CLOSED_RECHECKED",
+      "evidence": [
+        "Initial inlet_cone.svg and rear_cone.svg check-bar text extended beyond page; Inkscape text bounds recorded in preserved initial independent_patterns_results receipt"
+      ],
+      "implication": "Print calibration instructions were clipped",
+      "required_fix": "Place complete check-bar instructions within canvas",
+      "blocks_nominal_body_CAD": false,
+      "producer_response": "Manufacturing moved and shortened the check-bar note and wrapped long notes",
+      "recheck_evidence": "independent_patterns_results.json: fresh Inkscape bounds show0 clipped text items across all5 SVGs"
+    },
+    {
+      "id": "C7-IV-007",
+      "severity": "MINOR",
+      "gate": "THICKNESS/DOCUMENT",
+      "release_scope": "wall_callout_scope",
+      "status": "SOURCE_DISCLOSURE_ADDRESSED_DRAWING_RECHECK_PENDING",
+      "evidence": [
+        "master.fabrication.wall_nominal_mm=1 but master.service_interface OD6/ID3 implies P007 radial wall1.5mm"
+      ],
+      "implication": "A blanket1mm wall callout could misdescribe the retained service stub",
+      "required_fix": "Explicitly identify P007 as1.5mm exception and P008 axial1mm in downstream drawing/BOM",
+      "blocks_nominal_body_CAD": false,
+      "producer_response": "Manufacturing proposal and drawing_pattern_catalog.other_parts now identify P007 OD6/ID3 wall1.5 exception",
+      "recheck_evidence": "independent_master_results.json:analytic_reference.parts.P007.normal_thickness_mm=1.5; final drawing/BOM recheck pending"
+    }
+  ]
+}

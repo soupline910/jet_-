@@ -1,0 +1,80 @@
+{
+  "revision": "C10-FEED-R2-JSON-SERIALIZATION-ONLY",
+  "status": "FROZEN_READY_FOR_ROOT_SERIAL_PILOT",
+  "heavy_solver_executed_by_author": false,
+  "preflight_status": "PASS",
+  "sources_sha256": {
+    "/workspace/rocket-planer/Valveless/C9_Component_Selection/04_system_simulation/results_r0/properties.json": "2e9607b7d88901699c95708de436cf19f10bbe1d3740da12fc668012087c6d84",
+    "/workspace/rocket-planer/Valveless/C9_Component_Selection/04_system_simulation/results_r0/catalog_models.json": "9daa0b00b86bff2bde24e0001d0e250f2b1a70b3f0b211fa59a346c0514e3536",
+    "/workspace/rocket-planer/Valveless/C9_Component_Selection/01_injector_catalog/air_curves.json": "2e6fa29d7f123d22a6d0540debd340658dd3170e046d0b9afa9806cb370b5f86",
+    "/workspace/rocket-planer/Valveless/C9_Component_Selection/04_system_simulation/input_proposal.json": "bd64beae37a7d5ec5be9fea05490eb1eec773f59c2537e62a825a226c79a5ade",
+    "/workspace/rocket-planer/Valveless/C10_Operating_Envelope/02_feed_transient/inputs.json": "082a2b688c18cd911759204e837dc8052d51b59e950df5d336cac9ddc1bc5f4f",
+    "/workspace/rocket-planer/Valveless/C10_Operating_Envelope/02_feed_transient/gates.json": "ae2e6f79f3fa679427e286ae0d0d451d4b5dc7d8fb729b7b20747ff8da3ba800",
+    "/workspace/rocket-planer/Valveless/C10_Operating_Envelope/02_feed_transient/MODEL_PLAN_KO.md": "8122a2618b38b0c53414115a222a1b9aad63d3f490c09d667b26ef4f67128750",
+    "/workspace/rocket-planer/Valveless/C10_Operating_Envelope/02_feed_transient/check_preflight.py": "6b100499599b16cb2faa4b420aa16c446ec95a2954fbe2c0fd89973bb758f7b7",
+    "/workspace/rocket-planer/Valveless/C10_Operating_Envelope/00_basis/common_parameters.json": "97d609dc57f54d1a244efed78118b35069c32d69d47b9ec2ad329d8c0e346434",
+    "/workspace/rocket-planer/Valveless/C10_Operating_Envelope/02_feed_transient/run_feed_transient.py": "994cc2100ef9dbeea0fcc4840ba4cbfce40b28b7e2c6e082b89385fc40a8f6aa"
+  },
+  "pilot_command": [
+    "/workspace/.venvs/rocket-c8/bin/python",
+    "07_release/run_job.py",
+    "--seconds",
+    "180",
+    "--estimated-memory-gib",
+    ".5",
+    "--estimated-output-gib",
+    ".02",
+    "b02_pilot_r2",
+    "--",
+    "/workspace/.venvs/rocket-c8/bin/python",
+    "02_feed_transient/run_feed_transient.py",
+    "--phase",
+    "pilot",
+    "--out",
+    "02_feed_transient/results_pilot_r2"
+  ],
+  "campaign_command_after_pilot_review": [
+    "/workspace/.venvs/rocket-c8/bin/python",
+    "07_release/run_job.py",
+    "--seconds",
+    "1800",
+    "--estimated-memory-gib",
+    ".5",
+    "--estimated-output-gib",
+    ".20",
+    "b02_campaign_r2",
+    "--",
+    "/workspace/.venvs/rocket-c8/bin/python",
+    "02_feed_transient/run_feed_transient.py",
+    "--phase",
+    "campaign",
+    "--out",
+    "02_feed_transient/results_campaign_r2"
+  ],
+  "pilot_limits": {
+    "wall_s": 180,
+    "accepted_steps_total": 200,
+    "wave_steps": 100,
+    "network_steps": 100
+  },
+  "resource_estimate_unmeasured": {
+    "pilot_wall_s": 10,
+    "campaign_wall_s": 900,
+    "incremental_RSS_MiB": 512,
+    "pilot_output_MiB": 20,
+    "campaign_output_MiB": 180,
+    "library_threads": 1
+  },
+  "planned_case_count": 46,
+  "planned_refinement_count": 12,
+  "comparison_targets_are_not_imposed_flow_kg_s": [
+    0.00025,
+    0.0005,
+    0.0012
+  ],
+  "numerical_status": "PENDING_OUTPUT",
+  "actual_engine_status": "MISSING_INPUT",
+  "editing_policy": "No edits to these frozen inputs/code while queued or running. Propose next revision to root first.",
+  "physical_inputs_revision": "C10-FEED-R1-PREAUDIT-BOOKKEEPING",
+  "changes_from_R1": "Uniform strict JSON conversion for file and stdout; NumPy boolean/scalar/array/complex conversion and nonfinite rejection tested. No equations, case definitions, physical inputs or gate values changed."
+}

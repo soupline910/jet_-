@@ -1,0 +1,92 @@
+{
+  "revision": "A01_R0_PRERUN",
+  "master_expected_sha256": "8ca402aa73bad6076f3a043d9ae8d182d15407c93b94ac2c8b6397743f480146",
+  "master_source": "Valveless/C7_Fabrication/01_parameters/master.json",
+  "ambient_p_Pa_abs": 101325.0,
+  "R_J_kg_K": 287.05,
+  "gamma": 1.4,
+  "property_scope": "ideal dry-air sensitivity only; constant gamma and R at every stated temperature; not composition-resolved hot products",
+  "profiles_K": {
+    "cold_air_293": [
+      293.15,
+      293.15,
+      293.15,
+      293.15,
+      293.15,
+      293.15
+    ],
+    "uniform_air_600": [
+      600.0,
+      600.0,
+      600.0,
+      600.0,
+      600.0,
+      600.0
+    ],
+    "uniform_air_900": [
+      900.0,
+      900.0,
+      900.0,
+      900.0,
+      900.0,
+      900.0
+    ],
+    "uniform_air_1200": [
+      1200.0,
+      1200.0,
+      1200.0,
+      1200.0,
+      1200.0,
+      1200.0
+    ],
+    "nonuniform_A": [
+      293.15,
+      450.0,
+      900.0,
+      600.0,
+      600.0,
+      600.0
+    ],
+    "nonuniform_B": [
+      293.15,
+      600.0,
+      1200.0,
+      900.0,
+      900.0,
+      600.0
+    ]
+  },
+  "profile_order": [
+    "intake_straight",
+    "intake_transition",
+    "chamber",
+    "rear_transition",
+    "return_bend",
+    "tail"
+  ],
+  "end_mass_alpha": {
+    "pressure_release": 0.0,
+    "unflanged_low_ka": 0.6133,
+    "infinitely_flanged_low_ka": 0.8216
+  },
+  "end_model_scope": "reactive inertance only; no radiation resistance, mutual radiation or background flow; same alpha at both mouths; exterior inertance is not internal CAD gas volume",
+  "requested_modes": 4,
+  "scan_f_Hz": {
+    "min": 0.0001,
+    "max": 2500.0,
+    "step": 0.5
+  },
+  "cone_equal_volume_cells_per_cone": [
+    8,
+    16,
+    32,
+    64
+  ],
+  "mode_shape_samples_per_part": 121,
+  "pressure_scale_probe": 1.2,
+  "actual_chamber_pressure_Pa_abs": null,
+  "actual_pressure_amplitude_Pa": null,
+  "actual_fresh_air_kg_s": null,
+  "actual_required_fuel_kg_s": null,
+  "actual_hot_temperature_profile_K": null
+}

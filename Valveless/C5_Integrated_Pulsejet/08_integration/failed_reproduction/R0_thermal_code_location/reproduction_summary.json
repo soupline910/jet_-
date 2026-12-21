@@ -1,0 +1,37 @@
+{
+  "parameters_sha256": "abb802ff587a17f38d548d365171625064bcc04f59b475b85d60a0306cccaafa",
+  "engine_kind": "valveless",
+  "output": "/workspace/work/p5/root_reproduction/Valveless",
+  "execution_status": "FAIL",
+  "note": "Execution completion is separate from scientific gates; FAIL/INSUFFICIENT in reproduced results are preserved.",
+  "stages": [
+    {
+      "stage": "system",
+      "command": [
+        "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python",
+        "/workspace/rocket-planer/Valveless/C5_Integrated_Pulsejet/02_system/acoustic_network.py",
+        "--parameters",
+        "/workspace/rocket-planer/Valveless/C5_Integrated_Pulsejet/shared/parameters.json",
+        "--out",
+        "/workspace/work/p5/root_reproduction/Valveless/system"
+      ],
+      "exit_code": 0,
+      "wall_seconds": 76.68798756599426
+    },
+    {
+      "stage": "thermal",
+      "command": [
+        "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python",
+        "/workspace/rocket-planer/Valveless/C5_Integrated_Pulsejet/05_combustion_thermal/combustion_thermal_model.py",
+        "--parameters",
+        "/workspace/rocket-planer/Valveless/C5_Integrated_Pulsejet/shared/parameters.json",
+        "--acoustic-dir",
+        "/workspace/work/p5/root_reproduction/Valveless/system",
+        "--out",
+        "/workspace/work/p5/root_reproduction/Valveless/thermal"
+      ],
+      "exit_code": 1,
+      "wall_seconds": 0.14576244354248047
+    }
+  ]
+}

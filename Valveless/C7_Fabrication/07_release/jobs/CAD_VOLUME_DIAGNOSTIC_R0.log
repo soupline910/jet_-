@@ -1,0 +1,56 @@
+{
+  "master_sha256": "5adbf2ca6ae907b9981a5b7ec6bb808f1223be3f0bb75e996c4f7e158dfb1447",
+  "expected_analytic_fluid_mm3": 8034030.722300691,
+  "independent_verifier_expected_mm3": 8034030.7223007,
+  "service_quadrature": {
+    "chamber_hole_removed_mm3": 28.28430954360556,
+    "stub_outer_intrusion_displaces_main_gas_mm3": 55.98045264313646,
+    "complete_stub_lumen_volume_mm3": 183.7831702350029,
+    "fluid_delta_mm3": 127.80271759186644,
+    "quadrature": "64 point Gauss-Legendre after y=r*sin(theta); analytic primitive integrand"
+  },
+  "integration_hypothesis": "CadQuery default volume uses non-adaptive OCCT overload; trimmed cylinder intersection may need adaptive integration. No geometry/tolerance gate changed.",
+  "shapes": {
+    "fluid": {
+      "default_volume_mm3": 8034031.33928914,
+      "adaptive_volumes_mm3": {
+        "1e-08": 8034030.722300035,
+        "1e-10": 8034030.722300606,
+        "1e-12": 8034030.722300603,
+        "1e-14": 8034030.722300604
+      },
+      "valid": true,
+      "solid_count": 1,
+      "default_minus_analytic_mm3": 0.61698844935745,
+      "adaptive_minus_analytic_mm3": {
+        "1e-08": -6.556510925292969e-07,
+        "1e-10": -8.475035429000854e-08,
+        "1e-12": -8.754432201385498e-08,
+        "1e-14": -8.66129994392395e-08
+      }
+    },
+    "main_bore": {
+      "default_volume_mm3": 8033902.919583098,
+      "adaptive_volumes_mm3": {
+        "1e-08": 8033902.919582361,
+        "1e-10": 8033902.919583098,
+        "1e-12": 8033902.919583099,
+        "1e-14": 8033902.919583097
+      },
+      "valid": true,
+      "solid_count": 1
+    },
+    "P001": {
+      "default_volume_mm3": 106471.72856040229,
+      "adaptive_volumes_mm3": {
+        "1e-08": 106471.70664713532,
+        "1e-10": 106471.70664713578,
+        "1e-12": 106471.70664713578,
+        "1e-14": 106471.70664713625
+      },
+      "valid": true,
+      "solid_count": 1
+    }
+  },
+  "elapsed_seconds": 0.5256237240000701
+}

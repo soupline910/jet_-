@@ -1,0 +1,49 @@
+{
+  "revision": "C10-R1-SHARED-SENSITIVITY",
+  "authority": "root only",
+  "geometry_source": "Valveless/C7_Fabrication/01_parameters/master.json",
+  "geometry_sha256": "8ca402aa73bad6076f3a043d9ae8d182d15407c93b94ac2c8b6397743f480146",
+  "SI_units": true,
+  "ambient_p_Pa_abs": 101325,
+  "ambient_T_K": 293.15,
+  "candidate_fuel": "composition-verified propane vapor",
+  "actual_fuel_composition": null,
+  "actual_required_fuel_kg_s": null,
+  "actual_chamber_pressure_trace": null,
+  "actual_hot_gas_temperature_trace": null,
+  "actual_tip_metal_temperature_trace": null,
+  "engine_mass_optimization": false,
+  "budget_target_KRW": 500000,
+  "C9_restrictor_candidates": [
+    "B-28-SS",
+    "B-39-SS",
+    "B-55-SS"
+  ],
+  "C9_regulator_candidate": "GOK M50-V 01 542 16",
+  "actual_regulator_pd_reference": "UNRESOLVED_nominal_vs_loaded",
+  "as_built_data_available": false,
+  "candidate_geometry_or_sensitivity_is_not_actual_measurement": true,
+  "shared_lance_sensitivity": {
+    "status": "DESIGN_CHOICE_NOT_HARDWARE_SPEC",
+    "bore_m": 0.004,
+    "wall_m": 0.001,
+    "exposed_length_m": 0.05,
+    "cold_standoff_length_m": [
+      0.1,
+      0.3,
+      0.5
+    ],
+    "total_length_m": [
+      0.15,
+      0.35,
+      0.55
+    ],
+    "mean_flow_comparison_kg_s": [
+      0.00025,
+      0.0005,
+      0.0012
+    ],
+    "flow_is_not_actual_demand": true,
+    "temperature_coupling_between_modules": "NOT_CLOSED_UNLESS_EXPLICITLY_SOLVED"
+  }
+}

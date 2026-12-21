@@ -1,0 +1,429 @@
+{
+  "baseline_commit": "4074f119b0a5ab248ac49bd7eab3a0234c9f9a41",
+  "parameters_path": "Valved/C5_Integrated_Pulsejet/shared/parameters.json",
+  "parameters_sha256": "d630e9327610a5fa5f3f35a21a99c85a76565dac515d06cd6e14ccb84904b959",
+  "created_utc": "2026-10-23T15:28:56.250591+00:00",
+  "source_assumption_ledger": [
+    {
+      "id": "ambient",
+      "path": "system.ambient",
+      "classification": "ASSUMED_SCENARIO",
+      "value": {
+        "p0_Pa": 101325.0,
+        "T0_K": 293.15,
+        "R_J_kgK": 287.05,
+        "gamma": 1.4,
+        "cp_J_kgK": 1004.675,
+        "provenance": "design_choice_standard_cold_reference_not_site_measurement"
+      },
+      "measured": false,
+      "affected_QOI": [
+        "cold pressure/velocity/energy",
+        "network eigenvalues"
+      ]
+    },
+    {
+      "id": "candidate_identity",
+      "path": "candidates",
+      "classification": "DESIGN_VARIANT",
+      "value": [
+        "minimum_change",
+        "acoustic_layout",
+        "baseline_proxy"
+      ],
+      "measured": false,
+      "limit": "baseline_proxy remains reconstructed proxy; no promotion to original complete hardware"
+    },
+    {
+      "id": "fuel",
+      "path": "combustion_thermal.fuel",
+      "classification": "MISSING_INPUT + ASSUMED_SCENARIOS",
+      "value": {
+        "identity": null,
+        "identity_provenance": "unknown",
+        "LHV_J_kg_scenarios": [
+          42000000,
+          43000000,
+          44000000
+        ],
+        "density_kg_m3_scenarios": [
+          760,
+          800,
+          840
+        ],
+        "values_provenance": "choice: liquid hydrocarbon surrogate sensitivity; not actual fuel",
+        "dynamic_viscosity_Pa_s": null,
+        "kinematic_viscosity_m2_s": null,
+        "temperature_K": null,
+        "atomizer": {
+          "manufacturer": null,
+          "model": null,
+          "flow_pressure_curve": null,
+          "SMD_m": null,
+          "Dv90_m": null,
+          "spray_angle_deg": null
+        },
+        "mean_chemical_power_W_scenarios": [
+          1000,
+          5000,
+          10000
+        ],
+        "burn_fraction_scenarios": [
+          0.7,
+          0.9,
+          0.98
+        ],
+        "external_heat_fraction_of_released_scenarios": [
+          0,
+          0.1,
+          0.3
+        ]
+      },
+      "measured": false,
+      "affected_QOI": [
+        "chemistry",
+        "spray",
+        "flame anchoring/response",
+        "autonomous hot cycle",
+        "fuel consumption"
+      ]
+    },
+    {
+      "id": "wall",
+      "path": "combustion_thermal.thermal",
+      "classification": "ASSUMED_SCENARIO",
+      "value": {
+        "ambient_K": 293.15,
+        "local_gas_temperature_K_scenarios": [
+          900,
+          1300,
+          1700
+        ],
+        "gas_heat_transfer_W_m2K_scenarios": [
+          30,
+          100,
+          300
+        ],
+        "external_heat_transfer_W_m2K_scenarios": [
+          10,
+          25,
+          50
+        ],
+        "effective_hot_radiation_emissivity_scenarios": [
+          0.1,
+          0.3,
+          0.6
+        ],
+        "outer_emissivity": 0.6,
+        "material_k_W_mK": 15,
+        "material_rho_kg_m3": 8000,
+        "material_cp_J_kgK": 500,
+        "material_alpha_per_K": 1.7e-05,
+        "material_E_Pa": 200000000000,
+        "material_nu": 0.3,
+        "insulation_m_scenarios": [
+          0,
+          0.005,
+          0.01
+        ],
+        "insulation_k_W_mK": 0.1,
+        "property_provenance": "choice: constant-property diagnostic only; no certified wall alloy or hot allowable"
+      },
+      "measured": false,
+      "limit": "gas boundary T differs from solved metal T; generic constant wall properties are not material lot/hot allowables"
+    },
+    {
+      "id": "flame_response",
+      "path": "system.forced_heat_release",
+      "classification": "IMPOSED_FORCING_ASSUMPTION",
+      "value": {
+        "status": "separate_harmonic_small_signal_sensitivity_no_mean_combustion_or_feedback",
+        "amplitude_W": 10.0,
+        "phase_deg": [
+          -180.0,
+          -90.0,
+          0.0,
+          90.0,
+          180.0
+        ],
+        "frequency_ratio_to_passive_fundamental": [
+          0.8,
+          1.0,
+          1.2
+        ],
+        "cycles": 20,
+        "pressure_ratio_limit": 0.05
+      },
+      "measured": false,
+      "limit": "10W external harmonic response is not measured flame transfer function or mean fuel supply"
+    },
+    {
+      "id": "cold_geometry",
+      "path": "cold_cfd",
+      "classification": "NUMERICAL_SURROGATE",
+      "value": {
+        "geometry": "straightened_axisymmetric_fixed_open",
+        "selected_candidate": "minimum_change",
+        "excluded_physics": [
+          "combustion",
+          "spray",
+          "hot_walls",
+          "fuel_service_dead_leg",
+          "structural_motion",
+          "radiation",
+          "viscous_no_slip_wall_boundary_layer",
+          "six_port_bank",
+          "reed",
+          "stop_hardware"
+        ]
+      },
+      "measured": false,
+      "limit": "actual six ports/reed/seat/stop replaced by fixed-open sleeve"
+    },
+    {
+      "id": "bench_validation",
+      "classification": "MISSING_MEASUREMENTS",
+      "value": null,
+      "measured": false,
+      "limit": "no same-candidate pressure/flow/heat/reed/thrust/endurance data acquired in this campaign"
+    },
+    {
+      "id": "historic_mission",
+      "path": "historical_targets",
+      "classification": "HISTORICAL_UNCONFIRMED",
+      "value": {
+        "total_mass_kg": 30,
+        "speed_m_s": 15,
+        "duration_s": 600,
+        "budget_KRW": 500000,
+        "status": "historical_not_reconfirmed_current_acceptance",
+        "missing": [
+          "acceleration_time",
+          "rolling_resistance",
+          "drag_area",
+          "budget_scope",
+          "test_site_conditions"
+        ]
+      },
+      "current_acceptance": null,
+      "limit": "no assumed acceleration time/drag; no speed-to-thrust conversion"
+    },
+    {
+      "id": "valve",
+      "path": "valve",
+      "classification": "DESIGN_CHOICES + LITERATURE_RT_REFERENCE + UNCALIBRATED_COEFFICIENTS",
+      "value": {
+        "schema": "C5_pulsejet_reed_screening_v1",
+        "status": "conditional_not_manufacturing_release",
+        "created_before_simulation": "2026-10-22",
+        "scope": "Six synchronous independent reeds, first Euler-Bernoulli mode, one-way prescribed pressure; no hot FSI or engine operating claim",
+        "gas": {
+          "p_ambient_Pa": 101325.0,
+          "T_ambient_K": 293.15,
+          "T_chamber_K": 293.15,
+          "R_J_kgK": 287.05,
+          "gamma": 1.4
+        },
+        "material": {
+          "name": "Alleima 7C27Mo2 compressor valve steel numerical reference",
+          "E_Pa": 210000000000.0,
+          "rho_kg_m3": 7700.0,
+          "E_temperature_C": 20,
+          "source_id": "S1",
+          "lot_certificate_present": false,
+          "hot_allowable_Pa": null
+        },
+        "baseline": {
+          "count": 6,
+          "width_m": 0.014,
+          "free_length_m": 0.03,
+          "clamp_length_m": 0.008,
+          "thickness_m": 0.000152,
+          "port_width_m": 0.012,
+          "port_length_m": 0.024,
+          "port_start_m": 0.003,
+          "stop_lift_m": 0.003,
+          "initial_gap_m": 0.0,
+          "preload_pressure_Pa": 0.0,
+          "damping_ratio": 0.03,
+          "restitution": 0.0,
+          "discharge_coefficient": 0.65,
+          "leakage_area_total_m2": 1e-07
+        },
+        "cad_layout_m": {
+          "seat_center_x": 0.09,
+          "seat_thickness": 0.0015,
+          "seat_downstream_x": 0.09075,
+          "axis_y": 0.0,
+          "axis_z": 0.185,
+          "reed_y_centers": [
+            -0.019,
+            0.0,
+            0.019
+          ],
+          "clamp_z_ranges": [
+            [
+              0.142,
+              0.15
+            ],
+            [
+              0.182,
+              0.19
+            ]
+          ],
+          "free_z_ranges": [
+            [
+              0.15,
+              0.18
+            ],
+            [
+              0.19,
+              0.22
+            ]
+          ],
+          "port_z_ranges": [
+            [
+              0.153,
+              0.177
+            ],
+            [
+              0.193,
+              0.217
+            ]
+          ],
+          "stop_inner_x": 0.093902,
+          "stop_post_offset_y": 0.009
+        },
+        "alternatives": {
+          "single_wide_flapper": {
+            "count": 1,
+            "width_m": 0.04,
+            "free_length_m": 0.06,
+            "thickness_m": 0.000203,
+            "port_width_m": 0.036,
+            "port_length_m": 0.054,
+            "port_start_m": 0.003,
+            "stop_lift_m": 0.003
+          },
+          "thin_custom": {
+            "thickness_m": 0.0001
+          },
+          "thick_standard": {
+            "thickness_m": 0.000203
+          },
+          "short_standard": {
+            "free_length_m": 0.024,
+            "port_length_m": 0.018,
+            "stop_lift_m": 0.002
+          },
+          "supplier_thin_tolerance": {
+            "thickness_m": 0.000147
+          },
+          "supplier_thick_tolerance": {
+            "thickness_m": 0.000157
+          }
+        },
+        "benchmark": {
+          "description": "Imposed laboratory numerical forcing only, not chamber prediction and not fed into A",
+          "frequency_Hz": 150.0,
+          "pressure_difference_amplitude_Pa": 5000.0,
+          "cycles": 20,
+          "retained_cycles": 10,
+          "requested_steps_s": [
+            4e-05,
+            2e-05,
+            1e-05
+          ]
+        },
+        "sensitivity": {
+          "damping_ratio": [
+            0.01,
+            0.1
+          ],
+          "restitution": [
+            0.2
+          ],
+          "preload_pressure_Pa": [
+            20.0,
+            100.0
+          ],
+          "leakage_area_total_m2": [
+            1e-08,
+            1e-06
+          ],
+          "discharge_coefficient": [
+            0.5,
+            0.8
+          ]
+        },
+        "predeclared_gates": {
+          "energy_relative_residual_max": 1e-06,
+          "interface_mass_enthalpy_relative_residual_max": 1e-12,
+          "time_refinement_metric_relative_difference_max": 0.02,
+          "fem_first_frequency_relative_error_max": 0.002,
+          "spatial_modal_relative_difference_max": 0.0001,
+          "linear_mode_tip_over_length_max": 0.05,
+          "hot_fatigue_release": "INSUFFICIENT_without_temperature_load_spectrum_surface_process_lot_and_contact_validation",
+          "self_running_FSI": "INSUFFICIENT_one_way_prescribed_pressure_only"
+        }
+      },
+      "measured": false,
+      "limit": "Cd/leakage/damping/restitution/preload, liquid interaction and hot properties lack same-valve calibration; linear stop tip/L=0.10 outside0.05 limit"
+    },
+    {
+      "id": "stop_joint_intent",
+      "classification": "MISSING_ASSEMBLY_INTENT_AFTER_COMPLETED_GEOMETRY_AUDIT",
+      "source": "Valved/C6_Verification/geometry/stop_overlap_exact.json",
+      "finding": "4physicaladjacentstop pairs overlappositively ineach4candidate/state;20mmwidth19mmpitch",
+      "missing": "shared hardware/weld/assembly interpretation, not absent supplied CAD",
+      "affected_QOI": [
+        "actualnonlinearstop/contact FE",
+        "loadpath",
+        "fluid/solid role partition"
+      ],
+      "physical_modification": false
+    }
+  ],
+  "measurement_requests": [
+    {
+      "id": "cold_pressure_flow",
+      "same_candidate_conditions": "same complete actual gas path, ambient, temperature and specified valve state",
+      "observables": "synchronized chamber/each mouth pressure and signed bidirectional mass/volume transport; absolute/gauge reference and mouth normals",
+      "uncertainty": "static accuracy, dynamic gain/phase, channel time offset, bidirectional-flow calibration, sampling/filtering and frequency range",
+      "connects_QOI": "finite-window p/U, reflection/radiation, signed mass and energy/impulse; calibration and independent validation datasets separated"
+    },
+    {
+      "id": "fuel_injector",
+      "observables": "actual fuel composition/T/viscosity/LHV; injector manufacturer/model, pressure-flow law, droplet distribution/SMD/Dv90/spray angle, evaporation/wetting evidence",
+      "uncertainty": "fuel batch, pressure/flow calibration, distribution repeatability, mechanism validity domain",
+      "connects_QOI": "species/chemical/latent-heat conservation, ignition/flame time scales and mean fuel supply"
+    },
+    {
+      "id": "thermal",
+      "observables": "separate gas and metal temperatures, exterior heat transfer/radiation, actual wall/reed alloy and lot, supports/welds",
+      "uncertainty": "sensor thermal response/bias, surface emissivity, property temperature ranges",
+      "connects_QOI": "CHT, thermal drift, expansion/stress; no direct gas-T to metal-T mapping"
+    },
+    {
+      "id": "flame",
+      "observables": "same-geometry synchronized pressure and calibrated heat-release surrogate, mean fuel/air supply, forcing removal state",
+      "uncertainty": "proxy validity, response phase/gain, nonlinear saturation and initial-condition variability",
+      "connects_QOI": "autonomous growth/saturation and heat-loss balance; positive Rayleigh correlation alone insufficient"
+    },
+    {
+      "id": "actual_reed",
+      "observables": "actual leaf/seat/pocket/clamp/stop dimensions and leakage; modal test; upstream/downstream pressure, each-leaf displacement/contact histories and signed flow vs pressure",
+      "uncertainty": "dimensional tolerances, displacement/phase calibration, Cd/leakage/damping/contact-law identification and hold-out validation",
+      "connects_QOI": "nonlinear contact, swept volume/traction work, one-port coupon then conditional six-port coupling"
+    }
+  ],
+  "actual_measurements_in_campaign": [],
+  "physical_test_execution": false,
+  "hot_branch": {
+    "execution": "MISSING_INPUT",
+    "numerical": "NOT_ASSESSED",
+    "model_applicability": "UNDETERMINED",
+    "experimental_validation": "NOT_AVAILABLE",
+    "reason": "actual fuel/injector/flame response/thermal boundaries absent; conditional scalar computations completed separately"
+  }
+}

@@ -1,0 +1,245 @@
+{
+  "schema": "valveless_C7_nominal_fabrication_definition_v1",
+  "revision": "C7-VL-MC-S1-R0",
+  "frozen_utc": "2026-10-30T07:27:23.665447+00:00",
+  "authority": "root; single nominal dimensional source; root change record required",
+  "status": "NOMINAL_BODY_DESIGN_FOR_FABRICATION_REVIEW",
+  "release": {
+    "as_built_measurements_available": false,
+    "physical_build_guaranteed": false,
+    "fabrication_process_released": false,
+    "functional_hot_engine_released": false
+  },
+  "units": {
+    "geometry": "mm",
+    "calculations": "SI",
+    "STEP": "mm",
+    "Blender_and_GLTF": "m",
+    "drawing": "mm"
+  },
+  "coordinate": {
+    "handedness": "right",
+    "X": "engine axis; both mouths outward +X",
+    "Y": "lateral",
+    "Z": "up",
+    "datum_A": "z=200 main centerline plane",
+    "datum_B": "y=-90 chamber/intake centerline plane",
+    "datum_C": "x=125 U tangent/joint plane",
+    "datum_notes": "Analytic design datums; actual fixture alignment and measurement inspection required."
+  },
+  "source": {
+    "C5_variant": "minimum_change",
+    "parameters_path": "Valveless/C5_Integrated_Pulsejet/shared/parameters.json",
+    "parameters_sha256": "abb802ff587a17f38d548d365171625064bcc04f59b475b85d60a0306cccaafa",
+    "nominal_gas_dimensions_preserved": true,
+    "existing_faceted_mesh_not_identical_to_exact_BRep": true
+  },
+  "user_requirements": {
+    "confirmed_total_cart_mass_kg": 30,
+    "confirmed_speed_m_s": 15,
+    "confirmed_duration_s": 600,
+    "budget_target_KRW": 500000,
+    "budget_preference": "Prefer less; only limited increase possible; hard maximum not supplied",
+    "fuel_identity": null,
+    "acceleration_time_s": null,
+    "rolling_resistance": null,
+    "drag_area_m2": null,
+    "equipment": [
+      "TIG/argon welder",
+      "lathe",
+      "sheet cutter"
+    ],
+    "external_processing": "possible within available budget; no quote yet",
+    "provenance": "Current user replies: fuel undecided; mission maintained and only small budget increase possible."
+  },
+  "gaspath": {
+    "chamber": {
+      "part_id": "P001",
+      "inner_diameter_mm": 112.0,
+      "x0_mm": 170.0,
+      "x1_mm": 470.0,
+      "y_mm": -90.0,
+      "z_mm": 200.0
+    },
+    "rear_transition": {
+      "part_id": "P002",
+      "inner_diameter_x0_mm": 59.0,
+      "inner_diameter_x1_mm": 112.0,
+      "x0_mm": 125.0,
+      "x1_mm": 170.0,
+      "y_mm": -90.0,
+      "z_mm": 200.0
+    },
+    "return_bend": {
+      "part_id": "P003",
+      "inner_diameter_mm": 59.0,
+      "centerline_radius_mm": 90.0,
+      "angle_deg": 180.0,
+      "junction_x_mm": 125.0,
+      "center_y_mm": 0.0,
+      "center_z_mm": 200.0,
+      "half_space": "X<=125",
+      "endpoint_y_mm": [
+        -90.0,
+        90.0
+      ]
+    },
+    "tail": {
+      "part_id": "P004",
+      "inner_diameter_mm": 59.0,
+      "x0_mm": 125.0,
+      "x1_mm": 1400.0,
+      "y_mm": 90.0,
+      "z_mm": 200.0
+    },
+    "intake_transition": {
+      "part_id": "P005",
+      "inner_diameter_x0_mm": 112.0,
+      "inner_diameter_x1_mm": 39.0,
+      "x0_mm": 470.0,
+      "x1_mm": 540.0,
+      "y_mm": -90.0,
+      "z_mm": 200.0
+    },
+    "intake_straight": {
+      "part_id": "P006",
+      "inner_diameter_mm": 39.0,
+      "x0_mm": 540.0,
+      "x1_mm": 720.0,
+      "y_mm": -90.0,
+      "z_mm": 200.0
+    }
+  },
+  "fabrication": {
+    "wall_nominal_mm": 1.0,
+    "wall_convention": "NORMAL_TO_SHEET; cylinders/torus normal=radial; cones exact normal offset then x-normal trim",
+    "cone_radial_increment_formula": "t*sqrt(1+(delta_inner_radius/axial_length)^2)",
+    "cone_outer_rim_step": "Retained, explicitly dimensioned; align inner bore. Process qualification remains required.",
+    "material_candidate": "310S / UNS S31008 / EN 1.4845",
+    "material_status": "PROPOSED_NOT_HOT_QUALIFIED; substitution requires revision",
+    "material_density_kg_m3_at_20C": 7800.0,
+    "material_density_source": "Outokumpu Therma datasheet Table14 as archived by manufacturing specialist; nominal mass only",
+    "bend_process": "single continuous 180deg mandrel return bend, custom quote required",
+    "bend_parts": 1,
+    "bend_substitution": "two true90deg bends only after separate joint/quote review; no segmented elbow substitution in this revision",
+    "sheet_nominal_purchased_thickness_mm": 1.0,
+    "sheet_measured_thickness_mm": null,
+    "structural_minimum_wall_mm": null,
+    "neutral_fraction": 0.5,
+    "neutral_fraction_status": "geometric midsurface only; actual forming neutral shift and shrinkage uncalibrated",
+    "trim_allowance_mm": 3.0,
+    "kerf_mm": null,
+    "weld_root_gap_mm": null,
+    "weld_shrinkage_mm": null,
+    "cone_end_trim": "form then finish both ends at stated X-normal planes",
+    "flat_pattern_layers": [
+      "NET_GEOMETRY",
+      "TRIM_ALLOWANCE",
+      "DIMENSIONS",
+      "TEXT"
+    ],
+    "flat_pattern_release": "NOMINAL_REFERENCE_NOT_MACHINE_READY_UNTIL_STOCK_KERF_AND_WELD_COUPON_CONFIRMED"
+  },
+  "service_interface": {
+    "enabled": true,
+    "role": "CAPPED_COLD_SERVICE_GEOMETRY; NOT_INJECTOR",
+    "working_fuel_injector": false,
+    "stub_part_id": "P007",
+    "cap_part_id": "P008",
+    "axis": "+Z",
+    "axis_x_mm": 245.0,
+    "axis_y_mm": -90.0,
+    "outer_diameter_mm": 6.0,
+    "inner_diameter_mm": 3.0,
+    "tip_z_mm": 254.0,
+    "end_z_mm": 280.0,
+    "cap_z0_mm": 280.0,
+    "cap_z1_mm": 281.0,
+    "cap_diameter_mm": 6.0,
+    "nominal_chamber_hole_diameter_mm": 6.0,
+    "preservation": "Hold C5 absolute tip/end/cap positions; new exterior stand-off23mm. Do not apply old20mm exterior-length rule to thinner wall.",
+    "hole_and_joint_status": "Nominal zero-gap fitted model; production fit/root gap from coupon, not assumed",
+    "fuel_and_igniter_ports": "No operational nozzle/igniter selected; do not reinterpret cold stub as operating injector"
+  },
+  "parts": [
+    {
+      "id": "P001",
+      "name": "chamber",
+      "quantity": 1
+    },
+    {
+      "id": "P002",
+      "name": "rear_transition",
+      "quantity": 1
+    },
+    {
+      "id": "P003",
+      "name": "return_bend",
+      "quantity": 1
+    },
+    {
+      "id": "P004",
+      "name": "tail",
+      "quantity": 1
+    },
+    {
+      "id": "P005",
+      "name": "intake_transition",
+      "quantity": 1
+    },
+    {
+      "id": "P006",
+      "name": "intake_straight",
+      "quantity": 1
+    },
+    {
+      "id": "P007",
+      "name": "cold_service_stub",
+      "quantity": 1
+    },
+    {
+      "id": "P008",
+      "name": "cold_service_cap",
+      "quantity": 1
+    }
+  ],
+  "proposed_cold_tolerances": {
+    "status": "review_targets_not_thermal_or_acoustic_qualification",
+    "chamber_id_plus_minus": 0.5,
+    "inlet_id_plus_minus": 0.3,
+    "tail_id_plus_minus": 0.3,
+    "chamber_length_plus_minus": 0.5,
+    "inlet_length_plus_minus": 0.5,
+    "tail_length_plus_minus": 1.0,
+    "cone_axial_length_plus_minus": 0.5,
+    "straight_end_squareness_mm_per_100mm": 0.5,
+    "straight_axis_straightness_over_tail_mm": 1.0,
+    "assembly_mouth_axial_position_plus_minus": 2.0,
+    "bend_clr_plus_minus": 1.0,
+    "bend_angle_plus_minus_deg": 0.5,
+    "bend_leg_spacing_plus_minus": 1.0,
+    "bend_id_mean_plus_minus": 0.5,
+    "bend_ovality_max_percent": 2.0,
+    "bend_id_minimum_recording_target": 58.5,
+    "joint_internal_mismatch_max": 0.2,
+    "joint_root_projection_recording_target_max": 0.2,
+    "joint_internal_mismatch_and_root_projection_status": "cold_geometry_target_only_not_weld_code_acceptance_or_hot_life_proof",
+    "service_axis_position_plus_minus": 0.5
+  },
+  "support": {
+    "status": "INTERFACE_AND_THERMAL_COMPLIANCE_CONCEPT_ONLY; no cart/support load release",
+    "reference_x_mm": 308.0,
+    "tail_support_reference_x_mm": 952.0,
+    "mount_loads_N": null,
+    "travel_mm": null,
+    "concept": "Chamber axial reference; tail permits axial and lateral thermal growth. No thin-wall weld-on tabs or rigid two-ended lock without separate verification."
+  },
+  "hold_points": [
+    "Actual fuel and injector characteristic; operating supply/backpressure and hot mass/energy balance",
+    "Actual pressure/metal-temperature/load histories and alloy/weld/creep/fatigue qualification",
+    "U bend quote, availability, post-form wall/ovality and stock requirements",
+    "Stock thickness/kerf/seam-shrinkage coupon before machine-ready flat cutting",
+    "Cart load/drag/acceleration and support travel/strength",
+    "Hot autonomous operation/thrust/duration not established by C6 cold wedge energy gate"
+  ]
+}

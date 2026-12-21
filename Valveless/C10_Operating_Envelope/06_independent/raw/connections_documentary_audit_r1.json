@@ -1,0 +1,940 @@
+{
+  "schema": "C10-independent-connection-documentary-audit-v1",
+  "utc": "2026-10-31T23:30:46.894939+00:00",
+  "implementation_sha256": "5b84e788ce0cafdc62c8a6298427836fd075fc9ac83ac4772b9ca46ee1ad71eb",
+  "primary_functions_imported": false,
+  "review_inputs_sha256": {
+    "source_ledger.json": "3ad33ee138399c57625af5c95cad844dd1deae6673d50131a5cb13ec423f449a",
+    "connections.json": "4ce8be16afbde5a908ce83d701914802a1818e7620f3c8d2d6473be5f6df50e9",
+    "candidate_bom.json": "40a872f5c8ae5b4ce060b4049a60a422a995d977edfe8d97b91acb052d074aa6",
+    "artifact_manifest.json": "efae8869be9ff8ba078ad61a3df05aac824354cb219935c43e9e8ef05ed08bb6"
+  },
+  "sources": [
+    {
+      "source_id": "D01",
+      "url": "https://www.gok.de/media/6c/dc/e1/1779113652/0440050_schl10_DE_EN_FR_ES_NL_IT_DA_NO_SV_FI_RU_HR_SL_SK_PL_HU.pdf?ts=1779113652",
+      "retained_page": "evidence/pages/D01.md",
+      "retained_response": "evidence/raw/gok_current_hose_manual_full_fetch.json",
+      "hashes_match": true,
+      "publisher_original_bytes": false,
+      "limitation": "Rubber-hose family manual. Match exact0450200 delivered tag/material/end fittings; no installed hot/pressure-wave qualification. Extraction is multilingual and column-interleaved."
+    },
+    {
+      "source_id": "D02",
+      "url": "https://www.gok-blog.de/en/which-connections-and-adapters-can-you-find-in-an-lpg-system/",
+      "retained_page": "evidence/pages/D02.md",
+      "retained_response": "evidence/raw/gok_adapters_fetch.json",
+      "hashes_match": true,
+      "publisher_original_bytes": false,
+      "limitation": "Connection-family explanation only; no exact cone angle/radius, seal drawing or approval of0154216+0450200. Connector publication metadata2017-05-02 differs from visible15June2026 date; retrieval date governs snapshot age."
+    },
+    {
+      "source_id": "D03",
+      "url": "https://www.gok.de/en/Adapter-1404000?cat=8b34ecb665f9f4c1eda9c6b7c27ef163",
+      "retained_page": "evidence/pages/D03.md",
+      "retained_response": "evidence/raw/gok_adapters_fetch.json",
+      "hashes_match": true,
+      "publisher_original_bytes": false,
+      "limitation": "Exact3/8LH variant SKU was not recovered. URL suffix cannot be assigned to every family row. No valve-side compression/seat path selected."
+    },
+    {
+      "source_id": "D04",
+      "url": "https://www.swagelok.com/downloads/webcatalogs/en/MS-01-147.pdf",
+      "retained_page": "evidence/pages/D04.md",
+      "retained_response": "evidence/raw/swagelok_catalog_en_fetch.json",
+      "hashes_match": true,
+      "publisher_original_bytes": false,
+      "limitation": "Ambient316SS ratings5800psig(400bar) and9200psig(633bar) are fitting data, not hot LPG system ratings.537C is body material maximum; RS-FKM -15..204C and sealant can limit assembly. Specific Bürkert counterface remains unknown."
+    },
+    {
+      "source_id": "D05",
+      "url": "https://products.swagelok.com/en/c/straights/p/SS-6-A-6RS",
+      "retained_page": "evidence/pages/D05.md",
+      "retained_response": "evidence/raw/swagelok_adapter_exact_success_fetch.json",
+      "hashes_match": true,
+      "publisher_original_bytes": false,
+      "limitation": "Exact thread and shoulder identified; not evidence of compatible322103 spotface, propane-qualified assembled seal, landed price or cyclic rating."
+    },
+    {
+      "source_id": "D06",
+      "url": "https://products.swagelok.com/en/c/gaskets/p/SS-6-RS-2V",
+      "retained_page": "evidence/pages/D06.md",
+      "retained_response": "evidence/raw/swagelok_adapter_gasket_fetch.json",
+      "hashes_match": true,
+      "publisher_original_bytes": false,
+      "limitation": "Numeric temperature interval comes from D04 RS-FKM family, not an independent Burkert interface approval. Actual fuel, compression and counterface need confirmation."
+    },
+    {
+      "source_id": "D07",
+      "url": "https://products.swagelok.com/en/c/straights/p/SS-6-RB-2",
+      "retained_page": "evidence/pages/D07.md",
+      "retained_response": "evidence/raw/swagelok_adapter_gasket_fetch.json",
+      "hashes_match": true,
+      "publisher_original_bytes": false,
+      "limitation": "Standard thread/material identification; sealant, assembly procedure, fuel compatibility and hot/cyclic rating remain unclosed."
+    },
+    {
+      "source_id": "D08",
+      "url": "https://www.swagelok.com/downloads/webcatalogs/en/ms-13-77.pdf",
+      "retained_page": "evidence/pages/D08.md",
+      "retained_response": "evidence/raw/thread_guide_fetch_fetch.json",
+      "hashes_match": true,
+      "publisher_original_bytes": false,
+      "limitation": "Identification values are expressly not inspection criteria. Standard pitch/geometry mapping is not an as-built measurement or proof of a particular seal."
+    },
+    {
+      "source_id": "D09",
+      "url": "https://products.swagelok.com/en/c/straight-pattern-medium-flow/p/SS-2MG4",
+      "retained_page": "evidence/pages/D09.md",
+      "retained_response": "evidence/raw/alternative_metering_fetch.json",
+      "hashes_match": true,
+      "publisher_original_bytes": false,
+      "limitation": "Exact numeric temperature and ports are clearer than TypeB hot-temperature data. Explicit exact-propane scope, real gas calibration, demand coverage, dynamic qualification and landed price were not recovered."
+    },
+    {
+      "source_id": "D10",
+      "url": "https://www.swagelok.com/downloads/webcatalogs/EN/MS-01-142.pdf",
+      "retained_page": "evidence/pages/D10.md",
+      "retained_response": "evidence/raw/alternative_metering_fetch.json",
+      "hashes_match": true,
+      "publisher_original_bytes": false,
+      "limitation": "1000psig(68.9bar) is Mseries family rating, with500psig(34.4bar) downstream limit while adjusting. Interleaved tables retained; air flow is not a propane curve or calibrated delivered unit. Not a shutoff device."
+    },
+    {
+      "source_id": "D11",
+      "url": "https://www.riegler.de/media/catalog/product/pdf/c0/155103/155103_e.pdf",
+      "retained_page": "evidence/pages/D11.md",
+      "retained_response": "evidence/raw/alternative_metering_fetch.json",
+      "hashes_match": true,
+      "publisher_original_bytes": false,
+      "limitation": "Single nominal consumption without pressure/temperature curve. No hot assembly temperature, seat/seal drawing, pulse data or Korean landed price. Datasheet date05.01.2026."
+    },
+    {
+      "source_id": "C9_H03",
+      "url": "https://gok.pl/produkt/reduktor-12-kg-h-05-4-bar-kombi-x-3-8-lh-kn-z-man/",
+      "retained_page": "evidence/pages/C9_H03.md",
+      "retained_response": "evidence/inherited_raw/supply_gok_rego_pricing_confirm.json",
+      "hashes_match": true,
+      "publisher_original_bytes": false,
+      "limitation": "Exact code, manometer, vapor use; optional EFV prose does not mean this SKU includes EFV."
+    },
+    {
+      "source_id": "C9_H04",
+      "url": "https://www.gok.de/media/9b/71/1e/1714740522/0157350_DRG_DE.pdf?ts=1777339637",
+      "retained_page": "evidence/pages/C9_H04.md",
+      "retained_response": "evidence/inherited_raw/supply_gok_manual_full.json",
+      "hashes_match": true,
+      "publisher_original_bytes": false,
+      "limitation": "All recovered nominal pressures are bar without explicit g/abs. Minimum inlet = outlet +1.5 bar; full capacity curve and lock-up absent."
+    },
+    {
+      "source_id": "C9_H05",
+      "url": "https://www.gok.de/media/b2/ca/ae/1721823812/Gas_Eingangsanschluesse_EN.pdf?ts=1778664629",
+      "retained_page": "evidence/pages/C9_H05.md",
+      "retained_response": "evidence/inherited_raw/supply_last1.json",
+      "hashes_match": true,
+      "publisher_original_bytes": false,
+      "limitation": "Text extraction interleaves adjacent rows. W21.8x1/14 LH is clear; PA seal row appears adjacent and remains to be checked against drawing for supplied SKU."
+    },
+    {
+      "source_id": "C9_H06",
+      "url": "http://www.dk-star.co.kr/02_product/product05.php",
+      "retained_page": "evidence/pages/C9_H06.md",
+      "retained_response": "evidence/inherited_raw/supply_dk_full.json",
+      "hashes_match": true,
+      "publisher_original_bytes": false,
+      "limitation": "L/h standard/actual basis, temperature, inlet maximum and g/abs not specified."
+    },
+    {
+      "source_id": "C9_H07",
+      "url": "https://www.toolnshop.co.kr/Shop/Shop_view/?code=19499",
+      "retained_page": "evidence/pages/C9_H07.md",
+      "retained_response": "evidence/inherited_raw/supply_dk_full.json",
+      "hashes_match": true,
+      "publisher_original_bytes": false,
+      "limitation": "39,100 KRW excludes VAT; seller 5kg/H text has dimension error under '사용압력' and is not a capacity basis."
+    },
+    {
+      "source_id": "C9_H11",
+      "url": "https://www.burkert.com/en/Media/plm/DTS/DS/ds6027-standard-eu-en.pdf",
+      "retained_page": "evidence/pages/C9_H11.md",
+      "retained_response": "evidence/inherited_raw/supply_burkert_full.json",
+      "hashes_match": true,
+      "publisher_original_bytes": false,
+      "limitation": "Exact322103 is24VDC FKM stainless DN4 G3/8 female, gas0–6bar. Kv=water value; no LPG mass curve or price. Gas approvals must be stated on supplied item."
+    },
+    {
+      "source_id": "C9_H12",
+      "url": "https://www.gok.de/en/Medium-pressure-hose-assembly-rubber-0450200",
+      "retained_page": "evidence/pages/C9_H12.md",
+      "retained_response": "evidence/inherited_raw/supply_gok_hose_full.json",
+      "hashes_match": true,
+      "publisher_original_bytes": false,
+      "limitation": "PS10bar,6.3x3.5mm,1500mm,G3/8LH nut both ends. Upper temperature not in recovered page; complete installed connection not approved."
+    },
+    {
+      "source_id": "C9_H13",
+      "url": "https://www.toolnshop.co.kr/Shop/Shop_view/?code=82530",
+      "retained_page": "evidence/pages/C9_H13.md",
+      "retained_response": "evidence/inherited_raw/supply_cylinder_connections_confirm.json",
+      "hashes_match": true,
+      "publisher_original_bytes": false,
+      "limitation": "Only seller record:7.1/12/24L and6.1/9.6/11.9kg. Maker field Korea vs origin India; actual valve, vapor draw, serial certificate and vaporization curve absent."
+    },
+    {
+      "source_id": "C9_H14",
+      "url": "http://catalog.koreagaseng.com/products/gas-equipments/lpg-pressure-regulator",
+      "retained_page": "evidence/pages/C9_H14.md",
+      "retained_response": "evidence/inherited_raw/supply_dk_full.json",
+      "hashes_match": true,
+      "publisher_original_bytes": false,
+      "limitation": "Domestic POL Handle LH W22.5x14T evidence. HYRM-10A cannot be equated to retail HYRM-10. Intro text15.6MPa conflicts with table1.56MPa; do not copy intro."
+    },
+    {
+      "source_id": "C9_H15",
+      "url": "https://www.wolf-online-shop.de/GOK-Gasregler-M50-V-12kg-h-0-5-4bar-Komb-A-x-G3-8LH-KN-Man::379893.html",
+      "retained_page": "evidence/pages/C9_H15.md",
+      "retained_response": "evidence/inherited_raw/supply_gok_rego_pricing_confirm.json",
+      "hashes_match": true,
+      "publisher_original_bytes": false,
+      "limitation": "EUR69.90 inclGerman19%VAT excludes shipping. No Korean landed quote or live stock confirmation."
+    },
+    {
+      "source_id": "C9_P02",
+      "url": "https://catalog.okeefecontrols.com/viewitems/precision-metal-orifices-npt-connections/precision-metal-orifices-npt-hex-nipple?pagenum=2&pagesize=25",
+      "retained_page": "evidence/pages/C9_P02.md",
+      "retained_response": "evidence/inherited_raw/injector_typeb_prices.json",
+      "hashes_match": true,
+      "publisher_original_bytes": false,
+      "limitation": "Inherited cold catalog evidence; not hot/cyclic assembled-system approval."
+    },
+    {
+      "source_id": "C9_P03",
+      "url": "https://catalog.okeefecontrols.com/viewitems/precision-metal-orifices-npt-connections/precision-metal-orifices-npt-hex-nipple?pagenum=3&pagesize=25",
+      "retained_page": "evidence/pages/C9_P03.md",
+      "retained_response": "evidence/inherited_raw/injector_typeb_prices.json",
+      "hashes_match": true,
+      "publisher_original_bytes": false,
+      "limitation": "Inherited cold catalog evidence; not hot/cyclic assembled-system approval."
+    },
+    {
+      "source_id": "C9_P04",
+      "url": "https://catalog.okeefecontrols.com/viewitems/precision-metal-orifices-npt-connections/precision-metal-orifices-npt-hex-nipple?pagenum=4&pagesize=25",
+      "retained_page": "evidence/pages/C9_P04.md",
+      "retained_response": "evidence/inherited_raw/injector_typeb_prices.json",
+      "hashes_match": true,
+      "publisher_original_bytes": false,
+      "limitation": "Inherited cold catalog evidence; not hot/cyclic assembled-system approval."
+    },
+    {
+      "source_id": "C9_B02",
+      "url": "https://catalog.okeefecontrols.com/item/precision-metal-orifices-npt-connections/precision-metal-orifices-npt-hex-nipple/b-28-ss",
+      "retained_page": "evidence/pages/C9_B02.md",
+      "retained_response": "evidence/inherited_raw/injector_typeb_per_bore_fetch.json",
+      "hashes_match": true,
+      "publisher_original_bytes": false,
+      "limitation": "Inherited cold catalog evidence; not hot/cyclic assembled-system approval."
+    },
+    {
+      "source_id": "C9_B03",
+      "url": "https://catalog.okeefecontrols.com/item/precision-metal-orifices-npt-connections/precision-metal-orifices-npt-hex-nipple/b-39-ss",
+      "retained_page": "evidence/pages/C9_B03.md",
+      "retained_response": "evidence/inherited_raw/injector_typeb_per_bore_fetch.json",
+      "hashes_match": true,
+      "publisher_original_bytes": false,
+      "limitation": "Inherited cold catalog evidence; not hot/cyclic assembled-system approval."
+    },
+    {
+      "source_id": "C9_B05",
+      "url": "https://catalog.okeefecontrols.com/item/precision-metal-orifices-npt-connections/precision-metal-orifices-npt-hex-nipple/b-55-ss",
+      "retained_page": "evidence/pages/C9_B05.md",
+      "retained_response": "evidence/inherited_raw/injector_typeb_per_bore_fetch.json",
+      "hashes_match": true,
+      "publisher_original_bytes": false,
+      "limitation": "Inherited cold catalog evidence; not hot/cyclic assembled-system approval."
+    },
+    {
+      "source_id": "C9_G01",
+      "url": "https://www.okeefecontrols.com/wp-content/uploads/TechBrief-GAS-FLOW-5.18.19.pdf",
+      "retained_page": "evidence/pages/C9_G01.md",
+      "retained_response": "evidence/inherited_raw/injector_okeefe_gas_refetch.json",
+      "hashes_match": true,
+      "publisher_original_bytes": false,
+      "limitation": [
+        "Parser loses radicals in equations. Use manufacturer numeric propane multiplier0.80 rather than visually broken equation; disputed rotameter14.7psig sentence is not used."
+      ]
+    }
+  ],
+  "selected_evidence_clauses": [
+    {
+      "source_id": "D01",
+      "clause": "Rubber assembly admissible temperature TS -30°C to +70°C",
+      "present": true
+    },
+    {
+      "source_id": "D05",
+      "clause": "3/8 in. Female NPT x 3/8 in. Male ISO Parallel Thread, Straight Shoulder",
+      "present": true
+    },
+    {
+      "source_id": "D05",
+      "clause": "SS-6-A-6RS",
+      "present": true
+    },
+    {
+      "source_id": "D06",
+      "clause": "SS-6-RS-2V",
+      "present": true
+    },
+    {
+      "source_id": "D06",
+      "clause": "Fluorocarbon FKM Inner Ring",
+      "present": true
+    },
+    {
+      "source_id": "D07",
+      "clause": "3/8 in. Male NPT x 1/8 in. Female NPT",
+      "present": true
+    },
+    {
+      "source_id": "D07",
+      "clause": "SS-6-RB-2",
+      "present": true
+    },
+    {
+      "source_id": "D09",
+      "clause": "SS-2MG4",
+      "present": true
+    },
+    {
+      "source_id": "D09",
+      "clause": "Female NPT",
+      "present": true
+    },
+    {
+      "source_id": "D09",
+      "clause": "400 (204)",
+      "present": true
+    },
+    {
+      "source_id": "D09",
+      "clause": "-10 (-23)",
+      "present": true
+    },
+    {
+      "source_id": "D09",
+      "clause": "0.03",
+      "present": true
+    },
+    {
+      "source_id": "D10",
+      "clause": "Downstream pressure 500 psig (34.4 bar) max when valve requires adjustment",
+      "present": true
+    },
+    {
+      "source_id": "C9_H11",
+      "clause": "| CF A | G ⅜ | 4.0 | 0.54 | 0…6 | 0…10 | FKM | 42 | 322103 |",
+      "present": true
+    }
+  ],
+  "checks": [
+    {
+      "id": "F03:D_manifest:PLAN_KO.md",
+      "pass": true
+    },
+    {
+      "id": "F03:D_manifest:REPORT_KO.md",
+      "pass": true
+    },
+    {
+      "id": "F03:D_manifest:build_connections_evidence.py",
+      "pass": true
+    },
+    {
+      "id": "F03:D_manifest:candidate_bom.csv",
+      "pass": true
+    },
+    {
+      "id": "F03:D_manifest:candidate_bom.json",
+      "pass": true
+    },
+    {
+      "id": "F03:D_manifest:completion_record.json",
+      "pass": true
+    },
+    {
+      "id": "F03:D_manifest:component_matrix.csv",
+      "pass": true
+    },
+    {
+      "id": "F03:D_manifest:connections.json",
+      "pass": true
+    },
+    {
+      "id": "F03:D_manifest:evidence/history/resumed_draft/connections_before_completion.json",
+      "pass": true
+    },
+    {
+      "id": "F03:D_manifest:evidence/inherited_raw/injector_okeefe_gas_refetch.json",
+      "pass": true
+    },
+    {
+      "id": "F03:D_manifest:evidence/inherited_raw/injector_typeb_per_bore_fetch.json",
+      "pass": true
+    },
+    {
+      "id": "F03:D_manifest:evidence/inherited_raw/injector_typeb_prices.json",
+      "pass": true
+    },
+    {
+      "id": "F03:D_manifest:evidence/inherited_raw/supply_burkert_full.json",
+      "pass": true
+    },
+    {
+      "id": "F03:D_manifest:evidence/inherited_raw/supply_cylinder_connections_confirm.json",
+      "pass": true
+    },
+    {
+      "id": "F03:D_manifest:evidence/inherited_raw/supply_dk_full.json",
+      "pass": true
+    },
+    {
+      "id": "F03:D_manifest:evidence/inherited_raw/supply_gok_hose_full.json",
+      "pass": true
+    },
+    {
+      "id": "F03:D_manifest:evidence/inherited_raw/supply_gok_manual_full.json",
+      "pass": true
+    },
+    {
+      "id": "F03:D_manifest:evidence/inherited_raw/supply_gok_rego_pricing_confirm.json",
+      "pass": true
+    },
+    {
+      "id": "F03:D_manifest:evidence/inherited_raw/supply_last1.json",
+      "pass": true
+    },
+    {
+      "id": "F03:D_manifest:evidence/pages/C9_B02.md",
+      "pass": true
+    },
+    {
+      "id": "F03:D_manifest:evidence/pages/C9_B03.md",
+      "pass": true
+    },
+    {
+      "id": "F03:D_manifest:evidence/pages/C9_B05.md",
+      "pass": true
+    },
+    {
+      "id": "F03:D_manifest:evidence/pages/C9_G01.md",
+      "pass": true
+    },
+    {
+      "id": "F03:D_manifest:evidence/pages/C9_H03.md",
+      "pass": true
+    },
+    {
+      "id": "F03:D_manifest:evidence/pages/C9_H04.md",
+      "pass": true
+    },
+    {
+      "id": "F03:D_manifest:evidence/pages/C9_H05.md",
+      "pass": true
+    },
+    {
+      "id": "F03:D_manifest:evidence/pages/C9_H06.md",
+      "pass": true
+    },
+    {
+      "id": "F03:D_manifest:evidence/pages/C9_H07.md",
+      "pass": true
+    },
+    {
+      "id": "F03:D_manifest:evidence/pages/C9_H11.md",
+      "pass": true
+    },
+    {
+      "id": "F03:D_manifest:evidence/pages/C9_H12.md",
+      "pass": true
+    },
+    {
+      "id": "F03:D_manifest:evidence/pages/C9_H13.md",
+      "pass": true
+    },
+    {
+      "id": "F03:D_manifest:evidence/pages/C9_H14.md",
+      "pass": true
+    },
+    {
+      "id": "F03:D_manifest:evidence/pages/C9_H15.md",
+      "pass": true
+    },
+    {
+      "id": "F03:D_manifest:evidence/pages/C9_P02.md",
+      "pass": true
+    },
+    {
+      "id": "F03:D_manifest:evidence/pages/C9_P03.md",
+      "pass": true
+    },
+    {
+      "id": "F03:D_manifest:evidence/pages/C9_P04.md",
+      "pass": true
+    },
+    {
+      "id": "F03:D_manifest:evidence/pages/D01.md",
+      "pass": true
+    },
+    {
+      "id": "F03:D_manifest:evidence/pages/D02.md",
+      "pass": true
+    },
+    {
+      "id": "F03:D_manifest:evidence/pages/D03.md",
+      "pass": true
+    },
+    {
+      "id": "F03:D_manifest:evidence/pages/D04.md",
+      "pass": true
+    },
+    {
+      "id": "F03:D_manifest:evidence/pages/D05.md",
+      "pass": true
+    },
+    {
+      "id": "F03:D_manifest:evidence/pages/D06.md",
+      "pass": true
+    },
+    {
+      "id": "F03:D_manifest:evidence/pages/D07.md",
+      "pass": true
+    },
+    {
+      "id": "F03:D_manifest:evidence/pages/D08.md",
+      "pass": true
+    },
+    {
+      "id": "F03:D_manifest:evidence/pages/D09.md",
+      "pass": true
+    },
+    {
+      "id": "F03:D_manifest:evidence/pages/D10.md",
+      "pass": true
+    },
+    {
+      "id": "F03:D_manifest:evidence/pages/D11.md",
+      "pass": true
+    },
+    {
+      "id": "F03:D_manifest:evidence/project/C9_REPORT_KO.md",
+      "pass": true
+    },
+    {
+      "id": "F03:D_manifest:evidence/project/TEAM_TASK_KO.md",
+      "pass": true
+    },
+    {
+      "id": "F03:D_manifest:evidence/project/common_parameters.json",
+      "pass": true
+    },
+    {
+      "id": "F03:D_manifest:evidence/raw/alternative_lpg_jet_search.json",
+      "pass": true
+    },
+    {
+      "id": "F03:D_manifest:evidence/raw/alternative_metering_fetch.json",
+      "pass": true
+    },
+    {
+      "id": "F03:D_manifest:evidence/raw/alternative_metering_search.json",
+      "pass": true
+    },
+    {
+      "id": "F03:D_manifest:evidence/raw/alternative_propane_confirm_search.json",
+      "pass": true
+    },
+    {
+      "id": "F03:D_manifest:evidence/raw/burkert_manual_fetch.json",
+      "pass": true
+    },
+    {
+      "id": "F03:D_manifest:evidence/raw/burkert_seal_search.json",
+      "pass": true
+    },
+    {
+      "id": "F03:D_manifest:evidence/raw/burkert_thread_spec_search.json",
+      "pass": true
+    },
+    {
+      "id": "F03:D_manifest:evidence/raw/gok_adapter_search.json",
+      "pass": true
+    },
+    {
+      "id": "F03:D_manifest:evidence/raw/gok_adapters_fetch.json",
+      "pass": true
+    },
+    {
+      "id": "F03:D_manifest:evidence/raw/gok_connector_manual_search.json",
+      "pass": true
+    },
+    {
+      "id": "F03:D_manifest:evidence/raw/gok_current_hose_manual_fetch.json",
+      "pass": true
+    },
+    {
+      "id": "F03:D_manifest:evidence/raw/gok_current_hose_manual_full_fetch.json",
+      "pass": true
+    },
+    {
+      "id": "F03:D_manifest:evidence/raw/gok_exact_transition_search.json",
+      "pass": true
+    },
+    {
+      "id": "F03:D_manifest:evidence/raw/gok_hose_conditions_search.json",
+      "pass": true
+    },
+    {
+      "id": "F03:D_manifest:evidence/raw/gok_hose_manual_fetch.json",
+      "pass": true
+    },
+    {
+      "id": "F03:D_manifest:evidence/raw/gok_hose_manual_search.json",
+      "pass": true
+    },
+    {
+      "id": "F03:D_manifest:evidence/raw/gok_hose_ps10_manual_search.json",
+      "pass": true
+    },
+    {
+      "id": "F03:D_manifest:evidence/raw/gok_hose_rubber_ts_search.json",
+      "pass": true
+    },
+    {
+      "id": "F03:D_manifest:evidence/raw/gok_transition_sku_search.json",
+      "pass": true
+    },
+    {
+      "id": "F03:D_manifest:evidence/raw/swagelok_adapter_exact_success_fetch.json",
+      "pass": true
+    },
+    {
+      "id": "F03:D_manifest:evidence/raw/swagelok_adapter_gasket_fetch.json",
+      "pass": true
+    },
+    {
+      "id": "F03:D_manifest:evidence/raw/swagelok_adapter_search.json",
+      "pass": true
+    },
+    {
+      "id": "F03:D_manifest:evidence/raw/swagelok_catalog_en_fetch.json",
+      "pass": true
+    },
+    {
+      "id": "F03:D_manifest:evidence/raw/swagelok_connection_catalog_search.json",
+      "pass": true
+    },
+    {
+      "id": "F03:D_manifest:evidence/raw/swagelok_exact_fetch.json",
+      "pass": true
+    },
+    {
+      "id": "F03:D_manifest:evidence/raw/swagelok_guide_exact_search.json",
+      "pass": true
+    },
+    {
+      "id": "F03:D_manifest:evidence/raw/swagelok_reducer_search.json",
+      "pass": true
+    },
+    {
+      "id": "F03:D_manifest:evidence/raw/thread_guide_fetch_fetch.json",
+      "pass": true
+    },
+    {
+      "id": "F03:D_manifest:evidence/raw/thread_identification_search.json",
+      "pass": true
+    },
+    {
+      "id": "F03:D_manifest:joint_matrix.csv",
+      "pass": true
+    },
+    {
+      "id": "F03:D_manifest:port_matrix.csv",
+      "pass": true
+    },
+    {
+      "id": "F03:D_manifest:source_ledger.json",
+      "pass": true
+    },
+    {
+      "id": "F03:D_manifest:source_response_inventory.json",
+      "pass": true
+    },
+    {
+      "id": "F03:D_manifest:verification.json",
+      "pass": true
+    },
+    {
+      "id": "F03:D_response_and_extract_hash:D01",
+      "pass": true
+    },
+    {
+      "id": "F03:D_response_and_extract_hash:D02",
+      "pass": true
+    },
+    {
+      "id": "F03:D_response_and_extract_hash:D03",
+      "pass": true
+    },
+    {
+      "id": "F03:D_response_and_extract_hash:D04",
+      "pass": true
+    },
+    {
+      "id": "F03:D_response_and_extract_hash:D05",
+      "pass": true
+    },
+    {
+      "id": "F03:D_response_and_extract_hash:D06",
+      "pass": true
+    },
+    {
+      "id": "F03:D_response_and_extract_hash:D07",
+      "pass": true
+    },
+    {
+      "id": "F03:D_response_and_extract_hash:D08",
+      "pass": true
+    },
+    {
+      "id": "F03:D_response_and_extract_hash:D09",
+      "pass": true
+    },
+    {
+      "id": "F03:D_response_and_extract_hash:D10",
+      "pass": true
+    },
+    {
+      "id": "F03:D_response_and_extract_hash:D11",
+      "pass": true
+    },
+    {
+      "id": "F03:D_response_and_extract_hash:C9_H03",
+      "pass": true
+    },
+    {
+      "id": "F03:D_response_and_extract_hash:C9_H04",
+      "pass": true
+    },
+    {
+      "id": "F03:D_response_and_extract_hash:C9_H05",
+      "pass": true
+    },
+    {
+      "id": "F03:D_response_and_extract_hash:C9_H06",
+      "pass": true
+    },
+    {
+      "id": "F03:D_response_and_extract_hash:C9_H07",
+      "pass": true
+    },
+    {
+      "id": "F03:D_response_and_extract_hash:C9_H11",
+      "pass": true
+    },
+    {
+      "id": "F03:D_response_and_extract_hash:C9_H12",
+      "pass": true
+    },
+    {
+      "id": "F03:D_response_and_extract_hash:C9_H13",
+      "pass": true
+    },
+    {
+      "id": "F03:D_response_and_extract_hash:C9_H14",
+      "pass": true
+    },
+    {
+      "id": "F03:D_response_and_extract_hash:C9_H15",
+      "pass": true
+    },
+    {
+      "id": "F03:D_response_and_extract_hash:C9_P02",
+      "pass": true
+    },
+    {
+      "id": "F03:D_response_and_extract_hash:C9_P03",
+      "pass": true
+    },
+    {
+      "id": "F03:D_response_and_extract_hash:C9_P04",
+      "pass": true
+    },
+    {
+      "id": "F03:D_response_and_extract_hash:C9_B02",
+      "pass": true
+    },
+    {
+      "id": "F03:D_response_and_extract_hash:C9_B03",
+      "pass": true
+    },
+    {
+      "id": "F03:D_response_and_extract_hash:C9_B05",
+      "pass": true
+    },
+    {
+      "id": "F03:D_response_and_extract_hash:C9_G01",
+      "pass": true
+    },
+    {
+      "id": "F03:retained_exact_clause:D01:Rubber assembly admissible temperature TS -30°C to +70°C",
+      "pass": true
+    },
+    {
+      "id": "F03:retained_exact_clause:D05:3/8 in. Female NPT x 3/8 in. Male ISO Parallel Thread, Straight Shoulder",
+      "pass": true
+    },
+    {
+      "id": "F03:retained_exact_clause:D05:SS-6-A-6RS",
+      "pass": true
+    },
+    {
+      "id": "F03:retained_exact_clause:D06:SS-6-RS-2V",
+      "pass": true
+    },
+    {
+      "id": "F03:retained_exact_clause:D06:Fluorocarbon FKM Inner Ring",
+      "pass": true
+    },
+    {
+      "id": "F03:retained_exact_clause:D07:3/8 in. Male NPT x 1/8 in. Female NPT",
+      "pass": true
+    },
+    {
+      "id": "F03:retained_exact_clause:D07:SS-6-RB-2",
+      "pass": true
+    },
+    {
+      "id": "F03:retained_exact_clause:D09:SS-2MG4",
+      "pass": true
+    },
+    {
+      "id": "F03:retained_exact_clause:D09:Female NPT",
+      "pass": true
+    },
+    {
+      "id": "F03:retained_exact_clause:D09:400 (204)",
+      "pass": true
+    },
+    {
+      "id": "F03:retained_exact_clause:D09:-10 (-23)",
+      "pass": true
+    },
+    {
+      "id": "F03:retained_exact_clause:D09:0.03",
+      "pass": true
+    },
+    {
+      "id": "F03:retained_exact_clause:D10:Downstream pressure 500 psig (34.4 bar) max when valve requires adjustment",
+      "pass": true
+    },
+    {
+      "id": "F03:retained_exact_clause:C9_H11:| CF A | G ⅜ | 4.0 | 0.54 | 0…6 | 0…10 | FKM | 42 | 322103 |",
+      "pass": true
+    },
+    {
+      "id": "F09:no_full_chain_documentary_fit",
+      "pass": true
+    },
+    {
+      "id": "F09:no_full_chain_experiment",
+      "pass": true
+    },
+    {
+      "id": "F09:no_system_pressure_qualification",
+      "pass": true
+    },
+    {
+      "id": "F09:no_hot_assembly_qualification",
+      "pass": true
+    },
+    {
+      "id": "F09:actual_demand_missing",
+      "pass": true
+    },
+    {
+      "id": "F09:actual_pressure_missing",
+      "pass": true
+    },
+    {
+      "id": "F09:actual_temperature_missing",
+      "pass": true
+    },
+    {
+      "id": "F09:complete_budget_unknown",
+      "pass": true
+    },
+    {
+      "id": "F09:unknown_costs_not_zero",
+      "pass": true
+    },
+    {
+      "id": "F09:family_hose_temperature_labeled",
+      "pass": true
+    },
+    {
+      "id": "F09:family_gasket_temperature_labeled",
+      "pass": true
+    },
+    {
+      "id": "F09:body_temperature_not_assembly",
+      "pass": true
+    },
+    {
+      "id": "F09:exact_alternate_temperature",
+      "pass": true
+    },
+    {
+      "id": "F09:meter_not_shutoff",
+      "pass": true
+    },
+    {
+      "id": "F09:valve_medium_vs_ambient",
+      "pass": true
+    },
+    {
+      "id": "F09:valve_pipe_port_seal_unknown",
+      "pass": true
+    },
+    {
+      "id": "F09:LH_RH_sex_direct_joint_rejected",
+      "pass": true
+    },
+    {
+      "id": "F09:RS_counterface_unresolved",
+      "pass": true
+    },
+    {
+      "id": "F09:C7_service_stub_repurpose_rejected",
+      "pass": true
+    },
+    {
+      "id": "F09:M16_vs_G3_8_direct_rejected",
+      "pass": true
+    }
+  ],
+  "failed_checks": [],
+  "documentary_consistency_status": "PASS",
+  "execution_status": "RUN_COMPLETED",
+  "hardware_fit_status": "INCOMPLETE",
+  "actual_pressure_status": "UNQUALIFIED",
+  "hot_assembly_status": "UNQUALIFIED",
+  "budget_status": "UNRESOLVED",
+  "experimental_status": "NOT_RUN",
+  "actual_engine_validated": false,
+  "limitations": [
+    "Independent local integrity/claim-scope review of saved connector extracts; no independent publisher-byte authentication",
+    "Family ratings and exact product identity do not qualify a delivered assembled chain",
+    "Exact inlet valve, hose-to-valve path, RS counterface, sealant, hot lance and complete landed prices remain missing"
+  ]
+}

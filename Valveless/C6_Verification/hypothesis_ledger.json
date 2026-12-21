@@ -1,0 +1,63 @@
+{
+  "recorded_utc": "2026-10-23T16:26:59.635546+00:00",
+  "original_variant_choices_frozen": "qoi_contracts/pulse_contract_v1.json beforeC6runs",
+  "hypotheses": [
+    {
+      "id": "H1_SERIALIZATION",
+      "scope": "strict ideal initialization arithmetic",
+      "hypothesis": "14-significant-digit absolute p quantization exceeds strict1e-9Pa pprime floor near zero",
+      "test": "exact14greadback +offline17groundtrip",
+      "status": "SUPPORTED_FOR_STRICT_ARITHMETIC_ONLY",
+      "energy_cause_claim": false
+    },
+    {
+      "id": "H2_ENERGY_VARIABLE",
+      "scope": "GvsEa interpretation",
+      "hypothesis": "ambientE-h0M differsfromquadraticEa whenentropy/mean/nonlinearterms exist",
+      "test": "G,Ea,T0*rho*sprime replay; exacthstorage vsEOSsubstitution",
+      "status": "SUPPORTED_IDENTITY_AND_DIFFERENCE",
+      "energy_cause_claim": "not a replacement for historical residual test"
+    },
+    {
+      "id": "H3_TIME_DISCRETIZATION",
+      "scope": "same coarse physicalcase",
+      "hypothesis": "temporal pressure-energy coupling/truncation contributes to acoustic-scale residual",
+      "one_change": "deltaT2e-6to1e-6",
+      "status": "TEMPORAL_SENSITIVITY_SUPPORTED_NOT_UNIQUE_CAUSE",
+      "limitation": "a dt response alone doesnot uniquely identify splitting vs temporal truncation or final-state reconstruction",
+      "baseline_source_h_relative_Ea": 0.04965836790108954,
+      "dt_half_source_h_relative_Ea": 0.02568163907739005,
+      "dt_half_over_baseline": 0.5171663943636492,
+      "scope_result": "both baseline and dt_half fail unchanged1% gate; output cadence50us retained"
+    },
+    {
+      "id": "H4_OUTER_COUPLING",
+      "scope": "same coarse physicalcase",
+      "hypothesis": "finiteouterpressure/energy iteration leaves final state energy defect because EEqn precedes pressure update and pEqn updatesU,K,rho,dpdt",
+      "one_change": "nOuterCorrectors4to8atfixed2e-6",
+      "source": "Shared/C6_Verification/sources/OpenFOAM_v1912/applications/solvers/compressible/rhoPimpleFoam/EEqn.H,pEqn.H,rhoPimpleFoam.C",
+      "status": "OUTER_ITERATION_SENSITIVITY_SUPPORTED_NOT_UNIQUE_CAUSE",
+      "limitation": "one-change evidence supports finite outer-coupling contribution; it does not uniquely isolate all splitting/truncation terms, establish every native-stage budget, or validate actual engine physics",
+      "baseline_source_h_relative_Ea": 0.04965836790108954,
+      "outer8_source_h_relative_Ea": 0.00032214361886671845,
+      "outer8_over_baseline": 0.006487197072371974,
+      "scoped_energy_gate": "PASS"
+    },
+    {
+      "id": "H5_OUTPUT_QUADRATURE",
+      "scope": "savedendpointvsnative internalsteps",
+      "hypothesis": "50ussavedendpointquadrature differsfrombackwardnative discretebudgets",
+      "test": "50vs100usdiagnostic,nativeevery-step BDFaggregate onanalytic tube",
+      "status": "LIMITATION_CONFIRMED_NOT_ENGINE_CAUSAL_ISOLATION",
+      "limitation": "nativeperiodictube isdifferentgeometry/BC; outputcoarseningdifferenceisnotanupperboundonsubstepconservation"
+    },
+    {
+      "id": "H6_PHYSICAL_DOMAIN",
+      "scope": "actualU/sixportmodel applicability",
+      "hypothesis": "straightwedge andfixedsleeve omitactualbends,ports,reed,andmouthradiation",
+      "status": "MODEL_LIMIT_CONFIRMED",
+      "energy_cause_claim": false,
+      "limitation": "model discrepancy doesnot excusenumericalconservation failure ofitsown declared equations"
+    }
+  ]
+}

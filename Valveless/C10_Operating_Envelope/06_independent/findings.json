@@ -1,0 +1,106 @@
+{
+  "schema": "C10-independent-findings-v2",
+  "reviewer": "F /root/c10_release_independent; previousF raw preserved",
+  "utc": "2026-11-01",
+  "scope": "Independent numerical/raw/documentary review; only06_independent edited",
+  "status": "REVIEW_COMPLETE_WITH_OPEN_PHYSICAL_AND_MODEL_LIMITATIONS",
+  "findings": [
+    {
+      "id": "F-001",
+      "severity": "MAJOR_NUMERICAL",
+      "location": "05_combustion_selection/raw/campaign_r0;06_independent/raw/thermo_NASA_flux_audit_r0_corrected.json",
+      "evidence": "Independent initial-to-product element mass fraction check fails predeclared1e-10 in32/112 rows, all rich phi1.2; max1.322350562e-9. Author1e-8 alone passes.",
+      "impact": "R0 cannot satisfy the stricter independent element gate. Reconstruction agreement cannot close conservation failure.",
+      "status": "CLOSED_CORRECTED_R2_WITH_HISTORY",
+      "resolution": "R1 tighter tolerance alone produced22 case exceptions and is retained FAIL. R2 changes equilibrium algorithm to element_potential while preserving physical inputs and both gates; F R2 max5.120903701e-12,112/112 pass. R0/R1 are not relabeled."
+    },
+    {
+      "id": "F-002",
+      "severity": "AUDITOR_FALSE_POSITIVE",
+      "location": "06_independent/audit_thermo.py; audit_thermo_r1.py",
+      "evidence": "Original whole species-metadata equality failed on HCO molecular weight roundoff3.552713679e-15kg/kmol; coefficients were shared.",
+      "impact": "The original shared-coefficients FAIL mixed coefficient identity with harmless arithmetic MW representation.",
+      "status": "CLOSED_AUDITOR_FIX",
+      "resolution": "R1 checks coefficients/composition/reference-pressure exactly and separately reports recomputed MW roundoff; original raw remains. The32 genuine R0 element failures remain FAIL."
+    },
+    {
+      "id": "F-003",
+      "severity": "AUDITOR_EXECUTION",
+      "location": "06_independent/raw/*execution_error*.json; code_archive",
+      "evidence": "D schema lookup, thermo R2 CLI stage, feed external-C9 path labels, feed/thermal/ID6 nested NumPy Boolean JSON errors occurred in named archived revisions.",
+      "impact": "These stopped execution or prevented output writing; they are not scientific FAILs or successful raw audits.",
+      "status": "CLOSED_AUDITOR_FIX_REEXECUTED",
+      "resolution": "Schema/path/stage selection or strict NumPy scalar serialization only. Original code/stderr retained. Final emitted raw files are D R2, thermo R2, feed R2, thermal R1 and ID6 R1; all latest declared numerical/documentary checks pass."
+    },
+    {
+      "id": "F-004",
+      "severity": "SOURCE_SCOPE",
+      "location": "01_engine_airflow/sources/SOURCE_LEDGER.json; sources/SOURCE_AUDIT_R0.json",
+      "evidence": "Frozen ledger lists Webster sections6/7 but retained response truncates in4.2; full section6/7 derivations are absent.",
+      "impact": "Partial text cannot support a claim of reviewing the unavailable curved/nonuniform derivations.",
+      "status": "CLOSED_CLAIM_SCOPE_CORRECTED",
+      "resolution": "A source audit and final A report explicitly limit evidence to2.1/3.2 and topic mentions; no3D or curvature validation is claimed. Frozen ledger is preserved."
+    },
+    {
+      "id": "F-005",
+      "severity": "REPORT_SCOPE",
+      "location": "REPORT_KO.md paragraph600s",
+      "evidence": "Draft said600s was also a feed comparison time. Transient feed runs use30/60/120 cycles; ID6 decision case30 cycles/100Hz=0.30s.",
+      "impact": "Could imply a600s transient feed campaign/endurance demonstration.",
+      "status": "CLOSED_REPORT_CORRECTION",
+      "resolution": "Root replaces with600s thermal heating/target duration only; no endurance claim. Fresh final report hash is recorded in verification.json."
+    },
+    {
+      "id": "F-006",
+      "severity": "MISSING_PHYSICAL_INPUT",
+      "location": "00_basis/common_parameters.json; A/B/C/E reports",
+      "evidence": "Actual composition, demand, synchronized pressure and hot gas/tip metal/assembly temperature traces remain null. A eigenproblem amplitude is arbitrary; B pressure is forced, C thermal boundaries/positive mass flow are specified, E uses HP/frozen ideal gas.",
+      "impact": "Actual demand/backpressure/self-excitation/thrust and a single physical hot operating point remain unidentifiable.",
+      "status": "OPEN_MISSING_INPUT_ACCEPTED_LIMITATION",
+      "resolution": "Final package retains MISSING_INPUT, B/C/E same-face coupling NOT_CLOSED and experimental NOT_RUN. New measurements/closures are needed; more identical sweeps cannot close it."
+    },
+    {
+      "id": "F-007",
+      "severity": "MODEL_APPLICABILITY",
+      "location": "02_feed_transient/results_campaign_r2;results_id6_r0;03_thermal_interface/results_campaign_r2",
+      "evidence": "Main feed26/46 within stated linear domain and20/46 outside. ID6 two main plus B55 six refinement cases are within metadata domain, but B55 Mach~.0973 is near.10; B39 has no own refinement triple. ID6 is not the C thermal ID4/OD6 geometry.",
+      "impact": "ID6 is a conditional comparison candidate, not a robust hot optimum. Saved raw window cannot reconstruct unsaved ramp extrema; extrema are author metadata.",
+      "status": "OPEN_MODEL_LIMIT_ACCEPTED",
+      "resolution": "Report states B55-only refinement, B39 missing triple, unknown hot coupling and increased AC RMS. No new ID6 hot thermal run or blanket validity claim is made."
+    },
+    {
+      "id": "F-008",
+      "severity": "THERMAL_MODEL_AND_RATING",
+      "location": "03_thermal_interface/REPORT_KO.md;04_connections/connections.json",
+      "evidence": "50C project cold-block screen55/62 PASS and7 FAIL;22 cases use k beyond800C table. Gas, metal, ambient and material oxidation guidance are different quantities.",
+      "impact": "Numerical energy conservation cannot qualify actual temperatures, creep/life, seals or a hot assembly.",
+      "status": "OPEN_UNQUALIFIED_ACCEPTED_LIMITATION",
+      "resolution": "Original screen failures retained. Manufacturer family/exact/model scopes separated; C remains positive-flow NTU model and actual hot assembly UNQUALIFIED."
+    },
+    {
+      "id": "F-009",
+      "severity": "HARDWARE_AND_BUDGET",
+      "location": "04_connections/connections.json;candidate_bom.json",
+      "evidence": "Full chain documentary fit/test/pressure/hot qualification false; exact cylinder inlet, hose-valve path, RS counterface, sealant and hot lance unresolved. Complete landed KRW total null.",
+      "impact": "Neither complete fit nor500000KRW build nor safe hot use can be declared.",
+      "status": "OPEN_UNRESOLVED_ACCEPTED_LIMITATION",
+      "resolution": "Exact selected clauses/hashes checked; family ratings labeled; incompatible LH/RH, M16/G3/8 and service-stub repurpose rejected. No purchase/contact/test performed."
+    },
+    {
+      "id": "F-010",
+      "severity": "HISTORICAL_FAIL_PRESERVATION",
+      "location": "C9 raw source ledger;06_independent/raw/baseline_raw_audit.json",
+      "evidence": "C9 B20 constant/interpolation FAIL, original0.15–1.5g/s coverage FAIL, GOK nominal-versus-loaded pd reference unresolved. Eligible union~.160255–1.369414g/s only.",
+      "impact": "B28/B39/B55 minimum set preserves finite sampled eligible union, not original full range or actual demand.",
+      "status": "OPEN_INHERITED_CONSTRAINT_RETAINED",
+      "resolution": "Subset enumeration and source checks retain these statuses; minimum-set statement is conditional and no gate is relaxed."
+    }
+  ],
+  "latest_numerical_or_documentary_checks": "PASS",
+  "physical_validation": "NOT_RUN",
+  "actual_engine_status": "MISSING_INPUT",
+  "hot_assembly": "UNQUALIFIED",
+  "strict_gates_relaxed": false,
+  "no_C10_output_pass_claimed": false,
+  "pass_claim_scope": "Latest named independent numerical/documentary raw audits only; no actual engine/hardware/model universal PASS"
+}

@@ -1,0 +1,86 @@
+{
+  "engine": "Valved",
+  "source": "/workspace/rocket-planer/Valved/02_valved_concept.blend",
+  "sha256": "4432267a2f921f6d9c3e9a6f1222cbae0de0d5cc9be7ae0e76f4e7b5691ddede",
+  "source_units": "mm; physical SI = BU * saved scale_length",
+  "unit_scale_m_per_BU": 0.0010000000474974513,
+  "saved_envelope_mm": [
+    1100.0,
+    200.0,
+    240.0
+  ],
+  "ring_measurements": [
+    {
+      "object": "Inlet_opening",
+      "x_mm": 75,
+      "center_yz_mm": [
+        -2.6092279937155726e-14,
+        180.0
+      ],
+      "inner_diameter_mm": 81.99998583805547,
+      "outer_diameter_mm": 90.00001014292515,
+      "circle_fit_max_error_mm": 6.035273869997582e-06
+    },
+    {
+      "object": "Chamber_front_rim",
+      "x_mm": 110,
+      "center_yz_mm": [
+        -4.2696458630286944e-15,
+        184.99999999999994
+      ],
+      "inner_diameter_mm": 101.99998646643775,
+      "outer_diameter_mm": 110.00001161852097,
+      "circle_fit_max_error_mm": 6.41325115680047e-06
+    },
+    {
+      "object": "Chamber_tail_transition",
+      "x_mm": 435,
+      "center_yz_mm": [
+        1.5770037337004185e-07,
+        185.0000000000001
+      ],
+      "inner_diameter_mm": 56.99998753113124,
+      "outer_diameter_mm": 65.00001063082014,
+      "circle_fit_max_error_mm": 5.8626425101238056e-06
+    },
+    {
+      "object": "Tail_OD65",
+      "x_mm": 435,
+      "center_yz_mm": [
+        7.225554498772507e-15,
+        185.00000000000003
+      ],
+      "inner_diameter_mm": 58.99998521095367,
+      "outer_diameter_mm": 65.00001074384949,
+      "circle_fit_max_error_mm": 5.876646028468713e-06
+    }
+  ],
+  "findings": [
+    {
+      "id": "unsealed_cassette_span",
+      "gap_x_mm": 35,
+      "axis_offset_mm": 4.999999999999943,
+      "sealed_duct_or_reed_definition_present": false
+    },
+    {
+      "id": "transition_tail_ID_radial_step",
+      "upstream_ID_mm": 56.99998753113124,
+      "downstream_ID_mm": 58.99998521095367,
+      "radial_step_mm": 0.9999988399112141
+    },
+    {
+      "id": "display_half_shell",
+      "objects": [
+        "Chamber_OD110_L260_cutaway",
+        "Chamber_tail_transition"
+      ],
+      "physical_full360_wall": false
+    }
+  ],
+  "objects_with_unmerged_coincident_seams": [
+    "Chamber_front_rim",
+    "Inlet_opening",
+    "Tail_OD65"
+  ],
+  "scope": "Saved source display geometry audit only. Does not certify a sealed full360 gas domain, valve function, acoustic tuning or thrust."
+}

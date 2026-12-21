@@ -1,0 +1,47 @@
+{
+  "revision": "C10-E-G0",
+  "status": "DECLARED_BEFORE_SOLVER_RUN",
+  "numerical": {
+    "species_sum_abs_max": 1e-10,
+    "element_mass_fraction_abs_max": 1e-8,
+    "element_kmol_kg_abs_max": 1e-9,
+    "enthalpy_residual_scaled_max": 1e-7,
+    "enthalpy_scale_J_kg": 1000000.0,
+    "pressure_relative_error_max": 1e-10,
+    "minimum_mass_fraction": -1e-14,
+    "temperature_within_all_model_species_range": true,
+    "sonic_energy_relative_max": 1e-9,
+    "sonic_entropy_abs_J_kg_K_max": 1e-6,
+    "throat_refinement_T_difference_K_max": 1e-6,
+    "throat_refinement_G_relative_max": 1e-8,
+    "sensitivity_tight_and_vcs_T_K_max": 0.1,
+    "sensitivity_tight_and_vcs_major_X_abs_max": 1e-5,
+    "sensitivity_expanded_T_K_max": 10.0,
+    "sensitivity_expanded_major_X_abs_max": 0.01,
+    "major_X_union_threshold": 0.0001,
+    "all_cases_required": true,
+    "failure_policy": "Any failed or unsupported required state is preserved and campaign FAIL; never relax thresholds after output."
+  },
+  "independent_review_requested": {
+    "owner": "06_independent/F, not author",
+    "NASA7_h_cp_s_and_element_reconstruction": true,
+    "independent_enthalpy_abs_J_kg_max": 0.1,
+    "independent_element_mass_fraction_abs_max": 1e-8,
+    "independent_sonic_G_relative_max": 1e-7,
+    "shared_thermo_model_limit": "Independent implementation shares NASA coefficients; not independent experimental validation."
+  },
+  "selection_order": [
+    "Physical eligibility: documented fuel identity, pressure/temperature/pulsation/reverse-flow function and exact interfaces; UNKNOWN cannot PASS",
+    "Conditional dynamic and thermal response under declared scenarios, including pressure-temperature coupling and heat soak",
+    "Fabrication and inspectability of exact assembly",
+    "Complete landed installed and verified cost against500000KRW target; missing items cannot be0"
+  ],
+  "operating_release": {
+    "actual_fuel_demand": "MISSING_INPUT",
+    "actual_backpressure": "MISSING_INPUT",
+    "hot_meter_direct_mount": "NOT_ELIGIBLE_UNTIL_DOCUMENTED_RATINGS_AND_TESTS",
+    "cold_meter_lance": "CONDITIONAL_RESEARCH_ARCHITECTURE_NOT_RELEASED",
+    "numerical_pass_is_engine_pass": false
+  },
+  "resource_limits": {"pilot_wall_s": 180, "per_job_wall_s": 1800, "expected_wall_s": [2,90], "expected_RSS_MiB_max": 512, "threads": 1, "root_serial_queue_only": true, "no_source_edit_while_queued_or_running": true}
+}

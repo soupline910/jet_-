@@ -1,0 +1,14 @@
+﻿category,scope,quantity_basis,cash_low_KRW_incl_assumed10pctVAT,cash_high_KRW_incl_assumed10pctVAT,evidence,status,counts_toward_500000_target
+F01,주외피6부품 소재/U성형/직관원추성형/TIG소모품,one_body_set,303996.0,787490.0000000001,R1 t1.5mm 판재질량 재계산; 나머지 외주단가는 미견적 가정 유지,PARTIAL_PLANNING_RANGE,YES
+F02,기본 상온 지그/기본 검사/배송,one_body_set,77000.00000000006,220000.0,검토자 계획용 가정; 운전용 프레임 아님,PARTIAL_PLANNING_RANGE,YES
+F03,위 F01+F02 소계,one_body_set,380996.00000000006,1007490.0000000001,procurement_cost_assumptions.csv의 재분류; 이 행을 다시 더하지 않음,SUBTOTAL_ONLY,REFERENCE_ONLY_DO_NOT_DOUBLE_COUNT
+F04,P007 정밀관/봉 최소구매 및 P008 밀봉 가공 추가비,성적서/공급형태와 쿠폰 확정 후,UNPRICED,UNPRICED,일부 작업은 소모품 가정에 포함 가능하나 최소구매/가공 견적 없음,UNPRICED_NO_ZERO_ASSUMPTION,YES
+F05,선택 연료 분사기와 공급/차단/역류 및 열차단,연료/실제 운전압력 미정,UNPRICED,UNPRICED,연료와 분사기 곡선 미선정,UNPRICED_NO_ZERO_ASSUMPTION,YES
+F06,점화/시동 보조 및 전원,실제 연료/시동 방식 결정 후,UNPRICED,UNPRICED,작동계 정의 없음,UNPRICED_NO_ZERO_ASSUMPTION,YES
+F07,실제 고온 지지/카트/차폐 및 체결,30kg 총질량 임무 및 실제 외력 기준,UNPRICED,UNPRICED,보유/제공품 확인과 지지하중 미정,UNPRICED_NO_ZERO_ASSUMPTION,YES_UNLESS_CONFIRMED_EXISTING
+F08,압력/금속온도/추력/연료소비/진동 계측,계측 범위/대여/보유 확인 필요,UNPRICED,UNPRICED,600s 및 자립운전 성능 검증 장비 미확정,UNPRICED_NO_ZERO_ASSUMPTION,YES_UNLESS_CONFIRMED_EXISTING
+F09,시험 장소/검사 추가/필요 열처리/재작업,실제 시험계획 및 벤드공정에 따름,UNPRICED,UNPRICED,기본 검사 가정에 포함되지 않는 추가 작업,UNPRICED_NO_ZERO_ASSUMPTION,YES
+F10,직접 제작 인건비,사용자 작업시간,TIME_NOT_PRICED,TIME_NOT_PRICED,자기 작업시간을 현금 추가지출과 구분,EXCLUDED_OWNER_LABOUR,NO_CASH_ASSUMPTION_ONLY
+F11,기존 TIG/선반/판재절단기,사용자 보유,EXISTING_NO_NEW_CAPEX,EXISTING_NO_NEW_CAPEX,보유 장비 사실; 저전류/가공능력은 미확인,EXISTING_TOOL_CAPEX_EXCLUDED,NO_NEW_PURCHASE_INCLUDED
+F12,새 롤러/벤더/공구 구매가 필요한 경우,대여/외주 대안 비교 후,UNPRICED,UNPRICED,기본 가정은 롤성형 외주이며 공구구매와 이중계상 금지,OPTIONAL_ROUTE_CHANGE,YES_IF_PURCHASED
+TOTAL,완성 작동계 총액,상기 미견적 항목 확정 후,UNDETERMINED,UNDETERMINED,주외피 부분합만으로500000원 충족을 주장할 수 없음,NOT_PRICED_FULL_SYSTEM,NO_FINISHED_SYSTEM_BUDGET_PASS

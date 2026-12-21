@@ -1,0 +1,253 @@
+{
+  "schema": "C7_weight_free_fabrication_selection_v1",
+  "root_master_revision": "C7-VL-MC-S15-R1",
+  "root_master_sha256": "8ca402aa73bad6076f3a043d9ae8d182d15407c93b94ac2c8b6397743f480146",
+  "user_priority": {
+    "exact_quote": "엔진 질량은 고려하지 않아도 돼. 가장 제작과 성능이 좋게 나오는 방식을 선택해.",
+    "engine_mass_weight": 0,
+    "fabrication_and_performance_priority": true,
+    "budget_target_KRW": 500000,
+    "fuel": null
+  },
+  "recommendation": {
+    "normal_main_shell_mm": 1.5,
+    "grade": "310S / UNS S31008 / EN1.4845",
+    "bend": "single continuous180degree mandrel U",
+    "status": "ROOT_SELECTED_PROVISIONAL_NOMINAL_CANDIDATE_NOT_A_DEMONSTRATED_OPTIMUM",
+    "selection_basis": "manufacturing margin versus forming/material burden; preserve nominal internal path and avoid an added apex weld",
+    "changes_only_after_evidence": [
+      "actual exact-U and sheet/rolling quote",
+      "purchased lot and minimum finished wall",
+      "same-material TIG/cone/U/stub/cap coupons",
+      "separate measured gas and metal temperatures and signed pressure duty",
+      "functional thrust and600s verification"
+    ]
+  },
+  "no_performance_guarantee": "Same internal dimensions do not establish identical thermal wall behaviour, self-running, thrust or600s hot life. Those outcomes remain unknown.",
+  "thickness_options": [
+    {
+      "normal_t_mm": 1.0,
+      "main_shell_selection": false,
+      "engine_mass_objective_weight": 0,
+      "U_nominal_OD_mm": 61.0,
+      "U_CLR_over_OD": 1.4754098360655739,
+      "U_OD_over_t": 61.0,
+      "areal_heat_capacity_J_m2K_reference20C": 3681.6,
+      "through_wall_conduction_resistance_m2K_W_reference20C": 6.666666666666667e-05,
+      "equal_material_local_flat_plate_bending_stiffness_ratio_to1mm": 1.0,
+      "property_scope": "S01_Table14 constants at20C; ratio/scenario only; no hot shell strength or lifetime prediction",
+      "assumed_billable_sheet_area_m2": 0.6,
+      "assumed_billable_sheet_mass_kg_for_cost_only": 4.68,
+      "sheet_cost_exVAT_low_high_KRW": [
+        84240.0,
+        210600.0
+      ],
+      "partial_cost_incl10pctVAT_holding_non_sheet_placeholders_unchanged_low_high_KRW": [
+        334664.0,
+        891660.0000000001
+      ],
+      "cost_scope": "material-cost sensitivity only; same unquoted U/rolling/inspection placeholders, not a thickness-specific vendor estimate",
+      "actual_minimum_wall_mm": null,
+      "actual_metal_temperature_K": null,
+      "measured_thrust_N": null,
+      "demonstrated600s_hot_life": false,
+      "process": "lowest forming force among compared gauges; thin long tube and small cone need tight heat/fit control",
+      "TIG": "greatest burn-through and distortion sensitivity among these candidates as engineering judgment; coupon required",
+      "thermal": "lowest areal heat capacity; fastest material thermal response scale only, not measured engine warmup",
+      "decision": "R0 superseded; mass saving is not a reason to keep this gauge"
+    },
+    {
+      "normal_t_mm": 1.5,
+      "main_shell_selection": true,
+      "engine_mass_objective_weight": 0,
+      "U_nominal_OD_mm": 62.0,
+      "U_CLR_over_OD": 1.4516129032258065,
+      "U_OD_over_t": 41.333333333333336,
+      "areal_heat_capacity_J_m2K_reference20C": 5522.400000000001,
+      "through_wall_conduction_resistance_m2K_W_reference20C": 0.0001,
+      "equal_material_local_flat_plate_bending_stiffness_ratio_to1mm": 3.375,
+      "property_scope": "S01_Table14 constants at20C; ratio/scenario only; no hot shell strength or lifetime prediction",
+      "assumed_billable_sheet_area_m2": 0.6,
+      "assumed_billable_sheet_mass_kg_for_cost_only": 7.02,
+      "sheet_cost_exVAT_low_high_KRW": [
+        126359.99999999999,
+        315900.0
+      ],
+      "partial_cost_incl10pctVAT_holding_non_sheet_placeholders_unchanged_low_high_KRW": [
+        380996.00000000006,
+        1007490.0000000001
+      ],
+      "cost_scope": "material-cost sensitivity only; same unquoted U/rolling/inspection placeholders, not a thickness-specific vendor estimate",
+      "actual_minimum_wall_mm": null,
+      "actual_metal_temperature_K": null,
+      "measured_thrust_N": null,
+      "demonstrated600s_hot_life": false,
+      "process": "middle ground between handling rigidity and small-cone/long-tube forming force; no roller capability is assumed",
+      "TIG": "more practical fit/heat-input margin than1.0mm by engineering judgment; actual WPS remains unknown",
+      "thermal": "1.5x areal heat capacity and through-wall conduction resistance at same reference properties; no hot-life proof",
+      "decision": "R1 provisional selected nominal gauge"
+    },
+    {
+      "normal_t_mm": 2.0,
+      "main_shell_selection": false,
+      "engine_mass_objective_weight": 0,
+      "U_nominal_OD_mm": 63.0,
+      "U_CLR_over_OD": 1.4285714285714286,
+      "U_OD_over_t": 31.5,
+      "areal_heat_capacity_J_m2K_reference20C": 7363.2,
+      "through_wall_conduction_resistance_m2K_W_reference20C": 0.00013333333333333334,
+      "equal_material_local_flat_plate_bending_stiffness_ratio_to1mm": 8.0,
+      "property_scope": "S01_Table14 constants at20C; ratio/scenario only; no hot shell strength or lifetime prediction",
+      "assumed_billable_sheet_area_m2": 0.6,
+      "assumed_billable_sheet_mass_kg_for_cost_only": 9.36,
+      "sheet_cost_exVAT_low_high_KRW": [
+        168480.0,
+        421200.0
+      ],
+      "partial_cost_incl10pctVAT_holding_non_sheet_placeholders_unchanged_low_high_KRW": [
+        427328.00000000006,
+        1123320.0
+      ],
+      "cost_scope": "material-cost sensitivity only; same unquoted U/rolling/inspection placeholders, not a thickness-specific vendor estimate",
+      "actual_minimum_wall_mm": null,
+      "actual_metal_temperature_K": null,
+      "measured_thrust_N": null,
+      "demonstrated600s_hot_life": false,
+      "process": "stiffer handling, higher forming force and more material; small-end ID39 and long roll equipment require confirmation",
+      "TIG": "potentially greater burn-through margin; extra heat/filler can still produce distortion",
+      "thermal": "2x areal heat capacity; thicker wall does not monotonically lower thermal stress or improve self-running",
+      "decision": "not selected without a material/process quote or defect/thermal evidence that justifies added burden"
+    },
+    {
+      "normal_t_mm": 3.0,
+      "main_shell_selection": false,
+      "engine_mass_objective_weight": 0,
+      "U_nominal_OD_mm": 65.0,
+      "U_CLR_over_OD": 1.3846153846153846,
+      "U_OD_over_t": 21.666666666666668,
+      "areal_heat_capacity_J_m2K_reference20C": 11044.800000000001,
+      "through_wall_conduction_resistance_m2K_W_reference20C": 0.0002,
+      "equal_material_local_flat_plate_bending_stiffness_ratio_to1mm": 27.0,
+      "property_scope": "S01_Table14 constants at20C; ratio/scenario only; no hot shell strength or lifetime prediction",
+      "assumed_billable_sheet_area_m2": 0.6,
+      "assumed_billable_sheet_mass_kg_for_cost_only": 14.04,
+      "sheet_cost_exVAT_low_high_KRW": [
+        252719.99999999997,
+        631800.0
+      ],
+      "partial_cost_incl10pctVAT_holding_non_sheet_placeholders_unchanged_low_high_KRW": [
+        519992.00000000006,
+        1354980.0
+      ],
+      "cost_scope": "material-cost sensitivity only; same unquoted U/rolling/inspection placeholders, not a thickness-specific vendor estimate",
+      "actual_minimum_wall_mm": null,
+      "actual_metal_temperature_K": null,
+      "measured_thrust_N": null,
+      "demonstrated600s_hot_life": false,
+      "process": "thicker tube possible only if actual stock/tooling verified; planar cone forcing and bend power rise",
+      "TIG": "joint prep/filler/penetration workload increases; no automatic hot reliability",
+      "thermal": "3x areal heat capacity; higher transient through-wall gradients possible for fixed heat flux",
+      "decision": "uniform3mm sensitivity only; not literal C5 mixed3/4mm wall geometry"
+    },
+    {
+      "normal_t_mm": 4.0,
+      "main_shell_selection": false,
+      "engine_mass_objective_weight": 0,
+      "U_nominal_OD_mm": 67.0,
+      "U_CLR_over_OD": 1.3432835820895523,
+      "U_OD_over_t": 16.75,
+      "areal_heat_capacity_J_m2K_reference20C": 14726.4,
+      "through_wall_conduction_resistance_m2K_W_reference20C": 0.0002666666666666667,
+      "equal_material_local_flat_plate_bending_stiffness_ratio_to1mm": 64.0,
+      "property_scope": "S01_Table14 constants at20C; ratio/scenario only; no hot shell strength or lifetime prediction",
+      "assumed_billable_sheet_area_m2": 0.6,
+      "assumed_billable_sheet_mass_kg_for_cost_only": 18.72,
+      "sheet_cost_exVAT_low_high_KRW": [
+        336960.0,
+        842400.0
+      ],
+      "partial_cost_incl10pctVAT_holding_non_sheet_placeholders_unchanged_low_high_KRW": [
+        612656.0,
+        1586640.0000000002
+      ],
+      "cost_scope": "material-cost sensitivity only; same unquoted U/rolling/inspection placeholders, not a thickness-specific vendor estimate",
+      "actual_minimum_wall_mm": null,
+      "actual_metal_temperature_K": null,
+      "measured_thrust_N": null,
+      "demonstrated600s_hot_life": false,
+      "process": "highest forming/material burden in this gauge set; no benefit assigned for weight",
+      "TIG": "larger penetration/prep demand; shop capability and consumable cost need real quotes",
+      "thermal": "4x areal heat capacity; constrained thermal strain is not removed by thickness",
+      "decision": "uniform4mm sensitivity only; not literal C5 mixed3/4mm wall geometry"
+    }
+  ],
+  "literal_C5_thick_wall": {
+    "chamber_radial_mm": 4,
+    "straight_and_U_radial_mm": 3,
+    "cone_radial_wall_mm": "varies3to4; not one constant-normal-gauge sheet",
+    "comparison": "retaining literal old external cone surfaces requires a different fabrication route or explicit exterior revision; weight is not used to reject it",
+    "actual_price_or_hot_life": null
+  },
+  "material_options": [
+    {
+      "grade": "310S / UNS S31008 / EN1.4845",
+      "selected": true,
+      "primary_source": "S01 Tables2/14/16/17, fabrication",
+      "thermal_oxidation": "manufacturer describes good general and mildly cyclic oxidation resistance;1050C is EN10095 air guidance only",
+      "microstructure_limit": "600-900C continuous exposure embrittlement susceptibility; no time/temperature life is assigned to this engine",
+      "fabrication": "cold forming and TIG documented; ISO25 20 filler candidate; hot cracking and distortion still require coupons",
+      "procurement": "sheet and tube dimensions, minimum order and local availability unknown; current price range is an analyst placeholder only",
+      "reason": "provisional balance of documented high-temperature role and practical TIG/sheet route; no claim of best attainable thrust or lowest actual price"
+    },
+    {
+      "grade": "304L / EN1.4307 reference",
+      "selected": false,
+      "primary_source": "C5 preserved304L source ledger/Table7 andTable13 confirmation; supplied reference E/alpha range20-400C only",
+      "thermal_oxidation": "no validated oxidation/creep/weld-life operating limit for this pulsejet is available in the adopted304L reference;304H data must not be relabelled304L",
+      "fabrication": "standard austenitic sheet/tube TIG and forming candidate; actual procedure still required",
+      "procurement": "potential purchasing/consumable simplification is a hypothesis to quote, not verified local stock or lower cost",
+      "reason": "can be considered for a separately defined cold prototype; extra thickness does not establish hot oxidation/creep compatibility"
+    },
+    {
+      "grade": "253 MA / UNS S30815 / EN1.4835",
+      "selected": false,
+      "primary_source": "S01 Tables2/14/16/17 andS02 corrosion, welding and bending sections",
+      "thermal_oxidation": "stronger published cyclic-oxidation/creep basis than310S in manufacturer test conditions;1150C is air guidance only",
+      "microstructure_limit": "continuous600-850C embrittlement susceptibility remains; atmosphere and cold work/heat treatment matter",
+      "fabrication": "higher strength can raise forming force; grade-specific filler/heat-treatment and TIG procedure required;253MA heat input/interpass advice is not a310S WPS",
+      "procurement": "1.5mm small-lot sheet, exact U tube, matching filler, heat treatment and total quote unknown",
+      "reason": "credible upgrade candidate if measured thermal duty calls for it and complete procurement/process quote fits budget; not assumed unobtainable or overpriced"
+    }
+  ],
+  "U_options": [
+    {
+      "route": "one_continuous_true180_mandrel_return",
+      "selected": true,
+      "internal_geometry": "ID59 CLR90 angle180, finished centerline length pi*90; no tangent extensions retained",
+      "process": "specialist mandrel support/trim/ovality/thickness mapping; actual vendor tooling and price unknown",
+      "advantages": "one return part and no apex girth weld; fewer fit-up/inspection/distortion sites by construction",
+      "limits": "cannot infer lower total cost or higher thrust; stock, forming strain, minimum wall and heat treatment must be checked"
+    },
+    {
+      "route": "two_true90_CLR90_bends",
+      "selected": false,
+      "internal_geometry": "can reproduce same nominal smooth semicircle only with matchingID/CLR/coplanarity/tangent join atX35 Y0 Z200 and zero added straight",
+      "process": "one additional apex girth weld plus fit, purge, root inspection and local distortion control",
+      "advantages": "may use a supplier's existing90-degree tooling or stock, but availability/savings are not verified",
+      "limits": "standard nominal elbows do not proveCLR90/ID59; internal bead can add a local perturbation; quote must include extra weld and inspection; master revision required before substitution"
+    }
+  ],
+  "decision_reversal_conditions": [
+    "1.5mm exact-U forming unavailable or unacceptable thinning: reopen stock/gauge/process choice, do not silently accept failure",
+    "253MA complete qualified material/process quote within budget plus appropriate measured thermal need: reconsider grade",
+    "two90 exact-geometry total quote lower with qualified apex joint: compare then revise master",
+    "measured metal temperature/pressure outside310S qualified envelope: reject or redesign regardless of gauge"
+  ],
+  "evidence_classes": {
+    "geometry_and_reference_scaling": "calculated and reproducible",
+    "material_claims": "primary manufacturer sources with their scope",
+    "manufacturing_tradeoffs": "engineering judgment requiring coupons and supplier confirmation",
+    "costs": "analyst assumptions only, no quote",
+    "engine_performance_and_hot_life": "not measured"
+  }
+}

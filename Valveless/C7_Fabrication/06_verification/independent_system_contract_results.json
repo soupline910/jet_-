@@ -1,0 +1,2166 @@
+{
+  "schema": "c7_independent_system_contract_v1",
+  "code_sha256": "8bff952eddce2c68af40970c1b88cec4cd677421576cae80f7335588de3b46d3",
+  "inputs": [
+    {
+      "path": "Valveless/C7_Fabrication/01_parameters/master.json",
+      "sha256": "8ca402aa73bad6076f3a043d9ae8d182d15407c93b94ac2c8b6397743f480146"
+    },
+    {
+      "path": "Valveless/C7_Fabrication/05_systems/requirements_readiness.json",
+      "sha256": "33681eab21612c8caa312498048f07face0ecf717ae127bbc4e64e42595599f6"
+    },
+    {
+      "path": "Valveless/C7_Fabrication/05_systems/complete_system_components.json",
+      "sha256": "02a258dbeab25dedb39982bed61389820dc72c2ec23ac98c6c0a57149443fc48"
+    },
+    {
+      "path": "Valveless/C7_Fabrication/05_systems/load_and_budget_contract.json",
+      "sha256": "63f216c4552cfb8f45a49d7d7f42a7483d8af91d688fc5fa1844233e17bb4704"
+    },
+    {
+      "path": "Valveless/C7_Fabrication/05_systems/source_ledger.json",
+      "sha256": "6490be07f66822fe679a57048a112d2e07608fb7417025801f9f2ca737f10172"
+    },
+    {
+      "path": "Valveless/C7_Fabrication/04_manufacturing/procurement_cost_summary.json",
+      "sha256": "bb489e1424438b093db4bc45686320a4ab2425dff346c2bd09b16572f31e800a"
+    }
+  ],
+  "scope": "Current source, coverage and release-semantics contradiction check; not supplier data, physical test or operational approval",
+  "checks": [
+    {
+      "id": "readiness.master_sha",
+      "actual": "8ca402aa73bad6076f3a043d9ae8d182d15407c93b94ac2c8b6397743f480146",
+      "expected": "8ca402aa73bad6076f3a043d9ae8d182d15407c93b94ac2c8b6397743f480146",
+      "status": "PASS"
+    },
+    {
+      "id": "components.master_sha",
+      "actual": "8ca402aa73bad6076f3a043d9ae8d182d15407c93b94ac2c8b6397743f480146",
+      "expected": "8ca402aa73bad6076f3a043d9ae8d182d15407c93b94ac2c8b6397743f480146",
+      "status": "PASS"
+    },
+    {
+      "id": "components.revision",
+      "actual": "C7-VL-MC-S15-R1",
+      "expected": "C7-VL-MC-S15-R1",
+      "status": "PASS"
+    },
+    {
+      "id": "load.revision",
+      "actual": "C7-VL-MC-S15-R1",
+      "expected": "C7-VL-MC-S15-R1",
+      "status": "PASS"
+    },
+    {
+      "id": "readiness.revision",
+      "actual": "C7-VL-MC-S15-R1",
+      "expected": "C7-VL-MC-S15-R1",
+      "status": "PASS"
+    },
+    {
+      "id": "parts.exact",
+      "actual": [
+        {
+          "id": "P001",
+          "name": "chamber",
+          "quantity": 1
+        },
+        {
+          "id": "P002",
+          "name": "rear_transition",
+          "quantity": 1
+        },
+        {
+          "id": "P003",
+          "name": "return_bend",
+          "quantity": 1
+        },
+        {
+          "id": "P004",
+          "name": "tail",
+          "quantity": 1
+        },
+        {
+          "id": "P005",
+          "name": "intake_transition",
+          "quantity": 1
+        },
+        {
+          "id": "P006",
+          "name": "intake_straight",
+          "quantity": 1
+        },
+        {
+          "id": "P007",
+          "name": "cold_service_stub",
+          "quantity": 1
+        },
+        {
+          "id": "P008",
+          "name": "cold_service_cap",
+          "quantity": 1
+        }
+      ],
+      "expected": [
+        {
+          "id": "P001",
+          "name": "chamber",
+          "quantity": 1
+        },
+        {
+          "id": "P002",
+          "name": "rear_transition",
+          "quantity": 1
+        },
+        {
+          "id": "P003",
+          "name": "return_bend",
+          "quantity": 1
+        },
+        {
+          "id": "P004",
+          "name": "tail",
+          "quantity": 1
+        },
+        {
+          "id": "P005",
+          "name": "intake_transition",
+          "quantity": 1
+        },
+        {
+          "id": "P006",
+          "name": "intake_straight",
+          "quantity": 1
+        },
+        {
+          "id": "P007",
+          "name": "cold_service_stub",
+          "quantity": 1
+        },
+        {
+          "id": "P008",
+          "name": "cold_service_cap",
+          "quantity": 1
+        }
+      ],
+      "status": "PASS"
+    },
+    {
+      "id": "component_membership_unique",
+      "actual": [
+        "B-E01",
+        "B-E02",
+        "B-F01",
+        "B-F02",
+        "B-F03",
+        "B-F04",
+        "B-F05",
+        "B-F06",
+        "B-F07",
+        "B-F08",
+        "B-F09",
+        "B-F10",
+        "B-F11",
+        "B-F12",
+        "B-F13",
+        "B-G01",
+        "B-G02",
+        "B-I01",
+        "B-I02",
+        "B-I03",
+        "B-I04",
+        "B-I05",
+        "B-I06",
+        "B-I07",
+        "B-I08",
+        "B-M01",
+        "B-M02",
+        "B-T01"
+      ],
+      "expected": [
+        "B-E01",
+        "B-E02",
+        "B-F01",
+        "B-F02",
+        "B-F03",
+        "B-F04",
+        "B-F05",
+        "B-F06",
+        "B-F07",
+        "B-F08",
+        "B-F09",
+        "B-F10",
+        "B-F11",
+        "B-F12",
+        "B-F13",
+        "B-G01",
+        "B-G02",
+        "B-I01",
+        "B-I02",
+        "B-I03",
+        "B-I04",
+        "B-I05",
+        "B-I06",
+        "B-I07",
+        "B-I08",
+        "B-M01",
+        "B-M02",
+        "B-T01"
+      ],
+      "status": "PASS"
+    },
+    {
+      "id": "component_count",
+      "actual": 28,
+      "expected": 28,
+      "status": "PASS"
+    },
+    {
+      "id": "readiness_BOM_members",
+      "actual": [
+        "B-E01",
+        "B-E02",
+        "B-F01",
+        "B-F02",
+        "B-F03",
+        "B-F04",
+        "B-F05",
+        "B-F06",
+        "B-F07",
+        "B-F08",
+        "B-F09",
+        "B-F10",
+        "B-F11",
+        "B-F12",
+        "B-F13",
+        "B-G01",
+        "B-G02",
+        "B-I01",
+        "B-I02",
+        "B-I03",
+        "B-I04",
+        "B-I05",
+        "B-I06",
+        "B-I07",
+        "B-I08",
+        "B-M01",
+        "B-M02",
+        "B-T01"
+      ],
+      "expected": [
+        "B-E01",
+        "B-E02",
+        "B-F01",
+        "B-F02",
+        "B-F03",
+        "B-F04",
+        "B-F05",
+        "B-F06",
+        "B-F07",
+        "B-F08",
+        "B-F09",
+        "B-F10",
+        "B-F11",
+        "B-F12",
+        "B-F13",
+        "B-G01",
+        "B-G02",
+        "B-I01",
+        "B-I02",
+        "B-I03",
+        "B-I04",
+        "B-I05",
+        "B-I06",
+        "B-I07",
+        "B-I08",
+        "B-M01",
+        "B-M02",
+        "B-T01"
+      ],
+      "status": "PASS"
+    },
+    {
+      "id": "fuel_is_undecided",
+      "actual": "UNDECIDED_BY_USER",
+      "expected": "UNDECIDED_BY_USER",
+      "status": "PASS"
+    },
+    {
+      "id": "B-F01.gas_branch",
+      "actual": "gas_vapour",
+      "expected": "gas_vapour",
+      "status": "PASS"
+    },
+    {
+      "id": "B-F02.gas_branch",
+      "actual": "gas_vapour",
+      "expected": "gas_vapour",
+      "status": "PASS"
+    },
+    {
+      "id": "B-F03.liquid_branch",
+      "actual": "liquid",
+      "expected": "liquid",
+      "status": "PASS"
+    },
+    {
+      "id": "B-F04.liquid_branch",
+      "actual": "liquid",
+      "expected": "liquid",
+      "status": "PASS"
+    },
+    {
+      "id": "B-G01.operating_release",
+      "actual": false,
+      "expected": false,
+      "status": "PASS"
+    },
+    {
+      "id": "B-G01.unknown_manufacturer",
+      "actual": null,
+      "expected": null,
+      "status": "PASS"
+    },
+    {
+      "id": "B-G01.unknown_model_or_part_number",
+      "actual": null,
+      "expected": null,
+      "status": "PASS"
+    },
+    {
+      "id": "B-G01.unknown_unit_cost_KRW",
+      "actual": null,
+      "expected": null,
+      "status": "PASS"
+    },
+    {
+      "id": "B-G01.unknown_price_evidence",
+      "actual": null,
+      "expected": null,
+      "status": "PASS"
+    },
+    {
+      "id": "B-G01.unknown_actual_flow_kg_s",
+      "actual": null,
+      "expected": null,
+      "status": "PASS"
+    },
+    {
+      "id": "B-G01.unknown_actual_pressure_Pa_abs",
+      "actual": null,
+      "expected": null,
+      "status": "PASS"
+    },
+    {
+      "id": "B-G01.unknown_actual_orifice_diameter_m",
+      "actual": null,
+      "expected": null,
+      "status": "PASS"
+    },
+    {
+      "id": "B-G01.unknown_calibration_certificate",
+      "actual": null,
+      "expected": null,
+      "status": "PASS"
+    },
+    {
+      "id": "B-G02.operating_release",
+      "actual": false,
+      "expected": false,
+      "status": "PASS"
+    },
+    {
+      "id": "B-G02.unknown_manufacturer",
+      "actual": null,
+      "expected": null,
+      "status": "PASS"
+    },
+    {
+      "id": "B-G02.unknown_model_or_part_number",
+      "actual": null,
+      "expected": null,
+      "status": "PASS"
+    },
+    {
+      "id": "B-G02.unknown_unit_cost_KRW",
+      "actual": null,
+      "expected": null,
+      "status": "PASS"
+    },
+    {
+      "id": "B-G02.unknown_price_evidence",
+      "actual": null,
+      "expected": null,
+      "status": "PASS"
+    },
+    {
+      "id": "B-G02.unknown_actual_flow_kg_s",
+      "actual": null,
+      "expected": null,
+      "status": "PASS"
+    },
+    {
+      "id": "B-G02.unknown_actual_pressure_Pa_abs",
+      "actual": null,
+      "expected": null,
+      "status": "PASS"
+    },
+    {
+      "id": "B-G02.unknown_actual_orifice_diameter_m",
+      "actual": null,
+      "expected": null,
+      "status": "PASS"
+    },
+    {
+      "id": "B-G02.unknown_calibration_certificate",
+      "actual": null,
+      "expected": null,
+      "status": "PASS"
+    },
+    {
+      "id": "B-F01.operating_release",
+      "actual": false,
+      "expected": false,
+      "status": "PASS"
+    },
+    {
+      "id": "B-F01.unknown_manufacturer",
+      "actual": null,
+      "expected": null,
+      "status": "PASS"
+    },
+    {
+      "id": "B-F01.unknown_model_or_part_number",
+      "actual": null,
+      "expected": null,
+      "status": "PASS"
+    },
+    {
+      "id": "B-F01.unknown_unit_cost_KRW",
+      "actual": null,
+      "expected": null,
+      "status": "PASS"
+    },
+    {
+      "id": "B-F01.unknown_price_evidence",
+      "actual": null,
+      "expected": null,
+      "status": "PASS"
+    },
+    {
+      "id": "B-F01.unknown_actual_flow_kg_s",
+      "actual": null,
+      "expected": null,
+      "status": "PASS"
+    },
+    {
+      "id": "B-F01.unknown_actual_pressure_Pa_abs",
+      "actual": null,
+      "expected": null,
+      "status": "PASS"
+    },
+    {
+      "id": "B-F01.unknown_actual_orifice_diameter_m",
+      "actual": null,
+      "expected": null,
+      "status": "PASS"
+    },
+    {
+      "id": "B-F01.unknown_calibration_certificate",
+      "actual": null,
+      "expected": null,
+      "status": "PASS"
+    },
+    {
+      "id": "B-F02.operating_release",
+      "actual": false,
+      "expected": false,
+      "status": "PASS"
+    },
+    {
+      "id": "B-F02.unknown_manufacturer",
+      "actual": null,
+      "expected": null,
+      "status": "PASS"
+    },
+    {
+      "id": "B-F02.unknown_model_or_part_number",
+      "actual": null,
+      "expected": null,
+      "status": "PASS"
+    },
+    {
+      "id": "B-F02.unknown_unit_cost_KRW",
+      "actual": null,
+      "expected": null,
+      "status": "PASS"
+    },
+    {
+      "id": "B-F02.unknown_price_evidence",
+      "actual": null,
+      "expected": null,
+      "status": "PASS"
+    },
+    {
+      "id": "B-F02.unknown_actual_flow_kg_s",
+      "actual": null,
+      "expected": null,
+      "status": "PASS"
+    },
+    {
+      "id": "B-F02.unknown_actual_pressure_Pa_abs",
+      "actual": null,
+      "expected": null,
+      "status": "PASS"
+    },
+    {
+      "id": "B-F02.unknown_actual_orifice_diameter_m",
+      "actual": null,
+      "expected": null,
+      "status": "PASS"
+    },
+    {
+      "id": "B-F02.unknown_calibration_certificate",
+      "actual": null,
+      "expected": null,
+      "status": "PASS"
+    },
+    {
+      "id": "B-F03.operating_release",
+      "actual": false,
+      "expected": false,
+      "status": "PASS"
+    },
+    {
+      "id": "B-F03.unknown_manufacturer",
+      "actual": null,
+      "expected": null,
+      "status": "PASS"
+    },
+    {
+      "id": "B-F03.unknown_model_or_part_number",
+      "actual": null,
+      "expected": null,
+      "status": "PASS"
+    },
+    {
+      "id": "B-F03.unknown_unit_cost_KRW",
+      "actual": null,
+      "expected": null,
+      "status": "PASS"
+    },
+    {
+      "id": "B-F03.unknown_price_evidence",
+      "actual": null,
+      "expected": null,
+      "status": "PASS"
+    },
+    {
+      "id": "B-F03.unknown_actual_flow_kg_s",
+      "actual": null,
+      "expected": null,
+      "status": "PASS"
+    },
+    {
+      "id": "B-F03.unknown_actual_pressure_Pa_abs",
+      "actual": null,
+      "expected": null,
+      "status": "PASS"
+    },
+    {
+      "id": "B-F03.unknown_actual_orifice_diameter_m",
+      "actual": null,
+      "expected": null,
+      "status": "PASS"
+    },
+    {
+      "id": "B-F03.unknown_calibration_certificate",
+      "actual": null,
+      "expected": null,
+      "status": "PASS"
+    },
+    {
+      "id": "B-F04.operating_release",
+      "actual": false,
+      "expected": false,
+      "status": "PASS"
+    },
+    {
+      "id": "B-F04.unknown_manufacturer",
+      "actual": null,
+      "expected": null,
+      "status": "PASS"
+    },
+    {
+      "id": "B-F04.unknown_model_or_part_number",
+      "actual": null,
+      "expected": null,
+      "status": "PASS"
+    },
+    {
+      "id": "B-F04.unknown_unit_cost_KRW",
+      "actual": null,
+      "expected": null,
+      "status": "PASS"
+    },
+    {
+      "id": "B-F04.unknown_price_evidence",
+      "actual": null,
+      "expected": null,
+      "status": "PASS"
+    },
+    {
+      "id": "B-F04.unknown_actual_flow_kg_s",
+      "actual": null,
+      "expected": null,
+      "status": "PASS"
+    },
+    {
+      "id": "B-F04.unknown_actual_pressure_Pa_abs",
+      "actual": null,
+      "expected": null,
+      "status": "PASS"
+    },
+    {
+      "id": "B-F04.unknown_actual_orifice_diameter_m",
+      "actual": null,
+      "expected": null,
+      "status": "PASS"
+    },
+    {
+      "id": "B-F04.unknown_calibration_certificate",
+      "actual": null,
+      "expected": null,
+      "status": "PASS"
+    },
+    {
+      "id": "B-F05.operating_release",
+      "actual": false,
+      "expected": false,
+      "status": "PASS"
+    },
+    {
+      "id": "B-F05.unknown_manufacturer",
+      "actual": null,
+      "expected": null,
+      "status": "PASS"
+    },
+    {
+      "id": "B-F05.unknown_model_or_part_number",
+      "actual": null,
+      "expected": null,
+      "status": "PASS"
+    },
+    {
+      "id": "B-F05.unknown_unit_cost_KRW",
+      "actual": null,
+      "expected": null,
+      "status": "PASS"
+    },
+    {
+      "id": "B-F05.unknown_price_evidence",
+      "actual": null,
+      "expected": null,
+      "status": "PASS"
+    },
+    {
+      "id": "B-F05.unknown_actual_flow_kg_s",
+      "actual": null,
+      "expected": null,
+      "status": "PASS"
+    },
+    {
+      "id": "B-F05.unknown_actual_pressure_Pa_abs",
+      "actual": null,
+      "expected": null,
+      "status": "PASS"
+    },
+    {
+      "id": "B-F05.unknown_actual_orifice_diameter_m",
+      "actual": null,
+      "expected": null,
+      "status": "PASS"
+    },
+    {
+      "id": "B-F05.unknown_calibration_certificate",
+      "actual": null,
+      "expected": null,
+      "status": "PASS"
+    },
+    {
+      "id": "B-F06.operating_release",
+      "actual": false,
+      "expected": false,
+      "status": "PASS"
+    },
+    {
+      "id": "B-F06.unknown_manufacturer",
+      "actual": null,
+      "expected": null,
+      "status": "PASS"
+    },
+    {
+      "id": "B-F06.unknown_model_or_part_number",
+      "actual": null,
+      "expected": null,
+      "status": "PASS"
+    },
+    {
+      "id": "B-F06.unknown_unit_cost_KRW",
+      "actual": null,
+      "expected": null,
+      "status": "PASS"
+    },
+    {
+      "id": "B-F06.unknown_price_evidence",
+      "actual": null,
+      "expected": null,
+      "status": "PASS"
+    },
+    {
+      "id": "B-F06.unknown_actual_flow_kg_s",
+      "actual": null,
+      "expected": null,
+      "status": "PASS"
+    },
+    {
+      "id": "B-F06.unknown_actual_pressure_Pa_abs",
+      "actual": null,
+      "expected": null,
+      "status": "PASS"
+    },
+    {
+      "id": "B-F06.unknown_actual_orifice_diameter_m",
+      "actual": null,
+      "expected": null,
+      "status": "PASS"
+    },
+    {
+      "id": "B-F06.unknown_calibration_certificate",
+      "actual": null,
+      "expected": null,
+      "status": "PASS"
+    },
+    {
+      "id": "B-F07.operating_release",
+      "actual": false,
+      "expected": false,
+      "status": "PASS"
+    },
+    {
+      "id": "B-F07.unknown_manufacturer",
+      "actual": null,
+      "expected": null,
+      "status": "PASS"
+    },
+    {
+      "id": "B-F07.unknown_model_or_part_number",
+      "actual": null,
+      "expected": null,
+      "status": "PASS"
+    },
+    {
+      "id": "B-F07.unknown_unit_cost_KRW",
+      "actual": null,
+      "expected": null,
+      "status": "PASS"
+    },
+    {
+      "id": "B-F07.unknown_price_evidence",
+      "actual": null,
+      "expected": null,
+      "status": "PASS"
+    },
+    {
+      "id": "B-F07.unknown_actual_flow_kg_s",
+      "actual": null,
+      "expected": null,
+      "status": "PASS"
+    },
+    {
+      "id": "B-F07.unknown_actual_pressure_Pa_abs",
+      "actual": null,
+      "expected": null,
+      "status": "PASS"
+    },
+    {
+      "id": "B-F07.unknown_actual_orifice_diameter_m",
+      "actual": null,
+      "expected": null,
+      "status": "PASS"
+    },
+    {
+      "id": "B-F07.unknown_calibration_certificate",
+      "actual": null,
+      "expected": null,
+      "status": "PASS"
+    },
+    {
+      "id": "B-F08.operating_release",
+      "actual": false,
+      "expected": false,
+      "status": "PASS"
+    },
+    {
+      "id": "B-F08.unknown_manufacturer",
+      "actual": null,
+      "expected": null,
+      "status": "PASS"
+    },
+    {
+      "id": "B-F08.unknown_model_or_part_number",
+      "actual": null,
+      "expected": null,
+      "status": "PASS"
+    },
+    {
+      "id": "B-F08.unknown_unit_cost_KRW",
+      "actual": null,
+      "expected": null,
+      "status": "PASS"
+    },
+    {
+      "id": "B-F08.unknown_price_evidence",
+      "actual": null,
+      "expected": null,
+      "status": "PASS"
+    },
+    {
+      "id": "B-F08.unknown_actual_flow_kg_s",
+      "actual": null,
+      "expected": null,
+      "status": "PASS"
+    },
+    {
+      "id": "B-F08.unknown_actual_pressure_Pa_abs",
+      "actual": null,
+      "expected": null,
+      "status": "PASS"
+    },
+    {
+      "id": "B-F08.unknown_actual_orifice_diameter_m",
+      "actual": null,
+      "expected": null,
+      "status": "PASS"
+    },
+    {
+      "id": "B-F08.unknown_calibration_certificate",
+      "actual": null,
+      "expected": null,
+      "status": "PASS"
+    },
+    {
+      "id": "B-F09.operating_release",
+      "actual": false,
+      "expected": false,
+      "status": "PASS"
+    },
+    {
+      "id": "B-F09.unknown_manufacturer",
+      "actual": null,
+      "expected": null,
+      "status": "PASS"
+    },
+    {
+      "id": "B-F09.unknown_model_or_part_number",
+      "actual": null,
+      "expected": null,
+      "status": "PASS"
+    },
+    {
+      "id": "B-F09.unknown_unit_cost_KRW",
+      "actual": null,
+      "expected": null,
+      "status": "PASS"
+    },
+    {
+      "id": "B-F09.unknown_price_evidence",
+      "actual": null,
+      "expected": null,
+      "status": "PASS"
+    },
+    {
+      "id": "B-F09.unknown_actual_flow_kg_s",
+      "actual": null,
+      "expected": null,
+      "status": "PASS"
+    },
+    {
+      "id": "B-F09.unknown_actual_pressure_Pa_abs",
+      "actual": null,
+      "expected": null,
+      "status": "PASS"
+    },
+    {
+      "id": "B-F09.unknown_actual_orifice_diameter_m",
+      "actual": null,
+      "expected": null,
+      "status": "PASS"
+    },
+    {
+      "id": "B-F09.unknown_calibration_certificate",
+      "actual": null,
+      "expected": null,
+      "status": "PASS"
+    },
+    {
+      "id": "B-F10.operating_release",
+      "actual": false,
+      "expected": false,
+      "status": "PASS"
+    },
+    {
+      "id": "B-F10.unknown_manufacturer",
+      "actual": null,
+      "expected": null,
+      "status": "PASS"
+    },
+    {
+      "id": "B-F10.unknown_model_or_part_number",
+      "actual": null,
+      "expected": null,
+      "status": "PASS"
+    },
+    {
+      "id": "B-F10.unknown_unit_cost_KRW",
+      "actual": null,
+      "expected": null,
+      "status": "PASS"
+    },
+    {
+      "id": "B-F10.unknown_price_evidence",
+      "actual": null,
+      "expected": null,
+      "status": "PASS"
+    },
+    {
+      "id": "B-F10.unknown_actual_flow_kg_s",
+      "actual": null,
+      "expected": null,
+      "status": "PASS"
+    },
+    {
+      "id": "B-F10.unknown_actual_pressure_Pa_abs",
+      "actual": null,
+      "expected": null,
+      "status": "PASS"
+    },
+    {
+      "id": "B-F10.unknown_actual_orifice_diameter_m",
+      "actual": null,
+      "expected": null,
+      "status": "PASS"
+    },
+    {
+      "id": "B-F10.unknown_calibration_certificate",
+      "actual": null,
+      "expected": null,
+      "status": "PASS"
+    },
+    {
+      "id": "B-F11.operating_release",
+      "actual": false,
+      "expected": false,
+      "status": "PASS"
+    },
+    {
+      "id": "B-F11.unknown_manufacturer",
+      "actual": null,
+      "expected": null,
+      "status": "PASS"
+    },
+    {
+      "id": "B-F11.unknown_model_or_part_number",
+      "actual": null,
+      "expected": null,
+      "status": "PASS"
+    },
+    {
+      "id": "B-F11.unknown_unit_cost_KRW",
+      "actual": null,
+      "expected": null,
+      "status": "PASS"
+    },
+    {
+      "id": "B-F11.unknown_price_evidence",
+      "actual": null,
+      "expected": null,
+      "status": "PASS"
+    },
+    {
+      "id": "B-F11.unknown_actual_flow_kg_s",
+      "actual": null,
+      "expected": null,
+      "status": "PASS"
+    },
+    {
+      "id": "B-F11.unknown_actual_pressure_Pa_abs",
+      "actual": null,
+      "expected": null,
+      "status": "PASS"
+    },
+    {
+      "id": "B-F11.unknown_actual_orifice_diameter_m",
+      "actual": null,
+      "expected": null,
+      "status": "PASS"
+    },
+    {
+      "id": "B-F11.unknown_calibration_certificate",
+      "actual": null,
+      "expected": null,
+      "status": "PASS"
+    },
+    {
+      "id": "B-F12.operating_release",
+      "actual": false,
+      "expected": false,
+      "status": "PASS"
+    },
+    {
+      "id": "B-F12.unknown_manufacturer",
+      "actual": null,
+      "expected": null,
+      "status": "PASS"
+    },
+    {
+      "id": "B-F12.unknown_model_or_part_number",
+      "actual": null,
+      "expected": null,
+      "status": "PASS"
+    },
+    {
+      "id": "B-F12.unknown_unit_cost_KRW",
+      "actual": null,
+      "expected": null,
+      "status": "PASS"
+    },
+    {
+      "id": "B-F12.unknown_price_evidence",
+      "actual": null,
+      "expected": null,
+      "status": "PASS"
+    },
+    {
+      "id": "B-F12.unknown_actual_flow_kg_s",
+      "actual": null,
+      "expected": null,
+      "status": "PASS"
+    },
+    {
+      "id": "B-F12.unknown_actual_pressure_Pa_abs",
+      "actual": null,
+      "expected": null,
+      "status": "PASS"
+    },
+    {
+      "id": "B-F12.unknown_actual_orifice_diameter_m",
+      "actual": null,
+      "expected": null,
+      "status": "PASS"
+    },
+    {
+      "id": "B-F12.unknown_calibration_certificate",
+      "actual": null,
+      "expected": null,
+      "status": "PASS"
+    },
+    {
+      "id": "B-F13.operating_release",
+      "actual": false,
+      "expected": false,
+      "status": "PASS"
+    },
+    {
+      "id": "B-F13.unknown_manufacturer",
+      "actual": null,
+      "expected": null,
+      "status": "PASS"
+    },
+    {
+      "id": "B-F13.unknown_model_or_part_number",
+      "actual": null,
+      "expected": null,
+      "status": "PASS"
+    },
+    {
+      "id": "B-F13.unknown_unit_cost_KRW",
+      "actual": null,
+      "expected": null,
+      "status": "PASS"
+    },
+    {
+      "id": "B-F13.unknown_price_evidence",
+      "actual": null,
+      "expected": null,
+      "status": "PASS"
+    },
+    {
+      "id": "B-F13.unknown_actual_flow_kg_s",
+      "actual": null,
+      "expected": null,
+      "status": "PASS"
+    },
+    {
+      "id": "B-F13.unknown_actual_pressure_Pa_abs",
+      "actual": null,
+      "expected": null,
+      "status": "PASS"
+    },
+    {
+      "id": "B-F13.unknown_actual_orifice_diameter_m",
+      "actual": null,
+      "expected": null,
+      "status": "PASS"
+    },
+    {
+      "id": "B-F13.unknown_calibration_certificate",
+      "actual": null,
+      "expected": null,
+      "status": "PASS"
+    },
+    {
+      "id": "B-E01.operating_release",
+      "actual": false,
+      "expected": false,
+      "status": "PASS"
+    },
+    {
+      "id": "B-E01.unknown_manufacturer",
+      "actual": null,
+      "expected": null,
+      "status": "PASS"
+    },
+    {
+      "id": "B-E01.unknown_model_or_part_number",
+      "actual": null,
+      "expected": null,
+      "status": "PASS"
+    },
+    {
+      "id": "B-E01.unknown_unit_cost_KRW",
+      "actual": null,
+      "expected": null,
+      "status": "PASS"
+    },
+    {
+      "id": "B-E01.unknown_price_evidence",
+      "actual": null,
+      "expected": null,
+      "status": "PASS"
+    },
+    {
+      "id": "B-E01.unknown_actual_flow_kg_s",
+      "actual": null,
+      "expected": null,
+      "status": "PASS"
+    },
+    {
+      "id": "B-E01.unknown_actual_pressure_Pa_abs",
+      "actual": null,
+      "expected": null,
+      "status": "PASS"
+    },
+    {
+      "id": "B-E01.unknown_actual_orifice_diameter_m",
+      "actual": null,
+      "expected": null,
+      "status": "PASS"
+    },
+    {
+      "id": "B-E01.unknown_calibration_certificate",
+      "actual": null,
+      "expected": null,
+      "status": "PASS"
+    },
+    {
+      "id": "B-E02.operating_release",
+      "actual": false,
+      "expected": false,
+      "status": "PASS"
+    },
+    {
+      "id": "B-E02.unknown_manufacturer",
+      "actual": null,
+      "expected": null,
+      "status": "PASS"
+    },
+    {
+      "id": "B-E02.unknown_model_or_part_number",
+      "actual": null,
+      "expected": null,
+      "status": "PASS"
+    },
+    {
+      "id": "B-E02.unknown_unit_cost_KRW",
+      "actual": null,
+      "expected": null,
+      "status": "PASS"
+    },
+    {
+      "id": "B-E02.unknown_price_evidence",
+      "actual": null,
+      "expected": null,
+      "status": "PASS"
+    },
+    {
+      "id": "B-E02.unknown_actual_flow_kg_s",
+      "actual": null,
+      "expected": null,
+      "status": "PASS"
+    },
+    {
+      "id": "B-E02.unknown_actual_pressure_Pa_abs",
+      "actual": null,
+      "expected": null,
+      "status": "PASS"
+    },
+    {
+      "id": "B-E02.unknown_actual_orifice_diameter_m",
+      "actual": null,
+      "expected": null,
+      "status": "PASS"
+    },
+    {
+      "id": "B-E02.unknown_calibration_certificate",
+      "actual": null,
+      "expected": null,
+      "status": "PASS"
+    },
+    {
+      "id": "B-I01.operating_release",
+      "actual": false,
+      "expected": false,
+      "status": "PASS"
+    },
+    {
+      "id": "B-I01.unknown_manufacturer",
+      "actual": null,
+      "expected": null,
+      "status": "PASS"
+    },
+    {
+      "id": "B-I01.unknown_model_or_part_number",
+      "actual": null,
+      "expected": null,
+      "status": "PASS"
+    },
+    {
+      "id": "B-I01.unknown_unit_cost_KRW",
+      "actual": null,
+      "expected": null,
+      "status": "PASS"
+    },
+    {
+      "id": "B-I01.unknown_price_evidence",
+      "actual": null,
+      "expected": null,
+      "status": "PASS"
+    },
+    {
+      "id": "B-I01.unknown_actual_flow_kg_s",
+      "actual": null,
+      "expected": null,
+      "status": "PASS"
+    },
+    {
+      "id": "B-I01.unknown_actual_pressure_Pa_abs",
+      "actual": null,
+      "expected": null,
+      "status": "PASS"
+    },
+    {
+      "id": "B-I01.unknown_actual_orifice_diameter_m",
+      "actual": null,
+      "expected": null,
+      "status": "PASS"
+    },
+    {
+      "id": "B-I01.unknown_calibration_certificate",
+      "actual": null,
+      "expected": null,
+      "status": "PASS"
+    },
+    {
+      "id": "B-I02.operating_release",
+      "actual": false,
+      "expected": false,
+      "status": "PASS"
+    },
+    {
+      "id": "B-I02.unknown_manufacturer",
+      "actual": null,
+      "expected": null,
+      "status": "PASS"
+    },
+    {
+      "id": "B-I02.unknown_model_or_part_number",
+      "actual": null,
+      "expected": null,
+      "status": "PASS"
+    },
+    {
+      "id": "B-I02.unknown_unit_cost_KRW",
+      "actual": null,
+      "expected": null,
+      "status": "PASS"
+    },
+    {
+      "id": "B-I02.unknown_price_evidence",
+      "actual": null,
+      "expected": null,
+      "status": "PASS"
+    },
+    {
+      "id": "B-I02.unknown_actual_flow_kg_s",
+      "actual": null,
+      "expected": null,
+      "status": "PASS"
+    },
+    {
+      "id": "B-I02.unknown_actual_pressure_Pa_abs",
+      "actual": null,
+      "expected": null,
+      "status": "PASS"
+    },
+    {
+      "id": "B-I02.unknown_actual_orifice_diameter_m",
+      "actual": null,
+      "expected": null,
+      "status": "PASS"
+    },
+    {
+      "id": "B-I02.unknown_calibration_certificate",
+      "actual": null,
+      "expected": null,
+      "status": "PASS"
+    },
+    {
+      "id": "B-I03.operating_release",
+      "actual": false,
+      "expected": false,
+      "status": "PASS"
+    },
+    {
+      "id": "B-I03.unknown_manufacturer",
+      "actual": null,
+      "expected": null,
+      "status": "PASS"
+    },
+    {
+      "id": "B-I03.unknown_model_or_part_number",
+      "actual": null,
+      "expected": null,
+      "status": "PASS"
+    },
+    {
+      "id": "B-I03.unknown_unit_cost_KRW",
+      "actual": null,
+      "expected": null,
+      "status": "PASS"
+    },
+    {
+      "id": "B-I03.unknown_price_evidence",
+      "actual": null,
+      "expected": null,
+      "status": "PASS"
+    },
+    {
+      "id": "B-I03.unknown_actual_flow_kg_s",
+      "actual": null,
+      "expected": null,
+      "status": "PASS"
+    },
+    {
+      "id": "B-I03.unknown_actual_pressure_Pa_abs",
+      "actual": null,
+      "expected": null,
+      "status": "PASS"
+    },
+    {
+      "id": "B-I03.unknown_actual_orifice_diameter_m",
+      "actual": null,
+      "expected": null,
+      "status": "PASS"
+    },
+    {
+      "id": "B-I03.unknown_calibration_certificate",
+      "actual": null,
+      "expected": null,
+      "status": "PASS"
+    },
+    {
+      "id": "B-I04.operating_release",
+      "actual": false,
+      "expected": false,
+      "status": "PASS"
+    },
+    {
+      "id": "B-I04.unknown_manufacturer",
+      "actual": null,
+      "expected": null,
+      "status": "PASS"
+    },
+    {
+      "id": "B-I04.unknown_model_or_part_number",
+      "actual": null,
+      "expected": null,
+      "status": "PASS"
+    },
+    {
+      "id": "B-I04.unknown_unit_cost_KRW",
+      "actual": null,
+      "expected": null,
+      "status": "PASS"
+    },
+    {
+      "id": "B-I04.unknown_price_evidence",
+      "actual": null,
+      "expected": null,
+      "status": "PASS"
+    },
+    {
+      "id": "B-I04.unknown_actual_flow_kg_s",
+      "actual": null,
+      "expected": null,
+      "status": "PASS"
+    },
+    {
+      "id": "B-I04.unknown_actual_pressure_Pa_abs",
+      "actual": null,
+      "expected": null,
+      "status": "PASS"
+    },
+    {
+      "id": "B-I04.unknown_actual_orifice_diameter_m",
+      "actual": null,
+      "expected": null,
+      "status": "PASS"
+    },
+    {
+      "id": "B-I04.unknown_calibration_certificate",
+      "actual": null,
+      "expected": null,
+      "status": "PASS"
+    },
+    {
+      "id": "B-I05.operating_release",
+      "actual": false,
+      "expected": false,
+      "status": "PASS"
+    },
+    {
+      "id": "B-I05.unknown_manufacturer",
+      "actual": null,
+      "expected": null,
+      "status": "PASS"
+    },
+    {
+      "id": "B-I05.unknown_model_or_part_number",
+      "actual": null,
+      "expected": null,
+      "status": "PASS"
+    },
+    {
+      "id": "B-I05.unknown_unit_cost_KRW",
+      "actual": null,
+      "expected": null,
+      "status": "PASS"
+    },
+    {
+      "id": "B-I05.unknown_price_evidence",
+      "actual": null,
+      "expected": null,
+      "status": "PASS"
+    },
+    {
+      "id": "B-I05.unknown_actual_flow_kg_s",
+      "actual": null,
+      "expected": null,
+      "status": "PASS"
+    },
+    {
+      "id": "B-I05.unknown_actual_pressure_Pa_abs",
+      "actual": null,
+      "expected": null,
+      "status": "PASS"
+    },
+    {
+      "id": "B-I05.unknown_actual_orifice_diameter_m",
+      "actual": null,
+      "expected": null,
+      "status": "PASS"
+    },
+    {
+      "id": "B-I05.unknown_calibration_certificate",
+      "actual": null,
+      "expected": null,
+      "status": "PASS"
+    },
+    {
+      "id": "B-I06.operating_release",
+      "actual": false,
+      "expected": false,
+      "status": "PASS"
+    },
+    {
+      "id": "B-I06.unknown_manufacturer",
+      "actual": null,
+      "expected": null,
+      "status": "PASS"
+    },
+    {
+      "id": "B-I06.unknown_model_or_part_number",
+      "actual": null,
+      "expected": null,
+      "status": "PASS"
+    },
+    {
+      "id": "B-I06.unknown_unit_cost_KRW",
+      "actual": null,
+      "expected": null,
+      "status": "PASS"
+    },
+    {
+      "id": "B-I06.unknown_price_evidence",
+      "actual": null,
+      "expected": null,
+      "status": "PASS"
+    },
+    {
+      "id": "B-I06.unknown_actual_flow_kg_s",
+      "actual": null,
+      "expected": null,
+      "status": "PASS"
+    },
+    {
+      "id": "B-I06.unknown_actual_pressure_Pa_abs",
+      "actual": null,
+      "expected": null,
+      "status": "PASS"
+    },
+    {
+      "id": "B-I06.unknown_actual_orifice_diameter_m",
+      "actual": null,
+      "expected": null,
+      "status": "PASS"
+    },
+    {
+      "id": "B-I06.unknown_calibration_certificate",
+      "actual": null,
+      "expected": null,
+      "status": "PASS"
+    },
+    {
+      "id": "B-I07.operating_release",
+      "actual": false,
+      "expected": false,
+      "status": "PASS"
+    },
+    {
+      "id": "B-I07.unknown_manufacturer",
+      "actual": null,
+      "expected": null,
+      "status": "PASS"
+    },
+    {
+      "id": "B-I07.unknown_model_or_part_number",
+      "actual": null,
+      "expected": null,
+      "status": "PASS"
+    },
+    {
+      "id": "B-I07.unknown_unit_cost_KRW",
+      "actual": null,
+      "expected": null,
+      "status": "PASS"
+    },
+    {
+      "id": "B-I07.unknown_price_evidence",
+      "actual": null,
+      "expected": null,
+      "status": "PASS"
+    },
+    {
+      "id": "B-I07.unknown_actual_flow_kg_s",
+      "actual": null,
+      "expected": null,
+      "status": "PASS"
+    },
+    {
+      "id": "B-I07.unknown_actual_pressure_Pa_abs",
+      "actual": null,
+      "expected": null,
+      "status": "PASS"
+    },
+    {
+      "id": "B-I07.unknown_actual_orifice_diameter_m",
+      "actual": null,
+      "expected": null,
+      "status": "PASS"
+    },
+    {
+      "id": "B-I07.unknown_calibration_certificate",
+      "actual": null,
+      "expected": null,
+      "status": "PASS"
+    },
+    {
+      "id": "B-I08.operating_release",
+      "actual": false,
+      "expected": false,
+      "status": "PASS"
+    },
+    {
+      "id": "B-I08.unknown_manufacturer",
+      "actual": null,
+      "expected": null,
+      "status": "PASS"
+    },
+    {
+      "id": "B-I08.unknown_model_or_part_number",
+      "actual": null,
+      "expected": null,
+      "status": "PASS"
+    },
+    {
+      "id": "B-I08.unknown_unit_cost_KRW",
+      "actual": null,
+      "expected": null,
+      "status": "PASS"
+    },
+    {
+      "id": "B-I08.unknown_price_evidence",
+      "actual": null,
+      "expected": null,
+      "status": "PASS"
+    },
+    {
+      "id": "B-I08.unknown_actual_flow_kg_s",
+      "actual": null,
+      "expected": null,
+      "status": "PASS"
+    },
+    {
+      "id": "B-I08.unknown_actual_pressure_Pa_abs",
+      "actual": null,
+      "expected": null,
+      "status": "PASS"
+    },
+    {
+      "id": "B-I08.unknown_actual_orifice_diameter_m",
+      "actual": null,
+      "expected": null,
+      "status": "PASS"
+    },
+    {
+      "id": "B-I08.unknown_calibration_certificate",
+      "actual": null,
+      "expected": null,
+      "status": "PASS"
+    },
+    {
+      "id": "B-M01.operating_release",
+      "actual": false,
+      "expected": false,
+      "status": "PASS"
+    },
+    {
+      "id": "B-M01.unknown_manufacturer",
+      "actual": null,
+      "expected": null,
+      "status": "PASS"
+    },
+    {
+      "id": "B-M01.unknown_model_or_part_number",
+      "actual": null,
+      "expected": null,
+      "status": "PASS"
+    },
+    {
+      "id": "B-M01.unknown_unit_cost_KRW",
+      "actual": null,
+      "expected": null,
+      "status": "PASS"
+    },
+    {
+      "id": "B-M01.unknown_price_evidence",
+      "actual": null,
+      "expected": null,
+      "status": "PASS"
+    },
+    {
+      "id": "B-M01.unknown_actual_flow_kg_s",
+      "actual": null,
+      "expected": null,
+      "status": "PASS"
+    },
+    {
+      "id": "B-M01.unknown_actual_pressure_Pa_abs",
+      "actual": null,
+      "expected": null,
+      "status": "PASS"
+    },
+    {
+      "id": "B-M01.unknown_actual_orifice_diameter_m",
+      "actual": null,
+      "expected": null,
+      "status": "PASS"
+    },
+    {
+      "id": "B-M01.unknown_calibration_certificate",
+      "actual": null,
+      "expected": null,
+      "status": "PASS"
+    },
+    {
+      "id": "B-M02.operating_release",
+      "actual": false,
+      "expected": false,
+      "status": "PASS"
+    },
+    {
+      "id": "B-M02.unknown_manufacturer",
+      "actual": null,
+      "expected": null,
+      "status": "PASS"
+    },
+    {
+      "id": "B-M02.unknown_model_or_part_number",
+      "actual": null,
+      "expected": null,
+      "status": "PASS"
+    },
+    {
+      "id": "B-M02.unknown_unit_cost_KRW",
+      "actual": null,
+      "expected": null,
+      "status": "PASS"
+    },
+    {
+      "id": "B-M02.unknown_price_evidence",
+      "actual": null,
+      "expected": null,
+      "status": "PASS"
+    },
+    {
+      "id": "B-M02.unknown_actual_flow_kg_s",
+      "actual": null,
+      "expected": null,
+      "status": "PASS"
+    },
+    {
+      "id": "B-M02.unknown_actual_pressure_Pa_abs",
+      "actual": null,
+      "expected": null,
+      "status": "PASS"
+    },
+    {
+      "id": "B-M02.unknown_actual_orifice_diameter_m",
+      "actual": null,
+      "expected": null,
+      "status": "PASS"
+    },
+    {
+      "id": "B-M02.unknown_calibration_certificate",
+      "actual": null,
+      "expected": null,
+      "status": "PASS"
+    },
+    {
+      "id": "B-T01.operating_release",
+      "actual": false,
+      "expected": false,
+      "status": "PASS"
+    },
+    {
+      "id": "B-T01.unknown_manufacturer",
+      "actual": null,
+      "expected": null,
+      "status": "PASS"
+    },
+    {
+      "id": "B-T01.unknown_model_or_part_number",
+      "actual": null,
+      "expected": null,
+      "status": "PASS"
+    },
+    {
+      "id": "B-T01.unknown_unit_cost_KRW",
+      "actual": null,
+      "expected": null,
+      "status": "PASS"
+    },
+    {
+      "id": "B-T01.unknown_price_evidence",
+      "actual": null,
+      "expected": null,
+      "status": "PASS"
+    },
+    {
+      "id": "B-T01.unknown_actual_flow_kg_s",
+      "actual": null,
+      "expected": null,
+      "status": "PASS"
+    },
+    {
+      "id": "B-T01.unknown_actual_pressure_Pa_abs",
+      "actual": null,
+      "expected": null,
+      "status": "PASS"
+    },
+    {
+      "id": "B-T01.unknown_actual_orifice_diameter_m",
+      "actual": null,
+      "expected": null,
+      "status": "PASS"
+    },
+    {
+      "id": "B-T01.unknown_calibration_certificate",
+      "actual": null,
+      "expected": null,
+      "status": "PASS"
+    },
+    {
+      "id": "readiness.user_total_cart_mass_kg",
+      "actual": 30,
+      "expected": 30,
+      "status": "PASS"
+    },
+    {
+      "id": "readiness.user_speed_m_s",
+      "actual": 15,
+      "expected": 15,
+      "status": "PASS"
+    },
+    {
+      "id": "readiness.user_duration_s",
+      "actual": 600,
+      "expected": 600,
+      "status": "PASS"
+    },
+    {
+      "id": "readiness.user_budget_target_KRW",
+      "actual": 500000,
+      "expected": 500000,
+      "status": "PASS"
+    },
+    {
+      "id": "readiness.user_fuel_identity",
+      "actual": null,
+      "expected": null,
+      "status": "PASS"
+    },
+    {
+      "id": "load.user_total_cart_mass_kg",
+      "actual": 30,
+      "expected": 30,
+      "status": "PASS"
+    },
+    {
+      "id": "load.user_speed_m_s",
+      "actual": 15,
+      "expected": 15,
+      "status": "PASS"
+    },
+    {
+      "id": "load.user_duration_s",
+      "actual": 600,
+      "expected": 600,
+      "status": "PASS"
+    },
+    {
+      "id": "load.user_budget_target_KRW",
+      "actual": 500000,
+      "expected": 500000,
+      "status": "PASS"
+    },
+    {
+      "id": "load.user_fuel_identity",
+      "actual": null,
+      "expected": null,
+      "status": "PASS"
+    },
+    {
+      "id": "C7_material",
+      "actual": "310S / UNS S31008 / EN 1.4845",
+      "expected": "310S / UNS S31008 / EN 1.4845",
+      "status": "PASS"
+    },
+    {
+      "id": "C7_wall",
+      "actual": 0.0015,
+      "expected": 0.0015,
+      "status": "PASS"
+    },
+    {
+      "id": "service_exterior_standoff",
+      "actual": 0.0225,
+      "expected": 0.0225,
+      "status": "PASS"
+    },
+    {
+      "id": "no_test_claim.actual_candidate_physical_tests_performed",
+      "actual": false,
+      "expected": false,
+      "status": "PASS"
+    },
+    {
+      "id": "no_test_claim.full_CFD_run_by_this_package",
+      "actual": false,
+      "expected": false,
+      "status": "PASS"
+    },
+    {
+      "id": "no_invented_load_or_cost.assumed_acceleration_time_s",
+      "actual": null,
+      "expected": null,
+      "status": "PASS"
+    },
+    {
+      "id": "no_invented_load_or_cost.required_thrust_N",
+      "actual": null,
+      "expected": null,
+      "status": "PASS"
+    },
+    {
+      "id": "no_invented_load_or_cost.fuel_mass_for600s_kg",
+      "actual": null,
+      "expected": null,
+      "status": "PASS"
+    },
+    {
+      "id": "no_invented_load_or_cost.fuel_flow_kg_s",
+      "actual": null,
+      "expected": null,
+      "status": "PASS"
+    },
+    {
+      "id": "no_invented_load_or_cost.full_system_cost_KRW",
+      "actual": null,
+      "expected": null,
+      "status": "PASS"
+    },
+    {
+      "id": "no_invented_load_or_cost.budget_target_met",
+      "actual": null,
+      "expected": null,
+      "status": "PASS"
+    },
+    {
+      "id": "mission_kinetic_energy_J",
+      "actual": 3375.0,
+      "expected": 3375.0,
+      "status": "PASS"
+    },
+    {
+      "id": "mission_momentum_kg_m_s",
+      "actual": 450,
+      "expected": 450,
+      "status": "PASS"
+    },
+    {
+      "id": "body_cost_sha",
+      "actual": "bb489e1424438b093db4bc45686320a4ab2425dff346c2bd09b16572f31e800a",
+      "expected": "bb489e1424438b093db4bc45686320a4ab2425dff346c2bd09b16572f31e800a",
+      "status": "PASS"
+    },
+    {
+      "id": "body_cost_exVAT",
+      "actual": [
+        346360.0,
+        915900.0
+      ],
+      "expected": [
+        346360.0,
+        915900.0
+      ],
+      "status": "PASS"
+    },
+    {
+      "id": "body_cost_VAT",
+      "actual": [
+        380996.0,
+        1007490.0
+      ],
+      "expected": [
+        380996.00000000006,
+        1007490.0000000001
+      ],
+      "status": "PASS"
+    },
+    {
+      "id": "low_body_headroom_KRW",
+      "actual": 119004.0,
+      "expected": 119003.99999999994,
+      "status": "PASS"
+    },
+    {
+      "id": "high_body_excess_KRW",
+      "actual": 507490.0,
+      "expected": 507490.0000000001,
+      "status": "PASS"
+    },
+    {
+      "id": "cost_scope_complete_system_unknown",
+      "actual": false,
+      "expected": false,
+      "status": "PASS"
+    },
+    {
+      "id": "cost_quotes_unknown",
+      "actual": false,
+      "expected": false,
+      "status": "PASS"
+    },
+    {
+      "id": "excluded_costs_transcribed",
+      "actual": [
+        "owner_labour",
+        "new_TIG_or_lathe_or_sheet_cutter",
+        "fuel_and_injector_system",
+        "ignition_system",
+        "test_site_and_instrumentation",
+        "cart_and_load_frame",
+        "hot_qualification_and_rework",
+        "special_heat_treatment",
+        "supplier_minimum_order_above_assumed_billable_area"
+      ],
+      "expected": [
+        "owner_labour",
+        "new_TIG_or_lathe_or_sheet_cutter",
+        "fuel_and_injector_system",
+        "ignition_system",
+        "test_site_and_instrumentation",
+        "cart_and_load_frame",
+        "hot_qualification_and_rework",
+        "special_heat_treatment",
+        "supplier_minimum_order_above_assumed_billable_area"
+      ],
+      "status": "PASS"
+    },
+    {
+      "id": "G-H01.not_operating_pass",
+      "actual": "NOT_VALIDATED",
+      "expected": "NOT_VALIDATED",
+      "status": "PASS"
+    },
+    {
+      "id": "G-H02.not_operating_pass",
+      "actual": "NOT_VALIDATED",
+      "expected": "NOT_VALIDATED",
+      "status": "PASS"
+    },
+    {
+      "id": "G-H03.not_operating_pass",
+      "actual": "NOT_VALIDATED",
+      "expected": "NOT_VALIDATED",
+      "status": "PASS"
+    },
+    {
+      "id": "G-H04.not_operating_pass",
+      "actual": "NOT_VALIDATED",
+      "expected": "NOT_VALIDATED",
+      "status": "PASS"
+    },
+    {
+      "id": "G-H05.not_operating_pass",
+      "actual": "NOT_VALIDATED",
+      "expected": "NOT_VALIDATED",
+      "status": "PASS"
+    },
+    {
+      "id": "G-H06.not_operating_pass",
+      "actual": "NOT_VALIDATED",
+      "expected": "NOT_VALIDATED",
+      "status": "PASS"
+    },
+    {
+      "id": "sustained_engine_not_validated",
+      "actual": "NOT_VALIDATED",
+      "expected": "NOT_VALIDATED",
+      "status": "PASS"
+    },
+    {
+      "id": "source_sha:Valveless/C5_Integrated_Pulsejet/05_combustion_thermal/sources/raw/dfetch8.json",
+      "actual": "c24d3ccc23c5e49e67a4105ae389980c7c1dfe35469ce2fade463ba387b873a6",
+      "expected": "c24d3ccc23c5e49e67a4105ae389980c7c1dfe35469ce2fade463ba387b873a6",
+      "status": "PASS"
+    },
+    {
+      "id": "source_sha:Valveless/C5_Integrated_Pulsejet/05_combustion_thermal/sources/raw/fetch_0.json",
+      "actual": "79832e4630d3da7d659ef80b874e5018add7a74b686e95f4dddb0b289b639bbe",
+      "expected": "79832e4630d3da7d659ef80b874e5018add7a74b686e95f4dddb0b289b639bbe",
+      "status": "PASS"
+    },
+    {
+      "id": "source_sha:Valveless/C7_Fabrication/04_manufacturing/sources/S01_outokumpu_therma.md",
+      "actual": "0079145295e4ddabc54552d65ecc905e977c04958591b9ad5cbe2a2e8f6bca74",
+      "expected": "0079145295e4ddabc54552d65ecc905e977c04958591b9ad5cbe2a2e8f6bca74",
+      "status": "PASS"
+    },
+    {
+      "id": "source_sha:Valveless/C5_Integrated_Pulsejet/04_valve_structure/results/source_confirmation/S3_table13_numbered_excerpt.txt",
+      "actual": "65d56a11bb502eae20c20ae8ff8b6d39c44376574ed72903abd3e4572d533341",
+      "expected": "65d56a11bb502eae20c20ae8ff8b6d39c44376574ed72903abd3e4572d533341",
+      "status": "PASS"
+    },
+    {
+      "id": "source_sha:Valveless/C5_Integrated_Pulsejet/shared/parameters.json",
+      "actual": "abb802ff587a17f38d548d365171625064bcc04f59b475b85d60a0306cccaafa",
+      "expected": "abb802ff587a17f38d548d365171625064bcc04f59b475b85d60a0306cccaafa",
+      "status": "PASS"
+    },
+    {
+      "id": "source_sha:Valveless/C5_Integrated_Pulsejet/05_combustion_thermal/report_KO.md",
+      "actual": "95e38e66aea5f46bc8f332f09db876e8b2f24c1b1e97309066fa92aae0864d22",
+      "expected": "95e38e66aea5f46bc8f332f09db876e8b2f24c1b1e97309066fa92aae0864d22",
+      "status": "PASS"
+    },
+    {
+      "id": "source_sha:Valveless/C6_Verification/REPORT_KO.md",
+      "actual": "9b106bf87e2fd5b70af315adb08b49adb3166ea8c1db677a8e6f099474a5fbed",
+      "expected": "9b106bf87e2fd5b70af315adb08b49adb3166ea8c1db677a8e6f099474a5fbed",
+      "status": "PASS"
+    },
+    {
+      "id": "source_sha:Valveless/C6_Verification/ENERGY_AND_COUPLING_AUDIT_KO.md",
+      "actual": "3925bf9540dec9f4500ec00f68e70a39140f605a95f500235a7b05dbd72631b3",
+      "expected": "3925bf9540dec9f4500ec00f68e70a39140f605a95f500235a7b05dbd72631b3",
+      "status": "PASS"
+    },
+    {
+      "id": "source_sha:Valveless/C6_Verification/input_ledger.json",
+      "actual": "73caed0873d6e3b43d6cdde43c14ed8fb921571649524733b41f5cc27da9a2b7",
+      "expected": "73caed0873d6e3b43d6cdde43c14ed8fb921571649524733b41f5cc27da9a2b7",
+      "status": "PASS"
+    },
+    {
+      "id": "source_sha:Shared/C6_Verification/NEXT_INPUTS_KO.md",
+      "actual": "cf62eb9704aee6e1d70c158cd921eb51150fbfa9b6261f229330950491255a68",
+      "expected": "cf62eb9704aee6e1d70c158cd921eb51150fbfa9b6261f229330950491255a68",
+      "status": "PASS"
+    },
+    {
+      "id": "source_sha:Valveless/C7_Fabrication/01_parameters/master.json",
+      "actual": "8ca402aa73bad6076f3a043d9ae8d182d15407c93b94ac2c8b6397743f480146",
+      "expected": "8ca402aa73bad6076f3a043d9ae8d182d15407c93b94ac2c8b6397743f480146",
+      "status": "PASS"
+    },
+    {
+      "id": "source_sha:Valveless/C7_Fabrication/04_manufacturing/conditional_free_growth.csv",
+      "actual": "680a882f0df3304027949b3cab4bdd59b29da64b9ffe0c472e93a5cdce582d5f",
+      "expected": "680a882f0df3304027949b3cab4bdd59b29da64b9ffe0c472e93a5cdce582d5f",
+      "status": "PASS"
+    },
+    {
+      "id": "source_sha:Valveless/C7_Fabrication/04_manufacturing/procurement_cost_summary.json",
+      "actual": "bb489e1424438b093db4bc45686320a4ab2425dff346c2bd09b16572f31e800a",
+      "expected": "bb489e1424438b093db4bc45686320a4ab2425dff346c2bd09b16572f31e800a",
+      "status": "PASS"
+    }
+  ],
+  "status": "PASS"
+}

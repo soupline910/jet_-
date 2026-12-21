@@ -1,0 +1,282 @@
+{
+  "revision": "A01_R0_SOURCE_SCOPE_AUDIT",
+  "audit_UTC": "2026-10-31T13:06:24.321120+00:00",
+  "frozen_ledger_preserved": true,
+  "frozen_ledger_sha256": "ff158ba53472c00a76ca2a45fc3e3091f104a8f4c079f2e04e7753df9f79a6ac",
+  "new_network_retrieval_performed": false,
+  "exact_original_retrieval_UTC_recorded": null,
+  "responses_present_by_freeze_UTC": "2026-10-31T06:44:11.886748+00:00",
+  "evidence_anchor_convention": "0-based character offset in the concatenation of text content blocks, separated by a newline, from the specified saved JSON. Offsets are an audit locator, not original source page or line numbers.",
+  "primary_claims_status": "SUPPORTED_WITH_DOCUMENTED_SCOPE_LIMITATIONS",
+  "section_scope_correction_required": true,
+  "original_full_PDF_or_HTML_bytes_saved": false,
+  "raw_responses": [
+    {
+      "file": "sources/raw/acoustic_fetch_exa.json",
+      "sha256": "59c2009089317b5117a7b148b2ff61e73fd552beadbd705471b58611e3f4bacc",
+      "saved_size_bytes": 49111,
+      "isError": false,
+      "purpose": "fetch evidence"
+    },
+    {
+      "file": "sources/raw/end_constants_exa.json",
+      "sha256": "0b51b4dc7456f9e3abce924f1487caa4b4b9625e86968a28182dd327b11baee6",
+      "saved_size_bytes": 14017,
+      "isError": false,
+      "purpose": "search discovery; duplicate/search hits are not additional independent evidence"
+    },
+    {
+      "file": "sources/raw/end_primary_fetch_exa.json",
+      "sha256": "44275ecc9e135725ee6db2ed8f11531971f3670252083082dee1807ed7eb13b0",
+      "saved_size_bytes": 18373,
+      "isError": false,
+      "purpose": "fetch evidence"
+    },
+    {
+      "file": "sources/raw/linear_exa.json",
+      "sha256": "82599dbdcabb94632515bf6830e1586508bf7513a7e96d3c196a1ffc981ca3f2",
+      "saved_size_bytes": 14282,
+      "isError": false,
+      "purpose": "search discovery; duplicate/search hits are not additional independent evidence"
+    },
+    {
+      "file": "sources/raw/radiation_exa.json",
+      "sha256": "8e843d811167c2395f3a8123f4c3209202683ec0c91c0d69683c7fbd162ae0f0",
+      "saved_size_bytes": 13748,
+      "isError": false,
+      "purpose": "search discovery; duplicate/search hits are not additional independent evidence"
+    },
+    {
+      "file": "sources/raw/webster_exa.json",
+      "sha256": "136e31ee9a5a87aa510e1da2289e9dace904ca927c52a706d1cf8278feaae043",
+      "saved_size_bytes": 13867,
+      "isError": false,
+      "purpose": "search discovery; duplicate/search hits are not additional independent evidence"
+    }
+  ],
+  "sources": [
+    {
+      "id": "S1_WEBSTER",
+      "url": "https://sjoerdr.win.tue.nl/papers/webster-siam-rev.pdf",
+      "raw_response": "raw/acoustic_fetch_exa.json",
+      "raw_response_sha256": "59c2009089317b5117a7b148b2ff61e73fd552beadbd705471b58611e3f4bacc",
+      "hash_scope": "saved Exa JSON bytes, not source PDF/HTML bytes",
+      "URL_present_in_saved_text": true,
+      "verified_scope": "Abstract/introduction; sections 2.1 and 3.2 equations 22-25; response continues into section 4.2 then truncates.",
+      "support": "Governing linear acoustics, slowly varying cross-section approximation, sqrt(area) transformation and exact conical solution within that 1D equation. The source uses potential; A01 pressure has the same local equation because density is constant within each part.",
+      "qualification": "PARTIAL_TEXT_PRIMARY_AUTHOR_MANUSCRIPT",
+      "correction_to_frozen_ledger": "Sections 6 and 7 are listed by the frozen ledger but their derivations are absent from the saved response. Bent ducts and nonuniform sound speed occur only as topics in the abstract/introduction. No section-6/7 derivation is claimed verified.",
+      "application_limit": "Conical transfer is exact for the specified 1D ODE. This does not establish that slowly varying/long-wave assumptions accurately reproduce the steep C7 cones or a/CLR=0.32778 U bend.",
+      "evidence_anchor_positions": [
+        {
+          "text": "3.2",
+          "zero_based_character_offset_in_concatenated_text": 10726,
+          "present": true
+        },
+        {
+          "text": "(22)",
+          "zero_based_character_offset_in_concatenated_text": 12885,
+          "present": true
+        },
+        {
+          "text": "(24)",
+          "zero_based_character_offset_in_concatenated_text": 13248,
+          "present": true
+        },
+        {
+          "text": "(25)",
+          "zero_based_character_offset_in_concatenated_text": 13288,
+          "present": true
+        },
+        {
+          "text": "4.2 1st Order.",
+          "zero_based_character_offset_in_concatenated_text": 17958,
+          "present": true
+        }
+      ]
+    },
+    {
+      "id": "S2_BOUNDARIES",
+      "url": "https://doc.comsol.com/6.4/doc/com.comsol.help.aco/aco_ug_pipe.12.16.html",
+      "raw_response": "raw/acoustic_fetch_exa.json",
+      "raw_response_sha256": "59c2009089317b5117a7b148b2ff61e73fd552beadbd705471b58611e3f4bacc",
+      "hash_scope": "saved Exa JSON bytes, not source PDF/HTML bytes",
+      "URL_present_in_saved_text": true,
+      "verified_scope": "Pressure/Open/Closed Conditions and End Impedance, equations numbered 9-9 and 9-13 through 9-18, with equation graphics omitted.",
+      "support": "Pressure-release and radiation conditions differ; impedance is defined for specific geometry/frequency/background flow.",
+      "qualification": "OFFICIAL_DOCUMENTATION_PARTIAL_EQUATION_EXTRACTION",
+      "correction_to_frozen_ledger": null,
+      "application_limit": "Equation images are not numeric evidence. A01 constants come from S3, with unflanged cross-check S4. COMSOL was not run; no COMSOL validation is claimed. In prose Z_end=p/u has units Pa s/m, whereas A01 uses volume flow Q and inertance rho alpha a/A with units kg/m4.",
+      "evidence_anchor_positions": [
+        {
+          "text": "End Impedance Condition",
+          "zero_based_character_offset_in_concatenated_text": 18814,
+          "present": true
+        },
+        {
+          "text": "(9-13)",
+          "zero_based_character_offset_in_concatenated_text": 21382,
+          "present": true
+        },
+        {
+          "text": "(9-18)",
+          "zero_based_character_offset_in_concatenated_text": 22393,
+          "present": true
+        },
+        {
+          "text": "no background flow",
+          "zero_based_character_offset_in_concatenated_text": 22590,
+          "present": true
+        }
+      ]
+    },
+    {
+      "id": "S3_END_CONSTANTS",
+      "url": "https://arxiv.org/html/0811.3625v1",
+      "raw_response": "raw/end_primary_fetch_exa.json",
+      "raw_response_sha256": "44275ecc9e135725ee6db2ed8f11531971f3670252083082dee1807ed7eb13b0",
+      "hash_scope": "saved Exa JSON bytes, not source PDF/HTML bytes",
+      "URL_present_in_saved_text": true,
+      "verified_scope": "Sections 2.1-2.2; section 3.1 equations 10-11.",
+      "support": "Low-frequency effective duct end corrections eta=0.6133 (unflanged) and 0.8216 (infinitely flanged), together with assumptions excluding mean axial flow, shocks, vortex shedding and other nonlinear effects. Distinguishes effective duct impedance from a simple baffled piston through evanescent modes.",
+      "qualification": "EXTRACTED_PRIMARY_RESEARCH_PREPRINT",
+      "correction_to_frozen_ledger": null,
+      "application_limit": "Only reactive low-frequency inertance retained by A01; paper radiation loss, causality/full-frequency models are not implemented. These ideal endpoints are scenario choices, not measured C7 boundaries. Nonuniform hot mouth/ambient property matching is not derived here.",
+      "evidence_anchor_positions": [
+        {
+          "text": "2.1 Unflanged case",
+          "zero_based_character_offset_in_concatenated_text": 4178,
+          "present": true
+        },
+        {
+          "text": "2.2 Flanged case",
+          "zero_based_character_offset_in_concatenated_text": 4993,
+          "present": true
+        },
+        {
+          "text": "0.6133",
+          "zero_based_character_offset_in_concatenated_text": 10988,
+          "present": true
+        },
+        {
+          "text": "0.8216",
+          "zero_based_character_offset_in_concatenated_text": 11028,
+          "present": true
+        },
+        {
+          "text": "(11)",
+          "zero_based_character_offset_in_concatenated_text": 9074,
+          "present": true
+        }
+      ]
+    },
+    {
+      "id": "S4_UNFLANGED_PRIMARY",
+      "url": "https://doi.org/10.1103/physrev.73.383",
+      "raw_response": "raw/end_primary_fetch_exa.json",
+      "raw_response_sha256": "44275ecc9e135725ee6db2ed8f11531971f3670252083082dee1807ed7eb13b0",
+      "hash_scope": "saved Exa JSON bytes, not source PDF/HTML bytes",
+      "URL_present_in_saved_text": true,
+      "verified_scope": "Exa response labeled by the original DOI, title, authors and abstract; full article and publisher response bytes were not saved.",
+      "support": "Abstract-level corroboration of the unflanged low-frequency correction 0.6133 times radius.",
+      "qualification": "DOI_LABELED_ABSTRACT_ONLY",
+      "correction_to_frozen_ledger": "Retain frozen abstract-only qualifier; do not treat bibliographic enrichment/h-index/citation counts in Exa response as the original publisher article.",
+      "application_limit": "No full 1948 derivation checked. Axially symmetric dominant-mode ideal pipe; no C7 combustion or U-bend validation.",
+      "evidence_anchor_positions": [
+        {
+          "text": "URL: https://doi.org/10.1103/physrev.73.383",
+          "zero_based_character_offset_in_concatenated_text": 14209,
+          "present": true
+        },
+        {
+          "text": "## Abstract",
+          "zero_based_character_offset_in_concatenated_text": 1179,
+          "present": true
+        },
+        {
+          "text": "0.6133",
+          "zero_based_character_offset_in_concatenated_text": 10988,
+          "present": true
+        }
+      ]
+    },
+    {
+      "id": "S5_LINEAR_ACOUSTICS",
+      "url": "https://web.mit.edu/6.014/www/handouts/lecture24_notes.pdf",
+      "raw_response": "raw/acoustic_fetch_exa.json",
+      "raw_response_sha256": "59c2009089317b5117a7b148b2ff61e73fd552beadbd705471b58611e3f4bacc",
+      "hash_scope": "saved Exa JSON bytes, not source PDF/HTML bytes",
+      "URL_present_in_saved_text": true,
+      "verified_scope": "MIT 6.014 Lecture 24, section B equations 1-7 and 13-16; section E present.",
+      "support": "Separates mean/perturbation quantities and assumes small perturbations and zero mean velocity; pressure and velocity plane-wave relations and sound speed.",
+      "qualification": "OFFICIAL_UNIVERSITY_LECTURE_TEXT",
+      "correction_to_frozen_ledger": "Exa Author field reads RealResume Imaging Engine; this is not used as authorship. Cite MIT-hosted lecture title/URL.",
+      "application_limit": "Only relevant linear relations are used. No values or formulas are copied from OCR-sensitive cavity equation 30. No actual perturbation amplitude, mean fresh-air flow or combustion closure supplied.",
+      "evidence_anchor_positions": [
+        {
+          "text": "B. Basic Acoustic Variables and Equations",
+          "zero_based_character_offset_in_concatenated_text": 24443,
+          "present": true
+        },
+        {
+          "text": "(7)",
+          "zero_based_character_offset_in_concatenated_text": 7524,
+          "present": true
+        },
+        {
+          "text": "(13)",
+          "zero_based_character_offset_in_concatenated_text": 10048,
+          "present": true
+        },
+        {
+          "text": "(16)",
+          "zero_based_character_offset_in_concatenated_text": 11699,
+          "present": true
+        },
+        {
+          "text": "E. Acoustic Waveguides and Resonators",
+          "zero_based_character_offset_in_concatenated_text": 35851,
+          "present": true
+        }
+      ]
+    },
+    {
+      "id": "S6_REACTIVE_ACOUSTICS",
+      "url": "https://cefrc.princeton.edu/sites/g/files/toruqf1071/files/2019-2a-acoustreactiveflows.pdf",
+      "raw_response": "raw/acoustic_fetch_exa.json",
+      "raw_response_sha256": "59c2009089317b5117a7b148b2ff61e73fd552beadbd705471b58611e3f4bacc",
+      "hash_scope": "saved Exa JSON bytes, not source PDF/HTML bytes",
+      "URL_present_in_saved_text": true,
+      "verified_scope": "Acoustic energy balance and Rayleigh criterion slides, with substantial mathematical symbol loss in extraction.",
+      "support": "Conceptual point that heat-release/pressure correlation, damping and outgoing acoustic flux determine acoustic growth.",
+      "qualification": "UNIVERSITY_HOSTED_AUTHOR_LECTURE_CONCEPT_ONLY",
+      "correction_to_frozen_ledger": null,
+      "application_limit": "No quantitative formula, flame transfer function, growth rate or nonlinear saturation inferred from damaged symbols. Report paraphrases the concept without slide reproduction; no combustion solver was run in A01.",
+      "evidence_anchor_positions": [
+        {
+          "text": "Acoustic energy balance",
+          "zero_based_character_offset_in_concatenated_text": 39803,
+          "present": true
+        },
+        {
+          "text": "damping term",
+          "zero_based_character_offset_in_concatenated_text": 43320,
+          "present": true
+        },
+        {
+          "text": "The Rayleigh criterion",
+          "zero_based_character_offset_in_concatenated_text": 43049,
+          "present": true
+        }
+      ]
+    }
+  ],
+  "unsupported_claims_explicitly_excluded": [
+    "S1 section 6 or 7 derivation verified from saved response",
+    "finite steep-cone and tight-U-bend 3D error bounded",
+    "radiation damping or mutual radiation solved",
+    "hot products coupled to ambient at the mouths",
+    "combustion growth/saturation or mean air/fuel demand identified",
+    "manufacturer hot rating, fitting compatibility, price or purchasing qualification established by acoustic literature"
+  ]
+}

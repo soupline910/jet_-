@@ -1,0 +1,438 @@
+{
+  "schema": "C10_D_conditional_procurement_v1",
+  "budget_target_KRW": 500000,
+  "status": "INCOMPLETE_CANDIDATE_BOM_NOT_ASSEMBLY_OR_PURCHASE_RELEASE",
+  "engine_mass_optimization": false,
+  "complete_total_KRW": null,
+  "budget_pass": null,
+  "missing_costs_are_zero": false,
+  "currency_conversion_applied": false,
+  "historical_reference_only": {
+    "C9_three_TypeB_display_sum": {
+      "value": 77.85,
+      "currency": "$ symbol;ISOcurrency not established",
+      "Korean_landed_cost": null
+    },
+    "GOK0154216_display": {
+      "value": 69.9,
+      "currency": "EUR",
+      "includes": "German19%VAT",
+      "excludes": "shipping and verified Korean landed charges",
+      "Korean_landed_cost": null
+    },
+    "DK305_display_ex_VAT_KRW": 39100,
+    "DK305_10pctVAT_plus3000_basic_shipping_arithmetic_KRW": 46010,
+    "C9_mixed_plan_3kg_example_partial_KRW": 492236,
+    "C9_mixed_plan_12L_5kg_example_partial_KRW": 523586,
+    "examples_are_actual_quote_or_proven_lower_bound": false,
+    "source_artifact": "C9_Component_Selection/REPORT_KO.md and02_supply_hardware sourcesC9_H07,C9_H13,C9_H15",
+    "source_report_sha256": "0970ee751082cb209359232f26f8a48df17241f1c3066dad26d3515acfd18be4",
+    "not_included_in_examples": "restrictor,fuel,cylinder delivery,shutoff,filter,hose,adapters,measurement/calibration,hot interface,ignition,power,test/support costs"
+  },
+  "rows": [
+    {
+      "id": "C_ACTUAL",
+      "role": "composition-verified propane vapor source and cylinder valve",
+      "manufacturer": null,
+      "sku": null,
+      "path": "C9 broad-range cold calibration reference",
+      "indicative_quantity": 1,
+      "quantity_is_final": false,
+      "installed_note": "Candidate; incomplete connection chain",
+      "display_price": null,
+      "historical_Korean_display_KRW": null,
+      "landed_unit_price_KRW": null,
+      "extended_landed_price_KRW": null,
+      "selection": "MISSING_AS_BUILT_INPUT",
+      "source_ids": [
+        "C9_H13"
+      ]
+    },
+    {
+      "id": "R_GOK",
+      "role": "wide-range conditional LPG regulator",
+      "manufacturer": "GOK",
+      "sku": "M50-V 01 542 16 / 0154216",
+      "path": "C9 broad-range cold calibration reference",
+      "indicative_quantity": 1,
+      "quantity_is_final": false,
+      "installed_note": "Candidate; incomplete connection chain",
+      "display_price": {
+        "value": 69.9,
+        "currency": "EUR",
+        "tax": "German19%VAT included",
+        "scope": "foreign displayed price excludes shipping; not KRW landed"
+      },
+      "historical_Korean_display_KRW": null,
+      "landed_unit_price_KRW": null,
+      "extended_landed_price_KRW": null,
+      "selection": "CONDITIONAL_NO_DOMESTIC_CYLINDER_FIT",
+      "source_ids": [
+        "C9_H03",
+        "C9_H04",
+        "C9_H05",
+        "C9_H15",
+        "D02"
+      ]
+    },
+    {
+      "id": "H_GOK",
+      "role": "regulated-side rubber hose",
+      "manufacturer": "GOK",
+      "sku": "0450200 / 04 502 00",
+      "path": "C9 broad-range cold calibration reference",
+      "indicative_quantity": 1,
+      "quantity_is_final": false,
+      "installed_note": "Candidate; incomplete connection chain",
+      "display_price": null,
+      "historical_Korean_display_KRW": null,
+      "landed_unit_price_KRW": null,
+      "extended_landed_price_KRW": null,
+      "selection": "CONDITIONAL_COLD_REGULATED_SIDE",
+      "source_ids": [
+        "C9_H12",
+        "D01",
+        "D02"
+      ]
+    },
+    {
+      "id": "V_BURKERT",
+      "role": "normally closed24VDC gas automatic shutoff",
+      "manufacturer": "Bürkert",
+      "sku": "6027 PO19 article322103",
+      "path": "C9 broad-range cold calibration reference",
+      "indicative_quantity": 1,
+      "quantity_is_final": false,
+      "installed_note": "Candidate; incomplete connection chain",
+      "display_price": null,
+      "historical_Korean_display_KRW": null,
+      "landed_unit_price_KRW": null,
+      "extended_landed_price_KRW": null,
+      "selection": "CONDITIONAL_COLD_SHUTOFF_NOT_FLAME_ARRESTOR",
+      "source_ids": [
+        "C9_H11"
+      ]
+    },
+    {
+      "id": "A_RS",
+      "role": "candidate G3/8male-to3/8FNPT transition",
+      "manufacturer": "Swagelok",
+      "sku": "SS-6-A-6RS",
+      "path": "C9 broad-range cold calibration reference",
+      "indicative_quantity": 1,
+      "quantity_is_final": false,
+      "installed_note": "Candidate; incomplete connection chain",
+      "display_price": null,
+      "historical_Korean_display_KRW": null,
+      "landed_unit_price_KRW": null,
+      "extended_landed_price_KRW": null,
+      "selection": "EXACT_SKU_IDENTIFIED_BURKERT_SEAL_PENDING",
+      "source_ids": [
+        "D04",
+        "D05",
+        "D08"
+      ]
+    },
+    {
+      "id": "G_RS",
+      "role": "candidate3/8RSbonded gasket",
+      "manufacturer": "Swagelok",
+      "sku": "SS-6-RS-2V",
+      "path": "C9 broad-range cold calibration reference",
+      "indicative_quantity": 1,
+      "quantity_is_final": false,
+      "installed_note": "Candidate; incomplete connection chain",
+      "display_price": null,
+      "historical_Korean_display_KRW": null,
+      "landed_unit_price_KRW": null,
+      "extended_landed_price_KRW": null,
+      "selection": "EXACT_SEAL_SKU_COUNTERFACE_PENDING",
+      "source_ids": [
+        "D04",
+        "D06"
+      ]
+    },
+    {
+      "id": "A_RB",
+      "role": "candidate3/8MNPT-to1/8FNPT reducing bushing",
+      "manufacturer": "Swagelok",
+      "sku": "SS-6-RB-2",
+      "path": "C9 broad-range cold calibration reference",
+      "indicative_quantity": 1,
+      "quantity_is_final": false,
+      "installed_note": "Candidate; incomplete connection chain",
+      "display_price": null,
+      "historical_Korean_display_KRW": null,
+      "landed_unit_price_KRW": null,
+      "extended_landed_price_KRW": null,
+      "selection": "EXACT_SKU_THREAD_MATCH_ONLY",
+      "source_ids": [
+        "D04",
+        "D07",
+        "D08"
+      ]
+    },
+    {
+      "id": "B28",
+      "role": "cold interchangeable calibration restrictor",
+      "manufacturer": "O'Keefe Controls",
+      "sku": "B-28-SS",
+      "path": "C9 broad-range cold calibration reference",
+      "indicative_quantity": 1,
+      "quantity_is_final": false,
+      "installed_note": "Only one B-series restrictor installed at a time;3-SKU kit is a reference calibration set",
+      "display_price": {
+        "value": 25.95,
+        "currency": "$ symbol (ISO currency unspecified)",
+        "scope": "foreign display; USD budget assumption only; excludes delivery/tax/customcalibration"
+      },
+      "historical_Korean_display_KRW": null,
+      "landed_unit_price_KRW": null,
+      "extended_landed_price_KRW": null,
+      "selection": "CONDITIONAL_COLD_CALIBRATION_NOT_HOT_TIP",
+      "source_ids": [
+        "C9_B02",
+        "C9_G01",
+        "C9_P02",
+        "C9_P03",
+        "C9_P04"
+      ]
+    },
+    {
+      "id": "B39",
+      "role": "cold interchangeable calibration restrictor",
+      "manufacturer": "O'Keefe Controls",
+      "sku": "B-39-SS",
+      "path": "C9 broad-range cold calibration reference",
+      "indicative_quantity": 1,
+      "quantity_is_final": false,
+      "installed_note": "Only one B-series restrictor installed at a time;3-SKU kit is a reference calibration set",
+      "display_price": {
+        "value": 25.95,
+        "currency": "$ symbol (ISO currency unspecified)",
+        "scope": "foreign display; USD budget assumption only; excludes delivery/tax/customcalibration"
+      },
+      "historical_Korean_display_KRW": null,
+      "landed_unit_price_KRW": null,
+      "extended_landed_price_KRW": null,
+      "selection": "CONDITIONAL_COLD_CALIBRATION_NOT_HOT_TIP",
+      "source_ids": [
+        "C9_B03",
+        "C9_G01",
+        "C9_P02",
+        "C9_P03",
+        "C9_P04"
+      ]
+    },
+    {
+      "id": "B55",
+      "role": "cold interchangeable calibration restrictor",
+      "manufacturer": "O'Keefe Controls",
+      "sku": "B-55-SS",
+      "path": "C9 broad-range cold calibration reference",
+      "indicative_quantity": 1,
+      "quantity_is_final": false,
+      "installed_note": "Only one B-series restrictor installed at a time;3-SKU kit is a reference calibration set",
+      "display_price": {
+        "value": 25.95,
+        "currency": "$ symbol (ISO currency unspecified)",
+        "scope": "foreign display; USD budget assumption only; excludes delivery/tax/customcalibration"
+      },
+      "historical_Korean_display_KRW": null,
+      "landed_unit_price_KRW": null,
+      "extended_landed_price_KRW": null,
+      "selection": "CONDITIONAL_COLD_CALIBRATION_NOT_HOT_TIP",
+      "source_ids": [
+        "C9_B05",
+        "C9_G01",
+        "C9_P02",
+        "C9_P03",
+        "C9_P04"
+      ]
+    },
+    {
+      "id": "R_DK",
+      "role": "lower-pressure budget quote comparison",
+      "manufacturer": "대광",
+      "sku": "DK305",
+      "path": "alternative comparison; do not sum into reference chain",
+      "indicative_quantity": 1,
+      "quantity_is_final": false,
+      "installed_note": "Candidate; incomplete connection chain",
+      "display_price": null,
+      "historical_Korean_display_KRW": 39100,
+      "landed_unit_price_KRW": null,
+      "extended_landed_price_KRW": null,
+      "selection": "CONDITIONAL_LOW_PRESSURE_PRICE_CANDIDATE",
+      "source_ids": [
+        "C9_H06",
+        "C9_H07"
+      ]
+    },
+    {
+      "id": "M_ALT",
+      "role": "bounded metering alternative to fixedTypeB",
+      "manufacturer": "Swagelok",
+      "sku": "SS-2MG4",
+      "path": "alternative comparison; do not sum into reference chain",
+      "indicative_quantity": 1,
+      "quantity_is_final": false,
+      "installed_note": "Candidate; incomplete connection chain",
+      "display_price": null,
+      "historical_Korean_display_KRW": null,
+      "landed_unit_price_KRW": null,
+      "extended_landed_price_KRW": null,
+      "selection": "BETTER_DOCUMENTED_NUMERIC_T_ALTERNATIVE_PENDING_PROPANE_COST_FLOW",
+      "source_ids": [
+        "D09",
+        "D10"
+      ]
+    },
+    {
+      "id": "J_ALT",
+      "role": "bounded actualpropane burnerinsert alternative",
+      "manufacturer": "RIEGLER",
+      "sku": "155103 / BE.20.4,5",
+      "path": "alternative comparison; do not sum into reference chain",
+      "indicative_quantity": 1,
+      "quantity_is_final": false,
+      "installed_note": "Candidate; incomplete connection chain",
+      "display_price": null,
+      "historical_Korean_display_KRW": null,
+      "landed_unit_price_KRW": null,
+      "extended_landed_price_KRW": null,
+      "selection": "REJECT_HOT_AND_ENGINE_SELECTION_INSUFFICIENT_DATA",
+      "source_ids": [
+        "D11"
+      ]
+    },
+    {
+      "id": "U01",
+      "role": "Actual cylinder-valve to GOK inlet adapter/assembly, if any",
+      "manufacturer": null,
+      "sku": null,
+      "path": "required scope not fully selected",
+      "indicative_quantity": null,
+      "quantity_is_final": false,
+      "installed_note": "No zero-cost assumption",
+      "display_price": null,
+      "historical_Korean_display_KRW": null,
+      "landed_unit_price_KRW": null,
+      "extended_landed_price_KRW": null,
+      "selection": "MISSING_DESIGN_OR_QUOTE",
+      "source_ids": []
+    },
+    {
+      "id": "U02",
+      "role": "Hose G3/8LH ball-cone male counterpart and complete valve-inlet transition",
+      "manufacturer": null,
+      "sku": null,
+      "path": "required scope not fully selected",
+      "indicative_quantity": null,
+      "quantity_is_final": false,
+      "installed_note": "No zero-cost assumption",
+      "display_price": null,
+      "historical_Korean_display_KRW": null,
+      "landed_unit_price_KRW": null,
+      "extended_landed_price_KRW": null,
+      "selection": "MISSING_DESIGN_OR_QUOTE",
+      "source_ids": []
+    },
+    {
+      "id": "U03",
+      "role": "Valve-port approved seals/counterface and exact NPT LPG-compatible sealant",
+      "manufacturer": null,
+      "sku": null,
+      "path": "required scope not fully selected",
+      "indicative_quantity": null,
+      "quantity_is_final": false,
+      "installed_note": "No zero-cost assumption",
+      "display_price": null,
+      "historical_Korean_display_KRW": null,
+      "landed_unit_price_KRW": null,
+      "extended_landed_price_KRW": null,
+      "selection": "MISSING_DESIGN_OR_QUOTE",
+      "source_ids": []
+    },
+    {
+      "id": "U04",
+      "role": "Post-meter tube, unions, cold block and separate qualified hot lance/mount",
+      "manufacturer": null,
+      "sku": null,
+      "path": "required scope not fully selected",
+      "indicative_quantity": null,
+      "quantity_is_final": false,
+      "installed_note": "No zero-cost assumption",
+      "display_price": null,
+      "historical_Korean_display_KRW": null,
+      "landed_unit_price_KRW": null,
+      "extended_landed_price_KRW": null,
+      "selection": "MISSING_DESIGN_OR_QUOTE",
+      "source_ids": []
+    },
+    {
+      "id": "U05",
+      "role": "Pressure protection for regulator failure/lock-up and actual reverse pressure; exact configuration unresolved",
+      "manufacturer": null,
+      "sku": null,
+      "path": "required scope not fully selected",
+      "indicative_quantity": null,
+      "quantity_is_final": false,
+      "installed_note": "No zero-cost assumption",
+      "display_price": null,
+      "historical_Korean_display_KRW": null,
+      "landed_unit_price_KRW": null,
+      "extended_landed_price_KRW": null,
+      "selection": "MISSING_DESIGN_OR_QUOTE",
+      "source_ids": []
+    },
+    {
+      "id": "U06",
+      "role": "Required filter/protection, ignition/electrical supply and control components",
+      "manufacturer": null,
+      "sku": null,
+      "path": "required scope not fully selected",
+      "indicative_quantity": null,
+      "quantity_is_final": false,
+      "installed_note": "No zero-cost assumption",
+      "display_price": null,
+      "historical_Korean_display_KRW": null,
+      "landed_unit_price_KRW": null,
+      "extended_landed_price_KRW": null,
+      "selection": "MISSING_DESIGN_OR_QUOTE",
+      "source_ids": []
+    },
+    {
+      "id": "U07",
+      "role": "Fuel, actual container, transport, taxes, fabrication and assembly",
+      "manufacturer": null,
+      "sku": null,
+      "path": "required scope not fully selected",
+      "indicative_quantity": null,
+      "quantity_is_final": false,
+      "installed_note": "No zero-cost assumption",
+      "display_price": null,
+      "historical_Korean_display_KRW": null,
+      "landed_unit_price_KRW": null,
+      "extended_landed_price_KRW": null,
+      "selection": "MISSING_DESIGN_OR_QUOTE",
+      "source_ids": []
+    },
+    {
+      "id": "U08",
+      "role": "Calibrated measurement, gas-flow/thermal/interface qualification and support hardware",
+      "manufacturer": null,
+      "sku": null,
+      "path": "required scope not fully selected",
+      "indicative_quantity": null,
+      "quantity_is_final": false,
+      "installed_note": "No zero-cost assumption",
+      "display_price": null,
+      "historical_Korean_display_KRW": null,
+      "landed_unit_price_KRW": null,
+      "extended_landed_price_KRW": null,
+      "selection": "MISSING_DESIGN_OR_QUOTE",
+      "source_ids": []
+    }
+  ]
+}

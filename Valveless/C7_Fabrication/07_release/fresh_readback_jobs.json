@@ -1,0 +1,71 @@
+{
+  "master_sha256": "8ca402aa73bad6076f3a043d9ae8d182d15407c93b94ac2c8b6397743f480146",
+  "reader_sha256": "acc49d75b3b95d9a0f12ef9121172a5930a16aac5c1051e1c4038a39f355db71",
+  "scope": "Each role read in its own fresh Blender process; semantic checks are separate",
+  "roles": [
+    {
+      "role": "physical_full360",
+      "command": [
+        "blender",
+        "-b",
+        "/workspace/rocket-planer/Valveless/C7_Fabrication/02_cad/BLEND/C7_physical_full360.blend",
+        "--python",
+        "/workspace/rocket-planer/Valveless/C7_Fabrication/06_verification/independent_blender_dump.py",
+        "--",
+        "--out",
+        "/workspace/rocket-planer/Valveless/C7_Fabrication/06_verification/fresh_blend/physical_full360"
+      ],
+      "blend_sha256": "c560623296106984fb8782d3d0c655b89966138cd205a31d4d50963d9806ec44",
+      "raw_json_sha256": "c5d26ff5c88a167d762e0522c277320f3318b151c5fa90df44b4b7000a6ae163",
+      "source_unchanged": true
+    },
+    {
+      "role": "presentation_cutaway",
+      "command": [
+        "blender",
+        "-b",
+        "/workspace/rocket-planer/Valveless/C7_Fabrication/02_cad/BLEND/C7_presentation_cutaway.blend",
+        "--python",
+        "/workspace/rocket-planer/Valveless/C7_Fabrication/06_verification/independent_blender_dump.py",
+        "--",
+        "--out",
+        "/workspace/rocket-planer/Valveless/C7_Fabrication/06_verification/fresh_blend/presentation_cutaway"
+      ],
+      "blend_sha256": "1f9d74de9bdea51a7cb0a4fff54505009253459be34b3ece0d880002883b506a",
+      "raw_json_sha256": "a1dbc6391bd719134d42b92b3b9cddfa36a315a449222af7e2e06252e4368cc7",
+      "source_unchanged": true
+    },
+    {
+      "role": "fluid_full360",
+      "command": [
+        "blender",
+        "-b",
+        "/workspace/rocket-planer/Valveless/C7_Fabrication/02_cad/BLEND/C7_fluid_full360.blend",
+        "--python",
+        "/workspace/rocket-planer/Valveless/C7_Fabrication/06_verification/independent_blender_dump.py",
+        "--",
+        "--out",
+        "/workspace/rocket-planer/Valveless/C7_Fabrication/06_verification/fresh_blend/fluid_full360"
+      ],
+      "blend_sha256": "59c74d983f1afffee9a880b811507c008b5b06644110133bb4a2136d286fa7dc",
+      "raw_json_sha256": "58f66f98aa001b36b2b2af32cdd6090c34b1b06e66a8e8cceaa7591951142b66",
+      "source_unchanged": true
+    },
+    {
+      "role": "fluid_boundary_roles",
+      "command": [
+        "blender",
+        "-b",
+        "/workspace/rocket-planer/Valveless/C7_Fabrication/02_cad/BLEND/C7_fluid_boundary_roles.blend",
+        "--python",
+        "/workspace/rocket-planer/Valveless/C7_Fabrication/06_verification/independent_blender_dump.py",
+        "--",
+        "--out",
+        "/workspace/rocket-planer/Valveless/C7_Fabrication/06_verification/fresh_blend/fluid_boundary_roles"
+      ],
+      "blend_sha256": "00945539f7d786b58924e1be0e3a2d36496fd26738dc20b30fde4864811f81ef",
+      "raw_json_sha256": "8e4f1ed38d5e833ade7539b3d89ac3779f030e3d6e3f69df8ba51719767c4700",
+      "source_unchanged": true
+    }
+  ]
+}

@@ -1,0 +1,93 @@
+{
+  "schema": "C8_injector_RFQ_specification_v1",
+  "state": "TECHNICAL_INQUIRY_READY_PURCHASE_AND_FABRICATION_HOLD",
+  "architecture": "G1 continuous replaceable single gas discharge",
+  "selected_SKU": null,
+  "selected_orifice_diameter_mm": null,
+  "selected_Cd": null,
+  "selected_CdA_m2": null,
+  "operating_envelope": {
+    "fuel": "composition-specified propane vapor provisional; final fuel decision by root",
+    "fuel_composition_certificate_required": true,
+    "fuel_massflow_kg_s": [
+      null,
+      null
+    ],
+    "nozzle_upstream_pressure_absolute_Pa": [
+      null,
+      null
+    ],
+    "chamber_pressure_absolute_Pa": [
+      null,
+      null
+    ],
+    "fuel_temperature_K": [
+      null,
+      null
+    ],
+    "tip_metal_temperature_C": [
+      null,
+      null
+    ],
+    "operating_duration_target_s": 600,
+    "pressure_cycle_frequency_Hz": null
+  },
+  "supplier_deliverables": [
+    "Written suitability for named fuel in vapor phase, all wetted materials/seals and temperature range; test gas and contaminants specified.",
+    "Permitted upstream absolute/gauge pressure, differential pressure, reversed differential pressure, temperature derating and rated connections stated separately.",
+    "Assembled flow curve in kg/s or declared standard volumetric units over the final p0_abs,T0,pb_abs range. Supply calibration method, uncertainty, orientation/flow direction, lot/serial and effective bore/geometry; report choked/nonchoked limitations.",
+    "If air-only calibration is offered, provide declared reference T,p and the approved conversion/uncertainty for the named fuel. A massflow curve or CdA for the actual complete tip/lance/line assembly is preferred.",
+    "Connection drawing with thread standard/gender, seat, seal, torque, allowed loading, minimum filtration and replaceable cartridge identification; NPT/metric hose OD must not be treated as interchangeable.",
+    "Max body/tip temperature and permissible heat input/exposure, thermal mounting requirements and shutoff/leakage characteristics, where applicable.",
+    "Current unit price/currency/MOQ, calibration surcharge, stock/lead time, Korean shipping and tax/duty, warranty and quotation validity."
+  ],
+  "C7_retrofit": {
+    "original_model_edit": false,
+    "existing_interface_role": "CAPPED_COLD_SERVICE_GEOMETRY; NOT_INJECTOR",
+    "nominal_cold_stub_OD_mm": 6,
+    "nominal_cold_stub_ID_mm": 3,
+    "existing_cap_retained_in_original": true,
+    "approved_new_thread": null,
+    "approved_hole": null,
+    "approved_tip_depth": null,
+    "approved_injection_direction": null,
+    "requirements": [
+      "Issue a separate C8 injector-port/interface drawing after vendor geometry is known.",
+      "Do not thread/tap the existing thin cold stub or treat itsID3 as a metering bore.",
+      "Review lance support, thermal expansion, seal isolation, backpressure propagation and post-metering dead volume using actual assembly geometry.",
+      "Custom work in this release is limited to non-pressure supports/guards/mock-up interfaces; any custom pressure-retaining nozzle/manifold requires a separately reviewed and qualified pressure design."
+    ]
+  },
+  "acceptance_plan": [
+    {
+      "id": "A1",
+      "purpose": "Verify delivered identity and suitability",
+      "criterion": "supplier confirms all envelope/compatibility fields; unprovided fields remain HOLD"
+    },
+    {
+      "id": "A2",
+      "purpose": "Close massflow and backpressure characteristic",
+      "criterion": "cold calibration of final assembly at traceable reference conditions; compare the model across the measured operating envelope and report uncertainty"
+    },
+    {
+      "id": "A3",
+      "purpose": "Resolve reversals and supply dynamics",
+      "criterion": "synchronized p0_abs,pb_abs,T0,massflow data including startup and transient maxima; any reverse differential receives a documented rating/function"
+    },
+    {
+      "id": "A4",
+      "purpose": "Confirm thermal/mechanical retrofit",
+      "criterion": "nozzle/connection temperature and pressure histories remain within vendor limits; new C8 interface reviewed without reinterpretation of C7 cap"
+    },
+    {
+      "id": "A5",
+      "purpose": "Close budget and stock",
+      "criterion": "Korean landed quote for nozzle plus fittings/calibration and complete train integrated into parent budget; catalog sample price is not total cost"
+    }
+  ],
+  "non_claims": [
+    "No SKU/bore/operating pressure is released by this specification.",
+    "Air generic curve agreement is not LPG unit calibration or a hot engine test.",
+    "Injector release alone does not demonstrate15m/s cart performance or600s self-sustained operation."
+  ]
+}

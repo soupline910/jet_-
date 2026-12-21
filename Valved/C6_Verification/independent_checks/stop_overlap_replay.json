@@ -1,0 +1,132 @@
+{
+  "schema": "C6-independent-stop-overlap-v1",
+  "utc": "2026-10-23T16:08:13.363614+00:00",
+  "four_statuses": {
+    "execution": "COMPLETED",
+    "numerical": "PASS",
+    "model_applicability": "UNDETERMINED",
+    "experimental_validation": "NOT_AVAILABLE"
+  },
+  "source": "Valved/C5_Integrated_Pulsejet/06_geometry/candidate/minimum_change/minimum_change_closed_physical_full360.glb",
+  "source_sha256": "49d30575df869a1a125e26b3594b6731035802021c0663bf645937ba49ec0792",
+  "baseline_git_blob_content_sha256": "49d30575df869a1a125e26b3594b6731035802021c0663bf645937ba49ec0792",
+  "baseline_bytes_match": true,
+  "objects": {
+    "Conditional_stop_bridge_1_1": {
+      "coordinate_plane_counts": [
+        6,
+        8,
+        3
+      ],
+      "occupied_cells": 68,
+      "axis_alignment_relative_error": 0.0,
+      "triangle_volume_m3": 6.391251900192975e-08,
+      "winding_cell_volume_m3": 6.391251900192974e-08,
+      "volume_difference_m3": -1.3234889800848443e-23,
+      "minimum_winding_distance_from_half": 0.49999999999999567,
+      "reconstruction_gate": "PASS"
+    },
+    "Conditional_stop_bridge_1_2": {
+      "coordinate_plane_counts": [
+        6,
+        8,
+        3
+      ],
+      "occupied_cells": 68,
+      "axis_alignment_relative_error": 0.0,
+      "triangle_volume_m3": 6.391188409253808e-08,
+      "winding_cell_volume_m3": 6.391188409253808e-08,
+      "volume_difference_m3": 0.0,
+      "minimum_winding_distance_from_half": 0.49999999999999656,
+      "reconstruction_gate": "PASS"
+    },
+    "Conditional_stop_bridge_2_1": {
+      "coordinate_plane_counts": [
+        5,
+        6,
+        2
+      ],
+      "occupied_cells": 19,
+      "axis_alignment_relative_error": 0.0,
+      "triangle_volume_m3": 6.391251900192975e-08,
+      "winding_cell_volume_m3": 6.391251900192975e-08,
+      "volume_difference_m3": 0.0,
+      "minimum_winding_distance_from_half": 0.49999999999998346,
+      "reconstruction_gate": "PASS"
+    },
+    "Conditional_stop_bridge_2_2": {
+      "coordinate_plane_counts": [
+        5,
+        6,
+        2
+      ],
+      "occupied_cells": 19,
+      "axis_alignment_relative_error": 0.0,
+      "triangle_volume_m3": 6.39118840925381e-08,
+      "winding_cell_volume_m3": 6.391188409253808e-08,
+      "volume_difference_m3": -1.3234889800848443e-23,
+      "minimum_winding_distance_from_half": 0.4999999999999596,
+      "reconstruction_gate": "PASS"
+    },
+    "Conditional_stop_bridge_3_1": {
+      "coordinate_plane_counts": [
+        6,
+        8,
+        4
+      ],
+      "occupied_cells": 102,
+      "axis_alignment_relative_error": 0.0,
+      "triangle_volume_m3": 6.391251900192975e-08,
+      "winding_cell_volume_m3": 6.391251900192975e-08,
+      "volume_difference_m3": 0.0,
+      "minimum_winding_distance_from_half": 0.49999999999997247,
+      "reconstruction_gate": "PASS"
+    },
+    "Conditional_stop_bridge_3_2": {
+      "coordinate_plane_counts": [
+        6,
+        8,
+        4
+      ],
+      "occupied_cells": 102,
+      "axis_alignment_relative_error": 0.0,
+      "triangle_volume_m3": 6.39118840925381e-08,
+      "winding_cell_volume_m3": 6.39118840925381e-08,
+      "volume_difference_m3": 0.0,
+      "minimum_winding_distance_from_half": 0.49999999999997213,
+      "reconstruction_gate": "PASS"
+    }
+  },
+  "positive_intersection_pairs": [
+    {
+      "first": "Conditional_stop_bridge_1_1",
+      "second": "Conditional_stop_bridge_2_1",
+      "intersection_volume_m3": 6.978051390755639e-09,
+      "positive_partition_cells": 20
+    },
+    {
+      "first": "Conditional_stop_bridge_1_2",
+      "second": "Conditional_stop_bridge_2_2",
+      "intersection_volume_m3": 6.977982070528043e-09,
+      "positive_partition_cells": 20
+    },
+    {
+      "first": "Conditional_stop_bridge_2_1",
+      "second": "Conditional_stop_bridge_3_1",
+      "intersection_volume_m3": 6.978051390755641e-09,
+      "positive_partition_cells": 30
+    },
+    {
+      "first": "Conditional_stop_bridge_2_2",
+      "second": "Conditional_stop_bridge_3_2",
+      "intersection_volume_m3": 6.977982070528043e-09,
+      "positive_partition_cells": 30
+    }
+  ],
+  "pairwise_intersection_sum_m3": 2.7912066922567368e-08,
+  "code_sha256": "e56ffbc3ad5bbb6d8cf8ef2fef0b1d18788fd993b6a932e86097a16f06342cdb",
+  "contract_sha256": "577b450dcd7ec72add62cb4b7a85f75dc859cf2b70d85d6df33f3a07bdf4c355",
+  "scope": "Only minimum_change closed physical source GLB; no other candidate/state or whole-assembly overlap claim from this independent sample",
+  "interpretation": "Positive volume overlap of named stop source meshes. Common-part/weld/tie/contact intent is unknown, so actual manufactured interference or operating failure is not inferred.",
+  "independence": "Own GLB world-transform parser and oriented-solid-angle partition classification, distinct from primary +X ray parity; no source geometry changed."
+}

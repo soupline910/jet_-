@@ -1,0 +1,86 @@
+{
+  "scope": "CLI path portability and producer hash enforcement only; no physical model changes",
+  "model_sha256": "777d0743b16c7925f0e2d949d02f1937904416a1b9a931725d10311aca14baad",
+  "parameters_sha256": "abb802ff587a17f38d548d365171625064bcc04f59b475b85d60a0306cccaafa",
+  "canonical_acoustic_directory": "/workspace/rocket-planer/Valveless/C5_Integrated_Pulsejet/02_system/results",
+  "canonical_acoustic_code_path": "/workspace/rocket-planer/Valveless/C5_Integrated_Pulsejet/02_system/acoustic_network.py",
+  "canonical_acoustic_code_sha256": "d1b607edd96d84cb2de81967c69832a12852134459e6f275135b87e1f7f2e87f",
+  "all_passed": true,
+  "cases": [
+    {
+      "case": "colocated_default",
+      "command": [
+        "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python",
+        "/workspace/rocket-planer/Valveless/C5_Integrated_Pulsejet/05_combustion_thermal/combustion_thermal_model.py",
+        "--parameters",
+        "/workspace/rocket-planer/Valveless/C5_Integrated_Pulsejet/shared/parameters.json",
+        "--acoustic-dir",
+        "/workspace/rocket-planer/Valveless/C5_Integrated_Pulsejet/02_system/results",
+        "--out",
+        "/tmp/pulsejet_D_portability_svphu7uq/colocated_default"
+      ],
+      "returncode": 0,
+      "expected_success": true,
+      "recorded_code_path": "/workspace/rocket-planer/Valveless/C5_Integrated_Pulsejet/02_system/acoustic_network.py",
+      "recorded_code_sha256": "d1b607edd96d84cb2de81967c69832a12852134459e6f275135b87e1f7f2e87f",
+      "numeric_csv_bytes_unchanged": {
+        "thermal_penetration_reference.csv": true,
+        "thermal_scenarios.csv": true,
+        "chemical_energy_scenarios.csv": true,
+        "thermal_source_budget_screen.csv": true,
+        "evaporation_scenarios.csv": true,
+        "delay_phase_scenarios.csv": true,
+        "bulk_residence_scenarios.csv": true
+      },
+      "passed": true
+    },
+    {
+      "case": "external_data_explicit_code",
+      "command": [
+        "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python",
+        "/workspace/rocket-planer/Valveless/C5_Integrated_Pulsejet/05_combustion_thermal/combustion_thermal_model.py",
+        "--parameters",
+        "/workspace/rocket-planer/Valveless/C5_Integrated_Pulsejet/shared/parameters.json",
+        "--acoustic-dir",
+        "/tmp/pulsejet_D_portability_svphu7uq/external_A_outputs",
+        "--out",
+        "/tmp/pulsejet_D_portability_svphu7uq/external_data_explicit_code",
+        "--acoustic-code",
+        "/workspace/rocket-planer/Valveless/C5_Integrated_Pulsejet/02_system/acoustic_network.py"
+      ],
+      "returncode": 0,
+      "expected_success": true,
+      "recorded_code_path": "/workspace/rocket-planer/Valveless/C5_Integrated_Pulsejet/02_system/acoustic_network.py",
+      "recorded_code_sha256": "d1b607edd96d84cb2de81967c69832a12852134459e6f275135b87e1f7f2e87f",
+      "numeric_csv_bytes_unchanged": {
+        "thermal_penetration_reference.csv": true,
+        "thermal_scenarios.csv": true,
+        "chemical_energy_scenarios.csv": true,
+        "thermal_source_budget_screen.csv": true,
+        "evaporation_scenarios.csv": true,
+        "delay_phase_scenarios.csv": true,
+        "bulk_residence_scenarios.csv": true
+      },
+      "passed": true
+    },
+    {
+      "case": "wrong_explicit_code_rejected",
+      "command": [
+        "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python",
+        "/workspace/rocket-planer/Valveless/C5_Integrated_Pulsejet/05_combustion_thermal/combustion_thermal_model.py",
+        "--parameters",
+        "/workspace/rocket-planer/Valveless/C5_Integrated_Pulsejet/shared/parameters.json",
+        "--acoustic-dir",
+        "/tmp/pulsejet_D_portability_svphu7uq/external_A_outputs",
+        "--out",
+        "/tmp/pulsejet_D_portability_svphu7uq/wrong_explicit_code_rejected",
+        "--acoustic-code",
+        "/tmp/pulsejet_D_portability_svphu7uq/different_acoustic_code.py"
+      ],
+      "returncode": 1,
+      "expected_success": false,
+      "expected_SHA_rejection_seen": true,
+      "passed": true
+    }
+  ]
+}

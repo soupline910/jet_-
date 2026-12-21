@@ -1,0 +1,1231 @@
+{
+  "schema": "c7_exact_part_catalog_v1",
+  "revision": "C7-VL-MC-S15-R1",
+  "master_sha256": "8ca402aa73bad6076f3a043d9ae8d182d15407c93b94ac2c8b6397743f480146",
+  "units": "mm",
+  "coordinate": {
+    "handedness": "right",
+    "X": "engine axis; both mouths outward +X",
+    "Y": "lateral",
+    "Z": "up",
+    "datum_A": "z=200 main centerline plane",
+    "datum_B": "y=-90 chamber/intake centerline plane",
+    "datum_C": "x=125 U tangent/joint plane",
+    "datum_notes": "Analytic design datums; actual fixture alignment and measurement inspection required."
+  },
+  "parts": {
+    "P001": {
+      "part_id": "P001",
+      "kind": "cylinder",
+      "origin_mm": [
+        170.0,
+        -90.0,
+        200.0
+      ],
+      "axis": [
+        1,
+        0,
+        0
+      ],
+      "length_mm": 300.0,
+      "inner_radii_mm": [
+        56.0,
+        56.0
+      ],
+      "outer_radii_mm": [
+        57.5,
+        57.5
+      ],
+      "normal_wall_mm": 1.5,
+      "radial_wall_mm": 1.5,
+      "cone_half_angle_deg": 0.0,
+      "outer_rim_step_vs_cylinder_mm": 0.0,
+      "analytic_base_volume_mm3": 160456.84478209866,
+      "analytic_local_bounds_mm": [
+        [
+          0,
+          -57.5,
+          -57.5
+        ],
+        [
+          300.0,
+          57.5,
+          57.5
+        ]
+      ],
+      "name": "chamber",
+      "quantity": 1,
+      "master_reference": "gaspath.chamber",
+      "role": "physical_full360",
+      "material_candidate": "310S / UNS S31008 / EN 1.4845",
+      "local_to_assembly_mm": [
+        [
+          1,
+          0,
+          0,
+          170.0
+        ],
+        [
+          0,
+          1,
+          0,
+          -90.0
+        ],
+        [
+          0,
+          0,
+          1,
+          200.0
+        ],
+        [
+          0,
+          0,
+          0,
+          1
+        ]
+      ],
+      "properties_local": {
+        "valid_brep": true,
+        "solid_count": 1,
+        "shell_count": 1,
+        "face_count": 5,
+        "volume_mm3": 160414.4184480221,
+        "area_mm2": 214983.9640117918,
+        "bounds": {
+          "min_mm": [
+            -1e-07,
+            -57.5000001,
+            -57.5000001
+          ],
+          "max_mm": [
+            300.0000001,
+            57.5000001,
+            57.5000001
+          ],
+          "size_mm": [
+            300.00000020000004,
+            115.0000002,
+            115.0000002
+          ]
+        }
+      },
+      "properties_assembled": {
+        "valid_brep": true,
+        "solid_count": 1,
+        "shell_count": 1,
+        "face_count": 5,
+        "volume_mm3": 160414.41844802164,
+        "area_mm2": 214983.9640117918,
+        "bounds": {
+          "min_mm": [
+            169.9999999,
+            -147.5000001,
+            142.4999999
+          ],
+          "max_mm": [
+            470.0000001,
+            -32.4999999,
+            257.5000001
+          ],
+          "size_mm": [
+            300.00000020000004,
+            115.00000019999999,
+            115.00000020000002
+          ]
+        }
+      },
+      "analytic_expected_volume_mm3": 160414.41844803523,
+      "analytic_volume_difference_mm3": -1.359148882329464e-08,
+      "nominal_mass_kg": 1.2512324638945687,
+      "mass_status": "nominal_CAD_volume_times_master_density; no stock/weld/bead/scale allowance",
+      "files": {
+        "STEP_local": "STEP/local/P001_chamber.step",
+        "STEP_assembled": "STEP/assembled_parts/P001_chamber.step"
+      }
+    },
+    "P002": {
+      "part_id": "P002",
+      "kind": "cone",
+      "origin_mm": [
+        125.0,
+        -90.0,
+        200.0
+      ],
+      "axis": [
+        1,
+        0,
+        0
+      ],
+      "length_mm": 45.0,
+      "inner_radii_mm": [
+        29.5,
+        56.0
+      ],
+      "outer_radii_mm": [
+        31.240769306306202,
+        57.740769306306206
+      ],
+      "normal_wall_mm": 1.5,
+      "radial_wall_mm": 1.7407693063062024,
+      "cone_half_angle_deg": 30.493358402475668,
+      "outer_rim_step_vs_cylinder_mm": 0.2407693063062024,
+      "analytic_base_volume_mm3": 21469.55750556616,
+      "analytic_local_bounds_mm": [
+        [
+          0,
+          -57.740769306306206,
+          -57.740769306306206
+        ],
+        [
+          45.0,
+          57.740769306306206,
+          57.740769306306206
+        ]
+      ],
+      "name": "rear_transition",
+      "quantity": 1,
+      "master_reference": "gaspath.rear_transition",
+      "role": "physical_full360",
+      "material_candidate": "310S / UNS S31008 / EN 1.4845",
+      "local_to_assembly_mm": [
+        [
+          1,
+          0,
+          0,
+          125.0
+        ],
+        [
+          0,
+          1,
+          0,
+          -90.0
+        ],
+        [
+          0,
+          0,
+          1,
+          200.0
+        ],
+        [
+          0,
+          0,
+          0,
+          1
+        ]
+      ],
+      "properties_local": {
+        "valid_brep": true,
+        "solid_count": 1,
+        "shell_count": 1,
+        "face_count": 4,
+        "volume_mm3": 21469.557505566278,
+        "area_mm2": 29580.279229891163,
+        "bounds": {
+          "min_mm": [
+            0.0,
+            -57.740769306306206,
+            -57.740769306306206
+          ],
+          "max_mm": [
+            45.0,
+            57.740769306306206,
+            57.740769306306206
+          ],
+          "size_mm": [
+            45.0,
+            115.48153861261241,
+            115.48153861261241
+          ]
+        }
+      },
+      "properties_assembled": {
+        "valid_brep": true,
+        "solid_count": 1,
+        "shell_count": 1,
+        "face_count": 4,
+        "volume_mm3": 21469.55750556625,
+        "area_mm2": 29580.279229891163,
+        "bounds": {
+          "min_mm": [
+            125.0,
+            -147.74076930630622,
+            142.25923069369378
+          ],
+          "max_mm": [
+            170.0,
+            -32.259230693693794,
+            257.7407693063062
+          ],
+          "size_mm": [
+            45.0,
+            115.48153861261243,
+            115.48153861261244
+          ]
+        }
+      },
+      "analytic_expected_volume_mm3": 21469.55750556616,
+      "analytic_volume_difference_mm3": 8.731149137020111e-11,
+      "nominal_mass_kg": 0.16746254854341674,
+      "mass_status": "nominal_CAD_volume_times_master_density; no stock/weld/bead/scale allowance",
+      "files": {
+        "STEP_local": "STEP/local/P002_rear_transition.step",
+        "STEP_assembled": "STEP/assembled_parts/P002_rear_transition.step"
+      }
+    },
+    "P003": {
+      "part_id": "P003",
+      "kind": "torus_return",
+      "origin_mm": [
+        125.0,
+        0.0,
+        200.0
+      ],
+      "axis": [
+        0,
+        0,
+        1
+      ],
+      "centerline_radius_mm": 90.0,
+      "angle_deg": 180.0,
+      "half_space_local": "X<=0",
+      "inner_radii_mm": [
+        29.5,
+        29.5
+      ],
+      "outer_radii_mm": [
+        31.0,
+        31.0
+      ],
+      "normal_wall_mm": 1.5,
+      "radial_wall_mm": 1.5,
+      "centerline_length_mm": 282.7433388230814,
+      "analytic_base_volume_mm3": 80609.99394589734,
+      "analytic_local_bounds_mm": [
+        [
+          -121.0,
+          -121.0,
+          -31.0
+        ],
+        [
+          0,
+          121.0,
+          31.0
+        ]
+      ],
+      "process": "single continuous 180deg mandrel return bend, custom quote required",
+      "name": "return_bend",
+      "quantity": 1,
+      "master_reference": "gaspath.return_bend",
+      "role": "physical_full360",
+      "material_candidate": "310S / UNS S31008 / EN 1.4845",
+      "local_to_assembly_mm": [
+        [
+          1,
+          0,
+          0,
+          125.0
+        ],
+        [
+          0,
+          1,
+          0,
+          0.0
+        ],
+        [
+          0,
+          0,
+          1,
+          200.0
+        ],
+        [
+          0,
+          0,
+          0,
+          1
+        ]
+      ],
+      "properties_local": {
+        "valid_brep": true,
+        "solid_count": 1,
+        "shell_count": 1,
+        "face_count": 4,
+        "volume_mm3": 80609.99394589837,
+        "area_mm2": 108050.19099448965,
+        "bounds": {
+          "min_mm": [
+            -121.0,
+            -121.0,
+            -31.0000001
+          ],
+          "max_mm": [
+            7.409113134841488e-15,
+            121.0,
+            31.0000001
+          ],
+          "size_mm": [
+            121.00000000000001,
+            242.0,
+            62.0000002
+          ]
+        }
+      },
+      "properties_assembled": {
+        "valid_brep": true,
+        "solid_count": 1,
+        "shell_count": 1,
+        "face_count": 4,
+        "volume_mm3": 80609.9939458986,
+        "area_mm2": 108050.19099448965,
+        "bounds": {
+          "min_mm": [
+            4.0,
+            -121.0,
+            168.9999999
+          ],
+          "max_mm": [
+            125.00000000000001,
+            121.0,
+            231.0000001
+          ],
+          "size_mm": [
+            121.00000000000001,
+            242.0,
+            62.00000019999999
+          ]
+        }
+      },
+      "analytic_expected_volume_mm3": 80609.99394589734,
+      "analytic_volume_difference_mm3": 1.2660166248679161e-09,
+      "nominal_mass_kg": 0.628757952778009,
+      "mass_status": "nominal_CAD_volume_times_master_density; no stock/weld/bead/scale allowance",
+      "files": {
+        "STEP_local": "STEP/local/P003_return_bend.step",
+        "STEP_assembled": "STEP/assembled_parts/P003_return_bend.step"
+      }
+    },
+    "P004": {
+      "part_id": "P004",
+      "kind": "cylinder",
+      "origin_mm": [
+        125.0,
+        90.0,
+        200.0
+      ],
+      "axis": [
+        1,
+        0,
+        0
+      ],
+      "length_mm": 1275.0,
+      "inner_radii_mm": [
+        29.5,
+        29.5
+      ],
+      "outer_radii_mm": [
+        31.0,
+        31.0
+      ],
+      "normal_wall_mm": 1.5,
+      "radial_wall_mm": 1.5,
+      "cone_half_angle_deg": 0.0,
+      "outer_rim_step_vs_cylinder_mm": 0.0,
+      "analytic_base_volume_mm3": 363501.9049744238,
+      "analytic_local_bounds_mm": [
+        [
+          0,
+          -31.0,
+          -31.0
+        ],
+        [
+          1275.0,
+          31.0,
+          31.0
+        ]
+      ],
+      "name": "tail",
+      "quantity": 1,
+      "master_reference": "gaspath.tail",
+      "role": "physical_full360",
+      "material_candidate": "310S / UNS S31008 / EN 1.4845",
+      "local_to_assembly_mm": [
+        [
+          1,
+          0,
+          0,
+          125.0
+        ],
+        [
+          0,
+          1,
+          0,
+          90.0
+        ],
+        [
+          0,
+          0,
+          1,
+          200.0
+        ],
+        [
+          0,
+          0,
+          0,
+          1
+        ]
+      ],
+      "properties_local": {
+        "valid_brep": true,
+        "solid_count": 1,
+        "shell_count": 1,
+        "face_count": 4,
+        "volume_mm3": 363501.90497442475,
+        "area_mm2": 485239.4056991919,
+        "bounds": {
+          "min_mm": [
+            0.0,
+            -31.0,
+            -31.0
+          ],
+          "max_mm": [
+            1275.0,
+            31.0,
+            31.0
+          ],
+          "size_mm": [
+            1275.0,
+            62.0,
+            62.0
+          ]
+        }
+      },
+      "properties_assembled": {
+        "valid_brep": true,
+        "solid_count": 1,
+        "shell_count": 1,
+        "face_count": 4,
+        "volume_mm3": 363501.9049744243,
+        "area_mm2": 485239.4056991919,
+        "bounds": {
+          "min_mm": [
+            125.0,
+            59.0,
+            169.0
+          ],
+          "max_mm": [
+            1400.0,
+            121.0,
+            231.0
+          ],
+          "size_mm": [
+            1275.0,
+            62.0,
+            62.0
+          ]
+        }
+      },
+      "analytic_expected_volume_mm3": 363501.9049744238,
+      "analytic_volume_difference_mm3": 4.656612873077393e-10,
+      "nominal_mass_kg": 2.8353148588005097,
+      "mass_status": "nominal_CAD_volume_times_master_density; no stock/weld/bead/scale allowance",
+      "files": {
+        "STEP_local": "STEP/local/P004_tail.step",
+        "STEP_assembled": "STEP/assembled_parts/P004_tail.step"
+      }
+    },
+    "P005": {
+      "part_id": "P005",
+      "kind": "cone",
+      "origin_mm": [
+        470.0,
+        -90.0,
+        200.0
+      ],
+      "axis": [
+        1,
+        0,
+        0
+      ],
+      "length_mm": 70.0,
+      "inner_radii_mm": [
+        56.0,
+        19.5
+      ],
+      "outer_radii_mm": [
+        57.69167001775748,
+        21.19167001775748
+      ],
+      "normal_wall_mm": 1.5,
+      "radial_wall_mm": 1.6916700177574797,
+      "cone_half_angle_deg": -27.538823349575534,
+      "outer_rim_step_vs_cylinder_mm": 0.19167001775747972,
+      "analytic_base_volume_mm3": 28716.66499229928,
+      "analytic_local_bounds_mm": [
+        [
+          0,
+          -57.69167001775748,
+          -57.69167001775748
+        ],
+        [
+          70.0,
+          57.69167001775748,
+          57.69167001775748
+        ]
+      ],
+      "name": "intake_transition",
+      "quantity": 1,
+      "master_reference": "gaspath.intake_transition",
+      "role": "physical_full360",
+      "material_candidate": "310S / UNS S31008 / EN 1.4845",
+      "local_to_assembly_mm": [
+        [
+          1,
+          0,
+          0,
+          470.0
+        ],
+        [
+          0,
+          1,
+          0,
+          -90.0
+        ],
+        [
+          0,
+          0,
+          1,
+          200.0
+        ],
+        [
+          0,
+          0,
+          0,
+          1
+        ]
+      ],
+      "properties_local": {
+        "valid_brep": true,
+        "solid_count": 1,
+        "shell_count": 1,
+        "face_count": 4,
+        "volume_mm3": 28716.66499229928,
+        "area_mm2": 39109.36279903626,
+        "bounds": {
+          "min_mm": [
+            0.0,
+            -57.69167001775748,
+            -57.69167001775748
+          ],
+          "max_mm": [
+            70.0,
+            57.69167001775748,
+            57.69167001775748
+          ],
+          "size_mm": [
+            70.0,
+            115.38334003551496,
+            115.38334003551496
+          ]
+        }
+      },
+      "properties_assembled": {
+        "valid_brep": true,
+        "solid_count": 1,
+        "shell_count": 1,
+        "face_count": 4,
+        "volume_mm3": 28716.664992299164,
+        "area_mm2": 39109.362799036244,
+        "bounds": {
+          "min_mm": [
+            470.0,
+            -147.69167001775747,
+            142.30832998224253
+          ],
+          "max_mm": [
+            540.0,
+            -32.30832998224252,
+            257.6916700177575
+          ],
+          "size_mm": [
+            70.0,
+            115.38334003551495,
+            115.38334003551495
+          ]
+        }
+      },
+      "analytic_expected_volume_mm3": 28716.66499229928,
+      "analytic_volume_difference_mm3": -1.1641532182693481e-10,
+      "nominal_mass_kg": 0.2239899869399335,
+      "mass_status": "nominal_CAD_volume_times_master_density; no stock/weld/bead/scale allowance",
+      "files": {
+        "STEP_local": "STEP/local/P005_intake_transition.step",
+        "STEP_assembled": "STEP/assembled_parts/P005_intake_transition.step"
+      }
+    },
+    "P006": {
+      "part_id": "P006",
+      "kind": "cylinder",
+      "origin_mm": [
+        540.0,
+        -90.0,
+        200.0
+      ],
+      "axis": [
+        1,
+        0,
+        0
+      ],
+      "length_mm": 180.0,
+      "inner_radii_mm": [
+        19.5,
+        19.5
+      ],
+      "outer_radii_mm": [
+        21.0,
+        21.0
+      ],
+      "normal_wall_mm": 1.5,
+      "radial_wall_mm": 1.5,
+      "cone_half_angle_deg": 0.0,
+      "outer_rim_step_vs_cylinder_mm": 0.0,
+      "analytic_base_volume_mm3": 34353.31566700441,
+      "analytic_local_bounds_mm": [
+        [
+          0,
+          -21.0,
+          -21.0
+        ],
+        [
+          180.0,
+          21.0,
+          21.0
+        ]
+      ],
+      "name": "intake_straight",
+      "quantity": 1,
+      "master_reference": "gaspath.intake_straight",
+      "role": "physical_full360",
+      "material_candidate": "310S / UNS S31008 / EN 1.4845",
+      "local_to_assembly_mm": [
+        [
+          1,
+          0,
+          0,
+          540.0
+        ],
+        [
+          0,
+          1,
+          0,
+          -90.0
+        ],
+        [
+          0,
+          0,
+          1,
+          200.0
+        ],
+        [
+          0,
+          0,
+          0,
+          1
+        ]
+      ],
+      "properties_local": {
+        "valid_brep": true,
+        "solid_count": 1,
+        "shell_count": 1,
+        "face_count": 4,
+        "volume_mm3": 34353.315667004324,
+        "area_mm2": 46186.124396750354,
+        "bounds": {
+          "min_mm": [
+            0.0,
+            -21.0,
+            -21.0
+          ],
+          "max_mm": [
+            180.0,
+            21.0,
+            21.0
+          ],
+          "size_mm": [
+            180.0,
+            42.0,
+            42.0
+          ]
+        }
+      },
+      "properties_assembled": {
+        "valid_brep": true,
+        "solid_count": 1,
+        "shell_count": 1,
+        "face_count": 4,
+        "volume_mm3": 34353.315667004324,
+        "area_mm2": 46186.124396750354,
+        "bounds": {
+          "min_mm": [
+            540.0,
+            -111.0,
+            179.0
+          ],
+          "max_mm": [
+            720.0,
+            -69.0,
+            221.0
+          ],
+          "size_mm": [
+            180.0,
+            42.0,
+            42.0
+          ]
+        }
+      },
+      "analytic_expected_volume_mm3": 34353.31566700441,
+      "analytic_volume_difference_mm3": -8.731149137020111e-11,
+      "nominal_mass_kg": 0.26795586220263373,
+      "mass_status": "nominal_CAD_volume_times_master_density; no stock/weld/bead/scale allowance",
+      "files": {
+        "STEP_local": "STEP/local/P006_intake_straight.step",
+        "STEP_assembled": "STEP/assembled_parts/P006_intake_straight.step"
+      }
+    },
+    "P007": {
+      "part_id": "P007",
+      "name": "cold_service_stub",
+      "quantity": 1,
+      "kind": "cylinder",
+      "axis": [
+        0,
+        0,
+        1
+      ],
+      "origin_mm": [
+        245.0,
+        -90.0,
+        254.0
+      ],
+      "length_mm": 26.0,
+      "inner_radii_mm": [
+        1.5,
+        1.5
+      ],
+      "outer_radii_mm": [
+        3.0,
+        3.0
+      ],
+      "normal_wall_mm": 1.5,
+      "radial_wall_mm": 1.5,
+      "analytic_base_volume_mm3": 551.3495107050087,
+      "analytic_local_bounds_mm": [
+        [
+          -3.0,
+          -3.0,
+          0
+        ],
+        [
+          3.0,
+          3.0,
+          26.0
+        ]
+      ],
+      "master_reference": "service_interface",
+      "working_fuel_injector": false,
+      "role": "physical_cold_service_stub",
+      "material_candidate": "310S / UNS S31008 / EN 1.4845",
+      "local_to_assembly_mm": [
+        [
+          1,
+          0,
+          0,
+          245.0
+        ],
+        [
+          0,
+          1,
+          0,
+          -90.0
+        ],
+        [
+          0,
+          0,
+          1,
+          254.0
+        ],
+        [
+          0,
+          0,
+          0,
+          1
+        ]
+      ],
+      "properties_local": {
+        "valid_brep": true,
+        "solid_count": 1,
+        "shell_count": 1,
+        "face_count": 4,
+        "volume_mm3": 551.3495107050086,
+        "area_mm2": 777.5441817634737,
+        "bounds": {
+          "min_mm": [
+            -3.0,
+            -3.0,
+            0.0
+          ],
+          "max_mm": [
+            3.0,
+            3.0,
+            26.0
+          ],
+          "size_mm": [
+            6.0,
+            6.0,
+            26.0
+          ]
+        }
+      },
+      "properties_assembled": {
+        "valid_brep": true,
+        "solid_count": 1,
+        "shell_count": 1,
+        "face_count": 4,
+        "volume_mm3": 551.3495107050087,
+        "area_mm2": 777.5441817634737,
+        "bounds": {
+          "min_mm": [
+            242.0,
+            -93.0,
+            254.0
+          ],
+          "max_mm": [
+            248.0,
+            -87.0,
+            280.0
+          ],
+          "size_mm": [
+            6.0,
+            6.0,
+            26.0
+          ]
+        }
+      },
+      "analytic_expected_volume_mm3": 551.3495107050087,
+      "analytic_volume_difference_mm3": 0.0,
+      "nominal_mass_kg": 0.004300526183499068,
+      "mass_status": "nominal_CAD_volume_times_master_density; no stock/weld/bead/scale allowance",
+      "files": {
+        "STEP_local": "STEP/local/P007_cold_service_stub.step",
+        "STEP_assembled": "STEP/assembled_parts/P007_cold_service_stub.step"
+      }
+    },
+    "P008": {
+      "part_id": "P008",
+      "name": "cold_service_cap",
+      "quantity": 1,
+      "kind": "cylinder",
+      "solid_cap": true,
+      "axis": [
+        0,
+        0,
+        1
+      ],
+      "origin_mm": [
+        245.0,
+        -90.0,
+        280.0
+      ],
+      "length_mm": 1.0,
+      "inner_radii_mm": [
+        0,
+        0
+      ],
+      "outer_radii_mm": [
+        3.0,
+        3.0
+      ],
+      "analytic_base_volume_mm3": 28.274333882308138,
+      "analytic_local_bounds_mm": [
+        [
+          -3.0,
+          -3.0,
+          0
+        ],
+        [
+          3.0,
+          3.0,
+          1.0
+        ]
+      ],
+      "master_reference": "service_interface",
+      "working_fuel_injector": false,
+      "role": "physical_cold_service_cap",
+      "material_candidate": "310S / UNS S31008 / EN 1.4845",
+      "local_to_assembly_mm": [
+        [
+          1,
+          0,
+          0,
+          245.0
+        ],
+        [
+          0,
+          1,
+          0,
+          -90.0
+        ],
+        [
+          0,
+          0,
+          1,
+          280.0
+        ],
+        [
+          0,
+          0,
+          0,
+          1
+        ]
+      ],
+      "properties_local": {
+        "valid_brep": true,
+        "solid_count": 1,
+        "shell_count": 1,
+        "face_count": 3,
+        "volume_mm3": 28.274333882308145,
+        "area_mm2": 75.39822368615505,
+        "bounds": {
+          "min_mm": [
+            -3.0,
+            -3.0,
+            0.0
+          ],
+          "max_mm": [
+            3.0,
+            3.0,
+            1.0
+          ],
+          "size_mm": [
+            6.0,
+            6.0,
+            1.0
+          ]
+        }
+      },
+      "properties_assembled": {
+        "valid_brep": true,
+        "solid_count": 1,
+        "shell_count": 1,
+        "face_count": 3,
+        "volume_mm3": 28.27433388230813,
+        "area_mm2": 75.39822368615505,
+        "bounds": {
+          "min_mm": [
+            242.0,
+            -93.0,
+            280.0
+          ],
+          "max_mm": [
+            248.0,
+            -87.0,
+            281.0
+          ],
+          "size_mm": [
+            6.0,
+            6.0,
+            1.0
+          ]
+        }
+      },
+      "analytic_expected_volume_mm3": 28.274333882308138,
+      "analytic_volume_difference_mm3": -7.105427357601002e-15,
+      "nominal_mass_kg": 0.00022053980428200345,
+      "mass_status": "nominal_CAD_volume_times_master_density; no stock/weld/bead/scale allowance",
+      "files": {
+        "STEP_local": "STEP/local/P008_cold_service_cap.step",
+        "STEP_assembled": "STEP/assembled_parts/P008_cold_service_cap.step"
+      }
+    }
+  },
+  "assembly": {
+    "valid_brep": true,
+    "solid_count": 8,
+    "shell_count": 8,
+    "face_count": 32,
+    "volume_mm3": 689645.4793779289,
+    "area_mm2": 924002.2695366006,
+    "bounds": {
+      "min_mm": [
+        4.0,
+        -147.74076930630622,
+        142.25923069369378
+      ],
+      "max_mm": [
+        1400.0,
+        121.0,
+        281.0
+      ],
+      "size_mm": [
+        1396.0,
+        268.7407693063062,
+        138.74076930630622
+      ]
+    },
+    "nominal_mass_kg": 5.3792347391468525,
+    "unfused": true,
+    "expected_solid_count": 8,
+    "file": "STEP/C7_named_physical_assembly.step",
+    "weld_beads_included": false
+  },
+  "gas_domains": {
+    "F001": {
+      "role": "closed_gas_volume",
+      "file": "STEP/C7_F001_gas_volume_closed.step",
+      "properties": {
+        "valid_brep": true,
+        "solid_count": 1,
+        "shell_count": 1,
+        "face_count": 13,
+        "volume_mm3": 8034030.722300603,
+        "area_mm2": 453308.3006913783,
+        "bounds": {
+          "min_mm": [
+            5.4999999,
+            -146.0000001,
+            143.9999999
+          ],
+          "max_mm": [
+            1400.0,
+            119.5,
+            280.0000001
+          ],
+          "size_mm": [
+            1394.5000001,
+            265.50000009999997,
+            136.00000020000002
+          ]
+        }
+      }
+    },
+    "F001W": {
+      "role": "open_fluid_wall_shell_excluding_mouths",
+      "file": "STEP/C7_F001W_fluid_wall_open_shell.step",
+      "properties": {
+        "valid_brep": true,
+        "solid_count": 0,
+        "shell_count": 1,
+        "face_count": 11,
+        "volume_mm3": 0,
+        "area_mm2": 449379.7390780643,
+        "bounds": {
+          "min_mm": [
+            5.4999999,
+            -146.0000001,
+            143.9999999
+          ],
+          "max_mm": [
+            1400.0,
+            119.5,
+            280.0000001
+          ],
+          "size_mm": [
+            1394.5000001,
+            265.50000009999997,
+            136.00000020000002
+          ]
+        }
+      }
+    },
+    "F002": {
+      "role": "computational_face_not_physical_metal",
+      "file": "STEP/C7_F002_inlet_mouth_cap_face.step",
+      "properties": {
+        "valid_brep": true,
+        "solid_count": 0,
+        "shell_count": 0,
+        "face_count": 1,
+        "volume_mm3": 0,
+        "area_mm2": 1194.5906065275187,
+        "bounds": {
+          "min_mm": [
+            720.0,
+            -109.5,
+            180.5
+          ],
+          "max_mm": [
+            720.0,
+            -70.5,
+            219.5
+          ],
+          "size_mm": [
+            0.0,
+            39.0,
+            39.0
+          ]
+        }
+      }
+    },
+    "F003": {
+      "role": "computational_face_not_physical_metal",
+      "file": "STEP/C7_F003_tail_mouth_cap_face.step",
+      "properties": {
+        "valid_brep": true,
+        "solid_count": 0,
+        "shell_count": 0,
+        "face_count": 1,
+        "volume_mm3": 0,
+        "area_mm2": 2733.971006786517,
+        "bounds": {
+          "min_mm": [
+            1400.0,
+            60.5,
+            170.5
+          ],
+          "max_mm": [
+            1400.0,
+            119.5,
+            229.5
+          ],
+          "size_mm": [
+            0.0,
+            59.0,
+            59.0
+          ]
+        }
+      }
+    }
+  },
+  "analytic_validation": {
+    "main_gas_volume_expected_mm3": 8033902.919583099,
+    "main_gas_volume_brep_mm3": 8033902.919583099,
+    "complete_fluid_volume_expected_mm3": 8034030.722300691,
+    "complete_fluid_volume_brep_mm3": 8034030.722300603,
+    "volume_integration": {
+      "method": "OCCT adaptive Gauss exact-surface integration",
+      "relative_integration_epsilon": 1e-12,
+      "acceptance_gates_unchanged": true
+    },
+    "service_corrections": {
+      "chamber_hole_removed_mm3": 42.42633406344112,
+      "stub_outer_intrusion_displaces_main_gas_mm3": 55.98045264313646,
+      "complete_stub_lumen_volume_mm3": 183.7831702350029,
+      "fluid_delta_mm3": 127.80271759186644,
+      "quadrature": "64 point Gauss-Legendre after y=r*sin(theta); analytic primitive integrand"
+    },
+    "positive_part_intersections_above_1e-5_mm3": [],
+    "fluid_metal_intersections_mm3": {
+      "P001": 0.0,
+      "P002": 0.0,
+      "P003": 0.0,
+      "P004": 0.0,
+      "P005": 0.0,
+      "P006": 0.0,
+      "P007": 0.0,
+      "P008": 0.0
+    },
+    "all_pass": true
+  },
+  "material_status": "PROPOSED_NOT_HOT_QUALIFIED; substitution requires revision",
+  "support_geometry_generated": false,
+  "support_reason": "Master contains interface concept only, no dimensioned/load-released fixture",
+  "scope": "Nominal geometry for fabrication review; no fabrication-process or working-hot-engine release"
+}

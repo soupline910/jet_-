@@ -1,0 +1,61 @@
+{
+  "engine": "Valved",
+  "created_utc": "2026-10-23T16:19:34.732908+00:00",
+  "rows": [
+    {
+      "path": "Valved/C6_Verification/postprocess/execution_manifest.json",
+      "sha256": "fa4a4b0c288a0e099123587273e54cec9a2fbab984696494768d78092549a4b9",
+      "kind": "initial_aggregate_including_raw_replay_and_selected_model_simulations",
+      "elapsed_s": 16.35547827499977,
+      "process_peak_RSS_KiB": 106940,
+      "already_in_initial_aggregate": true
+    },
+    {
+      "path": "Valved/C6_Verification/postprocess/source_h_form_v2/execution_manifest.json",
+      "sha256": "f8a18fee8e23568719cf0d8debb8236a0f9c41423a8e44cbff05db37e2af1c8f",
+      "kind": "postprocessing_only",
+      "elapsed_s": 14.569285978002881,
+      "process_peak_RSS_KiB": 54684,
+      "already_in_initial_aggregate": false
+    },
+    {
+      "path": "Valved/C6_Verification/postprocess/matched_cold_1d/execution_manifest.json",
+      "sha256": "5f2dd25e471f81dcf052cde8e9f40f579a2a3e67a07fc0761c48c23cd57a9226",
+      "kind": "additional_selected_model_simulations",
+      "elapsed_s": 3.2649343619996216,
+      "process_peak_RSS_KiB": 175404,
+      "already_in_initial_aggregate": false
+    },
+    {
+      "path": "Valved/C6_Verification/postprocess/exact_coarse/execution_manifest.json",
+      "sha256": "856007ab16e643379ac8303a9a2782598361db79816bb3fa4f5f575349b9e9d7",
+      "kind": "postprocessing_only",
+      "elapsed_s": 14.480620604997966,
+      "process_peak_RSS_KiB": 54684,
+      "already_in_initial_aggregate": false
+    },
+    {
+      "path": "Valved/C6_Verification/postprocess/dt_half/execution_manifest.json",
+      "sha256": "2167043e6054381c5da2a1a2d65c016241618ac25c5de269b9e552d5b896b298",
+      "kind": "postprocessing_only",
+      "elapsed_s": 15.560778020000726,
+      "process_peak_RSS_KiB": 42172,
+      "already_in_initial_aggregate": false
+    },
+    {
+      "path": "Valved/C6_Verification/postprocess/outer8/execution_manifest.json",
+      "sha256": "ebdd7f2d9914082d904708f84b3e26fb1756df1c9921d2d5dd1b4da3ff0bff25",
+      "kind": "postprocessing_only",
+      "elapsed_s": 14.499691924000217,
+      "process_peak_RSS_KiB": 42296,
+      "already_in_initial_aggregate": false
+    }
+  ],
+  "full_thermal_cli_joint_receipt": "Valveless/C6_Verification/logs/thermal_cli_joint_cost_receipt.json",
+  "full_thermal_cli_book_once": true,
+  "native_heavy_cost_owner": "Shared/C6_Verification/resource_pilot/jobs",
+  "timing_limitation": "these are retained in-process monotonic sections, with startup outside timers; unknown full thermal runtime uses explicitly conservative joint bound",
+  "doublecount_rule": "initial aggregate already includes two-candidate scalar thermal functions; full original729-wall CLI is distinct additional work; postprocessing rows are not native solver executions",
+  "matched_cold_1d_joint_receipt": "Valveless/C6_Verification/logs/matched_cold_1d_joint_cost_receipt.json",
+  "matched_cold_1d_book_once_instead_of_contained_timers": true
+}

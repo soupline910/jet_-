@@ -1,0 +1,1 @@
+Stable ambient-subtracted replay of VLcoarse/medium. The per-case current log.analysis is the corresponding exact JSON stdout object from this captured replay. Prior outputs and source remain under before_ambient_subtraction. Raw solver input, mesh, fields and logs were not changed. Physics energy gates still fail.

@@ -1,0 +1,147 @@
+{
+  "engine": "Valveless",
+  "execution": "COMPLETED",
+  "numerical": "NOT_ASSESSED",
+  "model_applicability": "CONDITIONAL",
+  "experimental_validation": "NOT_AVAILABLE",
+  "material_ledger": {
+    "tube_screen_reference": {
+      "name": "Outokumpu 304L/4307 reference, not purchased lot",
+      "rho_kg_m3": 7900.0,
+      "E_20C_Pa": 200000000000.0,
+      "E_400C_Pa": 172000000000.0,
+      "alpha_mean_20_100C_K_inv": 1.6e-05,
+      "alpha_mean_20_400C_K_inv": 1.8e-05,
+      "source_ids": [
+        "S2",
+        "S3"
+      ],
+      "weld_fatigue_allowable_Pa": null
+    },
+    "scope": "Literature 304L/4307 constant/reference-temperature screening, not purchased lot or full physical per-part CAD assignment",
+    "display_material_names": "Blender shell/fuelcap/reed/clamp/stop are color stages; no certified alloy follows from the display name",
+    "cap_clamp_stop_actual_materials": null,
+    "temperature_range_limit": "E20 and E400C, secant alpha20-100C /20-400C only; no extrapolation above400C",
+    "reed_material": "NOT_APPLICABLE"
+  },
+  "support_contact_weld_ledger": {
+    "reference_source_only": {
+      "fixed_station_x_m": 0.308,
+      "sliding_station_x_m": 0.952,
+      "exit_x_m": 1.4,
+      "support_pair_separation_m": 0.644,
+      "minimum_slider_travel_criterion": "free axial growth at sourced uniform temperature plus separately specified assembly margin; no release without measured temperature field",
+      "U_bend_centreline_radius_m": 0.09
+    },
+    "support_stiffness_scenario_N_m": [
+      1000.0,
+      100000.0,
+      10000000.0
+    ],
+    "actual_support_frame_in_new_physical_CAD": false,
+    "actual_stiffness_friction_clearance_fasteners": null,
+    "weld_locations_procedure_residual_stress_notch_radius": null,
+    "actual_curved_tube_FE": "MISSING_INPUT geometry-to-weld/support/contact assignments, temperature and external loads",
+    "reed_contact_FSI": "NOT_APPLICABLE"
+  },
+  "stress_free_and_temperature_ledger": {
+    "actual_stress_free_reference_K": null,
+    "screening_reference_temperature_C": 20.0,
+    "screening_reference_is_assumption": true,
+    "alpha_definition": "Mean/secant alpha over20-100C and20-400C; not a tangent alpha(T) curve",
+    "actual_solid_temperature_field_K": null,
+    "gas_temperature_to_metal_temperature": "Not assigned; thermal scenario temperatures are not measured metal loads"
+  },
+  "load_ledger": {
+    "actual_FE_pressure_load": null,
+    "absolute_ambient_Pa": 101325.0,
+    "historical_gauge_pressure_amplitude_scenarios_Pa": [
+      100.0,
+      1000.0,
+      5000.0,
+      30000.0
+    ],
+    "scenario_is_actual_operating_pressure": false,
+    "gauge_convention": "Both sides reference the same ambient: only signed pressure difference creates this screen load; never apply101325Pa as a one-sided p-prime load",
+    "open_end_force_scope": "Closed-end Lame axial equilibrium is a separate straight barrel mathematical screen; actual open-mouth/U-bend pressure/end forces and mounts remain unresolved",
+    "source_raw_to_FE_force_moment_work_mapping": "NOT_ASSESSED"
+  },
+  "missing_input_requests": [
+    {
+      "input": "Purchased material/heat-treatment/lot and validated temperature ranges",
+      "same_candidate_measurement_required": true,
+      "affected_QOI": "stress/displacement/contact/hot clearance/life as applicable",
+      "required_uncertainty": "State calibration, spatial location/frame and measurement/material tolerance; no arbitrary probability distribution"
+    },
+    {
+      "input": "Actual body weld/support/frame/contact/fastener geometry and constraints",
+      "same_candidate_measurement_required": true,
+      "affected_QOI": "stress/displacement/contact/hot clearance/life as applicable",
+      "required_uncertainty": "State calibration, spatial location/frame and measurement/material tolerance; no arbitrary probability distribution"
+    },
+    {
+      "input": "Measured metal temperatures and stress-free reference",
+      "same_candidate_measurement_required": true,
+      "affected_QOI": "stress/displacement/contact/hot clearance/life as applicable",
+      "required_uncertainty": "State calibration, spatial location/frame and measurement/material tolerance; no arbitrary probability distribution"
+    },
+    {
+      "input": "Actual signed pressure and thermal/vehicle/inertia load histories",
+      "same_candidate_measurement_required": true,
+      "affected_QOI": "stress/displacement/contact/hot clearance/life as applicable",
+      "required_uncertainty": "State calibration, spatial location/frame and measurement/material tolerance; no arbitrary probability distribution"
+    },
+    {
+      "input": "Weld fatigue/notch radii, creep/oxidation and external-pressure/ovalization inputs",
+      "same_candidate_measurement_required": true,
+      "affected_QOI": "stress/displacement/contact/hot clearance/life as applicable",
+      "required_uncertainty": "State calibration, spatial location/frame and measurement/material tolerance; no arbitrary probability distribution"
+    },
+    {
+      "input": "Actual U-bend support/thermal gradient and weld/ovalization model",
+      "same_candidate_measurement_required": true,
+      "affected_QOI": "stress/displacement/contact/hot clearance/life as applicable",
+      "required_uncertainty": "State calibration, spatial location/frame and measurement/material tolerance; no arbitrary probability distribution"
+    }
+  ],
+  "native_actual_engine_FE": {
+    "execution": "MISSING_INPUT",
+    "numerical": "NOT_ASSESSED",
+    "model_applicability": "UNDETERMINED",
+    "experimental_validation": "NOT_AVAILABLE"
+  },
+  "preserved_source_material_files": [
+    {
+      "path": "Valveless/C5_Integrated_Pulsejet/shared/parameters.json",
+      "sha256": "abb802ff587a17f38d548d365171625064bcc04f59b475b85d60a0306cccaafa",
+      "bytes": 22540,
+      "use": "stored_source_claim_or_code; fresh independent geometry findings have their own evidence"
+    },
+    {
+      "path": "Valveless/C5_Integrated_Pulsejet/04_valve_structure/report_KO.md",
+      "sha256": "10ff61d8cb6bfdaf8b2bf963d3d4347b047f90a7f3bbdd4747a1cbf4e912ea0b",
+      "bytes": 10558,
+      "use": "stored_source_claim_or_code; fresh independent geometry findings have their own evidence"
+    },
+    {
+      "path": "Valveless/C5_Integrated_Pulsejet/04_valve_structure/code/structure_screen.py",
+      "sha256": "5920eeedf42047fe9f013cffa5f202a337be06d7ee945bceec9f06fb36567b26",
+      "bytes": 8334,
+      "use": "stored_source_claim_or_code; fresh independent geometry findings have their own evidence"
+    },
+    {
+      "path": "Valveless/C5_Integrated_Pulsejet/04_valve_structure/inputs/structure_model.json",
+      "sha256": "14f000ba65977670e3343fd69f3fda95023d06f89ef3562fe554f22e3867b168",
+      "bytes": 2001,
+      "use": "stored_source_claim_or_code; fresh independent geometry findings have their own evidence"
+    }
+  ],
+  "separate_synthetic_thermal_tool_verification": {
+    "evidence": "Turbojet/C6_Verification/geometry/structure/coupon_attempts/syntax_nset_wrap/independent_coupon_results.json",
+    "execution": "COMPLETED",
+    "numerical": "PASS",
+    "model_applicability": "APPLICABLE",
+    "experimental_validation": "NOT_APPLICABLE",
+    "scope": "Synthetic scalar conduction/free expansion only; does not fill hardware input gaps"
+  }
+}

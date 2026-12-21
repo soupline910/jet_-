@@ -1,0 +1,179 @@
+{
+  "root": {
+    "agent": "/root",
+    "ownership": [
+      "00_basis",
+      "07_release"
+    ],
+    "role": "integration, common parameters, serial execution, release"
+  },
+  "agents": [
+    {
+      "agent": "/root/c10_airflow",
+      "requested_model": "gpt-6.1-sol",
+      "requested_reasoning_effort": "max",
+      "fork_turns": "none",
+      "spawn_tool_accepted": true,
+      "ownership": "01_engine_airflow",
+      "role": "geometry, variable-area acoustics, identifiability",
+      "status_at_record": "running"
+    },
+    {
+      "agent": "/root/c10_feed",
+      "requested_model": "gpt-6.1-sol",
+      "requested_reasoning_effort": "max",
+      "fork_turns": "none",
+      "spawn_tool_accepted": true,
+      "ownership": "02_feed_transient",
+      "role": "distributed transient feed response",
+      "status_at_record": "running"
+    },
+    {
+      "agent": "/root/c10_thermal",
+      "requested_model": "gpt-6.1-sol",
+      "requested_reasoning_effort": "max",
+      "fork_turns": "none",
+      "spawn_tool_accepted": true,
+      "ownership": "03_thermal_interface",
+      "role": "conjugate thermal sensitivity and hot ratings",
+      "status_at_record": "running"
+    },
+    {
+      "agent": "/root/c10_connections",
+      "requested_model": "gpt-6.1-sol",
+      "requested_reasoning_effort": "max",
+      "fork_turns": "none",
+      "spawn_tool_accepted": true,
+      "ownership": "04_connections",
+      "role": "exact manufacturer interfaces and costs",
+      "status_at_record": "running"
+    },
+    {
+      "agent": "/root/c10_combustion",
+      "requested_model": "gpt-6.1-sol",
+      "requested_reasoning_effort": "max",
+      "fork_turns": "none",
+      "spawn_tool_accepted": true,
+      "ownership": "05_combustion_selection",
+      "role": "chemical/thermodynamic applicability and selection",
+      "status_at_record": "running"
+    },
+    {
+      "agent": "/root/c10_independent",
+      "requested_model": "gpt-6.1-sol",
+      "requested_reasoning_effort": "max",
+      "fork_turns": "none",
+      "spawn_tool_accepted": true,
+      "ownership": "06_independent",
+      "role": "independent raw result and source review",
+      "status_at_record": "running"
+    }
+  ],
+  "external_autonomous_service": false,
+  "initial_session_interrupted": true,
+  "observed_error": "Prior independent agent returned usage-limit error; on next user resume live agent list contained root only.",
+  "initial_agents_final_review_complete": false,
+  "resumed_agents": [
+    {
+      "agent": "/root/c10_resume_airflow",
+      "requested_model": "gpt-6.1-sol",
+      "requested_reasoning_effort": "max",
+      "fork_turns": "none",
+      "spawn_tool_accepted": true,
+      "status_at_record": "running"
+    },
+    {
+      "agent": "/root/c10_resume_feed",
+      "requested_model": "gpt-6.1-sol",
+      "requested_reasoning_effort": "max",
+      "fork_turns": "none",
+      "spawn_tool_accepted": true,
+      "status_at_record": "running"
+    },
+    {
+      "agent": "/root/c10_resume_thermal",
+      "requested_model": "gpt-6.1-sol",
+      "requested_reasoning_effort": "max",
+      "fork_turns": "none",
+      "spawn_tool_accepted": true,
+      "status_at_record": "running"
+    },
+    {
+      "agent": "/root/c10_resume_connections",
+      "requested_model": "gpt-6.1-sol",
+      "requested_reasoning_effort": "max",
+      "fork_turns": "none",
+      "spawn_tool_accepted": true,
+      "status_at_record": "running"
+    },
+    {
+      "agent": "/root/c10_resume_combustion",
+      "requested_model": "gpt-6.1-sol",
+      "requested_reasoning_effort": "max",
+      "fork_turns": "none",
+      "spawn_tool_accepted": true,
+      "status_at_record": "running"
+    },
+    {
+      "agent": "/root/c10_resume_independent",
+      "requested_model": "gpt-6.1-sol",
+      "requested_reasoning_effort": "max",
+      "fork_turns": "none",
+      "spawn_tool_accepted": true,
+      "status_at_record": "running"
+    }
+  ],
+  "second_session_interrupted": true,
+  "second_session_observed_error": "Connections agent usage-limit error; next resume list root only.",
+  "finish_agents": [
+    {
+      "agent": "/root/c10_finish_feed",
+      "requested_model": "gpt-6.1-sol",
+      "requested_reasoning_effort": "max",
+      "fork_turns": "none",
+      "spawn_tool_accepted": true,
+      "status_at_record": "running"
+    },
+    {
+      "agent": "/root/c10_finish_thermal",
+      "requested_model": "gpt-6.1-sol",
+      "requested_reasoning_effort": "max",
+      "fork_turns": "none",
+      "spawn_tool_accepted": true,
+      "status_at_record": "running"
+    },
+    {
+      "agent": "/root/c10_finish_thermo",
+      "requested_model": "gpt-6.1-sol",
+      "requested_reasoning_effort": "max",
+      "fork_turns": "none",
+      "spawn_tool_accepted": true,
+      "status_at_record": "running"
+    },
+    {
+      "agent": "/root/c10_finish_independent",
+      "requested_model": "gpt-6.1-sol",
+      "requested_reasoning_effort": "max",
+      "fork_turns": "none",
+      "spawn_tool_accepted": true,
+      "status_at_record": "running"
+    }
+  ],
+  "last_resume_agents": [
+    {
+      "agent": "/root/c10_release_feed",
+      "requested_model": "gpt-6.1-sol",
+      "requested_reasoning_effort": "max",
+      "fork_turns": "none",
+      "spawn_tool_accepted": true
+    },
+    {
+      "agent": "/root/c10_release_independent",
+      "requested_model": "gpt-6.1-sol",
+      "requested_reasoning_effort": "max",
+      "fork_turns": "none",
+      "spawn_tool_accepted": true
+    }
+  ],
+  "scope_note": "Agents were re-created after session interruptions; no unobserved final-status or external autonomous-service claim."
+}

@@ -1,0 +1,77 @@
+{
+  "engine": "Valved",
+  "original_parameters_sha256": "d630e9327610a5fa5f3f35a21a99c85a76565dac515d06cd6e14ccb84904b959",
+  "edited_parameters_sha256": "3710cbbd90d464371da3b2d71646ed820c770aa4f6b5dbada0211f27aaba4076",
+  "edited_revision": "P5-R1-intentional-edit-check",
+  "changed_field": "geometry.variants.acoustic_layout.tail.mouth_x_m",
+  "source_value_m": 1.25,
+  "edited_value_m": 1.26,
+  "saved_mesh_measurement": "max X among actual reopened physical mesh vertices",
+  "original_observed_m": 1.25,
+  "edited_observed_m": 1.2599999904632568,
+  "observed_delta_m": 0.009999990463256836,
+  "expected_delta_m": 0.01,
+  "predeclared_absolute_tolerance_m": 1e-07,
+  "all_release_blend_glb_shared_and_normalized_hashes_unchanged": true,
+  "checked_release_files": 26,
+  "scratch_only": true,
+  "commands": [
+    [
+      "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python",
+      "/workspace/rocket-planer/Valved/C5_Integrated_Pulsejet/06_geometry/tools/normalize_geometry.py",
+      "--parameters",
+      "/workspace/work/p5/e/intentional_edit/Valved/C5_Integrated_Pulsejet/shared/parameters.json",
+      "--out",
+      "/workspace/work/p5/e/intentional_edit/Valved/C5_Integrated_Pulsejet/06_geometry/normalized_geometry.json"
+    ],
+    [
+      "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python",
+      "/workspace/rocket-planer/Valved/C5_Integrated_Pulsejet/06_geometry/tools/solid_model.py",
+      "--parameters",
+      "/workspace/work/p5/e/intentional_edit/Valved/C5_Integrated_Pulsejet/shared/parameters.json",
+      "--normalized",
+      "/workspace/work/p5/e/intentional_edit/Valved/C5_Integrated_Pulsejet/06_geometry/normalized_geometry.json",
+      "--out",
+      "/workspace/work/p5/e/intentional_edit/Valved/C5_Integrated_Pulsejet/06_geometry/candidate"
+    ],
+    [
+      "blender",
+      "-b",
+      "-t",
+      "2",
+      "--python-exit-code",
+      "1",
+      "--python",
+      "/workspace/rocket-planer/Valved/C5_Integrated_Pulsejet/06_geometry/tools/import_scene.py",
+      "--",
+      "--payload",
+      "/workspace/work/p5/e/intentional_edit/Valved/C5_Integrated_Pulsejet/06_geometry/candidate/acoustic_layout/acoustic_layout_lifted_physical_full360.mesh.json",
+      "--blend",
+      "/workspace/work/p5/e/intentional_edit/Valved/C5_Integrated_Pulsejet/06_geometry/candidate/acoustic_layout/acoustic_layout_lifted_physical_full360.blend"
+    ],
+    [
+      "blender",
+      "-b",
+      "-t",
+      "2",
+      "--python-exit-code",
+      "1",
+      "--python",
+      "/workspace/rocket-planer/Valved/C5_Integrated_Pulsejet/06_geometry/tools/audit_export.py",
+      "--",
+      "--blend",
+      "/workspace/work/p5/e/intentional_edit/Valved/C5_Integrated_Pulsejet/06_geometry/candidate/acoustic_layout/acoustic_layout_lifted_physical_full360.blend",
+      "--out",
+      "/workspace/work/p5/e/intentional_edit/Valved/C5_Integrated_Pulsejet/06_geometry/candidate/acoustic_layout",
+      "--normalized",
+      "/workspace/work/p5/e/intentional_edit/Valved/C5_Integrated_Pulsejet/06_geometry/normalized_geometry.json"
+    ]
+  ],
+  "process_logs": [
+    "FROZEN_CAD_SOURCE Valved 3710cbbd90d464371da3b2d71646ed820c770aa4f6b5dbada0211f27aaba4076\n",
+    "C5_SOLID minimum_change closed 20 2 0.004928679364495667\nC5_SOLID minimum_change lifted 20 1 0.004928679364495667\nC5_SOLID acoustic_layout closed 20 2 0.005365939074790047\nC5_SOLID acoustic_layout lifted 20 1 0.005365939074790047\n",
+    "Info: Saved \"acoustic_layout_lifted_physical_full360.blend\"\nC5_SI_BLEND_SAVED /workspace/work/p5/e/intentional_edit/Valved/C5_Integrated_Pulsejet/06_geometry/candidate/acoustic_layout/acoustic_layout_lifted_physical_full360.blend 20\nBlender 4.3.2\n\nBlender quit\n",
+    "ERROR Draco mesh compression is not available because library could not be found at /usr/bin/4.3/python/lib/python3.13/site-packages/libextern_draco.so\n00:00:05 | INFO: Starting glTF 2.0 export\n00:00:05 | INFO: Extracting primitive: Connected_coaxial_shell_real_port_seat_hollow_fuel_stub_mesh\n00:00:05 | INFO: Primitives created: 1\n00:00:05 | INFO: Extracting primitive: Removable_cold_fuel_service_cap_PHYSICAL_mesh\n00:00:05 | INFO: Primitives created: 1\n00:00:05 | INFO: Extracting primitive: Reed_1_1_lifted_first_cantilever_mode_mesh\n00:00:05 | INFO: Primitives created: 1\n00:00:05 | INFO: Extracting primitive: Clamp_1_1_mesh\n00:00:05 | INFO: Primitives created: 1\n00:00:05 | INFO: Extracting primitive: Conditional_stop_bridge_1_1_mesh\n00:00:05 | INFO: Primitives created: 1\n00:00:05 | INFO: Extracting primitive: Reed_1_2_lifted_first_cantilever_mode_mesh\n00:00:05 | INFO: Primitives created: 1\n00:00:05 | INFO: Extracting primitive: Clamp_1_2_mesh\n00:00:05 | INFO: Primitives created: 1\n00:00:05 | INFO: Extracting primitive: Conditional_stop_bridge_1_2_mesh\n00:00:05 | INFO: Primitives created: 1\n00:00:05 | INFO: Extracting primitive: Reed_2_1_lifted_first_cantilever_mode_mesh\n00:00:05 | INFO: Primitives created: 1\n00:00:05 | INFO: Extracting primitive: Clamp_2_1_mesh\n00:00:05 | INFO: Primitives created: 1\n00:00:05 | INFO: Extracting primitive: Conditional_stop_bridge_2_1_mesh\n00:00:05 | INFO: Primitives created: 1\n00:00:05 | INFO: Extracting primitive: Reed_2_2_lifted_first_cantilever_mode_mesh\n00:00:05 | INFO: Primitives created: 1\n00:00:05 | INFO: Extracting primitive: Clamp_2_2_mesh\n00:00:05 | INFO: Primitives created: 1\n00:00:05 | INFO: Extracting primitive: Conditional_stop_bridge_2_2_mesh\n00:00:05 | INFO: Primitives created: 1\n00:00:05 | INFO: Extracting primitive: Reed_3_1_lifted_first_cantilever_mode_mesh\n00:00:05 | INFO: Primitives created: 1\n00:00:05 | INFO: Extracting primitive: Clamp_3_1_mesh\n00:00:05 | INFO: Primitives created: 1\n00:00:05 | INFO: Extracting primitive: Conditional_stop_bridge_3_1_mesh\n00:00:05 | INFO: Primitives created: 1\n00:00:05 | INFO: Extracting primitive: Reed_3_2_lifted_first_cantilever_mode_mesh\n00:00:05 | INFO: Primitives created: 1\n00:00:05 | INFO: Extracting primitive: Clamp_3_2_mesh\n00:00:05 | INFO: Primitives created: 1\n00:00:05 | INFO: Extracting primitive: Conditional_stop_bridge_3_2_mesh\n00:00:05 | INFO: Primitives created: 1\n00:00:05 | INFO: Finished glTF 2.0 export in 0.03460216522216797 s\n\nC5_REOPEN_PASS acoustic_layout lifted physical_full360 20 7364\nBlender 4.3.2\nRead blend: \"/workspace/work/p5/e/intentional_edit/Valved/C5_Integrated_Pulsejet/06_geometry/candidate/acoustic_layout/acoustic_layout_lifted_physical_full360.blend\"\n\nBlender quit\n"
+  ],
+  "passed": true
+}

@@ -1,0 +1,176 @@
+{
+  "schema": "valveless_C7_manufacturing_proposal_v1",
+  "revision": "MFG-P2_R1_WEIGHT_FREE",
+  "status": "PROPOSED_COLD_GEOMETRY_AND_PROCESS_QUALIFICATION_ONLY",
+  "hot_test_release": false,
+  "manufacturing_release": false,
+  "units": "mm_unless_explicitly_suffixed",
+  "source_parameter_path": "Valveless/C5_Integrated_Pulsejet/shared/parameters.json",
+  "source_parameter_sha256": "abb802ff587a17f38d548d365171625064bcc04f59b475b85d60a0306cccaafa",
+  "root_parameter_authority": "C7-VL-MC-S15-R1 frozen master is the single nominal dimensional authority. This supplement specifies planning and process-qualification proposals only; build script reads dimensions from master and verifies its SHA256.",
+  "preserve_nominal_internal_main_gas_geometry": true,
+  "material_proposal": {
+    "grade": "310S / UNS S31008 / EN 1.4845",
+    "form": "solution_annealed_sheet_candidate_purchase_standard_and_lot_certificate_to_be_agreed",
+    "normal_wall_nominal": 1.5,
+    "normal_thickness_definition": "P001-P006 main gas-path shells nominal normal1.5mm per R1. P007 OD6/ID3 independently gives radial wall1.5mm. P008 cap independently has axial thickness1.0mm. Cone ends are X-normal trims; actual U minimum wall remains unknown.",
+    "candidate_density_kg_m3_at_20C": 7800.0,
+    "density_source_id": "S01_Table14",
+    "sheet_incoming_thickness_recording_target": {
+      "nominal": 1.5,
+      "proposed_purchase_band": [
+        1.4,
+        1.6
+      ],
+      "status": "procurement_target_not_structural_allowance"
+    },
+    "structural_minimum_wall": null,
+    "u_bend_minimum_finished_wall": null,
+    "oxidation_guidance_air_C": 1050,
+    "oxidation_guidance_scope": "S01_Table16_EN10095_for_air_guidance_only_not_allowable_metal_temperature_or_weld_fatigue_life",
+    "continuous_exposure_embrittlement_range_C": [
+      600,
+      900
+    ],
+    "hot_allowable_temperature_C": null,
+    "hot_allowable_stress_Pa": null,
+    "weld_fatigue_or_creep_life": null,
+    "alternative": "253 MA / UNS S30815 / EN1.4835 has better documented cyclic oxidation behaviour; stock, price, forming and filler compatibility must be verified before substitution.",
+    "filler_candidate": "ISO 25 20 solid wire per S01 Table17; actual branded TIG wire/classification/diameter/lot and WPS remain to be qualified. No automatic 308L substitution."
+  },
+  "development_convention": {
+    "neutral_surface_fraction_from_inner_normal": 0.5,
+    "neutral_surface_status": "exact_geometric_mid_surface; actual plastic neutral shift/springback/weld shrinkage are not calibrated",
+    "longitudinal_seam": "butt_joint_no_overlap",
+    "net_pattern": "nominal geometric neutral-surface dimensions before root-gap/shrinkage correction",
+    "trim_allowance_per_edge_mm": 3.0,
+    "trim_allowance_status": "proposed sacrificial trim, not shrinkage or kerf compensation",
+    "kerf_measured_mm": null,
+    "weld_shrinkage_measured_mm": null,
+    "qualified_root_gap_mm": null,
+    "shop_cut_width_formula_cylinder": "W_cut = pi*(Di+t) - qualified_root_gap + measured_transverse_weld_shrinkage",
+    "cone_end_trim": "Roll/weld with excess; trim in X-normal planes after forming. Mid radii at final trim planes = ri + t/(2*cos(alpha)).",
+    "blank_cone_rule": "3 mm parallel offset of both radial seam edges; outer developed circle radius +3 mm, inner radius -3 mm; intersect offset lines with offset circles. Final seam fitting removes sacrificial excess.",
+    "U_pattern": "No exact flat pattern: toroidal surface has nonzero Gaussian curvature. No segmented/gored elbow substitution is included."
+  },
+  "proposed_cold_tolerances": {
+    "status": "review_targets_not_thermal_or_acoustic_qualification",
+    "chamber_id_plus_minus": 0.5,
+    "inlet_id_plus_minus": 0.3,
+    "tail_id_plus_minus": 0.3,
+    "chamber_length_plus_minus": 0.5,
+    "inlet_length_plus_minus": 0.5,
+    "tail_length_plus_minus": 1.0,
+    "cone_axial_length_plus_minus": 0.5,
+    "straight_end_squareness_mm_per_100mm": 0.5,
+    "straight_axis_straightness_over_tail_mm": 1.0,
+    "assembly_mouth_axial_position_plus_minus": 2.0,
+    "bend_clr_plus_minus": 1.0,
+    "bend_angle_plus_minus_deg": 0.5,
+    "bend_leg_spacing_plus_minus": 1.0,
+    "bend_id_mean_plus_minus": 0.5,
+    "bend_ovality_max_percent": 2.0,
+    "bend_id_minimum_recording_target": 58.5,
+    "joint_internal_mismatch_max": 0.2,
+    "joint_root_projection_recording_target_max": 0.2,
+    "joint_internal_mismatch_and_root_projection_status": "cold_geometry_target_only_not_weld_code_acceptance_or_hot_life_proof",
+    "service_axis_position_plus_minus": 0.5
+  },
+  "bend_procurement": {
+    "preferred": "single_180deg_mandrel_return_bend_exact_ID59_CLR90_nominal_finished_wall1.5",
+    "second_option": "two_true_90deg_bends_with_CLR90_ID59_coplanar_tangent_join_at_apex_without_added_straight",
+    "unaccepted_alternative": "segmented_mitre_gored_elbow_requires_separate_geometry_and_review",
+    "availability_verified": false,
+    "supplier_quote_obtained": false,
+    "source_tube_and_grip_length": "supplier_to_define_no_grip_length_or_blank_length_invented",
+    "end_trimming": "Remove all supplier tangent straight excess to finish on original x125 tangent planes; do not increase gas path length silently.",
+    "require_record": [
+      "alloy_and_heat_certificate",
+      "actual_OD_ID_wall_before_and_after_forming",
+      "minimum_wall_location",
+      "ovality_and_wrinkles",
+      "bend_radius_and_angle",
+      "tube_seam_location",
+      "heat_treatment_if_any",
+      "finished_tangent_plane_positions"
+    ]
+  },
+  "support_proposal": {
+    "fixed_reference_station_x": 308.0,
+    "tail_sliding_reference_station_x": 952.0,
+    "stations_status": "C5_reference_stations_for_fixture_concept_only_mount_geometry_and_loads_not_released",
+    "stress_free_reference_temperature_C": null,
+    "temperature_field_K": null,
+    "slider_travel_minimum": null,
+    "friction_and_fastener_torque": null,
+    "concept": "One axial reference at a broad removable chamber cradle; tail support permits axial growth and in-plane compliance. No rigid two-ended attachment or weld-on tabs to thin hot shell without separate design."
+  },
+  "actual_loads": {
+    "fuel": null,
+    "operating_pressure_time_history_Pa": null,
+    "gas_temperature_K": null,
+    "metal_temperature_K": null,
+    "thrust_N": null,
+    "duty_s": null,
+    "start_stop_cycles": null,
+    "external_and_vehicle_loads": null
+  },
+  "budget_status": "Current confirmed total mass30kg speed15m/s duration600s; target500000KRW with limited upward flexibility and preference below target. Fuel undecided. Shell/body estimate is not full functional-system cost.",
+  "cost_model_assumptions": {
+    "all_prices_are": "analyst_planning_assumptions_excluding_VAT_not_vendor_quotes_not_live_prices",
+    "sheet_billable_area_m2": 0.6,
+    "sheet_density_kg_m3": 7800,
+    "sheet_t_mm": 1.5,
+    "sheet_unit_KRW_per_kg_low_high": [
+      18000,
+      45000
+    ],
+    "U_bend_lump_sum_KRW_low_high": [
+      80000,
+      220000
+    ],
+    "rolling_outsource_KRW_low_high": [
+      40000,
+      120000
+    ],
+    "TIG_consumables_KRW_low_high": [
+      30000,
+      60000
+    ],
+    "fixture_material_KRW_low_high": [
+      30000,
+      60000
+    ],
+    "inspection_KRW_low_high": [
+      20000,
+      100000
+    ],
+    "delivery_KRW_low_high": [
+      20000,
+      40000
+    ],
+    "VAT_fraction_if_applicable": 0.1,
+    "excluded": [
+      "owner_labour",
+      "new_TIG_or_lathe_or_sheet_cutter",
+      "fuel_and_injector_system",
+      "ignition_system",
+      "test_site_and_instrumentation",
+      "cart_and_load_frame",
+      "hot_qualification_and_rework",
+      "special_heat_treatment",
+      "supplier_minimum_order_above_assumed_billable_area"
+    ],
+    "R1_recost_scope": "Sheet mass only is recalculated to1.5mm. Unit-price and other outsourced-processing ranges remain unquoted planning placeholders; no1.5mm-specific bending/rolling quote exists."
+  },
+  "root_parameter_path": "Valveless/C7_Fabrication/01_parameters/master.json",
+  "root_parameter_sha256": "8ca402aa73bad6076f3a043d9ae8d182d15407c93b94ac2c8b6397743f480146",
+  "mission_verification_status": "Requirements confirmed, performance and600s endurance unverified; unknown acceleration/drag/rolling loads prevent required-thrust sizing.",
+  "selection_priority": {
+    "engine_mass_weight": 0,
+    "user_quote": "엔진 질량은 고려하지 않아도 돼. 가장 제작과 성능이 좋게 나오는 방식을 선택해.",
+    "recommended": "normal1.5mm_310S_continuous_U180_provisional_fabrication_first",
+    "manufacturing_and_performance_optimum_demonstrated": false,
+    "evidence": "REVISION_DECISION_WEIGHT_FREE_KO.md and weight_free_comparison.json"
+  }
+}

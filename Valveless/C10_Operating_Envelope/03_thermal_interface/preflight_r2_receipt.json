@@ -1,0 +1,35 @@
+{
+  "revision": "C10-C-R1-JSON-FIX-R2",
+  "changed_scope": "JSON encoding only; no physical equations, gates, inputs, or numerical tolerances changed",
+  "original_serialization_failure_reproduced": "Object of type bool is not JSON serializable",
+  "current_json_roundtrip": {
+    "pass": true,
+    "integer": 1,
+    "array": [
+      293.15
+    ]
+  },
+  "preserved_r1_partial_pilot_numeric_gates": [
+    {
+      "id": "primary_central_L10_q025",
+      "checks": {
+        "energy_cumulative": true,
+        "energy_step": true,
+        "gas_energy": true,
+        "newton_residual": true,
+        "physical_extrema": true
+      },
+      "pass": true
+    }
+  ],
+  "unittest_output": "test_free_steady_block_does_not_prevent_active_heat_balance (test_linear_regression.IsolatedSteadyNode.test_free_steady_block_does_not_prevent_active_heat_balance) ... ok\ntest_isolated_node_with_nonzero_power_is_inconsistent (test_linear_regression.IsolatedSteadyNode.test_isolated_node_with_nonzero_power_is_inconsistent) ... ok\ntest_nonfinite_result_is_not_silently_encoded (test_linear_regression.JsonEncoding.test_nonfinite_result_is_not_silently_encoded) ... ok\ntest_numpy_boolean_number_and_array (test_linear_regression.JsonEncoding.test_numpy_boolean_number_and_array) ... ok\n\n----------------------------------------------------------------------\nRan 4 tests in 0.001s\n\nOK\n",
+  "unit_tests": 4,
+  "thermal_solver_executed_by_specialist": false,
+  "frozen_r1_directory": "frozen_r1",
+  "r1_partial_raw_preserved": {
+    "results_pilot_r1/progress.json": "24887e38c317133dc023801a7a20f793b3850c9576927bd24b47b2f3e14afcae",
+    "results_pilot_r1/raw/primary_central_L10_q025.csv": "41240328b04728d36b48282450d9d1bcd95cf73e1ee02ca7158e9d031568c5f5",
+    "results_pilot_r1/raw/primary_central_L10_q025_profiles.npz": "3b1372034e53fd9f893bc920460688f25b5e34802efccb90ce52001375e9bf20",
+    "results_pilot_r1/run_receipt.json": "9aceb6294521b7ac28d7d82bb06843cd755a9e462c6eb2d3e9f5a062a09532e4"
+  }
+}

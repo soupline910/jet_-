@@ -1,0 +1,79 @@
+{
+  "checks": [
+    {
+      "gate": "geometry_hash_match",
+      "observed": 0.0,
+      "limit": 0.0,
+      "status": "PASS"
+    },
+    {
+      "gate": "analytic_uniform_PP_CP_first_four_max_relative_error",
+      "observed": 9.325873406851315e-15,
+      "limit": 1e-08,
+      "status": "PASS"
+    },
+    {
+      "gate": "transfer_max_abs_det_minus_one",
+      "observed": 1.1546319456101628e-14,
+      "limit": 1e-08,
+      "status": "PASS"
+    },
+    {
+      "gate": "eigen_boundary_normalized_residual",
+      "observed": 2.988159999172722e-14,
+      "limit": 1e-08,
+      "status": "PASS"
+    },
+    {
+      "gate": "cone_equal_volume_n64_first_four_max_relative_error_vs_exact",
+      "observed": 4.979893886591924e-06,
+      "limit": 0.0002,
+      "status": "PASS"
+    },
+    {
+      "gate": "cone_equal_volume_n32_to_n64_first_four_max_relative_change",
+      "observed": 1.4919542466018676e-05,
+      "limit": 0.0002,
+      "status": "PASS"
+    },
+    {
+      "gate": "observed_cone_equal_volume_order_min_if_error_above_1e_minus_9",
+      "observed": 1.9778645766137122,
+      "limit": 1.7,
+      "status": "PASS"
+    },
+    {
+      "gate": "uniform_temperature_sqrt_scaling_max_relative_error",
+      "observed": 2.6645352591003757e-15,
+      "limit": 1e-08,
+      "status": "PASS"
+    },
+    {
+      "gate": "uniform_mean_pressure_scale_frequency_max_relative_change",
+      "observed": 1.7763568394002505e-15,
+      "limit": 1e-08,
+      "status": "PASS"
+    }
+  ],
+  "numerical": "PASS",
+  "model_applicability": {
+    "low_ka_screen_max": 0.3,
+    "low_ka_screen_is_sufficient_for_actual_3D_validation": false,
+    "actual_bend_curvature_and_cone_steepness_error_quantified": false,
+    "mean_flow_and_combustion_feedback_included": false,
+    "end_radiation_damping_included": false,
+    "passive_model": "CONDITIONAL_1D_IDEAL_SMALL_SIGNAL",
+    "actual_U_3D_validation": "NOT_AVAILABLE",
+    "actual_hot_autonomous_validation": "NOT_AVAILABLE"
+  },
+  "identifiability": {
+    "actual_pressure_amplitude": "MISSING_INPUT",
+    "actual_mean_chamber_or_tip_pressure": "MISSING_INPUT",
+    "actual_fresh_air_throughput": "MISSING_INPUT",
+    "actual_required_fuel_flow": "MISSING_INPUT",
+    "arbitrary_mode_normalization_or_temperature_is_measurement": false,
+    "zero_mean_linear_acoustic_flow_is_fresh_air_exchange": false,
+    "mean_backpressure_equals_oscillation_amplitude": false
+  },
+  "experimental_validation": "NOT_AVAILABLE"
+}

@@ -1,0 +1,10 @@
+{
+  "declared_utc": "2026-10-23T15:23:43.524027+00:00",
+  "reason": "Source-audit refinement after observing tiny R_input vs R_EOS difference; no threshold change",
+  "historical_storage_unchanged": "Cv_input*rho*(T-T0)-R_input*T0*(rho-rho0)+rho*K",
+  "source_exact_h_form": "Cp_dictionary*rho*(T-T0)-(p-p0)+rho*K",
+  "derivation": "rho*e=rho*h-p, h=Cp*T; G=E-h0M+constant with h0=Cp*T0. This form does not substitute an approximate R into p=rhoRT.",
+  "native_v1_outputs": "preserved under postprocess/native_tube/diagnostic_history/eos_substitution_v1",
+  "gates": "same initial-Ea and thresholds; both versions disclosed, no replacement of historical FAIL",
+  "classification": "energy variable/property representation difference; observed_R is diagnostic, not fitted calibration"
+}

@@ -1,0 +1,151 @@
+{
+  "schema": "pulsejet_D_combustion_thermal_proposal_v1",
+  "status": "uncalibrated_sensitivity_no_combustion_or_hot_life_validation",
+  "fuel": {
+    "identity": null,
+    "identity_provenance": "unknown",
+    "LHV_J_kg_scenarios": [
+      42000000,
+      43000000,
+      44000000
+    ],
+    "density_kg_m3_scenarios": [
+      760,
+      800,
+      840
+    ],
+    "values_provenance": "choice: liquid hydrocarbon surrogate sensitivity; not actual fuel",
+    "dynamic_viscosity_Pa_s": null,
+    "kinematic_viscosity_m2_s": null,
+    "temperature_K": null,
+    "atomizer": {
+      "manufacturer": null,
+      "model": null,
+      "flow_pressure_curve": null,
+      "SMD_m": null,
+      "Dv90_m": null,
+      "spray_angle_deg": null
+    },
+    "mean_chemical_power_W_scenarios": [
+      1000,
+      5000,
+      10000
+    ],
+    "burn_fraction_scenarios": [
+      0.7,
+      0.9,
+      0.98
+    ],
+    "external_heat_fraction_of_released_scenarios": [
+      0,
+      0.1,
+      0.3
+    ]
+  },
+  "thermal": {
+    "ambient_K": 293.15,
+    "local_gas_temperature_K_scenarios": [
+      900,
+      1300,
+      1700
+    ],
+    "gas_heat_transfer_W_m2K_scenarios": [
+      30,
+      100,
+      300
+    ],
+    "external_heat_transfer_W_m2K_scenarios": [
+      10,
+      25,
+      50
+    ],
+    "effective_hot_radiation_emissivity_scenarios": [
+      0.1,
+      0.3,
+      0.6
+    ],
+    "outer_emissivity": 0.6,
+    "material_k_W_mK": 15,
+    "material_rho_kg_m3": 8000,
+    "material_cp_J_kgK": 500,
+    "material_alpha_per_K": 1.7e-05,
+    "material_E_Pa": 200000000000,
+    "material_nu": 0.3,
+    "insulation_m_scenarios": [
+      0,
+      0.005,
+      0.01
+    ],
+    "insulation_k_W_mK": 0.1,
+    "property_provenance": "choice: constant-property diagnostic only; no certified wall alloy or hot allowable"
+  },
+  "delay": {
+    "frequency_Hz_scenarios": [
+      100,
+      250,
+      500
+    ],
+    "heat_delay_s_scenarios": [
+      0,
+      0.00025,
+      0.0005,
+      0.001,
+      0.002,
+      0.004
+    ],
+    "droplet_D_m_scenarios": [
+      2e-05,
+      5e-05,
+      0.0001,
+      0.0002
+    ],
+    "D2_evaporation_K_m2_s_scenarios": [
+      1e-07,
+      5e-07,
+      1e-06
+    ],
+    "gas_throughflow_kg_s_scenarios": [
+      0.01,
+      0.03,
+      0.1
+    ],
+    "bulk_gas_temperature_K_scenarios": [
+      600,
+      1000,
+      1400
+    ],
+    "actual_evaporation_s": null,
+    "actual_residence_s": null,
+    "provenance": "choice; not inferred from passive acoustic branch Q; no fluid parcel residence prediction"
+  },
+  "numerical_tolerances": {
+    "energy_absolute_J": 1e-08,
+    "energy_relative": 1e-06,
+    "wall_flux_residual_W_m2": 0.0001,
+    "temperature_root_K": 1e-07,
+    "rayleigh_relative": 1e-06,
+    "cycle_zero_mean_fraction": 0.0001,
+    "chemical_energy_absolute_W": 1e-08
+  },
+  "fuel_interface": {
+    "axis": "+Z radial",
+    "chamber_fraction": 0.25,
+    "visual_outer_diameter_m": 0.006,
+    "visual_inner_diameter_m": 0.003,
+    "open_tip_protrusion_m": 0.002,
+    "external_extension_m": 0.02,
+    "provenance": "choice: service lumen placeholder, not nozzle construction or operating specification"
+  },
+  "reed_reference": {
+    "k_W_mK": 24.0,
+    "rho_kg_m3": 7700.0,
+    "cp_J_kgK": 460.0,
+    "thickness_m_scenarios": [
+      0.000152,
+      0.000203
+    ],
+    "source": "https://www.alleima.com/en/technical-center/material-datasheets/strip-steel/alleima-7c27mo2-compressor-valve-steel/",
+    "property_conditions": "k at20C;rho reference;cp mean50–100C;no high-temperature extrapolation validation",
+    "provenance": "literature manufacturer reference, thickness scenario choice; not hot material allowables"
+  }
+}

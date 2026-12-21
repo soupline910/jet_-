@@ -1,0 +1,62 @@
+{
+  "kind": "simplewave",
+  "case": "/workspace/rocket-planer/Valveless/C6_Verification/cases/tube_simplewave_n100_restart",
+  "n": 100,
+  "length_m": 1,
+  "diameter_m": 0.05,
+  "dt_s": 2e-06,
+  "endTime_s": 0.0002,
+  "accepted_steps": 100,
+  "reference": "8-point Gauss conservative cell averages, primitive reconstruction uses average conservative state",
+  "uniform_U_m_s": null,
+  "amplitude_Pa": 1,
+  "EOS": "perfectGas, p=rho*R*T",
+  "viscosity_Pas": 0,
+  "boundary": "cyclic x ends, rigid slip adiabatic wedge wall; fixed mesh",
+  "initialization": "no imposed continuing forcing; exact simple-wave characteristic solution for simplewave",
+  "scope": "analytic fixed-CV verification fixture, no actual engine or experimental validation",
+  "files": {
+    "0/p": "8ef7f97c4d7415d48a12af3af131bf620707e6712b0d3aba402e7c2e19e8a9a5",
+    "0/T": "64655c17b7751e6cb88a32dfd4d858953c31a6d5ed313105731a458bdd4ded94",
+    "0/U": "7263005ec96b4039371a9f31fa22abdd61e7a55c7c752b3025250c8ce777adb6",
+    "constant/thermophysicalProperties": "bbaf16203861ec877dca787b94a282eb84b5e36da64621865bec75f6524a1e88",
+    "constant/turbulenceProperties": "efd5d12e5c059b80d573addbe53df239b8b95dd943893e3c89732c4e20ecbd12",
+    "system/blockMeshDict": "f5b09f2ca84c269faf76a58152ac5d97b23bb19ce0cba89136b9f56d4f36d650",
+    "system/controlDict": "3692b4d07e7fd3ad73aac6e085527472806d2e11cf88f24982a4add6b7f3d6e6",
+    "system/fvSchemes": "047057a5400a73b28064d02e62fc01d6946bf06bdbec0ab38abd57a14cefbb16",
+    "system/fvSolution": "e8546d325a6940a43fb23f47a1e455313282fdc8bfbe8d294cb242000271327f",
+    "constant/polyMesh/faces": "d4a9ca032b5578f17b304872d7c08f1c97071034549a978e90a8b7b15b358d45",
+    "constant/polyMesh/owner": "d8fd9ace5eed758066139676a5d6a7cae1736689ae2c41ce49108c7c6eb348b8",
+    "constant/polyMesh/boundary": "141e28e806188ead3b13ee6785fec1cbd9adbc1f92969f4c3cd0495267aa2e0d",
+    "constant/polyMesh/faceZones": "1a3fc3f2f2c7f76c597df378690ccbf4b8a8013456e58f0c87dcf4ecaca5220f",
+    "constant/polyMesh/cellZones": "f3ec1850b17284b3056587e7b0bcc398b523f80f3e51891cfc5a931b38165b54",
+    "constant/polyMesh/pointZones": "a4a6a2dcd51a046ec166f12f8fb6f70d0cc21e238dc6ae1d1db90effcf542a29",
+    "constant/polyMesh/neighbour": "f54742df202951c0b6fedb4e2bc9c9b470bd69a5c7ebc499f1f4bbc3762005fb",
+    "constant/polyMesh/points": "1dd8d6c7b06d55db95eb0a193dea67e5a264067b7ddc39abe6e16d5715b9dae6",
+    "constant/polyMesh/sets/underdeterminedCells": "9a2cc1f73cd0b841ce22720af8070416ad4c8e743990913bd62862fe90ee93d4",
+    "constant/polyMesh/sets/twoInternalFacesCells": "3f1406377dddccce0d71d0f67cda40c6e78a6938f86386d3e48e5ce141877326"
+  },
+  "commands": [
+    [
+      "rhoPimpleFoam",
+      "-case",
+      "/workspace/rocket-planer/Valveless/C6_Verification/cases/tube_simplewave_n100_restart"
+    ]
+  ],
+  "parent_case": "/workspace/rocket-planer/Valveless/C6_Verification/cases/tube_simplewave_n100",
+  "restart_plan": {
+    "segment1_steps": 100,
+    "segment2_steps": 100,
+    "segment1_endTime_s": 0.0002,
+    "segment2_endTime_s": 0.0004,
+    "before_segment2_dictionary_changes": {
+      "startFrom": "latestTime",
+      "endTime": 0.0004
+    },
+    "preserve_checkpoint_tree_including_old_fields_and_uniform_time": true,
+    "do_not_compare_duplicate_boundary_sample_twice": true,
+    "equivalent_continuous_case": "/workspace/rocket-planer/Valveless/C6_Verification/cases/tube_simplewave_n100",
+    "state_proof": "list and hash actual written oldTime fields; compare p,T,U,rho,phi plus source energy/mass sums",
+    "long_run_claim": "blocked until comparison passes; no assertion that unsaved h/T old states exist"
+  }
+}

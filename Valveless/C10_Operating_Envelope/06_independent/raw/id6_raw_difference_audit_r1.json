@@ -1,0 +1,838 @@
+{
+  "schema": "C10-independent-ID6-raw-difference-v1",
+  "utc": "2026-11-01T05:00:54.716633+00:00",
+  "implementation_sha256": "db8026d5e4d19a2752c56c52516421ed53be884a9c1eeb1e089ecb1bc188f6be",
+  "input_hashes": {
+    "06_independent/audit_id6.py": "db8026d5e4d19a2752c56c52516421ed53be884a9c1eeb1e089ecb1bc188f6be",
+    "06_independent/audit_feed.py": "99cee842d7c49df855a9a0a9296e40b62488f34329cb6de2cdc6acd64d18c9ef",
+    "06_independent/gates.json": "21c3c74bacfbaef9d7511a695619c801dcc2f028b4a8b8d1eddaec2b337db3a1",
+    "02_feed_transient/results_id6_r0/manifest.json": "84562a4b88f1d568e81aee7152bf0ae42fdba3505e1a0c4bd06dc5f228c2a973",
+    "02_feed_transient/results_id6_r0/frozen_inputs.json": "e15192ef99209466e4b655b193f006da2c78e833de4923da55087c5e2262ba37",
+    "02_feed_transient/results_id6_r0/frozen_gates.json": "ae2e6f79f3fa679427e286ae0d0d451d4b5dc7d8fb729b7b20747ff8da3ba800",
+    "02_feed_transient/results_id6_r0/properties.json": "a001cbc2850be4ee61b526b9db680d6b905a034290f2f8161d062c4c40a77fd0",
+    "02_feed_transient/results_id6_r0/source_hashes.json": "9108a25792f8992dc174e4ba1e508d55dfe1c8d79fca1fe675b20fc64aef431f",
+    "02_feed_transient/results_id6_r0/checks.json": "06bc249f4145f22c2c62fd5e3b9beb6e57ddfd9ee61c414aa388b41697a9504c",
+    "02_feed_transient/results_id6_r0/ID4_ID6_comparison.csv": "1ea1afc07407641dcfa755e5d880fa5b16b8f81e515546095dc5767eaeac2688",
+    "02_feed_transient/results_campaign_r2/frozen_inputs.json": "082a2b688c18cd911759204e837dc8052d51b59e950df5d336cac9ddc1bc5f4f",
+    "02_feed_transient/results_id6_r0/case_001/raw_scalars.npz": "0008073128bf36b486f1194486eb3f9213b855aabff1313699a6998b751fa9b7",
+    "02_feed_transient/results_id6_r0/case_001/metadata.json": "d8d6f5dea5071faeef66a540209cc4d4f7420cca22806b777c4c5fdabd75b789",
+    "02_feed_transient/results_id6_r0/case_001/summary.json": "3925b625b08884fdb5431c88a7649c30a5f1dee16f6a5dc1457aee8dd0c8701f",
+    "02_feed_transient/results_id6_r0/case_002/raw_scalars.npz": "8f7e7b8402f3c7baee9b17f10e60001c5ccb1250caa93ac9038e7600c03b6b9b",
+    "02_feed_transient/results_id6_r0/case_002/metadata.json": "e60b00b876b5c37aec07b9bc02ddc2af0c726e47cab3d02a64f9a20132cad4ee",
+    "02_feed_transient/results_id6_r0/case_002/summary.json": "765679fb8c379730b0c47be8e2db0dfbc9e3cd3d112753c15fbdc21b3e58d7a2",
+    "02_feed_transient/results_id6_r0/refinement/B55_space_120/raw_scalars.npz": "f127e053cb1dc287a8ca168690e76e3e6daaa81a119c01352f9ebd97e9302113",
+    "02_feed_transient/results_id6_r0/refinement/B55_space_120/metadata.json": "a66ab87061100f37252d12bf0922a944e6366280f25057fe3c333e930860bb2c",
+    "02_feed_transient/results_id6_r0/refinement/B55_space_120/summary.json": "0b22f9df2dbe40e7d84076a6b7acbeb2057ff9d9ca1fef82031f57f8e09eb204",
+    "02_feed_transient/results_id6_r0/refinement/B55_space_30/raw_scalars.npz": "b82664ca40f0a02beb0ef10b6da85bdeb51a9242102b9ffdf587b4e55ec54d74",
+    "02_feed_transient/results_id6_r0/refinement/B55_space_30/metadata.json": "76cfd6c1c64948febeb0ee1ba6162956698709619ed0487319c31669a398ed09",
+    "02_feed_transient/results_id6_r0/refinement/B55_space_30/summary.json": "882df0f82c97cba37c9cafe073b24c810dc289b13993ef1a9af1b0bade62fd57",
+    "02_feed_transient/results_id6_r0/refinement/B55_space_60/raw_scalars.npz": "8f7e7b8402f3c7baee9b17f10e60001c5ccb1250caa93ac9038e7600c03b6b9b",
+    "02_feed_transient/results_id6_r0/refinement/B55_space_60/metadata.json": "e60b00b876b5c37aec07b9bc02ddc2af0c726e47cab3d02a64f9a20132cad4ee",
+    "02_feed_transient/results_id6_r0/refinement/B55_space_60/summary.json": "ed54e6a3d1c4476db83df01707fef2078bfd058406bb98223bea1ed5a56cca39",
+    "02_feed_transient/results_id6_r0/refinement/B55_time_0.1/raw_scalars.npz": "ad409f1e0fb0dc03b2e12bbebe04ba5a3734fb59671d73ea7c329550425e1138",
+    "02_feed_transient/results_id6_r0/refinement/B55_time_0.1/metadata.json": "00b52394b06b4dfc15930bce382b75453a2ef12ce9b08d493ed44915c4413248",
+    "02_feed_transient/results_id6_r0/refinement/B55_time_0.1/summary.json": "e164c600eeb90084e4c40e7d1cfea0187ba37a9c2d920375cdf353efbdf0768d",
+    "02_feed_transient/results_id6_r0/refinement/B55_time_0.2/raw_scalars.npz": "bf99d5d8f69e0a311086c1e6297807fb5ac8b543f402afd454b63973dc377cd7",
+    "02_feed_transient/results_id6_r0/refinement/B55_time_0.2/metadata.json": "81b4251def7d0414dcd8a785654ef762c18df166298a76f3d2dc5a321afe917e",
+    "02_feed_transient/results_id6_r0/refinement/B55_time_0.2/summary.json": "dd37fff208d55ce5b907d67dbd674447a8d3acfd1992328a587ed5d77020311e",
+    "02_feed_transient/results_id6_r0/refinement/B55_time_0.4/raw_scalars.npz": "8f7e7b8402f3c7baee9b17f10e60001c5ccb1250caa93ac9038e7600c03b6b9b",
+    "02_feed_transient/results_id6_r0/refinement/B55_time_0.4/metadata.json": "e60b00b876b5c37aec07b9bc02ddc2af0c726e47cab3d02a64f9a20132cad4ee",
+    "02_feed_transient/results_id6_r0/refinement/B55_time_0.4/summary.json": "6d75b0feca6c1ce9fc3cfa45e8bff5379bfcaf834462341620ce291ccc28f6dd",
+    "02_feed_transient/results_campaign_r2/case_032/summary.json": "ebcbd7f50dc389fcaf54ce82eff3188e1bfcabac4dec751040b57c3bc3f651fa",
+    "02_feed_transient/results_campaign_r2/case_038/summary.json": "db7193e50bca1a3bab6027db59fa646ae8fefaf57945abcd165a12cca76036cd"
+  },
+  "primary_functions_imported": false,
+  "F_helper_imported": "audit_feed.boole and strict json_scalar serializer only",
+  "method": "Boole signed port and work integrals; final-window mean/RMS/complex Fourier; independently paired finest raw harmonics; exact ID4/ID6 parameter match",
+  "cases": [
+    {
+      "case": "case_001",
+      "raw_rows": 5001,
+      "mean_kg_s": 0.0005716611705750165,
+      "AC_RMS_kg_s": 9.798652793306515e-05,
+      "H_real": -3.921736636939236e-09,
+      "H_imag": -1.3670553791367059e-07,
+      "mass_relative": 1.8199611860563541e-13,
+      "linear_enthalpy_relative": 1.8199611707060032e-13,
+      "acoustic_work_relative": 2.584824742576174e-07,
+      "mean_difference_relative": 1.7069237272796187e-15,
+      "RMS_difference_relative": 1.770369368697094e-14,
+      "harmonic_difference_relative": 3.831674419861496e-13,
+      "mass_storage_change_kg": -5.538126664700579e-10,
+      "mass_port_integral_kg": -5.538126872780794e-10,
+      "mass_dynamic_scale_kg": 0.00011433222699318738,
+      "acoustic_storage_change_J": -1.418145329469344e-07,
+      "acoustic_work_integral_J": -1.404969808712401e-07,
+      "acoustic_dynamic_scale_J": 0.00509725883535595,
+      "metadata_Mach": 0.05474424679931795,
+      "metadata_domain": "WITHIN_STATED_LINEAR_DOMAIN",
+      "checks": {
+        "mass_raw_integral": true,
+        "linear_enthalpy_raw_integral": true,
+        "acoustic_raw_work": true,
+        "raw_final_window_mean": true,
+        "raw_final_window_RMS": true,
+        "raw_complex_harmonic": true,
+        "raw_window_extrema": true,
+        "no_saved_window_reversal": true,
+        "metadata_domain_classification": true,
+        "saved_extrema_bounded_by_run_metadata": true,
+        "actual_engine_missing": true
+      }
+    },
+    {
+      "case": "case_002",
+      "raw_rows": 5001,
+      "mean_kg_s": 0.0011247461739413295,
+      "AC_RMS_kg_s": 9.788647056282134e-05,
+      "H_real": -6.684882982445116e-09,
+      "H_imag": -1.364584882562678e-07,
+      "mass_relative": 3.2347744181773544e-14,
+      "linear_enthalpy_relative": 3.23477405720436e-14,
+      "acoustic_work_relative": 2.4560388711310706e-07,
+      "mean_difference_relative": 3.8558110241076055e-16,
+      "RMS_difference_relative": 1.799869297727149e-15,
+      "harmonic_difference_relative": 2.7486230208163093e-14,
+      "mass_storage_change_kg": -1.9578414937791758e-10,
+      "mass_port_integral_kg": -1.9578415665451787e-10,
+      "mass_dynamic_scale_kg": 0.0002249492344322417,
+      "acoustic_storage_change_J": -3.387908715233025e-08,
+      "acoustic_work_integral_J": -3.25893877634087e-08,
+      "acoustic_dynamic_scale_J": 0.005251135900498229,
+      "metadata_Mach": 0.09720164694512656,
+      "metadata_domain": "WITHIN_STATED_LINEAR_DOMAIN",
+      "checks": {
+        "mass_raw_integral": true,
+        "linear_enthalpy_raw_integral": true,
+        "acoustic_raw_work": true,
+        "raw_final_window_mean": true,
+        "raw_final_window_RMS": true,
+        "raw_complex_harmonic": true,
+        "raw_window_extrema": true,
+        "no_saved_window_reversal": true,
+        "metadata_domain_classification": true,
+        "saved_extrema_bounded_by_run_metadata": true,
+        "actual_engine_missing": true
+      }
+    },
+    {
+      "case": "refinement/B55_space_120",
+      "raw_rows": 10001,
+      "mean_kg_s": 0.0011247461774184732,
+      "AC_RMS_kg_s": 9.790139612293164e-05,
+      "H_real": -6.685935906718829e-09,
+      "H_imag": -1.3647929356382588e-07,
+      "mass_relative": 1.9005347083393733e-15,
+      "linear_enthalpy_relative": 1.9005331368181713e-15,
+      "acoustic_work_relative": 6.238611226808113e-08,
+      "mean_difference_relative": 1.9279055120538027e-16,
+      "RMS_difference_relative": 2.768607536311603e-16,
+      "harmonic_difference_relative": 5.7378878695226455e-15,
+      "mass_storage_change_kg": -1.9922847179550424e-10,
+      "mass_port_integral_kg": -1.9922847222302807e-10,
+      "mass_dynamic_scale_kg": 0.0002249492344322417,
+      "acoustic_storage_change_J": -3.109441834416249e-08,
+      "acoustic_work_integral_J": -3.076676341018786e-08,
+      "acoustic_dynamic_scale_J": 0.005252049247221145,
+      "metadata_Mach": 0.09734243147999726,
+      "metadata_domain": "WITHIN_STATED_LINEAR_DOMAIN",
+      "checks": {
+        "mass_raw_integral": true,
+        "linear_enthalpy_raw_integral": true,
+        "acoustic_raw_work": true,
+        "raw_final_window_mean": true,
+        "raw_final_window_RMS": true,
+        "raw_complex_harmonic": true,
+        "raw_window_extrema": true,
+        "no_saved_window_reversal": true,
+        "metadata_domain_classification": true,
+        "saved_extrema_bounded_by_run_metadata": true,
+        "actual_engine_missing": true
+      }
+    },
+    {
+      "case": "refinement/B55_space_30",
+      "raw_rows": 2521,
+      "mean_kg_s": 0.0011247461609523593,
+      "AC_RMS_kg_s": 9.782671398401889e-05,
+      "H_real": -6.680653553472643e-09,
+      "H_imag": -1.3637519196254509e-07,
+      "mass_relative": 3.929995663958576e-13,
+      "linear_enthalpy_relative": 3.9299956823193027e-13,
+      "acoustic_work_relative": 9.273288380754414e-07,
+      "mean_difference_relative": 3.8558110241076055e-16,
+      "RMS_difference_relative": 6.580462674217893e-14,
+      "harmonic_difference_relative": 4.009529964879807e-13,
+      "mass_storage_change_kg": -1.7965708541375731e-10,
+      "mass_port_integral_kg": -1.796571738187089e-10,
+      "mass_dynamic_scale_kg": 0.00022494923443224164,
+      "acoustic_storage_change_J": -4.465510299805781e-08,
+      "acoustic_work_integral_J": -3.978923900302348e-08,
+      "acoustic_dynamic_scale_J": 0.005247182871108421,
+      "metadata_Mach": 0.096916257369,
+      "metadata_domain": "WITHIN_STATED_LINEAR_DOMAIN",
+      "checks": {
+        "mass_raw_integral": true,
+        "linear_enthalpy_raw_integral": true,
+        "acoustic_raw_work": true,
+        "raw_final_window_mean": true,
+        "raw_final_window_RMS": true,
+        "raw_complex_harmonic": true,
+        "raw_window_extrema": true,
+        "no_saved_window_reversal": true,
+        "metadata_domain_classification": true,
+        "saved_extrema_bounded_by_run_metadata": true,
+        "actual_engine_missing": true
+      }
+    },
+    {
+      "case": "refinement/B55_space_60",
+      "raw_rows": 5001,
+      "mean_kg_s": 0.0011247461739413295,
+      "AC_RMS_kg_s": 9.788647056282134e-05,
+      "H_real": -6.684882982445116e-09,
+      "H_imag": -1.364584882562678e-07,
+      "mass_relative": 3.2347744181773544e-14,
+      "linear_enthalpy_relative": 3.23477405720436e-14,
+      "acoustic_work_relative": 2.4560388711310706e-07,
+      "mean_difference_relative": 3.8558110241076055e-16,
+      "RMS_difference_relative": 1.799869297727149e-15,
+      "harmonic_difference_relative": 2.7486230208163093e-14,
+      "mass_storage_change_kg": -1.9578414937791758e-10,
+      "mass_port_integral_kg": -1.9578415665451787e-10,
+      "mass_dynamic_scale_kg": 0.0002249492344322417,
+      "acoustic_storage_change_J": -3.387908715233025e-08,
+      "acoustic_work_integral_J": -3.25893877634087e-08,
+      "acoustic_dynamic_scale_J": 0.005251135900498229,
+      "metadata_Mach": 0.09720164694512656,
+      "metadata_domain": "WITHIN_STATED_LINEAR_DOMAIN",
+      "checks": {
+        "mass_raw_integral": true,
+        "linear_enthalpy_raw_integral": true,
+        "acoustic_raw_work": true,
+        "raw_final_window_mean": true,
+        "raw_final_window_RMS": true,
+        "raw_complex_harmonic": true,
+        "raw_window_extrema": true,
+        "no_saved_window_reversal": true,
+        "metadata_domain_classification": true,
+        "saved_extrema_bounded_by_run_metadata": true,
+        "actual_engine_missing": true
+      }
+    },
+    {
+      "case": "refinement/B55_time_0.1",
+      "raw_rows": 20001,
+      "mean_kg_s": 0.001124746173941689,
+      "AC_RMS_kg_s": 9.788645961431134e-05,
+      "H_real": -6.684859524779148e-09,
+      "H_imag": -1.364584741060369e-07,
+      "mass_relative": 1.229651648007949e-16,
+      "linear_enthalpy_relative": 1.2295979142969398e-16,
+      "acoustic_work_relative": 2.010569722386856e-10,
+      "mean_difference_relative": 1.9279055120538027e-16,
+      "RMS_difference_relative": 2.769029998524408e-16,
+      "harmonic_difference_relative": 5.042607559373884e-15,
+      "mass_storage_change_kg": -1.9578406439485714e-10,
+      "mass_port_integral_kg": -1.9578406442251806e-10,
+      "mass_dynamic_scale_kg": 0.0002249492344322417,
+      "acoustic_storage_change_J": -3.387882307739483e-08,
+      "acoustic_work_integral_J": -3.387776724144311e-08,
+      "acoustic_dynamic_scale_J": 0.005251426697437849,
+      "metadata_Mach": 0.09720186967034952,
+      "metadata_domain": "WITHIN_STATED_LINEAR_DOMAIN",
+      "checks": {
+        "mass_raw_integral": true,
+        "linear_enthalpy_raw_integral": true,
+        "acoustic_raw_work": true,
+        "raw_final_window_mean": true,
+        "raw_final_window_RMS": true,
+        "raw_complex_harmonic": true,
+        "raw_window_extrema": true,
+        "no_saved_window_reversal": true,
+        "metadata_domain_classification": true,
+        "saved_extrema_bounded_by_run_metadata": true,
+        "actual_engine_missing": true
+      }
+    },
+    {
+      "case": "refinement/B55_time_0.2",
+      "raw_rows": 10001,
+      "mean_kg_s": 0.0011247461739416638,
+      "AC_RMS_kg_s": 9.788646024791644e-05,
+      "H_real": -6.684860212252437e-09,
+      "H_imag": -1.3645847495775475e-07,
+      "mass_relative": 2.0019868298183125e-15,
+      "linear_enthalpy_relative": 2.0019840286999055e-15,
+      "acoustic_work_relative": 7.2515455627400076e-09,
+      "mean_difference_relative": 0.0,
+      "RMS_difference_relative": 0.0,
+      "harmonic_difference_relative": 5.707455196684629e-15,
+      "mass_storage_change_kg": -1.9578407596122438e-10,
+      "mass_port_integral_kg": -1.9578407641156978e-10,
+      "mass_dynamic_scale_kg": 0.0002249492344322417,
+      "acoustic_storage_change_J": -3.387883848877306e-08,
+      "acoustic_work_integral_J": -3.3840758831868504e-08,
+      "acoustic_dynamic_scale_J": 0.005251247003151608,
+      "metadata_Mach": 0.09720166095023462,
+      "metadata_domain": "WITHIN_STATED_LINEAR_DOMAIN",
+      "checks": {
+        "mass_raw_integral": true,
+        "linear_enthalpy_raw_integral": true,
+        "acoustic_raw_work": true,
+        "raw_final_window_mean": true,
+        "raw_final_window_RMS": true,
+        "raw_complex_harmonic": true,
+        "raw_window_extrema": true,
+        "no_saved_window_reversal": true,
+        "metadata_domain_classification": true,
+        "saved_extrema_bounded_by_run_metadata": true,
+        "actual_engine_missing": true
+      }
+    },
+    {
+      "case": "refinement/B55_time_0.4",
+      "raw_rows": 5001,
+      "mean_kg_s": 0.0011247461739413295,
+      "AC_RMS_kg_s": 9.788647056282134e-05,
+      "H_real": -6.684882982445116e-09,
+      "H_imag": -1.364584882562678e-07,
+      "mass_relative": 3.2347744181773544e-14,
+      "linear_enthalpy_relative": 3.23477405720436e-14,
+      "acoustic_work_relative": 2.4560388711310706e-07,
+      "mean_difference_relative": 3.8558110241076055e-16,
+      "RMS_difference_relative": 1.799869297727149e-15,
+      "harmonic_difference_relative": 2.7486230208163093e-14,
+      "mass_storage_change_kg": -1.9578414937791758e-10,
+      "mass_port_integral_kg": -1.9578415665451787e-10,
+      "mass_dynamic_scale_kg": 0.0002249492344322417,
+      "acoustic_storage_change_J": -3.387908715233025e-08,
+      "acoustic_work_integral_J": -3.25893877634087e-08,
+      "acoustic_dynamic_scale_J": 0.005251135900498229,
+      "metadata_Mach": 0.09720164694512656,
+      "metadata_domain": "WITHIN_STATED_LINEAR_DOMAIN",
+      "checks": {
+        "mass_raw_integral": true,
+        "linear_enthalpy_raw_integral": true,
+        "acoustic_raw_work": true,
+        "raw_final_window_mean": true,
+        "raw_final_window_RMS": true,
+        "raw_complex_harmonic": true,
+        "raw_window_extrema": true,
+        "no_saved_window_reversal": true,
+        "metadata_domain_classification": true,
+        "saved_extrema_bounded_by_run_metadata": true,
+        "actual_engine_missing": true
+      }
+    }
+  ],
+  "refinement": {
+    "space": {
+      "relative_difference": 0.00015245522716983003,
+      "gate": 0.02,
+      "pass": true
+    },
+    "time": {
+      "relative_difference": 8.011524529312917e-09,
+      "gate": 0.002,
+      "pass": true
+    }
+  },
+  "ID4_ID6_comparison": [
+    {
+      "sku": "B-39-SS",
+      "ID4_case": "case_032",
+      "ID6_case": "case_001",
+      "same_equilibrium_q0": true,
+      "metadata_ID4_Mach": 0.10923597260374163,
+      "metadata_ID6_Mach": 0.05474424679931795,
+      "metadata_ID4_domain": "OUTSIDE_LINEAR_MODEL_DOMAIN",
+      "metadata_ID6_domain": "WITHIN_STATED_LINEAR_DOMAIN",
+      "raw_ID6_AC_RMS_kg_s": 9.798652793306515e-05,
+      "note": "ID4 matched author summary retained; ID6 saved raw window independently integrated; full-run maxima are metadata"
+    },
+    {
+      "sku": "B-55-SS",
+      "ID4_case": "case_038",
+      "ID6_case": "case_002",
+      "same_equilibrium_q0": true,
+      "metadata_ID4_Mach": 0.20189452642624534,
+      "metadata_ID6_Mach": 0.09720164694512656,
+      "metadata_ID4_domain": "OUTSIDE_LINEAR_MODEL_DOMAIN",
+      "metadata_ID6_domain": "WITHIN_STATED_LINEAR_DOMAIN",
+      "raw_ID6_AC_RMS_kg_s": 9.788647056282134e-05,
+      "note": "ID4 matched author summary retained; ID6 saved raw window independently integrated; full-run maxima are metadata"
+    }
+  ],
+  "checks": [
+    {
+      "id": "source_hash:/workspace/rocket-planer/Valveless/C9_Component_Selection/04_system_simulation/results_r0/properties.json",
+      "pass": true
+    },
+    {
+      "id": "source_hash:/workspace/rocket-planer/Valveless/C9_Component_Selection/04_system_simulation/results_r0/catalog_models.json",
+      "pass": true
+    },
+    {
+      "id": "source_hash:/workspace/rocket-planer/Valveless/C9_Component_Selection/01_injector_catalog/air_curves.json",
+      "pass": true
+    },
+    {
+      "id": "source_hash:/workspace/rocket-planer/Valveless/C9_Component_Selection/04_system_simulation/input_proposal.json",
+      "pass": true
+    },
+    {
+      "id": "source_hash:/workspace/rocket-planer/Valveless/C10_Operating_Envelope/02_feed_transient/inputs.json",
+      "pass": true
+    },
+    {
+      "id": "source_hash:/workspace/rocket-planer/Valveless/C10_Operating_Envelope/02_feed_transient/gates.json",
+      "pass": true
+    },
+    {
+      "id": "source_hash:/workspace/rocket-planer/Valveless/C10_Operating_Envelope/02_feed_transient/MODEL_PLAN_KO.md",
+      "pass": true
+    },
+    {
+      "id": "source_hash:/workspace/rocket-planer/Valveless/C10_Operating_Envelope/02_feed_transient/check_preflight.py",
+      "pass": true
+    },
+    {
+      "id": "source_hash:/workspace/rocket-planer/Valveless/C10_Operating_Envelope/00_basis/common_parameters.json",
+      "pass": true
+    },
+    {
+      "id": "source_hash:/workspace/rocket-planer/Valveless/C10_Operating_Envelope/02_feed_transient/run_feed_transient.py",
+      "pass": true
+    },
+    {
+      "id": "source_hash:/workspace/rocket-planer/Valveless/C10_Operating_Envelope/02_feed_transient/id6_extension/inputs.json",
+      "pass": true
+    },
+    {
+      "id": "source_hash:/workspace/rocket-planer/Valveless/C10_Operating_Envelope/02_feed_transient/id6_extension/gates.json",
+      "pass": true
+    },
+    {
+      "id": "source_hash:/workspace/rocket-planer/Valveless/C10_Operating_Envelope/02_feed_transient/id6_extension/ID6_PLAN_KO.md",
+      "pass": true
+    },
+    {
+      "id": "source_hash:/workspace/rocket-planer/Valveless/C10_Operating_Envelope/02_feed_transient/id6_extension/test_extension_contract.py",
+      "pass": true
+    },
+    {
+      "id": "source_hash:/workspace/rocket-planer/Valveless/C10_Operating_Envelope/02_feed_transient/id6_extension/run_id6_extension.py",
+      "pass": true
+    },
+    {
+      "id": "bounded_two_main_six_refinement",
+      "pass": true
+    },
+    {
+      "id": "gates_not_relaxed",
+      "pass": true
+    },
+    {
+      "id": "all_eight_raw_cases",
+      "pass": true
+    },
+    {
+      "id": "case_001:mass_raw_integral",
+      "pass": true
+    },
+    {
+      "id": "case_001:linear_enthalpy_raw_integral",
+      "pass": true
+    },
+    {
+      "id": "case_001:acoustic_raw_work",
+      "pass": true
+    },
+    {
+      "id": "case_001:raw_final_window_mean",
+      "pass": true
+    },
+    {
+      "id": "case_001:raw_final_window_RMS",
+      "pass": true
+    },
+    {
+      "id": "case_001:raw_complex_harmonic",
+      "pass": true
+    },
+    {
+      "id": "case_001:raw_window_extrema",
+      "pass": true
+    },
+    {
+      "id": "case_001:no_saved_window_reversal",
+      "pass": true
+    },
+    {
+      "id": "case_001:metadata_domain_classification",
+      "pass": true
+    },
+    {
+      "id": "case_001:saved_extrema_bounded_by_run_metadata",
+      "pass": true
+    },
+    {
+      "id": "case_001:actual_engine_missing",
+      "pass": true
+    },
+    {
+      "id": "case_002:mass_raw_integral",
+      "pass": true
+    },
+    {
+      "id": "case_002:linear_enthalpy_raw_integral",
+      "pass": true
+    },
+    {
+      "id": "case_002:acoustic_raw_work",
+      "pass": true
+    },
+    {
+      "id": "case_002:raw_final_window_mean",
+      "pass": true
+    },
+    {
+      "id": "case_002:raw_final_window_RMS",
+      "pass": true
+    },
+    {
+      "id": "case_002:raw_complex_harmonic",
+      "pass": true
+    },
+    {
+      "id": "case_002:raw_window_extrema",
+      "pass": true
+    },
+    {
+      "id": "case_002:no_saved_window_reversal",
+      "pass": true
+    },
+    {
+      "id": "case_002:metadata_domain_classification",
+      "pass": true
+    },
+    {
+      "id": "case_002:saved_extrema_bounded_by_run_metadata",
+      "pass": true
+    },
+    {
+      "id": "case_002:actual_engine_missing",
+      "pass": true
+    },
+    {
+      "id": "refinement/B55_space_120:mass_raw_integral",
+      "pass": true
+    },
+    {
+      "id": "refinement/B55_space_120:linear_enthalpy_raw_integral",
+      "pass": true
+    },
+    {
+      "id": "refinement/B55_space_120:acoustic_raw_work",
+      "pass": true
+    },
+    {
+      "id": "refinement/B55_space_120:raw_final_window_mean",
+      "pass": true
+    },
+    {
+      "id": "refinement/B55_space_120:raw_final_window_RMS",
+      "pass": true
+    },
+    {
+      "id": "refinement/B55_space_120:raw_complex_harmonic",
+      "pass": true
+    },
+    {
+      "id": "refinement/B55_space_120:raw_window_extrema",
+      "pass": true
+    },
+    {
+      "id": "refinement/B55_space_120:no_saved_window_reversal",
+      "pass": true
+    },
+    {
+      "id": "refinement/B55_space_120:metadata_domain_classification",
+      "pass": true
+    },
+    {
+      "id": "refinement/B55_space_120:saved_extrema_bounded_by_run_metadata",
+      "pass": true
+    },
+    {
+      "id": "refinement/B55_space_120:actual_engine_missing",
+      "pass": true
+    },
+    {
+      "id": "refinement/B55_space_30:mass_raw_integral",
+      "pass": true
+    },
+    {
+      "id": "refinement/B55_space_30:linear_enthalpy_raw_integral",
+      "pass": true
+    },
+    {
+      "id": "refinement/B55_space_30:acoustic_raw_work",
+      "pass": true
+    },
+    {
+      "id": "refinement/B55_space_30:raw_final_window_mean",
+      "pass": true
+    },
+    {
+      "id": "refinement/B55_space_30:raw_final_window_RMS",
+      "pass": true
+    },
+    {
+      "id": "refinement/B55_space_30:raw_complex_harmonic",
+      "pass": true
+    },
+    {
+      "id": "refinement/B55_space_30:raw_window_extrema",
+      "pass": true
+    },
+    {
+      "id": "refinement/B55_space_30:no_saved_window_reversal",
+      "pass": true
+    },
+    {
+      "id": "refinement/B55_space_30:metadata_domain_classification",
+      "pass": true
+    },
+    {
+      "id": "refinement/B55_space_30:saved_extrema_bounded_by_run_metadata",
+      "pass": true
+    },
+    {
+      "id": "refinement/B55_space_30:actual_engine_missing",
+      "pass": true
+    },
+    {
+      "id": "refinement/B55_space_60:mass_raw_integral",
+      "pass": true
+    },
+    {
+      "id": "refinement/B55_space_60:linear_enthalpy_raw_integral",
+      "pass": true
+    },
+    {
+      "id": "refinement/B55_space_60:acoustic_raw_work",
+      "pass": true
+    },
+    {
+      "id": "refinement/B55_space_60:raw_final_window_mean",
+      "pass": true
+    },
+    {
+      "id": "refinement/B55_space_60:raw_final_window_RMS",
+      "pass": true
+    },
+    {
+      "id": "refinement/B55_space_60:raw_complex_harmonic",
+      "pass": true
+    },
+    {
+      "id": "refinement/B55_space_60:raw_window_extrema",
+      "pass": true
+    },
+    {
+      "id": "refinement/B55_space_60:no_saved_window_reversal",
+      "pass": true
+    },
+    {
+      "id": "refinement/B55_space_60:metadata_domain_classification",
+      "pass": true
+    },
+    {
+      "id": "refinement/B55_space_60:saved_extrema_bounded_by_run_metadata",
+      "pass": true
+    },
+    {
+      "id": "refinement/B55_space_60:actual_engine_missing",
+      "pass": true
+    },
+    {
+      "id": "refinement/B55_time_0.1:mass_raw_integral",
+      "pass": true
+    },
+    {
+      "id": "refinement/B55_time_0.1:linear_enthalpy_raw_integral",
+      "pass": true
+    },
+    {
+      "id": "refinement/B55_time_0.1:acoustic_raw_work",
+      "pass": true
+    },
+    {
+      "id": "refinement/B55_time_0.1:raw_final_window_mean",
+      "pass": true
+    },
+    {
+      "id": "refinement/B55_time_0.1:raw_final_window_RMS",
+      "pass": true
+    },
+    {
+      "id": "refinement/B55_time_0.1:raw_complex_harmonic",
+      "pass": true
+    },
+    {
+      "id": "refinement/B55_time_0.1:raw_window_extrema",
+      "pass": true
+    },
+    {
+      "id": "refinement/B55_time_0.1:no_saved_window_reversal",
+      "pass": true
+    },
+    {
+      "id": "refinement/B55_time_0.1:metadata_domain_classification",
+      "pass": true
+    },
+    {
+      "id": "refinement/B55_time_0.1:saved_extrema_bounded_by_run_metadata",
+      "pass": true
+    },
+    {
+      "id": "refinement/B55_time_0.1:actual_engine_missing",
+      "pass": true
+    },
+    {
+      "id": "refinement/B55_time_0.2:mass_raw_integral",
+      "pass": true
+    },
+    {
+      "id": "refinement/B55_time_0.2:linear_enthalpy_raw_integral",
+      "pass": true
+    },
+    {
+      "id": "refinement/B55_time_0.2:acoustic_raw_work",
+      "pass": true
+    },
+    {
+      "id": "refinement/B55_time_0.2:raw_final_window_mean",
+      "pass": true
+    },
+    {
+      "id": "refinement/B55_time_0.2:raw_final_window_RMS",
+      "pass": true
+    },
+    {
+      "id": "refinement/B55_time_0.2:raw_complex_harmonic",
+      "pass": true
+    },
+    {
+      "id": "refinement/B55_time_0.2:raw_window_extrema",
+      "pass": true
+    },
+    {
+      "id": "refinement/B55_time_0.2:no_saved_window_reversal",
+      "pass": true
+    },
+    {
+      "id": "refinement/B55_time_0.2:metadata_domain_classification",
+      "pass": true
+    },
+    {
+      "id": "refinement/B55_time_0.2:saved_extrema_bounded_by_run_metadata",
+      "pass": true
+    },
+    {
+      "id": "refinement/B55_time_0.2:actual_engine_missing",
+      "pass": true
+    },
+    {
+      "id": "refinement/B55_time_0.4:mass_raw_integral",
+      "pass": true
+    },
+    {
+      "id": "refinement/B55_time_0.4:linear_enthalpy_raw_integral",
+      "pass": true
+    },
+    {
+      "id": "refinement/B55_time_0.4:acoustic_raw_work",
+      "pass": true
+    },
+    {
+      "id": "refinement/B55_time_0.4:raw_final_window_mean",
+      "pass": true
+    },
+    {
+      "id": "refinement/B55_time_0.4:raw_final_window_RMS",
+      "pass": true
+    },
+    {
+      "id": "refinement/B55_time_0.4:raw_complex_harmonic",
+      "pass": true
+    },
+    {
+      "id": "refinement/B55_time_0.4:raw_window_extrema",
+      "pass": true
+    },
+    {
+      "id": "refinement/B55_time_0.4:no_saved_window_reversal",
+      "pass": true
+    },
+    {
+      "id": "refinement/B55_time_0.4:metadata_domain_classification",
+      "pass": true
+    },
+    {
+      "id": "refinement/B55_time_0.4:saved_extrema_bounded_by_run_metadata",
+      "pass": true
+    },
+    {
+      "id": "refinement/B55_time_0.4:actual_engine_missing",
+      "pass": true
+    },
+    {
+      "id": "B55_own_raw_space_finest_pair",
+      "pass": true
+    },
+    {
+      "id": "B55_own_raw_time_finest_pair",
+      "pass": true
+    },
+    {
+      "id": "B-39-SS:same_q0_with_ID4",
+      "pass": true
+    },
+    {
+      "id": "B-55-SS:same_q0_with_ID4",
+      "pass": true
+    },
+    {
+      "id": "comparison_CSV_four_rows",
+      "pass": true
+    },
+    {
+      "id": "comparison_CSV:ID4_R2:B-39-SS",
+      "pass": true
+    },
+    {
+      "id": "comparison_CSV:ID6_extension:B-39-SS",
+      "pass": true
+    },
+    {
+      "id": "comparison_CSV:ID4_R2:B-55-SS",
+      "pass": true
+    },
+    {
+      "id": "comparison_CSV:ID6_extension:B-55-SS",
+      "pass": true
+    }
+  ],
+  "failed_checks": [],
+  "execution_status": "RUN_COMPLETED",
+  "numerical_status": "PASS",
+  "model_status": "SHARED_CONSTANT_PROPANE_FORCED_LINEAR_MODEL; B55 refinement only; B39 has no own refinement triple",
+  "domain_scope": "Full-run maxima and unsaved early states cannot be independently reconstructed; their metadata classification is checked against unchanged gates",
+  "actual_engine_status": "MISSING_INPUT",
+  "actual_engine_validated": false,
+  "experimental_status": "NOT_RUN",
+  "elapsed_wall_s": 0.06102198800363112
+}

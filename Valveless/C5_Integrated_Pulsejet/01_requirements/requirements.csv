@@ -1,0 +1,20 @@
+id,status,item,evidence_or_source,completion_or_missing,owner
+R01,active,Existingfilesandotherworkerscontentmustbepreserved,00_audit/preexisting_files_sha256.json,all3204hashesandHEADunchanged,chief
+R02,active,NewreviewpackageonlyinsideeachengineC5folder,gitstatus/localfiles,noGitcommit/push/publication,chief
+R03,active,Onechief-ownedsharedSIparameterfileperengine,shared/parameters.json,componentinputs/outputssameSHA256,chief+F
+R04,active,"Separatebaselineproxy,minimumchange,acousticlayoutcandidate",02_system+06_geometry,samecoldreference;explicitgeometric/modeldifferences,A+E+F
+R05,active,Useunsteadyacousticandbidirectionalgasexchangeformulation,02_system+03_gas_exchange,mass/energy/phaseandrefinementgates,A+B+F
+R06,active,ModelactualreedportsandseatstatesforValved,04_valve_structure+06_geometry,"containment,clearance,modal/contact/energychecks",C+E+F
+R07,active,Separateforcedheatsourcefromchemicalflameandmeanthrust,05_combustion_thermal,Rayleighworkonly;nohotoperationclaim,D+F
+R08,active,Fullphysicalgeometrymustnotinheritdisplayhalfcutleaks,06_geometry,physical/fluid/cutawaycollectionsandfreshreadchecks,E+F
+R09,active,Sourcetraceandapplicabilitylimitsforeachcentralclaim,componentssources,"URL/DOI,section/page,conditions,limits",all+F
+R10,active,Keepfailedandinsufficientverificationresults,rawlogs+gateledger,"nofailuredeletion,noposthocrelaxation",all+chief
+R11,active,"LocalBlender,drawings,webviewer,Koreanreport,reproduction",README_KO.md,linkswork;freshread;hashmanifestverifies,chief+E+F
+H01,historical_not_current,30kg totalmass,priorusercontext,needcurrentreconfirmationandengin/cartmassallocation,unknown
+H02,historical_not_current,15m/s and600s,priorusercontext,noaccelerationtime/resistance/dragdefined,unknown
+H03,historical_not_current,500000KRWbudget,priorusercontext,"noonesystemvsbothscope,quotes/fuel/testfacilitycost",unknown
+U01,unknown,Actualfuelandatomizercharacteristics,notprovided,"measuredflow-pressure,SMD,Dv90,hotoperationconditions",D
+U02,unknown,"Heat-releasegain/phase,limitcycle,meanmassflow",notmeasured,synchronizedpressure+heatproxy+signedmouthflux,A+B+D
+U03,unknown,"Hotmetaltemperature,weld/fatigue,reeddurability",notmeasured,"materialcertificate,thermalcycle,standoffreedbench",C+D
+U04,unknown,Valvedtwowaygas-reedFSI,notperformed,couplepressurevolume/flowtoreedworkwithclosedenergyledger,A+C
+U05,unknown,LargeamplitudeU-bendlossandmouthradiation,nocalibrateddata,dynamictap/pressure/flowmeasurementorscoped3DCFD,B

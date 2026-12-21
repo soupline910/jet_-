@@ -1,0 +1,185 @@
+{
+  "schema": "C10_C_source_ledger_v1",
+  "assembled_UTC": "2026-10-31T23:28:55.963713+00:00",
+  "hash_scope": "보존 커넥터 응답 JSON/추출 텍스트의 SHA256; 원본 제조사PDF/HTML 바이트의 인증 아님",
+  "new_network_retrieval_in_resumed_session": false,
+  "sources": [
+    {
+      "id": "C-T01",
+      "title": "Outokumpu Therma range datasheet",
+      "url": "https://www.outokumpu.com/-/media/files/products/therma/outokumpu_therma_range_datasheet.pdf?revision=93200d98-2917-43cb-928f-031c3b4a53e1&modified=20221122121854",
+      "raw": "evidence/raw/thermal_datasheet_fetch.json",
+      "section": "Table14 physical properties; Table1/oxidation discussion",
+      "scope": "310S 재료의 지침·물성; 완성 조립체 정격 아님",
+      "facts": [
+        "Table14 310S: rho20C=7.8kg/dm3, cp20C=472J/(kgK), k20/500/800C=15/19/24W/(mK)",
+        "1050C는 공기 중 지침. 산화·취화·크리프·환경·하중 조건을 전체 조립체 보증으로 바꾸지 않음"
+      ],
+      "limitations": [
+        "rho/cp의 전 온도 일정값과 800C 위 k수치고정은 검증된 온도의존 물성이 아니다."
+      ],
+      "raw_sha256": "94e9f91f59eb87d97649a15ff910483b618b6921fb5b30ac68c885d6aecbe5cc",
+      "source_type": "manufacturer",
+      "original_publisher_bytes_downloaded": false,
+      "retrieval_note": "기존 보존 커넥터 응답. 이 복구 세션에서는 새 네트워크 회수 없음. C9 inherited sources는2026-10-30 회수 이력."
+    },
+    {
+      "id": "C-T02",
+      "title": "GOK M50 family manual, C9 full preserved response",
+      "url": "https://www.gok.de/media/9b/71/1e/1714740522/0157350_DRG_DE.pdf?ts=1777339637",
+      "raw": "evidence/inherited/C9_gok_manual_full.json",
+      "section": "TECHNICAL DATA; Article01 57350b issue08.2015",
+      "scope": "M50 family 주위온도",
+      "facts": [
+        "Ambient temperature -20C to +50C"
+      ],
+      "limitations": [
+        "정확한0154216 납품 리비전·라벨 적용은 미확인. 냉간 블록 금속온도와 주위온도는 다른 물리량.",
+        "본 C10 gok_exact_fetch는 같은 URL의 불완전 회수 텍스트로 온도행이 누락되므로 C9 full 응답을 별도 보존했다."
+      ],
+      "raw_sha256": "09d25758a1a560868d9737074141d404e19452b70ec283a7e3c708b77953243c",
+      "source_type": "manufacturer",
+      "original_publisher_bytes_downloaded": false,
+      "retrieval_note": "기존 보존 커넥터 응답. 이 복구 세션에서는 새 네트워크 회수 없음. C9 inherited sources는2026-10-30 회수 이력."
+    },
+    {
+      "id": "C-T03",
+      "title": "GOK Mitteldruck-Schlauchleitung PS10bar multilingual instructions",
+      "url": "https://www.gok.de/media/6c/dc/e1/1779113652/0440050_schl10_DE_EN_FR_ES_NL_IT_DA_NO_SV_FI_RU_HR_SL_SK_PL_HU.pdf?ts=1779113652",
+      "raw": "evidence/raw/gok_current_hose_manual_full_fetch.json",
+      "section": "TECHNICAL DATA/TECHNISCHE DATEN; INSTALLATION; labels",
+      "scope": "PS10bar 호스 family TS 및 설치 지침",
+      "facts": [
+        "고무 TS -30C..+70C, 플라스틱 TS -20C..+70C. 프로판/부탄은 규제된 기상 적용이며 액상용이 아니다."
+      ],
+      "limitations": [
+        "0450200 정확 납품품의 식별/표시/씰/접속 적용을 연결하기 전 완성품 승인 아님. 호스는 thermal 계산 도메인 밖."
+      ],
+      "raw_sha256": "f4efff65b534364a24ea706311b9fbe6b3253c778e0a446208581efeebefeae6",
+      "source_type": "manufacturer",
+      "original_publisher_bytes_downloaded": false,
+      "retrieval_note": "기존 보존 커넥터 응답. 이 복구 세션에서는 새 네트워크 회수 없음. C9 inherited sources는2026-10-30 회수 이력."
+    },
+    {
+      "id": "C-T04",
+      "title": "Bürkert Type6027 datasheet and article322103",
+      "url": "https://www.burkert.com/en/Media/plm/DTS/DS/ds6027-standard-eu-en.pdf",
+      "secondary_url": "https://www.burkert.com/en/products/solenoid-valves/2-2-way-solenoid-valves/direct-acting/322103",
+      "raw": "evidence/raw/burkert_exact_fetch.json",
+      "section": "General technical data/Environment and installation;322103 Technical attributes",
+      "scope": "322103 매질 구간과 Type6027 주위 구간을 구분",
+      "facts": [
+        "322103 24V DC, FKM, G3/8, 매질0..125C; family 표 주위최대+55C(별도coil/기동주기 조건 참조)"
+      ],
+      "limitations": [
+        "매질125C를 주위55C나 외부 금속/씰 정격으로 바꾸지 않음. 실물coil/씰/가스적합성/설치 적용 확인 필요."
+      ],
+      "raw_sha256": "97e4f2ed56f500e9ed3a5641db35140b98bc31d5afaa1412261f5d96de2127a0",
+      "source_type": "manufacturer",
+      "original_publisher_bytes_downloaded": false,
+      "retrieval_note": "기존 보존 커넥터 응답. 이 복구 세션에서는 새 네트워크 회수 없음. C9 inherited sources는2026-10-30 회수 이력."
+    },
+    {
+      "id": "C-T05",
+      "title": "O’Keefe B-28-SS/B-39-SS/B-55-SS individual catalog pages (C9)",
+      "url": "https://catalog.okeefecontrols.com/item/precision-metal-orifices-npt-connections/precision-metal-orifices-npt-hex-nipple/b-28-ss",
+      "secondary_urls": [
+        "https://catalog.okeefecontrols.com/item/precision-metal-orifices-npt-connections/precision-metal-orifices-npt-hex-nipple/b-39-ss",
+        "https://catalog.okeefecontrols.com/item/precision-metal-orifices-npt-connections/precision-metal-orifices-npt-hex-nipple/b-55-ss"
+      ],
+      "raw": "evidence/inherited/C9_okeefe_typeb_per_bore.json",
+      "section": "Body material;Maximum Operating Pressure;ConnectionA/B",
+      "scope": "냉간 카탈로그 303SS와 압력/나사",
+      "facts": [
+        "303SS,4000psig,1/8in NPT수나사 양단"
+      ],
+      "limitations": [
+        "B28/B39/B55 열간 온도구간·온도별 압력감경·열반복 수명은 회수자료에 없음. 4000psig를 온도승인으로 쓰지 않음.",
+        "별도 구형 Superseded catalog의 다른 insert 제품300F를 B계열에 전용하지 않음."
+      ],
+      "raw_sha256": "9ea055f0982c318cc9cb6a7cb92d955a2538211e2b9550284363948a4bf6207c",
+      "source_type": "manufacturer",
+      "original_publisher_bytes_downloaded": false,
+      "retrieval_note": "기존 보존 커넥터 응답. 이 복구 세션에서는 새 네트워크 회수 없음. C9 inherited sources는2026-10-30 회수 이력."
+    },
+    {
+      "id": "C-T06",
+      "title": "Swagelok SS-2MG4 product page",
+      "url": "https://products.swagelok.com/en/c/straight-pattern-medium-flow/p/SS-2MG4",
+      "raw": "evidence/raw/swagelok_alternative_metering_fetch.json",
+      "section": "SS-2MG4 Specifications",
+      "scope": "특정조립체의 제품페이지 비교 근거",
+      "facts": [
+        "316SS body,양단1/8inFNPT,Cv최대0.03,제품페이지온도-23..204C"
+      ],
+      "limitations": [
+        "프로판 적용·실제 설치·씰/압력감경·한국도착가격 미확정. 범용다른catalog의232C/고온packing 표를 이 SKU에 더하지 않음. 계량 조절밸브이며 교정된 B bore의 대체검증도 아님."
+      ],
+      "raw_sha256": "d9a326e972abccb1fc7007b66de1d24b344386c0ebac61ff4de97ebaff448f2c",
+      "source_type": "manufacturer",
+      "original_publisher_bytes_downloaded": false,
+      "retrieval_note": "기존 보존 커넥터 응답. 이 복구 세션에서는 새 네트워크 회수 없음. C9 inherited sources는2026-10-30 회수 이력."
+    },
+    {
+      "id": "C-T07",
+      "title": "NIST Richmond emittance study (context only)",
+      "url": "https://nvlpubs.nist.gov/nistpubs/jres/66C/jresv66Cn3p261_A1b.pdf",
+      "raw": "evidence/raw/emissivity_search.json",
+      "section": "Abstract/search highlights;321/430/Inconel surface-state comparison",
+      "scope": "방사율이 재료·표면상태에 의존한다는 배경",
+      "facts": [
+        "본 연구의ε0.8/0.2는 설계 민감도 가정이다."
+      ],
+      "limitations": [
+        "이 검색자료는 실제310S 랜스의 방사율 측정 근거가 아니다."
+      ],
+      "raw_sha256": "5d85d13233b0277fba2b9906e03ce7ab11fad6e0f4ccfdaaf260bce2d4529078",
+      "source_type": "government research search excerpt",
+      "original_publisher_bytes_downloaded": false,
+      "retrieval_note": "기존 보존 커넥터 응답. 이 복구 세션에서는 새 네트워크 회수 없음. C9 inherited sources는2026-10-30 회수 이력."
+    },
+    {
+      "id": "C-T08",
+      "title": "GOK older Russian M50-family search excerpt; differing TS",
+      "url": "https://www.gok.de/media/be/fb/c6/1756518132/0157855_DRGM50_RU.pdf?ts=1778462793",
+      "raw": "evidence/raw/rating_search.json",
+      "section": "OTHER TECHNICAL DATA;issue02.2016 excerpt",
+      "scope": "이전계열문서의 TS,리비전/대상차이 미해결",
+      "facts": [
+        "검색 회수문에는 TS -20..+60C가 있다."
+      ],
+      "limitations": [
+        "C-T02의 ambient -20..+50C와 서로 다른 라벨/문서다. 정확 납품 범위 미확정이므로 상한60C로 선정/완화하지 않음."
+      ],
+      "raw_sha256": "f0a090bf0f47caff15ce8ea69e4ca25f69726520e4dc9cea5b98eea78e7f608c",
+      "source_type": "manufacturer",
+      "original_publisher_bytes_downloaded": false,
+      "retrieval_note": "기존 보존 커넥터 응답. 이 복구 세션에서는 새 네트워크 회수 없음. C9 inherited sources는2026-10-30 회수 이력."
+    }
+  ],
+  "all_preserved_evidence_sha256": {
+    "evidence/inherited/C9_gok_manual_full.json": "09d25758a1a560868d9737074141d404e19452b70ec283a7e3c708b77953243c",
+    "evidence/inherited/C9_okeefe_typeb_per_bore.json": "9ea055f0982c318cc9cb6a7cb92d955a2538211e2b9550284363948a4bf6207c",
+    "evidence/raw/alloy_search.json": "3eefbc33290abf790c70a6d26a5a755182941a34653b3a6d26b5522643dd51f2",
+    "evidence/raw/alloy_search.md": "d2b0c0701a68410eb1c1384acdea4462d2070fb853575cc48807d6b38421ad07",
+    "evidence/raw/burkert_exact_fetch.json": "97e4f2ed56f500e9ed3a5641db35140b98bc31d5afaa1412261f5d96de2127a0",
+    "evidence/raw/burkert_exact_fetch.md": "68e16867e959f97d848394a17b55ef74614e7bacaa5e0821a0bd4d4090274a54",
+    "evidence/raw/emissivity_search.json": "5d85d13233b0277fba2b9906e03ce7ab11fad6e0f4ccfdaaf260bce2d4529078",
+    "evidence/raw/gok_current_hose_manual_full_fetch.json": "f4efff65b534364a24ea706311b9fbe6b3253c778e0a446208581efeebefeae6",
+    "evidence/raw/gok_exact_fetch.json": "3ca5b32c04595bf26bd081c9fc9cdb876ef111be09e07512c03e7ab7aa3ba4fc",
+    "evidence/raw/gok_exact_fetch.md": "4136bb6397448d8e08d7fb91d156d47be87d3398fb27a17ba1c53439c0a0ac81",
+    "evidence/raw/hose_upper_search.json": "3a43faa490d84d22b32b5ba44d0c64411163c2e7f7fe70310b827a8fe9122903",
+    "evidence/raw/materials_exact_fetch.json": "bf81a0ef1b4114f4003e3ef2da17e8fcfe94c43b0f77b16419f28693e0b1b2d5",
+    "evidence/raw/materials_exact_fetch.md": "3d8339151d0bb5ea670a49d9d7e35fffeecec0f80df42c8bc00b485c0b1ef40e",
+    "evidence/raw/rating_search.json": "f0a090bf0f47caff15ce8ea69e4ca25f69726520e4dc9cea5b98eea78e7f608c",
+    "evidence/raw/rating_search.md": "806b86b2c1650c6fdd14b3a0a014f320e20f0b3a704be7dec9683c318c191a7e",
+    "evidence/raw/restrictor_temp_search.json": "b6d66da6e3a19c4dce9262705aafc2afa10c5f516ad25399d6037f00d13fbf94",
+    "evidence/raw/restrictor_temp_search.md": "aef866e13040b64cc290e89ed5443c89ee4dcf5b24bdc854fe6d8f1c7c012ac2",
+    "evidence/raw/swagelok_alternative_metering_fetch.json": "d9a326e972abccb1fc7007b66de1d24b344386c0ebac61ff4de97ebaff448f2c",
+    "evidence/raw/thermal_datasheet_fetch.json": "94e9f91f59eb87d97649a15ff910483b618b6921fb5b30ac68c885d6aecbe5cc",
+    "evidence/raw/thermal_datasheet_fetch.md": "d3a3c88840b62e93945e5d39d40da8ce27c7dc3ac5c3848d43673ecd78011990",
+    "evidence/raw/valve_rating_search.json": "ad8043af2baec0a8cea46a8e1a0cdfd0122394d2d336009003b23c0176e5baeb",
+    "evidence/raw/valve_rating_search.md": "8a6422ac4524541de22dfa4914b688e38c216056a2e7141de5fbc7c49fe6e252"
+  },
+  "actual_hot_assembly": "UNQUALIFIED"
+}

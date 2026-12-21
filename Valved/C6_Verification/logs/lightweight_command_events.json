@@ -1,0 +1,22 @@
+{
+  "recorded_utc": "2026-10-23T15:52:11.726910+00:00",
+  "events": [
+    {
+      "command": "OMP_NUM_THREADS=1 OPENBLAS_NUM_THREADS=1 MKL_NUM_THREADS=1 /usr/bin/time -v python Valveless/C6_Verification/reproduce/pulse_replay.py --engine Valveless",
+      "exit_code": 127,
+      "reason": "/usr/bin/time absent; numerical script did not start",
+      "resolution": "resource.getrusage recorded RSS in Python; source/hash snapshots and successful execution manifest retained"
+    },
+    {
+      "command": "python Valveless/C6_Verification/reproduce/write_reports.py",
+      "exit_code": 1,
+      "reason": "new refinement_summary had scope rather than claim_scope; report adapter raised KeyError",
+      "resolution": "field fallback repaired and both reports regenerated successfully; raw/numeric results unchanged"
+    },
+    {
+      "stage": "thermal function scope",
+      "result": "initial direct function executed two actual geometry candidates; preserved subset486walls. Exact original CLI then executed explicit baseline_proxy+two candidates729walls into separate folder",
+      "physical_revision": false
+    }
+  ]
+}

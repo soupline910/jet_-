@@ -1,0 +1,57 @@
+{
+  "schema": "C8_thermochemistry_pre_run_gates_v1",
+  "status": "PRE_RUN_PROPOSED_FOR_ROOT_FREEZE",
+  "numerical": {
+    "mass_fraction_sum_absolute_error_max": 1e-10,
+    "element_mass_fraction_absolute_error_max": 1e-8,
+    "element_kmol_per_kg_absolute_error_max": 1e-9,
+    "energy_residual_scaled_max": 1e-7,
+    "energy_residual_scale_J_kg": 1000000.0,
+    "pressure_relative_error_max": 1e-10,
+    "negative_mass_fraction_min": -1e-14,
+    "stationarity_active_mole_fraction_min": 1e-8,
+    "stationarity_mu_RT_projection_residual_max": 1e-5,
+    "equilibrium_temperature_K_min": 300.0,
+    "equilibrium_temperature_K_max": 4000.0,
+    "fuel_heating_value_plausibility_MJ_kg": {
+      "propane": [42.0, 50.0], "n_butane": [40.0, 50.0],
+      "ethanol": [24.0, 30.0], "n_dodecane": [39.0, 48.0], "methane": [45.0, 55.0]
+    },
+    "property_checks": ["finite positive saturation pressure", "positive latent heat", "liquid density above vapor density", "liquid bridge negative", "ideal gas mass action stationary state subject to solver convergence"]
+  },
+  "sensitivity": {
+    "tight_rtol_1e-11": {"absolute_temperature_change_K_max": 0.1, "major_species_mole_fraction_absolute_change_max": 1e-5},
+    "vcs_solver": {"absolute_temperature_change_K_max": 0.1, "major_species_mole_fraction_absolute_change_max": 1e-5},
+    "expanded_species": {"absolute_temperature_change_K_max": 10.0, "major_species_mole_fraction_absolute_change_max": 0.01},
+    "major_species_definition": "union of species with X>=1e-4 in either compared state",
+    "failure_policy": "preserve raw output and FAIL, explain impact, no post-run relaxation; species-set threshold is a numerical robustness screen, not physical validation"
+  },
+  "binary_VLE": {
+    "composition_sum_absolute_error_max": 1e-10,
+    "component_fraction_min": -1e-12,
+    "component_fraction_max": 1.000000000001,
+    "bubble_dew_pressure_positive": true,
+    "bubble_pressure_at_same_nominal_z_not_below_dew": true,
+    "bubble_vapor_propane_not_depleted_relative_to_liquid": true,
+    "unsupported_policy": "Record exception and failure without extrapolation; continue main thermochemistry and report binary VLE support separately."
+  },
+  "resources": {
+    "pilot_timeout_s": 180,
+    "individual_job_timeout_s": 1800,
+    "threads": 1,
+    "campaign_expected_peak_RSS_MiB": 600,
+    "campaign_expected_output_MiB_max": 30,
+    "pilot_expected_elapsed_s": [5, 60],
+    "campaign_expected_elapsed_s": [20, 300],
+    "approved_root_wrapper_required": true
+  },
+  "scope": {
+    "gas_thermodynamic_equilibrium_only": true,
+    "condensed_carbon_soot_excluded": true,
+    "finite_rate_kinetics_not_run": true,
+    "flame_stability_ignition_thrust_600s_not_validated": true,
+    "pure_n_butane_not_LPG_mixture": true,
+    "n_dodecane_not_kerosene": true,
+    "numerical_pass_not_engine_operating_release": true
+  }
+}

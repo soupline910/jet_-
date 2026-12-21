@@ -1,0 +1,36 @@
+{
+  "receipt_id": "PULSE_MATCHED_COLD_1D_JOINT_BUDGET_BOUND",
+  "recorded_utc": "2026-10-23T16:21:44.708937+00:00",
+  "wall_semantics": "conservative_upper_bound",
+  "joint_wall_lower_bound_s": 7.5923224320067675,
+  "joint_wall_upper_bound_s": 480,
+  "start_anchor": {
+    "path": "Valveless/C6_Verification/reproduce/matched_cold_1d.py",
+    "time_UTC": "2026-10-23T16:10:16+00:00",
+    "reason": "new wrapper code creation before either matched1D command; birthtime floored to whole second"
+  },
+  "end_anchor": {
+    "path": "Valveless/C6_Verification/logs/outer8_primary_replay.log",
+    "time_UTC": "2026-10-23T16:18:16+00:00",
+    "reason": "subsequent outer8 postprocess shell log creation, after both matched1D commands completed; birthtime ceiled to whole second"
+  },
+  "runs": [
+    {
+      "engine": "Valveless",
+      "manifest": "Valveless/C6_Verification/postprocess/matched_cold_1d/execution_manifest.json",
+      "sha256": "91611eb35344fbf6ddfc7b2bc85e481c80c9d674d887ff90b8749a3d6c77e1be",
+      "numerical_section_elapsed_s": 4.327388070007146,
+      "process_peak_RSS_KiB": 177772,
+      "timing_scope": "construction+simulation+comparison excludes interpreter/module startup"
+    },
+    {
+      "engine": "Valved",
+      "manifest": "Valved/C6_Verification/postprocess/matched_cold_1d/execution_manifest.json",
+      "sha256": "5f2dd25e471f81dcf052cde8e9f40f579a2a3e67a07fc0761c48c23cd57a9226",
+      "numerical_section_elapsed_s": 3.2649343619996216,
+      "process_peak_RSS_KiB": 175404,
+      "timing_scope": "construction+simulation+comparison excludes interpreter/module startup"
+    }
+  ],
+  "budget_rule": "book this one joint upper bound once; do not add the contained numerical-section timers; idle/other work between the two commands makes this deliberately conservative, not measured actual process runtime"
+}

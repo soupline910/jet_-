@@ -1,0 +1,64 @@
+{
+  "schema": "C8_thermochemistry_inputs_v1",
+  "status": "PRE_RUN_PROPOSED_FOR_ROOT_FREEZE",
+  "reference_temperature_K": 300.0,
+  "reference_pressure_Pa": 101325.0,
+  "reference_note": "All calorific values are at 300 K to remain within c12h26 thermo range. They are not ISO standard 298.15 K values.",
+  "air_mole_definition": {"O2": 1.0, "N2": 3.76},
+  "air_note": "Simplified dry air, no argon or water; same definition required for feed comparison.",
+  "fuels": [
+    {"id": "propane", "species": "C3H8", "coolprop": "Propane", "source": "nasa_gas.yaml", "initial_phase": "ideal_gas", "label_ko": "순수 프로판"},
+    {"id": "n_butane", "species": "C4H10,n-butane", "coolprop": "n-Butane", "source": "nasa_gas.yaml", "initial_phase": "ideal_gas", "label_ko": "순수 n-부탄(혼합 LPG 아님)"},
+    {"id": "ethanol", "species": "C2H5OH", "coolprop": "Ethanol", "source": "nasa_gas.yaml", "initial_phase": "liquid", "label_ko": "순수 에탄올"},
+    {"id": "n_dodecane", "species": "c12h26", "coolprop": "n-Dodecane", "source": "nDodecane_Reitz.yaml", "initial_phase": "liquid", "label_ko": "순수 n-도데케인(등유 단일성분 대체물)"},
+    {"id": "methane", "species": "CH4", "coolprop": "Methane", "source": "nasa_gas.yaml", "initial_phase": "ideal_gas", "label_ko": "순수 메탄(저장 비교)"}
+  ],
+  "equilibrium": {
+    "fuel_temperature_K": 300.0,
+    "air_temperatures_K": [300.0, 450.0, 600.0],
+    "pressures_Pa": [80000.0, 100000.0, 120000.0],
+    "equivalence_ratios": [0.7, 0.85, 1.0, 1.15, 1.3],
+    "basis_variants": ["phase_correct", "all_gas_ideal"],
+    "solver": "gibbs",
+    "rtol": 1e-9,
+    "max_steps": 2000,
+    "max_iter": 200,
+    "product_seed_temperature_K": 2000.0,
+    "base_product_species": ["N2", "O2", "CO2", "H2O", "CO", "H2", "OH", "H", "O", "NO", "N", "NO2", "N2O", "HO2", "H2O2", "CH4", "CH3", "HCO", "C2H2,acetylene", "C2H4", "C2H6", "C3H6,propylene"],
+    "expanded_species_rule": "all neutral nasa_gas species with elements subset CHON, Tmin<=300 K, Tmax>=4000 K, plus selected fuel; no condensed phase",
+    "kinetics": "none; zero reactions; no transport/ignition/flame speed/soot/thrust prediction",
+    "assumption_status": "Common thermodynamic screening grid; not measured or selected C7 operating conditions. Fuel is always 300 K, air separately heated; complete homogeneous adiabatic constant-pressure equilibrium.",
+    "phase_bridge": "CT_h_ideal_fuel_molar(300K) + 1000*(CP_h_liquid_molar(300K,101325Pa)-CP_h_ideal_molar(300K)); CP terms J/mol, CT J/kmol. Division by CT MW gives J/kg. No absolute CP h is added to CT h.",
+    "seed_method": "Equilibrate TP at 2000 K, then set HP to externally calculated inlet enthalpy and equilibrate HP. Expanded-species sensitivity uses mapped completed base-model product X as its TP seed (SEED_POLICY_R1.json); other cases use reactant X. This avoids a fictitious sub-300 K all-gas reactant seed for liquid feeds."
+  },
+  "properties": {
+    "ambient_temperatures_K": [253.15, 273.15, 293.15, 313.15],
+    "saturation": "Pure HEOS fluid; Q=0 and Q=1 at same temperature; outside triple-to-critical interval recorded unsupported, not extrapolated",
+    "atmospheric_pressure_Pa": 101325.0,
+    "vaporization_energy": "For stable ambient liquid below atmospheric boiling point: h_sat_vapor(Tboil,101325Pa)-h_liquid(Tambient,101325Pa). For ambient above Tboil: no stable 1 atm liquid heater calculation; storage saturation latent heat remains a separate metric.",
+    "heos_fluids_to_archive": ["Propane", "n-Butane", "Ethanol", "n-Dodecane", "Methane", "Water"]
+  },
+  "binary_VLE": {
+    "components": ["Propane", "n-Butane"],
+    "propane_nominal_mole_fractions": [0.05, 0.30, 0.80, 0.95],
+    "temperatures_K": [253.15, 273.15, 293.15, 313.15],
+    "bubble_basis": "Given liquid x_propane at each nominal fraction: Q=0, solve bubble pressure and coexisting vapor y_propane.",
+    "dew_basis": "Separately, given vapor z_propane at the same nominal fraction: Q=1, solve dew pressure and coexisting liquid x_propane. This is not the same coexistence pair as the bubble state.",
+    "scope": "Hypothetical equilibrium binary liquid/vapor compositions; not commercial LPG specification, lot certificate, isobutane/pentane model, withdrawal inventory or tank cooling transient."
+  },
+  "sensitivity": {
+    "equivalence_ratios": [0.7, 1.0, 1.3],
+    "air_temperatures_K": [300.0, 600.0],
+    "pressure_Pa": 100000.0,
+    "basis_variant": "phase_correct",
+    "variants": ["tight_rtol_1e-11", "expanded_species", "vcs_solver"]
+  },
+  "pilot": {
+    "air_temperature_K": 300.0,
+    "pressure_Pa": 100000.0,
+    "equivalence_ratio": 1.0,
+    "all_fuels": true,
+    "all_basis_variants": true,
+    "sensitivity": "same pilot points, all three variants"
+  }
+}

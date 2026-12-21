@@ -1,0 +1,77 @@
+{
+  "engine": "Valveless",
+  "original_parameters_sha256": "abb802ff587a17f38d548d365171625064bcc04f59b475b85d60a0306cccaafa",
+  "edited_parameters_sha256": "52229d3e34b8b863bd23a5245db56780dbbb212dafb0fac30ea721317ea6f682",
+  "edited_revision": "P5-R1-intentional-edit-check",
+  "changed_field": "geometry.variants.acoustic_layout.inlet.mouth_x_m",
+  "source_value_m": 0.84,
+  "edited_value_m": 0.85,
+  "saved_mesh_measurement": "max X among actual reopened physical mesh vertices with Y<0",
+  "original_observed_m": 0.8399999737739563,
+  "edited_observed_m": 0.8500000238418579,
+  "observed_delta_m": 0.010000050067901611,
+  "expected_delta_m": 0.01,
+  "predeclared_absolute_tolerance_m": 1e-07,
+  "all_release_blend_glb_shared_and_normalized_hashes_unchanged": true,
+  "checked_release_files": 14,
+  "scratch_only": true,
+  "commands": [
+    [
+      "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python",
+      "/workspace/rocket-planer/Valveless/C5_Integrated_Pulsejet/06_geometry/tools/normalize_geometry.py",
+      "--parameters",
+      "/workspace/work/p5/e/intentional_edit/Valveless/C5_Integrated_Pulsejet/shared/parameters.json",
+      "--out",
+      "/workspace/work/p5/e/intentional_edit/Valveless/C5_Integrated_Pulsejet/06_geometry/normalized_geometry.json"
+    ],
+    [
+      "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python",
+      "/workspace/rocket-planer/Valveless/C5_Integrated_Pulsejet/06_geometry/tools/solid_model.py",
+      "--parameters",
+      "/workspace/work/p5/e/intentional_edit/Valveless/C5_Integrated_Pulsejet/shared/parameters.json",
+      "--normalized",
+      "/workspace/work/p5/e/intentional_edit/Valveless/C5_Integrated_Pulsejet/06_geometry/normalized_geometry.json",
+      "--out",
+      "/workspace/work/p5/e/intentional_edit/Valveless/C5_Integrated_Pulsejet/06_geometry/candidate"
+    ],
+    [
+      "blender",
+      "-b",
+      "-t",
+      "2",
+      "--python-exit-code",
+      "1",
+      "--python",
+      "/workspace/rocket-planer/Valveless/C5_Integrated_Pulsejet/06_geometry/tools/import_scene.py",
+      "--",
+      "--payload",
+      "/workspace/work/p5/e/intentional_edit/Valveless/C5_Integrated_Pulsejet/06_geometry/candidate/acoustic_layout/acoustic_layout_open_physical_full360.mesh.json",
+      "--blend",
+      "/workspace/work/p5/e/intentional_edit/Valveless/C5_Integrated_Pulsejet/06_geometry/candidate/acoustic_layout/acoustic_layout_open_physical_full360.blend"
+    ],
+    [
+      "blender",
+      "-b",
+      "-t",
+      "2",
+      "--python-exit-code",
+      "1",
+      "--python",
+      "/workspace/rocket-planer/Valveless/C5_Integrated_Pulsejet/06_geometry/tools/audit_export.py",
+      "--",
+      "--blend",
+      "/workspace/work/p5/e/intentional_edit/Valveless/C5_Integrated_Pulsejet/06_geometry/candidate/acoustic_layout/acoustic_layout_open_physical_full360.blend",
+      "--out",
+      "/workspace/work/p5/e/intentional_edit/Valveless/C5_Integrated_Pulsejet/06_geometry/candidate/acoustic_layout",
+      "--normalized",
+      "/workspace/work/p5/e/intentional_edit/Valveless/C5_Integrated_Pulsejet/06_geometry/normalized_geometry.json"
+    ]
+  ],
+  "process_logs": [
+    "FROZEN_CAD_SOURCE Valveless 52229d3e34b8b863bd23a5245db56780dbbb212dafb0fac30ea721317ea6f682\n",
+    "C5_SOLID minimum_change open 2 1 0.008030666937335711\nC5_SOLID acoustic_layout open 2 1 0.008185901357251878\n",
+    "Info: Saved \"acoustic_layout_open_physical_full360.blend\"\nC5_SI_BLEND_SAVED /workspace/work/p5/e/intentional_edit/Valveless/C5_Integrated_Pulsejet/06_geometry/candidate/acoustic_layout/acoustic_layout_open_physical_full360.blend 2\nBlender 4.3.2\n\nBlender quit\n",
+    "ERROR Draco mesh compression is not available because library could not be found at /usr/bin/4.3/python/lib/python3.13/site-packages/libextern_draco.so\n00:00:17 | INFO: Starting glTF 2.0 export\n00:00:17 | INFO: Extracting primitive: Connected_U_wall_with_hollow_fuel_stub_mesh\n00:00:17 | INFO: Primitives created: 1\n00:00:17 | INFO: Extracting primitive: Removable_cold_fuel_service_cap_PHYSICAL_mesh\n00:00:17 | INFO: Primitives created: 1\n00:00:17 | INFO: Finished glTF 2.0 export in 0.3032267093658447 s\n\nC5_REOPEN_PASS acoustic_layout open physical_full360 2 53396\nBlender 4.3.2\nRead blend: \"/workspace/work/p5/e/intentional_edit/Valveless/C5_Integrated_Pulsejet/06_geometry/candidate/acoustic_layout/acoustic_layout_open_physical_full360.blend\"\n\nBlender quit\n"
+  ],
+  "passed": true
+}

@@ -1,0 +1,178 @@
+{
+  "engine": "Valved",
+  "case_id": "C6_IND_Valved_dt_half",
+  "candidate": "minimum_change",
+  "source_case": "Valved/C6_Verification/cases/dt_half",
+  "four_statuses": {
+    "execution": "COMPLETED",
+    "numerical": "FAIL",
+    "model_applicability": "CONDITIONAL",
+    "experimental_validation": "NOT_AVAILABLE"
+  },
+  "identity": {
+    "shared_sha256": "d630e9327610a5fa5f3f35a21a99c85a76565dac515d06cd6e14ccb84904b959",
+    "shared_saved_match": true,
+    "cold_config_exact_match": true,
+    "wedge_factor_saved_difference": 0.0
+  },
+  "calculated": {
+    "nCells": 1296,
+    "nSaved": 401,
+    "final_s": 0.02,
+    "mass_balance_error_kg": -7.005095874443413e-10,
+    "gross_mass_throughput_kg": 1.5130265426198018e-05,
+    "mass_error_relative_gross_throughput": 4.629856567032926e-05,
+    "energy_balance_error_J": -0.00020467723230255253,
+    "gross_total_enthalpy_throughput_J": 4.456173293972935,
+    "energy_error_relative_gross_total_enthalpy": 4.593116532954018e-05,
+    "gauge_energy_balance_error_J": 1.6371851489742887e-06,
+    "initial_linear_acoustic_energy_J": 2.5523481290678795e-05,
+    "gauge_energy_error_relative_initial_linear_acoustic_energy": 0.06414427288851818,
+    "primitive_phi_L1_relative_gross_throughput": 5.485927670019367e-05,
+    "final_half_mass_error_relative_gross": 2.3455352987999922e-05,
+    "G_minus_A_max_abs_J": 5.91798463245308e-06,
+    "entropy_departure_max_cv_units": 1.437949337886414e-07,
+    "saved_50_vs_100us_gauge_flux_difference_over_A0": 0.0002253434124934445,
+    "EOS_R_max_relative_error": 1.130895377343677e-11,
+    "direct_h_gauge_balance_error_J": 1.6368585222137111e-06,
+    "direct_h_relative_initial_acoustic": 0.06413147577997104,
+    "Cp_literal_J_kgK": 1004.675
+  },
+  "saved_scalar_arithmetic": {},
+  "saved_history_arithmetic": {},
+  "initialization": {
+    "strict_ideal_perturbation": {
+      "status": "FAIL",
+      "max_abs_difference": 4.94765117764473e-09,
+      "exceedances": 268
+    },
+    "ideal_absolute_pressure_max_error_Pa": 4.94765117764473e-09,
+    "independent_centres_serialized_p_exact": true,
+    "independent_centres_serialized_T_exact": true,
+    "executed_centres_serialized_p_exact": true,
+    "executed_centres_serialized_T_exact": true,
+    "independent_minus_executed_centres_max_m": 4.241051954068098e-14,
+    "initial_rho": "derived p/(RT), not saved",
+    "initial_phi": "derived zero from saved U=0, not saved"
+  },
+  "gates": {
+    "mass": "PASS",
+    "final_half_mass": "PASS",
+    "conventional_energy": "PASS",
+    "acoustic_scale_energy": "FAIL",
+    "initial_ideal_strict": "FAIL",
+    "saved_serialization_exact": "PASS",
+    "GCI": "INSUFFICIENT",
+    "source_h_acoustic_scale_energy": "FAIL"
+  },
+  "limits": [
+    "Saved 50us endpoint trapezoids do not verify backward-scheme substep conservation.",
+    "Ambient-subtracted G is not positive quadratic A; entropy/mean/nonlinear contributions remain.",
+    "Mouth viscous work is only declared historical axial-normal approximation.",
+    "Fixed-open straight wedge is a cold surrogate, not actual curved gas path, hot operation or two-way FSI.",
+    "No experimental comparison or sustained thrust/lifetime inference."
+  ],
+  "reed_contact_FSI_applicability": "CONDITIONAL",
+  "schema": "C6-independent-new-cold-case-v1",
+  "utc": "2026-10-23T16:13:24.676539+00:00",
+  "effective_discretization": {
+    "deltaT_s": 1e-06,
+    "endTime_s": 0.02,
+    "PIMPLE_outer_correctors": 4
+  },
+  "copied_historical_manifest_is_source_record": true,
+  "prepared_inputs_sha_checks": [
+    {
+      "path": "0/T",
+      "match_prepared_sha256": true
+    },
+    {
+      "path": "0/U",
+      "match_prepared_sha256": true
+    },
+    {
+      "path": "0/p",
+      "match_prepared_sha256": true
+    },
+    {
+      "path": "case_manifest.json",
+      "match_prepared_sha256": true
+    },
+    {
+      "path": "constant/polyMesh/boundary",
+      "match_prepared_sha256": true
+    },
+    {
+      "path": "constant/polyMesh/faces",
+      "match_prepared_sha256": true
+    },
+    {
+      "path": "constant/polyMesh/neighbour",
+      "match_prepared_sha256": true
+    },
+    {
+      "path": "constant/polyMesh/owner",
+      "match_prepared_sha256": true
+    },
+    {
+      "path": "constant/polyMesh/points",
+      "match_prepared_sha256": true
+    },
+    {
+      "path": "constant/polyMesh/sets/twoInternalFacesCells",
+      "match_prepared_sha256": true
+    },
+    {
+      "path": "constant/thermophysicalProperties",
+      "match_prepared_sha256": true
+    },
+    {
+      "path": "constant/turbulenceProperties",
+      "match_prepared_sha256": true
+    },
+    {
+      "path": "initial_profile.json",
+      "match_prepared_sha256": true
+    },
+    {
+      "path": "system/blockMeshDict",
+      "match_prepared_sha256": true
+    },
+    {
+      "path": "system/controlDict",
+      "match_prepared_sha256": true
+    },
+    {
+      "path": "system/fvSchemes",
+      "match_prepared_sha256": true
+    },
+    {
+      "path": "system/fvSolution",
+      "match_prepared_sha256": true
+    }
+  ],
+  "provenance": {
+    "new_consumed_file_counts": {
+      "files": 2017,
+      "bytes": 92298692,
+      "matched": 7,
+      "mismatched": 0,
+      "unlisted": 2010
+    },
+    "original_source_manifest_hashes": {
+      "Shared/ReviewData/Valved/manifest.json": "9ce14352abdbba38edb5a6b027f75c9bbd092d3fa5d0840314d1d8e93e21a517",
+      "Valved/C5_Integrated_Pulsejet/07_verification/verification_manifest.json": "e0d23acc6e56a128fc19f6d954fe2bb5b7b2058d737362ddecabb16f082f31c1"
+    },
+    "note": "New C6 field hashes are recorded in consumed_files.csv; they are a new result version, not expected to exist in original C5 raw manifest.",
+    "job_record_path": "Shared/C6_Verification/resource_pilot/jobs/C6_V_DT_HALF.json",
+    "job_record_sha256": "84e9be954928b8942af2423388c20f420ffb39daec2dbba1052439a70a81e101",
+    "prepared_manifest_sha256": "4fcbec7a6f1cd326bc4e1e1daca61cbe969b816f265361337cbca12ec4a81ed0",
+    "checker_sha256": "e87a70dabcd0accac6bd5ebfdbf594628320b5624a95436d0e0049b3a086a1cd",
+    "independent_parser_formula_sha256": "dcce53c370f23f6e551fe0afcf7476d7a41462731eace740a710b1fbf105a654",
+    "contract_sha256": "be34f88e4d57fec498671f9a44512117b6fe591eb67593ae5c574b18776a0df6"
+  },
+  "resource": {
+    "wall_seconds": 14.442196154996054,
+    "checker_max_rss_KiB": 54684
+  }
+}

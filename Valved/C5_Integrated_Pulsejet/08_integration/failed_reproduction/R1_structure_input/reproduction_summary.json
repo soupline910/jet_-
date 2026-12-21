@@ -1,0 +1,52 @@
+{
+  "parameters_sha256": "d630e9327610a5fa5f3f35a21a99c85a76565dac515d06cd6e14ccb84904b959",
+  "engine_kind": "valved",
+  "output": "/workspace/work/p5/root_reproduction_R2/Valved",
+  "execution_status": "FAIL",
+  "note": "Execution completion is separate from scientific gates; FAIL/INSUFFICIENT in reproduced results are preserved.",
+  "stages": [
+    {
+      "stage": "system",
+      "command": [
+        "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python",
+        "/workspace/rocket-planer/Valved/C5_Integrated_Pulsejet/02_system/acoustic_network.py",
+        "--parameters",
+        "/workspace/rocket-planer/Valved/C5_Integrated_Pulsejet/shared/parameters.json",
+        "--out",
+        "/workspace/work/p5/root_reproduction_R2/Valved/system"
+      ],
+      "exit_code": 0,
+      "wall_seconds": 68.35809350013733
+    },
+    {
+      "stage": "thermal",
+      "command": [
+        "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python",
+        "/workspace/rocket-planer/Valved/C5_Integrated_Pulsejet/05_combustion_thermal/combustion_thermal_model.py",
+        "--parameters",
+        "/workspace/rocket-planer/Valved/C5_Integrated_Pulsejet/shared/parameters.json",
+        "--acoustic-dir",
+        "/workspace/work/p5/root_reproduction_R2/Valved/system",
+        "--acoustic-code",
+        "/workspace/rocket-planer/Valved/C5_Integrated_Pulsejet/02_system/acoustic_network.py",
+        "--out",
+        "/workspace/work/p5/root_reproduction_R2/Valved/thermal"
+      ],
+      "exit_code": 0,
+      "wall_seconds": 1.0438222885131836
+    },
+    {
+      "stage": "structure",
+      "command": [
+        "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python",
+        "/workspace/rocket-planer/Valved/C5_Integrated_Pulsejet/04_valve_structure/code/structure_screen.py",
+        "--shared",
+        "/workspace/rocket-planer/Valved/C5_Integrated_Pulsejet/shared/parameters.json",
+        "--out",
+        "/workspace/work/p5/root_reproduction_R2/Valved/structure"
+      ],
+      "exit_code": 1,
+      "wall_seconds": 0.02831101417541504
+    }
+  ]
+}

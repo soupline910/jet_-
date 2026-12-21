@@ -1,0 +1,141 @@
+{
+  "engine": "Valved",
+  "baseline_commit": "4074f119b0a5ab248ac49bd7eab3a0234c9f9a41",
+  "recorded_utc": "2026-10-23T16:26:59.635546+00:00",
+  "execution": "COMPLETED",
+  "numerical": "FAIL",
+  "numerical_scope": "original frozen coarse source-h/historical energy gate FAIL reproduced; each numerical variant is separately scoped",
+  "model_applicability": "CONDITIONAL",
+  "experimental_validation": "NOT_AVAILABLE",
+  "cases": [
+    {
+      "case": "exact_coarse",
+      "execution": "COMPLETED",
+      "numerical": "FAIL",
+      "numerical_scope": "same1% saved-endpoint source-h energy gate only; strict ideal serialization assessed separately",
+      "model_applicability": "CONDITIONAL",
+      "experimental_validation": "NOT_AVAILABLE",
+      "window_s": [
+        0.0,
+        0.02
+      ],
+      "saved_times": 401,
+      "historical_formula_residual_relative_initial_Ea": 0.12355430373346789,
+      "source_h_form_residual_relative_initial_Ea": 0.12354632277232491,
+      "raw_QOI_summary": {
+        "path": "Valved/C6_Verification/postprocess/exact_coarse/coarse_raw_replay_summary.json",
+        "sha256": "ee7a65cb69acf371d53829d4e76307f175a21bfda6cebf990870d5142ab6b951"
+      },
+      "execution_receipt": {
+        "path": "Shared/C6_Verification/resource_pilot/jobs/C6_V_EXACT_COARSE.json",
+        "sha256": "2da53d237c8c92798ef28d1e77efce12efe30b5cf0c83deab63d6639d0bc41ac",
+        "wall_s": 128.56586836499628,
+        "accepted_steps": 10000,
+        "sampled_peak_tree_RSS_bytes": 100585472
+      },
+      "input_manifest_sha256": "fe8771158b742218632188cf87fca1256624aef18f6c4bd4a945ab5727ebded2",
+      "actual_input_files_rehashed": 17,
+      "source_changed_input_paths": [],
+      "raw_field_files": 2003,
+      "raw_hash_ledger": {
+        "path": "Valved/C6_Verification/postprocess/exact_coarse/coarse_raw_archive_hashes.json",
+        "sha256": "485c1aedc9b899debd356dc6bf8d51595e326406aa51ab1df4569e01dbda4601"
+      },
+      "raw_hash_assurance": "primary streaming read hashes; separate independent replay reads original/new raw with independent parser",
+      "substep_budget_proven": false,
+      "continuous_run": true,
+      "resumed_engine_run": false
+    },
+    {
+      "case": "dt_half",
+      "execution": "COMPLETED",
+      "numerical": "FAIL",
+      "numerical_scope": "same1% saved-endpoint source-h energy gate only; strict ideal serialization assessed separately",
+      "model_applicability": "CONDITIONAL",
+      "experimental_validation": "NOT_AVAILABLE",
+      "window_s": [
+        0.0,
+        0.02
+      ],
+      "saved_times": 401,
+      "historical_formula_residual_relative_initial_Ea": 0.06414427288851719,
+      "source_h_form_residual_relative_initial_Ea": 0.0641314757799698,
+      "raw_QOI_summary": {
+        "path": "Valved/C6_Verification/postprocess/dt_half/coarse_raw_replay_summary.json",
+        "sha256": "ba6bccf6e32b81041e688c5217c3cbfdf27781508911f6cc927364b9594871f6"
+      },
+      "execution_receipt": {
+        "path": "Shared/C6_Verification/resource_pilot/jobs/C6_V_DT_HALF.json",
+        "sha256": "84e9be954928b8942af2423388c20f420ffb39daec2dbba1052439a70a81e101",
+        "wall_s": 254.4913116089956,
+        "accepted_steps": 20000,
+        "sampled_peak_tree_RSS_bytes": 101715968
+      },
+      "input_manifest_sha256": "4fcbec7a6f1cd326bc4e1e1daca61cbe969b816f265361337cbca12ec4a81ed0",
+      "actual_input_files_rehashed": 17,
+      "source_changed_input_paths": [
+        "system/controlDict"
+      ],
+      "raw_field_files": 2003,
+      "raw_hash_ledger": {
+        "path": "Valved/C6_Verification/postprocess/dt_half/coarse_raw_archive_hashes.json",
+        "sha256": "ab0da143ecda6e6c40af368a5527c14e3920fa7277f855a85364623f02205fc6"
+      },
+      "raw_hash_assurance": "primary streaming read hashes; separate independent replay reads original/new raw with independent parser",
+      "substep_budget_proven": false,
+      "continuous_run": true,
+      "resumed_engine_run": false
+    },
+    {
+      "case": "outer8",
+      "execution": "COMPLETED",
+      "numerical": "PASS",
+      "numerical_scope": "same1% saved-endpoint source-h energy gate only; strict ideal serialization assessed separately",
+      "model_applicability": "CONDITIONAL",
+      "experimental_validation": "NOT_AVAILABLE",
+      "window_s": [
+        0.0,
+        0.02
+      ],
+      "saved_times": 401,
+      "historical_formula_residual_relative_initial_Ea": 0.0008334558498703154,
+      "source_h_form_residual_relative_initial_Ea": 0.0008221566679986214,
+      "raw_QOI_summary": {
+        "path": "Valved/C6_Verification/postprocess/outer8/coarse_raw_replay_summary.json",
+        "sha256": "a2054962291e7b3aabd05ae95341cb33b7d9a490b4b07827969ceb57a1fef02d"
+      },
+      "execution_receipt": {
+        "path": "Shared/C6_Verification/resource_pilot/jobs/C6_V_OUTER8.json",
+        "sha256": "52fc53abc7bce8ec8e1d17f7f40204c9bdb9caf7415beb5af628497fb3073945",
+        "wall_s": 261.36939933000394,
+        "accepted_steps": 10000,
+        "sampled_peak_tree_RSS_bytes": 101236736
+      },
+      "input_manifest_sha256": "dfa991ecda7ab70d5cc861db29c6358c794bb1a9f7c25f83878b9083339bda62",
+      "actual_input_files_rehashed": 17,
+      "source_changed_input_paths": [
+        "system/fvSolution"
+      ],
+      "raw_field_files": 2003,
+      "raw_hash_ledger": {
+        "path": "Valved/C6_Verification/postprocess/outer8/coarse_raw_archive_hashes.json",
+        "sha256": "9ef324ca90dfd7288304fe96c784f3b5744ec23f40341750dc9246cce447dc74"
+      },
+      "raw_hash_assurance": "primary streaming read hashes; separate independent replay reads original/new raw with independent parser",
+      "substep_budget_proven": false,
+      "continuous_run": true,
+      "resumed_engine_run": false
+    }
+  ],
+  "original_gate_preserved_sha256": "cd9ba8e3c0b37019f501b36e42157e3a24683d03f9fe7ff877c9a3ed8e16616e",
+  "exact_saved_fields_byte_equal": 2003,
+  "exact_numeric_region_comparisons": 6009,
+  "strict_ideal_initialization_status": "FAIL",
+  "exact_serialization_readback_status": "PASS",
+  "actual_engine_3D_claim": false,
+  "hot_autonomy_thrust_life_claim": false,
+  "FSI_claim": false,
+  "long_restart_equivalence_claim": false,
+  "independent_evidence_directory": "Valved/C6_Verification/independent_checks",
+  "root_resource_authority": "Shared/C6_Verification/resource_pilot/summary.json"
+}

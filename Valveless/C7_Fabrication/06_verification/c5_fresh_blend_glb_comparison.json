@@ -1,0 +1,141 @@
+{
+  "schema": "c7_independent_mesh_v1",
+  "checker_sha256": "8c0d58bb3ca4bf966447bc59a834c6015a2b6e8412914f27fa975c0303b505cb",
+  "selfchecks": {
+    "known_cube_area_volume_topology": "PASS",
+    "split_vertices": "PASS",
+    "reversed_winding_rejected": "PASS",
+    "unrequested_translation_rejected": "PASS",
+    "hand_authored_GLB_nested_matrix_TRS_stride_indices_basis": "PASS"
+  },
+  "glb_path": "Valveless/C5_Integrated_Pulsejet/06_geometry/candidate/minimum_change/minimum_change_open_physical_full360.glb",
+  "glb_sha256": "9e9a8f1d684019e567f138a617212bd549eee652da0977bfb79d91f98926cd2d",
+  "asset": {
+    "generator": "Khronos glTF Blender I/O v4.3.47",
+    "version": "2.0"
+  },
+  "parts": [
+    {
+      "name": "Connected_U_wall_with_hollow_fuel_stub",
+      "extras": {
+        "model_role": "physical_full360",
+        "geometry_units": "m",
+        "assembly_stage": "shell",
+        "parameters_sha256": "abb802ff587a17f38d548d365171625064bcc04f59b475b85d60a0306cccaafa",
+        "reed_state": "open",
+        "source_mesh_volume_m3": 0.0015254374406399084,
+        "boundary_interfaces_json": "[{\"tag\": \"inlet_mouth\", \"normal\": [1, 0, 0], \"x_m\": 0.72, \"center_y_m\": -0.09, \"center_z_m\": 0.2, \"radius_m\": 0.0195}, {\"tag\": \"tail_mouth\", \"normal\": [1, 0, 0], \"x_m\": 1.4, \"center_y_m\": 0.09, \"center_z_m\": 0.2, \"radius_m\": 0.0295}]",
+        "physical_scope": "Conditional CAD; no working engine validation"
+      },
+      "world_determinant": 1.0,
+      "metrics": {
+        "vertex_count": 115679,
+        "exact_coordinate_count": 26570,
+        "triangle_count": 53144,
+        "bbox_m": [
+          [
+            0.0024999999441206455,
+            -0.15000000596046448,
+            0.14000000059604645
+          ],
+          [
+            1.399999976158142,
+            0.12250000238418579,
+            0.2800000011920929
+          ]
+        ],
+        "area_m2": 0.9431594547546353,
+        "signed_volume_m3": 0.001525437352286755,
+        "zero_area_triangles": 0,
+        "edges_with_incidence_not_two": 0,
+        "duplicate_unoriented_triangles": 0
+      }
+    },
+    {
+      "name": "Removable_cold_fuel_service_cap_PHYSICAL",
+      "extras": {
+        "model_role": "physical_full360",
+        "geometry_units": "m",
+        "assembly_stage": "fuelcap",
+        "parameters_sha256": "abb802ff587a17f38d548d365171625064bcc04f59b475b85d60a0306cccaafa",
+        "reed_state": "open",
+        "source_mesh_volume_m3": 2.8228936414913422e-08,
+        "boundary_interfaces_json": "[{\"tag\": \"inlet_mouth\", \"normal\": [1, 0, 0], \"x_m\": 0.72, \"center_y_m\": -0.09, \"center_z_m\": 0.2, \"radius_m\": 0.0195}, {\"tag\": \"tail_mouth\", \"normal\": [1, 0, 0], \"x_m\": 1.4, \"center_y_m\": 0.09, \"center_z_m\": 0.2, \"radius_m\": 0.0295}]",
+        "physical_scope": "Conditional CAD; no working engine validation",
+        "cap_role": "physical_cold_test_seal",
+        "cold_cap_fitted": true,
+        "working_fuel_system": false
+      },
+      "world_determinant": 1.0,
+      "metrics": {
+        "vertex_count": 582,
+        "exact_coordinate_count": 128,
+        "triangle_count": 252,
+        "bbox_m": [
+          [
+            0.24199999868869781,
+            -0.09300000220537186,
+            0.2800000011920929
+          ],
+          [
+            0.24799999594688416,
+            -0.08699999749660492,
+            0.2809999883174896
+          ]
+        ],
+        "area_m2": 7.529964918662934e-05,
+        "signed_volume_m3": 2.822858668840857e-08,
+        "zero_area_triangles": 0,
+        "edges_with_incidence_not_two": 0,
+        "duplicate_unoriented_triangles": 0
+      }
+    }
+  ],
+  "blend_raw_sha256": "82a33df232ae952513cc74dd5be00d42ec3fb7a4a674a770f7ba0bb3550fd18d",
+  "blend_source_sha256": "1fdcdc8e20a442b7d6b9596afd23efc16fdf73fb12ba44d50d3a3fe544fce7ea",
+  "blend_units": {
+    "system": "METRIC",
+    "scale_length": 1.0,
+    "length_unit": "MILLIMETERS",
+    "coordinate_assumption": "saved Blender coordinates in metres; no implicit scale applied"
+  },
+  "source_part_names": [
+    "Connected_U_wall_with_hollow_fuel_stub",
+    "Removable_cold_fuel_service_cap_PHYSICAL"
+  ],
+  "target_part_names": [
+    "Connected_U_wall_with_hollow_fuel_stub",
+    "Removable_cold_fuel_service_cap_PHYSICAL"
+  ],
+  "missing_parts": [],
+  "extra_parts": [],
+  "comparisons": [
+    {
+      "source_name": "Connected_U_wall_with_hollow_fuel_stub",
+      "target_name": "Connected_U_wall_with_hollow_fuel_stub",
+      "coordinate_tolerance_m": 1e-06,
+      "unmapped_target_vertices": 0,
+      "multiple_within_tolerance_vertices": 0,
+      "maximum_matched_corner_distance_m": 0.0,
+      "unmapped_triangles": 0,
+      "missing_oriented_triangles": 0,
+      "extra_oriented_triangles": 0,
+      "free_registration_performed": false,
+      "status": "PASS"
+    },
+    {
+      "source_name": "Removable_cold_fuel_service_cap_PHYSICAL",
+      "target_name": "Removable_cold_fuel_service_cap_PHYSICAL",
+      "coordinate_tolerance_m": 1e-06,
+      "unmapped_target_vertices": 0,
+      "multiple_within_tolerance_vertices": 0,
+      "maximum_matched_corner_distance_m": 0.0,
+      "unmapped_triangles": 0,
+      "missing_oriented_triangles": 0,
+      "extra_oriented_triangles": 0,
+      "free_registration_performed": false,
+      "status": "PASS"
+    }
+  ],
+  "comparison_status": "PASS"
+}

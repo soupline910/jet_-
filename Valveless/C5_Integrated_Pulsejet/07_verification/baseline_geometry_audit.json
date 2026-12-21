@@ -1,0 +1,98 @@
+{
+  "engine": "Valveless",
+  "source": "/workspace/rocket-planer/Valveless/01_valveless_concept.blend",
+  "sha256": "a943eb48172d58552750bb36bb66c810b26649694c8840b7b4cbbe5183862b35",
+  "source_units": "mm; physical SI = BU * saved scale_length",
+  "unit_scale_m_per_BU": 0.0010000000474974513,
+  "saved_envelope_mm": [
+    1400.0,
+    420.0,
+    260.0
+  ],
+  "ring_measurements": [
+    {
+      "object": "Small_inlet_OD45_EXIT_PLUS_X",
+      "x_mm": 540,
+      "center_yz_mm": [
+        -90.00000000000013,
+        199.9999999999999
+      ],
+      "inner_diameter_mm": 38.99998966983837,
+      "outer_diameter_mm": 45.00001052297325,
+      "circle_fit_max_error_mm": 5.7378115592143786e-06
+    },
+    {
+      "object": "Chamber_to_inlet_transition",
+      "x_mm": 540,
+      "center_yz_mm": [
+        -90.0000004223768,
+        200.0000000000004
+      ],
+      "inner_diameter_mm": 36.99998715035313,
+      "outer_diameter_mm": 45.0000108273585,
+      "circle_fit_max_error_mm": 5.617767762089443e-06
+    },
+    {
+      "object": "Chamber_OD120_L300_cutaway",
+      "x_mm": 170,
+      "center_yz_mm": [
+        -89.99999947803903,
+        199.99999956906112
+      ],
+      "inner_diameter_mm": 111.99998646541759,
+      "outer_diameter_mm": 120.00002803140949,
+      "circle_fit_max_error_mm": 1.4802696576055041e-05
+    },
+    {
+      "object": "Rear_transition",
+      "x_mm": 170,
+      "center_yz_mm": [
+        -89.99999975243033,
+        199.99999955469633
+      ],
+      "inner_diameter_mm": 113.99998363100431,
+      "outer_diameter_mm": 120.00002814064797,
+      "circle_fit_max_error_mm": 1.4659790970483755e-05
+    },
+    {
+      "object": "Long_tail_OD65_EXIT_PLUS_X",
+      "x_mm": 125,
+      "center_yz_mm": [
+        89.99999965182667,
+        199.99999999999997
+      ],
+      "inner_diameter_mm": 58.999984068198934,
+      "outer_diameter_mm": 65.00001154511176,
+      "circle_fit_max_error_mm": 6.7634770744007255e-06
+    }
+  ],
+  "findings": [
+    {
+      "id": "inlet_ID_radial_step",
+      "upstream_ID_mm": 36.99998715035313,
+      "downstream_ID_mm": 38.99998966983837,
+      "radial_step_mm": 1.0000012597426213
+    },
+    {
+      "id": "rear_chamber_ID_radial_step",
+      "upstream_ID_mm": 113.99998363100431,
+      "downstream_ID_mm": 111.99998646541759,
+      "radial_step_mm": 0.99999858279336
+    },
+    {
+      "id": "display_half_shell",
+      "objects": [
+        "Chamber_OD120_L300_cutaway",
+        "Chamber_to_inlet_transition"
+      ],
+      "physical_full360_wall": false
+    }
+  ],
+  "objects_with_unmerged_coincident_seams": [
+    "Chamber_full_rim",
+    "Long_tail_OD65_EXIT_PLUS_X",
+    "Rear_transition",
+    "Small_inlet_OD45_EXIT_PLUS_X"
+  ],
+  "scope": "Saved source display geometry audit only. Does not certify a sealed full360 gas domain, valve function, acoustic tuning or thrust."
+}

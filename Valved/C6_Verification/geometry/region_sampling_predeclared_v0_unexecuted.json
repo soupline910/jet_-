@@ -1,0 +1,84 @@
+{
+  "schema": "C6_normal_offset_sampling_v1",
+  "declared_before_sample_results": true,
+  "source": "Previously fresh-evaluated world triangles; binary/hash membership verified again before BVH construction",
+  "length_unit": "m",
+  "normal_offsets_m": [
+    5e-07,
+    2e-06,
+    1e-05
+  ],
+  "ray_origin_shift_m": 1e-09,
+  "near_surface_ambiguous_distance_m": 1e-08,
+  "directions_before_normalization": [
+    [
+      1,
+      0.371,
+      0.527
+    ],
+    [
+      0.217,
+      1,
+      0.613
+    ],
+    [
+      0.419,
+      0.287,
+      1
+    ]
+  ],
+  "max_ray_intersections": 256,
+  "containment": "All3 deterministic ray parities must agree; any boundary-near sample/ray cap/disagreement is AMBIGUOUS, no majority PASS",
+  "gas_surface_sampling": "Every gas triangle centroid at each ±normal offset, across ALL physical parts; mouth caps identified from explicit source boundary interface coordinates, not visibility",
+  "solid_overlap_sampling": "Every physical triangle centroid at each inward offset, checked against every other physical part; own-volume containment corroborated if another part contains the sample",
+  "raw_output": "All gas-face/offset classes in gzipped JSONL with face IDs and inside/ambiguous part indices; all physical face coverage and positive/ambiguous findings retained",
+  "numerical_PASS_for_global_overlap_or_complement": false,
+  "limitations": [
+    "Finite centroid normal offsets do not bound subface sliver overlaps, minimum gap, tangential contact or all volumetric pockets/leaks",
+    "Positive point containment is a sampled geometric finding, not a validated contact/FSI law",
+    "No geometry healing, deletion, union or replacement is performed"
+  ],
+  "resource_estimate": {
+    "incremental_RAM_bytes": 536870912,
+    "output_peak_bytes": 104857600,
+    "deadline_s": 300
+  },
+  "cases": [
+    {
+      "id": "Valved_minimum_change_closed",
+      "engine": "Valved",
+      "physical_readback": "Valved/C6_Verification/geometry/fresh_blend/minimum_change_closed_physical_full360/fresh_blend.json",
+      "gas_readback": "Valved/C6_Verification/geometry/fresh_blend/minimum_change_closed_fluid_full360/fresh_blend.json",
+      "physical_source_sha256": "b9396b6c144468fe3338cf78aeefdf336308d2c73f83c5f846d15cb141a4bf11",
+      "gas_source_sha256": "477a7be9373c7e7c90fa30abbde96cf5ad6faa199fd73c42199965ad9764a370",
+      "output_directory": "Valved/C6_Verification/geometry/region_sampling/minimum_change_closed"
+    },
+    {
+      "id": "Valved_minimum_change_lifted",
+      "engine": "Valved",
+      "physical_readback": "Valved/C6_Verification/geometry/fresh_blend/minimum_change_lifted_physical_full360/fresh_blend.json",
+      "gas_readback": "Valved/C6_Verification/geometry/fresh_blend/minimum_change_lifted_fluid_full360/fresh_blend.json",
+      "physical_source_sha256": "f68c271a842caef33f3612a71e4abd020bb3ff33788eeb425db6aa2949f7a8c0",
+      "gas_source_sha256": "6a16922ad186bc8984339f4b4f0d6bfdcfa206d015b814ac9a376feafd200e1f",
+      "output_directory": "Valved/C6_Verification/geometry/region_sampling/minimum_change_lifted"
+    },
+    {
+      "id": "Valved_acoustic_layout_closed",
+      "engine": "Valved",
+      "physical_readback": "Valved/C6_Verification/geometry/fresh_blend/acoustic_layout_closed_physical_full360/fresh_blend.json",
+      "gas_readback": "Valved/C6_Verification/geometry/fresh_blend/acoustic_layout_closed_fluid_full360/fresh_blend.json",
+      "physical_source_sha256": "d9443bc135220e2d8b294b291ffb03b28538ec83998c7adc25a330bfcece8357",
+      "gas_source_sha256": "8f1df462ce29df7840003072d053bfcfe4f812688e3e1cd21eae9ef1f3e243bb",
+      "output_directory": "Valved/C6_Verification/geometry/region_sampling/acoustic_layout_closed"
+    },
+    {
+      "id": "Valved_acoustic_layout_lifted",
+      "engine": "Valved",
+      "physical_readback": "Valved/C6_Verification/geometry/fresh_blend/acoustic_layout_lifted_physical_full360/fresh_blend.json",
+      "gas_readback": "Valved/C6_Verification/geometry/fresh_blend/acoustic_layout_lifted_fluid_full360/fresh_blend.json",
+      "physical_source_sha256": "0501fb239782e0741bc9e7caa293538695a8b3ea8831c4bf74c931770f4d57de",
+      "gas_source_sha256": "19ae6f47fd85d964a86d15803a101257dc9a132187fb61d1447ef4da8fb37b94",
+      "output_directory": "Valved/C6_Verification/geometry/region_sampling/acoustic_layout_lifted"
+    }
+  ]
+}

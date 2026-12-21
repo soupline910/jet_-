@@ -1,0 +1,152 @@
+{
+  "schema_version": 1,
+  "access_date_UTC": "2026-10-30",
+  "use": "Sourced scalar references; not measured fuels or release-to-operate inputs.",
+  "pressure_units": "Antoine P bar absolute, T K; source temperature validity enforced.",
+  "calorific_note": "NIST standard combustion enthalpy rows are not labeled as LHV. C8 thermochemistry handles phase-consistent calorific calculation at its declared reference state.",
+  "fuels": [
+    {
+      "id": "propane",
+      "source": "F01",
+      "formula": "C3H8",
+      "CAS": "74-98-6",
+      "MW_g_mol": 44.0956,
+      "normal_boiling_K": 231.1,
+      "boiling_uncertainty_K": 0.2,
+      "boiling_kind": "NIST average",
+      "standard_combustion_enthalpy_kJ_mol": -2219.2,
+      "combustion_uncertainty_kJ_mol": 0.46,
+      "combustion_fuel_phase": "gas",
+      "combustion_reference": "Pittam and Pilcher, 1972",
+      "standard_vaporization_enthalpy_kJ_mol": 16.25,
+      "standard_vaporization_reference": "Majer and Svoboda, 1985",
+      "antoine": [
+        {
+          "Tmin_K": 230.6,
+          "Tmax_K": 320.7,
+          "A": 3.98292,
+          "B": 819.296,
+          "C": -24.417,
+          "reference": "Rips, 1963"
+        }
+      ]
+    },
+    {
+      "id": "n_butane",
+      "source": "F02",
+      "formula": "C4H10",
+      "CAS": "106-97-8",
+      "MW_g_mol": 58.1222,
+      "normal_boiling_K": 273.0,
+      "boiling_uncertainty_K": 1.0,
+      "boiling_kind": "NIST average",
+      "standard_combustion_enthalpy_kJ_mol": -2877.5,
+      "combustion_uncertainty_kJ_mol": 0.63,
+      "combustion_fuel_phase": "gas",
+      "combustion_reference": "Pittam and Pilcher, 1972",
+      "standard_vaporization_enthalpy_kJ_mol": 22.4,
+      "standard_vaporization_reference": "Reid, 1972",
+      "antoine": [
+        {
+          "Tmin_K": 195.11,
+          "Tmax_K": 272.81,
+          "A": 3.85002,
+          "B": 909.65,
+          "C": -36.146,
+          "reference": "Aston and Messerly, 1940"
+        },
+        {
+          "Tmin_K": 272.66,
+          "Tmax_K": 425.0,
+          "A": 4.35576,
+          "B": 1175.581,
+          "C": -2.071,
+          "reference": "Das, Reed, et al., 1973"
+        }
+      ]
+    },
+    {
+      "id": "ethanol_pure",
+      "source": "F03",
+      "formula": "C2H6O",
+      "CAS": "64-17-5",
+      "MW_g_mol": 46.0684,
+      "normal_boiling_K": 351.5,
+      "boiling_uncertainty_K": 0.2,
+      "boiling_kind": "NIST average",
+      "standard_combustion_enthalpy_kJ_mol": -1367.6,
+      "combustion_uncertainty_kJ_mol": 0.3,
+      "combustion_fuel_phase": "liquid",
+      "combustion_reference": "Chao and Rossini, 1965",
+      "standard_vaporization_enthalpy_kJ_mol": 42.3,
+      "standard_vaporization_uncertainty_kJ_mol": 0.4,
+      "standard_vaporization_reference": "NIST average",
+      "antoine": [
+        {
+          "Tmin_K": 273.0,
+          "Tmax_K": 351.7,
+          "A": 5.37229,
+          "B": 1670.409,
+          "C": -40.191,
+          "reference": "Kretschmer and Wiebe, 1949"
+        }
+      ]
+    },
+    {
+      "id": "n_dodecane_surrogate",
+      "source": "F04",
+      "formula": "C12H26",
+      "CAS": "112-40-3",
+      "MW_g_mol": 170.3348,
+      "normal_boiling_K": 489.0,
+      "boiling_uncertainty_K": 2.0,
+      "boiling_kind": "NIST average",
+      "melting_K": 263.5,
+      "melting_uncertainty_K": 0.3,
+      "standard_combustion_enthalpy_kJ_mol": -8086.0,
+      "combustion_uncertainty_kJ_mol": 1.2,
+      "combustion_fuel_phase": "liquid",
+      "combustion_reference": "Prosen and Rossini, 1945",
+      "combustion_selection_note": "Selected named reference, corroborated by -8083.2 and -8090.6 rows; preserved -7901.74 first row is not silently used or deleted.",
+      "standard_vaporization_enthalpy_kJ_mol": 61.0,
+      "standard_vaporization_uncertainty_kJ_mol": 1.0,
+      "standard_vaporization_reference": "NIST average",
+      "antoine": [
+        {
+          "Tmin_K": 399.53,
+          "Tmax_K": 490.49,
+          "A": 4.10549,
+          "B": 1625.928,
+          "C": -92.839,
+          "reference": "Williamham, Taylor, et al., 1945 as spelled in NIST table"
+        }
+      ]
+    }
+  ],
+  "Korean_commercial_LPG": {
+    "source": "F07",
+    "product": "SK Gas 충전소부탄 LPG",
+    "percent_basis": "mol%",
+    "propane_summer_range": [
+      0,
+      10
+    ],
+    "propane_winter_range": [
+      25,
+      35
+    ],
+    "butane_range": [
+      65,
+      100
+    ],
+    "pentane_range": [
+      0,
+      5
+    ],
+    "canister_propane_upper_mol_percent_per_SDS": 10,
+    "limits": "Ranges are not independent simultaneously achievable compositions or actual batch values. Exact season calendar was not independently verified. Vapor composition is not declared by this liquid product table.",
+    "actual_batch_composition": null,
+    "actual_vapor_composition": null,
+    "current_price_KRW_kg": null
+  }
+}

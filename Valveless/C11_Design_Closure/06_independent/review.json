@@ -1,0 +1,229 @@
+{
+  "revision": "C11-F-REVIEW-R1",
+  "created_utc": "2026-11-15T12:08:59.059390+00:00",
+  "execution_status": "RUN_COMPLETED",
+  "numerical_verdict_adopted_reduced_models": "PASS",
+  "actual_engine_validated": false,
+  "actual_required_fuel_kg_s": null,
+  "actual_chamber_pressure_trace": null,
+  "actual_joint_temperature_K": null,
+  "complete_hot_SKU_combination": null,
+  "experimental_verification": "NOT_RUN",
+  "fabrication_release": false,
+  "claimed_scope": "Independent numerical reconstruction of conditional local nozzle capacity, homogeneous passive-mode scaling, and retained C10 conditional thermal table. No C7 hot engine or hardware qualification.",
+  "findings": [
+    {
+      "id": "F-NZ-001",
+      "severity": "NUMERICAL_GATE_FAILURE_AND_MISSING_CHECK",
+      "state": "CLOSED_VERIFIED_R1",
+      "R0": "105 forward CSV rows violate frozen entropy gate; maximum flow difference 1.08218e-6 also exceeds frozen 1e-7 independent gate. Native SP tolerance and omitted forward checks.",
+      "R1": "Same equations/properties/gates; explicit bracketed entropy-temperature root and complete forward checks. 20 sonic and 480 CSV rows independently recalculated; 4624 checks, no failures.",
+      "tolerance_relaxed": false
+    },
+    {
+      "id": "F-ID-001",
+      "severity": "INTEGRATION_DOMAIN_OMISSION",
+      "state": "CLOSED_VERIFIED_R1",
+      "R0": "Part filtering omitted first L/120 interval in five parts because shared interface nodes were stored under previous part. Initial 10 coverage checks and replay 3 absolute energy checks fail.",
+      "R1": "Existing shared interface pressure/Q samples included. Independent global-coordinate interval selection covers every segment. 2273 checks, no failures; amplitude-squared conclusion unchanged.",
+      "tolerance_relaxed": false
+    }
+  ],
+  "adopted_nozzle": {
+    "revision": "R1",
+    "sonic_states": 20,
+    "capacity_rows": 480,
+    "regimes": {
+      "IDEAL_CHOKED": 180,
+      "IDEAL_UNCHOKED": 156,
+      "OUT_OF_SCOPE_REVERSE_OR_NO_FORWARD": 144
+    },
+    "independent_checks": 4624,
+    "failures": 0,
+    "max_mdot_relative_error": 1.5299215070848812e-11,
+    "primary_independent_gate": 1e-07,
+    "independent_state_gate": 1e-09,
+    "reference_is_not_actual_demand": {
+      "293K_2bar_gauge_assumed": {
+        "local_p0_Pa_abs": 301325.0,
+        "critical_ratio": 0.5769158455174433,
+        "critical_p_Pa_abs": 173839.16715054362,
+        "critical_T_K": 274.82726707805546,
+        "G_kg_m2_s": 814.1931852143646,
+        "mdot_g_s_model": {
+          "B-28-SS": 0.29616615507367783,
+          "B-39-SS": 0.5730419994920412,
+          "B-55-SS": 1.1311331989489888
+        }
+      },
+      "temperature_flux_ratio_573_over_293": 0.7008500669757088
+    }
+  },
+  "adopted_identifiability": {
+    "revision": "R1",
+    "independent_checks": 2273,
+    "failures": 0,
+    "internal_energy_100Pa_J": 0.0001919248167741385,
+    "positive_sine_quadrature_relative_error": 4.902285588581634e-08,
+    "central_vs_radiation_changed_assumptions": {
+      "cold_hot_view_factor": {
+        "central": 0.0,
+        "radiation": 0.1
+      },
+      "block_hot_view_factor": {
+        "central": 0.0,
+        "radiation": 0.1
+      }
+    }
+  },
+  "retained_failed_revisions": {
+    "nozzle_r0_failure_count": 111,
+    "nozzle_r0_entropy_failure_rows": 105,
+    "identifiability_r0_replay_failure_count": 3,
+    "raw_records_retained": true
+  },
+  "independence": {
+    "Cantera_called": false,
+    "primary_functions_imported": false,
+    "NASA_cp_h_s_direct_implementation": true,
+    "temperature_solver": "SciPy TOMS748 with cp and cp/T quadrature",
+    "shared_inputs": [
+      "NASA7 coefficients, molecular weight, gas constant, reference pressure",
+      "C9 air-derived effective-area knots",
+      "specified scenario inputs",
+      "C10 stored passive mode/geometry and conditional thermal outputs"
+    ],
+    "independent_physical_validation": false,
+    "limits": [
+      "Air-derived CdA transfer to propane, pressure-ratio and temperature regimes is unvalidated",
+      "Same ideal-gas and isentropic model assumptions shared",
+      "Acoustic arithmetic shares spatial samples and trapezoidal quadrature",
+      "Area-scaling identity is algebraic, not empirical hardware validation",
+      "Thermal comparison is source-row reconstruction, not a new heat solution or certified bound",
+      "No line dynamics, combustion, actual pressure amplitude, metal/seal temperature, thrust or life solved"
+    ]
+  },
+  "claims_review": {
+    "reviewed_docs_scope_verdict": "PASS",
+    "external_evidence_factcheck_performed": false,
+    "archive_integrity_review_performed": false,
+    "docs": [
+      {
+        "path": "REPORT_KO.md",
+        "sha256": "52e2ca8f59cd4a061d3f9fab7402e1d793031f0f11c9ba0436903284e00748c7",
+        "bytes": 13188
+      },
+      {
+        "path": "README_KO.md",
+        "sha256": "e258eeabdd188fe757ae5a54b271f1c0bb8a00a54784728c2c54b14df3c9b594",
+        "bytes": 1604
+      },
+      {
+        "path": "02_nozzle_envelope/REPORT_KO.md",
+        "sha256": "c596de3429c5950660e4c2c5fd3437552350a96745f3d221979cb4f9cc808bec",
+        "bytes": 2638
+      },
+      {
+        "path": "03_identifiability/REPORT_KO.md",
+        "sha256": "882356c88b2dfcb5445d6883a9bec38319d5d2ec0457c92a208951d154372a44",
+        "bytes": 2427
+      },
+      {
+        "path": "00_basis/decision_register.json",
+        "sha256": "a29ccec67d3245ba2fdbdaa3b8b6ab5d6af308bf711e008a4cea5f14460bcca8",
+        "bytes": 6603
+      },
+      {
+        "path": "00_basis/team.json",
+        "sha256": "e10506cbca45267651dd5d35cbe75da4afce1b18f371e36a179fd6d41df5836e",
+        "bytes": 1336
+      },
+      {
+        "path": "07_release/REPRODUCE_KO.md",
+        "sha256": "324a07789a8bfe730d5157b9a04ed0d828b9569dbef04ded4af9986d522f818d",
+        "bytes": 2140
+      },
+      {
+        "path": "07_release/RELEASE_STATUS.json",
+        "sha256": "502559317d6537faac5a88837310ee92edc5f132f474993e649c0b2fec2f7151",
+        "bytes": 2336
+      },
+      {
+        "path": "07_release/figures/conditional_capacity.png",
+        "sha256": "37fce9e236ef72115a9fedd047b9be591dce36cf2a565ae6fae9092fd65f2451",
+        "bytes": 200880
+      }
+    ],
+    "release_status_document": "PASS_FINAL_BYTES_CHECKED; limited numerical scope only",
+    "evidence": "raw/document_scope_audit_r1.json",
+    "pending_changes": "NONE"
+  },
+  "artifacts": [
+    {
+      "path": "raw/nozzle_audit_r0.json",
+      "sha256": "f12f98585d01a97da0c67f4304c05c205abc28ff40a255964db9a149c91d4b98",
+      "bytes": 549559
+    },
+    {
+      "path": "raw/nozzle_audit_r1.json",
+      "sha256": "d913d0eff81024aac80217f38f77bee7193fe1b76f072bdb86b1737402fa304e",
+      "bytes": 509049
+    },
+    {
+      "path": "raw/nozzle_independent_states_r1.json",
+      "sha256": "2db64a73ae461f48ff76c30f2b08cec0d21988acabc775b7a2c77c663a215b2b",
+      "bytes": 281442
+    },
+    {
+      "path": "raw/identifiability_initial_discovery_r0.json",
+      "sha256": "0bf045d7bdd04a103b1710ab9e58bebf3fc01388cec53d2fe57e19469f6853a2",
+      "bytes": 268817
+    },
+    {
+      "path": "raw/identifiability_audit_r0.json",
+      "sha256": "ae9810a581993fb3a240e9dcb975d1441f2fbe8e32309c5ce20bd0c59a3d5d35",
+      "bytes": 268552
+    },
+    {
+      "path": "raw/identifiability_audit_r1.json",
+      "sha256": "651340e007794b9b509b6873b9660e9b904c32b74a6a62fa54222b5dfa6c9941",
+      "bytes": 268110
+    },
+    {
+      "path": "raw/audit_receipt_r1.json",
+      "sha256": "8dc7f2ebb250f80e487f106237b2971ac888d0f62932ed743b2e8f8122ae2b7f",
+      "bytes": 647
+    },
+    {
+      "path": "code/audit_nozzle.py",
+      "sha256": "ed964fc67d7d98b1b28665df2fbb3bd55a3bd0cff4c1103332d61f64db04103b",
+      "bytes": 18590
+    },
+    {
+      "path": "code/audit_identifiability.py",
+      "sha256": "aeec0f826e197671de4868bd6cdc7c8d2336a7024f76dd36fe91daa7e6732b89",
+      "bytes": 11270
+    },
+    {
+      "path": "audit_gates.json",
+      "sha256": "bc794a515cfa107ae1f32a13689c6eb9593fe6d383358527e4e3dfe418841f04",
+      "bytes": 1026
+    },
+    {
+      "path": "STATUS_KO.md",
+      "sha256": "b5153d5daa548201a0915e1630508951c2c1aef06a0e658c6e5d50faedeb6ddd",
+      "bytes": 9979
+    },
+    {
+      "path": "REPORT_KO.md",
+      "sha256": "0207bd8ecdba6558e800717474e29f86b49241551dd6b15533ca1ca90e7d4fdd",
+      "bytes": 11076
+    },
+    {
+      "path": "raw/document_scope_audit_r1.json",
+      "sha256": "9872254632a755380cdac987756daee861f235b005e6a84aa87ced002b055a43",
+      "bytes": 4061
+    }
+  ],
+  "local_scope_preserved": "Only 06_independent modified; no installation, heavy job, external sending or git operation"
+}

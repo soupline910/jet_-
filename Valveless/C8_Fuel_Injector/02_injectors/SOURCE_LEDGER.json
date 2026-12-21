@@ -1,0 +1,553 @@
+{
+  "schema": "C8_injector_source_ledger_v1",
+  "created_UTC": "2026-10-30T09:36:47.996100+00:00",
+  "hash_scope": "SHA256 of preserved extracted text and tool output, not original publisher PDF/HTML bytes",
+  "basis_inputs": [
+    {
+      "path_relative_to_02_injectors": "../00_basis/DESIGN_SCOPE_KO.md",
+      "sha256": "5832dee1871cb739e0486cb2bf0c98beb9a606aa1a68c2a849bd2eb7c299f2d8",
+      "read_only": true
+    },
+    {
+      "path_relative_to_02_injectors": "../../C7_Fabrication/01_parameters/master.json",
+      "sha256": "8ca402aa73bad6076f3a043d9ae8d182d15407c93b94ac2c8b6397743f480146",
+      "read_only": true
+    },
+    {
+      "path_relative_to_02_injectors": "../../C7_Fabrication/05_systems/SYSTEMS_SPEC_KO.md",
+      "sha256": "d30645385c0909e554f1ece0097b898c0b3c783e5916d54a2ab87195e8b528a8",
+      "read_only": true
+    }
+  ],
+  "sources": [
+    {
+      "source_id": "I01",
+      "title": "O'Keefe B-60-SS current catalog product",
+      "source_role": "primary_manufacturer",
+      "url": "https://catalog.okeefecontrols.com/item/precision-metal-orifices-npt-connections/precision-metal-orifices-npt-hex-nipple/b-60-ss",
+      "retrieved_date_UTC": "2026-10-30",
+      "retrieval_method": "Exa web_fetch_exa",
+      "retrieval_date_is_not_document_publication_date": true,
+      "page_text": "evidence/pages/okeefe_b60.md",
+      "page_text_sha256": "8250888493c242907c98d8fdc4b23527ec4663439eb8725031cf5021dc966eda",
+      "raw_tool_output": "evidence/raw/okeefe_b60.json",
+      "raw_tool_output_sha256": "8d425f631ed4bd4f2f2a71ede1ea920350366afdff8e4a5e48842b3858c18390",
+      "original_PDF_or_HTML_bytes_downloaded": false,
+      "original_document_bytes_sha256": null,
+      "locations": [
+        {
+          "needle": "## Air Flow Notes",
+          "extracted_text_lines": [
+            72
+          ]
+        },
+        {
+          "needle": "## Maximum Operating Pressure",
+          "extracted_text_lines": [
+            38
+          ]
+        },
+        {
+          "needle": "## Air Flow at Pressure - Standard Liters Per Minute (SLPM)",
+          "extracted_text_lines": [
+            104
+          ]
+        },
+        {
+          "needle": "## Flow Data Status",
+          "extracted_text_lines": [
+            124
+          ]
+        }
+      ],
+      "limitations": "Generic published air curve; not an individual delivered-unit certificate. Temperature, fuel approval and max differential/reverse pressure not given."
+    },
+    {
+      "source_id": "I02",
+      "title": "O'Keefe Gas Flow Technical Data",
+      "source_role": "primary_manufacturer",
+      "url": "https://www.okeefecontrols.com/wp-content/uploads/TechBrief-GAS-FLOW-5.18.19.pdf",
+      "retrieved_date_UTC": "2026-10-30",
+      "retrieval_method": "Firecrawl scrape maxAge0; independent web PDF parser",
+      "retrieval_date_is_not_document_publication_date": true,
+      "page_text": "evidence/pages/okeefe_gas.md",
+      "page_text_sha256": "3185d94ed33e5ace7c489019c0d19a6ab6b65147353eea26aa1ae5f90bb58150",
+      "raw_tool_output": "evidence/raw/okeefe_gas.json",
+      "raw_tool_output_sha256": "c793b8e2c67c2fcc414778a6536fddbf94e6623ea31da54988074dbdce6fcebe",
+      "original_PDF_or_HTML_bytes_downloaded": false,
+      "original_document_bytes_sha256": null,
+      "locations": [
+        {
+          "needle": "##### SPECIFIC GRAVITY",
+          "extracted_text_lines": [
+            140
+          ]
+        },
+        {
+          "needle": "# Gas Flow Measurement",
+          "extracted_text_lines": [
+            311
+          ]
+        },
+        {
+          "needle": "## Metal Orifice Air Flow",
+          "extracted_text_lines": [
+            388
+          ]
+        }
+      ],
+      "limitations": "6-page PDF text extraction, not original PDF bytes. Filename2019, technical copyright2021 and chart copyright2003 coexist. Rotameter p3 says14.7psig; standard conditions elsewhere say14.7psia. Preserve inconsistency; disputed sentence excluded."
+    },
+    {
+      "source_id": "I03",
+      "title": "O'Keefe Precision Orifices",
+      "source_role": "primary_manufacturer",
+      "url": "https://www.okeefecontrols.com/precision-orifices/",
+      "retrieved_date_UTC": "2026-10-30",
+      "retrieval_method": "Firecrawl scrape maxAge0",
+      "retrieval_date_is_not_document_publication_date": true,
+      "page_text": "evidence/pages/okeefe_products.md",
+      "page_text_sha256": "edde6e7ada0967aea5d89d59ec63c6b9e9287e6de7f6af539880d678fdcd907c",
+      "raw_tool_output": "evidence/raw/okeefe_products.json",
+      "raw_tool_output_sha256": "b02a80952ad7169dc015931deb7b77d214312fcd504f0485c9bc024be3f8c82d",
+      "original_PDF_or_HTML_bytes_downloaded": false,
+      "original_document_bytes_sha256": null,
+      "locations": [
+        {
+          "needle": "## **Precision Metal Orifices**",
+          "extracted_text_lines": [
+            65
+          ]
+        },
+        {
+          "needle": "## Standard Conditions in Flow Measurement",
+          "extracted_text_lines": [
+            249
+          ]
+        }
+      ],
+      "limitations": "General product and standard-condition descriptions; not a fuel-specific thermal qualification."
+    },
+    {
+      "source_id": "I04",
+      "title": "O'Keefe NPT Hex Nipple catalog price page4",
+      "source_role": "primary_manufacturer",
+      "url": "https://catalog.okeefecontrols.com/viewitems/precision-metal-orifices-npt-connections/precision-metal-orifices-npt-hex-nipple?pagenum=4&pagesize=25",
+      "retrieved_date_UTC": "2026-10-30",
+      "retrieval_method": "Exa web_fetch_exa",
+      "retrieval_date_is_not_document_publication_date": true,
+      "page_text": "evidence/pages/okeefe_price.md",
+      "page_text_sha256": "4128f9b26edb0d205c5a9f72c2cad0c6db3db1221d38bef81b42d985b7f62bbe",
+      "raw_tool_output": "evidence/raw/okeefe_price.json",
+      "raw_tool_output_sha256": "0a0794b439c62fb851e899838e9d3647096ac339b893df32009191a8a0e767dd",
+      "original_PDF_or_HTML_bytes_downloaded": false,
+      "original_document_bytes_sha256": null,
+      "locations": [
+        {
+          "needle": "| B-60-SS |",
+          "extracted_text_lines": [
+            23
+          ]
+        },
+        {
+          "needle": "| B-60-BR |",
+          "extracted_text_lines": [
+            22
+          ]
+        }
+      ],
+      "limitations": "Listed price label only. Currency code, MOQ, stock, calibration surcharge, Korea shipping/tax and quote validity unconfirmed. No current stock or purchase release."
+    },
+    {
+      "source_id": "I05",
+      "title": "STAG AC W031 STD official product",
+      "source_role": "primary_manufacturer",
+      "url": "https://mystag.pl/en/product/stag-ac-w031-std/",
+      "retrieved_date_UTC": "2026-10-30",
+      "retrieval_method": "Exa web_fetch_exa",
+      "retrieval_date_is_not_document_publication_date": true,
+      "page_text": "evidence/pages/stag_w031.md",
+      "page_text_sha256": "0c38d8b0693f2226480994d0d91303728aa8b7fe0b2dcd6d4e4ab0ce1d1c4500",
+      "raw_tool_output": "evidence/raw/stag_w031.json",
+      "raw_tool_output_sha256": "32db3ddbdc4c163f718566f4086c76f003b8598071d5a592c96fcc0eee7afc0f",
+      "original_PDF_or_HTML_bytes_downloaded": false,
+      "original_document_bytes_sha256": null,
+      "locations": [
+        {
+          "needle": "### Gas injector",
+          "extracted_text_lines": [
+            8
+          ]
+        },
+        {
+          "needle": "### Technical materials",
+          "extracted_text_lines": [
+            50
+          ]
+        },
+        {
+          "needle": "| Operating pressure",
+          "extracted_text_lines": [
+            54
+          ]
+        }
+      ],
+      "limitations": "LPG/CNG stated. Pressure basis and maximum-flow reference state/test gas not stated. Automotive application does not qualify pulsejet heat/backpressure."
+    },
+    {
+      "source_id": "I06",
+      "title": "AC W031 STD/BFC official manual",
+      "source_role": "primary_manufacturer",
+      "url": "https://mystag.pl/wp-content/uploads/2026/06/M6M-0219-EAC_20-03-2025-INSTRUKCJA-WTRYSKIWACZA-AC-W031-i-AC-W031-BFC-EAC_PL-EN-RU-ES.pdf",
+      "retrieved_date_UTC": "2026-10-30",
+      "retrieval_method": "Exa web_fetch_exa",
+      "retrieval_date_is_not_document_publication_date": true,
+      "page_text": "evidence/pages/stag_manual.md",
+      "page_text_sha256": "c8f2d915b95757bbe49b205f048f060389a0953cc00908c9f5939d52f9f283d6",
+      "raw_tool_output": "evidence/raw/stag_manual.json",
+      "raw_tool_output_sha256": "73166515a343cc796456a75139dd5405d03d95ead9ab295723e1a958e56b5858",
+      "original_PDF_or_HTML_bytes_downloaded": false,
+      "original_document_bytes_sha256": null,
+      "locations": [
+        {
+          "needle": "| Technical parameters",
+          "extracted_text_lines": [
+            64
+          ]
+        },
+        {
+          "needle": "Installation:",
+          "extracted_text_lines": [
+            101
+          ]
+        }
+      ],
+      "limitations": "Manual filename dated20-03-2025 hosted under2026/06; no newly measured2026 performance inferred. STD vsBFC and nominal12V vsproduct12-16V kept distinct."
+    },
+    {
+      "source_id": "I07",
+      "title": "Danfoss Oil Nozzles EH/ES data sheet",
+      "source_role": "primary_manufacturer",
+      "url": "https://assets.danfoss.com/documents/516894/AI000086447539en-010301.pdf",
+      "retrieved_date_UTC": "2026-10-30",
+      "retrieval_method": "Exa web_fetch_exa",
+      "retrieval_date_is_not_document_publication_date": true,
+      "page_text": "evidence/pages/danfoss_ehes.md",
+      "page_text_sha256": "79dfd4aee4f345cd31bd56bf322e2207ccb17a9fbfc2a2b1c19a456cb9a9a17b",
+      "raw_tool_output": "evidence/raw/danfoss_ehes.json",
+      "raw_tool_output_sha256": "657c68d1ec60af73a1ac8fccd9253b2534d0c87d1670f7a63195c22973707df0",
+      "original_PDF_or_HTML_bytes_downloaded": false,
+      "original_document_bytes_sha256": null,
+      "locations": [
+        {
+          "needle": "### Description",
+          "extracted_text_lines": [
+            8
+          ]
+        },
+        {
+          "needle": "Identification",
+          "extracted_text_lines": [
+            70
+          ]
+        },
+        {
+          "needle": "| OFTEC specification point",
+          "extracted_text_lines": [
+            76
+          ]
+        },
+        {
+          "needle": "| Reference specification point",
+          "extracted_text_lines": [
+            80
+          ]
+        },
+        {
+          "needle": "#### Dimensions & weights",
+          "extracted_text_lines": [
+            157
+          ]
+        }
+      ],
+      "limitations": "Kerosene qualification only.7bar and8bar rating bases have different viscosity/density. Thread drawing and temperature rating not closed in extraction."
+    },
+    {
+      "source_id": "I08",
+      "title": "Danfoss030F6312 design-center product",
+      "source_role": "primary_manufacturer",
+      "url": "https://designcenter.danfoss.com/products/climate-solutions-for-heating/burner-components/oil-nozzles/eh-es/p/030F6312",
+      "retrieved_date_UTC": "2026-10-30",
+      "retrieval_method": "Exa web_fetch_exa",
+      "retrieval_date_is_not_document_publication_date": true,
+      "page_text": "evidence/pages/danfoss_030f6312.md",
+      "page_text_sha256": "2c0caed71adfb3cea8090a0258912cfb64e3ce116258761c743e2dc4b54090ce",
+      "raw_tool_output": "evidence/raw/danfoss_030f6312.json",
+      "raw_tool_output_sha256": "27cd57bce8f9e75b59b8f7ea11d06a0783a12ab48567ef5dae2dc40a7991c8ca",
+      "original_PDF_or_HTML_bytes_downloaded": false,
+      "original_document_bytes_sha256": null,
+      "locations": [
+        {
+          "needle": "### Product specifications",
+          "extracted_text_lines": [
+            12
+          ]
+        },
+        {
+          "needle": "| LE anti-drip valve",
+          "extracted_text_lines": [
+            29
+          ]
+        },
+        {
+          "needle": "| Reference point",
+          "extracted_text_lines": [
+            41
+          ]
+        },
+        {
+          "needle": "| Specification point",
+          "extracted_text_lines": [
+            45
+          ]
+        }
+      ],
+      "limitations": "Comparison SKU only. Ethanol compatibility, price, stock and maximum thermal/pressure envelope not verified. CapacityL/h0.00 displayed is a database field and is not used as physical zero flow."
+    },
+    {
+      "source_id": "I09",
+      "title": "Delavan Combustion Nozzles & Accessories brochure",
+      "source_role": "primary_manufacturer",
+      "url": "https://delavan.fr/wp-content/uploads/2025/02/020425-Combustion-Brochure-Master.pdf",
+      "retrieved_date_UTC": "2026-10-30",
+      "retrieval_method": "Firecrawl scrape maxAge0",
+      "retrieval_date_is_not_document_publication_date": true,
+      "page_text": "evidence/pages/delavan_brochure.md",
+      "page_text_sha256": "32c27604dc5d6c67ea2a55921e814061a5231f9201dad01b6029dfe67ae8a8b0",
+      "raw_tool_output": "evidence/raw/delavan_brochure.json",
+      "raw_tool_output_sha256": "f3350f6b79bc59dd9bf5dfba839f6c7ba96a49b945b6670259eb6aaacd6bf970",
+      "original_PDF_or_HTML_bytes_downloaded": false,
+      "original_document_bytes_sha256": null,
+      "locations": [
+        {
+          "needle": "#### SNA",
+          "extracted_text_lines": [
+            1326
+          ]
+        },
+        {
+          "needle": "| Siphon Nozzle Capacity Chart",
+          "extracted_text_lines": [
+            1368
+          ]
+        },
+        {
+          "needle": "| 30609-005",
+          "extracted_text_lines": [
+            1374
+          ]
+        },
+        {
+          "needle": "***30609",
+          "extracted_text_lines": [
+            1380
+          ]
+        },
+        {
+          "needle": "***30610",
+          "extracted_text_lines": [
+            1382
+          ]
+        }
+      ],
+      "limitations": "29-page PDF text extraction. SNA is extracted page-segment17; physical printed page was not visually verified. SNA chart test-liquid properties, CFM reference, SMD and backpressure map unspecified."
+    },
+    {
+      "source_id": "I10",
+      "title": "Delavan SNA official product",
+      "source_role": "primary_manufacturer",
+      "url": "https://delavan.com/products/sna-nozzle/",
+      "retrieved_date_UTC": "2026-10-30",
+      "retrieval_method": "Firecrawl scrape maxAge0",
+      "retrieval_date_is_not_document_publication_date": true,
+      "page_text": "evidence/pages/delavan_sna.md",
+      "page_text_sha256": "42e7143efc1c0800e8310ffd9565eb6cd5032c702a2cc5c8c862a7cf86fb8afc",
+      "raw_tool_output": "evidence/raw/delavan_sna.json",
+      "raw_tool_output_sha256": "855d5ff6f146fb393aecff5e1802e1a0453da9daecfed4b4335be261ae623a1f",
+      "original_PDF_or_HTML_bytes_downloaded": false,
+      "original_document_bytes_sha256": null,
+      "locations": [
+        {
+          "needle": "# SNA",
+          "extracted_text_lines": [
+            1
+          ]
+        },
+        {
+          "needle": "The Siphon Type",
+          "extracted_text_lines": [
+            3
+          ]
+        },
+        {
+          "needle": "- The air compressor",
+          "extracted_text_lines": [
+            7
+          ]
+        }
+      ],
+      "limitations": "Qualitative spray and minimum10% compressor margin; no numerical droplet-size/thermal/fuel compatibility guarantee."
+    },
+    {
+      "source_id": "I11",
+      "title": "Bosch NGI2 natural-gas injector",
+      "source_role": "primary_manufacturer",
+      "url": "https://www.bosch-mobility.com/en/solutions/valves/natural-gas-injector/",
+      "retrieved_date_UTC": "2026-10-30",
+      "retrieval_method": "Firecrawl scrape maxAge0",
+      "retrieval_date_is_not_document_publication_date": true,
+      "page_text": "evidence/pages/bosch_ngi.md",
+      "page_text_sha256": "3adbd6937453d6b126cd6e07d82582f8e814ffeae145dc9f77f62d6bae36188d",
+      "raw_tool_output": "evidence/raw/bosch_ngi.json",
+      "raw_tool_output_sha256": "a9967123b4a8c03fd906f8d2b5e7bb80a0029d44abb20f25d2e9e2000fdb7ba9",
+      "original_PDF_or_HTML_bytes_downloaded": false,
+      "original_document_bytes_sha256": null,
+      "locations": [
+        {
+          "needle": "### Technical data",
+          "extracted_text_lines": [
+            79
+          ]
+        },
+        {
+          "needle": "#### Rail pressure",
+          "extracted_text_lines": [
+            93
+          ]
+        },
+        {
+          "needle": "#### Gaseous fuels",
+          "extracted_text_lines": [
+            97
+          ]
+        }
+      ],
+      "limitations": "Natural gas only, not LPG. Rail pressure explicitlyabsolute; CH4 massflow7.7kg/h reference conditions not stated. Excluded as propane SKU."
+    },
+    {
+      "source_id": "I12",
+      "title": "AMAL atmospheric injectors manufacturer technical page",
+      "source_role": "primary_manufacturer",
+      "url": "https://amalcarb.co.uk/technical/amal-atmospheric-injectors",
+      "retrieved_date_UTC": "2026-10-30",
+      "retrieval_method": "Exa web_fetch_exa",
+      "retrieval_date_is_not_document_publication_date": true,
+      "page_text": "evidence/pages/amal.md",
+      "page_text_sha256": "4f5802765e2b8ac633edcc2c359dcd3f6254db121c96b9a339091a797de8cd8e",
+      "raw_tool_output": "evidence/raw/amal.json",
+      "raw_tool_output_sha256": "34fe1509ccccb28e997bed118355bb4f6fa784c594b9203fdbf601a6b47c5dac",
+      "original_PDF_or_HTML_bytes_downloaded": false,
+      "original_document_bytes_sha256": null,
+      "locations": [
+        {
+          "needle": "### Burner Systems",
+          "extracted_text_lines": [
+            19
+          ]
+        },
+        {
+          "needle": "### Propane and butane injectors",
+          "extracted_text_lines": [
+            23
+          ]
+        },
+        {
+          "needle": "### Injector selection",
+          "extracted_text_lines": [
+            35
+          ]
+        }
+      ],
+      "limitations": "Calibrated LPG burner mixer with choke/venturi; not a C7 drop-in jet. Full table is images absent from text; no image-table numbers inferred."
+    },
+    {
+      "source_id": "I13",
+      "title": "Danfoss current oil-nozzles category",
+      "source_role": "primary_manufacturer",
+      "url": "https://www.danfoss.com/en/products/dhs/spray-and-burner-technologies/premium-fuel-burner-components-for-residential-heating-systems/oil-nozzles/",
+      "retrieved_date_UTC": "2026-10-30",
+      "retrieval_method": "Firecrawl scrape maxAge0",
+      "retrieval_date_is_not_document_publication_date": true,
+      "page_text": "evidence/pages/danfoss_oil.md",
+      "page_text_sha256": "bcd68f86e35e44611bd50b1d671a423571527afe1b6120d28a6f203c41d0f934",
+      "raw_tool_output": "evidence/raw/danfoss_oil.json",
+      "raw_tool_output_sha256": "62cbe77d25c982e262c6d179df7fbc79ed308b853b1a94f7f8aa1a2e5f9aee27",
+      "original_PDF_or_HTML_bytes_downloaded": false,
+      "original_document_bytes_sha256": null,
+      "locations": [
+        {
+          "needle": "# Oil nozzles",
+          "extracted_text_lines": [
+            3,
+            31
+          ]
+        },
+        {
+          "needle": "We produce nozzles",
+          "extracted_text_lines": [
+            35
+          ]
+        }
+      ],
+      "limitations": "Manufacturer family/product existence; not all catalog families share one reference rating."
+    }
+  ],
+  "supplementary": [
+    {
+      "name": "okeefe_pdf_secondary_parser",
+      "file": "evidence/raw/okeefe_pdf_secondary_parser.json",
+      "sha256": "d1a7747c8981aeeccfae3cf2819f84dc5cde82d8350b229408fc849f36cc32c1",
+      "design_evidence": true,
+      "note": null
+    },
+    {
+      "name": "okeefe_page3_screenshot_placeholder",
+      "file": "evidence/raw/okeefe_page3_screenshot_placeholder.json",
+      "sha256": "e0003f9d571e8dedb30a47a0738ec513d603dd40e788fc196cd45616edd2dd5a",
+      "design_evidence": false,
+      "note": "Screenshot response is text placeholder only, not visual verification"
+    },
+    {
+      "name": "firecrawl_credit_error",
+      "file": "evidence/raw/firecrawl_credit_error.json",
+      "sha256": "5e52a56d9f237719b50ad7ff537ba8b0046a495cb4ad75606dbe2107ac5995a6",
+      "design_evidence": false,
+      "note": null
+    },
+    {
+      "name": "tavily_auth_error",
+      "file": "evidence/raw/tavily_auth_error.json",
+      "sha256": "8924589351df92233eeca2011cbd42a1c340b4ff7a9f29c2ee8991e3d15e0794",
+      "design_evidence": false,
+      "note": null
+    },
+    {
+      "name": "acumen",
+      "file": "evidence/raw/acumen.json",
+      "sha256": "794f25593b27ca7b997210d7788d1aa3ae9ea4458f5ce96f879aa9b1ea2676ec",
+      "design_evidence": false,
+      "note": null
+    }
+  ],
+  "source_inconsistency_resolution": {
+    "id": "E-PUNIT-01",
+    "source_id": "I02",
+    "issue": "p3Rotameter outlet14.7psig conflicts with14.7psia standard state and atmospheric exhaust",
+    "independent_parser_also_returns_psig": true,
+    "original_visual_letter_confirmed": false,
+    "benchmark_downstream_pressure_basis": "14.7psia fromI01/I03 andI02p2 standard/outlet context; disputed rotameter sentence excluded",
+    "raw_source_modified": false,
+    "manufacturer_clarification_obtained": false
+  },
+  "current_availability_limit": "A catalog listing is not proof of Korean stock or lead time. No supplier was contacted."
+}

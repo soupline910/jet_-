@@ -1,0 +1,570 @@
+{
+  "engine": "Valved",
+  "recorded_utc": "2026-10-23T16:26:59.635546+00:00",
+  "execution": "COMPLETED",
+  "owner_scope": "engine C6 except geometry/ and independent_checks/; Shared owned by root",
+  "scope": "initial campaign report complete with scoped numerical FAIL/PASS and blocked physical branches, not engine validation",
+  "baseline_commit": "4074f119b0a5ab248ac49bd7eab3a0234c9f9a41",
+  "status_table_sha256": "39a583c4fd2dc1e49c6960930ba78210eee69bb8d77ecd323dddf51e4369a549",
+  "status_nodes": 18,
+  "nonterminal_nodes": [],
+  "owned_evidence_files": [
+    {
+      "path": "Valved/C6_Verification/ENERGY_AND_COUPLING_AUDIT_KO.md",
+      "bytes": 8994,
+      "sha256": "3925bf9540dec9f4500ec00f68e70a39140f605a95f500235a7b05dbd72631b3"
+    },
+    {
+      "path": "Valved/C6_Verification/REPORT_KO.md",
+      "bytes": 13290,
+      "sha256": "ae745e496bde123f34d6ada787beb6930751fb6c4035cac4116f3aa19ebe1865"
+    },
+    {
+      "path": "Valved/C6_Verification/historical_gates/c5_integrated_gate_results.json",
+      "bytes": 12946,
+      "sha256": "cd9ba8e3c0b37019f501b36e42157e3a24683d03f9fe7ff877c9a3ed8e16616e"
+    },
+    {
+      "path": "Valved/C6_Verification/hypothesis_ledger.json",
+      "bytes": 3437,
+      "sha256": "11b6ebb512d1f6bc225ddfdc9588d8683433f7913bf44ffeca64963e4b91ae55"
+    },
+    {
+      "path": "Valved/C6_Verification/input_ledger.json",
+      "bytes": 14218,
+      "sha256": "5072554e07c5db28123871f22dca559196e3c40c2f316799de1e6e81c8cd2cd9"
+    },
+    {
+      "path": "Valved/C6_Verification/logs/dt_half_primary_replay.log",
+      "bytes": 119,
+      "sha256": "954ef5cb0395eb5bae052d3ec01e753ed051f6860c73a09e274b0f72763a4869"
+    },
+    {
+      "path": "Valved/C6_Verification/logs/lightweight_command_events.json",
+      "bytes": 1128,
+      "sha256": "c2b5d0672e763803f10ec045dd88e0a0c08c46ce32f454778cc1a06ed368aa8d"
+    },
+    {
+      "path": "Valved/C6_Verification/logs/lightweight_cost_ledger.json",
+      "bytes": 2979,
+      "sha256": "bae643c6543d82f7f9d830433782d46b539520f4627b77dddec30b64405d43af"
+    },
+    {
+      "path": "Valved/C6_Verification/logs/matched_cold_1d_joint_cost_receipt.json",
+      "bytes": 262,
+      "sha256": "61d045ae0bbacf940df76e6966018f112403abcbd1bbaf18dbefb69be04def55"
+    },
+    {
+      "path": "Valved/C6_Verification/logs/matched_cold_1d_replay.log",
+      "bytes": 659,
+      "sha256": "815e135c52aabde4bd9ce8f62656055444e065b33c98b79d3d852547aa2fdae6"
+    },
+    {
+      "path": "Valved/C6_Verification/logs/outer8_primary_replay.log",
+      "bytes": 119,
+      "sha256": "11437a63869b18e483513df4dbf3a23db97a58b4f7902992030c9a119693d344"
+    },
+    {
+      "path": "Valved/C6_Verification/logs/thermal_cli_joint_cost_receipt.json",
+      "bytes": 292,
+      "sha256": "57377458cbeb21128297d6d5bc6fb3f1c6a63030d22e23101f9335847bcf5720"
+    },
+    {
+      "path": "Valved/C6_Verification/logs/thermal_full_p5_recomputed.log",
+      "bytes": 1412,
+      "sha256": "d0904d4dfb5312332a5195bd2acc3c82e1c85578525df351ea6e67895ad2df09"
+    },
+    {
+      "path": "Valved/C6_Verification/postprocess/C6_case_summary.json",
+      "bytes": 6367,
+      "sha256": "421722953358c732c1b9ed6a2b358a6dd8c4eb060e885386f825c31bca6462c5"
+    },
+    {
+      "path": "Valved/C6_Verification/postprocess/coarse_raw_archive_hashes.json",
+      "bytes": 631408,
+      "sha256": "47f8f7adf62f7176a096960677166eeb5aa7d43dc60980641fe5d229ecc5d0b8"
+    },
+    {
+      "path": "Valved/C6_Verification/postprocess/coarse_raw_replay.csv",
+      "bytes": 157605,
+      "sha256": "476f1567eff00a341f83c2e522b6274296c257e7d02a64a6d027db785555b3aa"
+    },
+    {
+      "path": "Valved/C6_Verification/postprocess/coarse_raw_replay_summary.json",
+      "bytes": 1643,
+      "sha256": "ea5bd547b898f35c698ad20c053cef713684ff2f40f2f9c7f22a1035a09648b6"
+    },
+    {
+      "path": "Valved/C6_Verification/postprocess/dt_half/coarse_raw_archive_hashes.json",
+      "bytes": 455144,
+      "sha256": "ab0da143ecda6e6c40af368a5527c14e3920fa7277f855a85364623f02205fc6"
+    },
+    {
+      "path": "Valved/C6_Verification/postprocess/dt_half/coarse_raw_replay.csv",
+      "bytes": 192349,
+      "sha256": "79c97e7841ed8ab2ff007efff8421e605d33210325a52d9833ec01fa6c131bf1"
+    },
+    {
+      "path": "Valved/C6_Verification/postprocess/dt_half/coarse_raw_replay_summary.json",
+      "bytes": 2112,
+      "sha256": "ba6bccf6e32b81041e688c5217c3cbfdf27781508911f6cc927364b9594871f6"
+    },
+    {
+      "path": "Valved/C6_Verification/postprocess/dt_half/execution_manifest.json",
+      "bytes": 3775,
+      "sha256": "2167043e6054381c5da2a1a2d65c016241618ac25c5de269b9e552d5b896b298"
+    },
+    {
+      "path": "Valved/C6_Verification/postprocess/dt_half/finite_window_contract_consistent_v2.csv",
+      "bytes": 713,
+      "sha256": "f7628809efacb0f8de0360e5385508e7af81c37cb1071633a62b39266b414983"
+    },
+    {
+      "path": "Valved/C6_Verification/postprocess/dt_half/finite_window_diagnostics.csv",
+      "bytes": 937,
+      "sha256": "0082e9a852a8b42035043e2828d251cdbcfd9b7f648ba0d8310b27d4f30d3592"
+    },
+    {
+      "path": "Valved/C6_Verification/postprocess/dt_half/initialization_serialization_replay.json",
+      "bytes": 517,
+      "sha256": "29c67c2134288b74952088eeb29d25176f31b3ef03710286ab8535c4d624850b"
+    },
+    {
+      "path": "Valved/C6_Verification/postprocess/dt_half/source_ledger.json",
+      "bytes": 4445,
+      "sha256": "81833031fb5e1dea92ddc074b3287af469951ccc8f043560075c408bef0dc26e"
+    },
+    {
+      "path": "Valved/C6_Verification/postprocess/exact_coarse/coarse_raw_archive_hashes.json",
+      "bytes": 465159,
+      "sha256": "485c1aedc9b899debd356dc6bf8d51595e326406aa51ab1df4569e01dbda4601"
+    },
+    {
+      "path": "Valved/C6_Verification/postprocess/exact_coarse/coarse_raw_replay.csv",
+      "bytes": 192374,
+      "sha256": "11a5e12b6ebb4c7ebe703aeefc426943e81e1b96f25afcdfa7fa9bca7513bf79"
+    },
+    {
+      "path": "Valved/C6_Verification/postprocess/exact_coarse/coarse_raw_replay_summary.json",
+      "bytes": 2117,
+      "sha256": "ee7a65cb69acf371d53829d4e76307f175a21bfda6cebf990870d5142ab6b951"
+    },
+    {
+      "path": "Valved/C6_Verification/postprocess/exact_coarse/execution_manifest.json",
+      "bytes": 3790,
+      "sha256": "856007ab16e643379ac8303a9a2782598361db79816bb3fa4f5f575349b9e9d7"
+    },
+    {
+      "path": "Valved/C6_Verification/postprocess/exact_coarse/finite_window_contract_consistent_v2.csv",
+      "bytes": 714,
+      "sha256": "f5e1d58222fb93ca09157bffce492a1f6732ed2df7b7527feecbacd4a4482061"
+    },
+    {
+      "path": "Valved/C6_Verification/postprocess/exact_coarse/finite_window_diagnostics.csv",
+      "bytes": 656,
+      "sha256": "a4414e7317459a6a607d60bb530d9ca38a279941016ba2bd14e694598246a5e1"
+    },
+    {
+      "path": "Valved/C6_Verification/postprocess/exact_coarse/initialization_serialization_replay.json",
+      "bytes": 517,
+      "sha256": "29c67c2134288b74952088eeb29d25176f31b3ef03710286ab8535c4d624850b"
+    },
+    {
+      "path": "Valved/C6_Verification/postprocess/exact_coarse/saved_field_comparison.json",
+      "bytes": 1062,
+      "sha256": "8e2d2a697ac5355f90ea9b8c1ea761d6ba094826102f3327f9cf6597d3c87605"
+    },
+    {
+      "path": "Valved/C6_Verification/postprocess/exact_coarse/saved_field_comparison_hashes.json",
+      "bytes": 591356,
+      "sha256": "0b15508c9fa8e6dab3637e90a38ebfd93e1f9ed09743d6f3e14e77a8b1102cb1"
+    },
+    {
+      "path": "Valved/C6_Verification/postprocess/exact_coarse/source_ledger.json",
+      "bytes": 4445,
+      "sha256": "81833031fb5e1dea92ddc074b3287af469951ccc8f043560075c408bef0dc26e"
+    },
+    {
+      "path": "Valved/C6_Verification/postprocess/execution_manifest.json",
+      "bytes": 6895,
+      "sha256": "fa4a4b0c288a0e099123587273e54cec9a2fbab984696494768d78092549a4b9"
+    },
+    {
+      "path": "Valved/C6_Verification/postprocess/finite_window_contract_consistent_v2.csv",
+      "bytes": 714,
+      "sha256": "f5e1d58222fb93ca09157bffce492a1f6732ed2df7b7527feecbacd4a4482061"
+    },
+    {
+      "path": "Valved/C6_Verification/postprocess/finite_window_diagnostics.csv",
+      "bytes": 656,
+      "sha256": "a4414e7317459a6a607d60bb530d9ca38a279941016ba2bd14e694598246a5e1"
+    },
+    {
+      "path": "Valved/C6_Verification/postprocess/finite_window_normalization_audit.json",
+      "bytes": 2389,
+      "sha256": "6d104d2edc3bd64bf43826b99b30b9008f9c21e9da5038bf855cfa190d4817c0"
+    },
+    {
+      "path": "Valved/C6_Verification/postprocess/handoff_and_bank_storage_replay.json",
+      "bytes": 1833,
+      "sha256": "cc511349a8acbcfc8f5cdee5b6fb00118ff2eecf3f74ccaa773a5ba3daa0cc69"
+    },
+    {
+      "path": "Valved/C6_Verification/postprocess/historical_gates/c5_integrated_gate_results.json",
+      "bytes": 12946,
+      "sha256": "cd9ba8e3c0b37019f501b36e42157e3a24683d03f9fe7ff877c9a3ed8e16616e"
+    },
+    {
+      "path": "Valved/C6_Verification/postprocess/initial_rho_source_reconstruction.json",
+      "bytes": 950,
+      "sha256": "a248aadaf1d0f4b07df01a22ab31a3cc343aabe5eea03216fde7c9cfafda7dd6"
+    },
+    {
+      "path": "Valved/C6_Verification/postprocess/initialization_serialization_replay.json",
+      "bytes": 517,
+      "sha256": "29c67c2134288b74952088eeb29d25176f31b3ef03710286ab8535c4d624850b"
+    },
+    {
+      "path": "Valved/C6_Verification/postprocess/low_order/analytic_verification.json",
+      "bytes": 2206,
+      "sha256": "dadd298f3ce980ebcae7a26c7b127f65c3b94d2b8e3bfbcc0d8b5f4888f3e58a"
+    },
+    {
+      "path": "Valved/C6_Verification/postprocess/low_order/minimum_change_fixed_open_mesh.json",
+      "bytes": 103898,
+      "sha256": "d75149a38e1e59831c06f5c62dd7a760f2f13505a939bd685e4d928d6d3b3e04"
+    },
+    {
+      "path": "Valved/C6_Verification/postprocess/low_order/minimum_change_fixed_open_recomputed.csv",
+      "bytes": 9281884,
+      "sha256": "f107122184aee1bb092c62fa7829fc567c62ccb8481f95f2b2f539476548f602"
+    },
+    {
+      "path": "Valved/C6_Verification/postprocess/low_order/minimum_change_fixed_open_recomputed.npz",
+      "bytes": 52813,
+      "sha256": "6116f5c768a0076a6c49f61fff66b03a74c5ce5083f71e76861c6e1fde498a36"
+    },
+    {
+      "path": "Valved/C6_Verification/postprocess/low_order/minimum_change_fixed_open_recomputed_summary.json",
+      "bytes": 1455,
+      "sha256": "4f25b45b5d4c265fc5a595979eae14dd15cf985f3c01315d649878894161709a"
+    },
+    {
+      "path": "Valved/C6_Verification/postprocess/low_order/mode_transfer_recomputed.csv",
+      "bytes": 3861,
+      "sha256": "6d2ad4f580ab80f7e63806e88b902e252ab43653400486bf96c6251e6399dabd"
+    },
+    {
+      "path": "Valved/C6_Verification/postprocess/matched_cold_1d/dt1us.csv",
+      "bytes": 10539225,
+      "sha256": "357ce25a3c9c6499cb92c76349353e01f48f04e9d507585542b974b10f32921c"
+    },
+    {
+      "path": "Valved/C6_Verification/postprocess/matched_cold_1d/dt1us.npz",
+      "bytes": 110870,
+      "sha256": "d11f7ecce04fcb583abb04c908f3917fa83090dbee9fbd0d12ba96b5766b7b2b"
+    },
+    {
+      "path": "Valved/C6_Verification/postprocess/matched_cold_1d/dt2us.csv",
+      "bytes": 5260609,
+      "sha256": "e2e98d11a810bc8165123cd77a558614d3fd1817fb5b394de424744a0fd38e13"
+    },
+    {
+      "path": "Valved/C6_Verification/postprocess/matched_cold_1d/dt2us.npz",
+      "bytes": 56050,
+      "sha256": "78ffd14705e0912673efc6d9447ae14c4295eb77cf766c4c3a26658f5d35888e"
+    },
+    {
+      "path": "Valved/C6_Verification/postprocess/matched_cold_1d/execution_manifest.json",
+      "bytes": 4589,
+      "sha256": "5f2dd25e471f81dcf052cde8e9f40f579a2a3e67a07fc0761c48c23cd57a9226"
+    },
+    {
+      "path": "Valved/C6_Verification/postprocess/matched_cold_1d/mesh.json",
+      "bytes": 99893,
+      "sha256": "3ae35e628afa3fa8cf8982844f8e72be7a83ee7298cfebbc750b7e5521e1c327"
+    },
+    {
+      "path": "Valved/C6_Verification/postprocess/matched_cold_1d/predeclared_contract.json",
+      "bytes": 722,
+      "sha256": "4276b7918bea1dd6e772a8d0625f54b99d63597d1c69ffd103f7b03ed10e1b0d"
+    },
+    {
+      "path": "Valved/C6_Verification/postprocess/native_RR_source_audit.json",
+      "bytes": 828,
+      "sha256": "fd3d2069b4cd7e0a82c0e1dd35a4e11e1efd84fde09e893e8337c9e7a212f46e"
+    },
+    {
+      "path": "Valved/C6_Verification/postprocess/outer8/coarse_raw_archive_hashes.json",
+      "bytes": 453141,
+      "sha256": "9ef324ca90dfd7288304fe96c784f3b5744ec23f40341750dc9246cce447dc74"
+    },
+    {
+      "path": "Valved/C6_Verification/postprocess/outer8/coarse_raw_replay.csv",
+      "bytes": 190787,
+      "sha256": "934cf8ee673949353b50bdc14538af25bd9126ba25a771acf644e03456624c3b"
+    },
+    {
+      "path": "Valved/C6_Verification/postprocess/outer8/coarse_raw_replay_summary.json",
+      "bytes": 2118,
+      "sha256": "a2054962291e7b3aabd05ae95341cb33b7d9a490b4b07827969ceb57a1fef02d"
+    },
+    {
+      "path": "Valved/C6_Verification/postprocess/outer8/execution_manifest.json",
+      "bytes": 3779,
+      "sha256": "ebdd7f2d9914082d904708f84b3e26fb1756df1c9921d2d5dd1b4da3ff0bff25"
+    },
+    {
+      "path": "Valved/C6_Verification/postprocess/outer8/finite_window_contract_consistent_v2.csv",
+      "bytes": 715,
+      "sha256": "5e5b8800541c9f1d2d5ae6c6a1c696ab2a4a1e8eaf6b2e8c34eca73a12dbad5b"
+    },
+    {
+      "path": "Valved/C6_Verification/postprocess/outer8/finite_window_diagnostics.csv",
+      "bytes": 939,
+      "sha256": "001ec8fa98ee0da17d0f2409dbf09ab3fef8cabcdd00d50299691d92e7173c83"
+    },
+    {
+      "path": "Valved/C6_Verification/postprocess/outer8/initialization_serialization_replay.json",
+      "bytes": 517,
+      "sha256": "29c67c2134288b74952088eeb29d25176f31b3ef03710286ab8535c4d624850b"
+    },
+    {
+      "path": "Valved/C6_Verification/postprocess/outer8/source_ledger.json",
+      "bytes": 4445,
+      "sha256": "81833031fb5e1dea92ddc074b3287af469951ccc8f043560075c408bef0dc26e"
+    },
+    {
+      "path": "Valved/C6_Verification/postprocess/retry_finite_window_comparison.json",
+      "bytes": 3259,
+      "sha256": "e57503be812675e9de34b50fad21eda23a0016ff3803a2f8ea726bfc37e01cc2"
+    },
+    {
+      "path": "Valved/C6_Verification/postprocess/source_h_form_v2/coarse_raw_archive_hashes.json",
+      "bytes": 631408,
+      "sha256": "47f8f7adf62f7176a096960677166eeb5aa7d43dc60980641fe5d229ecc5d0b8"
+    },
+    {
+      "path": "Valved/C6_Verification/postprocess/source_h_form_v2/coarse_raw_replay.csv",
+      "bytes": 174092,
+      "sha256": "38e8799857ddb4db117a621b05837e7ea62b262b26274b28aaf366add09b26bf"
+    },
+    {
+      "path": "Valved/C6_Verification/postprocess/source_h_form_v2/coarse_raw_replay_summary.json",
+      "bytes": 2030,
+      "sha256": "f71e0b09afb58b2b9d878070e5448ee233cfdc4189ba3c420513527d3d0f1725"
+    },
+    {
+      "path": "Valved/C6_Verification/postprocess/source_h_form_v2/execution_manifest.json",
+      "bytes": 3613,
+      "sha256": "f8a18fee8e23568719cf0d8debb8236a0f9c41423a8e44cbff05db37e2af1c8f"
+    },
+    {
+      "path": "Valved/C6_Verification/postprocess/source_h_form_v2/finite_window_contract_consistent_v2.csv",
+      "bytes": 714,
+      "sha256": "f5e1d58222fb93ca09157bffce492a1f6732ed2df7b7527feecbacd4a4482061"
+    },
+    {
+      "path": "Valved/C6_Verification/postprocess/source_h_form_v2/finite_window_diagnostics.csv",
+      "bytes": 656,
+      "sha256": "a4414e7317459a6a607d60bb530d9ca38a279941016ba2bd14e694598246a5e1"
+    },
+    {
+      "path": "Valved/C6_Verification/postprocess/source_h_form_v2/initialization_serialization_replay.json",
+      "bytes": 517,
+      "sha256": "29c67c2134288b74952088eeb29d25176f31b3ef03710286ab8535c4d624850b"
+    },
+    {
+      "path": "Valved/C6_Verification/postprocess/source_h_form_v2/source_ledger.json",
+      "bytes": 4445,
+      "sha256": "81833031fb5e1dea92ddc074b3287af469951ccc8f043560075c408bef0dc26e"
+    },
+    {
+      "path": "Valved/C6_Verification/postprocess/source_ledger.json",
+      "bytes": 4445,
+      "sha256": "81833031fb5e1dea92ddc074b3287af469951ccc8f043560075c408bef0dc26e"
+    },
+    {
+      "path": "Valved/C6_Verification/postprocess/thermal_conditional/analytic_equation_checks.json",
+      "bytes": 1098,
+      "sha256": "04388c54bb655d7adff0e35cdd48ef98309d06a707d3409d1d52c5d94a9ad224"
+    },
+    {
+      "path": "Valved/C6_Verification/postprocess/thermal_conditional/bulk_residence_scenarios.csv",
+      "bytes": 3530,
+      "sha256": "501a881d2dc68a8a3e4f3593367a20189db3d822929f955144c34bbd40b2bf77"
+    },
+    {
+      "path": "Valved/C6_Verification/postprocess/thermal_conditional/chemical_energy_scenarios.csv",
+      "bytes": 42827,
+      "sha256": "f861c2ec14eb6dea34a18f87cee521c7b1245eb0e0ac53a94b74901e5dfb3fd5"
+    },
+    {
+      "path": "Valved/C6_Verification/postprocess/thermal_conditional/delay_phase_scenarios.csv",
+      "bytes": 2868,
+      "sha256": "1e8d72cba67da648007d163e3cc9ff3f9585d5f0139d8baa112dc9855f246478"
+    },
+    {
+      "path": "Valved/C6_Verification/postprocess/thermal_conditional/evaporation_scenarios.csv",
+      "bytes": 3079,
+      "sha256": "1e8978bea5de858d32b7a800e5680aa904879775703df6c318b893387ae04458"
+    },
+    {
+      "path": "Valved/C6_Verification/postprocess/thermal_conditional/summary_recomputed.json",
+      "bytes": 1230,
+      "sha256": "64e8cbda4c2034ad11ec7b75d6efe554dfa392d8e1c079d653d5114e9ea72b7e"
+    },
+    {
+      "path": "Valved/C6_Verification/postprocess/thermal_conditional/thermal_penetration_reference.csv",
+      "bytes": 2968,
+      "sha256": "fc655af83027089bddc47506c0a21189bfd496fd224bef864147763db32fce39"
+    },
+    {
+      "path": "Valved/C6_Verification/postprocess/thermal_conditional/thermal_scenarios.csv",
+      "bytes": 241005,
+      "sha256": "2a83bc2eadfb235bf57b09027e076853787ecc69be5d3acceb1ed357d645ae6e"
+    },
+    {
+      "path": "Valved/C6_Verification/postprocess/thermal_conditional/thermal_source_budget_screen.csv",
+      "bytes": 807848,
+      "sha256": "07cd2371f670bdd30751730f417c23bca72035ac7f9a186d8b29c66173ba9d8f"
+    },
+    {
+      "path": "Valved/C6_Verification/postprocess/thermal_full_p5_recomputed/A_heat_source_replay.json",
+      "bytes": 5686,
+      "sha256": "7f76f1ac1fb86e84c5888ede7be3e941e19a48ed41ed07dfbe6338543e433835"
+    },
+    {
+      "path": "Valved/C6_Verification/postprocess/thermal_full_p5_recomputed/bulk_residence_scenarios.csv",
+      "bytes": 5146,
+      "sha256": "ee5972bdffcdc483cdb6c27842dc473c13b26111f99972ef620b54dd3348d3f1"
+    },
+    {
+      "path": "Valved/C6_Verification/postprocess/thermal_full_p5_recomputed/chemical_energy_scenarios.csv",
+      "bytes": 42827,
+      "sha256": "f861c2ec14eb6dea34a18f87cee521c7b1245eb0e0ac53a94b74901e5dfb3fd5"
+    },
+    {
+      "path": "Valved/C6_Verification/postprocess/thermal_full_p5_recomputed/delay_phase_scenarios.csv",
+      "bytes": 2868,
+      "sha256": "1e8d72cba67da648007d163e3cc9ff3f9585d5f0139d8baa112dc9855f246478"
+    },
+    {
+      "path": "Valved/C6_Verification/postprocess/thermal_full_p5_recomputed/evaporation_scenarios.csv",
+      "bytes": 3079,
+      "sha256": "1e8978bea5de858d32b7a800e5680aa904879775703df6c318b893387ae04458"
+    },
+    {
+      "path": "Valved/C6_Verification/postprocess/thermal_full_p5_recomputed/inputs_snapshot.json",
+      "bytes": 38985,
+      "sha256": "4e4dd6fc18fb88a819ade5649f6b9142e15f6aae8a15ea4db25787c784c6cfc2"
+    },
+    {
+      "path": "Valved/C6_Verification/postprocess/thermal_full_p5_recomputed/run_manifest.json",
+      "bytes": 2116,
+      "sha256": "4821e46980363dad3a7c8d8e9dbf9ee2cf317570ffac83cf10808fc95d2ec151"
+    },
+    {
+      "path": "Valved/C6_Verification/postprocess/thermal_full_p5_recomputed/summary.json",
+      "bytes": 1230,
+      "sha256": "4a86a8734d427dbbb87a62d191543cf02cb59d85915817199a17d360ce7dea4c"
+    },
+    {
+      "path": "Valved/C6_Verification/postprocess/thermal_full_p5_recomputed/thermal_penetration_reference.csv",
+      "bytes": 3623,
+      "sha256": "94d2752e6e11724393bd5709a191a5d40f2d15599fe5729e2b96277434ca72da"
+    },
+    {
+      "path": "Valved/C6_Verification/postprocess/thermal_full_p5_recomputed/thermal_scenarios.csv",
+      "bytes": 361090,
+      "sha256": "66960b5ef0d5e2b34fbb4c766030adc5c56eedfd4a7e298abaa75ed03bc3b8e6"
+    },
+    {
+      "path": "Valved/C6_Verification/postprocess/thermal_full_p5_recomputed/thermal_source_budget_screen.csv",
+      "bytes": 1211052,
+      "sha256": "b1e06ced3a17ade2dade461b2a8d874bc2267a99f2883726c05eefa298709566"
+    },
+    {
+      "path": "Valved/C6_Verification/postprocess/thermal_full_p5_recomputed/verification.json",
+      "bytes": 1098,
+      "sha256": "04388c54bb655d7adff0e35cdd48ef98309d06a707d3409d1d52c5d94a9ad224"
+    },
+    {
+      "path": "Valved/C6_Verification/postprocess/valve_modal_recomputed.json",
+      "bytes": 964,
+      "sha256": "6a95c809f5ec7ccb60afa03015edcd11503af83f32be4758b34a235d53a41c72"
+    },
+    {
+      "path": "Valved/C6_Verification/qoi_contracts/finite_window_normalization_addendum_v1.json",
+      "bytes": 727,
+      "sha256": "4867fdb341445b7668b89bcd7746b2b37cee5d62a07eea49edb34a47543f4fc5"
+    },
+    {
+      "path": "Valved/C6_Verification/qoi_contracts/h_form_storage_addendum_v1.json",
+      "bytes": 786,
+      "sha256": "cd1d0f43880d3c1b176e4fea865d66a338b6b377cefe87ccef111bdd02c40c3a"
+    },
+    {
+      "path": "Valved/C6_Verification/qoi_contracts/pulse_contract_v1.json",
+      "bytes": 7082,
+      "sha256": "bd422c8a554d1fe6f78bc88986c32232c5953db988c51c6b69745c4ee442eae4"
+    },
+    {
+      "path": "Valved/C6_Verification/qoi_contracts/pulse_contract_v1.sha256",
+      "bytes": 89,
+      "sha256": "90ea86bf826e1bcec39264d96bec631701d0f021aefaeadba0ebfc50f83c0971"
+    },
+    {
+      "path": "Valved/C6_Verification/qoi_contracts/source_equation_addendum_v1.json",
+      "bytes": 1515,
+      "sha256": "f76e797b0b92a102ed178cda62d1cc812b72972ac87517909c6ffe1aab0e3cc2"
+    },
+    {
+      "path": "Valved/C6_Verification/reproduce/COMMANDS_KO.md",
+      "bytes": 8314,
+      "sha256": "07f8d0d15de26daea30579fb81a6eddf337cd6a957ce2d30425fbaa52cc69498"
+    },
+    {
+      "path": "Valved/C6_Verification/reproduce/handoff_replay.py",
+      "bytes": 4508,
+      "sha256": "7ddeedcb0985c920205c5a9e884dadf7fa27340da440221abe904bb01e44121d"
+    },
+    {
+      "path": "Valved/C6_Verification/status_table.json",
+      "bytes": 19242,
+      "sha256": "39a583c4fd2dc1e49c6960930ba78210eee69bb8d77ecd323dddf51e4369a549"
+    }
+  ],
+  "independent_refs": [
+    {
+      "path": "Valved/C6_Verification/independent_checks/exact_execution_replay.json",
+      "sha256": "58fefb8f648ad8f0feda7bf239d420c6307b498bac11f21a39d861c677a2192f",
+      "scope": "separate author/parser; each file declares its own mathematical and raw-state coverage"
+    },
+    {
+      "path": "Valved/C6_Verification/independent_checks/low_order_endpoint_replay.json",
+      "sha256": "aa7cf9926734ab81c2c37b66d615670969f2c785d860ecb11b6086818a7966ee",
+      "scope": "separate author/parser; each file declares its own mathematical and raw-state coverage"
+    },
+    {
+      "path": "Valved/C6_Verification/independent_checks/oneway_storage_replay.json",
+      "sha256": "8d23a5bdf9f5cafaef5993086a918d462a14d97f57c28aed1804176d366ece55",
+      "scope": "separate author/parser; each file declares its own mathematical and raw-state coverage"
+    },
+    {
+      "path": "Valved/C6_Verification/independent_checks/new_cases/dt_half/replay.json",
+      "sha256": "294f2ec7fc0edafa411a444363effd799ec161d584c080fa0678e5081f4a1917",
+      "scope": "separate author/parser; each file declares its own mathematical and raw-state coverage"
+    },
+    {
+      "path": "Valved/C6_Verification/independent_checks/new_cases/outer8/replay.json",
+      "sha256": "1c85c0c898d4fcc55971a309d09e67af4d61990a3b4b53107ab4383def5a7eb5",
+      "scope": "separate author/parser; each file declares its own mathematical and raw-state coverage"
+    }
+  ],
+  "geometry_and_final_independent_hash_authority": "root final cross-engine preservation/evidence manifest; mutable aggregate reports not duplicated here",
+  "raw_fields": "raw SHA files are included above; new cases are linked in postprocess/C6_case_summary.json; no duplicate raw copies",
+  "solver_commands_and_budget": "reproduce/COMMANDS_KO.md; Shared sequential-job receipts; thermal/matched cost upper bounds booked jointly once",
+  "freeze_method": "all targeted jobs/postprocessing terminal; input bytes rehashed against preparation and supervisor manifest; no stage/commit/push",
+  "finalizer_code_sha256": "772ae37a114ce6ce4cb8d3f1de7d47e1966812417c2e3fb5b341d48e3f1de91d"
+}

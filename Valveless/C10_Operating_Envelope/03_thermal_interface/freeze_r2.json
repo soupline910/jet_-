@@ -1,0 +1,60 @@
+{
+  "revision": "C10-C-R1",
+  "frozen_UTC": "2026-10-31T23:27:28.562253+00:00",
+  "state": "READY_FOR_ROOT_SERIAL_R2_PILOT_NOT_RUN",
+  "files_sha256": {
+    "thermal_fv.py": "03ff417da153aa79970e39549e8ae108923110fcb2e3203e89d4d327a479f006",
+    "prepare_inputs.py": "217985f8fb908df3323ecf343c15f9a7a85c2549b651e741f7aaa0555ed16eba",
+    "inputs.json": "a6499f6223fc9af57e98f66f3131596bbf6198f4477e74ec4b57edcbe21d124e",
+    "PLAN_INPUTS_GATES_KO.md": "4f4d7dbd8322a5db358774fb78cd2142fbf743abd75959ba9c9f7e5c7e7e03c5",
+    "MODEL_KO.md": "f6645fa1b37668a880fefa05f192f684c63cb5343326ce862d4f7079397b8ec5",
+    "test_linear_regression.py": "75695671a91707f5e7292777aaa6479994544883ec9419a291358274a5f80df3",
+    "preflight_receipt.json": "d0319357df2eb89021bfad9393bff7aa9231410506839ed7d4d5cf636447624c",
+    "preflight_r2_receipt.json": "47e044c06f7ed31253719f825896924714316c4a34b090e0557201196c6edf9d"
+  },
+  "common_parameters_sha256": "97d609dc57f54d1a244efed78118b35069c32d69d47b9ec2ad329d8c0e346434",
+  "commands": {
+    "pilot": "env OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 MKL_NUM_THREADS=1 /workspace/.venvs/rocket-c8/bin/python -u /workspace/rocket-planer/Valveless/C10_Operating_Envelope/03_thermal_interface/thermal_fv.py --pilot --out results_pilot_r2",
+    "campaign": "env OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 MKL_NUM_THREADS=1 /workspace/.venvs/rocket-c8/bin/python -u /workspace/rocket-planer/Valveless/C10_Operating_Envelope/03_thermal_interface/thermal_fv.py --out results_campaign_r2"
+  },
+  "cost_estimate_before_pilot": {
+    "pilot_wall_s": [
+      1,
+      30
+    ],
+    "campaign_wall_s": [
+      300,
+      1200
+    ],
+    "peak_RSS_MiB": [
+      128,
+      512
+    ],
+    "disk_MiB": [
+      30,
+      150
+    ],
+    "status": "UNBENCHMARKED_PLANNING_RANGE; root pilot replaces this estimate"
+  },
+  "limits": {
+    "pilot_wall_s": 180,
+    "pilot_accepted_steps": 200,
+    "campaign_wall_s": 7200,
+    "case_wall_s": 1800
+  },
+  "mutable_while_solver_runs": [
+    "REPORT_KO.md",
+    "SOURCE_LEDGER_KO.md",
+    "source_ledger.json"
+  ],
+  "actual_hot_assembly": "UNQUALIFIED",
+  "actual_required_flow_backpressure_temperature": "MISSING_INPUT",
+  "runtime_patch_revision": "JSON_ENCODING_R2",
+  "previous_frozen_code": "frozen_r1/thermal_fv.py",
+  "previous_failure": "results_pilot_r1/run_receipt.json",
+  "measured_r1_pilot_before_json_fix": {
+    "wall_seconds": 0.509,
+    "peak_RSS_MiB": 49,
+    "status": "30 accepted steps/raw completed; final JSON serialization failed; not a completed pilot"
+  }
+}

@@ -1,0 +1,111 @@
+{
+  "revision": "C10-E-R1-TIGHTER-EQUILIBRIUM",
+  "study": "fuel-preheat-interface-screening",
+  "status": "PRE_RUN_FROZEN_BY_AUTHOR_FOR_ROOT_QUEUE",
+  "purpose": "Quantify fuel-temperature metering sensitivity and sensible-enthalpy scale for architecture screening; not actual engine demand, backpressure, stability, material temperature or performance.",
+  "reference_T_K": 293.15,
+  "reference_p_Pa_abs": 101325.0,
+  "air_T_K": 293.15,
+  "air_mole_composition": {
+    "O2": 1.0,
+    "N2": 3.76
+  },
+  "fuel_T_K": [
+    293.15,
+    373.15,
+    473.15,
+    573.15
+  ],
+  "phi": [
+    0.8,
+    1.0,
+    1.2
+  ],
+  "fuel_references": [
+    {
+      "id": "pure_propane_reference",
+      "X": {
+        "C3H8": 1.0
+      },
+      "actual_bottle": false
+    },
+    {
+      "id": "vapor_80_20_reference",
+      "X": {
+        "C3H8": 0.8,
+        "C4H10,n-butane": 0.2
+      },
+      "actual_bottle": false
+    }
+  ],
+  "HP_pressure_Pa_abs": 101325.0,
+  "HP_model": "ideal-gas, adiabatic homogeneous fixed pressure; reaction-free equilibrium thermodynamics; no kinetics or transport",
+  "frozen_product_comparison": "Only phi<=1. Fixed CO2/H2O/N2/excessO2 stoichiometric products, solve h(T)=h_in without equilibrium; no claim that frozen state exists in engine.",
+  "base_species": [
+    "N2",
+    "O2",
+    "CO2",
+    "H2O",
+    "CO",
+    "H2",
+    "OH",
+    "H",
+    "O",
+    "NO",
+    "N",
+    "NO2",
+    "N2O",
+    "HO2",
+    "H2O2",
+    "CH4",
+    "CH3",
+    "HCO",
+    "C2H2,acetylene",
+    "C2H4",
+    "C2H6",
+    "C3H6,propylene",
+    "C3H8",
+    "C4H10,n-butane"
+  ],
+  "expanded_species_rule": "Neutral nasa_gas species containing only CHON, Tmin<=293.15 K and Tmax>=4000 K; no solid carbon, condensed phases or ions",
+  "thermo_source": "nasa_gas.yaml from installed Cantera3.2, same NASA data family as C8; archive source and metadata hashes",
+  "equilibrium_solver": "gibbs",
+  "equilibrium_rtol": 1e-12,
+  "equilibrium_max_steps": 2000,
+  "equilibrium_max_iter": 200,
+  "equilibrium_seed_T_K": 2000.0,
+  "sensitivity": [
+    "tight_rtol_1e-14",
+    "vcs_solver",
+    "expanded_species"
+  ],
+  "sensitivity_seed": "Completed base product X mapped to variant species, TP equilibrium at2000K then HP equilibrium; same physical inlet enthalpy/composition",
+  "metering_reference": {
+    "p0_Pa_abs": 300000.0,
+    "model": "Ideal-gas frozen-composition reversible adiabatic stream. Thermally perfect cp(T); throat h0=h*+a*^2/2, s*=s0 and a*^2=(cp/cv)*Rmix*T*. G*=rho* a*. No real orifice Cd, diameter or downstream line is specified.",
+    "temperature_bracket": "max(all fuel species Tmin+1e-5,0.6T0) toT0",
+    "root_xtol_K": 1e-10,
+    "root_rtol": 1e-12,
+    "refined_root_xtol_K": 1e-12,
+    "refined_root_rtol": 1e-14,
+    "constant_gamma_comparison": "Use inlet frozen gamma for conventional ideal-gas choked-flux formula; comparison only, not physical accuracy acceptance.",
+    "not_actual_supply": true,
+    "not_real_gas_phase_validation": true
+  },
+  "pilot": "Pure propane, phi1, all4 fuel temperatures; full sensitivity and4 throat states. No unmeasured engine condition inferred.",
+  "campaign": "2 idealized vapor references x4 fuelT x3phi=24HP base states, 72variant states,16fixed-product states,8throat states plus8root refinements.",
+  "limits": [
+    "Actual composition, p_chamber(t), fuel meter temperature, entrained air, flame topology and wall heat exchange are missing.",
+    "Stoichiometric air ratio and phi do not determine actual mass flow.",
+    "HP state does not determine actual gas/metal temperature, ignition time, flame speed or thrust.",
+    "No self-excited 3D reacting CFD or physical ignition performed."
+  ],
+  "diagnostic_change": {
+    "previous_revision": "C10-E-R0",
+    "physical_inputs_unchanged": true,
+    "single_numerical_change": "Tighten equilibrium tolerances in all TP and HP solves: base/expanded/vcs 1e-9 to 1e-12; tight variant 1e-11 to 1e-14.",
+    "gates_unchanged": true,
+    "hypothesis": "Gibbs rich-state stopping error in base TP/HP is inherited and accumulated by product-seeded variants; tighter solves should reduce elemental drift.",
+    "trigger": "R0 author gate 1e-8 PASS but independent F predeclared elemental conservation 1e-10 FAIL; preserve both judgements and R0 raw states."
+  }
+}

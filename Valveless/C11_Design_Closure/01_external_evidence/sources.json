@@ -1,0 +1,522 @@
+{
+  "schema": "C11_external_evidence_v1",
+  "task_date_utc": "2026-11-15",
+  "recorded_utc": "2026-11-15T11:53:27Z",
+  "scope": "Primary literature only; no hot-engine experiment, no combustion simulation; dimensional/unit arithmetic only.",
+  "c7_baseline": {
+    "path": "Valveless/C7_Fabrication/01_parameters/master.json",
+    "revision": "C7-VL-MC-S15-R1",
+    "chamber_ID_mm": 112,
+    "chamber_L_mm": 300,
+    "tail_ID_mm": 59,
+    "tail_straight_L_mm": 1275,
+    "intake_ID_mm": 39,
+    "intake_straight_L_mm": 180,
+    "transition_L_mm": [
+      45,
+      70
+    ],
+    "return_bend_CLR_mm": 90,
+    "return_bend_angle_deg": 180
+  },
+  "conclusion": {
+    "same_C7_geometry_experimental_sources_found": 0,
+    "actual_C7_fuel_mass_flow_kg_s": null,
+    "actual_C7_injector_port_pressure_waveform": null,
+    "actual_C7_connection_metal_or_seal_temperature_C": null,
+    "can_freeze_injector_bore": false,
+    "can_freeze_supply_pressure": false,
+    "can_qualify_hot_complete_parts_combination": false
+  },
+  "provenance": {
+    "retained_files": "Connector responses and extracted text; not original PDF binaries.",
+    "retrieval_tools_used": [
+      "Tavily tavily_search (all 3 initial requests failed with caps)",
+      "Parallel web_search",
+      "Parallel web_fetch"
+    ],
+    "explicit_model_parameters_requested": [],
+    "reason": "No model or client_model field was set in any retrieval call; underlying service model is not claimed.",
+    "network_policy": "Used supported connected tools only. No proxy/DNS/TLS override or alternate direct route was used.",
+    "date_warning": "Search result publish_date may be repository indexing date; cite document title-page dates."
+  },
+  "sources": [
+    {
+      "id": "P1_ENGEBRETSON_1965",
+      "title": "Investigation on the Performance Characteristics of the Valveless Pulse Jet",
+      "authors": [
+        "Roger W. Engebretson"
+      ],
+      "document_year": 1965,
+      "document_date": "1965-02",
+      "institution": "University of North Dakota",
+      "type": "Primary experimental MSc thesis",
+      "url": "https://commons.und.edu/cgi/viewcontent.cgi?article=4957&context=theses",
+      "landing_url": "https://commons.und.edu/theses/3956",
+      "access": {
+        "status": "full connector-extracted text",
+        "original_pdf_binary_retained": false,
+        "figures_digitized": false,
+        "file": "extracted/und_EXTRACTED.md",
+        "raw_response": "raw/parallel_und.json"
+      },
+      "locations": {
+        "geometry": "Chapter II, printed pp.15–17; Figure 5 geometry graphic not digitized",
+        "methods": "Chapter III, printed pp.18–25",
+        "modified_injection": "Chapter IV, printed pp.31–36",
+        "final_configurations": "Chapter IV, printed p.38",
+        "example": "Appendix SAMPLE CALCULATIONS, printed p.49"
+      },
+      "geometry": {
+        "chamber_diameter_in_nominal_design": 4,
+        "engine_main_length_in_design": 64,
+        "exhaust_diameter_in_nominal_design": 3,
+        "intake_initial_diameter_in": 1.25,
+        "intake_later_diameter_in": 1.5,
+        "intake_final_length_in": 11.25,
+        "construction": "Schedule 40 seamless steel pipe; chosen inch diameters are not certified measured IDs.",
+        "configuration": "Long main chamber/exhaust, multiple side-intake positions, some intake curved 90 degrees; Engine II has intake position 1 and flared exhaust; no matching C7 180-degree exhaust return bend.",
+        "U_return_bend_CLR_mm": null
+      },
+      "fuel": {
+        "identity": "commercial propane",
+        "composition_assay": null,
+        "initial_orifice_in": 0.109375,
+        "later_orifices_count": 2,
+        "later_each_orifice_in": 0.171875
+      },
+      "observations": [
+        {
+          "quantity": "fuel supply pressure",
+          "value": 9,
+          "unit": "psig",
+          "scope": "Engine II appendix example; not chamber/injector downstream pressure"
+        },
+        {
+          "quantity": "fuel mass flow",
+          "value": 18.4,
+          "unit": "lb/h",
+          "converted_kg_s": 0.002318361002222222,
+          "method": "Fuel quantity weighed over elapsed time at constant fuel pressure; fuel-line pulsation caused trouble for previous flow metering."
+        },
+        {
+          "quantity": "exhaust gas temperature",
+          "value": 1040,
+          "unit": "degF",
+          "converted_degC": 560,
+          "scope": "Area-weighted outlet gas measurement with shielded thermocouple; not metal temperature"
+        },
+        {
+          "quantity": "intake/backflow gas temperature",
+          "value": 310,
+          "unit": "degF",
+          "converted_degC": 154.44444444444446,
+          "scope": "Gas flow estimate; not fuel feed connection metal/seal"
+        },
+        {
+          "quantity": "total thrust",
+          "value": 4.1,
+          "unit": "lbf",
+          "converted_N": 18.237708622568046
+        }
+      ],
+      "limitations": [
+        "Average static wall-pressure readings largely unsuccessful: readings changed with measurement line/manometer.",
+        "Instantaneous pressure sensor used for frequency; a reusable numerical pressure waveform is not established from this extraction.",
+        "Airflow/A:F ratio was derived with strong assumptions, explicitly approximate; it is not direct measured fresh-air flow.",
+        "No quantitative total measurement uncertainty for the cited fuel flow and gas temperatures recovered.",
+        "No exact C7 geometry; no 600-second endurance evidence; no fuel-connection metal/seal temperature."
+      ],
+      "accepted_transfer_to_C7": false
+    },
+    {
+      "id": "P2_MAQBOOL_2015",
+      "title": "An Acoustic Analysis of Valveless Pulsejet Engines",
+      "authors": [
+        "Daanish Maqbool"
+      ],
+      "document_year": 2015,
+      "institution": "University of Maryland",
+      "type": "Primary experimental PhD dissertation (Chapter 2 test rig)",
+      "url": "https://api.drum.lib.umd.edu/server/api/core/bitstreams/457ba39d-cf1c-4edc-b281-668120f8a401/content",
+      "access": {
+        "status": "full connector-extracted text",
+        "original_pdf_binary_retained": false,
+        "figures_digitized": false,
+        "file": "extracted/umd_EXTRACTED.md",
+        "raw_response": "raw/parallel_umd_full.json"
+      },
+      "locations": {
+        "geometry_and_injection": "§2.2, printed pp.64–68; Table 2-1",
+        "gas_temperature": "§2.2 pp.67–68; Figures 2-5 and 2-6 pp.75–76",
+        "chamber_pressure_waveform": "Figure 2-7, printed p.77, approximately 500-cycle average",
+        "frequency": "Table 2-2, printed p.77",
+        "pressures_at_multiple_stations": "Figures 2-11 and 2-12 pp.85–86",
+        "end_corrections": "§2.3.2, printed pp.73–74"
+      },
+      "geometry": {
+        "type": "Straight main gas path; no 180-degree tail return bend",
+        "chamber_ID_in": 3.07,
+        "chamber_L_in": 6.9,
+        "conical_transition_L_in": 2,
+        "tail_first_ID_in": 1.38,
+        "tail_first_L_in": 18.5,
+        "tail_extension_ID_in": 1.61,
+        "tail_exit_flare_ID_in": 2.25,
+        "tail_exit_flare_L_in": 1,
+        "intake_ID_in": 1.05,
+        "baseline_intake_L_in": 6,
+        "baseline_tail_L_in": 30,
+        "all_tail_L_in": [
+          30,
+          27,
+          24
+        ],
+        "all_intake_L_in": [
+          6,
+          4,
+          2
+        ],
+        "U_return_bend_CLR_mm": null
+      },
+      "fuel": {
+        "identity": "propane",
+        "composition_assay": null,
+        "plenum_pressure_psig": 6,
+        "plenum_pressure_kPa_g_document": 41.4,
+        "injector_holes_count": 8,
+        "each_hole_diameter_in": 0.075,
+        "each_hole_length_in": 0.2,
+        "angle_deg": 45,
+        "mass_flow_reported_for_chapter2_test": null
+      },
+      "instrumentation": {
+        "pressure": "Two Kistler 211B5 with 5134B coupler, NI 9205/cDAQ-9172; 9-inch water-cooled chamber line, 5-inch 90-degree exhaust line.",
+        "temperature": "24-inch exposed-junction Omega K-type probe traversed axially; approximately one minute settling per station; all data at least five minutes after startup."
+      },
+      "observations": [
+        {
+          "quantity": "configuration 1 frequency",
+          "value": 160,
+          "unit": "Hz",
+          "period_ms": 6.25,
+          "scope": "Measured Table 2-2; not C7 prediction"
+        },
+        {
+          "quantity": "other configuration measured frequencies",
+          "values": [
+            164,
+            168,
+            172,
+            211
+          ],
+          "unit": "Hz"
+        },
+        {
+          "quantity": "pressure waveform",
+          "status": "Measured plotted chamber and exhaust waveforms exist; raw numerical series not recovered and plotted maxima not digitized."
+        },
+        {
+          "quantity": "acoustic end corrections",
+          "inlet_diameters": 0.65,
+          "exhaust_diameters": 0.5,
+          "scope": "Engine-specific empirical/modeled correction; frequency comparison <6% using measured gas-temperature profiles."
+        }
+      ],
+      "limitations": [
+        "Fuel mass flow not found for the Chapter 2 apparatus; plenum pressure alone cannot determine demand.",
+        "No quantified complete pressure/temperature measurement uncertainty recovered from §2.2.",
+        "The <6% result concerns acoustic frequency using measured temperature, not absolute pressure amplitude, combustion, thrust or fuel-flow validation.",
+        "Pressure-tube criterion appears as OCR l/λ < 8 and equations are corrupted; no numerical criterion taken from that token.",
+        "Different diameter ratios, telescope and flare geometry and no C7 return bend.",
+        "No connection-metal/seal temperatures."
+      ],
+      "accepted_transfer_to_C7": false
+    },
+    {
+      "id": "P3_AMEZCUA_2022",
+      "title": "Design, construction and testing of a Pulsejet engine",
+      "authors": [
+        "Antonio Amezcua Sánchez"
+      ],
+      "document_year": 2022,
+      "document_date": "2022-10",
+      "institution": "Universidade da Beira Interior",
+      "type": "Primary experimental MSc thesis",
+      "url": "https://riunet.upv.es/server/api/core/bitstreams/2fa43ef2-cf2f-4f1f-b8dd-235fdd7769a9/content",
+      "access": {
+        "status": "full connector-extracted text from UPV-hosted thesis copy",
+        "original_pdf_binary_retained": false,
+        "figures_digitized": false,
+        "file": "extracted/upv_EXTRACTED.md",
+        "raw_response": "raw/parallel_upv.json"
+      },
+      "locations": {
+        "geometry": "§§4.1–4.2.3, printed pp.33–36; Figure 4.1 not digitized",
+        "fuel_injection": "§4.4.2, printed p.38; Figure 4.7",
+        "mass_measurement": "§5.1.3, printed p.45",
+        "mass_flow": "§5.3.1, Table 5.2, printed p.48",
+        "temperature_limitations": "§5.3.2, printed p.48",
+        "thrust": "§5.3.3, printed pp.49–50"
+      },
+      "geometry": {
+        "type": "Chinese-type straight exhaust with bent side inlet; not C7 U-return-tail",
+        "intake_OD_mm": 38.5,
+        "chamber_end_disc_diameter_mm": 105,
+        "tail_diameter_mm_stated": 50,
+        "tail_diameter_basis": "not established as ID vs OD in the extracted text",
+        "tail_length_mm": 490,
+        "minimum_sheet_thickness_mm": 2,
+        "material": "304 stainless steel",
+        "bend_CLR_mm": null,
+        "chamber_length_mm": null,
+        "intake_length_mm": null
+      },
+      "fuel": {
+        "identity": "propane",
+        "composition_assay": null,
+        "injector_type": "Open copper tube",
+        "injector_ID_mm": 4,
+        "insertion_into_intake_mm": 60,
+        "tank_pressure_bar_statement": 9,
+        "tank_pressure_scope": "Author's approximate room-temperature cylinder statement; not measured working regulator outlet/injector pressure.",
+        "working_regulator_outlet_pressure": null
+      },
+      "observations": [
+        {
+          "quantity": "tank initial/final mass",
+          "values": [
+            14,
+            13.87
+          ],
+          "unit": "kg",
+          "elapsed_s": 200
+        },
+        {
+          "quantity": "average fuel mass flow",
+          "value": 0.65,
+          "unit": "g/s",
+          "scope": "Table 5.2; do not join to independent thrust windows as a paired TSFC point."
+        },
+        {
+          "quantity": "thermocouple operation",
+          "status": "S-type chamber measurement failed during startup."
+        },
+        {
+          "quantity": "substitute thermometer inlet duct reading",
+          "value": 300,
+          "unit": "degC",
+          "qualifier": "approximately; measurement spot/method/emissivity/uncertainty not documented; not qualified connector-metal temperature"
+        },
+        {
+          "quantity": "substitute thermometer exhaust duct reading",
+          "value": 400,
+          "unit": "degC",
+          "qualifier": "approximately; measurement spot/method/emissivity/uncertainty not documented; not qualified connector-metal temperature"
+        },
+        {
+          "quantity": "chamber substitute thermometer reading",
+          "value": 550,
+          "unit": "degC",
+          "qualifier": "instrument upper range exceeded; no actual maximum obtained"
+        }
+      ],
+      "limitations": [
+        "The 1100–1400°C sentence is literature/expectation, not an engine measurement.",
+        "Tank-average flow and approximately 2.1 N mean thrust not established as the same measurement window.",
+        "No injector-port pressure waveform or working regulator pressure recovered.",
+        "Table 5.3 was flattened by extraction; no new paired-point data transcribed from it.",
+        "No numeric scale/time/flow uncertainty; 200-second example is not proof of 600-second operation.",
+        "No fuel connection-metal/seal temperature."
+      ],
+      "accepted_transfer_to_C7": false
+    },
+    {
+      "id": "P4_TRZECIAK_GIERAS_2020",
+      "title": "Temperature estimating method for exhaust gases in valveless pulsejet engine",
+      "authors": [
+        "Adrian Marek Trzeciak",
+        "Marian Gieras"
+      ],
+      "document_year": 2020,
+      "journal": "Combustion Engines 182(3), 3–9",
+      "doi": "10.19206/CE-2020-301",
+      "type": "Primary experiment and sensor-response inverse estimate",
+      "url": "https://www.combustion-engines.eu/pdf-124448-55208?filename=Temperature%20estimating.pdf",
+      "landing_url": "https://www.combustion-engines.eu/Temperature-estimating-method-for-exhaust-gases-in-valveless-pulsejet-engine,124448,0,2.html",
+      "access": {
+        "status": "full connector-extracted text",
+        "original_pdf_binary_retained": false,
+        "figures_digitized": false,
+        "file": "extracted/temp_EXTRACTED.md",
+        "raw_response": "raw/parallel_temp.json"
+      },
+      "locations": {
+        "apparatus_and_flow": "§2, printed pp.3–4",
+        "sensor": "§3.1, printed pp.4–6",
+        "frequency": "§3.2, printed p.6",
+        "example_and_temperature_estimate": "§3.3, printed pp.7–9",
+        "authors_limits": "§4, printed p.9"
+      },
+      "geometry": {
+        "numeric_engine_dimensions_recovered": false,
+        "U_shape_or_exact_C7_equivalence_established": false,
+        "injector_geometry_recovered": false
+      },
+      "fuel": {
+        "identity": "propane gas",
+        "example_mass_flow_g_s": 4.5,
+        "working_supply_pressure": null,
+        "flow_instrument": "rotameter; stated 4% accuracy basis not specified; scale cross-check"
+      },
+      "observations": [
+        {
+          "quantity": "illustrative operating frequency",
+          "value": 112,
+          "unit": "Hz"
+        },
+        {
+          "quantity": "mean frequency over tests from pressure",
+          "value": 108.7,
+          "standard_deviation": 7.4,
+          "unit": "Hz"
+        },
+        {
+          "quantity": "ambient temperature in example",
+          "value": 20,
+          "unit": "degC"
+        },
+        {
+          "quantity": "maximum exhaust gas temperature estimate",
+          "value": 625,
+          "unit": "degC",
+          "scope": "Approximate sensor-response inverse estimate; not directly resolved gas peak and not metal."
+        },
+        {
+          "quantity": "mean sensor traces",
+          "value": 474,
+          "unit": "degC",
+          "scope": "sensor/simulated waveforms oscillate about this value; not connector-metal temperature"
+        },
+        {
+          "quantity": "sheathed thermocouple",
+          "cover_diameter_mm": 0.5,
+          "time_constant_ms": 8,
+          "step_equilibration_ms_approx": 50,
+          "scope": "close to 9ms engine cycle; raw signal attenuated and phase-shifted"
+        }
+      ],
+      "uncertainty": {
+        "rotameter": "4% stated; not stated as %full-scale vs %reading in paper text",
+        "thermocouple_class_1": "±1.5°C in −40..375°C; ±0.4% in 375..1000°C, sensor class only",
+        "temperature_inverse_model": "No complete uncertainty interval; assumes 75% outflow/25% inflow and ambient-temperature inflow; authors call the method rough and results preliminary."
+      },
+      "limitations": [
+        "No numerical engine dimensions or injector specification recovered; cannot establish C7 equivalence.",
+        "Gas/sensor temperatures are not metal, fitting or seal temperatures.",
+        "Time constants and inverse assumptions materially affect the peak estimate.",
+        "No measured C7 flow/port pressure/connection temperature or 600-second verification."
+      ],
+      "accepted_transfer_to_C7": false
+    },
+    {
+      "id": "A1_LOCKWOOD_1964",
+      "title": "Summary Report on Investigation of Miniature Valveless Pulsejets",
+      "authors": [
+        "R. M. Lockwood",
+        "W. G. Patterson",
+        "others not confirmed on accessible original"
+      ],
+      "document_year": 1964,
+      "report_identifiers": [
+        "AD0604028",
+        "TRECOM TR-64-20",
+        "Hiller ARD-307"
+      ],
+      "type": "Primary report lead; original not obtained",
+      "url": "https://apps.dtic.mil/sti/citations/AD0604028",
+      "access": {
+        "status": "Search index gives title/abstract; live fetch returned Under Maintenance, not report.",
+        "file": "raw/parallel_lockwood_access.json",
+        "mirror_search": "raw/parallel_lockwood_mirrors.json"
+      },
+      "accepted_numeric_data": [],
+      "accepted_transfer_to_C7": false
+    },
+    {
+      "id": "D1_NCSU_2006_LEAD",
+      "title": "Experimental Investigations of Liquid Fueled Pulsejet Engines",
+      "document_year": 2006,
+      "type": "Primary source lead, limited excerpt checked but not selected for detailed reuse",
+      "url": "https://repository.lib.ncsu.edu/bitstreams/c9e4150d-1222-4314-a358-9e4eb0ff8087/download",
+      "access": {
+        "status": "Repository metadata and connector excerpts accessed",
+        "file": "raw/parallel_ncsu_pdf.json"
+      },
+      "reason_not_reused": "25 cm valveless and 50 cm valved cases coexist; using the valved case's pressure as C7 data would mix regimes. Four stronger/scoped full-text references suffice.",
+      "accepted_transfer_to_C7": false
+    },
+    {
+      "id": "D2_IJERA_2013_SCREENED",
+      "title": "Performance Analysis of a Pulsejet Engine",
+      "url": "https://www.ijera.com/papers/Vol3_issue4/CY34605609.pdf",
+      "type": "Screened candidate, not used as validated quantitative input",
+      "reason_not_reused": "Search excerpts contain 160 cm/8 cm and 3 g/s/3 mg/s internal inconsistencies; claimed 9 g/s LPG not accepted as C7 demand.",
+      "access": {
+        "status": "search excerpts only",
+        "file": "raw/parallel_search_0.json"
+      },
+      "accepted_transfer_to_C7": false
+    },
+    {
+      "id": "D3_IJSDR_2019_SCREENED",
+      "title": "Fabrication and Performance Analysis of Valveless Pulse Jet Engine",
+      "url": "https://www.ijsdr.org/papers/IJSDR1902037.pdf",
+      "type": "Screened U-type candidate, no validated C7 data",
+      "reason_not_reused": "Search text shows dimension/unit inconsistencies and calculated cycle pressures. No measured C7 equivalence, injector pressure waveform or connection-metal temperature established.",
+      "access": {
+        "status": "search excerpts only",
+        "file": "raw/parallel_c7_exact_match.json"
+      },
+      "accepted_transfer_to_C7": false
+    }
+  ],
+  "transfer_limits": {
+    "reynolds": "Same fluid plus different dimensions does not preserve Re=rho U D/mu; actual velocities, gas temperatures/densities and viscosity not supplied for C7. No Re match claimed.",
+    "mach": "Peak/mean U/c and nonlinear wave amplitude are not preserved by length scaling. No C7 Mach matching or choking claim.",
+    "combustion": "Residence/mixing/chemical time ratios, equivalence ratio, propane composition, wall heat loss and injector geometry differ. No area/volume/length-based flow transfer.",
+    "acoustics": "UMD uses measured internal gas-temperature profiles and engine-specific end corrections. Straight flared telescoping engine does not identify C7 U-bend loss, radiation impedance or pressure gain.",
+    "thermal": "Gas/sensor temperature does not equal fuel-connection metal or seal temperature; wall thickness/material, conduction length, mounting, radiation, flow and duration differ.",
+    "uncertainty": "No actual C7 uncertainty budget or complete numerical waveform is supplied by any selected source."
+  },
+  "search_scope": {
+    "tavily_requests_failed": 3,
+    "parallel_search_requests": 6,
+    "parallel_fetch_requests": 8,
+    "families": [
+      "Lockwood/Hiller original miniature pulsejet report and mirrors",
+      "Measured valveless propane flow/pressure/temperature",
+      "C7 exact numeric geometry search",
+      "Fuel injector/connection metal-temperature search"
+    ],
+    "search_queries": [
+      "Lockwood Hiller valveless pulsejet experimental fuel flow pressure temperature report",
+      "valveless pulsejet experimental pressure waveform propane mass flow measurement",
+      "valveless pulsejet engine wall temperature thermocouple experimental Lockwood",
+      "Lockwood Hiller pulsejet experimental report",
+      "valveless pulsejet fuel mass flow pressure",
+      "valveless pulsejet wall temperature thermocouple",
+      "Lockwood pulsejet thermal temperature measurements",
+      "Lockwood TRECOM TR-64-20 pulsejets",
+      "Summary Investigation Miniature Valveless Pulsejets",
+      "AD0604028 pdf pulsejets",
+      "TRECOM TR-64-20 download",
+      "Lockwood ARD-307 miniature pulsejets",
+      "valveless pulsejet 112 59 1275",
+      "Lockwood pulsejet 112 300 39",
+      "Lockwood pulsejet injector fitting temperature",
+      "valveless pulsejet fuel line metal temperature"
+    ],
+    "bounded_absence_statement": "No matching tested C7 geometry or qualified feed-connection metal/seal temperature was found within these searches and four full-text selected documents; this is not proof that none exists anywhere."
+  }
+}

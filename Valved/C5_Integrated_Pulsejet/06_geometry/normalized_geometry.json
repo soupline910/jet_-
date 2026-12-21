@@ -1,0 +1,191 @@
+{
+  "engine": "Valved",
+  "revision": "P5-R1",
+  "parameters_sha256": "d630e9327610a5fa5f3f35a21a99c85a76565dac515d06cd6e14ccb84904b959",
+  "source_shared_parameters": "../shared/parameters.json",
+  "mapping": "Root geometry.variants exact copy; valve fields are aliases from root valve.baseline+valve.cad_layout_m and geometry.cassette; no dimension override",
+  "variants": {
+    "minimum_change": {
+      "engine_kind": "valved",
+      "status": "conditional_review_geometry_not_build_release",
+      "mesh": {
+        "circumferential_segments": 128,
+        "bend_segments": 96
+      },
+      "fuel_placeholder": {
+        "axial_fraction": 0.25,
+        "outer_radius_m": 0.003,
+        "inner_radius_m": 0.0015,
+        "intrusion_m": 0.002,
+        "external_length_m": 0.02,
+        "azimuth_deg": 90,
+        "cold_cap_thickness_m": 0.001,
+        "cold_cap_fitted": true,
+        "status": "capped_service_placeholder_not_working_injector"
+      },
+      "chamber": {
+        "x0_m": 0.11,
+        "x1_m": 0.37,
+        "y_m": 0,
+        "z_m": 0.185,
+        "outer_radius_m": 0.055,
+        "inner_radius_m": 0.051
+      },
+      "inlet": {
+        "mouth_x_m": 0,
+        "x0_m": 0,
+        "x1_m": 0.075,
+        "transition_x0_m": 0.075,
+        "transition_x1_m": 0.11,
+        "outer_radius_m": 0.045,
+        "inner_radius_m": 0.041,
+        "y_m": 0,
+        "z_m": 0.185
+      },
+      "cassette": {
+        "x0_m": 0.075,
+        "x1_m": 0.11,
+        "width_m": 0.12,
+        "height_m": 0.12,
+        "upstream_inner_radius_m": 0.041,
+        "downstream_inner_radius_m": 0.051,
+        "axis_y_m": 0,
+        "axis_z_m": 0.185,
+        "actual_ports_from": "valve.baseline + valve.cad_layout_m"
+      },
+      "tail_transition": {
+        "x0_m": 0.37,
+        "x1_m": 0.435,
+        "outer_radius_start_m": 0.055,
+        "outer_radius_end_m": 0.0325,
+        "inner_radius_start_m": 0.051,
+        "inner_radius_end_m": 0.0295
+      },
+      "tail": {
+        "x0_m": 0.435,
+        "mouth_x_m": 1.1,
+        "outer_radius_m": 0.0325,
+        "inner_radius_m": 0.0295,
+        "y_m": 0,
+        "z_m": 0.185
+      },
+      "valve": {
+        "cassette_x0_m": 0.075,
+        "cassette_x1_m": 0.11,
+        "cassette_width_m": 0.12,
+        "cassette_height_m": 0.12,
+        "seat_x_m": 0.09,
+        "seat_thickness_m": 0.0015,
+        "column_y_m": [
+          -0.019,
+          0.0,
+          0.019
+        ],
+        "free_start_z_m": [
+          0.15,
+          0.19
+        ],
+        "free_length_m": 0.03,
+        "clamp_length_m": 0.008,
+        "reed_width_m": 0.014,
+        "reed_thickness_m": 0.000152,
+        "port_width_m": 0.012,
+        "port_margin_root_m": 0.003,
+        "port_margin_tip_m": 0.002999999999999999,
+        "lift_m": 0.003,
+        "stop_post_offset_y_m": 0.009
+      }
+    },
+    "acoustic_layout": {
+      "engine_kind": "valved",
+      "status": "conditional_review_geometry_not_build_release",
+      "mesh": {
+        "circumferential_segments": 128,
+        "bend_segments": 96
+      },
+      "fuel_placeholder": {
+        "axial_fraction": 0.25,
+        "outer_radius_m": 0.003,
+        "inner_radius_m": 0.0015,
+        "intrusion_m": 0.002,
+        "external_length_m": 0.02,
+        "azimuth_deg": 90,
+        "cold_cap_thickness_m": 0.001,
+        "cold_cap_fitted": true,
+        "status": "capped_service_placeholder_not_working_injector"
+      },
+      "chamber": {
+        "x0_m": 0.11,
+        "x1_m": 0.37,
+        "y_m": 0,
+        "z_m": 0.185,
+        "outer_radius_m": 0.055,
+        "inner_radius_m": 0.051
+      },
+      "inlet": {
+        "mouth_x_m": 0,
+        "x0_m": 0,
+        "x1_m": 0.075,
+        "transition_x0_m": 0.075,
+        "transition_x1_m": 0.11,
+        "outer_radius_m": 0.045,
+        "inner_radius_m": 0.041,
+        "y_m": 0,
+        "z_m": 0.185
+      },
+      "cassette": {
+        "x0_m": 0.075,
+        "x1_m": 0.11,
+        "width_m": 0.12,
+        "height_m": 0.12,
+        "upstream_inner_radius_m": 0.041,
+        "downstream_inner_radius_m": 0.051,
+        "axis_y_m": 0,
+        "axis_z_m": 0.185,
+        "actual_ports_from": "valve.baseline + valve.cad_layout_m"
+      },
+      "tail_transition": {
+        "x0_m": 0.37,
+        "x1_m": 0.435,
+        "outer_radius_start_m": 0.055,
+        "outer_radius_end_m": 0.0325,
+        "inner_radius_start_m": 0.051,
+        "inner_radius_end_m": 0.0295
+      },
+      "tail": {
+        "x0_m": 0.435,
+        "mouth_x_m": 1.25,
+        "outer_radius_m": 0.0325,
+        "inner_radius_m": 0.0295,
+        "y_m": 0,
+        "z_m": 0.185
+      },
+      "valve": {
+        "cassette_x0_m": 0.075,
+        "cassette_x1_m": 0.11,
+        "cassette_width_m": 0.12,
+        "cassette_height_m": 0.12,
+        "seat_x_m": 0.09,
+        "seat_thickness_m": 0.0015,
+        "column_y_m": [
+          -0.019,
+          0.0,
+          0.019
+        ],
+        "free_start_z_m": [
+          0.15,
+          0.19
+        ],
+        "free_length_m": 0.03,
+        "clamp_length_m": 0.008,
+        "reed_width_m": 0.014,
+        "reed_thickness_m": 0.000152,
+        "port_width_m": 0.012,
+        "port_margin_root_m": 0.003,
+        "port_margin_tip_m": 0.002999999999999999,
+        "lift_m": 0.003,
+        "stop_post_offset_y_m": 0.009
+      }
+    }
+  }
+}

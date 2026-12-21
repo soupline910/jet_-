@@ -1,0 +1,9 @@
+{
+  "execution_status": "FAILED_SCHEMA_LOOKUP",
+  "scientific_verdict": "NOT_RUN",
+  "implementation_sha256": "f81f6685db76261685635d38596bbf89f2358d3542dc5511a11ae20e037eb4fc",
+  "exception": "KeyError:temperature_range_C",
+  "cause": "F incorrectly looked up a generic temperature field for A_RS/A_RB; D uses qualified_assembly_temperature_range_C, correctly distinguishing body and assembly",
+  "preserved_code": "code_archive/audit_connections_r0_schema_error.py",
+  "correction": "Use the existing qualified_assembly_temperature_range_C field; no source data or gates changed"
+}

@@ -1,0 +1,11 @@
+{
+  "revision": "C11-F-GATES-R0",
+  "source_of_tolerances": "STATUS_KO.md before new result review and root 00_basis/gates_prerun.json before primary run",
+  "state_relative_error": 1e-9,
+  "summary_relative_error": 1e-6,
+  "continuity_offset_flux_error": 1e-7,
+  "continuity_policy": "One-sided test at pb=pstar*(1+1e-6); flux must agree within primary max-flux 1e-7. The separately reported pb/p0=0.999999 test is a finite-offset limiting illustration and has no arbitrary finite-flow gate.",
+  "raw_forward_state_entropy_gate": "Apply root prerun entropy_relative_error=1e-10 to every valid forward CSV row; no post-result relaxation",
+  "new_state_integrator": "NASA7 cp and cp/T quadratures, SciPy TOMS748; no Cantera or main-code imports",
+  "normalization": "abs(primary-independent)/abs(independent) for nonzero states/fluxes; exact-zero categorical mismatches use zero tolerance. Entropy residual divided by mass-specific R, energy residual divided by kinetic energy with 1 J/kg floor, as primary preregistration."
+}

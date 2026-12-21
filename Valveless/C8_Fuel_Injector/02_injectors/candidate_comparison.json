@@ -1,0 +1,355 @@
+{
+  "schema": "C8_injector_comparison_v1",
+  "prepared_UTC": "2026-10-30",
+  "scope": "C7 보존, 제작성과 성능 가능성/약KRW500000 예산의 절감 선호, 엔진 질량 최적화 제외",
+  "selection": {
+    "architecture_id": "G1",
+    "status": "PROVISIONAL_ARCHITECTURE_SELECTED_NOT_PURCHASE_RELEASED",
+    "description_ko": "조성이 확인된 기상 연료용 상용 공급·차단·계량 계통과 교체 가능한 연속 단일 기상 분사 출구. 차가운 계량부와 열에 노출되는 팁/란스의 온도·압력·동특성을 조립체로 확인한다.",
+    "rationale_ko": "한 개 분사점/유효유량 특성으로 시작하면 액적·보조공기·전자동기화 변수를 줄여 주어진 제작장비와 예산에서 초기 검증을 가장 빨리 닫을 수 있다. 최상 추력·효율이나 단일 제트의 혼합 우위를 입증한 결론은 아니다.",
+    "selected_manufacturer": null,
+    "selected_SKU": null,
+    "selected_orifice_diameter_m": null,
+    "selected_Cd": null,
+    "selected_operating_supply_pressure_absolute_Pa": null,
+    "selected_operating_massflow_kg_s": null,
+    "C7_modified": false,
+    "hot_autonomous_operation_verified": false
+  },
+  "candidates": [
+    {
+      "id": "G1",
+      "architecture": "continuous_replaceable_single_gas_jet",
+      "rank": "provisional_primary",
+      "compatible_fuel_principle": [
+        "composition-specified propane vapor",
+        "declared LPG vapor composition"
+      ],
+      "manufacturer_family_candidate": "O'Keefe Type B-*‑SS precision metal orifice; only metering-component inquiry candidate",
+      "example_SKU": "B-60-SS (catalog/model example only; NOT selected)",
+      "source_ids": [
+        "I01",
+        "I02",
+        "I03",
+        "I04"
+      ],
+      "verified_specs": {
+        "example_material": "303 SS",
+        "example_connections": [
+          "1/8 inch NPT male",
+          "1/8 inch NPT male"
+        ],
+        "example_diameter_in": 0.06,
+        "maximum_operating_pressure_label": "4000 psig",
+        "maximum_differential_pressure_Pa": null,
+        "temperature_min_C": null,
+        "temperature_max_C": null,
+        "screened": "None",
+        "declared_Cd": null,
+        "minimum_stable_flow_kg_s": null,
+        "flow_data_status": "Generic",
+        "standard_temperature_F": 70,
+        "standard_pressure_psia": 14.7,
+        "air_flow_table_available": true
+      },
+      "compatibility_limits": [
+        "Generic gas/liquid restriction service is stated; propane appears in manufacturer's SG correction table, but a written combustible-LPG assembly and thermal-service approval has not been obtained.",
+        "Bidirectional flow is explicitly possible: this part is not a check valve or flame arrestor.",
+        "A cold rated restriction cannot automatically serve as an exposed hot jet; the complete lance/tip assembly and post-restriction volume must be qualified."
+      ],
+      "performance_possibility_ko": "연료 질량유량과 공급 후압 응답의 가장 단순한 기준선. 공간 혼합·열방출 위상은 별도 검증.",
+      "fabrication_impact_ko": "교체부1개와 지지·열차단 인터페이스가 중심. 원본 냉간스텁 나사/캡을 그대로 운전부로 전환할 수 없음.",
+      "availability": {
+        "manufacturer_catalog_listing_verified": true,
+        "Korea_stock_verified": false,
+        "lead_time": null
+      },
+      "price": {
+        "verified_catalog_label": "$25.95",
+        "example_SKU": "B-60-SS",
+        "currency_code": null,
+        "currency_note": "미국 제조사 카탈로그 $표기; 견적 통화명시 미확인",
+        "quantity_basis": "per catalog item, order quantity/discount not confirmed",
+        "shipping_taxes_KRW": null,
+        "landed_price_KRW": null,
+        "source_id": "I04",
+        "is_selected_part_price": false
+      }
+    },
+    {
+      "id": "G2",
+      "architecture": "passive_multi_hole_gas_manifold",
+      "rank": "conditional_second_geometry",
+      "manufacturer_family_candidate": null,
+      "example_SKU": null,
+      "source_ids": [
+        "I02"
+      ],
+      "verified_specs": {
+        "hole_count": null,
+        "hole_diameter_m": null,
+        "total_CdA_m2": null,
+        "temperature_min_C": null,
+        "temperature_max_C": null,
+        "connections": null,
+        "minimum_stable_flow_kg_s": null,
+        "declared_Cd": null
+      },
+      "compatibility_limits": [
+        "No suitable passive fuel-specific manifold with a pressure/temperature/flow guarantee was verified in this bounded search.",
+        "Automotive multiple-injector rails are not equivalent to a passive multi-hole tip.",
+        "Equal total geometric area does not establish equal flow, penetration, pressure drop or mixing; each hole and branch must be calibrated."
+      ],
+      "performance_possibility_ko": "연료 분포가 단일 제트의 한계라는 근거가 생기면 다점 분포 개선 가능. 실제 이득은 현 자료와저차모델로 확정 불가.",
+      "fabrication_impact_ko": "작은 다수 구멍·청소·분배압력·열변형·막힘·조인트 검증 추가. 자작 고압 분배기 제작안으로 발행하지 않음.",
+      "availability": {
+        "manufacturer_catalog_listing_verified": false,
+        "Korea_stock_verified": false,
+        "lead_time": null
+      },
+      "price": {
+        "landed_price_KRW": null
+      }
+    },
+    {
+      "id": "G3",
+      "architecture": "pulsed_solenoid_gas_injector",
+      "rank": "future_control_option",
+      "manufacturer_family_candidate": "STAG / AC S.A. AC W031 STD",
+      "example_SKU": "WGM2412AH- (manufacturer single-cylinder-set code label)",
+      "source_ids": [
+        "I05",
+        "I06"
+      ],
+      "verified_specs": {
+        "fuel_types": [
+          "LPG",
+          "CNG"
+        ],
+        "working_pressure_label_bar": [
+          0.95,
+          1.5
+        ],
+        "pressure_basis": "not explicitly declared as absolute, gauge or differential",
+        "maximum_working_pressure_label_bar": 4.5,
+        "temperature_C": [
+          -20,
+          120
+        ],
+        "opening_time_ms_at_pressure_label_1_2bar": 2,
+        "closing_time_ms_at_pressure_label_1_2bar": 1,
+        "minimum_linear_pulse_width_ms": null,
+        "coil_resistance_ohm": 1.9,
+        "supply_voltage_product_page_V": [
+          12,
+          16
+        ],
+        "supply_voltage_manual_nominal_V": 12,
+        "maximum_flow_label_L_min": 125,
+        "flow_reference_temperature_K": null,
+        "flow_reference_pressure_Pa": null,
+        "test_gas_for_maximum_flow": null,
+        "inlet_fitting_diameter_mm": [
+          6,
+          12
+        ],
+        "outlet_fitting_diameter_mm": 6,
+        "connections_note": "listed fitting diameters; not proof of C7 OD6/ID3 compatibility"
+      },
+      "compatibility_limits": [
+        "Automotive gas-injection type approval does not qualify pulsejet chamber heat exposure or oscillating backpressure.",
+        "Opening time is not a guaranteed minimum linear injection pulse; 2+1ms does not establish a maximum usable repetition rate.",
+        "125L/min cannot be converted to certified kg/s without the reference gas, volume conditions, pressure basis and duty condition.",
+        "Actual driver current waveform, deadtime/delivery curve, frequency, duty and pressure-phase synchronization are unresolved."
+      ],
+      "performance_possibility_ko": "위상제어 가능성은 있으나 엔진 주파수/열방출 동기·실시간압력이 있어야 평가 가능.",
+      "fabrication_impact_ko": "드라이버·전원·동기센서·제어기·열차단 추가. 호스/란스의 지연과 dead volume도 모델에 포함.",
+      "availability": {
+        "manufacturer_catalog_listing_verified": true,
+        "Korea_stock_verified": false,
+        "lead_time": null
+      },
+      "price": {
+        "verified_catalog_label": null,
+        "landed_price_KRW": null
+      }
+    },
+    {
+      "id": "L1",
+      "architecture": "liquid_pressure_swirl_atomizer",
+      "rank": "kerosene_alternative",
+      "manufacturer_family_candidate": "Danfoss EH/ES",
+      "example_SKU": "030F6312 / 0.60GAL 60ES (comparison only)",
+      "source_ids": [
+        "I07",
+        "I08"
+      ],
+      "verified_specs": {
+        "approved_design_fuel": "kerosene",
+        "family_reference_rating_USgal_h": [
+          0.4,
+          2
+        ],
+        "family_lowest_specified_capacity_kg_h": 1.2,
+        "family_highest_specified_capacity_kg_h": 6.3,
+        "reference_point": {
+          "pressure_label_bar": 7,
+          "pressure_basis": "not explicitly labelled absolute/gauge/differential in retrieved sheet",
+          "kinematic_viscosity_cSt": 3.4,
+          "density_kg_m3": 820
+        },
+        "specification_point": {
+          "pressure_label_bar": 8,
+          "kinematic_viscosity_cSt": 1.65,
+          "density_kg_m3": 790,
+          "capacity_tolerance_percent": 5
+        },
+        "example_capacity_USgal_h": 0.6,
+        "example_capacity_kg_h": 1.8,
+        "example_spray_angle_deg": 60,
+        "example_spray_pattern": "Solid",
+        "example_material": "Brass",
+        "example_filter_um": 45,
+        "example_LE_antidrip_valve": false,
+        "family_spray_angles_deg": [
+          60,
+          80
+        ],
+        "connection_thread": null,
+        "temperature_C": null,
+        "maximum_operating_pressure_Pa": null,
+        "minimum_stable_flow_kg_s": null,
+        "droplet_SMD_um": null,
+        "droplet_Dv90_um": null
+      },
+      "compatibility_limits": [
+        "Manufacturer design/test is kerosene-specific, not ethanol qualification.",
+        "Family minimum catalog rating is not a proven stable turndown limit.",
+        "The 7bar USgal/h and 8bar kg/h marks use different density/viscosity conditions and must not be merged.",
+        "Spray angle/pattern and bulk flow alone do not establish droplet size, evaporation time, wall wetting, hot pressure-response or 600s durability.",
+        "Thread and temperature are not legible/provided in extracted technical fields; manufacturer drawing/confirmation required before fabrication."
+      ],
+      "performance_possibility_ko": "펌프/필터/차압이 닫히면 공기압축기 없이 액체분무 가능. 에탄올 후보는 별도 호환노즐·분무자료 필요.",
+      "fabrication_impact_ko": "정격 펌프·압력조절/바이패스·누출/잔류드리블·기화/벽젖음 검증 추가.",
+      "availability": {
+        "manufacturer_catalog_listing_verified": true,
+        "Korea_stock_verified": false,
+        "lead_time": null
+      },
+      "price": {
+        "verified_catalog_label": null,
+        "landed_price_KRW": null
+      }
+    },
+    {
+      "id": "L2",
+      "architecture": "liquid_air_assisted_siphon_atomizer",
+      "rank": "liquid_alternative_after_air_supply_validation",
+      "manufacturer_family_candidate": "Delavan SNA",
+      "example_SKU": "30609-005 brass or 30610-004 stainless / SNA .50 (comparison only)",
+      "source_ids": [
+        "I09",
+        "I10"
+      ],
+      "verified_specs": {
+        "spray_pattern": "solid cone",
+        "atomizing_air_pressure_psig": [
+          3,
+          4,
+          5
+        ],
+        "example_at_4inch_lift": [
+          {
+            "air_psig": 3,
+            "fuel_GPH": 0.43,
+            "air_CFM": 0.5
+          },
+          {
+            "air_psig": 4,
+            "fuel_GPH": 0.5,
+            "air_CFM": 0.59
+          },
+          {
+            "air_psig": 5,
+            "fuel_GPH": 0.53,
+            "air_CFM": 0.65
+          }
+        ],
+        "family_lowest_table_flow_GPH": 0.14,
+        "family_lowest_table_point": "SNA .20, 3psig air, 7inch lift; not a stability guarantee",
+        "liquid_density_kg_m3": null,
+        "liquid_viscosity_Pa_s": null,
+        "liquid_temperature_C": null,
+        "CFM_reference_conditions": null,
+        "minimum_stable_flow_kg_s": null,
+        "droplet_SMD_um": null,
+        "droplet_Dv90_um": null,
+        "temperature_C": null,
+        "maximum_liquid_pressure_Pa": null,
+        "backpressure_capability_Pa": null,
+        "connections": {
+          "oil_inlet": "1/8 NPTF (catalog drawing)",
+          "air_inlet": "1/4 NPTF (catalog drawing)",
+          "brass_adapter": "17147",
+          "stainless_adapter": "29713-002"
+        },
+        "compressor_capacity_margin_manufacturer_min_percent": 10
+      },
+      "compatibility_limits": [
+        "SNA chart does not explicitly declare the test liquid/viscosity/temperature or standard basis of CFM; cannot certify ethanol/kerosene massflow by assuming another catalog section's conditions.",
+        "Very fine particle wording is qualitative; no SMD/Dv90 guarantee in the retrieved SNA section.",
+        "Lifting, leakage, atomizing air and chamber backpressure are coupled; capacity table is not a pulsejet backpressure map.",
+        "No automatic compatibility between adapter pipe threads and C7 cold OD6/ID3 stub."
+      ],
+      "performance_possibility_ko": "저유량 분무에 대응할 가능성과 상대적으로 큰 통로 장점. 보조공기 동력·연료 lift·후압 coupling을 추가로 해결.",
+      "fabrication_impact_ko": "압축기·공기조절/필터·두 유로의 피팅·역류/밀봉·레벨장치 또는 계량펌프가 추가됨.",
+      "availability": {
+        "manufacturer_catalog_listing_verified": true,
+        "Korea_stock_verified": false,
+        "lead_time": null
+      },
+      "price": {
+        "verified_catalog_label": null,
+        "landed_price_KRW": null
+      }
+    }
+  ],
+  "excluded_reference_products": [
+    {
+      "manufacturer_family": "Bosch NGI2",
+      "source_id": "I11",
+      "why": "Manufacturer specifies natural gas only, not LPG; its500–1000kPa absolute rail pressure is explicit but does not qualify a propane injector.",
+      "specs": {
+        "gaseous_fuel": "Natural gas",
+        "rail_pressure_absolute_kPa": [
+          500,
+          1000
+        ],
+        "temperature_C": [
+          -30,
+          125
+        ],
+        "CH4_massflow_label_kg_h": 7.7,
+        "flow_reference_conditions": null
+      }
+    },
+    {
+      "manufacturer_family": "AMAL atmospheric injector / venturi assembly",
+      "source_id": "I12",
+      "why": "Explicit propane/butane calibrated-jet product exists, but the complete mixer adds a choke/venturi and a premix path. Importing its burner assumptions would change C7 boundary/acoustics. Not a drop-in C7 jet.",
+      "specs": {
+        "propane_reference_SG": 1.56,
+        "propane_reference_pressure_inch_water_gauge": 11,
+        "thermal_or_pulsating_backpressure_limit": null
+      }
+    }
+  ],
+  "common_holds": [
+    "Measured/justified target fuel massflow range",
+    "Simultaneous nozzle-upstream absolute pressure, chamber absolute pressure waveform, fuel temperature and flow",
+    "Complete assembly calibrated flow/uncertainty, not inferred drilled bore",
+    "Written fuel/seal/temperature and reverse-pressure suitability",
+    "C8 new injector interface drawing and thermal support review preserving original C7",
+    "Landed Korean procurement quote for the full fuel train"
+  ]
+}

@@ -1,0 +1,43 @@
+{
+  "schema": "C10-E-conditional-selection-v1",
+  "review_date_utc": "2026-10-31",
+  "selected_thermodynamic_stage": "campaign_r2",
+  "author_numerical_status": "PASS",
+  "independent_numerical_status": "PASS_FOR_DECLARED_NASA7_HP_AND_FROZEN_IDEAL_GAS_CHECKS",
+  "independent_authority": "../06_independent/raw/thermo_NASA_flux_audit_r2.json",
+  "kinetic_validation": "NOT_RUN",
+  "self_excited_reacting_engine_simulation": "NOT_RUN",
+  "experimental_validation": "NOT_RUN",
+  "actual_fuel_composition": null,
+  "actual_required_fuel_kg_s": null,
+  "actual_chamber_pressure_trace": null,
+  "actual_hot_component_temperature_traces": null,
+  "best_complete_hot_hardware_combination": null,
+  "single_engine_optimum_orifice_and_pressure": null,
+  "research_architecture_priority": "Cold calibrated meter, thermally isolated from a separately qualified metal lance/hot outlet; conditional development comparison only",
+  "research_fuel_candidate": "Composition-verified propane vapor; not an identification of the actual fuel lot",
+  "inherited_cold_calibration_candidates": {
+    "regulator": "GOK M50-V 01 542 16",
+    "interchangeable_restrictors_one_installed_at_a_time": ["B-28-SS", "B-39-SS", "B-55-SS"],
+    "role": "C9 conditional calibration comparison set; no new real-gas calibration in C10-E",
+    "regulator_loaded_pressure_reference": "UNRESOLVED"
+  },
+  "direct_hot_meter_mount": "NOT_ELIGIBLE_FOR_RELEASE_WITH_CURRENT_DOCUMENTED_RATINGS",
+  "cold_meter_plus_lance_release": "UNQUALIFIED",
+  "same_face_B_C_E_mass_energy_pressure_coupling": "NOT_CLOSED",
+  "complete_landed_installed_verified_cost_KRW": null,
+  "budget_target_KRW": 500000,
+  "budget_status": "NOT_ESTABLISHED",
+  "engine_mass_optimization": false,
+  "decision_basis": [
+    "Documented physical eligibility precedes numerical performance and cost ranking.",
+    "At573.15K, pure-propane sensible gain is1.36322percent of its293.15K gas-phase LHV; ideal choked G is0.700850of cold G at unchanged p0/area.",
+    "Cold-meter/downstream-preheat and hot-meter scenarios have different mass-flow boundaries; neither identifies actual engine fuel demand.",
+    "Exact interfaces, seals, temperature/pressure/pulsation/reverse-flow duties, installed calibration and cost remain open."
+  ],
+  "historical_failures_preserved": [
+    "R0 author conservation gate1e-8PASS but F predeclared1e-10 elemental conservation32/112FAIL",
+    "R1 tighter equilibrium tolerances:22case-path NoConvergence exceptions and only2/24complete records; campaignFAIL",
+    "C9 B20 model and original diagnostic range failures remain in their original unmodified study"
+  ]
+}

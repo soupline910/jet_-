@@ -1,0 +1,53 @@
+{
+  "schema": "C6-independent-native-tube-v1",
+  "utc": "2026-10-23T15:21:40.944513+00:00",
+  "case": "Valveless/C6_Verification/cases/tube_simplewave_n50",
+  "kind": "simplewave",
+  "n": 50,
+  "saved_times": 201,
+  "final_time_s": 0.0004,
+  "four_statuses": {
+    "execution": "COMPLETED",
+    "numerical": "PASS",
+    "model_applicability": "APPLICABLE",
+    "experimental_validation": "NOT_APPLICABLE"
+  },
+  "gates": {
+    "p_relative": "PASS",
+    "U_relative": "PASS",
+    "BDF_mass_storage_aggregate": "PASS",
+    "BDF_G_storage_aggregate": "PASS",
+    "input_hash_match": "PASS"
+  },
+  "maximum_relative_errors": {
+    "p_relative": 0.0020504538191335616,
+    "U_relative": 0.0025994743515406604
+  },
+  "A0_J": 6.911680631162516e-09,
+  "initial_mass_perturbation_L1_kg": 1.0589530366203061e-08,
+  "delta_mass_kg": -1.5360976379774627e-15,
+  "BDF_mass_storage_aggregate_kg": -7.591583611743502e-16,
+  "delta_G_J": 1.1375553227371805e-10,
+  "BDF_G_storage_aggregate_J": 4.837260922255916e-11,
+  "BDF_mass_relative_perturbation": 7.168952115168739e-08,
+  "BDF_G_relative_A0": 0.006998675402399646,
+  "max_characteristic_map_defect_m": 3.3306690738754696e-16,
+  "min_characteristic_jacobian_bound": 0.9999927025840963,
+  "input_provenance": {
+    "fixture_manifest_sha256": "a74d3c0b79f25ecccd8e3f9b6f95fa8b178e1bebd6e59b77e4a5196b62785b4e",
+    "consumed_files": 1010,
+    "consumed_bytes": 3723967,
+    "fixture_input_hash_mismatches": [],
+    "hash_evidence": "Valveless/C6_Verification/independent_checks/tube_simplewave_n50_consumed_files.csv",
+    "producer_summary_sha256": "d079d491e7d80e48ab8226db7bda7779dcf86f3626df32168f16d184d02ab96e"
+  },
+  "contract_sha256": "54a6548eb6f7e46c6a443fe5b9ba56b3ebc34eabd8f5a9b50ad14e714ed3f97c",
+  "code_sha256": "3126aea411c03faf28b795bbd205e82c3e8f0e223ed78b68c4c3f982fd647081",
+  "independent_parser_sha256": "a61951b70e954ec28bacab0fa696ee743907557ce8d45efacc9af7bdf8f27621",
+  "scope": "Fixed periodic analytic fixture, inviscid ideal gas, before characteristic crossing; no GCL/ALE, actual-engine or experimental-validation claim",
+  "conservation_limit": "BDF aggregate of corrected saved cell states is not a full nonlinear-stage/face-interpolated EEqn residual",
+  "resource": {
+    "wall_seconds": 1.608522645998164,
+    "process_max_rss_KiB": 61208
+  }
+}

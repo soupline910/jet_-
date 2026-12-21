@@ -1,0 +1,40 @@
+--- code/run_preheat_screen.py
++++ code/run_preheat_screen_r1.py
+@@ -240,14 +240,16 @@
+     parser = argparse.ArgumentParser(description=__doc__)
+     parser.add_argument("--mode", choices=["pilot", "campaign"], required=True)
+     parser.add_argument("--out", required=True)
++    parser.add_argument("--inputs", type=Path, required=True)
+     args = parser.parse_args()
++    inputs_path = args.inputs.resolve()
+     start = time.monotonic()
+     out = Path(args.out).resolve()
+     out.mkdir(parents=True, exist_ok=False)
+-    inputs = json.loads((HERE / "inputs.json").read_text())
++    inputs = json.loads((inputs_path).read_text())
+     gates = json.loads((HERE / "gates.json").read_text())
+     thresholds = gates["numerical"]
+-    shutil.copy2(HERE / "inputs.json", out / "inputs_frozen_copy.json")
++    shutil.copy2(inputs_path, out / "inputs_frozen_copy.json")
+     shutil.copy2(HERE / "gates.json", out / "gates_frozen_copy.json")
+     source = next(Path(d) / "nasa_gas.yaml" for d in ct.get_data_directories()
+                   if (Path(d) / "nasa_gas.yaml").exists())
+@@ -275,7 +277,8 @@
+     receipt = {"argv": sys.argv, "mode": args.mode,
+                "versions": {"python": platform.python_version(), "cantera": ct.__version__,
+                             "numpy": np.__version__, "scipy": scipy.__version__},
+-               "code_sha256": sha256(__file__), "inputs_sha256": sha256(HERE / "inputs.json"),
++               "code_sha256": sha256(__file__), "inputs_sha256": sha256(inputs_path),
++               "inputs_path": str(inputs_path),
+                "gates_sha256": sha256(HERE / "gates.json"),
+                "nasa_gas_sha256": sha256(source), "state": "RUNNING"}
+     save_json(out / "run_receipt_started.json", receipt)
+@@ -336,7 +339,7 @@
+                     for variant in inputs["sensitivity"]:
+                         variant_species = expanded if variant == "expanded_species" else base
+                         solver = "vcs" if variant == "vcs_solver" else inputs["equilibrium_solver"]
+-                        rtol = 1e-11 if variant == "tight_rtol_1e-11" else inputs["equilibrium_rtol"]
++                        rtol = float(variant.removeprefix("tight_rtol_")) if variant.startswith("tight_rtol_") else inputs["equilibrium_rtol"]
+                         v = equilibrium(variant_species, streams, inputs, solver, rtol, seed_x=result["X"])
+                         vcheck = checks(streams["mixed_unreacted"], v,
+                                         streams["h_in_J_kg_mixture"], inputs["HP_pressure_Pa_abs"], thresholds)

@@ -1,0 +1,1282 @@
+{
+  "schema": "C10-independent-acoustic-FEM-audit-v1",
+  "utc": "2026-10-31T13:03:23.638559+00:00",
+  "implementation_sha256": "83eb29a2f30f652d0927cc31f6c51c719d958f5e7724cb3dce3810c50ec603ae",
+  "input_hashes": {
+    "01_engine_airflow/inputs/model_inputs.json": "a0604884c30bf44307f08477e9243f665e0c99702fed2c9f72c4ea1f6a61faba",
+    "01_engine_airflow/inputs/master_nominal_snapshot.json": "8ca402aa73bad6076f3a043d9ae8d182d15407c93b94ac2c8b6397743f480146",
+    "01_engine_airflow/inputs/gates_prerun.json": "684277551e6e5551ca7873df3872f7d0ef646924ad6c4a9a8c4f3c3e5387db6d",
+    "01_engine_airflow/code/acoustic_study.py": "3c0e12b91f42b651eab20461df86c352b5319deabe8fa0266da946fc59fb35d7",
+    "01_engine_airflow/results/campaign_r0/modes.csv": "654238aec1874657a43ca5d3bf8751cd67c37edd95a2ed27826d90d3d3b4415e",
+    "01_engine_airflow/results/campaign_r0/geometry_segments.csv": "98f5be3f42d0adb05163c925e2cda29013ee91bdda8d6193c970e64382e7a5ac"
+  },
+  "primary_functions_imported": false,
+  "independent_equation": "weak form -(A/rho*p')'=omega²*A/(rho*c²)*p,3pointGauss consistent mass and stiffness,Robin endpoint springK/l",
+  "numerical_gates": "predeclared frequency0.5%; internal FEM mesh change0.1%; geometry1e-8",
+  "rows": [
+    {
+      "profile": "cold_air_293",
+      "boundary": "infinitely_flanged_low_ka",
+      "mode": 1,
+      "primary_transfer_f_Hz": 61.07231393286305,
+      "independent_FEM_coarse_f_Hz": 61.077639197684455,
+      "independent_FEM_fine_f_Hz": 61.07374342951957,
+      "relative_difference": 2.3406623467669974e-05,
+      "FEM_relative_refinement_change": 6.378386944982939e-05,
+      "coarse_dof": 434,
+      "fine_dof": 865
+    },
+    {
+      "profile": "cold_air_293",
+      "boundary": "infinitely_flanged_low_ka",
+      "mode": 2,
+      "primary_transfer_f_Hz": 121.57959437602852,
+      "independent_FEM_coarse_f_Hz": 121.58433506547489,
+      "independent_FEM_fine_f_Hz": 121.5808098255963,
+      "relative_difference": 9.997151035223695e-06,
+      "FEM_relative_refinement_change": 2.8994194660736383e-05,
+      "coarse_dof": 434,
+      "fine_dof": 865
+    },
+    {
+      "profile": "cold_air_293",
+      "boundary": "infinitely_flanged_low_ka",
+      "mode": 3,
+      "primary_transfer_f_Hz": 217.2105591093346,
+      "independent_FEM_coarse_f_Hz": 217.22045899120053,
+      "independent_FEM_fine_f_Hz": 217.213047829733,
+      "relative_difference": 1.1457640036516281e-05,
+      "FEM_relative_refinement_change": 3.41181558217718e-05,
+      "coarse_dof": 434,
+      "fine_dof": 865
+    },
+    {
+      "profile": "cold_air_293",
+      "boundary": "infinitely_flanged_low_ka",
+      "mode": 4,
+      "primary_transfer_f_Hz": 317.340150433033,
+      "independent_FEM_coarse_f_Hz": 317.35889835460506,
+      "independent_FEM_fine_f_Hz": 317.3448550285342,
+      "relative_difference": 1.4825087511827206e-05,
+      "FEM_relative_refinement_change": 4.42506138749188e-05,
+      "coarse_dof": 434,
+      "fine_dof": 865
+    },
+    {
+      "profile": "cold_air_293",
+      "boundary": "pressure_release",
+      "mode": 1,
+      "primary_transfer_f_Hz": 62.922425893366345,
+      "independent_FEM_coarse_f_Hz": 62.92837395166998,
+      "independent_FEM_fine_f_Hz": 62.92402250199731,
+      "relative_difference": 2.5374238330710952e-05,
+      "FEM_relative_refinement_change": 6.914924698386837e-05,
+      "coarse_dof": 432,
+      "fine_dof": 863
+    },
+    {
+      "profile": "cold_air_293",
+      "boundary": "pressure_release",
+      "mode": 2,
+      "primary_transfer_f_Hz": 123.54727866417028,
+      "independent_FEM_coarse_f_Hz": 123.55237460657854,
+      "independent_FEM_fine_f_Hz": 123.54858783013809,
+      "relative_difference": 1.0596477574953411e-05,
+      "FEM_relative_refinement_change": 3.064915953665537e-05,
+      "coarse_dof": 432,
+      "fine_dof": 863
+    },
+    {
+      "profile": "cold_air_293",
+      "boundary": "pressure_release",
+      "mode": 3,
+      "primary_transfer_f_Hz": 220.44530973798933,
+      "independent_FEM_coarse_f_Hz": 220.4556141306986,
+      "independent_FEM_fine_f_Hz": 220.44790113746546,
+      "relative_difference": 1.1755294223370072e-05,
+      "FEM_relative_refinement_change": 3.498660382750263e-05,
+      "coarse_dof": 432,
+      "fine_dof": 863
+    },
+    {
+      "profile": "cold_air_293",
+      "boundary": "pressure_release",
+      "mode": 4,
+      "primary_transfer_f_Hz": 321.9621362237958,
+      "independent_FEM_coarse_f_Hz": 321.9815767646764,
+      "independent_FEM_fine_f_Hz": 321.9670156573066,
+      "relative_difference": 1.5155302322211739e-05,
+      "FEM_relative_refinement_change": 4.5223417799555854e-05,
+      "coarse_dof": 432,
+      "fine_dof": 863
+    },
+    {
+      "profile": "cold_air_293",
+      "boundary": "unflanged_low_ka",
+      "mode": 1,
+      "primary_transfer_f_Hz": 61.525217057451286,
+      "independent_FEM_coarse_f_Hz": 61.530690569088186,
+      "independent_FEM_fine_f_Hz": 61.52668633448066,
+      "relative_difference": 2.3880891440120067e-05,
+      "FEM_relative_refinement_change": 6.507703018598932e-05,
+      "coarse_dof": 434,
+      "fine_dof": 865
+    },
+    {
+      "profile": "cold_air_293",
+      "boundary": "unflanged_low_ka",
+      "mode": 2,
+      "primary_transfer_f_Hz": 122.06832952770269,
+      "independent_FEM_coarse_f_Hz": 122.07315452836691,
+      "independent_FEM_fine_f_Hz": 122.0695671944486,
+      "relative_difference": 1.0139130687703002e-05,
+      "FEM_relative_refinement_change": 2.9386755279525723e-05,
+      "coarse_dof": 434,
+      "fine_dof": 865
+    },
+    {
+      "profile": "cold_air_293",
+      "boundary": "unflanged_low_ka",
+      "mode": 3,
+      "primary_transfer_f_Hz": 218.01751909296604,
+      "independent_FEM_coarse_f_Hz": 218.027517896498,
+      "independent_FEM_fine_f_Hz": 218.020032907776,
+      "relative_difference": 1.1530333986042862e-05,
+      "FEM_relative_refinement_change": 3.433047715362125e-05,
+      "coarse_dof": 434,
+      "fine_dof": 865
+    },
+    {
+      "profile": "cold_air_293",
+      "boundary": "unflanged_low_ka",
+      "mode": 4,
+      "primary_transfer_f_Hz": 318.48945118298286,
+      "independent_FEM_coarse_f_Hz": 318.5083684954133,
+      "independent_FEM_fine_f_Hz": 318.49419851735064,
+      "relative_difference": 1.4905782122820455e-05,
+      "FEM_relative_refinement_change": 4.4488558117339316e-05,
+      "coarse_dof": 434,
+      "fine_dof": 865
+    },
+    {
+      "profile": "nonuniform_A",
+      "boundary": "infinitely_flanged_low_ka",
+      "mode": 1,
+      "primary_transfer_f_Hz": 71.48761317353875,
+      "independent_FEM_coarse_f_Hz": 71.49144874347577,
+      "independent_FEM_fine_f_Hz": 71.48864277603465,
+      "relative_difference": 1.4402530035484418e-05,
+      "FEM_relative_refinement_change": 3.9248993976670477e-05,
+      "coarse_dof": 434,
+      "fine_dof": 865
+    },
+    {
+      "profile": "nonuniform_A",
+      "boundary": "infinitely_flanged_low_ka",
+      "mode": 2,
+      "primary_transfer_f_Hz": 170.88531748666466,
+      "independent_FEM_coarse_f_Hz": 170.89078956780273,
+      "independent_FEM_fine_f_Hz": 170.88670008530835,
+      "relative_difference": 8.090798343740602e-06,
+      "FEM_relative_refinement_change": 2.3930385626536044e-05,
+      "coarse_dof": 434,
+      "fine_dof": 865
+    },
+    {
+      "profile": "nonuniform_A",
+      "boundary": "infinitely_flanged_low_ka",
+      "mode": 3,
+      "primary_transfer_f_Hz": 311.8685128562373,
+      "independent_FEM_coarse_f_Hz": 311.8825251890407,
+      "independent_FEM_fine_f_Hz": 311.8720289833952,
+      "relative_difference": 1.1274389728033185e-05,
+      "FEM_relative_refinement_change": 3.3654356361045856e-05,
+      "coarse_dof": 434,
+      "fine_dof": 865
+    },
+    {
+      "profile": "nonuniform_A",
+      "boundary": "infinitely_flanged_low_ka",
+      "mode": 4,
+      "primary_transfer_f_Hz": 458.28348811279636,
+      "independent_FEM_coarse_f_Hz": 458.3118112169888,
+      "independent_FEM_fine_f_Hz": 458.2905909034883,
+      "relative_difference": 1.549868340489091e-05,
+      "FEM_relative_refinement_change": 4.63010399932573e-05,
+      "coarse_dof": 434,
+      "fine_dof": 865
+    },
+    {
+      "profile": "nonuniform_A",
+      "boundary": "pressure_release",
+      "mode": 1,
+      "primary_transfer_f_Hz": 73.59624827220033,
+      "independent_FEM_coarse_f_Hz": 73.60061172425016,
+      "independent_FEM_fine_f_Hz": 73.5974197338343,
+      "relative_difference": 1.5917409670773708e-05,
+      "FEM_relative_refinement_change": 4.336907453728056e-05,
+      "coarse_dof": 432,
+      "fine_dof": 863
+    },
+    {
+      "profile": "nonuniform_A",
+      "boundary": "pressure_release",
+      "mode": 2,
+      "primary_transfer_f_Hz": 173.4552059997078,
+      "independent_FEM_coarse_f_Hz": 173.46094805468664,
+      "independent_FEM_fine_f_Hz": 173.4566582995942,
+      "relative_difference": 8.37276620235805e-06,
+      "FEM_relative_refinement_change": 2.4730379607262876e-05,
+      "coarse_dof": 432,
+      "fine_dof": 863
+    },
+    {
+      "profile": "nonuniform_A",
+      "boundary": "pressure_release",
+      "mode": 3,
+      "primary_transfer_f_Hz": 316.4995619925963,
+      "independent_FEM_coarse_f_Hz": 316.5140934352266,
+      "independent_FEM_fine_f_Hz": 316.50320882135185,
+      "relative_difference": 1.1522381682338434e-05,
+      "FEM_relative_refinement_change": 3.438903385499792e-05,
+      "coarse_dof": 432,
+      "fine_dof": 863
+    },
+    {
+      "profile": "nonuniform_A",
+      "boundary": "pressure_release",
+      "mode": 4,
+      "primary_transfer_f_Hz": 465.0793694317045,
+      "independent_FEM_coarse_f_Hz": 465.1087302689172,
+      "independent_FEM_fine_f_Hz": 465.08673267068167,
+      "relative_difference": 1.5832220178202405e-05,
+      "FEM_relative_refinement_change": 4.7295603810337816e-05,
+      "coarse_dof": 432,
+      "fine_dof": 863
+    },
+    {
+      "profile": "nonuniform_A",
+      "boundary": "unflanged_low_ka",
+      "mode": 1,
+      "primary_transfer_f_Hz": 72.00153532208131,
+      "independent_FEM_coarse_f_Hz": 72.0054950295042,
+      "independent_FEM_fine_f_Hz": 72.002598284962,
+      "relative_difference": 1.4763058536759743e-05,
+      "FEM_relative_refinement_change": 4.022949277704413e-05,
+      "coarse_dof": 434,
+      "fine_dof": 865
+    },
+    {
+      "profile": "nonuniform_A",
+      "boundary": "unflanged_low_ka",
+      "mode": 2,
+      "primary_transfer_f_Hz": 171.52628804323643,
+      "independent_FEM_coarse_f_Hz": 171.5318254707225,
+      "independent_FEM_fine_f_Hz": 171.52768749127125,
+      "relative_difference": 8.158796245050226e-06,
+      "FEM_relative_refinement_change": 2.412368340332094e-05,
+      "coarse_dof": 434,
+      "fine_dof": 865
+    },
+    {
+      "profile": "nonuniform_A",
+      "boundary": "unflanged_low_ka",
+      "mode": 3,
+      "primary_transfer_f_Hz": 313.02448013414494,
+      "independent_FEM_coarse_f_Hz": 313.0386203110538,
+      "independent_FEM_fine_f_Hz": 313.0280284413812,
+      "relative_difference": 1.1335558275593627e-05,
+      "FEM_relative_refinement_change": 3.3835664309034286e-05,
+      "coarse_dof": 434,
+      "fine_dof": 865
+    },
+    {
+      "profile": "nonuniform_A",
+      "boundary": "unflanged_low_ka",
+      "mode": 4,
+      "primary_transfer_f_Hz": 459.9732673160195,
+      "independent_FEM_coarse_f_Hz": 460.00184505905196,
+      "independent_FEM_fine_f_Hz": 459.98043400333796,
+      "relative_difference": 1.5580660502889643e-05,
+      "FEM_relative_refinement_change": 4.654558659700214e-05,
+      "coarse_dof": 434,
+      "fine_dof": 865
+    },
+    {
+      "profile": "nonuniform_B",
+      "boundary": "infinitely_flanged_low_ka",
+      "mode": 1,
+      "primary_transfer_f_Hz": 72.02525615443592,
+      "independent_FEM_coarse_f_Hz": 72.02819473968097,
+      "independent_FEM_fine_f_Hz": 72.02604498218206,
+      "relative_difference": 1.0952099142036431e-05,
+      "FEM_relative_refinement_change": 2.984605551592523e-05,
+      "coarse_dof": 434,
+      "fine_dof": 865
+    },
+    {
+      "profile": "nonuniform_B",
+      "boundary": "infinitely_flanged_low_ka",
+      "mode": 2,
+      "primary_transfer_f_Hz": 180.99555818409243,
+      "independent_FEM_coarse_f_Hz": 180.9998901610323,
+      "independent_FEM_fine_f_Hz": 180.9966512401737,
+      "relative_difference": 6.039132077306775e-06,
+      "FEM_relative_refinement_change": 1.789460123835518e-05,
+      "coarse_dof": 434,
+      "fine_dof": 865
+    },
+    {
+      "profile": "nonuniform_B",
+      "boundary": "infinitely_flanged_low_ka",
+      "mode": 3,
+      "primary_transfer_f_Hz": 329.90523246961084,
+      "independent_FEM_coarse_f_Hz": 329.91915755288034,
+      "independent_FEM_fine_f_Hz": 329.90872664074817,
+      "relative_difference": 1.0591438975193768e-05,
+      "FEM_relative_refinement_change": 3.1616569978965003e-05,
+      "coarse_dof": 434,
+      "fine_dof": 865
+    },
+    {
+      "profile": "nonuniform_B",
+      "boundary": "infinitely_flanged_low_ka",
+      "mode": 4,
+      "primary_transfer_f_Hz": 477.5833698901765,
+      "independent_FEM_coarse_f_Hz": 477.61349921138145,
+      "independent_FEM_fine_f_Hz": 477.5909269028385,
+      "relative_difference": 1.582344180794948e-05,
+      "FEM_relative_refinement_change": 4.726061675441873e-05,
+      "coarse_dof": 434,
+      "fine_dof": 865
+    },
+    {
+      "profile": "nonuniform_B",
+      "boundary": "pressure_release",
+      "mode": 1,
+      "primary_transfer_f_Hz": 74.18770573935016,
+      "independent_FEM_coarse_f_Hz": 74.19106213747092,
+      "independent_FEM_fine_f_Hz": 74.188606840012,
+      "relative_difference": 1.2146226289866391e-05,
+      "FEM_relative_refinement_change": 3.30942486626018e-05,
+      "coarse_dof": 432,
+      "fine_dof": 863
+    },
+    {
+      "profile": "nonuniform_B",
+      "boundary": "pressure_release",
+      "mode": 2,
+      "primary_transfer_f_Hz": 183.87168447393785,
+      "independent_FEM_coarse_f_Hz": 183.87623805227702,
+      "independent_FEM_fine_f_Hz": 183.87283443550982,
+      "relative_difference": 6.254152591589346e-06,
+      "FEM_relative_refinement_change": 1.8510367643220782e-05,
+      "coarse_dof": 432,
+      "fine_dof": 863
+    },
+    {
+      "profile": "nonuniform_B",
+      "boundary": "pressure_release",
+      "mode": 3,
+      "primary_transfer_f_Hz": 334.9412031473095,
+      "independent_FEM_coarse_f_Hz": 334.95571245256275,
+      "independent_FEM_fine_f_Hz": 334.9448442663773,
+      "relative_difference": 1.0870920130301442e-05,
+      "FEM_relative_refinement_change": 3.244663632062661e-05,
+      "coarse_dof": 432,
+      "fine_dof": 863
+    },
+    {
+      "profile": "nonuniform_B",
+      "boundary": "pressure_release",
+      "mode": 4,
+      "primary_transfer_f_Hz": 484.64903653115556,
+      "independent_FEM_coarse_f_Hz": 484.6802559464925,
+      "independent_FEM_fine_f_Hz": 484.65686709763554,
+      "relative_difference": 1.6157189821397466e-05,
+      "FEM_relative_refinement_change": 4.825624433835163e-05,
+      "coarse_dof": 432,
+      "fine_dof": 863
+    },
+    {
+      "profile": "nonuniform_B",
+      "boundary": "unflanged_low_ka",
+      "mode": 1,
+      "primary_transfer_f_Hz": 72.55175660007393,
+      "independent_FEM_coarse_f_Hz": 72.55479319080894,
+      "independent_FEM_fine_f_Hz": 72.55257176400049,
+      "relative_difference": 1.123561943594531e-05,
+      "FEM_relative_refinement_change": 3.061723024422314e-05,
+      "coarse_dof": 434,
+      "fine_dof": 865
+    },
+    {
+      "profile": "nonuniform_B",
+      "boundary": "unflanged_low_ka",
+      "mode": 2,
+      "primary_transfer_f_Hz": 181.71299097937947,
+      "independent_FEM_coarse_f_Hz": 181.717376769442,
+      "independent_FEM_fine_f_Hz": 181.71409783826488,
+      "relative_difference": 6.091247958917023e-06,
+      "FEM_relative_refinement_change": 1.8044125638549957e-05,
+      "coarse_dof": 434,
+      "fine_dof": 865
+    },
+    {
+      "profile": "nonuniform_B",
+      "boundary": "unflanged_low_ka",
+      "mode": 3,
+      "primary_transfer_f_Hz": 331.16198873304023,
+      "independent_FEM_coarse_f_Hz": 331.176057669981,
+      "independent_FEM_fine_f_Hz": 331.16551907994983,
+      "relative_difference": 1.0660483478419636e-05,
+      "FEM_relative_refinement_change": 3.182171472571049e-05,
+      "coarse_dof": 434,
+      "fine_dof": 865
+    },
+    {
+      "profile": "nonuniform_B",
+      "boundary": "unflanged_low_ka",
+      "mode": 4,
+      "primary_transfer_f_Hz": 479.339230333905,
+      "independent_FEM_coarse_f_Hz": 479.36962771169453,
+      "independent_FEM_fine_f_Hz": 479.3468546029347,
+      "relative_difference": 1.5905789777281854e-05,
+      "FEM_relative_refinement_change": 4.7506365533744876e-05,
+      "coarse_dof": 434,
+      "fine_dof": 865
+    },
+    {
+      "profile": "uniform_air_1200",
+      "boundary": "infinitely_flanged_low_ka",
+      "mode": 1,
+      "primary_transfer_f_Hz": 123.5634565769833,
+      "independent_FEM_coarse_f_Hz": 123.57423082290082,
+      "independent_FEM_fine_f_Hz": 123.56634878019477,
+      "relative_difference": 2.3406622731370064e-05,
+      "FEM_relative_refinement_change": 6.378387025807175e-05,
+      "coarse_dof": 434,
+      "fine_dof": 865
+    },
+    {
+      "profile": "uniform_air_1200",
+      "boundary": "infinitely_flanged_low_ka",
+      "mode": 2,
+      "primary_transfer_f_Hz": 245.98371934694043,
+      "independent_FEM_coarse_f_Hz": 245.99331086127344,
+      "independent_FEM_fine_f_Hz": 245.98617848329258,
+      "relative_difference": 9.997150862917081e-06,
+      "FEM_relative_refinement_change": 2.899419482549348e-05,
+      "coarse_dof": 434,
+      "fine_dof": 865
+    },
+    {
+      "profile": "uniform_air_1200",
+      "boundary": "infinitely_flanged_low_ka",
+      "mode": 3,
+      "primary_transfer_f_Hz": 439.4673422407569,
+      "independent_FEM_coarse_f_Hz": 439.48737199801354,
+      "independent_FEM_fine_f_Hz": 439.47237749934493,
+      "relative_difference": 1.1457639974565836e-05,
+      "FEM_relative_refinement_change": 3.411815588794109e-05,
+      "coarse_dof": 434,
+      "fine_dof": 865
+    },
+    {
+      "profile": "uniform_air_1200",
+      "boundary": "infinitely_flanged_low_ka",
+      "mode": 4,
+      "primary_transfer_f_Hz": 642.0527301662548,
+      "independent_FEM_coarse_f_Hz": 642.0906615601042,
+      "independent_FEM_fine_f_Hz": 642.062248654155,
+      "relative_difference": 1.4825087493619549e-05,
+      "FEM_relative_refinement_change": 4.425061389323748e-05,
+      "coarse_dof": 434,
+      "fine_dof": 865
+    },
+    {
+      "profile": "uniform_air_1200",
+      "boundary": "pressure_release",
+      "mode": 1,
+      "primary_transfer_f_Hz": 127.30666219950966,
+      "independent_FEM_coarse_f_Hz": 127.3186965010945,
+      "independent_FEM_fine_f_Hz": 127.30989250909312,
+      "relative_difference": 2.5374238297182217e-05,
+      "FEM_relative_refinement_change": 6.914924707301928e-05,
+      "coarse_dof": 432,
+      "fine_dof": 863
+    },
+    {
+      "profile": "uniform_air_1200",
+      "boundary": "pressure_release",
+      "mode": 2,
+      "primary_transfer_f_Hz": 249.96480105873349,
+      "independent_FEM_coarse_f_Hz": 249.97511133221755,
+      "independent_FEM_fine_f_Hz": 249.9674498051501,
+      "relative_difference": 1.0596477605595567e-05,
+      "FEM_relative_refinement_change": 3.064915953676639e-05,
+      "coarse_dof": 432,
+      "fine_dof": 863
+    },
+    {
+      "profile": "uniform_air_1200",
+      "boundary": "pressure_release",
+      "mode": 3,
+      "primary_transfer_f_Hz": 446.011993050623,
+      "independent_FEM_coarse_f_Hz": 446.03284122714643,
+      "independent_FEM_fine_f_Hz": 446.0172360528264,
+      "relative_difference": 1.1755294218707135e-05,
+      "FEM_relative_refinement_change": 3.498660384992913e-05,
+      "coarse_dof": 432,
+      "fine_dof": 863
+    },
+    {
+      "profile": "uniform_air_1200",
+      "boundary": "pressure_release",
+      "mode": 4,
+      "primary_transfer_f_Hz": 651.4040794729829,
+      "independent_FEM_coarse_f_Hz": 651.443412196347,
+      "independent_FEM_fine_f_Hz": 651.4139516987445,
+      "relative_difference": 1.5155302327318765e-05,
+      "FEM_relative_refinement_change": 4.522341779944483e-05,
+      "coarse_dof": 432,
+      "fine_dof": 863
+    },
+    {
+      "profile": "uniform_air_1200",
+      "boundary": "unflanged_low_ka",
+      "mode": 1,
+      "primary_transfer_f_Hz": 124.47978464718143,
+      "independent_FEM_coarse_f_Hz": 124.49085883080237,
+      "independent_FEM_fine_f_Hz": 124.4827573353576,
+      "relative_difference": 2.3880891058647435e-05,
+      "FEM_relative_refinement_change": 6.507703072222704e-05,
+      "coarse_dof": 434,
+      "fine_dof": 865
+    },
+    {
+      "profile": "uniform_air_1200",
+      "boundary": "unflanged_low_ka",
+      "mode": 2,
+      "primary_transfer_f_Hz": 246.97254391903567,
+      "independent_FEM_coarse_f_Hz": 246.9823060145245,
+      "independent_FEM_fine_f_Hz": 246.97504800590795,
+      "relative_difference": 1.013913057912319e-05,
+      "FEM_relative_refinement_change": 2.9386755406424214e-05,
+      "coarse_dof": 434,
+      "fine_dof": 865
+    },
+    {
+      "profile": "uniform_air_1200",
+      "boundary": "unflanged_low_ka",
+      "mode": 3,
+      "primary_transfer_f_Hz": 441.1000094589405,
+      "independent_FEM_coarse_f_Hz": 441.12023935766865,
+      "independent_FEM_fine_f_Hz": 441.10509548935585,
+      "relative_difference": 1.1530333952070038e-05,
+      "FEM_relative_refinement_change": 3.433047718426341e-05,
+      "coarse_dof": 434,
+      "fine_dof": 865
+    },
+    {
+      "profile": "uniform_air_1200",
+      "boundary": "unflanged_low_ka",
+      "mode": 4,
+      "primary_transfer_f_Hz": 644.3780321593387,
+      "independent_FEM_coarse_f_Hz": 644.4163062701871,
+      "independent_FEM_fine_f_Hz": 644.387637117885,
+      "relative_difference": 1.490578211393867e-05,
+      "FEM_relative_refinement_change": 4.448855813099506e-05,
+      "coarse_dof": 434,
+      "fine_dof": 865
+    },
+    {
+      "profile": "uniform_air_600",
+      "boundary": "infinitely_flanged_low_ka",
+      "mode": 1,
+      "primary_transfer_f_Hz": 87.37255805243443,
+      "independent_FEM_coarse_f_Hz": 87.38017659478484,
+      "independent_FEM_fine_f_Hz": 87.3746031489378,
+      "relative_difference": 2.3406622730925974e-05,
+      "FEM_relative_refinement_change": 6.378387025807175e-05,
+      "coarse_dof": 434,
+      "fine_dof": 865
+    },
+    {
+      "profile": "uniform_air_600",
+      "boundary": "infinitely_flanged_low_ka",
+      "mode": 2,
+      "primary_transfer_f_Hz": 173.93675601171014,
+      "independent_FEM_coarse_f_Hz": 173.94353823653685,
+      "independent_FEM_fine_f_Hz": 173.93849488370057,
+      "relative_difference": 9.997150862695037e-06,
+      "FEM_relative_refinement_change": 2.8994194825604502e-05,
+      "coarse_dof": 434,
+      "fine_dof": 865
+    },
+    {
+      "profile": "uniform_air_600",
+      "boundary": "infinitely_flanged_low_ka",
+      "mode": 3,
+      "primary_transfer_f_Hz": 310.75033780846843,
+      "independent_FEM_coarse_f_Hz": 310.76450098565016,
+      "independent_FEM_fine_f_Hz": 310.75389827396106,
+      "relative_difference": 1.1457639974787881e-05,
+      "FEM_relative_refinement_change": 3.4118155888052115e-05,
+      "coarse_dof": 434,
+      "fine_dof": 865
+    },
+    {
+      "profile": "uniform_air_600",
+      "boundary": "infinitely_flanged_low_ka",
+      "mode": 4,
+      "primary_transfer_f_Hz": 453.9998393798954,
+      "independent_FEM_coarse_f_Hz": 454.0266609257061,
+      "independent_FEM_fine_f_Hz": 454.00656996723626,
+      "relative_difference": 1.4825087493619549e-05,
+      "FEM_relative_refinement_change": 4.425061389323748e-05,
+      "coarse_dof": 434,
+      "fine_dof": 865
+    },
+    {
+      "profile": "uniform_air_600",
+      "boundary": "pressure_release",
+      "mode": 1,
+      "primary_transfer_f_Hz": 90.01940413149842,
+      "independent_FEM_coarse_f_Hz": 90.02791366775587,
+      "independent_FEM_fine_f_Hz": 90.02168830531018,
+      "relative_difference": 2.5374238296738127e-05,
+      "FEM_relative_refinement_change": 6.91492470731303e-05,
+      "coarse_dof": 432,
+      "fine_dof": 863
+    },
+    {
+      "profile": "uniform_air_600",
+      "boundary": "pressure_release",
+      "mode": 2,
+      "primary_transfer_f_Hz": 176.75180588657685,
+      "independent_FEM_coarse_f_Hz": 176.75909635087322,
+      "independent_FEM_fine_f_Hz": 176.75367883312958,
+      "relative_difference": 1.0596477605151478e-05,
+      "FEM_relative_refinement_change": 3.064915953676639e-05,
+      "coarse_dof": 432,
+      "fine_dof": 863
+    },
+    {
+      "profile": "uniform_air_600",
+      "boundary": "pressure_release",
+      "mode": 3,
+      "primary_transfer_f_Hz": 315.37810477662316,
+      "independent_FEM_coarse_f_Hz": 315.3928466636179,
+      "independent_FEM_fine_f_Hz": 315.3818121390346,
+      "relative_difference": 1.1755294217596912e-05,
+      "FEM_relative_refinement_change": 3.498660384981811e-05,
+      "coarse_dof": 432,
+      "fine_dof": 863
+    },
+    {
+      "profile": "uniform_air_600",
+      "boundary": "pressure_release",
+      "mode": 4,
+      "primary_transfer_f_Hz": 460.61224188792704,
+      "independent_FEM_coarse_f_Hz": 460.6400543233403,
+      "independent_FEM_fine_f_Hz": 460.6192226057084,
+      "relative_difference": 1.515530232709672e-05,
+      "FEM_relative_refinement_change": 4.5223417799555854e-05,
+      "coarse_dof": 432,
+      "fine_dof": 863
+    },
+    {
+      "profile": "uniform_air_600",
+      "boundary": "unflanged_low_ka",
+      "mode": 1,
+      "primary_transfer_f_Hz": 88.0204998446629,
+      "independent_FEM_coarse_f_Hz": 88.02833047499755,
+      "independent_FEM_fine_f_Hz": 88.0226018526308,
+      "relative_difference": 2.388089106086788e-05,
+      "FEM_relative_refinement_change": 6.507703072222704e-05,
+      "coarse_dof": 434,
+      "fine_dof": 865
+    },
+    {
+      "profile": "uniform_air_600",
+      "boundary": "unflanged_low_ka",
+      "mode": 2,
+      "primary_transfer_f_Hz": 174.63596057204248,
+      "independent_FEM_coarse_f_Hz": 174.6428634159613,
+      "independent_FEM_fine_f_Hz": 174.63773122885064,
+      "relative_difference": 1.0139130579789324e-05,
+      "FEM_relative_refinement_change": 2.9386755406313192e-05,
+      "coarse_dof": 434,
+      "fine_dof": 865
+    },
+    {
+      "profile": "uniform_air_600",
+      "boundary": "unflanged_low_ka",
+      "mode": 3,
+      "primary_transfer_f_Hz": 311.90480786986706,
+      "independent_FEM_coarse_f_Hz": 311.9191125684404,
+      "independent_FEM_fine_f_Hz": 311.9084042364631,
+      "relative_difference": 1.1530333952292082e-05,
+      "FEM_relative_refinement_change": 3.4330477184041364e-05,
+      "coarse_dof": 434,
+      "fine_dof": 865
+    },
+    {
+      "profile": "uniform_air_600",
+      "boundary": "unflanged_low_ka",
+      "mode": 4,
+      "primary_transfer_f_Hz": 455.6440761875116,
+      "independent_FEM_coarse_f_Hz": 455.6711400708364,
+      "independent_FEM_fine_f_Hz": 455.6508679188327,
+      "relative_difference": 1.490578211393867e-05,
+      "FEM_relative_refinement_change": 4.448855813099506e-05,
+      "coarse_dof": 434,
+      "fine_dof": 865
+    },
+    {
+      "profile": "uniform_air_900",
+      "boundary": "infinitely_flanged_low_ka",
+      "mode": 1,
+      "primary_transfer_f_Hz": 107.0090923750829,
+      "independent_FEM_coarse_f_Hz": 107.01842314575188,
+      "independent_FEM_fine_f_Hz": 107.01159709659834,
+      "relative_difference": 2.3406623305133323e-05,
+      "FEM_relative_refinement_change": 6.378386966376937e-05,
+      "coarse_dof": 434,
+      "fine_dof": 865
+    },
+    {
+      "profile": "uniform_air_900",
+      "boundary": "infinitely_flanged_low_ka",
+      "mode": 2,
+      "primary_transfer_f_Hz": 213.0281498718321,
+      "independent_FEM_coarse_f_Hz": 213.03645636691738,
+      "independent_FEM_fine_f_Hz": 213.03027954640103,
+      "relative_difference": 9.997150940854738e-06,
+      "FEM_relative_refinement_change": 2.8994194804399243e-05,
+      "coarse_dof": 434,
+      "fine_dof": 865
+    },
+    {
+      "profile": "uniform_air_900",
+      "boundary": "infinitely_flanged_low_ka",
+      "mode": 3,
+      "primary_transfer_f_Hz": 380.5898825141255,
+      "independent_FEM_coarse_f_Hz": 380.607228792744,
+      "independent_FEM_fine_f_Hz": 380.5942431759854,
+      "relative_difference": 1.1457639995882118e-05,
+      "FEM_relative_refinement_change": 3.411815587373024e-05,
+      "coarse_dof": 434,
+      "fine_dof": 865
+    },
+    {
+      "profile": "uniform_air_900",
+      "boundary": "infinitely_flanged_low_ka",
+      "mode": 4,
+      "primary_transfer_f_Hz": 556.033974893132,
+      "independent_FEM_coarse_f_Hz": 556.0668244438101,
+      "independent_FEM_fine_f_Hz": 556.0422181454628,
+      "relative_difference": 1.4825087500058842e-05,
+      "FEM_relative_refinement_change": 4.425061389323748e-05,
+      "coarse_dof": 434,
+      "fine_dof": 865
+    },
+    {
+      "profile": "uniform_air_900",
+      "boundary": "pressure_release",
+      "mode": 1,
+      "primary_transfer_f_Hz": 110.25080353577965,
+      "independent_FEM_coarse_f_Hz": 110.26122554665058,
+      "independent_FEM_fine_f_Hz": 110.25360106596223,
+      "relative_difference": 2.5374238489472845e-05,
+      "FEM_relative_refinement_change": 6.914924671430622e-05,
+      "coarse_dof": 432,
+      "fine_dof": 863
+    },
+    {
+      "profile": "uniform_air_900",
+      "boundary": "pressure_release",
+      "mode": 2,
+      "primary_transfer_f_Hz": 216.47586776878663,
+      "independent_FEM_coarse_f_Hz": 216.48479672754047,
+      "independent_FEM_fine_f_Hz": 216.4781616504772,
+      "relative_difference": 1.0596477631574786e-05,
+      "FEM_relative_refinement_change": 3.0649159495577116e-05,
+      "coarse_dof": 432,
+      "fine_dof": 863
+    },
+    {
+      "profile": "uniform_air_900",
+      "boundary": "pressure_release",
+      "mode": 3,
+      "primary_transfer_f_Hz": 386.2577163743685,
+      "independent_FEM_coarse_f_Hz": 386.27577142486007,
+      "independent_FEM_fine_f_Hz": 386.2622569474673,
+      "relative_difference": 1.1755294214932377e-05,
+      "FEM_relative_refinement_change": 3.498660385281571e-05,
+      "coarse_dof": 432,
+      "fine_dof": 863
+    },
+    {
+      "profile": "uniform_air_900",
+      "boundary": "pressure_release",
+      "mode": 4,
+      "primary_transfer_f_Hz": 564.1324809524207,
+      "independent_FEM_coarse_f_Hz": 564.1665440900559,
+      "independent_FEM_fine_f_Hz": 564.1410305507152,
+      "relative_difference": 1.5155302314884267e-05,
+      "FEM_relative_refinement_change": 4.522341781521e-05,
+      "coarse_dof": 432,
+      "fine_dof": 863
+    },
+    {
+      "profile": "uniform_air_900",
+      "boundary": "unflanged_low_ka",
+      "mode": 1,
+      "primary_transfer_f_Hz": 107.80265576207502,
+      "independent_FEM_coarse_f_Hz": 107.81224628640483,
+      "independent_FEM_fine_f_Hz": 107.8052301855888,
+      "relative_difference": 2.388089138971594e-05,
+      "FEM_relative_refinement_change": 6.5077030279026e-05,
+      "coarse_dof": 434,
+      "fine_dof": 865
+    },
+    {
+      "profile": "uniform_air_900",
+      "boundary": "unflanged_low_ka",
+      "mode": 2,
+      "primary_transfer_f_Hz": 213.8844970711529,
+      "independent_FEM_coarse_f_Hz": 213.8929512938376,
+      "independent_FEM_fine_f_Hz": 213.88666567401532,
+      "relative_difference": 1.0139130662167872e-05,
+      "FEM_relative_refinement_change": 2.9386755310389923e-05,
+      "coarse_dof": 434,
+      "fine_dof": 865
+    },
+    {
+      "profile": "uniform_air_900",
+      "boundary": "unflanged_low_ka",
+      "mode": 3,
+      "primary_transfer_f_Hz": 382.00381380099935,
+      "independent_FEM_coarse_f_Hz": 382.0213334072149,
+      "independent_FEM_fine_f_Hz": 382.0082184325494,
+      "relative_difference": 1.1530333967835205e-05,
+      "FEM_relative_refinement_change": 3.43304771712738e-05,
+      "coarse_dof": 434,
+      "fine_dof": 865
+    },
+    {
+      "profile": "uniform_air_900",
+      "boundary": "unflanged_low_ka",
+      "mode": 4,
+      "primary_transfer_f_Hz": 558.0477454906132,
+      "independent_FEM_coarse_f_Hz": 558.080891842915,
+      "independent_FEM_fine_f_Hz": 558.0560636287141,
+      "relative_difference": 1.4905782109275734e-05,
+      "FEM_relative_refinement_change": 4.4488558135102885e-05,
+      "coarse_dof": 434,
+      "fine_dof": 865
+    }
+  ],
+  "checks": [
+    {
+      "id": "F05:geometry:intake_straight",
+      "relative_error": 0.0,
+      "pass": true
+    },
+    {
+      "id": "F05:geometry:intake_transition",
+      "relative_error": 0.0,
+      "pass": true
+    },
+    {
+      "id": "F05:geometry:chamber",
+      "relative_error": 0.0,
+      "pass": true
+    },
+    {
+      "id": "F05:geometry:rear_transition",
+      "relative_error": 2.220446049250313e-16,
+      "pass": true
+    },
+    {
+      "id": "F05:geometry:return_bend",
+      "relative_error": 1.1102230246251565e-16,
+      "pass": true
+    },
+    {
+      "id": "F05:geometry:tail",
+      "relative_error": 3.3306690738754696e-16,
+      "pass": true
+    },
+    {
+      "id": "F05:mode:cold_air_293:infinitely_flanged_low_ka:1",
+      "relative_error": 2.3406623467669974e-05,
+      "pass": true
+    },
+    {
+      "id": "F05:mode:cold_air_293:infinitely_flanged_low_ka:2",
+      "relative_error": 9.997151035223695e-06,
+      "pass": true
+    },
+    {
+      "id": "F05:mode:cold_air_293:infinitely_flanged_low_ka:3",
+      "relative_error": 1.1457640036516281e-05,
+      "pass": true
+    },
+    {
+      "id": "F05:mode:cold_air_293:infinitely_flanged_low_ka:4",
+      "relative_error": 1.4825087511827206e-05,
+      "pass": true
+    },
+    {
+      "id": "F05:mode:cold_air_293:pressure_release:1",
+      "relative_error": 2.5374238330710952e-05,
+      "pass": true
+    },
+    {
+      "id": "F05:mode:cold_air_293:pressure_release:2",
+      "relative_error": 1.0596477574953411e-05,
+      "pass": true
+    },
+    {
+      "id": "F05:mode:cold_air_293:pressure_release:3",
+      "relative_error": 1.1755294223370072e-05,
+      "pass": true
+    },
+    {
+      "id": "F05:mode:cold_air_293:pressure_release:4",
+      "relative_error": 1.5155302322211739e-05,
+      "pass": true
+    },
+    {
+      "id": "F05:mode:cold_air_293:unflanged_low_ka:1",
+      "relative_error": 2.3880891440120067e-05,
+      "pass": true
+    },
+    {
+      "id": "F05:mode:cold_air_293:unflanged_low_ka:2",
+      "relative_error": 1.0139130687703002e-05,
+      "pass": true
+    },
+    {
+      "id": "F05:mode:cold_air_293:unflanged_low_ka:3",
+      "relative_error": 1.1530333986042862e-05,
+      "pass": true
+    },
+    {
+      "id": "F05:mode:cold_air_293:unflanged_low_ka:4",
+      "relative_error": 1.4905782122820455e-05,
+      "pass": true
+    },
+    {
+      "id": "F05:mode:nonuniform_A:infinitely_flanged_low_ka:1",
+      "relative_error": 1.4402530035484418e-05,
+      "pass": true
+    },
+    {
+      "id": "F05:mode:nonuniform_A:infinitely_flanged_low_ka:2",
+      "relative_error": 8.090798343740602e-06,
+      "pass": true
+    },
+    {
+      "id": "F05:mode:nonuniform_A:infinitely_flanged_low_ka:3",
+      "relative_error": 1.1274389728033185e-05,
+      "pass": true
+    },
+    {
+      "id": "F05:mode:nonuniform_A:infinitely_flanged_low_ka:4",
+      "relative_error": 1.549868340489091e-05,
+      "pass": true
+    },
+    {
+      "id": "F05:mode:nonuniform_A:pressure_release:1",
+      "relative_error": 1.5917409670773708e-05,
+      "pass": true
+    },
+    {
+      "id": "F05:mode:nonuniform_A:pressure_release:2",
+      "relative_error": 8.37276620235805e-06,
+      "pass": true
+    },
+    {
+      "id": "F05:mode:nonuniform_A:pressure_release:3",
+      "relative_error": 1.1522381682338434e-05,
+      "pass": true
+    },
+    {
+      "id": "F05:mode:nonuniform_A:pressure_release:4",
+      "relative_error": 1.5832220178202405e-05,
+      "pass": true
+    },
+    {
+      "id": "F05:mode:nonuniform_A:unflanged_low_ka:1",
+      "relative_error": 1.4763058536759743e-05,
+      "pass": true
+    },
+    {
+      "id": "F05:mode:nonuniform_A:unflanged_low_ka:2",
+      "relative_error": 8.158796245050226e-06,
+      "pass": true
+    },
+    {
+      "id": "F05:mode:nonuniform_A:unflanged_low_ka:3",
+      "relative_error": 1.1335558275593627e-05,
+      "pass": true
+    },
+    {
+      "id": "F05:mode:nonuniform_A:unflanged_low_ka:4",
+      "relative_error": 1.5580660502889643e-05,
+      "pass": true
+    },
+    {
+      "id": "F05:mode:nonuniform_B:infinitely_flanged_low_ka:1",
+      "relative_error": 1.0952099142036431e-05,
+      "pass": true
+    },
+    {
+      "id": "F05:mode:nonuniform_B:infinitely_flanged_low_ka:2",
+      "relative_error": 6.039132077306775e-06,
+      "pass": true
+    },
+    {
+      "id": "F05:mode:nonuniform_B:infinitely_flanged_low_ka:3",
+      "relative_error": 1.0591438975193768e-05,
+      "pass": true
+    },
+    {
+      "id": "F05:mode:nonuniform_B:infinitely_flanged_low_ka:4",
+      "relative_error": 1.582344180794948e-05,
+      "pass": true
+    },
+    {
+      "id": "F05:mode:nonuniform_B:pressure_release:1",
+      "relative_error": 1.2146226289866391e-05,
+      "pass": true
+    },
+    {
+      "id": "F05:mode:nonuniform_B:pressure_release:2",
+      "relative_error": 6.254152591589346e-06,
+      "pass": true
+    },
+    {
+      "id": "F05:mode:nonuniform_B:pressure_release:3",
+      "relative_error": 1.0870920130301442e-05,
+      "pass": true
+    },
+    {
+      "id": "F05:mode:nonuniform_B:pressure_release:4",
+      "relative_error": 1.6157189821397466e-05,
+      "pass": true
+    },
+    {
+      "id": "F05:mode:nonuniform_B:unflanged_low_ka:1",
+      "relative_error": 1.123561943594531e-05,
+      "pass": true
+    },
+    {
+      "id": "F05:mode:nonuniform_B:unflanged_low_ka:2",
+      "relative_error": 6.091247958917023e-06,
+      "pass": true
+    },
+    {
+      "id": "F05:mode:nonuniform_B:unflanged_low_ka:3",
+      "relative_error": 1.0660483478419636e-05,
+      "pass": true
+    },
+    {
+      "id": "F05:mode:nonuniform_B:unflanged_low_ka:4",
+      "relative_error": 1.5905789777281854e-05,
+      "pass": true
+    },
+    {
+      "id": "F05:mode:uniform_air_1200:infinitely_flanged_low_ka:1",
+      "relative_error": 2.3406622731370064e-05,
+      "pass": true
+    },
+    {
+      "id": "F05:mode:uniform_air_1200:infinitely_flanged_low_ka:2",
+      "relative_error": 9.997150862917081e-06,
+      "pass": true
+    },
+    {
+      "id": "F05:mode:uniform_air_1200:infinitely_flanged_low_ka:3",
+      "relative_error": 1.1457639974565836e-05,
+      "pass": true
+    },
+    {
+      "id": "F05:mode:uniform_air_1200:infinitely_flanged_low_ka:4",
+      "relative_error": 1.4825087493619549e-05,
+      "pass": true
+    },
+    {
+      "id": "F05:mode:uniform_air_1200:pressure_release:1",
+      "relative_error": 2.5374238297182217e-05,
+      "pass": true
+    },
+    {
+      "id": "F05:mode:uniform_air_1200:pressure_release:2",
+      "relative_error": 1.0596477605595567e-05,
+      "pass": true
+    },
+    {
+      "id": "F05:mode:uniform_air_1200:pressure_release:3",
+      "relative_error": 1.1755294218707135e-05,
+      "pass": true
+    },
+    {
+      "id": "F05:mode:uniform_air_1200:pressure_release:4",
+      "relative_error": 1.5155302327318765e-05,
+      "pass": true
+    },
+    {
+      "id": "F05:mode:uniform_air_1200:unflanged_low_ka:1",
+      "relative_error": 2.3880891058647435e-05,
+      "pass": true
+    },
+    {
+      "id": "F05:mode:uniform_air_1200:unflanged_low_ka:2",
+      "relative_error": 1.013913057912319e-05,
+      "pass": true
+    },
+    {
+      "id": "F05:mode:uniform_air_1200:unflanged_low_ka:3",
+      "relative_error": 1.1530333952070038e-05,
+      "pass": true
+    },
+    {
+      "id": "F05:mode:uniform_air_1200:unflanged_low_ka:4",
+      "relative_error": 1.490578211393867e-05,
+      "pass": true
+    },
+    {
+      "id": "F05:mode:uniform_air_600:infinitely_flanged_low_ka:1",
+      "relative_error": 2.3406622730925974e-05,
+      "pass": true
+    },
+    {
+      "id": "F05:mode:uniform_air_600:infinitely_flanged_low_ka:2",
+      "relative_error": 9.997150862695037e-06,
+      "pass": true
+    },
+    {
+      "id": "F05:mode:uniform_air_600:infinitely_flanged_low_ka:3",
+      "relative_error": 1.1457639974787881e-05,
+      "pass": true
+    },
+    {
+      "id": "F05:mode:uniform_air_600:infinitely_flanged_low_ka:4",
+      "relative_error": 1.4825087493619549e-05,
+      "pass": true
+    },
+    {
+      "id": "F05:mode:uniform_air_600:pressure_release:1",
+      "relative_error": 2.5374238296738127e-05,
+      "pass": true
+    },
+    {
+      "id": "F05:mode:uniform_air_600:pressure_release:2",
+      "relative_error": 1.0596477605151478e-05,
+      "pass": true
+    },
+    {
+      "id": "F05:mode:uniform_air_600:pressure_release:3",
+      "relative_error": 1.1755294217596912e-05,
+      "pass": true
+    },
+    {
+      "id": "F05:mode:uniform_air_600:pressure_release:4",
+      "relative_error": 1.515530232709672e-05,
+      "pass": true
+    },
+    {
+      "id": "F05:mode:uniform_air_600:unflanged_low_ka:1",
+      "relative_error": 2.388089106086788e-05,
+      "pass": true
+    },
+    {
+      "id": "F05:mode:uniform_air_600:unflanged_low_ka:2",
+      "relative_error": 1.0139130579789324e-05,
+      "pass": true
+    },
+    {
+      "id": "F05:mode:uniform_air_600:unflanged_low_ka:3",
+      "relative_error": 1.1530333952292082e-05,
+      "pass": true
+    },
+    {
+      "id": "F05:mode:uniform_air_600:unflanged_low_ka:4",
+      "relative_error": 1.490578211393867e-05,
+      "pass": true
+    },
+    {
+      "id": "F05:mode:uniform_air_900:infinitely_flanged_low_ka:1",
+      "relative_error": 2.3406623305133323e-05,
+      "pass": true
+    },
+    {
+      "id": "F05:mode:uniform_air_900:infinitely_flanged_low_ka:2",
+      "relative_error": 9.997150940854738e-06,
+      "pass": true
+    },
+    {
+      "id": "F05:mode:uniform_air_900:infinitely_flanged_low_ka:3",
+      "relative_error": 1.1457639995882118e-05,
+      "pass": true
+    },
+    {
+      "id": "F05:mode:uniform_air_900:infinitely_flanged_low_ka:4",
+      "relative_error": 1.4825087500058842e-05,
+      "pass": true
+    },
+    {
+      "id": "F05:mode:uniform_air_900:pressure_release:1",
+      "relative_error": 2.5374238489472845e-05,
+      "pass": true
+    },
+    {
+      "id": "F05:mode:uniform_air_900:pressure_release:2",
+      "relative_error": 1.0596477631574786e-05,
+      "pass": true
+    },
+    {
+      "id": "F05:mode:uniform_air_900:pressure_release:3",
+      "relative_error": 1.1755294214932377e-05,
+      "pass": true
+    },
+    {
+      "id": "F05:mode:uniform_air_900:pressure_release:4",
+      "relative_error": 1.5155302314884267e-05,
+      "pass": true
+    },
+    {
+      "id": "F05:mode:uniform_air_900:unflanged_low_ka:1",
+      "relative_error": 2.388089138971594e-05,
+      "pass": true
+    },
+    {
+      "id": "F05:mode:uniform_air_900:unflanged_low_ka:2",
+      "relative_error": 1.0139130662167872e-05,
+      "pass": true
+    },
+    {
+      "id": "F05:mode:uniform_air_900:unflanged_low_ka:3",
+      "relative_error": 1.1530333967835205e-05,
+      "pass": true
+    },
+    {
+      "id": "F05:mode:uniform_air_900:unflanged_low_ka:4",
+      "relative_error": 1.4905782109275734e-05,
+      "pass": true
+    }
+  ],
+  "all_checks_pass": true,
+  "execution_status": "RUN_COMPLETED",
+  "numerical_status": "PASS",
+  "model_status": "SAME_CONDITIONAL_1D_IDEAL_SMALL_SIGNAL_MODEL; curvature/steepcones/mutualradiation/damping/convection/combustion omitted",
+  "experimental_status": "NOT_RUN",
+  "actual_pressure_amplitude_or_demand_identified": false,
+  "input_files_unchanged": true,
+  "elapsed_wall_s": 0.11760887099808315
+}

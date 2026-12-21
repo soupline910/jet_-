@@ -1,0 +1,1954 @@
+{
+  "schema": "C7_nominal_source_dimension_inventory_v1",
+  "baseline_commit": "4074f119b0a5ab248ac49bd7eab3a0234c9f9a41",
+  "source_parameter_path": "Valveless/C5_Integrated_Pulsejet/shared/parameters.json",
+  "source_parameter_sha256": "abb802ff587a17f38d548d365171625064bcc04f59b475b85d60a0306cccaafa",
+  "source_revision": "P5-R1",
+  "scope": "NOMINAL_CAD_REFERENCE_ONLY_NO_AS_BUILT_MEASUREMENTS_NO_MANUFACTURING_OR_HOT_TEST_RELEASE",
+  "coordinates": {
+    "frame": "right-handed Blender evaluated world",
+    "numeric_CAD_unit": "m",
+    "drawing_length_unit": "mm",
+    "drawing_area_unit": "mm2",
+    "X": "along straight assembly axes; both open-mouth outward normals +X",
+    "Y": "lateral in common U plane",
+    "Z": "up",
+    "original_concept_numeric_to_m": 0.001,
+    "current_candidate_numeric_to_m": 1.0,
+    "gltf_world_to_Blender_world": "[x,-z,y] after node transforms; GLB axis order is not drawing axis order",
+    "CAD_origin_is_not_a_new_manufacturing_datum": true
+  },
+  "measurement_status": {
+    "as_built_measurements_supplied": false,
+    "measurement_instrument": null,
+    "calibration": null,
+    "uncertainty": null,
+    "manufacturing_tolerance": null,
+    "semantic_rule": "Nominal CAD or mathematically derived values must not be called measured/as-built dimensions."
+  },
+  "density_scenarios": [
+    {
+      "rho_kg_m3": 7900,
+      "source": "Valveless/C5_Integrated_Pulsejet/04_valve_structure/inputs/structure_model.json: material.rho_kg_m3",
+      "meaning": "Literature304L/4307 screening reference; not purchased lot or per-part assignment"
+    },
+    {
+      "rho_kg_m3": 8000,
+      "source": "Valveless/C5_Integrated_Pulsejet/shared/parameters.json: combustion_thermal.thermal.material_rho_kg_m3",
+      "meaning": "Separate thermal scenario, not certified material"
+    }
+  ],
+  "variants": {
+    "minimum_change": {
+      "source_geometry_mm": {
+        "engine_kind": "valveless",
+        "status": "conditional_review_geometry_not_build_release",
+        "mesh": {
+          "circumferential_segments": 128,
+          "bend_segments": 96
+        },
+        "fuel_placeholder": {
+          "axial_fraction": 0.25,
+          "outer_radius_mm": 3.0,
+          "inner_radius_mm": 1.5,
+          "intrusion_mm": 2.0,
+          "external_length_mm": 20.0,
+          "azimuth_deg": 90,
+          "cold_cap_thickness_mm": 1.0,
+          "cold_cap_fitted": true,
+          "status": "capped_service_placeholder_not_working_injector"
+        },
+        "chamber": {
+          "x0_mm": 170.0,
+          "x1_mm": 470.0,
+          "y_mm": -90.0,
+          "z_mm": 200.0,
+          "outer_radius_mm": 60.0,
+          "inner_radius_mm": 56.0
+        },
+        "inlet": {
+          "mouth_x_mm": 720.0,
+          "transition_x0_mm": 470.0,
+          "transition_x1_mm": 540.0,
+          "outer_radius_mm": 22.5,
+          "inner_radius_mm": 19.5
+        },
+        "rear_transition": {
+          "x0_mm": 125.0,
+          "x1_mm": 170.0,
+          "outer_radius_start_mm": 32.5,
+          "outer_radius_end_mm": 60.0,
+          "inner_radius_start_mm": 29.5,
+          "inner_radius_end_mm": 56.0
+        },
+        "tail": {
+          "x0_mm": 125.0,
+          "mouth_x_mm": 1400.0,
+          "outer_radius_mm": 32.5,
+          "inner_radius_mm": 29.5,
+          "y_mm": 90.0,
+          "z_mm": 200.0
+        },
+        "return_bend": {
+          "junction_x_mm": 125.0,
+          "center_y_mm": 0.0,
+          "center_z_mm": 200.0,
+          "centerline_radius_mm": 90.0,
+          "outer_radius_mm": 32.5,
+          "inner_radius_mm": 29.5
+        }
+      },
+      "components_in_path_order": [
+        {
+          "id": "inlet_straight",
+          "primitive": "cylinder",
+          "source_ref": "geometry.variants.minimum_change.inlet",
+          "centerline_start_mm": [
+            720.0,
+            -90.0,
+            200.0
+          ],
+          "centerline_end_mm": [
+            540.0,
+            -90.0,
+            200.0
+          ],
+          "axial_or_centerline_length_mm": 179.99999999999994,
+          "inside_diameter_start_mm": 39.0,
+          "inside_diameter_end_mm": 39.0,
+          "outside_diameter_start_mm": 45.0,
+          "outside_diameter_end_mm": 45.0,
+          "radial_wall_start_mm": 2.999999999999999,
+          "radial_wall_end_mm": 2.999999999999999,
+          "inside_section_start_mm2": 1194.590606527519,
+          "inside_section_end_mm2": 1194.590606527519,
+          "outside_section_start_mm2": 1590.431280879833,
+          "outside_section_end_mm2": 1590.431280879833,
+          "wall_section_start_mm2": 395.84067435231384,
+          "wall_section_end_mm2": 395.84067435231384,
+          "inside_circumference_start_mm": 122.52211349000193,
+          "inside_circumference_end_mm": 122.52211349000193,
+          "outside_circumference_start_mm": 141.3716694115407,
+          "outside_circumference_end_mm": 141.3716694115407,
+          "gas_volume_smooth_m3": 0.00021502630917495332,
+          "outer_envelope_volume_smooth_m3": 0.00028627763055836977,
+          "wall_volume_smooth_m3": 7.125132138341645e-05,
+          "mass_kg_at_rho7900": 0.5628854389289899,
+          "mass_kg_at_rho8000": 0.5700105710673316,
+          "manufacturing_tolerance_mm": null,
+          "manufacturing_part_split": null,
+          "bbox_outer_mm": {
+            "min_mm": [
+              540.0,
+              -112.5,
+              177.5
+            ],
+            "max_mm": [
+              720.0,
+              -67.5,
+              222.5
+            ],
+            "size_mm": [
+              180.0,
+              45.0,
+              45.0
+            ]
+          },
+          "bbox_gas_mm": {
+            "min_mm": [
+              540.0,
+              -109.5,
+              180.5
+            ],
+            "max_mm": [
+              720.0,
+              -70.5,
+              219.5
+            ],
+            "size_mm": [
+              180.0,
+              39.0,
+              39.0
+            ]
+          }
+        },
+        {
+          "id": "inlet_transition",
+          "primitive": "conical_frustum",
+          "source_ref": "geometry.variants.minimum_change.inlet + chamber",
+          "centerline_start_mm": [
+            540.0,
+            -90.0,
+            200.0
+          ],
+          "centerline_end_mm": [
+            470.0,
+            -90.0,
+            200.0
+          ],
+          "axial_or_centerline_length_mm": 70.00000000000006,
+          "inside_diameter_start_mm": 39.0,
+          "inside_diameter_end_mm": 112.0,
+          "outside_diameter_start_mm": 45.0,
+          "outside_diameter_end_mm": 120.0,
+          "radial_wall_start_mm": 2.999999999999999,
+          "radial_wall_end_mm": 3.9999999999999964,
+          "inside_section_start_mm2": 1194.590606527519,
+          "inside_section_end_mm2": 9852.03456165759,
+          "outside_section_start_mm2": 1590.431280879833,
+          "outside_section_end_mm2": 11309.733552923255,
+          "wall_section_start_mm2": 395.84067435231384,
+          "wall_section_end_mm2": 1457.6989912656625,
+          "inside_circumference_start_mm": 122.52211349000193,
+          "inside_circumference_end_mm": 351.85837720205683,
+          "outside_circumference_start_mm": 141.3716694115407,
+          "outside_circumference_end_mm": 376.99111843077515,
+          "gas_volume_smooth_m3": 0.00033780236807112084,
+          "outer_envelope_volume_smooth_m3": 0.00039996401471015084,
+          "wall_volume_smooth_m3": 6.216164663903e-05,
+          "mass_kg_at_rho7900": 0.491077008448337,
+          "mass_kg_at_rho8000": 0.49729317311224003,
+          "manufacturing_tolerance_mm": null,
+          "manufacturing_part_split": null,
+          "inside_half_angle_deg": 27.538823349575516,
+          "outside_half_angle_deg": 28.178590109959153,
+          "inside_included_angle_deg": 55.07764669915103,
+          "outside_included_angle_deg": 56.357180219918305,
+          "inside_slant_length_mm": 78.94460082868244,
+          "outside_slant_length_mm": 79.41190087134301,
+          "constant_normal_sheet_thickness": false,
+          "wall_note": "Source defines different inner/outer slopes and varying radial thickness; no flat blank or sheet gauge is implied.",
+          "bbox_outer_mm": {
+            "min_mm": [
+              470.0,
+              -150.0,
+              140.0
+            ],
+            "max_mm": [
+              540.0,
+              -30.0,
+              260.0
+            ],
+            "size_mm": [
+              70.0,
+              120.0,
+              120.0
+            ]
+          },
+          "bbox_gas_mm": {
+            "min_mm": [
+              470.0,
+              -146.0,
+              144.0
+            ],
+            "max_mm": [
+              540.0,
+              -34.0,
+              256.0
+            ],
+            "size_mm": [
+              70.0,
+              112.0,
+              112.0
+            ]
+          }
+        },
+        {
+          "id": "chamber",
+          "primitive": "cylinder",
+          "source_ref": "geometry.variants.minimum_change.chamber",
+          "centerline_start_mm": [
+            470.0,
+            -90.0,
+            200.0
+          ],
+          "centerline_end_mm": [
+            170.0,
+            -90.0,
+            200.0
+          ],
+          "axial_or_centerline_length_mm": 299.99999999999994,
+          "inside_diameter_start_mm": 112.0,
+          "inside_diameter_end_mm": 112.0,
+          "outside_diameter_start_mm": 120.0,
+          "outside_diameter_end_mm": 120.0,
+          "radial_wall_start_mm": 3.9999999999999964,
+          "radial_wall_end_mm": 3.9999999999999964,
+          "inside_section_start_mm2": 9852.03456165759,
+          "inside_section_end_mm2": 9852.03456165759,
+          "outside_section_start_mm2": 11309.733552923255,
+          "outside_section_end_mm2": 11309.733552923255,
+          "wall_section_start_mm2": 1457.6989912656625,
+          "wall_section_end_mm2": 1457.6989912656625,
+          "inside_circumference_start_mm": 351.85837720205683,
+          "inside_circumference_end_mm": 351.85837720205683,
+          "outside_circumference_start_mm": 376.99111843077515,
+          "outside_circumference_end_mm": 376.99111843077515,
+          "gas_volume_smooth_m3": 0.002955610368497277,
+          "outer_envelope_volume_smooth_m3": 0.003392920065876976,
+          "wall_volume_smooth_m3": 0.000437309697379699,
+          "mass_kg_at_rho7900": 3.454746609299622,
+          "mass_kg_at_rho8000": 3.498477579037592,
+          "manufacturing_tolerance_mm": null,
+          "manufacturing_part_split": null,
+          "bbox_outer_mm": {
+            "min_mm": [
+              170.0,
+              -150.0,
+              140.0
+            ],
+            "max_mm": [
+              470.0,
+              -30.0,
+              260.0
+            ],
+            "size_mm": [
+              300.0,
+              120.0,
+              120.0
+            ]
+          },
+          "bbox_gas_mm": {
+            "min_mm": [
+              170.0,
+              -146.0,
+              144.0
+            ],
+            "max_mm": [
+              470.0,
+              -34.0,
+              256.0
+            ],
+            "size_mm": [
+              300.0,
+              112.0,
+              112.0
+            ]
+          }
+        },
+        {
+          "id": "rear_transition",
+          "primitive": "conical_frustum",
+          "source_ref": "geometry.variants.minimum_change.rear_transition",
+          "centerline_start_mm": [
+            170.0,
+            -90.0,
+            200.0
+          ],
+          "centerline_end_mm": [
+            125.0,
+            -90.0,
+            200.0
+          ],
+          "axial_or_centerline_length_mm": 45.000000000000014,
+          "inside_diameter_start_mm": 112.0,
+          "inside_diameter_end_mm": 59.0,
+          "outside_diameter_start_mm": 120.0,
+          "outside_diameter_end_mm": 65.0,
+          "radial_wall_start_mm": 3.9999999999999964,
+          "radial_wall_end_mm": 3.0000000000000027,
+          "inside_section_start_mm2": 9852.03456165759,
+          "inside_section_end_mm2": 2733.971006786517,
+          "outside_section_start_mm2": 11309.733552923255,
+          "outside_section_end_mm2": 3318.307240354219,
+          "wall_section_start_mm2": 1457.6989912656625,
+          "wall_section_end_mm2": 584.3362335677022,
+          "inside_circumference_start_mm": 351.85837720205683,
+          "inside_circumference_end_mm": 185.3539665617978,
+          "outside_circumference_start_mm": 376.99111843077515,
+          "outside_circumference_end_mm": 204.20352248333657,
+          "gas_volume_smooth_m3": 0.0002666387494826168,
+          "outer_envelope_volume_smooth_m3": 0.00031131219701666357,
+          "wall_volume_smooth_m3": 4.467344753404678e-05,
+          "mass_kg_at_rho7900": 0.35292023551896956,
+          "mass_kg_at_rho8000": 0.3573875802723742,
+          "manufacturing_tolerance_mm": null,
+          "manufacturing_part_split": null,
+          "inside_half_angle_deg": 30.49335840247566,
+          "outside_half_angle_deg": 31.429565614838506,
+          "inside_included_angle_deg": 60.98671680495132,
+          "outside_included_angle_deg": 62.85913122967701,
+          "inside_slant_length_mm": 52.22307918918609,
+          "outside_slant_length_mm": 52.73755777432247,
+          "constant_normal_sheet_thickness": false,
+          "wall_note": "Source defines different inner/outer slopes and varying radial thickness; no flat blank or sheet gauge is implied.",
+          "bbox_outer_mm": {
+            "min_mm": [
+              125.0,
+              -150.0,
+              140.0
+            ],
+            "max_mm": [
+              170.0,
+              -30.0,
+              260.0
+            ],
+            "size_mm": [
+              45.0,
+              120.0,
+              120.0
+            ]
+          },
+          "bbox_gas_mm": {
+            "min_mm": [
+              125.0,
+              -146.0,
+              144.0
+            ],
+            "max_mm": [
+              170.0,
+              -34.0,
+              256.0
+            ],
+            "size_mm": [
+              45.0,
+              112.0,
+              112.0
+            ]
+          }
+        },
+        {
+          "id": "return_bend",
+          "primitive": "semicircular_torus",
+          "source_ref": "geometry.variants.minimum_change.return_bend",
+          "centerline_start_mm": [
+            125.0,
+            -90.0,
+            200.0
+          ],
+          "centerline_end_mm": [
+            125.0,
+            90.0,
+            200.0
+          ],
+          "axial_or_centerline_length_mm": 282.7433388230814,
+          "inside_diameter_start_mm": 59.0,
+          "inside_diameter_end_mm": 59.0,
+          "outside_diameter_start_mm": 65.0,
+          "outside_diameter_end_mm": 65.0,
+          "radial_wall_start_mm": 3.0000000000000027,
+          "radial_wall_end_mm": 3.0000000000000027,
+          "inside_section_start_mm2": 2733.971006786517,
+          "inside_section_end_mm2": 2733.971006786517,
+          "outside_section_start_mm2": 3318.307240354219,
+          "outside_section_end_mm2": 3318.307240354219,
+          "wall_section_start_mm2": 584.3362335677022,
+          "wall_section_end_mm2": 584.3362335677022,
+          "inside_circumference_start_mm": 185.3539665617978,
+          "inside_circumference_end_mm": 185.3539665617978,
+          "outside_circumference_start_mm": 204.20352248333657,
+          "outside_circumference_end_mm": 204.20352248333657,
+          "gas_volume_smooth_m3": 0.0007730120907043211,
+          "outer_envelope_volume_smooth_m3": 0.0009382292683785573,
+          "wall_volume_smooth_m3": 0.00016521717767423616,
+          "mass_kg_at_rho7900": 1.3052157036264658,
+          "mass_kg_at_rho8000": 1.3217374213938893,
+          "manufacturing_tolerance_mm": null,
+          "manufacturing_part_split": null,
+          "sweep_deg": 180.0,
+          "centerline_radius_mm": 90.0,
+          "outside_intrados_radius_mm": 57.49999999999999,
+          "outside_extrados_radius_mm": 122.5,
+          "inside_intrados_radius_mm": 60.5,
+          "inside_extrados_radius_mm": 119.5,
+          "centerline_radius_to_outside_diameter": 1.3846153846153846,
+          "pipe_normal_wall_mm": 3.0000000000000027,
+          "geometry_note": "Ideal circular torus; forming thinning, ovalization and springback are unspecified.",
+          "bbox_outer_mm": {
+            "min_mm": [
+              2.500000000000002,
+              -122.5,
+              167.5
+            ],
+            "max_mm": [
+              125.0,
+              122.5,
+              232.5
+            ],
+            "size_mm": [
+              122.5,
+              245.0,
+              65.0
+            ]
+          },
+          "bbox_gas_mm": {
+            "min_mm": [
+              5.500000000000005,
+              -119.5,
+              170.5
+            ],
+            "max_mm": [
+              125.0,
+              119.5,
+              229.5
+            ],
+            "size_mm": [
+              119.5,
+              239.0,
+              59.0
+            ]
+          }
+        },
+        {
+          "id": "tail_straight",
+          "primitive": "cylinder",
+          "source_ref": "geometry.variants.minimum_change.tail",
+          "centerline_start_mm": [
+            125.0,
+            90.0,
+            200.0
+          ],
+          "centerline_end_mm": [
+            1400.0,
+            90.0,
+            200.0
+          ],
+          "axial_or_centerline_length_mm": 1275.0,
+          "inside_diameter_start_mm": 59.0,
+          "inside_diameter_end_mm": 59.0,
+          "outside_diameter_start_mm": 65.0,
+          "outside_diameter_end_mm": 65.0,
+          "radial_wall_start_mm": 3.0000000000000027,
+          "radial_wall_end_mm": 3.0000000000000027,
+          "inside_section_start_mm2": 2733.971006786517,
+          "inside_section_end_mm2": 2733.971006786517,
+          "outside_section_start_mm2": 3318.307240354219,
+          "outside_section_end_mm2": 3318.307240354219,
+          "wall_section_start_mm2": 584.3362335677022,
+          "wall_section_end_mm2": 584.3362335677022,
+          "inside_circumference_start_mm": 185.3539665617978,
+          "inside_circumference_end_mm": 185.3539665617978,
+          "outside_circumference_start_mm": 204.20352248333657,
+          "outside_circumference_end_mm": 204.20352248333657,
+          "gas_volume_smooth_m3": 0.003485813033652809,
+          "outer_envelope_volume_smooth_m3": 0.004230841731451629,
+          "wall_volume_smooth_m3": 0.00074502869779882,
+          "mass_kg_at_rho7900": 5.885726712610678,
+          "mass_kg_at_rho8000": 5.960229582390561,
+          "manufacturing_tolerance_mm": null,
+          "manufacturing_part_split": null,
+          "bbox_outer_mm": {
+            "min_mm": [
+              125.0,
+              57.5,
+              167.5
+            ],
+            "max_mm": [
+              1400.0,
+              122.5,
+              232.5
+            ],
+            "size_mm": [
+              1275.0,
+              65.0,
+              65.0
+            ]
+          },
+          "bbox_gas_mm": {
+            "min_mm": [
+              125.0,
+              60.5,
+              170.5
+            ],
+            "max_mm": [
+              1400.0,
+              119.5,
+              229.5
+            ],
+            "size_mm": [
+              1275.0,
+              59.0,
+              59.0
+            ]
+          }
+        }
+      ],
+      "stations": [
+        {
+          "id": "inlet_mouth",
+          "s_from_inlet_mouth_mm": 0.0,
+          "center_mm": [
+            720.0,
+            -90.0,
+            200.0
+          ],
+          "station_plane_normal": [
+            1,
+            0,
+            0
+          ]
+        },
+        {
+          "id": "inlet_straight_transition",
+          "s_from_inlet_mouth_mm": 179.99999999999994,
+          "center_mm": [
+            540.0,
+            -90.0,
+            200.0
+          ],
+          "station_plane_normal": [
+            1,
+            0,
+            0
+          ]
+        },
+        {
+          "id": "inlet_transition_chamber",
+          "s_from_inlet_mouth_mm": 250.0,
+          "center_mm": [
+            470.0,
+            -90.0,
+            200.0
+          ],
+          "station_plane_normal": [
+            1,
+            0,
+            0
+          ]
+        },
+        {
+          "id": "chamber_rear_transition",
+          "s_from_inlet_mouth_mm": 549.9999999999999,
+          "center_mm": [
+            170.0,
+            -90.0,
+            200.0
+          ],
+          "station_plane_normal": [
+            1,
+            0,
+            0
+          ]
+        },
+        {
+          "id": "rear_transition_bend_lower",
+          "s_from_inlet_mouth_mm": 595.0,
+          "center_mm": [
+            125.0,
+            -90.0,
+            200.0
+          ],
+          "station_plane_normal": [
+            1,
+            0,
+            0
+          ]
+        },
+        {
+          "id": "bend_tail_upper",
+          "s_from_inlet_mouth_mm": 877.7433388230813,
+          "center_mm": [
+            125.0,
+            90.0,
+            200.0
+          ],
+          "station_plane_normal": [
+            1,
+            0,
+            0
+          ]
+        },
+        {
+          "id": "tail_mouth",
+          "s_from_inlet_mouth_mm": 2152.743338823081,
+          "center_mm": [
+            1400.0,
+            90.0,
+            200.0
+          ],
+          "station_plane_normal": [
+            1,
+            0,
+            0
+          ]
+        }
+      ],
+      "mouths": [
+        {
+          "id": "inlet_mouth",
+          "center_mm": [
+            720.0,
+            -90.0,
+            200.0
+          ],
+          "outward_normal": [
+            1,
+            0,
+            0
+          ],
+          "gas_diameter_mm": 39.0,
+          "outer_diameter_mm": 45.0,
+          "smooth_open_area_mm2": 1194.590606527519
+        },
+        {
+          "id": "tail_mouth",
+          "center_mm": [
+            1400.0,
+            90.0,
+            200.0
+          ],
+          "outward_normal": [
+            1,
+            0,
+            0
+          ],
+          "gas_diameter_mm": 59.0,
+          "outer_diameter_mm": 65.0,
+          "smooth_open_area_mm2": 2733.971006786517
+        }
+      ],
+      "service_placeholder": {
+        "status": "capped_service_placeholder_not_working_injector",
+        "axis_direction": [
+          0,
+          0,
+          1
+        ],
+        "axis_start_mm": [
+          245.0,
+          -90.0,
+          254.0
+        ],
+        "axis_end_mm": [
+          245.0,
+          -90.0,
+          280.0
+        ],
+        "centerline_length_mm": 26.00000000000002,
+        "outside_diameter_mm": 6.0,
+        "inside_diameter_mm": 3.0,
+        "radial_wall_mm": 1.5,
+        "intrusion_mm": 2.0,
+        "exposed_length_above_outer_crown_mm": 20.0,
+        "axial_offset_from_chamber_x0_mm": 74.99999999999999,
+        "azimuth_deg": 90,
+        "bbox_outer_mm": {
+          "min_mm": [
+            242.0,
+            -93.0,
+            254.0
+          ],
+          "max_mm": [
+            248.0,
+            -87.0,
+            280.0
+          ],
+          "size_mm": [
+            6.0,
+            6.0,
+            26.0
+          ]
+        },
+        "cap_bbox_mm": {
+          "min_mm": [
+            242.0,
+            -93.0,
+            280.0
+          ],
+          "max_mm": [
+            248.0,
+            -87.0,
+            281.0
+          ],
+          "size_mm": [
+            6.0,
+            6.0,
+            1.0
+          ]
+        },
+        "cap_thickness_mm": 1.0,
+        "physical_cap_fitted": true,
+        "inlet_cap_attachment": null,
+        "sealing_and_retention": null,
+        "thread": null,
+        "injector": null,
+        "hole_note": "Ideal vertical lumen OD/ID from source only; chamber intersection is curved. No fitting or shop hole tolerance is specified."
+      },
+      "analytic_volumes": {
+        "main_path_gas_smooth_closed_form_m3": 0.008033902919583098,
+        "main_path_wall_smooth_closed_form_m3": 0.0015256419884092484,
+        "main_path_outer_smooth_closed_form_m3": 0.009559544907992346,
+        "wall_stub_net_delta_m3": 4.3821426961408436e-07,
+        "gas_net_delta_m3": 1.2780271759186626e-07,
+        "physical_cold_cap_volume_m3": 2.8274333882308136e-08,
+        "total_gas_smooth_with_service_m3": 0.008034030722300689,
+        "total_physical_smooth_with_service_cap_m3": 0.0015261084770127448,
+        "smooth_service_quadrature_32_to_64_max_absolute_m3": 4.235164736271502e-21,
+        "scope": "Main path: exact smooth cylinder/frustum/half-torus formulas. Service corrections: explicit curved-surface intersection integrals, 64-point Gauss-Legendre evaluated. Not faceted mesh or as-built hardware.",
+        "total_smooth_mass_kg_at_rho7900": 12.056256968400684,
+        "total_smooth_mass_kg_at_rho8000": 12.208867816101959,
+        "circumferential_polygon_to_circle_area_factor": 0.9995984531496791,
+        "bend_sin_step_to_step_factor": 0.999821522787608,
+        "main_path_gas_faceted_closed_form_m3": 0.00803053902152629,
+        "main_path_wall_faceted_closed_form_m3": 0.0015249998960133882
+      },
+      "assembly": {
+        "physical_bbox_mm": {
+          "min_mm": [
+            2.500000000000002,
+            -150.0,
+            140.0
+          ],
+          "max_mm": [
+            1400.0,
+            122.5,
+            281.0
+          ],
+          "size_mm": [
+            1397.5,
+            272.5,
+            141.0
+          ]
+        },
+        "gas_bbox_mm": {
+          "min_mm": [
+            5.500000000000005,
+            -146.0,
+            144.0
+          ],
+          "max_mm": [
+            1400.0,
+            119.5,
+            280.0
+          ],
+          "size_mm": [
+            1394.5,
+            265.5,
+            136.0
+          ]
+        },
+        "parallel_centerline_separation_mm": 180.0,
+        "centerline_total_length_mm": 2152.743338823081,
+        "branch_from_chamber_front_to_inlet_mm": 250.0,
+        "branch_from_chamber_rear_to_tail_mm": 1602.7433388230813,
+        "parallel_chamber_tail_outer_gap_mm": 87.5,
+        "parallel_inlet_tail_outer_gap_mm": 125.0,
+        "gap_scope": "Analytic parallel straight-envelope gaps only, not complete minimum-distance or hot-clearance verification.",
+        "no_physical_supports_in_candidate_CAD": true
+      },
+      "bend_parameterization": {
+        "parameter": "theta in [0,pi]; centerline-only ordering from lower to upper arm, not a one-way operating-flow claim",
+        "x_mm": "125 - 90*sin(theta)",
+        "y_mm": "0 - 90*cos(theta)",
+        "z_mm": 200.0,
+        "center_mm": [
+          125.0,
+          0.0,
+          200.0
+        ],
+        "apex_center_mm": [
+          35.0,
+          0.0,
+          200.0
+        ],
+        "tangent_at_lower": [
+          -1,
+          0,
+          0
+        ],
+        "tangent_at_upper": [
+          1,
+          0,
+          0
+        ]
+      },
+      "junctions": {
+        "profile_stations_x_mm": [
+          125.0,
+          170.0,
+          470.0,
+          540.0
+        ],
+        "nominal_profile_join_geometry": "Piecewise straight cylinders/cones, tangent torus at x125; no added blend segment",
+        "modeled_cone_cylinder_edge_fillet_radius_mm": 0.0,
+        "shop_transition_radius_mm": null,
+        "weld_prep_and_joint_geometry": null
+      }
+    },
+    "acoustic_layout": {
+      "source_geometry_mm": {
+        "engine_kind": "valveless",
+        "status": "conditional_review_geometry_not_build_release",
+        "mesh": {
+          "circumferential_segments": 128,
+          "bend_segments": 96
+        },
+        "fuel_placeholder": {
+          "axial_fraction": 0.25,
+          "outer_radius_mm": 3.0,
+          "inner_radius_mm": 1.5,
+          "intrusion_mm": 2.0,
+          "external_length_mm": 20.0,
+          "azimuth_deg": 90,
+          "cold_cap_thickness_mm": 1.0,
+          "cold_cap_fitted": true,
+          "status": "capped_service_placeholder_not_working_injector"
+        },
+        "chamber": {
+          "x0_mm": 170.0,
+          "x1_mm": 470.0,
+          "y_mm": -90.0,
+          "z_mm": 200.0,
+          "outer_radius_mm": 60.0,
+          "inner_radius_mm": 56.0
+        },
+        "inlet": {
+          "mouth_x_mm": 840.0,
+          "transition_x0_mm": 470.0,
+          "transition_x1_mm": 540.0,
+          "outer_radius_mm": 22.5,
+          "inner_radius_mm": 19.5
+        },
+        "rear_transition": {
+          "x0_mm": 125.0,
+          "x1_mm": 170.0,
+          "outer_radius_start_mm": 32.5,
+          "outer_radius_end_mm": 60.0,
+          "inner_radius_start_mm": 29.5,
+          "inner_radius_end_mm": 56.0
+        },
+        "tail": {
+          "x0_mm": 125.0,
+          "mouth_x_mm": 1400.0,
+          "outer_radius_mm": 32.5,
+          "inner_radius_mm": 29.5,
+          "y_mm": 90.0,
+          "z_mm": 200.0
+        },
+        "return_bend": {
+          "junction_x_mm": 125.0,
+          "center_y_mm": 0.0,
+          "center_z_mm": 200.0,
+          "centerline_radius_mm": 90.0,
+          "outer_radius_mm": 32.5,
+          "inner_radius_mm": 29.5
+        }
+      },
+      "components_in_path_order": [
+        {
+          "id": "inlet_straight",
+          "primitive": "cylinder",
+          "source_ref": "geometry.variants.acoustic_layout.inlet",
+          "centerline_start_mm": [
+            840.0,
+            -90.0,
+            200.0
+          ],
+          "centerline_end_mm": [
+            540.0,
+            -90.0,
+            200.0
+          ],
+          "axial_or_centerline_length_mm": 299.99999999999994,
+          "inside_diameter_start_mm": 39.0,
+          "inside_diameter_end_mm": 39.0,
+          "outside_diameter_start_mm": 45.0,
+          "outside_diameter_end_mm": 45.0,
+          "radial_wall_start_mm": 2.999999999999999,
+          "radial_wall_end_mm": 2.999999999999999,
+          "inside_section_start_mm2": 1194.590606527519,
+          "inside_section_end_mm2": 1194.590606527519,
+          "outside_section_start_mm2": 1590.431280879833,
+          "outside_section_end_mm2": 1590.431280879833,
+          "wall_section_start_mm2": 395.84067435231384,
+          "wall_section_end_mm2": 395.84067435231384,
+          "inside_circumference_start_mm": 122.52211349000193,
+          "inside_circumference_end_mm": 122.52211349000193,
+          "outside_circumference_start_mm": 141.3716694115407,
+          "outside_circumference_end_mm": 141.3716694115407,
+          "gas_volume_smooth_m3": 0.0003583771819582556,
+          "outer_envelope_volume_smooth_m3": 0.00047712938426394967,
+          "wall_volume_smooth_m3": 0.00011875220230569408,
+          "mass_kg_at_rho7900": 0.9381423982149832,
+          "mass_kg_at_rho8000": 0.9500176184455527,
+          "manufacturing_tolerance_mm": null,
+          "manufacturing_part_split": null,
+          "bbox_outer_mm": {
+            "min_mm": [
+              540.0,
+              -112.5,
+              177.5
+            ],
+            "max_mm": [
+              840.0,
+              -67.5,
+              222.5
+            ],
+            "size_mm": [
+              300.0,
+              45.0,
+              45.0
+            ]
+          },
+          "bbox_gas_mm": {
+            "min_mm": [
+              540.0,
+              -109.5,
+              180.5
+            ],
+            "max_mm": [
+              840.0,
+              -70.5,
+              219.5
+            ],
+            "size_mm": [
+              300.0,
+              39.0,
+              39.0
+            ]
+          }
+        },
+        {
+          "id": "inlet_transition",
+          "primitive": "conical_frustum",
+          "source_ref": "geometry.variants.acoustic_layout.inlet + chamber",
+          "centerline_start_mm": [
+            540.0,
+            -90.0,
+            200.0
+          ],
+          "centerline_end_mm": [
+            470.0,
+            -90.0,
+            200.0
+          ],
+          "axial_or_centerline_length_mm": 70.00000000000006,
+          "inside_diameter_start_mm": 39.0,
+          "inside_diameter_end_mm": 112.0,
+          "outside_diameter_start_mm": 45.0,
+          "outside_diameter_end_mm": 120.0,
+          "radial_wall_start_mm": 2.999999999999999,
+          "radial_wall_end_mm": 3.9999999999999964,
+          "inside_section_start_mm2": 1194.590606527519,
+          "inside_section_end_mm2": 9852.03456165759,
+          "outside_section_start_mm2": 1590.431280879833,
+          "outside_section_end_mm2": 11309.733552923255,
+          "wall_section_start_mm2": 395.84067435231384,
+          "wall_section_end_mm2": 1457.6989912656625,
+          "inside_circumference_start_mm": 122.52211349000193,
+          "inside_circumference_end_mm": 351.85837720205683,
+          "outside_circumference_start_mm": 141.3716694115407,
+          "outside_circumference_end_mm": 376.99111843077515,
+          "gas_volume_smooth_m3": 0.00033780236807112084,
+          "outer_envelope_volume_smooth_m3": 0.00039996401471015084,
+          "wall_volume_smooth_m3": 6.216164663903e-05,
+          "mass_kg_at_rho7900": 0.491077008448337,
+          "mass_kg_at_rho8000": 0.49729317311224003,
+          "manufacturing_tolerance_mm": null,
+          "manufacturing_part_split": null,
+          "inside_half_angle_deg": 27.538823349575516,
+          "outside_half_angle_deg": 28.178590109959153,
+          "inside_included_angle_deg": 55.07764669915103,
+          "outside_included_angle_deg": 56.357180219918305,
+          "inside_slant_length_mm": 78.94460082868244,
+          "outside_slant_length_mm": 79.41190087134301,
+          "constant_normal_sheet_thickness": false,
+          "wall_note": "Source defines different inner/outer slopes and varying radial thickness; no flat blank or sheet gauge is implied.",
+          "bbox_outer_mm": {
+            "min_mm": [
+              470.0,
+              -150.0,
+              140.0
+            ],
+            "max_mm": [
+              540.0,
+              -30.0,
+              260.0
+            ],
+            "size_mm": [
+              70.0,
+              120.0,
+              120.0
+            ]
+          },
+          "bbox_gas_mm": {
+            "min_mm": [
+              470.0,
+              -146.0,
+              144.0
+            ],
+            "max_mm": [
+              540.0,
+              -34.0,
+              256.0
+            ],
+            "size_mm": [
+              70.0,
+              112.0,
+              112.0
+            ]
+          }
+        },
+        {
+          "id": "chamber",
+          "primitive": "cylinder",
+          "source_ref": "geometry.variants.acoustic_layout.chamber",
+          "centerline_start_mm": [
+            470.0,
+            -90.0,
+            200.0
+          ],
+          "centerline_end_mm": [
+            170.0,
+            -90.0,
+            200.0
+          ],
+          "axial_or_centerline_length_mm": 299.99999999999994,
+          "inside_diameter_start_mm": 112.0,
+          "inside_diameter_end_mm": 112.0,
+          "outside_diameter_start_mm": 120.0,
+          "outside_diameter_end_mm": 120.0,
+          "radial_wall_start_mm": 3.9999999999999964,
+          "radial_wall_end_mm": 3.9999999999999964,
+          "inside_section_start_mm2": 9852.03456165759,
+          "inside_section_end_mm2": 9852.03456165759,
+          "outside_section_start_mm2": 11309.733552923255,
+          "outside_section_end_mm2": 11309.733552923255,
+          "wall_section_start_mm2": 1457.6989912656625,
+          "wall_section_end_mm2": 1457.6989912656625,
+          "inside_circumference_start_mm": 351.85837720205683,
+          "inside_circumference_end_mm": 351.85837720205683,
+          "outside_circumference_start_mm": 376.99111843077515,
+          "outside_circumference_end_mm": 376.99111843077515,
+          "gas_volume_smooth_m3": 0.002955610368497277,
+          "outer_envelope_volume_smooth_m3": 0.003392920065876976,
+          "wall_volume_smooth_m3": 0.000437309697379699,
+          "mass_kg_at_rho7900": 3.454746609299622,
+          "mass_kg_at_rho8000": 3.498477579037592,
+          "manufacturing_tolerance_mm": null,
+          "manufacturing_part_split": null,
+          "bbox_outer_mm": {
+            "min_mm": [
+              170.0,
+              -150.0,
+              140.0
+            ],
+            "max_mm": [
+              470.0,
+              -30.0,
+              260.0
+            ],
+            "size_mm": [
+              300.0,
+              120.0,
+              120.0
+            ]
+          },
+          "bbox_gas_mm": {
+            "min_mm": [
+              170.0,
+              -146.0,
+              144.0
+            ],
+            "max_mm": [
+              470.0,
+              -34.0,
+              256.0
+            ],
+            "size_mm": [
+              300.0,
+              112.0,
+              112.0
+            ]
+          }
+        },
+        {
+          "id": "rear_transition",
+          "primitive": "conical_frustum",
+          "source_ref": "geometry.variants.acoustic_layout.rear_transition",
+          "centerline_start_mm": [
+            170.0,
+            -90.0,
+            200.0
+          ],
+          "centerline_end_mm": [
+            125.0,
+            -90.0,
+            200.0
+          ],
+          "axial_or_centerline_length_mm": 45.000000000000014,
+          "inside_diameter_start_mm": 112.0,
+          "inside_diameter_end_mm": 59.0,
+          "outside_diameter_start_mm": 120.0,
+          "outside_diameter_end_mm": 65.0,
+          "radial_wall_start_mm": 3.9999999999999964,
+          "radial_wall_end_mm": 3.0000000000000027,
+          "inside_section_start_mm2": 9852.03456165759,
+          "inside_section_end_mm2": 2733.971006786517,
+          "outside_section_start_mm2": 11309.733552923255,
+          "outside_section_end_mm2": 3318.307240354219,
+          "wall_section_start_mm2": 1457.6989912656625,
+          "wall_section_end_mm2": 584.3362335677022,
+          "inside_circumference_start_mm": 351.85837720205683,
+          "inside_circumference_end_mm": 185.3539665617978,
+          "outside_circumference_start_mm": 376.99111843077515,
+          "outside_circumference_end_mm": 204.20352248333657,
+          "gas_volume_smooth_m3": 0.0002666387494826168,
+          "outer_envelope_volume_smooth_m3": 0.00031131219701666357,
+          "wall_volume_smooth_m3": 4.467344753404678e-05,
+          "mass_kg_at_rho7900": 0.35292023551896956,
+          "mass_kg_at_rho8000": 0.3573875802723742,
+          "manufacturing_tolerance_mm": null,
+          "manufacturing_part_split": null,
+          "inside_half_angle_deg": 30.49335840247566,
+          "outside_half_angle_deg": 31.429565614838506,
+          "inside_included_angle_deg": 60.98671680495132,
+          "outside_included_angle_deg": 62.85913122967701,
+          "inside_slant_length_mm": 52.22307918918609,
+          "outside_slant_length_mm": 52.73755777432247,
+          "constant_normal_sheet_thickness": false,
+          "wall_note": "Source defines different inner/outer slopes and varying radial thickness; no flat blank or sheet gauge is implied.",
+          "bbox_outer_mm": {
+            "min_mm": [
+              125.0,
+              -150.0,
+              140.0
+            ],
+            "max_mm": [
+              170.0,
+              -30.0,
+              260.0
+            ],
+            "size_mm": [
+              45.0,
+              120.0,
+              120.0
+            ]
+          },
+          "bbox_gas_mm": {
+            "min_mm": [
+              125.0,
+              -146.0,
+              144.0
+            ],
+            "max_mm": [
+              170.0,
+              -34.0,
+              256.0
+            ],
+            "size_mm": [
+              45.0,
+              112.0,
+              112.0
+            ]
+          }
+        },
+        {
+          "id": "return_bend",
+          "primitive": "semicircular_torus",
+          "source_ref": "geometry.variants.acoustic_layout.return_bend",
+          "centerline_start_mm": [
+            125.0,
+            -90.0,
+            200.0
+          ],
+          "centerline_end_mm": [
+            125.0,
+            90.0,
+            200.0
+          ],
+          "axial_or_centerline_length_mm": 282.7433388230814,
+          "inside_diameter_start_mm": 59.0,
+          "inside_diameter_end_mm": 59.0,
+          "outside_diameter_start_mm": 65.0,
+          "outside_diameter_end_mm": 65.0,
+          "radial_wall_start_mm": 3.0000000000000027,
+          "radial_wall_end_mm": 3.0000000000000027,
+          "inside_section_start_mm2": 2733.971006786517,
+          "inside_section_end_mm2": 2733.971006786517,
+          "outside_section_start_mm2": 3318.307240354219,
+          "outside_section_end_mm2": 3318.307240354219,
+          "wall_section_start_mm2": 584.3362335677022,
+          "wall_section_end_mm2": 584.3362335677022,
+          "inside_circumference_start_mm": 185.3539665617978,
+          "inside_circumference_end_mm": 185.3539665617978,
+          "outside_circumference_start_mm": 204.20352248333657,
+          "outside_circumference_end_mm": 204.20352248333657,
+          "gas_volume_smooth_m3": 0.0007730120907043211,
+          "outer_envelope_volume_smooth_m3": 0.0009382292683785573,
+          "wall_volume_smooth_m3": 0.00016521717767423616,
+          "mass_kg_at_rho7900": 1.3052157036264658,
+          "mass_kg_at_rho8000": 1.3217374213938893,
+          "manufacturing_tolerance_mm": null,
+          "manufacturing_part_split": null,
+          "sweep_deg": 180.0,
+          "centerline_radius_mm": 90.0,
+          "outside_intrados_radius_mm": 57.49999999999999,
+          "outside_extrados_radius_mm": 122.5,
+          "inside_intrados_radius_mm": 60.5,
+          "inside_extrados_radius_mm": 119.5,
+          "centerline_radius_to_outside_diameter": 1.3846153846153846,
+          "pipe_normal_wall_mm": 3.0000000000000027,
+          "geometry_note": "Ideal circular torus; forming thinning, ovalization and springback are unspecified.",
+          "bbox_outer_mm": {
+            "min_mm": [
+              2.500000000000002,
+              -122.5,
+              167.5
+            ],
+            "max_mm": [
+              125.0,
+              122.5,
+              232.5
+            ],
+            "size_mm": [
+              122.5,
+              245.0,
+              65.0
+            ]
+          },
+          "bbox_gas_mm": {
+            "min_mm": [
+              5.500000000000005,
+              -119.5,
+              170.5
+            ],
+            "max_mm": [
+              125.0,
+              119.5,
+              229.5
+            ],
+            "size_mm": [
+              119.5,
+              239.0,
+              59.0
+            ]
+          }
+        },
+        {
+          "id": "tail_straight",
+          "primitive": "cylinder",
+          "source_ref": "geometry.variants.acoustic_layout.tail",
+          "centerline_start_mm": [
+            125.0,
+            90.0,
+            200.0
+          ],
+          "centerline_end_mm": [
+            1400.0,
+            90.0,
+            200.0
+          ],
+          "axial_or_centerline_length_mm": 1275.0,
+          "inside_diameter_start_mm": 59.0,
+          "inside_diameter_end_mm": 59.0,
+          "outside_diameter_start_mm": 65.0,
+          "outside_diameter_end_mm": 65.0,
+          "radial_wall_start_mm": 3.0000000000000027,
+          "radial_wall_end_mm": 3.0000000000000027,
+          "inside_section_start_mm2": 2733.971006786517,
+          "inside_section_end_mm2": 2733.971006786517,
+          "outside_section_start_mm2": 3318.307240354219,
+          "outside_section_end_mm2": 3318.307240354219,
+          "wall_section_start_mm2": 584.3362335677022,
+          "wall_section_end_mm2": 584.3362335677022,
+          "inside_circumference_start_mm": 185.3539665617978,
+          "inside_circumference_end_mm": 185.3539665617978,
+          "outside_circumference_start_mm": 204.20352248333657,
+          "outside_circumference_end_mm": 204.20352248333657,
+          "gas_volume_smooth_m3": 0.003485813033652809,
+          "outer_envelope_volume_smooth_m3": 0.004230841731451629,
+          "wall_volume_smooth_m3": 0.00074502869779882,
+          "mass_kg_at_rho7900": 5.885726712610678,
+          "mass_kg_at_rho8000": 5.960229582390561,
+          "manufacturing_tolerance_mm": null,
+          "manufacturing_part_split": null,
+          "bbox_outer_mm": {
+            "min_mm": [
+              125.0,
+              57.5,
+              167.5
+            ],
+            "max_mm": [
+              1400.0,
+              122.5,
+              232.5
+            ],
+            "size_mm": [
+              1275.0,
+              65.0,
+              65.0
+            ]
+          },
+          "bbox_gas_mm": {
+            "min_mm": [
+              125.0,
+              60.5,
+              170.5
+            ],
+            "max_mm": [
+              1400.0,
+              119.5,
+              229.5
+            ],
+            "size_mm": [
+              1275.0,
+              59.0,
+              59.0
+            ]
+          }
+        }
+      ],
+      "stations": [
+        {
+          "id": "inlet_mouth",
+          "s_from_inlet_mouth_mm": 0.0,
+          "center_mm": [
+            840.0,
+            -90.0,
+            200.0
+          ],
+          "station_plane_normal": [
+            1,
+            0,
+            0
+          ]
+        },
+        {
+          "id": "inlet_straight_transition",
+          "s_from_inlet_mouth_mm": 299.99999999999994,
+          "center_mm": [
+            540.0,
+            -90.0,
+            200.0
+          ],
+          "station_plane_normal": [
+            1,
+            0,
+            0
+          ]
+        },
+        {
+          "id": "inlet_transition_chamber",
+          "s_from_inlet_mouth_mm": 370.0,
+          "center_mm": [
+            470.0,
+            -90.0,
+            200.0
+          ],
+          "station_plane_normal": [
+            1,
+            0,
+            0
+          ]
+        },
+        {
+          "id": "chamber_rear_transition",
+          "s_from_inlet_mouth_mm": 669.9999999999999,
+          "center_mm": [
+            170.0,
+            -90.0,
+            200.0
+          ],
+          "station_plane_normal": [
+            1,
+            0,
+            0
+          ]
+        },
+        {
+          "id": "rear_transition_bend_lower",
+          "s_from_inlet_mouth_mm": 715.0,
+          "center_mm": [
+            125.0,
+            -90.0,
+            200.0
+          ],
+          "station_plane_normal": [
+            1,
+            0,
+            0
+          ]
+        },
+        {
+          "id": "bend_tail_upper",
+          "s_from_inlet_mouth_mm": 997.7433388230814,
+          "center_mm": [
+            125.0,
+            90.0,
+            200.0
+          ],
+          "station_plane_normal": [
+            1,
+            0,
+            0
+          ]
+        },
+        {
+          "id": "tail_mouth",
+          "s_from_inlet_mouth_mm": 2272.743338823081,
+          "center_mm": [
+            1400.0,
+            90.0,
+            200.0
+          ],
+          "station_plane_normal": [
+            1,
+            0,
+            0
+          ]
+        }
+      ],
+      "mouths": [
+        {
+          "id": "inlet_mouth",
+          "center_mm": [
+            840.0,
+            -90.0,
+            200.0
+          ],
+          "outward_normal": [
+            1,
+            0,
+            0
+          ],
+          "gas_diameter_mm": 39.0,
+          "outer_diameter_mm": 45.0,
+          "smooth_open_area_mm2": 1194.590606527519
+        },
+        {
+          "id": "tail_mouth",
+          "center_mm": [
+            1400.0,
+            90.0,
+            200.0
+          ],
+          "outward_normal": [
+            1,
+            0,
+            0
+          ],
+          "gas_diameter_mm": 59.0,
+          "outer_diameter_mm": 65.0,
+          "smooth_open_area_mm2": 2733.971006786517
+        }
+      ],
+      "service_placeholder": {
+        "status": "capped_service_placeholder_not_working_injector",
+        "axis_direction": [
+          0,
+          0,
+          1
+        ],
+        "axis_start_mm": [
+          245.0,
+          -90.0,
+          254.0
+        ],
+        "axis_end_mm": [
+          245.0,
+          -90.0,
+          280.0
+        ],
+        "centerline_length_mm": 26.00000000000002,
+        "outside_diameter_mm": 6.0,
+        "inside_diameter_mm": 3.0,
+        "radial_wall_mm": 1.5,
+        "intrusion_mm": 2.0,
+        "exposed_length_above_outer_crown_mm": 20.0,
+        "axial_offset_from_chamber_x0_mm": 74.99999999999999,
+        "azimuth_deg": 90,
+        "bbox_outer_mm": {
+          "min_mm": [
+            242.0,
+            -93.0,
+            254.0
+          ],
+          "max_mm": [
+            248.0,
+            -87.0,
+            280.0
+          ],
+          "size_mm": [
+            6.0,
+            6.0,
+            26.0
+          ]
+        },
+        "cap_bbox_mm": {
+          "min_mm": [
+            242.0,
+            -93.0,
+            280.0
+          ],
+          "max_mm": [
+            248.0,
+            -87.0,
+            281.0
+          ],
+          "size_mm": [
+            6.0,
+            6.0,
+            1.0
+          ]
+        },
+        "cap_thickness_mm": 1.0,
+        "physical_cap_fitted": true,
+        "inlet_cap_attachment": null,
+        "sealing_and_retention": null,
+        "thread": null,
+        "injector": null,
+        "hole_note": "Ideal vertical lumen OD/ID from source only; chamber intersection is curved. No fitting or shop hole tolerance is specified."
+      },
+      "analytic_volumes": {
+        "main_path_gas_smooth_closed_form_m3": 0.0081772537923664,
+        "main_path_wall_smooth_closed_form_m3": 0.001573142869331526,
+        "main_path_outer_smooth_closed_form_m3": 0.009750396661697927,
+        "wall_stub_net_delta_m3": 4.3821426961408436e-07,
+        "gas_net_delta_m3": 1.2780271759186626e-07,
+        "physical_cold_cap_volume_m3": 2.8274333882308136e-08,
+        "total_gas_smooth_with_service_m3": 0.008177381595083992,
+        "total_physical_smooth_with_service_cap_m3": 0.0015736093579350225,
+        "smooth_service_quadrature_32_to_64_max_absolute_m3": 4.235164736271502e-21,
+        "scope": "Main path: exact smooth cylinder/frustum/half-torus formulas. Service corrections: explicit curved-surface intersection integrals, 64-point Gauss-Legendre evaluated. Not faceted mesh or as-built hardware.",
+        "total_smooth_mass_kg_at_rho7900": 12.431513927686677,
+        "total_smooth_mass_kg_at_rho8000": 12.58887486348018,
+        "circumferential_polygon_to_circle_area_factor": 0.9995984531496791,
+        "bend_sin_step_to_step_factor": 0.999821522787608,
+        "main_path_gas_faceted_closed_form_m3": 0.008173832332218136,
+        "main_path_wall_faceted_closed_form_m3": 0.001572481703106544
+      },
+      "assembly": {
+        "physical_bbox_mm": {
+          "min_mm": [
+            2.500000000000002,
+            -150.0,
+            140.0
+          ],
+          "max_mm": [
+            1400.0,
+            122.5,
+            281.0
+          ],
+          "size_mm": [
+            1397.5,
+            272.5,
+            141.0
+          ]
+        },
+        "gas_bbox_mm": {
+          "min_mm": [
+            5.500000000000005,
+            -146.0,
+            144.0
+          ],
+          "max_mm": [
+            1400.0,
+            119.5,
+            280.0
+          ],
+          "size_mm": [
+            1394.5,
+            265.5,
+            136.0
+          ]
+        },
+        "parallel_centerline_separation_mm": 180.0,
+        "centerline_total_length_mm": 2272.743338823081,
+        "branch_from_chamber_front_to_inlet_mm": 370.0,
+        "branch_from_chamber_rear_to_tail_mm": 1602.7433388230813,
+        "parallel_chamber_tail_outer_gap_mm": 87.5,
+        "parallel_inlet_tail_outer_gap_mm": 125.0,
+        "gap_scope": "Analytic parallel straight-envelope gaps only, not complete minimum-distance or hot-clearance verification.",
+        "no_physical_supports_in_candidate_CAD": true
+      },
+      "bend_parameterization": {
+        "parameter": "theta in [0,pi]; centerline-only ordering from lower to upper arm, not a one-way operating-flow claim",
+        "x_mm": "125 - 90*sin(theta)",
+        "y_mm": "0 - 90*cos(theta)",
+        "z_mm": 200.0,
+        "center_mm": [
+          125.0,
+          0.0,
+          200.0
+        ],
+        "apex_center_mm": [
+          35.0,
+          0.0,
+          200.0
+        ],
+        "tangent_at_lower": [
+          -1,
+          0,
+          0
+        ],
+        "tangent_at_upper": [
+          1,
+          0,
+          0
+        ]
+      },
+      "junctions": {
+        "profile_stations_x_mm": [
+          125.0,
+          170.0,
+          470.0,
+          540.0
+        ],
+        "nominal_profile_join_geometry": "Piecewise straight cylinders/cones, tangent torus at x125; no added blend segment",
+        "modeled_cone_cylinder_edge_fillet_radius_mm": 0.0,
+        "shop_transition_radius_mm": null,
+        "weld_prep_and_joint_geometry": null
+      }
+    }
+  },
+  "manufacturing_deficiencies": [
+    {
+      "id": "M01",
+      "issue": "실측·제작 공차 없음",
+      "detail": "모든 수치는 저장 CAD의 명목값 또는 그 수학적 파생값이다. 측정 대상 실물, 기기, 교정, 측정 불확도, 공차/GD&T와 검사 합격값이 없다."
+    },
+    {
+      "id": "M02",
+      "issue": "제작 부품 분할·용접 설계 없음",
+      "detail": "연속 union 셸과 별도 cold cap만 있다. 용접선, 맞대기 형상, bevel/root gap, 수축 보정, 검사, WPS 및 부품 공차가 지정되지 않았다."
+    },
+    {
+      "id": "M03",
+      "issue": "원뿔부는 일정 판두께가 아님",
+      "detail": "내·외측 원뿔 기울기가 다르고 반경방향 두께가3~4mm로 변한다. 단일 판두께의 전개도/절단 치수로 바로 바꿀 수 없다. 중립면·성형·이음 여유가 없다."
+    },
+    {
+      "id": "M04",
+      "issue": "곡관 제작성 미정",
+      "detail": "중심선R90mm, OD65mm의 이상 반원 토러스다. R/OD=1.384615…이나 성형 공법, thinning, ovalization, springback 및 심/용접 구조가 없다."
+    },
+    {
+      "id": "M05",
+      "issue": "천이부 모서리·응력상세 미정",
+      "detail": "CAD 원통/원뿔 경계는 추가 blend 없는 이상 날모서리다. 실제 모서리 반경, 용접 toe/root, 보강 및 열응력 상세가 없다."
+    },
+    {
+      "id": "M06",
+      "issue": "재료와 온도/하중 미확정",
+      "detail": "rho7900은 문헌304L/4307 screening 참조, rho8000은 별도 열모델 시나리오다. 구매 재료/lot, cap 재료, 고온 허용값·수명·실제 압력/금속 온도/외력이 없다."
+    },
+    {
+      "id": "M07",
+      "issue": "서비스 스텁은 작동 연료장치가 아님",
+      "detail": "OD6/ID3mm +Z 스텁과1mm cold cap은 보존된 placeholder다. cap 체결/기밀/보유, 실제 fitting/분사기·연료·공급계가 지정되지 않았다."
+    },
+    {
+      "id": "M08",
+      "issue": "현재 physical CAD에 지지대 없음",
+      "detail": "기존 구조 screen의 x308/952mm 지지 위치는 참조 시나리오다. 현재 후보의 브래킷·프레임·패스너·접촉/마찰/열팽창 여유 치수가 아니다."
+    },
+    {
+      "id": "M09",
+      "issue": "완전 공차 누적/간섭·열간 최소간극 미검증",
+      "detail": "본 보고의 평행 직관 간격87.5/125mm는 명목 외피의 단순 기하값이다. 모든 접합부 최소간극, 부품 관통/누설 및 열간 간극 검증으로 부르지 않는다."
+    },
+    {
+      "id": "M10",
+      "issue": "수치 표현 검증과 운전 검증 구분",
+      "detail": "C6 source/GLB 대응, 냉간 에너지 장부 또는0.0322% 수치 게이트는 실제 엔진의 추력·자력 운전·연소 안정·수명·제작 적합성 검증이 아니다."
+    }
+  ],
+  "sources": [
+    {
+      "path": "Valveless/C5_Integrated_Pulsejet/shared/parameters.json",
+      "sha256": "abb802ff587a17f38d548d365171625064bcc04f59b475b85d60a0306cccaafa",
+      "bytes": 22540,
+      "use": "Authoritative frozen source nominal SI geometry"
+    },
+    {
+      "path": "Valveless/C5_Integrated_Pulsejet/06_geometry/normalized_geometry.json",
+      "sha256": "a9eb7e606535a88f36d89a07da2a4b36531d7d606a545208c86b3720a4f22afb",
+      "bytes": 3623,
+      "use": "C5 normalization identity cross-check"
+    },
+    {
+      "path": "Valveless/C5_Integrated_Pulsejet/06_geometry/tools/solid_model.py",
+      "sha256": "490e5f5ed961eb86063530898ff60eb2ce423a0f7c14515235586730771724ac",
+      "bytes": 14146,
+      "use": "Primary source geometry construction semantics; not imported or executed"
+    },
+    {
+      "path": "Valveless/C5_Integrated_Pulsejet/04_valve_structure/inputs/structure_model.json",
+      "sha256": "14f000ba65977670e3343fd69f3fda95023d06f89ef3562fe554f22e3867b168",
+      "bytes": 2001,
+      "use": "rho7900 source reference, not selected purchased material"
+    },
+    {
+      "path": "Valveless/C6_Verification/geometry/REPORT_KO.md",
+      "sha256": "2e6e05089cda4757cfa23b8e8bb96c7bab2c370cfeee4491c0f2936b3c69f8b0",
+      "bytes": 11420,
+      "use": "C6 scope and unresolved verification limitations"
+    },
+    {
+      "path": "Valveless/C6_Verification/geometry/feature_gap_checks.json",
+      "sha256": "25b4539d7da47cbedf43a77adddf37436c0ed99c4c05071b2bd570a0f2217df8",
+      "bytes": 425,
+      "use": "C6 no complete gap/tolerance assessment"
+    },
+    {
+      "path": "Valveless/C6_Verification/geometry/structure/material_support_load_ledger.json",
+      "sha256": "d3c7915228d5e62be786a2538dda8d5aac13c0a93b542ba981e1a3e58b0173cd",
+      "bytes": 7318,
+      "use": "Material/support/load unknowns"
+    },
+    {
+      "path": "Valveless/C6_Verification/geometry/fresh_blend/minimum_change_open_physical_full360/fresh_blend.json",
+      "sha256": "15b00b57ce156baacd822dc79cf7a5bb952e7f690c2d4f6a3b60ff84305505af",
+      "bytes": 8395,
+      "use": "C6 saved fresh evaluated world-surface metadata; reused, no new Blender execution"
+    },
+    {
+      "path": "Valveless/C5_Integrated_Pulsejet/06_geometry/candidate/minimum_change/minimum_change_open_physical_full360.blend",
+      "sha256": "1fdcdc8e20a442b7d6b9596afd23efc16fdf73fb12ba44d50d3a3fe544fce7ea",
+      "bytes": 3145356,
+      "use": "Primary saved full360 BLEND; read only for identity hash in this replay"
+    },
+    {
+      "path": "Valveless/C6_Verification/geometry/fresh_blend/minimum_change_open_physical_full360/000.vertices.f64",
+      "sha256": "4ac571a20c278de0d021d2c62e12e3fdb9c561a416eb17510cf65647e86d1893",
+      "bytes": 637680,
+      "use": "C6 evaluated world SI metre vertices, little-endian float64"
+    },
+    {
+      "path": "Valveless/C6_Verification/geometry/fresh_blend/minimum_change_open_physical_full360/000.triangles.u32",
+      "sha256": "af4a89fa1ef90d774216a8d9a199d71d908cb60c33ae071a4dad69827ef1a5c4",
+      "bytes": 637728,
+      "use": "C6 evaluated triangle indices, little-endian uint32"
+    },
+    {
+      "path": "Valveless/C6_Verification/geometry/independent_glb/minimum_change_open_physical_full360.json",
+      "sha256": "9ac1c438cb69c283375f2e11faa0abdd2e2024f8a119b447ba549be3ffe10276",
+      "bytes": 14620,
+      "use": "Independent C6 report, used only as reference cross-check after new binary replay"
+    },
+    {
+      "path": "Valveless/C6_Verification/geometry/fresh_blend/minimum_change_open_physical_full360/001.vertices.f64",
+      "sha256": "b20ea4ab8fa5e958a574e32b71d589d5c70bfd42a8128d9bb449fd5dc1692c4b",
+      "bytes": 3072,
+      "use": "C6 evaluated world SI metre vertices, little-endian float64"
+    },
+    {
+      "path": "Valveless/C6_Verification/geometry/fresh_blend/minimum_change_open_physical_full360/001.triangles.u32",
+      "sha256": "c477cd85327e0a549fd1ca9246696a4a505531bbc6d26f88ddd153ffefb1d563",
+      "bytes": 3024,
+      "use": "C6 evaluated triangle indices, little-endian uint32"
+    },
+    {
+      "path": "Valveless/C6_Verification/geometry/fresh_blend/minimum_change_open_fluid_full360/fresh_blend.json",
+      "sha256": "7537132849b4e20b57519aba8b05033dd65be2e8a305effab0dd80820f8d7aad",
+      "bytes": 5948,
+      "use": "C6 saved fresh evaluated world-surface metadata; reused, no new Blender execution"
+    },
+    {
+      "path": "Valveless/C5_Integrated_Pulsejet/06_geometry/candidate/minimum_change/minimum_change_open_fluid_full360.blend",
+      "sha256": "dc090dbc5da1827f1f238dbf279fdf710033106967dfb9406b809812b13b505c",
+      "bytes": 1794084,
+      "use": "Primary saved full360 BLEND; read only for identity hash in this replay"
+    },
+    {
+      "path": "Valveless/C6_Verification/geometry/fresh_blend/minimum_change_open_fluid_full360/000.vertices.f64",
+      "sha256": "a94a6e497050bdef9c39cdbfe2ba572d42506b2187bc2155d45314dc87edac87",
+      "bytes": 323640,
+      "use": "C6 evaluated world SI metre vertices, little-endian float64"
+    },
+    {
+      "path": "Valveless/C6_Verification/geometry/fresh_blend/minimum_change_open_fluid_full360/000.triangles.u32",
+      "sha256": "04e6f4156f1446667356282e06e7a02ff06a40b424f9006f1cf6b7f79b798108",
+      "bytes": 323592,
+      "use": "C6 evaluated triangle indices, little-endian uint32"
+    },
+    {
+      "path": "Valveless/C6_Verification/geometry/independent_glb/minimum_change_open_fluid_full360.json",
+      "sha256": "9537bda04e3266cc0c2922d011c55bbc8fb53b3396ff03c34d54bdffcbe5ae01",
+      "bytes": 14550,
+      "use": "Independent C6 report, used only as reference cross-check after new binary replay"
+    },
+    {
+      "path": "Valveless/C5_Integrated_Pulsejet/06_geometry/candidate/minimum_change/minimum_change_open_solid_audit.json",
+      "sha256": "a913912848054d7d4d50e65a0d2e4929215f268a02382ead1ef6d5941d6364ad",
+      "bytes": 3138,
+      "use": "C5 stored main-bore analytic faceting cross-check, not manufacturing proof"
+    },
+    {
+      "path": "Valveless/C6_Verification/geometry/fresh_blend/acoustic_layout_open_physical_full360/fresh_blend.json",
+      "sha256": "1764e1407eb2d6a557cea7b6fcac0242fd7a7f3664e24db166913ea9befd3f95",
+      "bytes": 8395,
+      "use": "C6 saved fresh evaluated world-surface metadata; reused, no new Blender execution"
+    },
+    {
+      "path": "Valveless/C5_Integrated_Pulsejet/06_geometry/candidate/acoustic_layout/acoustic_layout_open_physical_full360.blend",
+      "sha256": "fdb90c0e1013937e3da40ebcc3371d1ccd2e7dcc2aca7326593205cd9c366cef",
+      "bytes": 3145352,
+      "use": "Primary saved full360 BLEND; read only for identity hash in this replay"
+    },
+    {
+      "path": "Valveless/C6_Verification/geometry/fresh_blend/acoustic_layout_open_physical_full360/000.vertices.f64",
+      "sha256": "457284a6ac67ef50c0176ba88225a3556568d0201db5564146419a86c72cc6c6",
+      "bytes": 637680,
+      "use": "C6 evaluated world SI metre vertices, little-endian float64"
+    },
+    {
+      "path": "Valveless/C6_Verification/geometry/fresh_blend/acoustic_layout_open_physical_full360/000.triangles.u32",
+      "sha256": "c2e77e9df22f2eac5e588f264812ce697d37171ac57c4eb99136e9c967c22812",
+      "bytes": 637728,
+      "use": "C6 evaluated triangle indices, little-endian uint32"
+    },
+    {
+      "path": "Valveless/C6_Verification/geometry/independent_glb/acoustic_layout_open_physical_full360.json",
+      "sha256": "dd434eeab1beb1b31ffe6ac4ae0170253e8a372b12c581ff412a7cd0d7330ee2",
+      "bytes": 14626,
+      "use": "Independent C6 report, used only as reference cross-check after new binary replay"
+    },
+    {
+      "path": "Valveless/C6_Verification/geometry/fresh_blend/acoustic_layout_open_physical_full360/001.vertices.f64",
+      "sha256": "b20ea4ab8fa5e958a574e32b71d589d5c70bfd42a8128d9bb449fd5dc1692c4b",
+      "bytes": 3072,
+      "use": "C6 evaluated world SI metre vertices, little-endian float64"
+    },
+    {
+      "path": "Valveless/C6_Verification/geometry/fresh_blend/acoustic_layout_open_physical_full360/001.triangles.u32",
+      "sha256": "c477cd85327e0a549fd1ca9246696a4a505531bbc6d26f88ddd153ffefb1d563",
+      "bytes": 3024,
+      "use": "C6 evaluated triangle indices, little-endian uint32"
+    },
+    {
+      "path": "Valveless/C6_Verification/geometry/fresh_blend/acoustic_layout_open_fluid_full360/fresh_blend.json",
+      "sha256": "e02c4f8928dc2601639b9f5249714afd661ee9cd62c3f1fbcd4d6b313bab5be6",
+      "bytes": 5949,
+      "use": "C6 saved fresh evaluated world-surface metadata; reused, no new Blender execution"
+    },
+    {
+      "path": "Valveless/C5_Integrated_Pulsejet/06_geometry/candidate/acoustic_layout/acoustic_layout_open_fluid_full360.blend",
+      "sha256": "c9a928570a5f0dfabc1324661be39f89a6cb2b7def0bd87a6616513ce07d978d",
+      "bytes": 1794080,
+      "use": "Primary saved full360 BLEND; read only for identity hash in this replay"
+    },
+    {
+      "path": "Valveless/C6_Verification/geometry/fresh_blend/acoustic_layout_open_fluid_full360/000.vertices.f64",
+      "sha256": "2444cc361dbd8a370dcdd764d0f15268412af2ea2da7b1142f70634124e53cd6",
+      "bytes": 323640,
+      "use": "C6 evaluated world SI metre vertices, little-endian float64"
+    },
+    {
+      "path": "Valveless/C6_Verification/geometry/fresh_blend/acoustic_layout_open_fluid_full360/000.triangles.u32",
+      "sha256": "ef23995c6fa447d881628c0ce725f08089458cc600643335f24d44b98c4954dc",
+      "bytes": 323592,
+      "use": "C6 evaluated triangle indices, little-endian uint32"
+    },
+    {
+      "path": "Valveless/C6_Verification/geometry/independent_glb/acoustic_layout_open_fluid_full360.json",
+      "sha256": "43836af607ed42d921d7aaf691457b3a43343786a1d526b28158a740ce711f3b",
+      "bytes": 14561,
+      "use": "Independent C6 report, used only as reference cross-check after new binary replay"
+    },
+    {
+      "path": "Valveless/C5_Integrated_Pulsejet/06_geometry/candidate/acoustic_layout/acoustic_layout_open_solid_audit.json",
+      "sha256": "7f8d741543a73707e011722061ff7462ba8815d5e9aa7987ec2e0d3daab5421a",
+      "bytes": 3137,
+      "use": "C5 stored main-bore analytic faceting cross-check, not manufacturing proof"
+    },
+    {
+      "path": "Valveless/C7_Fabrication/00_basis/audit_tools/audit_nominal_geometry.py",
+      "sha256": "93ae1894df2ef568202c0885b8e7488c126c4ae473775cec59b86c00422f9712",
+      "bytes": 41875,
+      "use": "Reproducible new C7 independent source audit script"
+    }
+  ],
+  "dimension_csv_rows": 988
+}

@@ -1,0 +1,83 @@
+{
+  "schema": "valveless_C7_load_budget_contract_v1",
+  "master_revision": "C7-VL-MC-S15-R1",
+  "current_user_goals": {
+    "total_cart_mass_kg": 30,
+    "speed_m_s": 15,
+    "duration_s": 600,
+    "budget_target_KRW": 500000,
+    "budget_preference": "Prefer lower; only small flexibility; exact hard cap not supplied",
+    "fuel_identity": null,
+    "acceleration_time_s": null,
+    "rolling_resistance": null,
+    "drag_area_m2": null,
+    "actual_completed_cart_mass_kg": null,
+    "engine_mass_optimization_required": false,
+    "mass_target_status": "Previously confirmed30kg target; latest instruction removes engine mass as a selection constraint and does not define total=30kg+engine",
+    "classification": "Prior confirmed30kg/15mps/600s goals retained with latest no-engine-mass-optimization instruction; actual completed cart mass remains to be established; stored C5 historic status immutable"
+  },
+  "goals_are_current": true,
+  "assumed_acceleration_time_s": null,
+  "required_thrust_N": null,
+  "fuel_mass_for600s_kg": null,
+  "fuel_flow_kg_s": null,
+  "kinetic_energy_0_to15mps_J": 3375.0,
+  "momentum_change_0_to15mps_kg_m_s": 450,
+  "reference_kinematic_values_basis": "Only prior30kg target; not measured completed-cart inertia and not a30kg-plus-engine mission interpretation",
+  "load_equation": "F_required(t)=m_actual*a(t)+F_rolling(v)+0.5*rho_air*CdA*v_rel*abs(v_rel)+m_actual*g*sin(theta), with declared axial sign convention; actual completed cart mass remains unknown",
+  "selection_priority": {
+    "user_exact_quote": "엔진 질량은 고려하지 않아도 돼. 가장 제작과 성능이 좋게 나오는 방식을 선택해.",
+    "budget_exact_quote": "2번에서 예산은 많이 늘리지는 못해. 가능하면 더 줄이면 좋겠어.",
+    "interpretation": "Exclude engine mass minimization from design-selection constraints; prioritize fabrication quality and performance within the existing constrained budget. Do not infer a new30kg-plus-engine total-cart requirement.",
+    "engine_mass_optimization_required": false,
+    "actual_completed_cart_mass_kg": null,
+    "mass_reference": "Previously confirmed30kg cart target retained as earlier reference; actual complete cart mass must be established for load/performance verification.",
+    "geometry_status": "Master C7-VL-MC-S15-R1 frozen:1.5mm normal310S main shells with continuous180deg U. Fabrication-first nominal compromise;1mm only historical comparison; no demonstrated performance or hot-life optimum."
+  },
+  "mass_reference_status": "30kg is a prior confirmed reference target; latest instruction removes engine-mass minimization, not actual inertia. Do not infer total30kg+engine.",
+  "actual_completed_cart_mass_kg": null,
+  "constant_acceleration_inertial_force_only": "450/t_acc [N] only for the prior30kg reference; actual complete mass and t_acc remain unknown; rolling/drag/grade additional",
+  "steady_useful_power_only": "15*F_required [W] at15m/s; not fuel chemical power",
+  "fuel_inventory_equation": "integral_0^600 mfuel(t)dt plus declared usable-draw/reserve constraints; actual demand unknown",
+  "load_measurement_plan": "measure tow force or coast-down across speed with mass/inertia, grade, air density/wind/relative speed and wheel/road condition; fit rolling and aerodynamic terms with uncertainty; independently calibrate full mounted thrust including line reactions",
+  "cost_status": "PARTIAL_PLANNING_SCENARIO_NOT_VENDOR_QUOTE_NOT_FULL_SYSTEM_AFFORDABILITY",
+  "body_cost_source": "Valveless/C7_Fabrication/04_manufacturing/procurement_cost_summary.json",
+  "body_cost_source_sha256": "bb489e1424438b093db4bc45686320a4ab2425dff346c2bd09b16572f31e800a",
+  "body_planning_exVAT_range_KRW": [
+    346360.0,
+    915900.0
+  ],
+  "body_ifVAT10pct_range_KRW": [
+    380996.0,
+    1007490.0
+  ],
+  "body_recost_scope": "Sheet mass only is recalculated to1.5mm. Unit-price and other outsourced-processing ranges remain unquoted planning placeholders; no1.5mm-specific bending/rolling quote exists.",
+  "budget_target_KRW": 500000,
+  "remaining_after_low_body_scenario_KRW": 119004.0,
+  "high_body_scenario_already_over_target_KRW": 507490.0,
+  "remaining_is_not_actual_subsystem_quote": true,
+  "excluded_costs": [
+    "owner_labour",
+    "new_TIG_or_lathe_or_sheet_cutter",
+    "fuel_and_injector_system",
+    "ignition_system",
+    "test_site_and_instrumentation",
+    "cart_and_load_frame",
+    "hot_qualification_and_rework",
+    "special_heat_treatment",
+    "supplier_minimum_order_above_assumed_billable_area"
+  ],
+  "full_system_cost_KRW": null,
+  "budget_target_met": null,
+  "mandatory_additional_price_scope": [
+    "selected fuel storage/source and mount",
+    "regulator or pump/filter/relief/return",
+    "shutoff/control/flowmeter/lines/fittings and selected reverse-flow/flashback provisions",
+    "actual injector",
+    "ignition and power/control",
+    "instrumentation/DAQ/calibration or documented borrowing/rental",
+    "cart/load frame/test site",
+    "stock minimum orders, rework and hot qualification"
+  ],
+  "funding_strategy_status": "supplier quotes and ownership/rental inventory required; no equipment or fuel subsystem assumed free"
+}

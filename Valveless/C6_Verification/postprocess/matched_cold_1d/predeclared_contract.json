@@ -1,0 +1,18 @@
+{
+  "definition": "fresh original cold_cfd.equivalent_network; fixedopen ambient p, zero radiation/end correction/momentum loss,100Pa sigma0.05m Gaussian on full path,zero initialQ",
+  "window_s": [
+    0,
+    0.02
+  ],
+  "dx_m": 0.01,
+  "dt_s": [
+    2e-06,
+    1e-06
+  ],
+  "pressure": "whole chamber volume-average gauge pprime,Pa",
+  "flow": "rho0*Qprime acoustic signed mass,positive chamber to each mouth,not bulk mean transport",
+  "comparison": "sqrt(integral((CFD-1D)^2)/integral(1D^2)) on401CFDsavedtimes; linear interpolation only; no free phase/amplitude fit",
+  "threshold": null,
+  "validation_claim": false,
+  "source_parameters_sha256": "abb802ff587a17f38d548d365171625064bcc04f59b475b85d60a0306cccaafa"
+}

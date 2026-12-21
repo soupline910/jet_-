@@ -1,0 +1,69 @@
+{
+  "source_code_path": "Shared/Blender/generate_concepts.py",
+  "source_code_sha256": "fe0cc9c762a2fa815a8d6fca2de2c7c2056befeb8aaf947f7b76b6172e5dd64b",
+  "source_functions": {
+    "valveless_lines": 205,
+    "valved_lines": 218,
+    "tube_inner_radius_rule_lines": 87,
+    "U_bend_lines": 112
+  },
+  "parameter_sha256": "abb802ff587a17f38d548d365171625064bcc04f59b475b85d60a0306cccaafa",
+  "cold_CFD_stations_m": [
+    [
+      0,
+      0.0195
+    ],
+    [
+      0.18,
+      0.0195
+    ],
+    [
+      0.25,
+      0.056
+    ],
+    [
+      0.55,
+      0.056
+    ],
+    [
+      0.595,
+      0.0295
+    ],
+    [
+      0.8777433388230813,
+      0.0295
+    ],
+    [
+      2.152743338823081,
+      0.0295
+    ]
+  ],
+  "differences_CAD_to_CFD": [
+    "Visual cutaway is closed circumferentially to define a connected fluid surrogate",
+    "Cold pressure pulse only; no combustion, fuel service lumen, injector blockage, structural motion, external plume, or hot density gradients",
+    "Slip adiabatic walls; no no-slip wall boundary layer or measured roughness",
+    "Both mouths pressure-release at ambient static p with ambient inflow static T; no radiation or end correction",
+    "U-bend R90mm/ID59mm is straightened while retaining pi*90mm centerline length; Dean secondary flow and bend separation excluded",
+    "Physical inlet and tail mouths both +X; surrogate inlet -s and tail +s; no physical thrust reconstruction",
+    "Source inlet cone final ID37mm is repaired to ID39mm, source rear cone final ID114mm repaired to chamber ID112mm",
+    "Only selected minimum-change cold profile simulated; acoustic_layout inlet extension120mm assessed by A network only"
+  ],
+  "physical_CAD_mouth_normals": {
+    "inlet": [
+      1,
+      0,
+      0
+    ],
+    "tail": [
+      1,
+      0,
+      0
+    ]
+  },
+  "full_circle_conversion": {
+    "factor": "2*pi/sin(wedge_angle_rad)",
+    "reason": "Planar5degreewedge cross-section area is .5*r^2*sin(theta); factor restores circular pi*r^2 exactly",
+    "applies_to": "all extensive volumes mass energies and mouth face fluxes; intensive pressure unchanged"
+  },
+  "raw_time_zero": "p,T,U are initialized fields; rho0=p0/(R*T0), phi0=0 exactly derived. No fabricated solver-written0rho/phi."
+}

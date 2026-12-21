@@ -1,0 +1,10 @@
+Traceback (most recent call last):
+  File "/workspace/rocket-planer/Valveless/C10_Operating_Envelope/06_independent/audit_feed.py", line 224, in <module>
+    raise SystemExit(main())
+                     ^^^^^^
+  File "/workspace/rocket-planer/Valveless/C10_Operating_Envelope/06_independent/audit_feed.py", line 80, in main
+    hashes = {str(p.relative_to(ROOT)): sha(p) for p in paths}
+                  ^^^^^^^^^^^^^^^^^^^
+  File "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/pathlib.py", line 682, in relative_to
+    raise ValueError(f"{str(self)!r} is not in the subpath of {str(other)!r}")
+ValueError: '/workspace/rocket-planer/Valveless/C9_Component_Selection/04_system_simulation/results_r0/catalog_models.json' is not in the subpath of '/workspace/rocket-planer/Valveless/C10_Operating_Envelope'

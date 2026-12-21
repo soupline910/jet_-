@@ -1,0 +1,627 @@
+{
+  "id": "valved::minimum_change::lifted::fluid",
+  "scope": "C5_P5_candidate",
+  "role_contract": "fluid_full360",
+  "glb_path": "Valved/C5_Integrated_Pulsejet/06_geometry/candidate/minimum_change/minimum_change_lifted_fluid_full360.glb",
+  "glb_sha256": "dad82c6d8d3c059f1680a6e5e35cc4d1afab490e3be0d50c37a7dd55cb90c023",
+  "blend_path": "Valved/C5_Integrated_Pulsejet/06_geometry/candidate/minimum_change/minimum_change_lifted_fluid_full360.blend",
+  "blend_sha256": "6a16922ad186bc8984339f4b4f0d6bfdcfa206d015b814ac9a376feafd200e1f",
+  "baseline_manifest_hash_match": true,
+  "glb_asset": {
+    "generator": "Khronos glTF Blender I/O v4.3.47",
+    "version": "2.0"
+  },
+  "axes_units": "glTF world SI metres inverse rotation [x,-z,y] to Blender world SI metres; no data-dependent fit/scaling",
+  "fresh_blend_evidence": "Valved/C6_Verification/geometry/fresh_blend/minimum_change_lifted_fluid_full360/fresh_blend.json",
+  "scene_role_readback": "fluid_full360",
+  "scene_role_contract_match": true,
+  "scene_role_semantic_alias": null,
+  "object_membership": {
+    "glb_count": 1,
+    "fresh_count": 1,
+    "source_only": [],
+    "glb_only": [],
+    "note": "Legacy frame/helper membership preserved and separately disclosed; it is not evidence of physical/fluid completeness"
+  },
+  "objects": [
+    {
+      "name": "Actual_gas_component_1_lifted",
+      "extras": {
+        "model_role": "fluid_full360",
+        "geometry_units": "m",
+        "assembly_stage": "gas",
+        "parameters_sha256": "d630e9327610a5fa5f3f35a21a99c85a76565dac515d06cd6e14ccb84904b959",
+        "reed_state": "lifted",
+        "source_mesh_volume_m3": 0.004928679364495667,
+        "boundary_interfaces_json": "[{\"tag\": \"inlet_mouth\", \"normal\": [-1, 0, 0], \"x_m\": 0, \"center_y_m\": 0, \"center_z_m\": 0.185, \"radius_m\": 0.041}, {\"tag\": \"tail_mouth\", \"normal\": [1, 0, 0], \"x_m\": 1.1, \"center_y_m\": 0, \"center_z_m\": 0.185, \"radius_m\": 0.0295}]",
+        "physical_scope": "Conditional CAD; no working engine validation",
+        "boundary_caps_are_computational": true,
+        "not_CFD_mesh": true
+      },
+      "glb_metrics": {
+        "vertices_raw": 9707,
+        "vertices_exact_coordinate_welded": 2804,
+        "triangles": 5648,
+        "bbox_m": {
+          "min": [
+            0.0,
+            -0.050999999046325684,
+            0.1340000033378601
+          ],
+          "max": [
+            1.100000023841858,
+            0.050999999046325684,
+            0.25999999046325684
+          ],
+          "size": [
+            1.100000023841858,
+            0.10199999809265137,
+            0.12599998712539673
+          ]
+        },
+        "surface_area_m2": 0.28261219434155077,
+        "signed_volume_m3": 0.004928679494400893,
+        "area_centroid_m": [
+          0.45336946995366006,
+          -2.7229073009417985e-13,
+          0.18507590355785158
+        ],
+        "oriented_area_sum_m2": [
+          -4.336808689942018e-19,
+          0.0,
+          -7.589415207398531e-18
+        ],
+        "connected_vertex_components": 1,
+        "component_signed_volumes_m3": [
+          0.004928679494400893
+        ],
+        "boundary_edges": 0,
+        "nonmanifold_edges": 0,
+        "nonmanifold_nonzero_coordinate_edges": 0,
+        "collapsed_zero_length_edge_occurrences": 0,
+        "inconsistent_edge_orientation": 0,
+        "degenerate_faces_area_le_1e_20_m2": 0,
+        "duplicate_faces": 0,
+        "oriented_triangle_membership_sha256_at_1nm": "4e8da4b3def411ebe78b8515961404583be76a0977b70fa69e24c61e9a297fc0",
+        "outward_normals_status": "NOT_ASSESSED: signed positive volume and edge orientation do not establish every local outward normal",
+        "self_intersection": "NOT_ASSESSED",
+        "solid_overlap": "NOT_ASSESSED"
+      },
+      "fresh_blend_comparison": {
+        "numerical": "PASS",
+        "method": "Complete oriented triangle bijection; convex barycentric interpolation bounds both surface-distance directions by maximum corner displacement",
+        "source_triangles": 5648,
+        "target_triangles": 5648,
+        "bidirectional_surface_distance_upper_bound_m": 0.0,
+        "same_oriented_membership_at_1nm": true,
+        "execution": "COMPLETED",
+        "source_metrics": {
+          "vertices_raw": 2804,
+          "vertices_exact_coordinate_welded": 2804,
+          "triangles": 5648,
+          "bbox_m": {
+            "min": [
+              0.0,
+              -0.050999999046325684,
+              0.1340000033378601
+            ],
+            "max": [
+              1.100000023841858,
+              0.050999999046325684,
+              0.25999999046325684
+            ],
+            "size": [
+              1.100000023841858,
+              0.10199999809265137,
+              0.12599998712539673
+            ]
+          },
+          "surface_area_m2": 0.28261219434155077,
+          "signed_volume_m3": 0.004928679494400893,
+          "area_centroid_m": [
+            0.45336946995366006,
+            -2.7229073009417985e-13,
+            0.18507590355785158
+          ],
+          "oriented_area_sum_m2": [
+            -4.336808689942018e-19,
+            0.0,
+            -7.589415207398531e-18
+          ],
+          "connected_vertex_components": 1,
+          "component_signed_volumes_m3": [
+            0.004928679494400893
+          ],
+          "boundary_edges": 0,
+          "nonmanifold_edges": 0,
+          "nonmanifold_nonzero_coordinate_edges": 0,
+          "collapsed_zero_length_edge_occurrences": 0,
+          "inconsistent_edge_orientation": 0,
+          "degenerate_faces_area_le_1e_20_m2": 0,
+          "duplicate_faces": 0,
+          "oriented_triangle_membership_sha256_at_1nm": "4e8da4b3def411ebe78b8515961404583be76a0977b70fa69e24c61e9a297fc0",
+          "outward_normals_status": "NOT_ASSESSED: signed positive volume and edge orientation do not establish every local outward normal",
+          "self_intersection": "NOT_ASSESSED",
+          "solid_overlap": "NOT_ASSESSED"
+        },
+        "source_vertices_sha256": "48b5c74702c9b708fce495a4a2e441a508aa500470af8a0ac71263447640022f",
+        "source_triangles_sha256": "23a94b639a68d2cd752e7be2771c67ef13a449f45e9a764edbea83c3608ff891",
+        "bbox_max_absolute_difference_m": 0.0,
+        "area_relative_difference": 0.0,
+        "volume_relative_difference": 0.0,
+        "source_object_properties": {
+          "model_role": "fluid_full360",
+          "geometry_units": "m",
+          "assembly_stage": "gas",
+          "parameters_sha256": "d630e9327610a5fa5f3f35a21a99c85a76565dac515d06cd6e14ccb84904b959",
+          "reed_state": "lifted",
+          "source_mesh_volume_m3": 0.004928679364495667,
+          "boundary_interfaces_json": "[{\"tag\": \"inlet_mouth\", \"normal\": [-1, 0, 0], \"x_m\": 0, \"center_y_m\": 0, \"center_z_m\": 0.185, \"radius_m\": 0.041}, {\"tag\": \"tail_mouth\", \"normal\": [1, 0, 0], \"x_m\": 1.1, \"center_y_m\": 0, \"center_z_m\": 0.185, \"radius_m\": 0.0295}]",
+          "physical_scope": "Conditional CAD; no working engine validation",
+          "boundary_caps_are_computational": true,
+          "not_CFD_mesh": true
+        },
+        "self_intersection_candidate_check": {
+          "execution": "COMPLETED",
+          "numerical": "NOT_ASSESSED",
+          "nonadjacent_BVH_overlap_pairs": 24,
+          "first_100_pairs": [
+            [
+              3202,
+              3319
+            ],
+            [
+              3204,
+              3319
+            ],
+            [
+              3250,
+              3319
+            ],
+            [
+              3251,
+              3319
+            ],
+            [
+              3654,
+              3776
+            ],
+            [
+              3656,
+              3776
+            ],
+            [
+              3679,
+              3776
+            ],
+            [
+              3680,
+              3776
+            ],
+            [
+              4013,
+              4235
+            ],
+            [
+              4015,
+              4235
+            ],
+            [
+              4166,
+              4235
+            ],
+            [
+              4167,
+              4235
+            ],
+            [
+              4470,
+              4692
+            ],
+            [
+              4472,
+              4692
+            ],
+            [
+              4646,
+              4692
+            ],
+            [
+              4647,
+              4692
+            ],
+            [
+              4978,
+              5153
+            ],
+            [
+              4980,
+              5153
+            ],
+            [
+              5026,
+              5153
+            ],
+            [
+              5027,
+              5153
+            ],
+            [
+              5484,
+              5611
+            ],
+            [
+              5486,
+              5611
+            ],
+            [
+              5509,
+              5611
+            ],
+            [
+              5510,
+              5611
+            ]
+          ],
+          "scope": "BVH candidates only; coplanar contact, crossing and penetration not classified"
+        },
+        "numerical_gates": {
+          "complete_oriented_triangle_surface_correspondence": "PASS",
+          "bbox_absolute_1e_7_m": "PASS",
+          "surface_area_relative_1e_5": "PASS",
+          "signed_volume_relative_1e_5": "PASS"
+        }
+      },
+      "reed_feature": null
+    }
+  ],
+  "boundary_patches": [
+    {
+      "tag": "inlet_mouth",
+      "object": "Actual_gas_component_1_lifted",
+      "source_glb_sha256": "dad82c6d8d3c059f1680a6e5e35cc4d1afab490e3be0d50c37a7dd55cb90c023",
+      "source_face_indices": [
+        6,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        21,
+        22,
+        24,
+        25,
+        26,
+        27,
+        28,
+        29,
+        30,
+        31,
+        32,
+        33,
+        34,
+        35,
+        36,
+        37,
+        38,
+        39,
+        40,
+        41,
+        42,
+        43,
+        44,
+        55,
+        56,
+        57,
+        58,
+        59,
+        60,
+        61,
+        62,
+        63,
+        64,
+        65,
+        66,
+        67,
+        68,
+        69,
+        70,
+        71,
+        72,
+        73,
+        74,
+        75,
+        76,
+        77,
+        78,
+        79,
+        80,
+        81,
+        82,
+        96,
+        97,
+        98,
+        99,
+        100,
+        101,
+        102,
+        103,
+        104,
+        105,
+        106,
+        107,
+        108,
+        109,
+        110,
+        111,
+        112,
+        113,
+        122,
+        123,
+        124,
+        125,
+        128,
+        129,
+        130,
+        131,
+        132,
+        133,
+        134,
+        135,
+        136,
+        137,
+        138,
+        139,
+        140,
+        141,
+        142,
+        143,
+        144,
+        147,
+        148,
+        149,
+        154,
+        155,
+        156,
+        157,
+        158,
+        159,
+        160,
+        161,
+        162,
+        163,
+        164,
+        171,
+        172,
+        173,
+        174,
+        175,
+        176,
+        177,
+        181,
+        182,
+        183
+      ],
+      "source_face_index_sha256": "0e3a934c6b57fa3d3350b701ff4df5ba7404b1ab298c7237994758f236626459",
+      "area_m2": 0.005278896699321571,
+      "centroid_m": [
+        0.0,
+        -2.7678735107687344e-18,
+        0.1850000005560032
+      ],
+      "oriented_area_vector_m2": [
+        -0.005278896699321571,
+        0.0,
+        0.0
+      ],
+      "declared_outward_normal": [
+        -1,
+        0,
+        0
+      ],
+      "adjacent_regions": [
+        "Actual_gas_component_1_lifted",
+        "external_or_downstream_not_meshed"
+      ],
+      "role": "computational_opening_cap",
+      "cap_is_metal_wall": false,
+      "BC": {
+        "type": "MISSING_INPUT_actual_target_dictionary",
+        "pressure": "absolute/gauge must be explicit; no engine pressure load assigned here",
+        "units": {
+          "pressure": "Pa",
+          "velocity": "m/s",
+          "temperature": "K"
+        },
+        "frame": "stationary absolute"
+      },
+      "support_contact_weld": "NOT_APPLICABLE_to_gas_cap"
+    },
+    {
+      "tag": "tail_mouth",
+      "object": "Actual_gas_component_1_lifted",
+      "source_glb_sha256": "dad82c6d8d3c059f1680a6e5e35cc4d1afab490e3be0d50c37a7dd55cb90c023",
+      "source_face_indices": [
+        1727,
+        1728,
+        1729,
+        1730,
+        1731,
+        1732,
+        1733,
+        1734,
+        1735,
+        1736,
+        1737,
+        1738,
+        1739,
+        1740,
+        1741,
+        1742,
+        1743,
+        1744,
+        1745,
+        1746,
+        1747,
+        1748,
+        1749,
+        1750,
+        1751,
+        1752,
+        1753,
+        1754,
+        1755,
+        1756,
+        1757,
+        1758,
+        1759,
+        1760,
+        1761,
+        1762,
+        1763,
+        1764,
+        1765,
+        1766,
+        1767,
+        1768,
+        1769,
+        1770,
+        1771,
+        1772,
+        1773,
+        1774,
+        1775,
+        1776,
+        1777,
+        1778,
+        1779,
+        1780,
+        1781,
+        1782,
+        1783,
+        1784,
+        1785,
+        1786,
+        1787,
+        1788,
+        1789,
+        1796,
+        1797,
+        1798,
+        1799,
+        1800,
+        1801,
+        1802,
+        1803,
+        1804,
+        1805,
+        1806,
+        1807,
+        1808,
+        1809,
+        1810,
+        1811,
+        1812,
+        1813,
+        1814,
+        1815,
+        1816,
+        1817,
+        1818,
+        1819,
+        1820,
+        1821,
+        1822,
+        1823,
+        1824,
+        1825,
+        1826,
+        1827,
+        1828,
+        1829,
+        1830,
+        1831,
+        1832,
+        1833,
+        1834,
+        1835,
+        1836,
+        1837,
+        1838,
+        1839,
+        1840,
+        1841,
+        1842,
+        1843,
+        1844,
+        1845,
+        1846,
+        1847,
+        1848,
+        1849,
+        1850,
+        1851,
+        1852,
+        1853,
+        1854,
+        1855,
+        1856,
+        1857,
+        1858
+      ],
+      "source_face_index_sha256": "ecadfd0fff1b84e6b520e76d1d8b8775aa2dfb98d8b7a28c609dd4cdc3059044",
+      "area_m2": 0.0027328732541447125,
+      "centroid_m": [
+        1.100000023841858,
+        -5.230275850970523e-19,
+        0.18500000027344188
+      ],
+      "oriented_area_vector_m2": [
+        0.0027328732541447125,
+        0.0,
+        0.0
+      ],
+      "declared_outward_normal": [
+        1,
+        0,
+        0
+      ],
+      "adjacent_regions": [
+        "Actual_gas_component_1_lifted",
+        "external_or_downstream_not_meshed"
+      ],
+      "role": "computational_opening_cap",
+      "cap_is_metal_wall": false,
+      "BC": {
+        "type": "MISSING_INPUT_actual_target_dictionary",
+        "pressure": "absolute/gauge must be explicit; no engine pressure load assigned here",
+        "units": {
+          "pressure": "Pa",
+          "velocity": "m/s",
+          "temperature": "K"
+        },
+        "frame": "stationary absolute"
+      },
+      "support_contact_weld": "NOT_APPLICABLE_to_gas_cap"
+    }
+  ],
+  "execution": "COMPLETED",
+  "numerical": "NOT_ASSESSED",
+  "model_applicability": "CONDITIONAL",
+  "experimental_validation": "NOT_AVAILABLE",
+  "not_assessed": [
+    "complete solid-solid overlap volume",
+    "exact global minimum surface gap",
+    "fluid-metal complement/region leakage",
+    "unclassified BVH candidate intersections",
+    "CFD volume mesh quality/layers/y+",
+    "FE material/elset/Jacobian/contact/support readback",
+    "hot hardware clearance and life"
+  ]
+}

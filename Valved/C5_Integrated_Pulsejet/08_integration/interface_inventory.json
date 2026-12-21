@@ -1,0 +1,92 @@
+{
+  "parameters_sha256": "d630e9327610a5fa5f3f35a21a99c85a76565dac515d06cd6e14ccb84904b959",
+  "revision": "P5-R1",
+  "engine_kind": "valved",
+  "candidates": [
+    {
+      "candidate": "minimum_change",
+      "physical_state": "lifted",
+      "network_branch_gas_volume_m3": {
+        "chamber": 0.0021245334479166335,
+        "inlet": 0.0006312199775943373,
+        "tail": 0.002156779278511855
+      },
+      "network_total_gas_volume_m3": 0.004912532704022826,
+      "saved_CAD_gas_volume_m3": 0.004928679364495667,
+      "CAD_minus_network_gas_volume_relative": 0.0032868301232109602,
+      "saved_metal_union_volume_m3": 0.001127823545799988,
+      "uniform_7900kg_m3_metal_mass_proxy_kg": 8.909806011819905,
+      "mass_proxy_status": "uniform_reference_density_screen_only; no mounts,lines,fuel,cart or material purchase validation",
+      "chamber_inner_area_m2": 0.008171282491987052,
+      "chamber_inner_volume_m3": 0.0021245334479166335,
+      "chamber_wall_m": 0.0040000000000000036,
+      "inlet_area_m2": 0.005281017250684443,
+      "tail_area_m2": 0.002733971006786517,
+      "physical_fluid_connected_components": 1,
+      "network_and_CAD_identical": false,
+      "intentional_differences": [
+        "CAD mesh faceting",
+        "cold fuel dead-leg omitted by network",
+        "network six ports replaced by area-equivalent circular duct",
+        "actual lifted reeds/stops omitted by1D",
+        "dynamic lift not coupled"
+      ],
+      "port_bank_geometric_area_m2": 0.0017280000000000002,
+      "port_to_inlet_area_ratio": 0.3272096866898217,
+      "maximum_port_corner_radius_m": 0.040607881008493905,
+      "port_corner_margin_to_upstream_bore_m": 0.0003921189915060963,
+      "geometric_containment_only": true,
+      "mass_flow_capacity_validated": false
+    },
+    {
+      "candidate": "acoustic_layout",
+      "physical_state": "lifted",
+      "network_branch_gas_volume_m3": {
+        "chamber": 0.0021245334479166335,
+        "inlet": 0.0006312199775943373,
+        "tail": 0.002566874929529832
+      },
+      "network_total_gas_volume_m3": 0.005322628355040803,
+      "saved_CAD_gas_volume_m3": 0.005338610342896647,
+      "CAD_minus_network_gas_volume_relative": 0.0030026495914765657,
+      "saved_metal_union_volume_m3": 0.0012154387850790256,
+      "uniform_7900kg_m3_metal_mass_proxy_kg": 9.601966402124303,
+      "mass_proxy_status": "uniform_reference_density_screen_only; no mounts,lines,fuel,cart or material purchase validation",
+      "chamber_inner_area_m2": 0.008171282491987052,
+      "chamber_inner_volume_m3": 0.0021245334479166335,
+      "chamber_wall_m": 0.0040000000000000036,
+      "inlet_area_m2": 0.005281017250684443,
+      "tail_area_m2": 0.002733971006786517,
+      "physical_fluid_connected_components": 1,
+      "network_and_CAD_identical": false,
+      "intentional_differences": [
+        "CAD mesh faceting",
+        "cold fuel dead-leg omitted by network",
+        "network six ports replaced by area-equivalent circular duct",
+        "actual lifted reeds/stops omitted by1D",
+        "dynamic lift not coupled"
+      ],
+      "port_bank_geometric_area_m2": 0.0017280000000000002,
+      "port_to_inlet_area_ratio": 0.3272096866898217,
+      "maximum_port_corner_radius_m": 0.040607881008493905,
+      "port_corner_margin_to_upstream_bore_m": 0.0003921189915060963,
+      "geometric_containment_only": true,
+      "mass_flow_capacity_validated": false
+    }
+  ],
+  "cold_CFD_surrogate_network_volume_m3": 0.0048622246240037775,
+  "matching_status": "conditional_geometric_comparison_only_not_physical_flow_validation",
+  "frame_note": "Actualmouthnormals are inshared.interface; straightenedU CFDmomentum cannot giveactual thrust",
+  "cold_CFD_excluded_physics": [
+    "combustion",
+    "spray",
+    "hot_walls",
+    "fuel_service_dead_leg",
+    "structural_motion",
+    "radiation",
+    "viscous_no_slip_wall_boundary_layer",
+    "six_port_bank",
+    "reed",
+    "stop_hardware"
+  ]
+}

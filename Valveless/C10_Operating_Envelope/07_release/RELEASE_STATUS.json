@@ -1,0 +1,149 @@
+{
+  "release": "C10-LOCAL-REVIEW-R2",
+  "created_utc": "2026-11-01T05:03:26.131714+00:00",
+  "git_HEAD": "4074f119b0a5ab248ac49bd7eab3a0234c9f9a41",
+  "execution_status": "RUN_COMPLETED",
+  "execution_scope": "Local calculations and evidence package; retained failed attempts are separate job records",
+  "numerical_verdict_current_reduced_models": "PASS",
+  "model_applicability": "CONDITIONAL_NOT_AN_INTEGRATED_HOT_ENGINE",
+  "experimental_status": "NOT_RUN",
+  "actual_engine_validated": false,
+  "hot_complete_assembly_released": false,
+  "all_required_hardware_gates_pass": false,
+  "actual_required_fuel_kg_s": null,
+  "actual_chamber_pressure_trace": null,
+  "actual_hot_temperature_trace": null,
+  "actual_fuel_composition": null,
+  "complete_landed_budget_KRW": null,
+  "best_complete_hot_SKU_combination": null,
+  "budget_target_KRW": 500000,
+  "engine_mass_used_as_optimization_objective": false,
+  "priority_development_candidate": "Composition-verified propane vapor; cold calibrated metering; separate metal lance with verified shielding/thermal interface",
+  "C9_restrictor_reference_set": [
+    "B-28-SS",
+    "B-39-SS",
+    "B-55-SS"
+  ],
+  "ID6_lance_status": "Conditional two-point cold dynamic candidate; B55 own refinements; B39 no own refinement; no integrated hot validation",
+  "conditions": {
+    "main_feed": 46,
+    "main_feed_refinement": 12,
+    "main_feed_within_linear_domain": 26,
+    "main_feed_outside_linear_domain": 20,
+    "ID6_main": 2,
+    "ID6_refinement": 6,
+    "thermal_primary": 62,
+    "thermal_refinement_horizon": 18,
+    "thermal_project_50C_screen_pass": 55,
+    "thermal_project_50C_screen_fail": 7,
+    "thermal_k_property_clamp_cases": 22,
+    "thermo_HP": 24,
+    "thermo_variants": 72,
+    "thermo_fixed_products": 16,
+    "thermo_sonic": 8
+  },
+  "evidence": {
+    "airflow": {
+      "path": "01_engine_airflow/results/campaign_r0/gates.json",
+      "sha256": "21ac0bd9f0156f4f0997e5b8b52bb0789afef329a48ef1c19435740cd29a059a"
+    },
+    "feed": {
+      "path": "02_feed_transient/results_campaign_r2/checks.json",
+      "sha256": "8c55f15d3a471cf19555c3dfaf73f6529444a13aff533a6a281393ba4511be33"
+    },
+    "id6": {
+      "path": "02_feed_transient/results_id6_r0/checks.json",
+      "sha256": "06bc249f4145f22c2c62fd5e3b9beb6e57ddfd9ee61c414aa388b41697a9504c"
+    },
+    "thermal": {
+      "path": "03_thermal_interface/results_campaign_r2/results.json",
+      "sha256": "0691cfbb764f19e12783c216a4b20437720fca735b885105d3ba2ede320173fd"
+    },
+    "thermo": {
+      "path": "05_combustion_selection/raw/campaign_r2/verification.json",
+      "sha256": "6d882542b53c9cd229556ac7a3fa17d8cf92ec3b2246658a5407b5b37afc4d51"
+    },
+    "F_airflow": {
+      "path": "06_independent/raw/airflow_FEM_audit_r0.json",
+      "sha256": "c1d4417e0c46838c377f34cca3c0448e4cb3e20f1f964a6231989d31c3543e0b"
+    },
+    "F_feed": {
+      "path": "06_independent/raw/feed_ledger_audit_r2.json",
+      "sha256": "b2afa5215d95aaaf1709fed120d6f491af5ff66b62ca2e21f5ffd417fa2d2ab1"
+    },
+    "F_id6": {
+      "path": "06_independent/raw/id6_raw_difference_audit_r1.json",
+      "sha256": "2e36f37a3410e6bd8ce8fd472fd8cca8db69c0385a06579a744841da27cb4963"
+    },
+    "F_thermal": {
+      "path": "06_independent/raw/thermal_ledger_audit_r1.json",
+      "sha256": "526680dabe7029f930acc7c75a37ca00e00d6119800425e8c846ce1961262b85"
+    },
+    "F_thermo": {
+      "path": "06_independent/raw/thermo_NASA_flux_audit_r2.json",
+      "sha256": "097ec85953edbcd6428df74c708b6727910104942442bb1f5669268423e35caf"
+    },
+    "F_connections": {
+      "path": "06_independent/raw/connections_documentary_audit_r2.json",
+      "sha256": "6db6099094cb18f869d2d9b679d3eb779077889fff1567ebcb0087141febb773"
+    }
+  },
+  "retained_failures": [
+    "C9 B20 model gates",
+    "C9 original arbitrary0.15-1.5g/s full coverage",
+    "C10 thermo R0 independent element1e-10 gate",
+    "C10 thermo R1 numerical convergence",
+    "C10 7 conditional thermal 50C screens",
+    "C10 20 main feed linear-domain exclusions",
+    "Serialized/path/CLI execution errors preserved in job logs and archived scripts"
+  ],
+  "prior_baselines": [
+    {
+      "path": "Valveless/C7_Fabrication/01_parameters/master.json",
+      "expected": "8ca402aa73bad6076f3a043d9ae8d182d15407c93b94ac2c8b6397743f480146",
+      "actual": "8ca402aa73bad6076f3a043d9ae8d182d15407c93b94ac2c8b6397743f480146",
+      "unchanged": true
+    },
+    {
+      "path": "Valveless/C9_Component_Selection/REPORT_KO.md",
+      "expected": "0970ee751082cb209359232f26f8a48df17241f1c3066dad26d3515acfd18be4",
+      "actual": "0970ee751082cb209359232f26f8a48df17241f1c3066dad26d3515acfd18be4",
+      "unchanged": true
+    },
+    {
+      "path": "Valveless/C9_Component_Selection/07_release/RELEASE_STATUS.json",
+      "expected": "05285da6c8ff01d80ff15f92ca2afa87c7067ffb31f26449ebec95297c55a711",
+      "actual": "05285da6c8ff01d80ff15f92ca2afa87c7067ffb31f26449ebec95297c55a711",
+      "unchanged": true
+    },
+    {
+      "path": "Valveless/C9_Component_Selection/07_release/ARTIFACT_MANIFEST.json",
+      "expected": "43dce1552b9d131fddfd14048b6d8a46763a06864bdc699166e6855295469d7d",
+      "actual": "43dce1552b9d131fddfd14048b6d8a46763a06864bdc699166e6855295469d7d",
+      "unchanged": true
+    },
+    {
+      "path": "Valveless/C9_Component_Selection/07_release/C9_Component_Selection_Full.zip",
+      "expected": "c358cc0c7e4defb54b8a44c60c38f34d90b98c678ffd2a87163b3a157c9225ed",
+      "actual": "c358cc0c7e4defb54b8a44c60c38f34d90b98c678ffd2a87163b3a157c9225ed",
+      "unchanged": true
+    },
+    {
+      "path": "Valveless/C9_Component_Selection/01_injector_catalog/air_curves.json",
+      "expected": "2e6fa29d7f123d22a6d0540debd340658dd3170e046d0b9afa9806cb370b5f86",
+      "actual": "2e6fa29d7f123d22a6d0540debd340658dd3170e046d0b9afa9806cb370b5f86",
+      "unchanged": true
+    }
+  ],
+  "resource_receipts": {
+    "jobs": 25,
+    "total_wrapper_wall_s": 253.2816122639888,
+    "failed_or_controlled_nonzero_jobs": 10,
+    "peak_child_RSS_KiB": 119596,
+    "cpu_quota": 4,
+    "memory_limit_GiB": 16,
+    "not_counted": "lightweight source/document builds and agent runtime; wall sum is not total research duration"
+  },
+  "external_purchase_message_push_or_autonomous_service": false,
+  "CAD_changed": false
+}

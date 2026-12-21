@@ -1,0 +1,150 @@
+{
+  "schema": "C6-independent-exact-execution-v1",
+  "utc": "2026-10-23T15:49:23.007207+00:00",
+  "engine": "Valveless",
+  "run_id": "C6_VL_EXACT_COARSE",
+  "four_statuses": {
+    "execution": "COMPLETED",
+    "numerical": "FAIL",
+    "model_applicability": "CONDITIONAL",
+    "experimental_validation": "NOT_AVAILABLE"
+  },
+  "candidate": "minimum_change",
+  "raw_field_files_compared": 2003,
+  "all_match_prior_independently_parsed_raw": true,
+  "original_input_file_comparisons": [
+    {
+      "relative_path": "constant/polyMesh/boundary",
+      "status": "PASS"
+    },
+    {
+      "relative_path": "constant/polyMesh/faces",
+      "status": "PASS"
+    },
+    {
+      "relative_path": "constant/polyMesh/neighbour",
+      "status": "PASS"
+    },
+    {
+      "relative_path": "constant/polyMesh/owner",
+      "status": "PASS"
+    },
+    {
+      "relative_path": "constant/polyMesh/points",
+      "status": "PASS"
+    },
+    {
+      "relative_path": "constant/polyMesh/sets/twoInternalFacesCells",
+      "status": "PASS"
+    },
+    {
+      "relative_path": "constant/thermophysicalProperties",
+      "status": "PASS"
+    },
+    {
+      "relative_path": "constant/turbulenceProperties",
+      "status": "PASS"
+    },
+    {
+      "relative_path": "system/blockMeshDict",
+      "status": "PASS"
+    },
+    {
+      "relative_path": "system/controlDict",
+      "status": "PASS"
+    },
+    {
+      "relative_path": "system/fvSchemes",
+      "status": "PASS"
+    },
+    {
+      "relative_path": "system/fvSolution",
+      "status": "PASS"
+    },
+    {
+      "relative_path": "case_manifest.json",
+      "status": "PASS"
+    },
+    {
+      "relative_path": "initial_profile.json",
+      "status": "PASS"
+    },
+    {
+      "relative_path": "0/p",
+      "status": "PASS"
+    },
+    {
+      "relative_path": "0/T",
+      "status": "PASS"
+    },
+    {
+      "relative_path": "0/U",
+      "status": "PASS"
+    }
+  ],
+  "all_inputs_match": true,
+  "actual_completed_step_markers": 10000,
+  "native_returncode": 0,
+  "final_time_s": 0.02,
+  "prior_independent_QOIs_applicable_by_byte_identity": true,
+  "prior_replay_sha256": "3a31f79d02a94a51e84af00f01587e9ced080c3543967ad6ab7c2d8d3889f41d",
+  "forwarded_independent_historical_QOIs": {
+    "nCells": 1728,
+    "nSaved": 401,
+    "final_s": 0.02,
+    "mass_balance_error_kg": -3.522602344204633e-10,
+    "gross_mass_throughput_kg": 7.559246474903517e-06,
+    "mass_error_relative_gross_throughput": 4.6599913839290364e-05,
+    "energy_balance_error_J": -0.00010221929157339105,
+    "gross_total_enthalpy_throughput_J": 2.226353173574338,
+    "energy_error_relative_gross_total_enthalpy": 4.591333162531499e-05,
+    "gauge_energy_balance_error_J": 1.5285602848295762e-06,
+    "initial_linear_acoustic_energy_J": 3.077477633555554e-05,
+    "gauge_energy_error_relative_initial_linear_acoustic_energy": 0.04966925732173588,
+    "primitive_phi_L1_relative_gross_throughput": 0.0001382652033912537,
+    "final_half_mass_error_relative_gross": 0.00013132820534905856,
+    "G_minus_A_max_abs_J": 7.512122089307702e-06,
+    "entropy_departure_max_cv_units": 5.085907009008537e-07,
+    "saved_50_vs_100us_gauge_flux_difference_over_A0": 6.664518002205501e-05,
+    "EOS_R_max_relative_error": 1.1345813177854325e-11
+  },
+  "forwarded_independent_direct_h_QOIs": {
+    "case_id": "C6_IND_Valveless_coarse",
+    "candidate": "minimum_change",
+    "Cp_literal_J_kgK": 1004.675,
+    "Cp_nominal_J_kgK": 1004.6750000000002,
+    "initial": {
+      "time": "0",
+      "G_h_J": 3.07641562747278e-05,
+      "EOS_defect_integral_J": 5.2041001660011225e-14,
+      "EOS_R_median_J_kgK": 287.05,
+      "initial_rho_convention": "assumed p/(nominal R*T), rho not saved at initial time"
+    },
+    "final": {
+      "time": "0.02",
+      "G_h_J": 3.210087723213544e-05,
+      "EOS_defect_integral_J": 3.351638003258825e-10,
+      "EOS_R_median_J_kgK": 287.05000000015525,
+      "initial_rho_convention": "saved rho"
+    },
+    "G_h_endpoint_residual_J": 1.528225165344442e-06,
+    "A0_J": 3.077477633555554e-05,
+    "relative_acoustic_scale": 0.04965836790107917,
+    "flux_coefficient_roundoff_bound_J": 1.0077170619585315e-15,
+    "relative_roundoff_bound": 3.274490287015567e-11,
+    "minimum_open_boundary_T_K": 293.135565179,
+    "historical_R_form_residual_J": 1.5285602848295762e-06,
+    "numerical_gate": "FAIL",
+    "four_statuses": {
+      "execution": "COMPLETED",
+      "numerical": "FAIL",
+      "model_applicability": "CONDITIONAL",
+      "experimental_validation": "NOT_AVAILABLE"
+    }
+  },
+  "contract_sha256": "be34f88e4d57fec498671f9a44512117b6fe591eb67593ae5c574b18776a0df6",
+  "code_sha256": "41a3eaec6855262cae1e08e63917b74213c8ddf478a0ec21e0cfa5e7c1f0b21f",
+  "job_record_sha256": "b88e24ab9a79db5cf5741ac24bd4b38c07fb192ad449596834d7ff81399bb857",
+  "log_sha256": "cddd464607c17ddc09467a4204865cceeb531625266440323287ab637eddc132",
+  "scope": "New solver execution and exact saved-field reproduction verified; all QOIs inherit previous independent numerical integration by identical raw/input bytes. Historical acoustic FAIL preserved; no actual hardware or experimental validation."
+}

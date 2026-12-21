@@ -1,0 +1,39 @@
+{
+  "case": "/workspace/rocket-planer/Valveless/C6_Verification/cases/tube_uniform_n50",
+  "kind": "uniform",
+  "nCells": 50,
+  "saved_times": 201,
+  "final_time_s": 0.0004,
+  "expected_final_time_s": 0.0004,
+  "implementation_independence": "primary-side producer parser and exact reference generator; independent checker required",
+  "Ea_initial_J": 2.9553509818557807e-06,
+  "initial_mass_perturbation_L1_kg": 0.0,
+  "delta_G_J": 1.3408376767218354e-10,
+  "BDF2_aggregate_G_storage_J": 6.877512415420156e-11,
+  "delta_mass_kg": -1.5629858518551032e-15,
+  "BDF2_aggregate_mass_storage_kg": -7.871307772244762e-16,
+  "source_flux": "periodic paired interfaces cancel globally; no wall heat/viscous flux in inviscid fixture",
+  "full_native_stage_budget_claim": false,
+  "fixture_manifest_sha256": "8cb65b9b9856c5199fdbaf848323d918564cdee35c996e4a371694700b14c82a",
+  "postprocessor_sha256": "66fe5e4f351ba09b4663dbb3ba01a912de7ffd9020c3bf1f1e67eaa3f2a898d8",
+  "reference_generator_sha256": "bfde933d3c0cf4838e15f31e9b23f2000be8a3ff63d487fcd1cf748cb530f4ff",
+  "qoi_contract_sha256": "6a1de71611cfa260bcfbf37bcf2b95a4a5959b9cfa3f0c0faa081c4471dc408c",
+  "claim_scope": "0.4ms fixed-mesh mathematical verification; no modal/decay/engine validation",
+  "maximum_normalized_drifts": {
+    "p_normalized_drift": 7.180811857077153e-15,
+    "T_normalized_drift": 3.781158682537119e-14,
+    "rho_normalized_drift": 6.985235188419314e-13,
+    "U_normalized_drift": 1.7517041285041504e-10
+  },
+  "gates": {
+    "p_normalized_drift": "PASS",
+    "T_normalized_drift": "PASS",
+    "rho_normalized_drift": "PASS",
+    "U_normalized_drift": "PASS"
+  },
+  "execution": "COMPLETED",
+  "numerical": "PASS",
+  "model_applicability": "APPLICABLE",
+  "experimental_validation": "NOT_APPLICABLE",
+  "postprocessor_snapshot_path": "Valveless/C6_Verification/reproduce/versioned_sources/66fe5e4f351ba09b4663dbb3ba01a912de7ffd9020c3bf1f1e67eaa3f2a898d8.py"
+}

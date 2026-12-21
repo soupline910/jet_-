@@ -1,0 +1,61 @@
+{
+  "retrieval_method":"Exa app search and batch fetch; network restrictions not bypassed",
+  "search_result_slots_reviewed":20,
+  "retrieved_response_hash_scope":"SHA256 of saved Exa JSON response, not source PDF original bytes",
+  "sources":[
+    {
+      "id":"S1_WEBSTER",
+      "url":"https://sjoerdr.win.tue.nl/papers/webster-siam-rev.pdf",
+      "authority":"Rienstra author manuscript hosted by Eindhoven University of Technology",
+      "sections":"2.1 governing equations; 3.2 equations22-25; 6 curved ducts; 7 nonuniform sound speed",
+      "supports":"Low-frequency, slowly varying, cross-section averaged Webster approximation; transformation by sqrt(area) for conical horns; need to distinguish 3D from 1D",
+      "limitations":"The C7 steep cones and finite bend a/CLR do not establish the asymptotic small parameter; this source does not validate C7 hot self-excitation",
+      "raw_response":"raw/acoustic_fetch_exa.json"
+    },
+    {
+      "id":"S2_BOUNDARIES",
+      "url":"https://doc.comsol.com/6.4/doc/com.comsol.help.aco/aco_ug_pipe.12.16.html",
+      "authority":"COMSOL official Pipe Acoustics documentation",
+      "sections":"Pressure, Open and Closed Conditions; End Impedance, equations9-13 through9-18",
+      "supports":"Pressure release differs from radiation impedance; unflanged/flanged and low-ka conditions; no or very small background flow",
+      "limitations":"Equations are partly images omitted by extraction. Numerical constants use S3/S4, not unseen images. No COMSOL solver was executed.",
+      "raw_response":"raw/acoustic_fetch_exa.json"
+    },
+    {
+      "id":"S3_END_CONSTANTS",
+      "url":"https://arxiv.org/html/0811.3625v1",
+      "authority":"Silva et al., authors' primary research preprint (CNRS/Rutgers)",
+      "sections":"2.1-2.2 assumptions; 3.1 equations10-11",
+      "supports":"Low-frequency end correction L/a=0.6133 unflanged and0.8216 infinitely flanged; piston and effective duct impedance differ because of evanescent modes",
+      "limitations":"A01 retains reactive end inertance only, excluding this paper's radiation-loss/full-frequency models. Neither termination is a measured C7 boundary.",
+      "raw_response":"raw/end_primary_fetch_exa.json"
+    },
+    {
+      "id":"S4_UNFLANGED_PRIMARY",
+      "url":"https://doi.org/10.1103/physrev.73.383",
+      "authority":"Levine and Schwinger1948, Physical Review primary paper abstract",
+      "sections":"Abstract low-frequency exact end correction",
+      "supports":"Unflanged low-frequency end correction0.6133 times radius",
+      "limitations":"Abstract retrieved; full original article bytes not retrieved. Dominant-mode ideal pipe, not reacting U geometry.",
+      "raw_response":"raw/end_primary_fetch_exa.json"
+    },
+    {
+      "id":"S5_LINEAR_ACOUSTICS",
+      "url":"https://web.mit.edu/6.014/www/handouts/lecture24_notes.pdf",
+      "authority":"MIT official lecture notes",
+      "sections":"B equations1-7,13-16; E waveguides and resonators",
+      "supports":"Mean and perturbation separation; linearized acoustics at zero mean velocity; c=sqrt(gamma*p/rho); homogeneous plane-wave amplitudes fixed by source/boundaries",
+      "limitations":"Small perturbations; mean velocity set to zero. It does not predict fresh-air throughput or real combustion amplitude.",
+      "raw_response":"raw/acoustic_fetch_exa.json"
+    },
+    {
+      "id":"S6_REACTIVE_ACOUSTICS",
+      "url":"https://cefrc.princeton.edu/sites/g/files/toruqf1071/files/2019-2a-acoustreactiveflows.pdf",
+      "authority":"Princeton-hosted2019 combustion dynamics summer-school lecture by Candel/Durox/Schuller",
+      "sections":"Acoustics of reactive flows; compact flames; acoustic energy balance; Rayleigh criterion",
+      "supports":"Pressure/heat-release correlation, damping and outgoing acoustic flux govern growth; a passive eigenfrequency is insufficient for amplitude/self-excitation",
+      "limitations":"Conceptual source only; no flame transfer function inferred or fitted to C7. Exa extraction has symbol loss; no verbatim slide reproduction in report.",
+      "raw_response":"raw/acoustic_fetch_exa.json"
+    }
+  ]
+}

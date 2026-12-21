@@ -1,0 +1,67 @@
+{
+  "schema": "C6_normal_offset_sampling_v1",
+  "declared_before_sample_results": true,
+  "source": "Previously fresh-evaluated world triangles; binary/hash membership verified again before BVH construction",
+  "length_unit": "m",
+  "normal_offsets_m": [
+    5e-07,
+    2e-06,
+    1e-05
+  ],
+  "ray_origin_shift_m": 1e-06,
+  "near_surface_ambiguous_distance_m": 2e-07,
+  "float32_BVH_precision_scope": "1um ray advance avoids returning the same float32 face near x=1.4m; it is<1% of0.152mm reed. Submicrometre gaps/tangencies remain unresolved, not removed.",
+  "directions_before_normalization": [
+    [
+      1,
+      0.371,
+      0.527
+    ],
+    [
+      0.217,
+      1,
+      0.613
+    ],
+    [
+      0.419,
+      0.287,
+      1
+    ]
+  ],
+  "max_ray_intersections": 256,
+  "containment": "All3 deterministic ray parities must agree; any boundary-near sample/ray cap/disagreement is AMBIGUOUS, no majority PASS",
+  "gas_surface_sampling": "Every gas triangle centroid at each ±normal offset, across ALL physical parts; mouth caps identified from explicit source boundary interface coordinates, not visibility",
+  "solid_overlap_sampling": "Every physical triangle centroid at each inward offset, checked against every other physical part; own-volume containment corroborated if another part contains the sample",
+  "raw_output": "All gas-face/offset classes in gzipped JSONL with face IDs and inside/ambiguous part indices; all physical face coverage and positive/ambiguous findings retained",
+  "numerical_PASS_for_global_overlap_or_complement": false,
+  "limitations": [
+    "Finite centroid normal offsets do not bound subface sliver overlaps, minimum gap, tangential contact or all volumetric pockets/leaks",
+    "Positive point containment is a sampled geometric finding, not a validated contact/FSI law",
+    "No geometry healing, deletion, union or replacement is performed"
+  ],
+  "resource_estimate": {
+    "incremental_RAM_bytes": 536870912,
+    "output_peak_bytes": 104857600,
+    "deadline_s": 300
+  },
+  "cases": [
+    {
+      "id": "Valveless_minimum_change_open",
+      "engine": "Valveless",
+      "physical_readback": "Valveless/C6_Verification/geometry/fresh_blend/minimum_change_open_physical_full360/fresh_blend.json",
+      "gas_readback": "Valveless/C6_Verification/geometry/fresh_blend/minimum_change_open_fluid_full360/fresh_blend.json",
+      "physical_source_sha256": "1fdcdc8e20a442b7d6b9596afd23efc16fdf73fb12ba44d50d3a3fe544fce7ea",
+      "gas_source_sha256": "dc090dbc5da1827f1f238dbf279fdf710033106967dfb9406b809812b13b505c",
+      "output_directory": "Valveless/C6_Verification/geometry/region_sampling/minimum_change_open"
+    },
+    {
+      "id": "Valveless_acoustic_layout_open",
+      "engine": "Valveless",
+      "physical_readback": "Valveless/C6_Verification/geometry/fresh_blend/acoustic_layout_open_physical_full360/fresh_blend.json",
+      "gas_readback": "Valveless/C6_Verification/geometry/fresh_blend/acoustic_layout_open_fluid_full360/fresh_blend.json",
+      "physical_source_sha256": "fdb90c0e1013937e3da40ebcc3371d1ccd2e7dcc2aca7326593205cd9c366cef",
+      "gas_source_sha256": "c9a928570a5f0dfabc1324661be39f89a6cb2b7def0bd87a6616513ce07d978d",
+      "output_directory": "Valveless/C6_Verification/geometry/region_sampling/acoustic_layout_open"
+    }
+  ]
+}

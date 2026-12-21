@@ -1,0 +1,40 @@
+{
+  "revision": "A01_R0_FROZEN_BEFORE_SOLVER",
+  "numerical_acceptance": {
+    "geometry_hash_match": true,
+    "analytic_uniform_PP_CP_first_four_max_relative_error": 1e-08,
+    "transfer_max_abs_det_minus_one": 1e-08,
+    "eigen_boundary_normalized_residual": 1e-08,
+    "cone_equal_volume_n64_first_four_max_relative_error_vs_exact": 0.0002,
+    "cone_equal_volume_n32_to_n64_first_four_max_relative_change": 0.0002,
+    "observed_cone_equal_volume_order_min_if_error_above_1e_minus_9": 1.7,
+    "uniform_temperature_sqrt_scaling_max_relative_error": 1e-08,
+    "uniform_mean_pressure_scale_frequency_max_relative_change": 1e-08
+  },
+  "applicability_flags": {
+    "low_ka_screen_max": 0.3,
+    "low_ka_screen_is_sufficient_for_actual_3D_validation": false,
+    "actual_bend_curvature_and_cone_steepness_error_quantified": false,
+    "mean_flow_and_combustion_feedback_included": false,
+    "end_radiation_damping_included": false,
+    "passive_model": "CONDITIONAL_1D_IDEAL_SMALL_SIGNAL",
+    "actual_U_3D_validation": "NOT_AVAILABLE",
+    "actual_hot_autonomous_validation": "NOT_AVAILABLE"
+  },
+  "identifiability_gates": {
+    "actual_pressure_amplitude": "MISSING_INPUT",
+    "actual_mean_chamber_or_tip_pressure": "MISSING_INPUT",
+    "actual_fresh_air_throughput": "MISSING_INPUT",
+    "actual_required_fuel_flow": "MISSING_INPUT",
+    "arbitrary_mode_normalization_or_temperature_is_measurement": false,
+    "zero_mean_linear_acoustic_flow_is_fresh_air_exchange": false,
+    "mean_backpressure_equals_oscillation_amplitude": false
+  },
+  "execution_caps": {
+    "pilot_wall_s": 180,
+    "campaign_estimated_wall_s": 30,
+    "estimated_peak_memory_MiB": 200,
+    "estimated_disk_MiB": 5
+  },
+  "failure_policy": "Preserve FAIL and raw output. Do not relax gates after outcomes. Any code/input change requires a new revision/freeze and root serial requeue."
+}

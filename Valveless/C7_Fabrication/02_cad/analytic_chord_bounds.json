@@ -1,0 +1,1493 @@
+{
+  "schema": "c7_analytic_mesh_chord_bounds_v1",
+  "master_sha256": "8ca402aa73bad6076f3a043d9ae8d182d15407c93b94ac2c8b6397743f480146",
+  "generator_sources_verified_against_execution_manifest": true,
+  "payloads_unchanged": true,
+  "gate_path": "/workspace/rocket-planer/Valveless/C7_Fabrication/06_verification/predeclared_gates.json",
+  "gate_sha256": "f934cceb09e068e8f557f8b09e35aa434a3eb60c63e24097dbe44d386600a816",
+  "limit_mm": 0.025,
+  "axis_or_scale_fit_performed": false,
+  "angular_cover": "2*pi minus largest cyclic gap among actual triangle vertex angles; spans above pi rejected",
+  "metric_scope": "All barycentric triangle points versus originating analytic supporting surface; explicit service-socket boundary-curve chord bound. Not a full finite trimmed-face Hausdorff proof.",
+  "finite_trimmed_face_hausdorff": "NOT_ASSESSED",
+  "proof": "Cylinder/cone: positive radius-weighted angular convex combination loses at most rmax*(1-cos(delta_u/2)). Torus: write A=sum wi*(R+r*cos(v_i)) and rho=|sum wi*(R+r*cos(v_i))*exp(i*u_i)|. Then 0<=A-rho<=(R+r)*sag(delta_u); minor vector norm deficit<=r*sag(delta_v); reverse triangle inequality bounds the sum. Add maximum actual vertex-surface residual. Socket curve: bounded second derivative gives chord error<=M*h^2/8.",
+  "sampled_deviation_report_retained": "/workspace/rocket-planer/Valveless/C7_Fabrication/02_cad/exact_vs_faceted.json",
+  "roles": {
+    "physical_full360": {
+      "P001": {
+        "faces": [
+          {
+            "surface_type": "CYLINDER",
+            "triangle_count": 1170,
+            "maximum_vertex_to_supporting_surface_mm": 2.3185961595117988e-08,
+            "maximum_circumferential_span_deg": 1.0096007566607619,
+            "maximum_minor_span_deg": 0.0,
+            "maximum_radius_used_mm": 57.5,
+            "major_radius_mm": null,
+            "conservative_all_barycentric_surface_deviation_bound_mm": 0.002231666073631011,
+            "formula": "r*(1-cos(delta_u/2))+vertex_error",
+            "face_index": 0
+          },
+          {
+            "surface_type": "CYLINDER",
+            "triangle_count": 896,
+            "maximum_vertex_to_supporting_surface_mm": 5.5572440427198444e-08,
+            "maximum_circumferential_span_deg": 0.9957154945807484,
+            "maximum_minor_span_deg": 0.0,
+            "maximum_radius_used_mm": 3.0,
+            "major_radius_mm": null,
+            "conservative_all_barycentric_surface_deviation_bound_mm": 0.00011326491952878825,
+            "formula": "r*(1-cos(delta_u/2))+vertex_error",
+            "face_index": 1
+          },
+          {
+            "surface_type": "PLANE",
+            "triangle_count": 720,
+            "maximum_vertex_to_supporting_surface_mm": 0.0,
+            "maximum_circumferential_span_deg": 0.0,
+            "maximum_minor_span_deg": 0.0,
+            "maximum_radius_used_mm": 0.0,
+            "major_radius_mm": null,
+            "conservative_all_barycentric_surface_deviation_bound_mm": 0.0,
+            "formula": "max_vertex_plane_error",
+            "face_index": 2
+          },
+          {
+            "surface_type": "PLANE",
+            "triangle_count": 720,
+            "maximum_vertex_to_supporting_surface_mm": 0.0,
+            "maximum_circumferential_span_deg": 0.0,
+            "maximum_minor_span_deg": 0.0,
+            "maximum_radius_used_mm": 0.0,
+            "major_radius_mm": null,
+            "conservative_all_barycentric_surface_deviation_bound_mm": 0.0,
+            "formula": "max_vertex_plane_error",
+            "face_index": 3
+          },
+          {
+            "surface_type": "CYLINDER",
+            "triangle_count": 1170,
+            "maximum_vertex_to_supporting_surface_mm": 2.37852262330307e-08,
+            "maximum_circumferential_span_deg": 1.000000000002584,
+            "maximum_minor_span_deg": 0.0,
+            "maximum_radius_used_mm": 56.0,
+            "major_radius_mm": null,
+            "conservative_all_barycentric_surface_deviation_bound_mm": 0.002132332191632891,
+            "formula": "r*(1-cos(delta_u/2))+vertex_error",
+            "face_index": 4
+          }
+        ],
+        "socket_boundaries": [
+          {
+            "chamber_surface_radius_mm": 56.0,
+            "socket_radius_mm": 3.0,
+            "actual_boundary_segment_count": 448,
+            "single_closed_cycle": true,
+            "sum_absolute_angular_spans_deg": 360.0000000000005,
+            "maximum_actual_segment_span_deg": 0.9956325013530933,
+            "maximum_vertex_curve_error_mm": 6.069251070115958e-08,
+            "curve_second_derivative_norm_bound_mm_per_rad2": 3.004320341157262,
+            "conservative_boundary_chord_bound_mm": 0.0001134074568074332,
+            "formula": "M*(delta_phi)^2/8+max_endpoint_curve_error",
+            "M_derivation": "sqrt(a^2+(a^2/zmin+a^4/(4*zmin^3))^2), zmin=sqrt(Rc^2-a^2)"
+          },
+          {
+            "chamber_surface_radius_mm": 57.5,
+            "socket_radius_mm": 3.0,
+            "actual_boundary_segment_count": 448,
+            "single_closed_cycle": true,
+            "sum_absolute_angular_spans_deg": 360.00000000000034,
+            "maximum_actual_segment_span_deg": 0.9957154945806975,
+            "maximum_vertex_curve_error_mm": 6.048238685801421e-08,
+            "curve_second_derivative_norm_bound_mm_per_rad2": 3.004097113030646,
+            "conservative_boundary_chord_bound_mm": 0.00011341786997078194,
+            "formula": "M*(delta_phi)^2/8+max_endpoint_curve_error",
+            "M_derivation": "sqrt(a^2+(a^2/zmin+a^4/(4*zmin^3))^2), zmin=sqrt(Rc^2-a^2)"
+          }
+        ],
+        "maximum_supporting_surface_chord_bound_mm": 0.002231666073631011,
+        "maximum_socket_boundary_chord_bound_mm": 0.00011341786997078194,
+        "export_coordinate_budget_mm": 0.001,
+        "maximum_reported_chord_bound_including_export_budget_mm": 0.0032316660736310112,
+        "pass": true
+      },
+      "P002": {
+        "faces": [
+          {
+            "surface_type": "CONE",
+            "triangle_count": 4500,
+            "maximum_vertex_to_supporting_surface_mm": 1.5306653497667325e-14,
+            "maximum_circumferential_span_deg": 1.9047619047619633,
+            "maximum_minor_span_deg": 0.0,
+            "maximum_radius_used_mm": 57.74076930630623,
+            "major_radius_mm": null,
+            "conservative_all_barycentric_surface_deviation_bound_mm": 0.007976616411628338,
+            "formula": "max_projectable_vertex_radius*(1-cos(delta_u/2))+vertex_error",
+            "face_index": 0
+          },
+          {
+            "surface_type": "PLANE",
+            "triangle_count": 720,
+            "maximum_vertex_to_supporting_surface_mm": 0.0,
+            "maximum_circumferential_span_deg": 0.0,
+            "maximum_minor_span_deg": 0.0,
+            "maximum_radius_used_mm": 0.0,
+            "major_radius_mm": null,
+            "conservative_all_barycentric_surface_deviation_bound_mm": 0.0,
+            "formula": "max_vertex_plane_error",
+            "face_index": 1
+          },
+          {
+            "surface_type": "PLANE",
+            "triangle_count": 720,
+            "maximum_vertex_to_supporting_surface_mm": 0.0,
+            "maximum_circumferential_span_deg": 0.0,
+            "maximum_minor_span_deg": 0.0,
+            "maximum_radius_used_mm": 0.0,
+            "major_radius_mm": null,
+            "conservative_all_barycentric_surface_deviation_bound_mm": 0.0,
+            "formula": "max_vertex_plane_error",
+            "face_index": 2
+          },
+          {
+            "surface_type": "CONE",
+            "triangle_count": 4440,
+            "maximum_vertex_to_supporting_surface_mm": 1.836798419720079e-14,
+            "maximum_circumferential_span_deg": 1.935483870968751,
+            "maximum_minor_span_deg": 0.0,
+            "maximum_radius_used_mm": 56.00000000000003,
+            "major_radius_mm": null,
+            "conservative_all_barycentric_surface_deviation_bound_mm": 0.007987696656266186,
+            "formula": "max_projectable_vertex_radius*(1-cos(delta_u/2))+vertex_error",
+            "face_index": 3
+          }
+        ],
+        "socket_boundaries": [],
+        "maximum_supporting_surface_chord_bound_mm": 0.007987696656266186,
+        "maximum_socket_boundary_chord_bound_mm": 0,
+        "export_coordinate_budget_mm": 0.001,
+        "maximum_reported_chord_bound_including_export_budget_mm": 0.008987696656266187,
+        "pass": true
+      },
+      "P003": {
+        "faces": [
+          {
+            "surface_type": "TORUS",
+            "triangle_count": 139680,
+            "maximum_vertex_to_supporting_surface_mm": 3.907985046680551e-14,
+            "maximum_circumferential_span_deg": 0.9278350515473843,
+            "maximum_minor_span_deg": 1.0000000000043143,
+            "maximum_radius_used_mm": 31.0,
+            "major_radius_mm": 90.0,
+            "conservative_all_barycentric_surface_deviation_bound_mm": 0.005146719132821609,
+            "formula": "(R+r)*(1-cos(delta_u/2))+r*(1-cos(delta_v/2))+vertex_error",
+            "face_index": 0
+          },
+          {
+            "surface_type": "PLANE",
+            "triangle_count": 720,
+            "maximum_vertex_to_supporting_surface_mm": 7.409113134841488e-15,
+            "maximum_circumferential_span_deg": 0.0,
+            "maximum_minor_span_deg": 0.0,
+            "maximum_radius_used_mm": 0.0,
+            "major_radius_mm": null,
+            "conservative_all_barycentric_surface_deviation_bound_mm": 7.409113134841488e-15,
+            "formula": "max_vertex_plane_error",
+            "face_index": 1
+          },
+          {
+            "surface_type": "PLANE",
+            "triangle_count": 720,
+            "maximum_vertex_to_supporting_surface_mm": 2.2227339404524458e-14,
+            "maximum_circumferential_span_deg": 0.0,
+            "maximum_minor_span_deg": 0.0,
+            "maximum_radius_used_mm": 0.0,
+            "major_radius_mm": null,
+            "conservative_all_barycentric_surface_deviation_bound_mm": 2.2227339404524458e-14,
+            "formula": "max_vertex_plane_error",
+            "face_index": 2
+          },
+          {
+            "surface_type": "TORUS",
+            "triangle_count": 138240,
+            "maximum_vertex_to_supporting_surface_mm": 3.552713678800501e-14,
+            "maximum_circumferential_span_deg": 0.9375000000001326,
+            "maximum_minor_span_deg": 1.000000000004416,
+            "maximum_radius_used_mm": 29.5,
+            "major_radius_mm": 90.0,
+            "conservative_all_barycentric_surface_deviation_bound_mm": 0.005122466477557874,
+            "formula": "(R+r)*(1-cos(delta_u/2))+r*(1-cos(delta_v/2))+vertex_error",
+            "face_index": 3
+          }
+        ],
+        "socket_boundaries": [],
+        "maximum_supporting_surface_chord_bound_mm": 0.005146719132821609,
+        "maximum_socket_boundary_chord_bound_mm": 0,
+        "export_coordinate_budget_mm": 0.001,
+        "maximum_reported_chord_bound_including_export_budget_mm": 0.006146719132821609,
+        "pass": true
+      },
+      "P004": {
+        "faces": [
+          {
+            "surface_type": "CYLINDER",
+            "triangle_count": 720,
+            "maximum_vertex_to_supporting_surface_mm": 7.105427357601002e-15,
+            "maximum_circumferential_span_deg": 1.000000000002584,
+            "maximum_minor_span_deg": 0.0,
+            "maximum_radius_used_mm": 31.0,
+            "major_radius_mm": null,
+            "conservative_all_barycentric_surface_deviation_bound_mm": 0.001180385010699836,
+            "formula": "r*(1-cos(delta_u/2))+vertex_error",
+            "face_index": 0
+          },
+          {
+            "surface_type": "PLANE",
+            "triangle_count": 720,
+            "maximum_vertex_to_supporting_surface_mm": 2.2737367544323206e-13,
+            "maximum_circumferential_span_deg": 0.0,
+            "maximum_minor_span_deg": 0.0,
+            "maximum_radius_used_mm": 0.0,
+            "major_radius_mm": null,
+            "conservative_all_barycentric_surface_deviation_bound_mm": 2.2737367544323206e-13,
+            "formula": "max_vertex_plane_error",
+            "face_index": 1
+          },
+          {
+            "surface_type": "PLANE",
+            "triangle_count": 720,
+            "maximum_vertex_to_supporting_surface_mm": 0.0,
+            "maximum_circumferential_span_deg": 0.0,
+            "maximum_minor_span_deg": 0.0,
+            "maximum_radius_used_mm": 0.0,
+            "major_radius_mm": null,
+            "conservative_all_barycentric_surface_deviation_bound_mm": 0.0,
+            "formula": "max_vertex_plane_error",
+            "face_index": 2
+          },
+          {
+            "surface_type": "CYLINDER",
+            "triangle_count": 720,
+            "maximum_vertex_to_supporting_surface_mm": 7.105427357601002e-15,
+            "maximum_circumferential_span_deg": 1.000000000002584,
+            "maximum_minor_span_deg": 0.0,
+            "maximum_radius_used_mm": 29.5,
+            "major_radius_mm": null,
+            "conservative_all_barycentric_surface_deviation_bound_mm": 0.0011232696069564674,
+            "formula": "r*(1-cos(delta_u/2))+vertex_error",
+            "face_index": 3
+          }
+        ],
+        "socket_boundaries": [],
+        "maximum_supporting_surface_chord_bound_mm": 0.001180385010699836,
+        "maximum_socket_boundary_chord_bound_mm": 0,
+        "export_coordinate_budget_mm": 0.001,
+        "maximum_reported_chord_bound_including_export_budget_mm": 0.002180385010699836,
+        "pass": true
+      },
+      "P005": {
+        "faces": [
+          {
+            "surface_type": "CONE",
+            "triangle_count": 5634,
+            "maximum_vertex_to_supporting_surface_mm": 1.7326007757090864e-14,
+            "maximum_circumferential_span_deg": 1.9047619047619633,
+            "maximum_minor_span_deg": 0.0,
+            "maximum_radius_used_mm": 57.69167001775751,
+            "major_radius_mm": null,
+            "conservative_all_barycentric_surface_deviation_bound_mm": 0.00796983357524564,
+            "formula": "max_projectable_vertex_radius*(1-cos(delta_u/2))+vertex_error",
+            "face_index": 0
+          },
+          {
+            "surface_type": "PLANE",
+            "triangle_count": 720,
+            "maximum_vertex_to_supporting_surface_mm": 0.0,
+            "maximum_circumferential_span_deg": 0.0,
+            "maximum_minor_span_deg": 0.0,
+            "maximum_radius_used_mm": 0.0,
+            "major_radius_mm": null,
+            "conservative_all_barycentric_surface_deviation_bound_mm": 0.0,
+            "formula": "max_vertex_plane_error",
+            "face_index": 1
+          },
+          {
+            "surface_type": "PLANE",
+            "triangle_count": 720,
+            "maximum_vertex_to_supporting_surface_mm": 0.0,
+            "maximum_circumferential_span_deg": 0.0,
+            "maximum_minor_span_deg": 0.0,
+            "maximum_radius_used_mm": 0.0,
+            "major_radius_mm": null,
+            "conservative_all_barycentric_surface_deviation_bound_mm": 0.0,
+            "formula": "max_vertex_plane_error",
+            "face_index": 2
+          },
+          {
+            "surface_type": "CONE",
+            "triangle_count": 5556,
+            "maximum_vertex_to_supporting_surface_mm": 1.7326007757090864e-14,
+            "maximum_circumferential_span_deg": 1.935483870968751,
+            "maximum_minor_span_deg": 0.0,
+            "maximum_radius_used_mm": 56.00000000000003,
+            "major_radius_mm": null,
+            "conservative_all_barycentric_surface_deviation_bound_mm": 0.007987696656266235,
+            "formula": "max_projectable_vertex_radius*(1-cos(delta_u/2))+vertex_error",
+            "face_index": 3
+          }
+        ],
+        "socket_boundaries": [],
+        "maximum_supporting_surface_chord_bound_mm": 0.007987696656266235,
+        "maximum_socket_boundary_chord_bound_mm": 0,
+        "export_coordinate_budget_mm": 0.001,
+        "maximum_reported_chord_bound_including_export_budget_mm": 0.008987696656266236,
+        "pass": true
+      },
+      "P006": {
+        "faces": [
+          {
+            "surface_type": "CYLINDER",
+            "triangle_count": 720,
+            "maximum_vertex_to_supporting_surface_mm": 7.105427357601002e-15,
+            "maximum_circumferential_span_deg": 1.000000000002584,
+            "maximum_minor_span_deg": 0.0,
+            "maximum_radius_used_mm": 21.0,
+            "major_radius_mm": null,
+            "conservative_all_barycentric_surface_deviation_bound_mm": 0.0007996156524096021,
+            "formula": "r*(1-cos(delta_u/2))+vertex_error",
+            "face_index": 0
+          },
+          {
+            "surface_type": "PLANE",
+            "triangle_count": 720,
+            "maximum_vertex_to_supporting_surface_mm": 0.0,
+            "maximum_circumferential_span_deg": 0.0,
+            "maximum_minor_span_deg": 0.0,
+            "maximum_radius_used_mm": 0.0,
+            "major_radius_mm": null,
+            "conservative_all_barycentric_surface_deviation_bound_mm": 0.0,
+            "formula": "max_vertex_plane_error",
+            "face_index": 1
+          },
+          {
+            "surface_type": "PLANE",
+            "triangle_count": 720,
+            "maximum_vertex_to_supporting_surface_mm": 0.0,
+            "maximum_circumferential_span_deg": 0.0,
+            "maximum_minor_span_deg": 0.0,
+            "maximum_radius_used_mm": 0.0,
+            "major_radius_mm": null,
+            "conservative_all_barycentric_surface_deviation_bound_mm": 0.0,
+            "formula": "max_vertex_plane_error",
+            "face_index": 2
+          },
+          {
+            "surface_type": "CYLINDER",
+            "triangle_count": 720,
+            "maximum_vertex_to_supporting_surface_mm": 7.105427357601002e-15,
+            "maximum_circumferential_span_deg": 1.000000000002584,
+            "maximum_minor_span_deg": 0.0,
+            "maximum_radius_used_mm": 19.5,
+            "major_radius_mm": null,
+            "conservative_all_barycentric_surface_deviation_bound_mm": 0.0007425002486673438,
+            "formula": "r*(1-cos(delta_u/2))+vertex_error",
+            "face_index": 3
+          }
+        ],
+        "socket_boundaries": [],
+        "maximum_supporting_surface_chord_bound_mm": 0.0007996156524096021,
+        "maximum_socket_boundary_chord_bound_mm": 0,
+        "export_coordinate_budget_mm": 0.001,
+        "maximum_reported_chord_bound_including_export_budget_mm": 0.001799615652409602,
+        "pass": true
+      },
+      "P007": {
+        "faces": [
+          {
+            "surface_type": "CYLINDER",
+            "triangle_count": 720,
+            "maximum_vertex_to_supporting_surface_mm": 8.881784197001252e-16,
+            "maximum_circumferential_span_deg": 1.000000000002584,
+            "maximum_minor_span_deg": 0.0,
+            "maximum_radius_used_mm": 3.0,
+            "major_radius_mm": null,
+            "conservative_all_barycentric_surface_deviation_bound_mm": 0.00011423080748695913,
+            "formula": "r*(1-cos(delta_u/2))+vertex_error",
+            "face_index": 0
+          },
+          {
+            "surface_type": "PLANE",
+            "triangle_count": 720,
+            "maximum_vertex_to_supporting_surface_mm": 3.552713678800501e-15,
+            "maximum_circumferential_span_deg": 0.0,
+            "maximum_minor_span_deg": 0.0,
+            "maximum_radius_used_mm": 0.0,
+            "major_radius_mm": null,
+            "conservative_all_barycentric_surface_deviation_bound_mm": 3.552713678800501e-15,
+            "formula": "max_vertex_plane_error",
+            "face_index": 1
+          },
+          {
+            "surface_type": "PLANE",
+            "triangle_count": 720,
+            "maximum_vertex_to_supporting_surface_mm": 0.0,
+            "maximum_circumferential_span_deg": 0.0,
+            "maximum_minor_span_deg": 0.0,
+            "maximum_radius_used_mm": 0.0,
+            "major_radius_mm": null,
+            "conservative_all_barycentric_surface_deviation_bound_mm": 0.0,
+            "formula": "max_vertex_plane_error",
+            "face_index": 2
+          },
+          {
+            "surface_type": "CYLINDER",
+            "triangle_count": 720,
+            "maximum_vertex_to_supporting_surface_mm": 4.440892098500626e-16,
+            "maximum_circumferential_span_deg": 1.000000000002584,
+            "maximum_minor_span_deg": 0.0,
+            "maximum_radius_used_mm": 1.5,
+            "major_radius_mm": null,
+            "conservative_all_barycentric_surface_deviation_bound_mm": 5.7115403743479565e-05,
+            "formula": "r*(1-cos(delta_u/2))+vertex_error",
+            "face_index": 3
+          }
+        ],
+        "socket_boundaries": [],
+        "maximum_supporting_surface_chord_bound_mm": 0.00011423080748695913,
+        "maximum_socket_boundary_chord_bound_mm": 0,
+        "export_coordinate_budget_mm": 0.001,
+        "maximum_reported_chord_bound_including_export_budget_mm": 0.0011142308074869592,
+        "pass": true
+      },
+      "P008": {
+        "faces": [
+          {
+            "surface_type": "CYLINDER",
+            "triangle_count": 720,
+            "maximum_vertex_to_supporting_surface_mm": 8.881784197001252e-16,
+            "maximum_circumferential_span_deg": 1.000000000002584,
+            "maximum_minor_span_deg": 0.0,
+            "maximum_radius_used_mm": 3.0,
+            "major_radius_mm": null,
+            "conservative_all_barycentric_surface_deviation_bound_mm": 0.00011423080748695913,
+            "formula": "r*(1-cos(delta_u/2))+vertex_error",
+            "face_index": 0
+          },
+          {
+            "surface_type": "PLANE",
+            "triangle_count": 358,
+            "maximum_vertex_to_supporting_surface_mm": 0.0,
+            "maximum_circumferential_span_deg": 0.0,
+            "maximum_minor_span_deg": 0.0,
+            "maximum_radius_used_mm": 0.0,
+            "major_radius_mm": null,
+            "conservative_all_barycentric_surface_deviation_bound_mm": 0.0,
+            "formula": "max_vertex_plane_error",
+            "face_index": 1
+          },
+          {
+            "surface_type": "PLANE",
+            "triangle_count": 358,
+            "maximum_vertex_to_supporting_surface_mm": 0.0,
+            "maximum_circumferential_span_deg": 0.0,
+            "maximum_minor_span_deg": 0.0,
+            "maximum_radius_used_mm": 0.0,
+            "major_radius_mm": null,
+            "conservative_all_barycentric_surface_deviation_bound_mm": 0.0,
+            "formula": "max_vertex_plane_error",
+            "face_index": 2
+          }
+        ],
+        "socket_boundaries": [],
+        "maximum_supporting_surface_chord_bound_mm": 0.00011423080748695913,
+        "maximum_socket_boundary_chord_bound_mm": 0,
+        "export_coordinate_budget_mm": 0.001,
+        "maximum_reported_chord_bound_including_export_budget_mm": 0.0011142308074869592,
+        "pass": true
+      }
+    },
+    "presentation_cutaway": {
+      "P001": {
+        "faces": [
+          {
+            "surface_type": "CYLINDER",
+            "triangle_count": 360,
+            "maximum_vertex_to_supporting_surface_mm": 3.552713678800501e-14,
+            "maximum_circumferential_span_deg": 1.000000000001668,
+            "maximum_minor_span_deg": 0.0,
+            "maximum_radius_used_mm": 57.5,
+            "major_radius_mm": null,
+            "conservative_all_barycentric_surface_deviation_bound_mm": 0.0021894238101852204,
+            "formula": "r*(1-cos(delta_u/2))+vertex_error",
+            "face_index": 0
+          },
+          {
+            "surface_type": "PLANE",
+            "triangle_count": 360,
+            "maximum_vertex_to_supporting_surface_mm": 5.684341886080802e-14,
+            "maximum_circumferential_span_deg": 0.0,
+            "maximum_minor_span_deg": 0.0,
+            "maximum_radius_used_mm": 0.0,
+            "major_radius_mm": null,
+            "conservative_all_barycentric_surface_deviation_bound_mm": 5.684341886080802e-14,
+            "formula": "max_vertex_plane_error",
+            "face_index": 1
+          },
+          {
+            "surface_type": "PLANE",
+            "triangle_count": 2,
+            "maximum_vertex_to_supporting_surface_mm": 0.0,
+            "maximum_circumferential_span_deg": 0.0,
+            "maximum_minor_span_deg": 0.0,
+            "maximum_radius_used_mm": 0.0,
+            "major_radius_mm": null,
+            "conservative_all_barycentric_surface_deviation_bound_mm": 0.0,
+            "formula": "max_vertex_plane_error",
+            "face_index": 2
+          },
+          {
+            "surface_type": "PLANE",
+            "triangle_count": 360,
+            "maximum_vertex_to_supporting_surface_mm": 0.0,
+            "maximum_circumferential_span_deg": 0.0,
+            "maximum_minor_span_deg": 0.0,
+            "maximum_radius_used_mm": 0.0,
+            "major_radius_mm": null,
+            "conservative_all_barycentric_surface_deviation_bound_mm": 0.0,
+            "formula": "max_vertex_plane_error",
+            "face_index": 3
+          },
+          {
+            "surface_type": "PLANE",
+            "triangle_count": 2,
+            "maximum_vertex_to_supporting_surface_mm": 0.0,
+            "maximum_circumferential_span_deg": 0.0,
+            "maximum_minor_span_deg": 0.0,
+            "maximum_radius_used_mm": 0.0,
+            "major_radius_mm": null,
+            "conservative_all_barycentric_surface_deviation_bound_mm": 0.0,
+            "formula": "max_vertex_plane_error",
+            "face_index": 4
+          },
+          {
+            "surface_type": "CYLINDER",
+            "triangle_count": 360,
+            "maximum_vertex_to_supporting_surface_mm": 4.263256414560601e-14,
+            "maximum_circumferential_span_deg": 1.000000000001668,
+            "maximum_minor_span_deg": 0.0,
+            "maximum_radius_used_mm": 56.0,
+            "major_radius_mm": null,
+            "conservative_all_barycentric_surface_deviation_bound_mm": 0.0021323084064492903,
+            "formula": "r*(1-cos(delta_u/2))+vertex_error",
+            "face_index": 5
+          }
+        ],
+        "socket_boundaries": [],
+        "maximum_supporting_surface_chord_bound_mm": 0.0021894238101852204,
+        "maximum_socket_boundary_chord_bound_mm": 0,
+        "export_coordinate_budget_mm": 0.001,
+        "maximum_reported_chord_bound_including_export_budget_mm": 0.0031894238101852204,
+        "pass": true
+      },
+      "P002": {
+        "faces": [
+          {
+            "surface_type": "CONE",
+            "triangle_count": 2240,
+            "maximum_vertex_to_supporting_surface_mm": 4.74506258427687e-14,
+            "maximum_circumferential_span_deg": 1.8947368421054211,
+            "maximum_minor_span_deg": 0.0,
+            "maximum_radius_used_mm": 57.74076930630627,
+            "major_radius_mm": null,
+            "conservative_all_barycentric_surface_deviation_bound_mm": 0.007892874895216949,
+            "formula": "max_projectable_vertex_radius*(1-cos(delta_u/2))+vertex_error",
+            "face_index": 0
+          },
+          {
+            "surface_type": "PLANE",
+            "triangle_count": 360,
+            "maximum_vertex_to_supporting_surface_mm": 0.0,
+            "maximum_circumferential_span_deg": 0.0,
+            "maximum_minor_span_deg": 0.0,
+            "maximum_radius_used_mm": 0.0,
+            "major_radius_mm": null,
+            "conservative_all_barycentric_surface_deviation_bound_mm": 0.0,
+            "formula": "max_vertex_plane_error",
+            "face_index": 1
+          },
+          {
+            "surface_type": "PLANE",
+            "triangle_count": 2,
+            "maximum_vertex_to_supporting_surface_mm": 0.0,
+            "maximum_circumferential_span_deg": 0.0,
+            "maximum_minor_span_deg": 0.0,
+            "maximum_radius_used_mm": 0.0,
+            "major_radius_mm": null,
+            "conservative_all_barycentric_surface_deviation_bound_mm": 0.0,
+            "formula": "max_vertex_plane_error",
+            "face_index": 2
+          },
+          {
+            "surface_type": "PLANE",
+            "triangle_count": 360,
+            "maximum_vertex_to_supporting_surface_mm": 0.0,
+            "maximum_circumferential_span_deg": 0.0,
+            "maximum_minor_span_deg": 0.0,
+            "maximum_radius_used_mm": 0.0,
+            "major_radius_mm": null,
+            "conservative_all_barycentric_surface_deviation_bound_mm": 0.0,
+            "formula": "max_vertex_plane_error",
+            "face_index": 3
+          },
+          {
+            "surface_type": "PLANE",
+            "triangle_count": 2,
+            "maximum_vertex_to_supporting_surface_mm": 0.0,
+            "maximum_circumferential_span_deg": 0.0,
+            "maximum_minor_span_deg": 0.0,
+            "maximum_radius_used_mm": 0.0,
+            "major_radius_mm": null,
+            "conservative_all_barycentric_surface_deviation_bound_mm": 0.0,
+            "formula": "max_vertex_plane_error",
+            "face_index": 4
+          },
+          {
+            "surface_type": "CONE",
+            "triangle_count": 2200,
+            "maximum_vertex_to_supporting_surface_mm": 5.586928526648573e-14,
+            "maximum_circumferential_span_deg": 1.9354838709684457,
+            "maximum_minor_span_deg": 0.0,
+            "maximum_radius_used_mm": 56.000000000000064,
+            "major_radius_mm": null,
+            "conservative_all_barycentric_surface_deviation_bound_mm": 0.007987696656293742,
+            "formula": "max_projectable_vertex_radius*(1-cos(delta_u/2))+vertex_error",
+            "face_index": 5
+          }
+        ],
+        "socket_boundaries": [],
+        "maximum_supporting_surface_chord_bound_mm": 0.007987696656293742,
+        "maximum_socket_boundary_chord_bound_mm": 0,
+        "export_coordinate_budget_mm": 0.001,
+        "maximum_reported_chord_bound_including_export_budget_mm": 0.008987696656293741,
+        "pass": true
+      },
+      "P003": {
+        "faces": [
+          {
+            "surface_type": "TORUS",
+            "triangle_count": 100614,
+            "maximum_vertex_to_supporting_surface_mm": 5.3290705182007514e-14,
+            "maximum_circumferential_span_deg": 1.0000000000017697,
+            "maximum_minor_span_deg": 1.0000000000017697,
+            "maximum_radius_used_mm": 31.0,
+            "major_radius_mm": 90.0,
+            "conservative_all_barycentric_surface_deviation_bound_mm": 0.005787694246009889,
+            "formula": "(R+r)*(1-cos(delta_u/2))+r*(1-cos(delta_v/2))+vertex_error",
+            "face_index": 0
+          },
+          {
+            "surface_type": "PLANE",
+            "triangle_count": 386,
+            "maximum_vertex_to_supporting_surface_mm": 0.0,
+            "maximum_circumferential_span_deg": 0.0,
+            "maximum_minor_span_deg": 0.0,
+            "maximum_radius_used_mm": 0.0,
+            "major_radius_mm": null,
+            "conservative_all_barycentric_surface_deviation_bound_mm": 0.0,
+            "formula": "max_vertex_plane_error",
+            "face_index": 1
+          },
+          {
+            "surface_type": "PLANE",
+            "triangle_count": 360,
+            "maximum_vertex_to_supporting_surface_mm": 2.842170943040401e-14,
+            "maximum_circumferential_span_deg": 0.0,
+            "maximum_minor_span_deg": 0.0,
+            "maximum_radius_used_mm": 0.0,
+            "major_radius_mm": null,
+            "conservative_all_barycentric_surface_deviation_bound_mm": 2.842170943040401e-14,
+            "formula": "max_vertex_plane_error",
+            "face_index": 2
+          },
+          {
+            "surface_type": "PLANE",
+            "triangle_count": 360,
+            "maximum_vertex_to_supporting_surface_mm": 2.842170943040401e-14,
+            "maximum_circumferential_span_deg": 0.0,
+            "maximum_minor_span_deg": 0.0,
+            "maximum_radius_used_mm": 0.0,
+            "major_radius_mm": null,
+            "conservative_all_barycentric_surface_deviation_bound_mm": 2.842170943040401e-14,
+            "formula": "max_vertex_plane_error",
+            "face_index": 3
+          },
+          {
+            "surface_type": "PLANE",
+            "triangle_count": 360,
+            "maximum_vertex_to_supporting_surface_mm": 2.842170943040401e-14,
+            "maximum_circumferential_span_deg": 0.0,
+            "maximum_minor_span_deg": 0.0,
+            "maximum_radius_used_mm": 0.0,
+            "major_radius_mm": null,
+            "conservative_all_barycentric_surface_deviation_bound_mm": 2.842170943040401e-14,
+            "formula": "max_vertex_plane_error",
+            "face_index": 4
+          },
+          {
+            "surface_type": "TORUS",
+            "triangle_count": 99538,
+            "maximum_vertex_to_supporting_surface_mm": 5.3290705182007514e-14,
+            "maximum_circumferential_span_deg": 1.0000000000017697,
+            "maximum_minor_span_deg": 1.0000000000017188,
+            "maximum_radius_used_mm": 29.5,
+            "major_radius_mm": 90.0,
+            "conservative_all_barycentric_surface_deviation_bound_mm": 0.005673463438527204,
+            "formula": "(R+r)*(1-cos(delta_u/2))+r*(1-cos(delta_v/2))+vertex_error",
+            "face_index": 5
+          }
+        ],
+        "socket_boundaries": [],
+        "maximum_supporting_surface_chord_bound_mm": 0.005787694246009889,
+        "maximum_socket_boundary_chord_bound_mm": 0,
+        "export_coordinate_budget_mm": 0.001,
+        "maximum_reported_chord_bound_including_export_budget_mm": 0.006787694246009889,
+        "pass": true
+      },
+      "P004": {
+        "faces": [
+          {
+            "surface_type": "CYLINDER",
+            "triangle_count": 360,
+            "maximum_vertex_to_supporting_surface_mm": 2.842170943040401e-14,
+            "maximum_circumferential_span_deg": 1.000000000001668,
+            "maximum_minor_span_deg": 0.0,
+            "maximum_radius_used_mm": 31.0,
+            "major_radius_mm": null,
+            "conservative_all_barycentric_surface_deviation_bound_mm": 0.0011803850107178215,
+            "formula": "r*(1-cos(delta_u/2))+vertex_error",
+            "face_index": 0
+          },
+          {
+            "surface_type": "PLANE",
+            "triangle_count": 360,
+            "maximum_vertex_to_supporting_surface_mm": 2.2737367544323206e-13,
+            "maximum_circumferential_span_deg": 0.0,
+            "maximum_minor_span_deg": 0.0,
+            "maximum_radius_used_mm": 0.0,
+            "major_radius_mm": null,
+            "conservative_all_barycentric_surface_deviation_bound_mm": 2.2737367544323206e-13,
+            "formula": "max_vertex_plane_error",
+            "face_index": 1
+          },
+          {
+            "surface_type": "PLANE",
+            "triangle_count": 2,
+            "maximum_vertex_to_supporting_surface_mm": 0.0,
+            "maximum_circumferential_span_deg": 0.0,
+            "maximum_minor_span_deg": 0.0,
+            "maximum_radius_used_mm": 0.0,
+            "major_radius_mm": null,
+            "conservative_all_barycentric_surface_deviation_bound_mm": 0.0,
+            "formula": "max_vertex_plane_error",
+            "face_index": 2
+          },
+          {
+            "surface_type": "PLANE",
+            "triangle_count": 360,
+            "maximum_vertex_to_supporting_surface_mm": 0.0,
+            "maximum_circumferential_span_deg": 0.0,
+            "maximum_minor_span_deg": 0.0,
+            "maximum_radius_used_mm": 0.0,
+            "major_radius_mm": null,
+            "conservative_all_barycentric_surface_deviation_bound_mm": 0.0,
+            "formula": "max_vertex_plane_error",
+            "face_index": 3
+          },
+          {
+            "surface_type": "PLANE",
+            "triangle_count": 2,
+            "maximum_vertex_to_supporting_surface_mm": 0.0,
+            "maximum_circumferential_span_deg": 0.0,
+            "maximum_minor_span_deg": 0.0,
+            "maximum_radius_used_mm": 0.0,
+            "major_radius_mm": null,
+            "conservative_all_barycentric_surface_deviation_bound_mm": 0.0,
+            "formula": "max_vertex_plane_error",
+            "face_index": 4
+          },
+          {
+            "surface_type": "CYLINDER",
+            "triangle_count": 360,
+            "maximum_vertex_to_supporting_surface_mm": 3.907985046680551e-14,
+            "maximum_circumferential_span_deg": 1.000000000001668,
+            "maximum_minor_span_deg": 0.0,
+            "maximum_radius_used_mm": 29.5,
+            "major_radius_mm": null,
+            "conservative_all_barycentric_surface_deviation_bound_mm": 0.0011232696069854442,
+            "formula": "r*(1-cos(delta_u/2))+vertex_error",
+            "face_index": 5
+          }
+        ],
+        "socket_boundaries": [],
+        "maximum_supporting_surface_chord_bound_mm": 0.0011803850107178215,
+        "maximum_socket_boundary_chord_bound_mm": 0,
+        "export_coordinate_budget_mm": 0.001,
+        "maximum_reported_chord_bound_including_export_budget_mm": 0.0021803850107178216,
+        "pass": true
+      },
+      "P005": {
+        "faces": [
+          {
+            "surface_type": "CONE",
+            "triangle_count": 2804,
+            "maximum_vertex_to_supporting_surface_mm": 5.77833609353368e-14,
+            "maximum_circumferential_span_deg": 1.8947368421054211,
+            "maximum_minor_span_deg": 0.0,
+            "maximum_radius_used_mm": 57.69167001775757,
+            "major_radius_mm": null,
+            "conservative_all_barycentric_surface_deviation_bound_mm": 0.007886163267604681,
+            "formula": "max_projectable_vertex_radius*(1-cos(delta_u/2))+vertex_error",
+            "face_index": 0
+          },
+          {
+            "surface_type": "PLANE",
+            "triangle_count": 360,
+            "maximum_vertex_to_supporting_surface_mm": 0.0,
+            "maximum_circumferential_span_deg": 0.0,
+            "maximum_minor_span_deg": 0.0,
+            "maximum_radius_used_mm": 0.0,
+            "major_radius_mm": null,
+            "conservative_all_barycentric_surface_deviation_bound_mm": 0.0,
+            "formula": "max_vertex_plane_error",
+            "face_index": 1
+          },
+          {
+            "surface_type": "PLANE",
+            "triangle_count": 2,
+            "maximum_vertex_to_supporting_surface_mm": 0.0,
+            "maximum_circumferential_span_deg": 0.0,
+            "maximum_minor_span_deg": 0.0,
+            "maximum_radius_used_mm": 0.0,
+            "major_radius_mm": null,
+            "conservative_all_barycentric_surface_deviation_bound_mm": 0.0,
+            "formula": "max_vertex_plane_error",
+            "face_index": 2
+          },
+          {
+            "surface_type": "PLANE",
+            "triangle_count": 360,
+            "maximum_vertex_to_supporting_surface_mm": 5.684341886080802e-14,
+            "maximum_circumferential_span_deg": 0.0,
+            "maximum_minor_span_deg": 0.0,
+            "maximum_radius_used_mm": 0.0,
+            "major_radius_mm": null,
+            "conservative_all_barycentric_surface_deviation_bound_mm": 5.684341886080802e-14,
+            "formula": "max_vertex_plane_error",
+            "face_index": 3
+          },
+          {
+            "surface_type": "PLANE",
+            "triangle_count": 2,
+            "maximum_vertex_to_supporting_surface_mm": 0.0,
+            "maximum_circumferential_span_deg": 0.0,
+            "maximum_minor_span_deg": 0.0,
+            "maximum_radius_used_mm": 0.0,
+            "major_radius_mm": null,
+            "conservative_all_barycentric_surface_deviation_bound_mm": 0.0,
+            "formula": "max_vertex_plane_error",
+            "face_index": 4
+          },
+          {
+            "surface_type": "CONE",
+            "triangle_count": 2752,
+            "maximum_vertex_to_supporting_surface_mm": 4.5182628021088906e-14,
+            "maximum_circumferential_span_deg": 1.9354838709684457,
+            "maximum_minor_span_deg": 0.0,
+            "maximum_radius_used_mm": 56.00000000000007,
+            "major_radius_mm": null,
+            "conservative_all_barycentric_surface_deviation_bound_mm": 0.007987696656296069,
+            "formula": "max_projectable_vertex_radius*(1-cos(delta_u/2))+vertex_error",
+            "face_index": 5
+          }
+        ],
+        "socket_boundaries": [],
+        "maximum_supporting_surface_chord_bound_mm": 0.007987696656296069,
+        "maximum_socket_boundary_chord_bound_mm": 0,
+        "export_coordinate_budget_mm": 0.001,
+        "maximum_reported_chord_bound_including_export_budget_mm": 0.00898769665629607,
+        "pass": true
+      },
+      "P006": {
+        "faces": [
+          {
+            "surface_type": "CYLINDER",
+            "triangle_count": 360,
+            "maximum_vertex_to_supporting_surface_mm": 3.552713678800501e-14,
+            "maximum_circumferential_span_deg": 1.000000000001668,
+            "maximum_minor_span_deg": 0.0,
+            "maximum_radius_used_mm": 21.0,
+            "major_radius_mm": null,
+            "conservative_all_barycentric_surface_deviation_bound_mm": 0.0007996156524380238,
+            "formula": "r*(1-cos(delta_u/2))+vertex_error",
+            "face_index": 0
+          },
+          {
+            "surface_type": "PLANE",
+            "triangle_count": 360,
+            "maximum_vertex_to_supporting_surface_mm": 0.0,
+            "maximum_circumferential_span_deg": 0.0,
+            "maximum_minor_span_deg": 0.0,
+            "maximum_radius_used_mm": 0.0,
+            "major_radius_mm": null,
+            "conservative_all_barycentric_surface_deviation_bound_mm": 0.0,
+            "formula": "max_vertex_plane_error",
+            "face_index": 1
+          },
+          {
+            "surface_type": "PLANE",
+            "triangle_count": 2,
+            "maximum_vertex_to_supporting_surface_mm": 0.0,
+            "maximum_circumferential_span_deg": 0.0,
+            "maximum_minor_span_deg": 0.0,
+            "maximum_radius_used_mm": 0.0,
+            "major_radius_mm": null,
+            "conservative_all_barycentric_surface_deviation_bound_mm": 0.0,
+            "formula": "max_vertex_plane_error",
+            "face_index": 2
+          },
+          {
+            "surface_type": "PLANE",
+            "triangle_count": 360,
+            "maximum_vertex_to_supporting_surface_mm": 0.0,
+            "maximum_circumferential_span_deg": 0.0,
+            "maximum_minor_span_deg": 0.0,
+            "maximum_radius_used_mm": 0.0,
+            "major_radius_mm": null,
+            "conservative_all_barycentric_surface_deviation_bound_mm": 0.0,
+            "formula": "max_vertex_plane_error",
+            "face_index": 3
+          },
+          {
+            "surface_type": "PLANE",
+            "triangle_count": 2,
+            "maximum_vertex_to_supporting_surface_mm": 0.0,
+            "maximum_circumferential_span_deg": 0.0,
+            "maximum_minor_span_deg": 0.0,
+            "maximum_radius_used_mm": 0.0,
+            "major_radius_mm": null,
+            "conservative_all_barycentric_surface_deviation_bound_mm": 0.0,
+            "formula": "max_vertex_plane_error",
+            "face_index": 4
+          },
+          {
+            "surface_type": "CYLINDER",
+            "triangle_count": 360,
+            "maximum_vertex_to_supporting_surface_mm": 3.907985046680551e-14,
+            "maximum_circumferential_span_deg": 1.000000000001668,
+            "maximum_minor_span_deg": 0.0,
+            "maximum_radius_used_mm": 19.5,
+            "major_radius_mm": null,
+            "conservative_all_barycentric_surface_deviation_bound_mm": 0.000742500248698541,
+            "formula": "r*(1-cos(delta_u/2))+vertex_error",
+            "face_index": 5
+          }
+        ],
+        "socket_boundaries": [],
+        "maximum_supporting_surface_chord_bound_mm": 0.0007996156524380238,
+        "maximum_socket_boundary_chord_bound_mm": 0,
+        "export_coordinate_budget_mm": 0.001,
+        "maximum_reported_chord_bound_including_export_budget_mm": 0.0017996156524380238,
+        "pass": true
+      },
+      "P007": {
+        "faces": [
+          {
+            "surface_type": "CYLINDER",
+            "triangle_count": 720,
+            "maximum_vertex_to_supporting_surface_mm": 4.440892098500626e-14,
+            "maximum_circumferential_span_deg": 1.000000000002584,
+            "maximum_minor_span_deg": 0.0,
+            "maximum_radius_used_mm": 3.0,
+            "major_radius_mm": null,
+            "conservative_all_barycentric_surface_deviation_bound_mm": 0.00011423080753047987,
+            "formula": "r*(1-cos(delta_u/2))+vertex_error",
+            "face_index": 0
+          },
+          {
+            "surface_type": "PLANE",
+            "triangle_count": 720,
+            "maximum_vertex_to_supporting_surface_mm": 0.0,
+            "maximum_circumferential_span_deg": 0.0,
+            "maximum_minor_span_deg": 0.0,
+            "maximum_radius_used_mm": 0.0,
+            "major_radius_mm": null,
+            "conservative_all_barycentric_surface_deviation_bound_mm": 0.0,
+            "formula": "max_vertex_plane_error",
+            "face_index": 1
+          },
+          {
+            "surface_type": "PLANE",
+            "triangle_count": 720,
+            "maximum_vertex_to_supporting_surface_mm": 0.0,
+            "maximum_circumferential_span_deg": 0.0,
+            "maximum_minor_span_deg": 0.0,
+            "maximum_radius_used_mm": 0.0,
+            "major_radius_mm": null,
+            "conservative_all_barycentric_surface_deviation_bound_mm": 0.0,
+            "formula": "max_vertex_plane_error",
+            "face_index": 2
+          },
+          {
+            "surface_type": "CYLINDER",
+            "triangle_count": 720,
+            "maximum_vertex_to_supporting_surface_mm": 4.0190073491430667e-14,
+            "maximum_circumferential_span_deg": 1.0000000000028892,
+            "maximum_minor_span_deg": 0.0,
+            "maximum_radius_used_mm": 1.5,
+            "major_radius_mm": null,
+            "conservative_all_barycentric_surface_deviation_bound_mm": 5.711540378322555e-05,
+            "formula": "r*(1-cos(delta_u/2))+vertex_error",
+            "face_index": 3
+          }
+        ],
+        "socket_boundaries": [],
+        "maximum_supporting_surface_chord_bound_mm": 0.00011423080753047987,
+        "maximum_socket_boundary_chord_bound_mm": 0,
+        "export_coordinate_budget_mm": 0.001,
+        "maximum_reported_chord_bound_including_export_budget_mm": 0.00111423080753048,
+        "pass": true
+      },
+      "P008": {
+        "faces": [
+          {
+            "surface_type": "CYLINDER",
+            "triangle_count": 720,
+            "maximum_vertex_to_supporting_surface_mm": 4.440892098500626e-14,
+            "maximum_circumferential_span_deg": 1.000000000002584,
+            "maximum_minor_span_deg": 0.0,
+            "maximum_radius_used_mm": 3.0,
+            "major_radius_mm": null,
+            "conservative_all_barycentric_surface_deviation_bound_mm": 0.00011423080753047987,
+            "formula": "r*(1-cos(delta_u/2))+vertex_error",
+            "face_index": 0
+          },
+          {
+            "surface_type": "PLANE",
+            "triangle_count": 358,
+            "maximum_vertex_to_supporting_surface_mm": 0.0,
+            "maximum_circumferential_span_deg": 0.0,
+            "maximum_minor_span_deg": 0.0,
+            "maximum_radius_used_mm": 0.0,
+            "major_radius_mm": null,
+            "conservative_all_barycentric_surface_deviation_bound_mm": 0.0,
+            "formula": "max_vertex_plane_error",
+            "face_index": 1
+          },
+          {
+            "surface_type": "PLANE",
+            "triangle_count": 358,
+            "maximum_vertex_to_supporting_surface_mm": 0.0,
+            "maximum_circumferential_span_deg": 0.0,
+            "maximum_minor_span_deg": 0.0,
+            "maximum_radius_used_mm": 0.0,
+            "major_radius_mm": null,
+            "conservative_all_barycentric_surface_deviation_bound_mm": 0.0,
+            "formula": "max_vertex_plane_error",
+            "face_index": 2
+          }
+        ],
+        "socket_boundaries": [],
+        "maximum_supporting_surface_chord_bound_mm": 0.00011423080753047987,
+        "maximum_socket_boundary_chord_bound_mm": 0,
+        "export_coordinate_budget_mm": 0.001,
+        "maximum_reported_chord_bound_including_export_budget_mm": 0.00111423080753048,
+        "pass": true
+      }
+    },
+    "fluid_full360": {
+      "F001": {
+        "faces": [
+          {
+            "surface_type": "CYLINDER",
+            "triangle_count": 811,
+            "maximum_vertex_to_supporting_surface_mm": 2.9042612093022058e-08,
+            "maximum_circumferential_span_deg": 1.0000000000028892,
+            "maximum_minor_span_deg": 0.0,
+            "maximum_radius_used_mm": 1.5,
+            "major_radius_mm": null,
+            "conservative_all_barycentric_surface_deviation_bound_mm": 5.71444463551285e-05,
+            "formula": "r*(1-cos(delta_u/2))+vertex_error",
+            "face_index": 0
+          },
+          {
+            "surface_type": "CYLINDER",
+            "triangle_count": 811,
+            "maximum_vertex_to_supporting_surface_mm": 2.9042612093022058e-08,
+            "maximum_circumferential_span_deg": 1.0000000000028892,
+            "maximum_minor_span_deg": 0.0,
+            "maximum_radius_used_mm": 1.5,
+            "major_radius_mm": null,
+            "conservative_all_barycentric_surface_deviation_bound_mm": 5.71444463551285e-05,
+            "formula": "r*(1-cos(delta_u/2))+vertex_error",
+            "face_index": 1
+          },
+          {
+            "surface_type": "PLANE",
+            "triangle_count": 358,
+            "maximum_vertex_to_supporting_surface_mm": 0.0,
+            "maximum_circumferential_span_deg": 0.0,
+            "maximum_minor_span_deg": 0.0,
+            "maximum_radius_used_mm": 0.0,
+            "major_radius_mm": null,
+            "conservative_all_barycentric_surface_deviation_bound_mm": 0.0,
+            "formula": "max_vertex_plane_error",
+            "face_index": 2
+          },
+          {
+            "surface_type": "PLANE",
+            "triangle_count": 720,
+            "maximum_vertex_to_supporting_surface_mm": 0.0,
+            "maximum_circumferential_span_deg": 0.0,
+            "maximum_minor_span_deg": 0.0,
+            "maximum_radius_used_mm": 0.0,
+            "major_radius_mm": null,
+            "conservative_all_barycentric_surface_deviation_bound_mm": 0.0,
+            "formula": "max_vertex_plane_error",
+            "face_index": 3
+          },
+          {
+            "surface_type": "CYLINDER",
+            "triangle_count": 808,
+            "maximum_vertex_to_supporting_surface_mm": 5.5532868081797915e-08,
+            "maximum_circumferential_span_deg": 1.000000000002584,
+            "maximum_minor_span_deg": 0.0,
+            "maximum_radius_used_mm": 3.0,
+            "major_radius_mm": null,
+            "conservative_all_barycentric_surface_deviation_bound_mm": 0.00011428634035415275,
+            "formula": "r*(1-cos(delta_u/2))+vertex_error",
+            "face_index": 4
+          },
+          {
+            "surface_type": "CYLINDER",
+            "triangle_count": 1170,
+            "maximum_vertex_to_supporting_surface_mm": 2.3785204916748626e-08,
+            "maximum_circumferential_span_deg": 1.000000000002584,
+            "maximum_minor_span_deg": 0.0,
+            "maximum_radius_used_mm": 56.0,
+            "major_radius_mm": null,
+            "conservative_all_barycentric_surface_deviation_bound_mm": 0.0021323321916115745,
+            "formula": "r*(1-cos(delta_u/2))+vertex_error",
+            "face_index": 5
+          },
+          {
+            "surface_type": "CONE",
+            "triangle_count": 4440,
+            "maximum_vertex_to_supporting_surface_mm": 5.586928526648573e-14,
+            "maximum_circumferential_span_deg": 1.935483870968751,
+            "maximum_minor_span_deg": 0.0,
+            "maximum_radius_used_mm": 56.00000000000008,
+            "major_radius_mm": null,
+            "conservative_all_barycentric_surface_deviation_bound_mm": 0.007987696656299862,
+            "formula": "max_projectable_vertex_radius*(1-cos(delta_u/2))+vertex_error",
+            "face_index": 6
+          },
+          {
+            "surface_type": "CONE",
+            "triangle_count": 5556,
+            "maximum_vertex_to_supporting_surface_mm": 6.408372739246074e-14,
+            "maximum_circumferential_span_deg": 1.935483870968751,
+            "maximum_minor_span_deg": 0.0,
+            "maximum_radius_used_mm": 56.00000000000011,
+            "major_radius_mm": null,
+            "conservative_all_barycentric_surface_deviation_bound_mm": 0.007987696656314975,
+            "formula": "max_projectable_vertex_radius*(1-cos(delta_u/2))+vertex_error",
+            "face_index": 7
+          },
+          {
+            "surface_type": "TORUS",
+            "triangle_count": 138240,
+            "maximum_vertex_to_supporting_surface_mm": 5.3290705182007514e-14,
+            "maximum_circumferential_span_deg": 0.9375000000001326,
+            "maximum_minor_span_deg": 1.0000000000049758,
+            "maximum_radius_used_mm": 29.5,
+            "major_radius_mm": 90.0,
+            "conservative_all_barycentric_surface_deviation_bound_mm": 0.005122466477569365,
+            "formula": "(R+r)*(1-cos(delta_u/2))+r*(1-cos(delta_v/2))+vertex_error",
+            "face_index": 8
+          },
+          {
+            "surface_type": "CYLINDER",
+            "triangle_count": 720,
+            "maximum_vertex_to_supporting_surface_mm": 4.618527782440651e-14,
+            "maximum_circumferential_span_deg": 1.000000000002635,
+            "maximum_minor_span_deg": 0.0,
+            "maximum_radius_used_mm": 19.5,
+            "major_radius_mm": null,
+            "conservative_all_barycentric_surface_deviation_bound_mm": 0.0007425002487056465,
+            "formula": "r*(1-cos(delta_u/2))+vertex_error",
+            "face_index": 9
+          },
+          {
+            "surface_type": "CYLINDER",
+            "triangle_count": 720,
+            "maximum_vertex_to_supporting_surface_mm": 4.263256414560601e-14,
+            "maximum_circumferential_span_deg": 1.000000000002635,
+            "maximum_minor_span_deg": 0.0,
+            "maximum_radius_used_mm": 29.5,
+            "major_radius_mm": null,
+            "conservative_all_barycentric_surface_deviation_bound_mm": 0.0011232696069955472,
+            "formula": "r*(1-cos(delta_u/2))+vertex_error",
+            "face_index": 10
+          },
+          {
+            "surface_type": "PLANE",
+            "triangle_count": 358,
+            "maximum_vertex_to_supporting_surface_mm": 0.0,
+            "maximum_circumferential_span_deg": 0.0,
+            "maximum_minor_span_deg": 0.0,
+            "maximum_radius_used_mm": 0.0,
+            "major_radius_mm": null,
+            "conservative_all_barycentric_surface_deviation_bound_mm": 0.0,
+            "formula": "max_vertex_plane_error",
+            "face_index": 11
+          },
+          {
+            "surface_type": "PLANE",
+            "triangle_count": 358,
+            "maximum_vertex_to_supporting_surface_mm": 2.2737367544323206e-13,
+            "maximum_circumferential_span_deg": 0.0,
+            "maximum_minor_span_deg": 0.0,
+            "maximum_radius_used_mm": 0.0,
+            "major_radius_mm": null,
+            "conservative_all_barycentric_surface_deviation_bound_mm": 2.2737367544323206e-13,
+            "formula": "max_vertex_plane_error",
+            "face_index": 12
+          }
+        ],
+        "socket_boundaries": [
+          {
+            "chamber_surface_radius_mm": 56.0,
+            "socket_radius_mm": 3.0,
+            "actual_boundary_segment_count": 448,
+            "single_closed_cycle": true,
+            "sum_absolute_angular_spans_deg": 359.99999999999994,
+            "maximum_actual_segment_span_deg": 0.995632507503421,
+            "maximum_vertex_curve_error_mm": 6.069252828422318e-08,
+            "curve_second_derivative_norm_bound_mm_per_rad2": 3.004320341157262,
+            "conservative_boundary_chord_bound_mm": 0.00011340745821076009,
+            "formula": "M*(delta_phi)^2/8+max_endpoint_curve_error",
+            "M_derivation": "sqrt(a^2+(a^2/zmin+a^4/(4*zmin^3))^2), zmin=sqrt(Rc^2-a^2)"
+          }
+        ],
+        "maximum_supporting_surface_chord_bound_mm": 0.007987696656314975,
+        "maximum_socket_boundary_chord_bound_mm": 0.00011340745821076009,
+        "export_coordinate_budget_mm": 0.001,
+        "maximum_reported_chord_bound_including_export_budget_mm": 0.008987696656314974,
+        "pass": true
+      }
+    },
+    "fluid_boundary_roles": {
+      "F001W": {
+        "faces": [
+          {
+            "surface_type": "CYLINDER",
+            "triangle_count": 811,
+            "maximum_vertex_to_supporting_surface_mm": 2.9042612093022058e-08,
+            "maximum_circumferential_span_deg": 1.0000000000028892,
+            "maximum_minor_span_deg": 0.0,
+            "maximum_radius_used_mm": 1.5,
+            "major_radius_mm": null,
+            "conservative_all_barycentric_surface_deviation_bound_mm": 5.71444463551285e-05,
+            "formula": "r*(1-cos(delta_u/2))+vertex_error",
+            "face_index": 0
+          },
+          {
+            "surface_type": "CYLINDER",
+            "triangle_count": 811,
+            "maximum_vertex_to_supporting_surface_mm": 2.9042612093022058e-08,
+            "maximum_circumferential_span_deg": 1.0000000000028892,
+            "maximum_minor_span_deg": 0.0,
+            "maximum_radius_used_mm": 1.5,
+            "major_radius_mm": null,
+            "conservative_all_barycentric_surface_deviation_bound_mm": 5.71444463551285e-05,
+            "formula": "r*(1-cos(delta_u/2))+vertex_error",
+            "face_index": 1
+          },
+          {
+            "surface_type": "PLANE",
+            "triangle_count": 358,
+            "maximum_vertex_to_supporting_surface_mm": 0.0,
+            "maximum_circumferential_span_deg": 0.0,
+            "maximum_minor_span_deg": 0.0,
+            "maximum_radius_used_mm": 0.0,
+            "major_radius_mm": null,
+            "conservative_all_barycentric_surface_deviation_bound_mm": 0.0,
+            "formula": "max_vertex_plane_error",
+            "face_index": 2
+          },
+          {
+            "surface_type": "PLANE",
+            "triangle_count": 720,
+            "maximum_vertex_to_supporting_surface_mm": 0.0,
+            "maximum_circumferential_span_deg": 0.0,
+            "maximum_minor_span_deg": 0.0,
+            "maximum_radius_used_mm": 0.0,
+            "major_radius_mm": null,
+            "conservative_all_barycentric_surface_deviation_bound_mm": 0.0,
+            "formula": "max_vertex_plane_error",
+            "face_index": 3
+          },
+          {
+            "surface_type": "CYLINDER",
+            "triangle_count": 808,
+            "maximum_vertex_to_supporting_surface_mm": 5.5532868081797915e-08,
+            "maximum_circumferential_span_deg": 1.000000000002584,
+            "maximum_minor_span_deg": 0.0,
+            "maximum_radius_used_mm": 3.0,
+            "major_radius_mm": null,
+            "conservative_all_barycentric_surface_deviation_bound_mm": 0.00011428634035415275,
+            "formula": "r*(1-cos(delta_u/2))+vertex_error",
+            "face_index": 4
+          },
+          {
+            "surface_type": "CYLINDER",
+            "triangle_count": 1170,
+            "maximum_vertex_to_supporting_surface_mm": 2.3785204916748626e-08,
+            "maximum_circumferential_span_deg": 1.000000000002584,
+            "maximum_minor_span_deg": 0.0,
+            "maximum_radius_used_mm": 56.0,
+            "major_radius_mm": null,
+            "conservative_all_barycentric_surface_deviation_bound_mm": 0.0021323321916115745,
+            "formula": "r*(1-cos(delta_u/2))+vertex_error",
+            "face_index": 5
+          },
+          {
+            "surface_type": "CONE",
+            "triangle_count": 4440,
+            "maximum_vertex_to_supporting_surface_mm": 5.586928526648573e-14,
+            "maximum_circumferential_span_deg": 1.935483870968751,
+            "maximum_minor_span_deg": 0.0,
+            "maximum_radius_used_mm": 56.00000000000008,
+            "major_radius_mm": null,
+            "conservative_all_barycentric_surface_deviation_bound_mm": 0.007987696656299862,
+            "formula": "max_projectable_vertex_radius*(1-cos(delta_u/2))+vertex_error",
+            "face_index": 6
+          },
+          {
+            "surface_type": "CONE",
+            "triangle_count": 5556,
+            "maximum_vertex_to_supporting_surface_mm": 6.408372739246074e-14,
+            "maximum_circumferential_span_deg": 1.935483870968751,
+            "maximum_minor_span_deg": 0.0,
+            "maximum_radius_used_mm": 56.00000000000011,
+            "major_radius_mm": null,
+            "conservative_all_barycentric_surface_deviation_bound_mm": 0.007987696656314975,
+            "formula": "max_projectable_vertex_radius*(1-cos(delta_u/2))+vertex_error",
+            "face_index": 7
+          },
+          {
+            "surface_type": "TORUS",
+            "triangle_count": 138240,
+            "maximum_vertex_to_supporting_surface_mm": 5.3290705182007514e-14,
+            "maximum_circumferential_span_deg": 0.9375000000001326,
+            "maximum_minor_span_deg": 1.0000000000049758,
+            "maximum_radius_used_mm": 29.5,
+            "major_radius_mm": 90.0,
+            "conservative_all_barycentric_surface_deviation_bound_mm": 0.005122466477569365,
+            "formula": "(R+r)*(1-cos(delta_u/2))+r*(1-cos(delta_v/2))+vertex_error",
+            "face_index": 8
+          },
+          {
+            "surface_type": "CYLINDER",
+            "triangle_count": 720,
+            "maximum_vertex_to_supporting_surface_mm": 4.618527782440651e-14,
+            "maximum_circumferential_span_deg": 1.000000000002635,
+            "maximum_minor_span_deg": 0.0,
+            "maximum_radius_used_mm": 19.5,
+            "major_radius_mm": null,
+            "conservative_all_barycentric_surface_deviation_bound_mm": 0.0007425002487056465,
+            "formula": "r*(1-cos(delta_u/2))+vertex_error",
+            "face_index": 9
+          },
+          {
+            "surface_type": "CYLINDER",
+            "triangle_count": 720,
+            "maximum_vertex_to_supporting_surface_mm": 4.263256414560601e-14,
+            "maximum_circumferential_span_deg": 1.000000000002635,
+            "maximum_minor_span_deg": 0.0,
+            "maximum_radius_used_mm": 29.5,
+            "major_radius_mm": null,
+            "conservative_all_barycentric_surface_deviation_bound_mm": 0.0011232696069955472,
+            "formula": "r*(1-cos(delta_u/2))+vertex_error",
+            "face_index": 10
+          }
+        ],
+        "socket_boundaries": [
+          {
+            "chamber_surface_radius_mm": 56.0,
+            "socket_radius_mm": 3.0,
+            "actual_boundary_segment_count": 448,
+            "single_closed_cycle": true,
+            "sum_absolute_angular_spans_deg": 359.99999999999994,
+            "maximum_actual_segment_span_deg": 0.995632507503421,
+            "maximum_vertex_curve_error_mm": 6.069252828422318e-08,
+            "curve_second_derivative_norm_bound_mm_per_rad2": 3.004320341157262,
+            "conservative_boundary_chord_bound_mm": 0.00011340745821076009,
+            "formula": "M*(delta_phi)^2/8+max_endpoint_curve_error",
+            "M_derivation": "sqrt(a^2+(a^2/zmin+a^4/(4*zmin^3))^2), zmin=sqrt(Rc^2-a^2)"
+          }
+        ],
+        "maximum_supporting_surface_chord_bound_mm": 0.007987696656314975,
+        "maximum_socket_boundary_chord_bound_mm": 0.00011340745821076009,
+        "export_coordinate_budget_mm": 0.001,
+        "maximum_reported_chord_bound_including_export_budget_mm": 0.008987696656314974,
+        "pass": true
+      },
+      "F002": {
+        "faces": [
+          {
+            "surface_type": "PLANE",
+            "triangle_count": 358,
+            "maximum_vertex_to_supporting_surface_mm": 0.0,
+            "maximum_circumferential_span_deg": 0.0,
+            "maximum_minor_span_deg": 0.0,
+            "maximum_radius_used_mm": 0.0,
+            "major_radius_mm": null,
+            "conservative_all_barycentric_surface_deviation_bound_mm": 0.0,
+            "formula": "max_vertex_plane_error",
+            "face_index": 0
+          }
+        ],
+        "socket_boundaries": [],
+        "maximum_supporting_surface_chord_bound_mm": 0.0,
+        "maximum_socket_boundary_chord_bound_mm": 0,
+        "export_coordinate_budget_mm": 0.001,
+        "maximum_reported_chord_bound_including_export_budget_mm": 0.001,
+        "pass": true
+      },
+      "F003": {
+        "faces": [
+          {
+            "surface_type": "PLANE",
+            "triangle_count": 358,
+            "maximum_vertex_to_supporting_surface_mm": 2.2737367544323206e-13,
+            "maximum_circumferential_span_deg": 0.0,
+            "maximum_minor_span_deg": 0.0,
+            "maximum_radius_used_mm": 0.0,
+            "major_radius_mm": null,
+            "conservative_all_barycentric_surface_deviation_bound_mm": 2.2737367544323206e-13,
+            "formula": "max_vertex_plane_error",
+            "face_index": 0
+          }
+        ],
+        "socket_boundaries": [],
+        "maximum_supporting_surface_chord_bound_mm": 2.2737367544323206e-13,
+        "maximum_socket_boundary_chord_bound_mm": 0,
+        "export_coordinate_budget_mm": 0.001,
+        "maximum_reported_chord_bound_including_export_budget_mm": 0.0010000000002273737,
+        "pass": true
+      }
+    }
+  },
+  "all_pass": true
+}

@@ -1,0 +1,49 @@
+{
+  "case": "Valveless/C6_Verification/cases/tube_simplewave_n200",
+  "source": "rhoPimpleFoam h equation, direct rho*Cp*T-p storage",
+  "Cp_literal_J_kgK": 1004.675,
+  "states": [
+    {
+      "time": "0",
+      "G_h_J": 6.920859537537417e-09,
+      "EOS_defect_integral_J": -2.571535686211811e-15,
+      "EOS_R_median_J_kgK": 287.05,
+      "initial_rho_convention": "assumed p/(nominal R*T), rho not saved at initial time"
+    },
+    {
+      "time": "2e-06",
+      "G_h_J": 6.92089117674453e-09,
+      "EOS_defect_integral_J": 1.3068130054356696e-10,
+      "EOS_R_median_J_kgK": 287.05000000018856,
+      "initial_rho_convention": "saved rho"
+    },
+    {
+      "time": "0.000398",
+      "G_h_J": 6.87613458610616e-09,
+      "EOS_defect_integral_J": 1.3068244344831639e-10,
+      "EOS_R_median_J_kgK": 287.05000000018856,
+      "initial_rho_convention": "saved rho"
+    },
+    {
+      "time": "0.0004",
+      "G_h_J": 6.87595824287629e-09,
+      "EOS_defect_integral_J": 1.306811576804733e-10,
+      "EOS_R_median_J_kgK": 287.05000000018856,
+      "initial_rho_convention": "saved rho"
+    }
+  ],
+  "G_h_BDF_storage_residual_J": -4.5005285879618506e-11,
+  "A0_J": 6.920214031400129e-09,
+  "G_h_BDF_relative_A0": 0.006503452880996057,
+  "historical_R_form_BDF_relative_A0": 0.002938701394837052,
+  "four_statuses": {
+    "execution": "COMPLETED",
+    "numerical": "PASS",
+    "model_applicability": "APPLICABLE",
+    "experimental_validation": "NOT_APPLICABLE"
+  },
+  "addendum_sha256": "c1549371c00748daf4b3d0f5858f716b6eec3bbd08931212d44d20fc18cded14",
+  "code_sha256": "9ec663a3bed75b516d3380f55a08a7fbad3bb2b5cf6bb08d5c4e33e6c7045658",
+  "input_replay_sha256": "7a6890645bea8cc0ee0320eece175cdac49cf8a282fdb79e4b3e9714822cc3f3",
+  "limits": "Nominal-R-derived initial rho; periodic cancellation; saved corrected-state BDF storage aggregate, not all nonlinear stage/face fluxes"
+}

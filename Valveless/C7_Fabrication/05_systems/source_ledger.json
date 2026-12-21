@@ -1,0 +1,89 @@
+{
+  "schema": "c7_systems_source_ledger_v1",
+  "new_web_queries_performed_by_systems_agent": false,
+  "actual_candidate_COTS_measurements_found": [],
+  "primary_read_records": [
+    {
+      "id": "SS-P01",
+      "kind": "primary_archived_full_text",
+      "path": "Valveless/C5_Integrated_Pulsejet/05_combustion_thermal/sources/raw/dfetch8.json",
+      "url": "http://lib.ncsu.edu/resolver/1840.16/649",
+      "read_location": "McCalley2006 §2.4.1 p28 (printed page marker and contents in extracted text), fuel-line vapor lock/oscillation observation text; no new PDF image reading",
+      "used_for": "Hastings Model40 and Omega rotameter were used in another experiment; pressure/temperature/phase calibration necessary; liquid fuel-feed thermal coupling observed",
+      "limit": "Not an actual C7 COTS calibration, current supplier model/rating/stock record, selected fuel or injector construction",
+      "sha256": "c24d3ccc23c5e49e67a4105ae389980c7c1dfe35469ce2fade463ba387b873a6",
+      "read_utc_date": "2026-10-30"
+    },
+    {
+      "id": "SS-P02",
+      "kind": "primary_archived_full_text",
+      "path": "Valveless/C5_Integrated_Pulsejet/05_combustion_thermal/sources/raw/fetch_0.json",
+      "url": "https://ntrs.nasa.gov/api/citations/20050216392/downloads/20050216392.pdf",
+      "read_location": "NASA/TM2005-213854 §II.A fuel head referenced to shroud pressure; thermocouple/instrumentation body text. Exact PDF pagination not verified in extraction",
+      "used_for": "Local supply reference pressure matters; separate gas and outer-surface temperature diagnostics",
+      "limit": "Different valved/venturi/shrouded gasoline apparatus; no transfer of hardware dimensions, fuel setting, thrust or thermal limits",
+      "sha256": "79832e4630d3da7d659ef80b874e5018add7a74b686e95f4dddb0b289b639bbe",
+      "read_utc_date": "2026-10-30"
+    },
+    {
+      "id": "SS-P03",
+      "kind": "primary_manufacturer_extracted_text",
+      "path": "Valveless/C7_Fabrication/04_manufacturing/sources/S01_outokumpu_therma.md",
+      "url": "https://www.outokumpu.com/-/media/files/products/therma/outokumpu_therma_range_datasheet.pdf?revision=93200d98-2917-43cb-928f-031c3b4a53e1&modified=20221122121854",
+      "read_location": "Table14 310S/4845 row/headers; Tables1/2 medium/temperature guidance and embrittlement text. No original PDF page image verification",
+      "used_for": "310S reference density/cp/k conditions and 20-to600/800/1000C secant-alpha endpoint interpretation; manufacturing free-growth table reference",
+      "limit": "Typical/reference physical properties; no purchased-lot or as-welded hot-life certification;1050C air guidance not engine allowable",
+      "sha256": "0079145295e4ddabc54552d65ecc905e977c04958591b9ad5cbe2a2e8f6bca74",
+      "read_utc_date": "2026-10-30"
+    },
+    {
+      "id": "SS-P04",
+      "kind": "primary_manufacturer_archived_excerpt",
+      "path": "Valveless/C5_Integrated_Pulsejet/04_valve_structure/results/source_confirmation/S3_table13_numbered_excerpt.txt",
+      "url": "https://www.outokumpu.com/-/media/from-sharepoint/documents/product/outokumpu-steel-grades-properties-global-standards.pdf",
+      "read_location": "Table13 header and4307 row in numbered text excerpt lines618–628; PDF image not read",
+      "used_for": "Independent replay only of C6 historical304L 20-to100/400C secant-alpha screening arithmetic",
+      "limit": "Not the selected310S candidate; no >400C extrapolation or slider/hot qualification",
+      "sha256": "65d56a11bb502eae20c20ae8ff8b6d39c44376574ed72903abd3e4572d533341",
+      "read_utc_date": "2026-10-30"
+    }
+  ],
+  "internal_read_records": [
+    {
+      "path": "Valveless/C5_Integrated_Pulsejet/shared/parameters.json",
+      "sha256": "abb802ff587a17f38d548d365171625064bcc04f59b475b85d60a0306cccaafa"
+    },
+    {
+      "path": "Valveless/C5_Integrated_Pulsejet/05_combustion_thermal/report_KO.md",
+      "sha256": "95e38e66aea5f46bc8f332f09db876e8b2f24c1b1e97309066fa92aae0864d22"
+    },
+    {
+      "path": "Valveless/C6_Verification/REPORT_KO.md",
+      "sha256": "9b106bf87e2fd5b70af315adb08b49adb3166ea8c1db677a8e6f099474a5fbed"
+    },
+    {
+      "path": "Valveless/C6_Verification/ENERGY_AND_COUPLING_AUDIT_KO.md",
+      "sha256": "3925bf9540dec9f4500ec00f68e70a39140f605a95f500235a7b05dbd72631b3"
+    },
+    {
+      "path": "Valveless/C6_Verification/input_ledger.json",
+      "sha256": "73caed0873d6e3b43d6cdde43c14ed8fb921571649524733b41f5cc27da9a2b7"
+    },
+    {
+      "path": "Shared/C6_Verification/NEXT_INPUTS_KO.md",
+      "sha256": "cf62eb9704aee6e1d70c158cd921eb51150fbfa9b6261f229330950491255a68"
+    },
+    {
+      "path": "Valveless/C7_Fabrication/01_parameters/master.json",
+      "sha256": "8ca402aa73bad6076f3a043d9ae8d182d15407c93b94ac2c8b6397743f480146"
+    },
+    {
+      "path": "Valveless/C7_Fabrication/04_manufacturing/conditional_free_growth.csv",
+      "sha256": "680a882f0df3304027949b3cab4bdd59b29da64b9ffe0c472e93a5cdce582d5f"
+    },
+    {
+      "path": "Valveless/C7_Fabrication/04_manufacturing/procurement_cost_summary.json",
+      "sha256": "bb489e1424438b093db4bc45686320a4ab2425dff346c2bd09b16572f31e800a"
+    }
+  ]
+}

@@ -1,0 +1,70 @@
+{
+  "receipt_id": "PULSE_FULL_THERMAL_CLI_JOINT_BUDGET_BOUND",
+  "recorded_utc": "2026-10-23T16:17:42.370793+00:00",
+  "wall_semantics": "conservative_upper_bound",
+  "joint_wall_lower_bound_s": 0.0,
+  "lower_bound_reason": "no complete process timer retained; zero is safe, file-write spans are deliberately not treated as runtime",
+  "joint_wall_upper_bound_s": 109.97653079032898,
+  "start_anchor": {
+    "path": "Valveless/C6_Verification/logs/thermal_full_p5_recomputed.log",
+    "stat_birthtime_floor_UTC": "2026-10-23T15:35:07+00:00",
+    "reason": "shell redirection created this log before first thermal Python CLI; integer-second floor is conservative"
+  },
+  "end_anchor": {
+    "path": "Valveless/C6_Verification/logs/native_restart_segment1_qoi.log",
+    "mtime_UTC": "2026-10-23T15:36:56.976531+00:00",
+    "sha256": "6eea2d7ef425a4d80027fb02f6b905f4f81a0f7ac43854b00ead243265f34cf2",
+    "reason": "subsequent completed native-QOI replay output after both sequential thermal CLIs had returned exit0"
+  },
+  "budget_rule": "book this one joint upper bound once across both engines, never twice; includes idle/other work between anchors and is not actual solver CPU or wall time",
+  "commands": [
+    {
+      "engine": "Valveless",
+      "command": "OMP_NUM_THREADS=1 OPENBLAS_NUM_THREADS=1 MKL_NUM_THREADS=1 python Valveless/C5_Integrated_Pulsejet/05_combustion_thermal/combustion_thermal_model.py --parameters Valveless/C5_Integrated_Pulsejet/shared/parameters.json --acoustic-dir Valveless/C5_Integrated_Pulsejet/02_system/results --acoustic-code Valveless/C5_Integrated_Pulsejet/02_system/acoustic_network.py --out Valveless/C6_Verification/postprocess/thermal_full_p5_recomputed > Valveless/C6_Verification/logs/thermal_full_p5_recomputed.log 2>&1",
+      "execution": "COMPLETED",
+      "exit_code": 0,
+      "manifest_path": "Valveless/C6_Verification/postprocess/thermal_full_p5_recomputed/run_manifest.json",
+      "manifest_sha256": "bc1ddf3e1362439892c55149892c8d70e843f75529cd109409c60680c3875866",
+      "log_sha256": "7e536caed61f51d387cfa56efbd6b40d97f746c9bc1dfde675b1e0eaeca150ba",
+      "created_UTC": "2026-10-23T15:35:08.043097+00:00",
+      "wall_s": null,
+      "peak_RSS_MiB": null,
+      "reason_missing_timer": "original CLI manifest has no monotonic start/end or RSS; no exact duration is reconstructed from write spans",
+      "new_additional_execution": true,
+      "included_in_initial_aggregate": false,
+      "scope": "243 chemical +729 wall +6561 source-budget combinations; initial aggregate already includes separate2-candidate scalar subset"
+    },
+    {
+      "engine": "Valved",
+      "command": "OMP_NUM_THREADS=1 OPENBLAS_NUM_THREADS=1 MKL_NUM_THREADS=1 python Valved/C5_Integrated_Pulsejet/05_combustion_thermal/combustion_thermal_model.py --parameters Valved/C5_Integrated_Pulsejet/shared/parameters.json --acoustic-dir Valved/C5_Integrated_Pulsejet/02_system/results --acoustic-code Valved/C5_Integrated_Pulsejet/02_system/acoustic_network.py --out Valved/C6_Verification/postprocess/thermal_full_p5_recomputed > Valved/C6_Verification/logs/thermal_full_p5_recomputed.log 2>&1",
+      "execution": "COMPLETED",
+      "exit_code": 0,
+      "manifest_path": "Valved/C6_Verification/postprocess/thermal_full_p5_recomputed/run_manifest.json",
+      "manifest_sha256": "4821e46980363dad3a7c8d8e9dbf9ee2cf317570ffac83cf10808fc95d2ec151",
+      "log_sha256": "d0904d4dfb5312332a5195bd2acc3c82e1c85578525df351ea6e67895ad2df09",
+      "created_UTC": "2026-10-23T15:35:15.828240+00:00",
+      "wall_s": null,
+      "peak_RSS_MiB": null,
+      "reason_missing_timer": "original CLI manifest has no monotonic start/end or RSS; no exact duration is reconstructed from write spans",
+      "new_additional_execution": true,
+      "included_in_initial_aggregate": false,
+      "scope": "243 chemical +729 wall +6561 source-budget combinations; initial aggregate already includes separate2-candidate scalar subset"
+    }
+  ],
+  "matched_cold_1d_separate": {
+    "Valveless": {
+      "wall_s": 4.327388070007146,
+      "timing_scope": "monotonic numerical construction+simulation+comparison section; excludes interpreter/module startup",
+      "process_peak_RSS_KiB": 177772,
+      "manifest_path": "Valveless/C6_Verification/postprocess/matched_cold_1d/execution_manifest.json",
+      "manifest_sha256": "91611eb35344fbf6ddfc7b2bc85e481c80c9d674d887ff90b8749a3d6c77e1be"
+    },
+    "Valved": {
+      "wall_s": 3.2649343619996216,
+      "timing_scope": "monotonic numerical construction+simulation+comparison section; excludes interpreter/module startup",
+      "process_peak_RSS_KiB": 175404,
+      "manifest_path": "Valved/C6_Verification/postprocess/matched_cold_1d/execution_manifest.json",
+      "manifest_sha256": "5f2dd25e471f81dcf052cde8e9f40f579a2a3e67a07fc0761c48c23cd57a9226"
+    }
+  }
+}

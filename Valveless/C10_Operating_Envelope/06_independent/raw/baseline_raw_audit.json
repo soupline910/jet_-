@@ -1,0 +1,2012 @@
+{
+  "schema": "C10-independent-baseline-raw-audit-v1",
+  "utc": "2026-10-31T06:42:59.071956+00:00",
+  "implementation_sha256": "38179643e8757ee8e09e87ffc05d8299a055642beefd4ddeb87d52f0ef598f9b",
+  "primary_functions_imported": false,
+  "inputs": {
+    "baseline_sha256": "dd034e993d76d872c12716ab8db47c9b2894287470aaa787b67c66686fef41ea",
+    "common_sha256": "97d609dc57f54d1a244efed78118b35069c32d69d47b9ec2ad329d8c0e346434",
+    "C9_intervals_sha256": "06e8f198450930c5935e72423478a0458e202d671200fcf187e20740e7681a9d",
+    "C9_targeted_raw_sha256": "8fea2bce759fba20da184de09d5c780f985563c5c996e2501d4324b443657e6d"
+  },
+  "baseline_hashes": [
+    {
+      "path": "Valveless/C7_Fabrication/01_parameters/master.json",
+      "expected_sha256": "8ca402aa73bad6076f3a043d9ae8d182d15407c93b94ac2c8b6397743f480146",
+      "actual_sha256": "8ca402aa73bad6076f3a043d9ae8d182d15407c93b94ac2c8b6397743f480146"
+    },
+    {
+      "path": "Valveless/C9_Component_Selection/REPORT_KO.md",
+      "expected_sha256": "0970ee751082cb209359232f26f8a48df17241f1c3066dad26d3515acfd18be4",
+      "actual_sha256": "0970ee751082cb209359232f26f8a48df17241f1c3066dad26d3515acfd18be4"
+    },
+    {
+      "path": "Valveless/C9_Component_Selection/07_release/RELEASE_STATUS.json",
+      "expected_sha256": "05285da6c8ff01d80ff15f92ca2afa87c7067ffb31f26449ebec95297c55a711",
+      "actual_sha256": "05285da6c8ff01d80ff15f92ca2afa87c7067ffb31f26449ebec95297c55a711"
+    },
+    {
+      "path": "Valveless/C9_Component_Selection/07_release/ARTIFACT_MANIFEST.json",
+      "expected_sha256": "43dce1552b9d131fddfd14048b6d8a46763a06864bdc699166e6855295469d7d",
+      "actual_sha256": "43dce1552b9d131fddfd14048b6d8a46763a06864bdc699166e6855295469d7d"
+    },
+    {
+      "path": "Valveless/C9_Component_Selection/07_release/C9_Component_Selection_Full.zip",
+      "expected_sha256": "c358cc0c7e4defb54b8a44c60c38f34d90b98c678ffd2a87163b3a157c9225ed",
+      "actual_sha256": "c358cc0c7e4defb54b8a44c60c38f34d90b98c678ffd2a87163b3a157c9225ed"
+    },
+    {
+      "path": "Valveless/C9_Component_Selection/01_injector_catalog/air_curves.json",
+      "expected_sha256": "2e6fa29d7f123d22a6d0540debd340658dd3170e046d0b9afa9806cb370b5f86",
+      "actual_sha256": "2e6fa29d7f123d22a6d0540debd340658dd3170e046d0b9afa9806cb370b5f86"
+    }
+  ],
+  "actual_missing_inputs": {
+    "actual_fuel_composition": null,
+    "actual_required_fuel_kg_s": null,
+    "actual_chamber_pressure_trace": null,
+    "actual_hot_gas_temperature_trace": null,
+    "actual_tip_metal_temperature_trace": null
+  },
+  "geometry": {
+    "segments": [
+      {
+        "name": "chamber",
+        "part_id": "P001",
+        "L_m": 0.3,
+        "r0_m": 0.056,
+        "r1_m": 0.056,
+        "volume_m3": 0.0029556103684972774
+      },
+      {
+        "name": "rear_transition",
+        "part_id": "P002",
+        "L_m": 0.045,
+        "r0_m": 0.029500000000000002,
+        "r1_m": 0.056,
+        "volume_m3": 0.00026663874948261673
+      },
+      {
+        "name": "return_bend",
+        "part_id": "P003",
+        "L_m": 0.2827433388230814,
+        "r0_m": 0.029500000000000002,
+        "r1_m": 0.029500000000000002,
+        "volume_m3": 0.0007730120907043212
+      },
+      {
+        "name": "tail",
+        "part_id": "P004",
+        "L_m": 1.2750000000000001,
+        "r0_m": 0.029500000000000002,
+        "r1_m": 0.029500000000000002,
+        "volume_m3": 0.0034858130336528105
+      },
+      {
+        "name": "intake_transition",
+        "part_id": "P005",
+        "L_m": 0.07,
+        "r0_m": 0.056,
+        "r1_m": 0.0195,
+        "volume_m3": 0.0003378023680711206
+      },
+      {
+        "name": "intake_straight",
+        "part_id": "P006",
+        "L_m": 0.18,
+        "r0_m": 0.0195,
+        "r1_m": 0.0195,
+        "volume_m3": 0.0002150263091749534
+      }
+    ],
+    "main_path_volume_m3": 0.0080339029195831,
+    "main_path_centerline_length_m": 2.1527433388230817,
+    "intake_mouth_area_m2": 0.001194590606527519,
+    "tail_mouth_area_m2": 0.002733971006786518,
+    "scope": "Nominal main-path geometry, bend represented by arc length; no modal/flow amplitude inference; cold capped service stub excluded"
+  },
+  "C9_intervals": {
+    "valid": {
+      "B-28-SS": [
+        0.16025454288602367,
+        0.3690814768511911
+      ],
+      "B-39-SS": [
+        0.3094585805080226,
+        0.7206873205265899
+      ],
+      "B-47-SS": [
+        0.4469262523609674,
+        1.0007614982928328
+      ],
+      "B-55-SS": [
+        0.6327669562666596,
+        1.36941437206955
+      ]
+    },
+    "eligible_union": [
+      [
+        0.16025454288602367,
+        1.36941437206955
+      ]
+    ],
+    "minimum_preserving_sets": [
+      [
+        "B-28-SS",
+        "B-39-SS",
+        "B-55-SS"
+      ]
+    ],
+    "all_subsets": [
+      {
+        "skus": [
+          "B-28-SS"
+        ],
+        "union_g_s": [
+          [
+            0.16025454288602367,
+            0.3690814768511911
+          ]
+        ],
+        "preserves_eligible_union": false,
+        "covers_original_0p15_to1p5": false
+      },
+      {
+        "skus": [
+          "B-39-SS"
+        ],
+        "union_g_s": [
+          [
+            0.3094585805080226,
+            0.7206873205265899
+          ]
+        ],
+        "preserves_eligible_union": false,
+        "covers_original_0p15_to1p5": false
+      },
+      {
+        "skus": [
+          "B-47-SS"
+        ],
+        "union_g_s": [
+          [
+            0.4469262523609674,
+            1.0007614982928328
+          ]
+        ],
+        "preserves_eligible_union": false,
+        "covers_original_0p15_to1p5": false
+      },
+      {
+        "skus": [
+          "B-55-SS"
+        ],
+        "union_g_s": [
+          [
+            0.6327669562666596,
+            1.36941437206955
+          ]
+        ],
+        "preserves_eligible_union": false,
+        "covers_original_0p15_to1p5": false
+      },
+      {
+        "skus": [
+          "B-28-SS",
+          "B-39-SS"
+        ],
+        "union_g_s": [
+          [
+            0.16025454288602367,
+            0.7206873205265899
+          ]
+        ],
+        "preserves_eligible_union": false,
+        "covers_original_0p15_to1p5": false
+      },
+      {
+        "skus": [
+          "B-28-SS",
+          "B-47-SS"
+        ],
+        "union_g_s": [
+          [
+            0.16025454288602367,
+            0.3690814768511911
+          ],
+          [
+            0.4469262523609674,
+            1.0007614982928328
+          ]
+        ],
+        "preserves_eligible_union": false,
+        "covers_original_0p15_to1p5": false
+      },
+      {
+        "skus": [
+          "B-28-SS",
+          "B-55-SS"
+        ],
+        "union_g_s": [
+          [
+            0.16025454288602367,
+            0.3690814768511911
+          ],
+          [
+            0.6327669562666596,
+            1.36941437206955
+          ]
+        ],
+        "preserves_eligible_union": false,
+        "covers_original_0p15_to1p5": false
+      },
+      {
+        "skus": [
+          "B-39-SS",
+          "B-47-SS"
+        ],
+        "union_g_s": [
+          [
+            0.3094585805080226,
+            1.0007614982928328
+          ]
+        ],
+        "preserves_eligible_union": false,
+        "covers_original_0p15_to1p5": false
+      },
+      {
+        "skus": [
+          "B-39-SS",
+          "B-55-SS"
+        ],
+        "union_g_s": [
+          [
+            0.3094585805080226,
+            1.36941437206955
+          ]
+        ],
+        "preserves_eligible_union": false,
+        "covers_original_0p15_to1p5": false
+      },
+      {
+        "skus": [
+          "B-47-SS",
+          "B-55-SS"
+        ],
+        "union_g_s": [
+          [
+            0.4469262523609674,
+            1.36941437206955
+          ]
+        ],
+        "preserves_eligible_union": false,
+        "covers_original_0p15_to1p5": false
+      },
+      {
+        "skus": [
+          "B-28-SS",
+          "B-39-SS",
+          "B-47-SS"
+        ],
+        "union_g_s": [
+          [
+            0.16025454288602367,
+            1.0007614982928328
+          ]
+        ],
+        "preserves_eligible_union": false,
+        "covers_original_0p15_to1p5": false
+      },
+      {
+        "skus": [
+          "B-28-SS",
+          "B-39-SS",
+          "B-55-SS"
+        ],
+        "union_g_s": [
+          [
+            0.16025454288602367,
+            1.36941437206955
+          ]
+        ],
+        "preserves_eligible_union": true,
+        "covers_original_0p15_to1p5": false
+      },
+      {
+        "skus": [
+          "B-28-SS",
+          "B-47-SS",
+          "B-55-SS"
+        ],
+        "union_g_s": [
+          [
+            0.16025454288602367,
+            0.3690814768511911
+          ],
+          [
+            0.4469262523609674,
+            1.36941437206955
+          ]
+        ],
+        "preserves_eligible_union": false,
+        "covers_original_0p15_to1p5": false
+      },
+      {
+        "skus": [
+          "B-39-SS",
+          "B-47-SS",
+          "B-55-SS"
+        ],
+        "union_g_s": [
+          [
+            0.3094585805080226,
+            1.36941437206955
+          ]
+        ],
+        "preserves_eligible_union": false,
+        "covers_original_0p15_to1p5": false
+      },
+      {
+        "skus": [
+          "B-28-SS",
+          "B-39-SS",
+          "B-47-SS",
+          "B-55-SS"
+        ],
+        "union_g_s": [
+          [
+            0.16025454288602367,
+            1.36941437206955
+          ]
+        ],
+        "preserves_eligible_union": true,
+        "covers_original_0p15_to1p5": false
+      }
+    ],
+    "original_range_result": "FAIL_RETAINED",
+    "scope": "Finite72scenario tunable-setting intervals; not fixed-setting or actual demand guarantee"
+  },
+  "source_lineage": [
+    {
+      "source_id": "P02",
+      "url": "https://catalog.okeefecontrols.com/viewitems/precision-metal-orifices-npt-connections/precision-metal-orifices-npt-hex-nipple?pagenum=2&pagesize=25",
+      "scope": "saved extraction + saved connector wrapper",
+      "page_text": {
+        "path": "evidence/pages/okeefe_price_page2.md",
+        "actual_sha256": "fa344b669e51acec610b0b4bc95f1f0229f2c5c923c54fff592b6f2a79d5a221",
+        "expected_sha256": "fa344b669e51acec610b0b4bc95f1f0229f2c5c923c54fff592b6f2a79d5a221"
+      },
+      "raw_tool_response": {
+        "path": "evidence/raw/typeb_prices.json",
+        "actual_sha256": "a61752478a8e827c1f48283728c2b4c690cf467839c3a2c6bf0dbcfbc76c10b9",
+        "expected_sha256": "a61752478a8e827c1f48283728c2b4c690cf467839c3a2c6bf0dbcfbc76c10b9"
+      }
+    },
+    {
+      "source_id": "P03",
+      "url": "https://catalog.okeefecontrols.com/viewitems/precision-metal-orifices-npt-connections/precision-metal-orifices-npt-hex-nipple?pagenum=3&pagesize=25",
+      "scope": "saved extraction + saved connector wrapper",
+      "page_text": {
+        "path": "evidence/pages/okeefe_price_page3.md",
+        "actual_sha256": "1c8dceb68b7a31c16355baba669d847d6c44e4fcaff5cafcc0b5e30d6d8f09b9",
+        "expected_sha256": "1c8dceb68b7a31c16355baba669d847d6c44e4fcaff5cafcc0b5e30d6d8f09b9"
+      },
+      "raw_tool_response": {
+        "path": "evidence/raw/typeb_prices.json",
+        "actual_sha256": "a61752478a8e827c1f48283728c2b4c690cf467839c3a2c6bf0dbcfbc76c10b9",
+        "expected_sha256": "a61752478a8e827c1f48283728c2b4c690cf467839c3a2c6bf0dbcfbc76c10b9"
+      }
+    },
+    {
+      "source_id": "P04",
+      "url": "https://catalog.okeefecontrols.com/viewitems/precision-metal-orifices-npt-connections/precision-metal-orifices-npt-hex-nipple?pagenum=4&pagesize=25",
+      "scope": "saved extraction + saved connector wrapper",
+      "page_text": {
+        "path": "evidence/pages/okeefe_price_page4.md",
+        "actual_sha256": "4128f9b26edb0d205c5a9f72c2cad0c6db3db1221d38bef81b42d985b7f62bbe",
+        "expected_sha256": "4128f9b26edb0d205c5a9f72c2cad0c6db3db1221d38bef81b42d985b7f62bbe"
+      },
+      "raw_tool_response": {
+        "path": "evidence/raw/typeb_prices.json",
+        "actual_sha256": "a61752478a8e827c1f48283728c2b4c690cf467839c3a2c6bf0dbcfbc76c10b9",
+        "expected_sha256": "a61752478a8e827c1f48283728c2b4c690cf467839c3a2c6bf0dbcfbc76c10b9"
+      }
+    },
+    {
+      "source_id": "B01",
+      "url": "https://catalog.okeefecontrols.com/item/precision-metal-orifices-npt-connections/precision-metal-orifices-npt-hex-nipple/b-20-ss",
+      "scope": "saved extraction + saved connector wrapper",
+      "page_text": {
+        "path": "evidence/pages/okeefe_b-20-ss.md",
+        "actual_sha256": "937d7d62d476d55a10fe1eafdc02b6ae8c4bb5227ad9352c7792243e93873eda",
+        "expected_sha256": "937d7d62d476d55a10fe1eafdc02b6ae8c4bb5227ad9352c7792243e93873eda"
+      },
+      "raw_tool_response": {
+        "path": "evidence/raw/typeb_per_bore_fetch.json",
+        "actual_sha256": "9ea055f0982c318cc9cb6a7cb92d955a2538211e2b9550284363948a4bf6207c",
+        "expected_sha256": "9ea055f0982c318cc9cb6a7cb92d955a2538211e2b9550284363948a4bf6207c"
+      }
+    },
+    {
+      "source_id": "B02",
+      "url": "https://catalog.okeefecontrols.com/item/precision-metal-orifices-npt-connections/precision-metal-orifices-npt-hex-nipple/b-28-ss",
+      "scope": "saved extraction + saved connector wrapper",
+      "page_text": {
+        "path": "evidence/pages/okeefe_b-28-ss.md",
+        "actual_sha256": "956ce8937939d3a64b338909e2c48c1d94921c2d42f8c50cebcaedd474e2ef62",
+        "expected_sha256": "956ce8937939d3a64b338909e2c48c1d94921c2d42f8c50cebcaedd474e2ef62"
+      },
+      "raw_tool_response": {
+        "path": "evidence/raw/typeb_per_bore_fetch.json",
+        "actual_sha256": "9ea055f0982c318cc9cb6a7cb92d955a2538211e2b9550284363948a4bf6207c",
+        "expected_sha256": "9ea055f0982c318cc9cb6a7cb92d955a2538211e2b9550284363948a4bf6207c"
+      }
+    },
+    {
+      "source_id": "B03",
+      "url": "https://catalog.okeefecontrols.com/item/precision-metal-orifices-npt-connections/precision-metal-orifices-npt-hex-nipple/b-39-ss",
+      "scope": "saved extraction + saved connector wrapper",
+      "page_text": {
+        "path": "evidence/pages/okeefe_b-39-ss.md",
+        "actual_sha256": "371721ee996b8707a1d4c72d4bc1ef7d2f633d3e0bde59261e69a445fc3636de",
+        "expected_sha256": "371721ee996b8707a1d4c72d4bc1ef7d2f633d3e0bde59261e69a445fc3636de"
+      },
+      "raw_tool_response": {
+        "path": "evidence/raw/typeb_per_bore_fetch.json",
+        "actual_sha256": "9ea055f0982c318cc9cb6a7cb92d955a2538211e2b9550284363948a4bf6207c",
+        "expected_sha256": "9ea055f0982c318cc9cb6a7cb92d955a2538211e2b9550284363948a4bf6207c"
+      }
+    },
+    {
+      "source_id": "B04",
+      "url": "https://catalog.okeefecontrols.com/item/precision-metal-orifices-npt-connections/precision-metal-orifices-npt-hex-nipple/b-47-ss",
+      "scope": "saved extraction + saved connector wrapper",
+      "page_text": {
+        "path": "evidence/pages/okeefe_b-47-ss.md",
+        "actual_sha256": "89a4b6d75873a8ef134cdbd07c6b5585002a397f2d16f815ab47e8a0942bd858",
+        "expected_sha256": "89a4b6d75873a8ef134cdbd07c6b5585002a397f2d16f815ab47e8a0942bd858"
+      },
+      "raw_tool_response": {
+        "path": "evidence/raw/typeb_per_bore_fetch.json",
+        "actual_sha256": "9ea055f0982c318cc9cb6a7cb92d955a2538211e2b9550284363948a4bf6207c",
+        "expected_sha256": "9ea055f0982c318cc9cb6a7cb92d955a2538211e2b9550284363948a4bf6207c"
+      }
+    },
+    {
+      "source_id": "B05",
+      "url": "https://catalog.okeefecontrols.com/item/precision-metal-orifices-npt-connections/precision-metal-orifices-npt-hex-nipple/b-55-ss",
+      "scope": "saved extraction + saved connector wrapper",
+      "page_text": {
+        "path": "evidence/pages/okeefe_b-55-ss.md",
+        "actual_sha256": "880add9f3a31b9bdde695cbc94035b5d74a73be7cee738f28f8afe0d9543155a",
+        "expected_sha256": "880add9f3a31b9bdde695cbc94035b5d74a73be7cee738f28f8afe0d9543155a"
+      },
+      "raw_tool_response": {
+        "path": "evidence/raw/typeb_per_bore_fetch.json",
+        "actual_sha256": "9ea055f0982c318cc9cb6a7cb92d955a2538211e2b9550284363948a4bf6207c",
+        "expected_sha256": "9ea055f0982c318cc9cb6a7cb92d955a2538211e2b9550284363948a4bf6207c"
+      }
+    },
+    {
+      "source_id": "G01",
+      "url": "https://www.okeefecontrols.com/wp-content/uploads/TechBrief-GAS-FLOW-5.18.19.pdf",
+      "scope": "saved extraction + saved connector wrapper",
+      "page_text": {
+        "path": "evidence/pages/okeefe_gas_technical.md",
+        "actual_sha256": "72ba89385e1ad73dc8d7111f50db7c9ab7996c7f58667ec366b77270fd5abf8a",
+        "expected_sha256": "72ba89385e1ad73dc8d7111f50db7c9ab7996c7f58667ec366b77270fd5abf8a"
+      },
+      "raw_tool_response": {
+        "path": "evidence/raw/okeefe_gas_refetch.json",
+        "actual_sha256": "0896b68c06cad506128e2cfa860843203c937615aeef2875226b27aac0a64478",
+        "expected_sha256": "0896b68c06cad506128e2cfa860843203c937615aeef2875226b27aac0a64478"
+      }
+    },
+    {
+      "source_id": "F01",
+      "url": "https://bullfinch-gas.co.uk/download/catalogue-and-leaflets/2-bullfinch-catalogue-size-4-9mb/file",
+      "scope": "saved extraction + saved connector wrapper",
+      "page_text": {
+        "path": "evidence/pages/bullfinch_catalog.md",
+        "actual_sha256": "3ecaad35986cb8bc545218860634c621d83348c2d8c54aa6e9496f24a2034c59",
+        "expected_sha256": "3ecaad35986cb8bc545218860634c621d83348c2d8c54aa6e9496f24a2034c59"
+      },
+      "raw_tool_response": {
+        "path": "evidence/raw/bullfinch_catalog_fetch.json",
+        "actual_sha256": "4540d6223ecb8580bf79227773ab9f05ec56ecdcb9ad800395f4f2c39cea58a8",
+        "expected_sha256": "4540d6223ecb8580bf79227773ab9f05ec56ecdcb9ad800395f4f2c39cea58a8"
+      }
+    },
+    {
+      "source_id": "F03",
+      "url": "https://bullfinch-gas.co.uk/download/spare-parts-leaflets/22-1210-1270-burners-spares-leaflet/file",
+      "scope": "saved extraction + saved connector wrapper",
+      "page_text": {
+        "path": "evidence/pages/bullfinch_standard_spares.md",
+        "actual_sha256": "f50de5496a8d79ba55416930d08638c46335593d228f43b3e400a5c9f8707402",
+        "expected_sha256": "f50de5496a8d79ba55416930d08638c46335593d228f43b3e400a5c9f8707402"
+      },
+      "raw_tool_response": {
+        "path": "evidence/raw/bullfinch_primary_fetch.json",
+        "actual_sha256": "dea5f330c62f868616289df18c70698da974b9c5491600b9d338c1dee8d99410",
+        "expected_sha256": "dea5f330c62f868616289df18c70698da974b9c5491600b9d338c1dee8d99410"
+      }
+    },
+    {
+      "source_id": "F02",
+      "url": "https://bullfinch-gas.co.uk/blowtorches/standard-blowtorches",
+      "scope": "saved extraction + saved connector wrapper",
+      "page_text": {
+        "path": "evidence/pages/bullfinch_standard_torches.md",
+        "actual_sha256": "6e523b11b77c274b7b737aed24670c358013869e4f1b3caca451a1b9eb1f0259",
+        "expected_sha256": "6e523b11b77c274b7b737aed24670c358013869e4f1b3caca451a1b9eb1f0259"
+      },
+      "raw_tool_response": {
+        "path": "evidence/raw/bullfinch_primary_fetch.json",
+        "actual_sha256": "dea5f330c62f868616289df18c70698da974b9c5491600b9d338c1dee8d99410",
+        "expected_sha256": "dea5f330c62f868616289df18c70698da974b9c5491600b9d338c1dee8d99410"
+      }
+    },
+    {
+      "source_id": "F04",
+      "url": "https://bullfinch-gas.co.uk/spares",
+      "scope": "saved extraction + saved connector wrapper",
+      "page_text": {
+        "path": "evidence/pages/bullfinch_spares_prices.md",
+        "actual_sha256": "bf0f8a8cf3d31afdd159ad2705e348f8554c0d198854eb8ff22df20e803877ab",
+        "expected_sha256": "bf0f8a8cf3d31afdd159ad2705e348f8554c0d198854eb8ff22df20e803877ab"
+      },
+      "raw_tool_response": {
+        "path": "evidence/raw/bullfinch_primary_fetch.json",
+        "actual_sha256": "dea5f330c62f868616289df18c70698da974b9c5491600b9d338c1dee8d99410",
+        "expected_sha256": "dea5f330c62f868616289df18c70698da974b9c5491600b9d338c1dee8d99410"
+      }
+    },
+    {
+      "source_id": "A02",
+      "url": "https://amalcarb.co.uk/downloadfiles/amal/amal_gas_injectors.pdf",
+      "scope": "saved extraction + saved connector wrapper",
+      "page_text": {
+        "path": "evidence/pages/amal_old_pdf_redirect.md",
+        "actual_sha256": "7b348448dba5ae51b61854326c649455447d1380c9ae2da077318461732ee196",
+        "expected_sha256": "7b348448dba5ae51b61854326c649455447d1380c9ae2da077318461732ee196"
+      },
+      "raw_tool_response": {
+        "path": "evidence/raw/amal_primary_fetch.json",
+        "actual_sha256": "5e00d814b4f8efb366a438abed1f8161c946dc39869763e069cd1efdd7953b89",
+        "expected_sha256": "5e00d814b4f8efb366a438abed1f8161c946dc39869763e069cd1efdd7953b89"
+      }
+    },
+    {
+      "source_id": "A03",
+      "url": "https://amalcarb.co.uk/amal-gas-injectors/gas-jets.html",
+      "scope": "saved extraction + saved connector wrapper",
+      "page_text": {
+        "path": "evidence/pages/amal_jet_categories.md",
+        "actual_sha256": "47427d65cc6c35ccd8d7a795af244a26767ad14614d48098e681411b10d1caac",
+        "expected_sha256": "47427d65cc6c35ccd8d7a795af244a26767ad14614d48098e681411b10d1caac"
+      },
+      "raw_tool_response": {
+        "path": "evidence/raw/amal_primary_fetch.json",
+        "actual_sha256": "5e00d814b4f8efb366a438abed1f8161c946dc39869763e069cd1efdd7953b89",
+        "expected_sha256": "5e00d814b4f8efb366a438abed1f8161c946dc39869763e069cd1efdd7953b89"
+      }
+    },
+    {
+      "source_id": "A01",
+      "url": "https://amalcarb.co.uk/technical/amal-atmospheric-injectors",
+      "scope": "saved extraction + saved connector wrapper",
+      "page_text": {
+        "path": "evidence/pages/amal_technical.md",
+        "actual_sha256": "4f5802765e2b8ac633edcc2c359dcd3f6254db121c96b9a339091a797de8cd8e",
+        "expected_sha256": "4f5802765e2b8ac633edcc2c359dcd3f6254db121c96b9a339091a797de8cd8e"
+      },
+      "raw_tool_response": {
+        "path": "evidence/raw/amal_primary_fetch.json",
+        "actual_sha256": "5e00d814b4f8efb366a438abed1f8161c946dc39869763e069cd1efdd7953b89",
+        "expected_sha256": "5e00d814b4f8efb366a438abed1f8161c946dc39869763e069cd1efdd7953b89"
+      }
+    },
+    {
+      "source_id": "A04",
+      "url": "https://amalcarb.co.uk/amal-gas-injectors/propane-injectors/3-4-injector-propane-gas-short-choke.html",
+      "scope": "saved extraction + saved connector wrapper",
+      "page_text": {
+        "path": "evidence/pages/amal_354_27PSC.md",
+        "actual_sha256": "d92a8db39517ee32fb1102bed10e47fa0e0b1cae8c5a73d523ab778ad2cb8ef2",
+        "expected_sha256": "d92a8db39517ee32fb1102bed10e47fa0e0b1cae8c5a73d523ab778ad2cb8ef2"
+      },
+      "raw_tool_response": {
+        "path": "evidence/raw/amal_exact_fetch.json",
+        "actual_sha256": "1fda884c9f772fd6c47f649667c532d885d4625f92cedc2685bda19c0ea9a77a",
+        "expected_sha256": "1fda884c9f772fd6c47f649667c532d885d4625f92cedc2685bda19c0ea9a77a"
+      }
+    },
+    {
+      "source_id": "A05",
+      "url": "https://amalcarb.co.uk/amal-gas-injectors/gas-jets/187-series.html",
+      "scope": "saved extraction + saved connector wrapper",
+      "page_text": {
+        "path": "evidence/pages/amal_187_series.md",
+        "actual_sha256": "24d3bb7e9789174c45efc7bf5726cebc68bc1bd70eaf204033759d7179bc2a0b",
+        "expected_sha256": "24d3bb7e9789174c45efc7bf5726cebc68bc1bd70eaf204033759d7179bc2a0b"
+      },
+      "raw_tool_response": {
+        "path": "evidence/raw/amal_exact_fetch.json",
+        "actual_sha256": "1fda884c9f772fd6c47f649667c532d885d4625f92cedc2685bda19c0ea9a77a",
+        "expected_sha256": "1fda884c9f772fd6c47f649667c532d885d4625f92cedc2685bda19c0ea9a77a"
+      }
+    },
+    {
+      "source_id": "A06",
+      "url": "https://amalcarb.co.uk/amal-gas-injectors/gas-jets/357-series.html",
+      "scope": "saved extraction + saved connector wrapper",
+      "page_text": {
+        "path": "evidence/pages/amal_357_series.md",
+        "actual_sha256": "f7a84e5bc3d66babb0443832652a9337eb4ed2c0ef46d1075cc06fc66f6c0286",
+        "expected_sha256": "f7a84e5bc3d66babb0443832652a9337eb4ed2c0ef46d1075cc06fc66f6c0286"
+      },
+      "raw_tool_response": {
+        "path": "evidence/raw/amal_exact_fetch.json",
+        "actual_sha256": "1fda884c9f772fd6c47f649667c532d885d4625f92cedc2685bda19c0ea9a77a",
+        "expected_sha256": "1fda884c9f772fd6c47f649667c532d885d4625f92cedc2685bda19c0ea9a77a"
+      }
+    },
+    {
+      "source_id": "A07",
+      "url": "https://amalcarb.co.uk/amal-gas-injectors/gas-jets/357-series/gas-jet-55cc-1-8-bsp-thread.html",
+      "scope": "saved extraction + saved connector wrapper",
+      "page_text": {
+        "path": "evidence/pages/amal_357_003_55.md",
+        "actual_sha256": "99fc93d1f1d7839f747ddaf765c76957f72e8e97bb75d732b66b1752ed69503d",
+        "expected_sha256": "99fc93d1f1d7839f747ddaf765c76957f72e8e97bb75d732b66b1752ed69503d"
+      },
+      "raw_tool_response": {
+        "path": "evidence/raw/amal_55_exact_fetch.json",
+        "actual_sha256": "608983701872d8a1473de776f989e63bf6f07179b1cf6e25c6de934db6eca0bf",
+        "expected_sha256": "608983701872d8a1473de776f989e63bf6f07179b1cf6e25c6de934db6eca0bf"
+      }
+    },
+    {
+      "source_id": "H01",
+      "url": "https://sievert.se/en/products/gas-and-control-systems/pressure-regulation-devices/adjustable-pressure-regulators/",
+      "page": "02_supply_hardware/evidence/pages/H01.md",
+      "expected_sha256": "2ea1e10949f3213a59b86365541011de06c3078de422ca58a57d80ee3d426316",
+      "actual_sha256": "2ea1e10949f3213a59b86365541011de06c3078de422ca58a57d80ee3d426316",
+      "raw_wrapper_current_sha256": "24a397a07a8f1ce06096f2b0b85670b2b923906da2d591ce1160999a99606666",
+      "scope": "saved extracted text; hardware ledger does not declare an original-document byte hash"
+    },
+    {
+      "source_id": "H02",
+      "url": "https://cnu604.saas.contentserv.com/admin/ImageServer.php?ID=4aedba367660%40cnu604&download=true&downloadname=Regulator+instruction.pdf&rand=2ec1cc5dc643069a258e1862b6f9c6f9",
+      "page": "02_supply_hardware/evidence/pages/H02.md",
+      "expected_sha256": "754df25989fc20630ebffd468201d96eb6e332f5d3d5fb70d7b1c80bb7fd9df3",
+      "actual_sha256": "754df25989fc20630ebffd468201d96eb6e332f5d3d5fb70d7b1c80bb7fd9df3",
+      "raw_wrapper_current_sha256": "698bcbd810f5e1aa2e4dbb97943114f55aa3b54731cf7002c0db29b771b54fe8",
+      "scope": "saved extracted text; hardware ledger does not declare an original-document byte hash"
+    },
+    {
+      "source_id": "H03",
+      "url": "https://gok.pl/produkt/reduktor-12-kg-h-05-4-bar-kombi-x-3-8-lh-kn-z-man/",
+      "page": "02_supply_hardware/evidence/pages/H03.md",
+      "expected_sha256": "f0257e2af843feca3e0dbbc136414e896a99905c96256648aead8de8d9fa19a3",
+      "actual_sha256": "f0257e2af843feca3e0dbbc136414e896a99905c96256648aead8de8d9fa19a3",
+      "raw_wrapper_current_sha256": "2cd7cd8fe50ae284110a790b965ed9c75a985aa5af627e9693df552c868adfb2",
+      "scope": "saved extracted text; hardware ledger does not declare an original-document byte hash"
+    },
+    {
+      "source_id": "H04",
+      "url": "https://www.gok.de/media/9b/71/1e/1714740522/0157350_DRG_DE.pdf?ts=1777339637",
+      "page": "02_supply_hardware/evidence/pages/H04.md",
+      "expected_sha256": "428f63214e0e45cef473adc8fa467f64a8a83755f0bd5bb07c187b923393a77d",
+      "actual_sha256": "428f63214e0e45cef473adc8fa467f64a8a83755f0bd5bb07c187b923393a77d",
+      "raw_wrapper_current_sha256": "09d25758a1a560868d9737074141d404e19452b70ec283a7e3c708b77953243c",
+      "scope": "saved extracted text; hardware ledger does not declare an original-document byte hash"
+    },
+    {
+      "source_id": "H05",
+      "url": "https://www.gok.de/media/b2/ca/ae/1721823812/Gas_Eingangsanschluesse_EN.pdf?ts=1778664629",
+      "page": "02_supply_hardware/evidence/pages/H05.md",
+      "expected_sha256": "90b618f365bacb626a2f23f0fa17298461c94aec61140dc68928268c528e025f",
+      "actual_sha256": "90b618f365bacb626a2f23f0fa17298461c94aec61140dc68928268c528e025f",
+      "raw_wrapper_current_sha256": "767e1952c7b6e7d15ee6b6d0e1ec437b1704293ca8839fc51d6278d3b0a6c6ea",
+      "scope": "saved extracted text; hardware ledger does not declare an original-document byte hash"
+    },
+    {
+      "source_id": "H06",
+      "url": "http://www.dk-star.co.kr/02_product/product05.php",
+      "page": "02_supply_hardware/evidence/pages/H06.md",
+      "expected_sha256": "affc6029df0069ad3cdf0b276070b6807acab08ca82a9a60c281d28988f4007b",
+      "actual_sha256": "affc6029df0069ad3cdf0b276070b6807acab08ca82a9a60c281d28988f4007b",
+      "raw_wrapper_current_sha256": "e1f9ed5c488841f81254500eb44e9bcda0ff4f26493367c87df0055d6ccb2401",
+      "scope": "saved extracted text; hardware ledger does not declare an original-document byte hash"
+    },
+    {
+      "source_id": "H07",
+      "url": "https://www.toolnshop.co.kr/Shop/Shop_view/?code=19499",
+      "page": "02_supply_hardware/evidence/pages/H07.md",
+      "expected_sha256": "9d4c420ce2e198ff24fbf21eb0cdc14b0dfd204776605bad84f58b58ce73f233",
+      "actual_sha256": "9d4c420ce2e198ff24fbf21eb0cdc14b0dfd204776605bad84f58b58ce73f233",
+      "raw_wrapper_current_sha256": "e1f9ed5c488841f81254500eb44e9bcda0ff4f26493367c87df0055d6ccb2401",
+      "scope": "saved extracted text; hardware ledger does not declare an original-document byte hash"
+    },
+    {
+      "source_id": "H08",
+      "url": "https://pages.regoproducts.com/wp-content/uploads/2021/08/LPG_High_Pressure_Industrial_Commercial_Regulators_597F.pdf",
+      "page": "02_supply_hardware/evidence/pages/H08.md",
+      "expected_sha256": "72f094d1e0359dbceea1168769c1738d4c1dfc910f2cfe5e15ec6dd972684df9",
+      "actual_sha256": "72f094d1e0359dbceea1168769c1738d4c1dfc910f2cfe5e15ec6dd972684df9",
+      "raw_wrapper_current_sha256": "8bc81b856c768c20779af3f5cf0a148b0292399443b65d793800ddd1bbb6d47a",
+      "scope": "saved extracted text; hardware ledger does not declare an original-document byte hash"
+    },
+    {
+      "source_id": "H09",
+      "url": "https://www.regoproducts.com/productdetails.597FA.html",
+      "page": "02_supply_hardware/evidence/pages/H09.md",
+      "expected_sha256": "ba556ab5599189227be58b7c0c2a7fdc3c4e0fb60bd64b781cd528e70489b548",
+      "actual_sha256": "ba556ab5599189227be58b7c0c2a7fdc3c4e0fb60bd64b781cd528e70489b548",
+      "raw_wrapper_current_sha256": "8bc81b856c768c20779af3f5cf0a148b0292399443b65d793800ddd1bbb6d47a",
+      "scope": "saved extracted text; hardware ledger does not declare an original-document byte hash"
+    },
+    {
+      "source_id": "H10",
+      "url": "https://www.regoproducts.com/products/pressure-regulators-and-accessories/first-stage-regulators/597f-series.html",
+      "page": "02_supply_hardware/evidence/pages/H10.md",
+      "expected_sha256": "ddc3417562df2fb8ea5c37953bc5134fc2db13030d0feb79df5ee728cddb74d7",
+      "actual_sha256": "ddc3417562df2fb8ea5c37953bc5134fc2db13030d0feb79df5ee728cddb74d7",
+      "raw_wrapper_current_sha256": "2cd7cd8fe50ae284110a790b965ed9c75a985aa5af627e9693df552c868adfb2",
+      "scope": "saved extracted text; hardware ledger does not declare an original-document byte hash"
+    },
+    {
+      "source_id": "H11",
+      "url": "https://www.burkert.com/en/Media/plm/DTS/DS/ds6027-standard-eu-en.pdf",
+      "page": "02_supply_hardware/evidence/pages/H11.md",
+      "expected_sha256": "003d086024d68838e8f664dd225f44f8f3b73c9412e2b5d3bf2bb58e7e5eba49",
+      "actual_sha256": "003d086024d68838e8f664dd225f44f8f3b73c9412e2b5d3bf2bb58e7e5eba49",
+      "raw_wrapper_current_sha256": "b754073f2aeba51d276eefef5ca774e330ccd5772cfc224aab7d2ed942eebdad",
+      "scope": "saved extracted text; hardware ledger does not declare an original-document byte hash"
+    },
+    {
+      "source_id": "H12",
+      "url": "https://www.gok.de/en/Medium-pressure-hose-assembly-rubber-0450200",
+      "page": "02_supply_hardware/evidence/pages/H12.md",
+      "expected_sha256": "0e515b1f4ffdee40bd5a355f093fc27575d5a3bde1b7a2a8ee7d94874af99cbf",
+      "actual_sha256": "0e515b1f4ffdee40bd5a355f093fc27575d5a3bde1b7a2a8ee7d94874af99cbf",
+      "raw_wrapper_current_sha256": "cfd6f98c9a1a58b1ecf375ecbb23b9eed7c43d3e34e05c7c4adc90f6810cc4dc",
+      "scope": "saved extracted text; hardware ledger does not declare an original-document byte hash"
+    },
+    {
+      "source_id": "H13",
+      "url": "https://www.toolnshop.co.kr/Shop/Shop_view/?code=82530",
+      "page": "02_supply_hardware/evidence/pages/H13.md",
+      "expected_sha256": "7c24dfd3c3c375121276609e1a802ce4c5922e9301a6922d726fe9240116627c",
+      "actual_sha256": "7c24dfd3c3c375121276609e1a802ce4c5922e9301a6922d726fe9240116627c",
+      "raw_wrapper_current_sha256": "b4a8379d3ebd03fc6da8d6c9935af8007ab20b9a9750df6bdb31bb8767fb7392",
+      "scope": "saved extracted text; hardware ledger does not declare an original-document byte hash"
+    },
+    {
+      "source_id": "H14",
+      "url": "http://catalog.koreagaseng.com/products/gas-equipments/lpg-pressure-regulator",
+      "page": "02_supply_hardware/evidence/pages/H14.md",
+      "expected_sha256": "9a319bd2ec7da99bd59270b1d4b6a3aeb289c48b4114c87aece635e2a760c1cc",
+      "actual_sha256": "9a319bd2ec7da99bd59270b1d4b6a3aeb289c48b4114c87aece635e2a760c1cc",
+      "raw_wrapper_current_sha256": "e1f9ed5c488841f81254500eb44e9bcda0ff4f26493367c87df0055d6ccb2401",
+      "scope": "saved extracted text; hardware ledger does not declare an original-document byte hash"
+    },
+    {
+      "source_id": "H15",
+      "url": "https://www.wolf-online-shop.de/GOK-Gasregler-M50-V-12kg-h-0-5-4bar-Komb-A-x-G3-8LH-KN-Man::379893.html",
+      "page": "02_supply_hardware/evidence/pages/H15.md",
+      "expected_sha256": "370c279e90f144c4d401b28ff41777b5a2e2f78dc17e09eba30bbd141f70e721",
+      "actual_sha256": "370c279e90f144c4d401b28ff41777b5a2e2f78dc17e09eba30bbd141f70e721",
+      "raw_wrapper_current_sha256": "2cd7cd8fe50ae284110a790b965ed9c75a985aa5af627e9693df552c868adfb2",
+      "scope": "saved extracted text; hardware ledger does not declare an original-document byte hash"
+    },
+    {
+      "source_id": "H16",
+      "url": "https://www.cavagnagroup.com/wp-content/uploads/2026/03/Compressed-Gases-Regulators-Catalog.pdf",
+      "page": "02_supply_hardware/evidence/pages/H16.md",
+      "expected_sha256": "1f448bedd5f0e258bfe11f763650f21aafb2dfeb2ddfed6aa2222c0f5744756d",
+      "actual_sha256": "1f448bedd5f0e258bfe11f763650f21aafb2dfeb2ddfed6aa2222c0f5744756d",
+      "raw_wrapper_current_sha256": "bfa3eef30de069a9c8f5f43da52ac8cb692ffa70b15dfec0dfdcc8ae32e7b839",
+      "scope": "saved extracted text; hardware ledger does not declare an original-document byte hash"
+    },
+    {
+      "source_id": "H17",
+      "url": "https://www.cavagnagroup.com/wp-content/uploads/2023/05/Uk-Ireland-%E2%80%93-LPG-Product-Guide.pdf",
+      "page": "02_supply_hardware/evidence/pages/H17.md",
+      "expected_sha256": "08a638cc8c339add387ca132d9f486f13dad6dea56d6e91ad00f7b83c2ba8a99",
+      "actual_sha256": "08a638cc8c339add387ca132d9f486f13dad6dea56d6e91ad00f7b83c2ba8a99",
+      "raw_wrapper_current_sha256": "bfa3eef30de069a9c8f5f43da52ac8cb692ffa70b15dfec0dfdcc8ae32e7b839",
+      "scope": "saved extracted text; hardware ledger does not declare an original-document byte hash"
+    }
+  ],
+  "selected_exact_source_checks": [
+    {
+      "sku": "B-28-SS",
+      "bore_mm": 0.7112,
+      "raw_SCFH_points": {
+        "1.0": 4.68,
+        "5.0": 10.5,
+        "10.0": 15.2,
+        "15.0": 18.6,
+        "20.0": 21.8,
+        "25.0": 24.8,
+        "30.0": 28.0,
+        "40.0": 34.1,
+        "50.0": 40.3,
+        "60.0": 46.4,
+        "70.0": 52.5,
+        "80.0": 58.7,
+        "90.0": 65.0,
+        "100.0": 71.4
+      },
+      "14_points_match_raw_saved_manufacturer_extraction": true,
+      "hot_rating": null,
+      "propane_Cd": null,
+      "limits": "No numeric hot-assembly rating/propane calibration/flashback approval in reviewed snapshots;4000psig is not a hot derating curve"
+    },
+    {
+      "sku": "B-39-SS",
+      "bore_mm": 0.9906,
+      "raw_SCFH_points": {
+        "1.0": 9.45,
+        "5.0": 20.6,
+        "10.0": 28.8,
+        "15.0": 35.4,
+        "20.0": 41.5,
+        "25.0": 47.9,
+        "30.0": 54.2,
+        "40.0": 67.0,
+        "50.0": 79.7,
+        "60.0": 92.8,
+        "70.0": 106.0,
+        "80.0": 119.0,
+        "90.0": 132.0,
+        "100.0": 146.0
+      },
+      "14_points_match_raw_saved_manufacturer_extraction": true,
+      "hot_rating": null,
+      "propane_Cd": null,
+      "limits": "No numeric hot-assembly rating/propane calibration/flashback approval in reviewed snapshots;4000psig is not a hot derating curve"
+    },
+    {
+      "sku": "B-55-SS",
+      "bore_mm": 1.397,
+      "raw_SCFH_points": {
+        "1.0": 19.9,
+        "5.0": 43.0,
+        "10.0": 57.4,
+        "15.0": 69.7,
+        "20.0": 82.0,
+        "25.0": 94.5,
+        "30.0": 107.0,
+        "40.0": 132.0,
+        "50.0": 157.0,
+        "60.0": 182.0,
+        "70.0": 207.0,
+        "80.0": 231.0,
+        "90.0": 256.0,
+        "100.0": 282.0
+      },
+      "14_points_match_raw_saved_manufacturer_extraction": true,
+      "hot_rating": null,
+      "propane_Cd": null,
+      "limits": "No numeric hot-assembly rating/propane calibration/flashback approval in reviewed snapshots;4000psig is not a hot derating curve"
+    }
+  ],
+  "C9_targeted_raw_reconstruction": [
+    {
+      "group_id": "generic_ID6mm_L1m_K5_a0_droop0",
+      "sku": "B-47-SS",
+      "m600_kg": 2.388835520463992,
+      "p600_Pa_abs": 488021.8795570471,
+      "threshold_Pa_abs": 593066.513513725,
+      "margin_Pa": -105044.63395667792,
+      "crossing_s": 393.09857723416644,
+      "mass_max_abs_residual_kg": 2.220446049250313e-16,
+      "Qin_Simpson_J": 28569.035157419003,
+      "Hout_Simpson_J": 421988.2859416856,
+      "deltaU_J": -393419.25078458217,
+      "energy_dynamic_relative_residual": 7.477547133986361e-13,
+      "scope": "Prescribed withdrawal raw ledger; threshold after crossing is diagnostic, not actual delivered flow;zero upstream loss;pd assumption unresolved"
+    },
+    {
+      "group_id": "generic_ID6mm_L1m_K5_a0_droop0",
+      "sku": "B-55-SS",
+      "m600_kg": 2.388835520463992,
+      "p600_Pa_abs": 488021.8795570471,
+      "threshold_Pa_abs": 470516.7299791686,
+      "margin_Pa": 17505.149577878474,
+      "crossing_s": null,
+      "mass_max_abs_residual_kg": 2.220446049250313e-16,
+      "Qin_Simpson_J": 28569.035157419003,
+      "Hout_Simpson_J": 421988.2859416856,
+      "deltaU_J": -393419.25078458217,
+      "energy_dynamic_relative_residual": 7.477547133986361e-13,
+      "scope": "Prescribed withdrawal raw ledger; threshold after crossing is diagnostic, not actual delivered flow;zero upstream loss;pd assumption unresolved"
+    },
+    {
+      "group_id": "GOK0450200_ID6p3mm_L1p5m_K5assumed_a0_droop0",
+      "sku": "B-47-SS",
+      "m600_kg": 2.388835520463992,
+      "p600_Pa_abs": 488021.8795570471,
+      "threshold_Pa_abs": 593068.6528553547,
+      "margin_Pa": -105046.77329830761,
+      "crossing_s": 393.0946486312464,
+      "mass_max_abs_residual_kg": 2.220446049250313e-16,
+      "Qin_Simpson_J": 28569.035157419003,
+      "Hout_Simpson_J": 421988.2859416856,
+      "deltaU_J": -393419.25078458217,
+      "energy_dynamic_relative_residual": 7.477547133986361e-13,
+      "scope": "Prescribed withdrawal raw ledger; threshold after crossing is diagnostic, not actual delivered flow;zero upstream loss;pd assumption unresolved"
+    },
+    {
+      "group_id": "GOK0450200_ID6p3mm_L1p5m_K5assumed_a0_droop0",
+      "sku": "B-55-SS",
+      "m600_kg": 2.388835520463992,
+      "p600_Pa_abs": 488021.8795570471,
+      "threshold_Pa_abs": 470519.58964280464,
+      "margin_Pa": 17502.289914242458,
+      "crossing_s": null,
+      "mass_max_abs_residual_kg": 2.220446049250313e-16,
+      "Qin_Simpson_J": 28569.035157419003,
+      "Hout_Simpson_J": 421988.2859416856,
+      "deltaU_J": -393419.25078458217,
+      "energy_dynamic_relative_residual": 7.477547133986361e-13,
+      "scope": "Prescribed withdrawal raw ledger; threshold after crossing is diagnostic, not actual delivered flow;zero upstream loss;pd assumption unresolved"
+    }
+  ],
+  "budget_arithmetic_examples_KRW": {
+    "partial7p1L": 492236,
+    "partial12L": 523586,
+    "complete_landed_total": null,
+    "actual_quote": false
+  },
+  "checks": [
+    {
+      "id": "F01:Valveless/C7_Fabrication/01_parameters/master.json",
+      "pass": true,
+      "evidence": {
+        "path": "Valveless/C7_Fabrication/01_parameters/master.json",
+        "expected_sha256": "8ca402aa73bad6076f3a043d9ae8d182d15407c93b94ac2c8b6397743f480146",
+        "actual_sha256": "8ca402aa73bad6076f3a043d9ae8d182d15407c93b94ac2c8b6397743f480146"
+      }
+    },
+    {
+      "id": "F01:Valveless/C9_Component_Selection/REPORT_KO.md",
+      "pass": true,
+      "evidence": {
+        "path": "Valveless/C9_Component_Selection/REPORT_KO.md",
+        "expected_sha256": "0970ee751082cb209359232f26f8a48df17241f1c3066dad26d3515acfd18be4",
+        "actual_sha256": "0970ee751082cb209359232f26f8a48df17241f1c3066dad26d3515acfd18be4"
+      }
+    },
+    {
+      "id": "F01:Valveless/C9_Component_Selection/07_release/RELEASE_STATUS.json",
+      "pass": true,
+      "evidence": {
+        "path": "Valveless/C9_Component_Selection/07_release/RELEASE_STATUS.json",
+        "expected_sha256": "05285da6c8ff01d80ff15f92ca2afa87c7067ffb31f26449ebec95297c55a711",
+        "actual_sha256": "05285da6c8ff01d80ff15f92ca2afa87c7067ffb31f26449ebec95297c55a711"
+      }
+    },
+    {
+      "id": "F01:Valveless/C9_Component_Selection/07_release/ARTIFACT_MANIFEST.json",
+      "pass": true,
+      "evidence": {
+        "path": "Valveless/C9_Component_Selection/07_release/ARTIFACT_MANIFEST.json",
+        "expected_sha256": "43dce1552b9d131fddfd14048b6d8a46763a06864bdc699166e6855295469d7d",
+        "actual_sha256": "43dce1552b9d131fddfd14048b6d8a46763a06864bdc699166e6855295469d7d"
+      }
+    },
+    {
+      "id": "F01:Valveless/C9_Component_Selection/07_release/C9_Component_Selection_Full.zip",
+      "pass": true,
+      "evidence": {
+        "path": "Valveless/C9_Component_Selection/07_release/C9_Component_Selection_Full.zip",
+        "expected_sha256": "c358cc0c7e4defb54b8a44c60c38f34d90b98c678ffd2a87163b3a157c9225ed",
+        "actual_sha256": "c358cc0c7e4defb54b8a44c60c38f34d90b98c678ffd2a87163b3a157c9225ed"
+      }
+    },
+    {
+      "id": "F01:Valveless/C9_Component_Selection/01_injector_catalog/air_curves.json",
+      "pass": true,
+      "evidence": {
+        "path": "Valveless/C9_Component_Selection/01_injector_catalog/air_curves.json",
+        "expected_sha256": "2e6fa29d7f123d22a6d0540debd340658dd3170e046d0b9afa9806cb370b5f86",
+        "actual_sha256": "2e6fa29d7f123d22a6d0540debd340658dd3170e046d0b9afa9806cb370b5f86"
+      }
+    },
+    {
+      "id": "F01:common_C7_hash",
+      "pass": true,
+      "evidence": "8ca402aa73bad6076f3a043d9ae8d182d15407c93b94ac2c8b6397743f480146"
+    },
+    {
+      "id": "F04:actual_inputs_remain_missing",
+      "pass": true,
+      "evidence": {
+        "actual_fuel_composition": null,
+        "actual_required_fuel_kg_s": null,
+        "actual_chamber_pressure_trace": null,
+        "actual_hot_gas_temperature_trace": null,
+        "actual_tip_metal_temperature_trace": null
+      }
+    },
+    {
+      "id": "F05:cold_service_not_injector",
+      "pass": true,
+      "evidence": "CAPPED_COLD_SERVICE_GEOMETRY; NOT_INJECTOR"
+    },
+    {
+      "id": "F02:minimum_set",
+      "pass": true,
+      "evidence": [
+        [
+          "B-28-SS",
+          "B-39-SS",
+          "B-55-SS"
+        ]
+      ]
+    },
+    {
+      "id": "F02:original_range_FAIL",
+      "pass": true,
+      "evidence": [
+        [
+          0.16025454288602367,
+          1.36941437206955
+        ]
+      ]
+    },
+    {
+      "id": "F02:B20_FAIL_not_erased",
+      "pass": true,
+      "evidence": {
+        "checks": {
+          "S01_units_properties": true,
+          "S02_nozzle_analytic": true,
+          "S04_line_analytic": true,
+          "S03_catalog_holdout": false,
+          "S07_phase_refinement": true,
+          "S08_solver_refinement": true,
+          "S05_coupled_root": true,
+          "S06_domain": true,
+          "S09_selection_stability": true,
+          "S10_scope": true
+        },
+        "all_required_pass": false,
+        "constant_model_failure_is_not_erased": [
+          "B-20-SS"
+        ],
+        "actual_engine_operating_release": false,
+        "interpretation": "Numerical gates do not establish fuel Cd, regulator droop, capacity, temperature rating or actual engine dynamics",
+        "max_minpressure_root_relative_residual": 1.0561210651675867e-09,
+        "operating_rows": 200,
+        "nominal_demand_rows": 840,
+        "uncertainty_demand_rows": 540,
+        "raw_phase_files": 193
+      }
+    },
+    {
+      "id": "F03:P02:page_text",
+      "pass": true,
+      "evidence": {
+        "path": "evidence/pages/okeefe_price_page2.md",
+        "actual_sha256": "fa344b669e51acec610b0b4bc95f1f0229f2c5c923c54fff592b6f2a79d5a221",
+        "expected_sha256": "fa344b669e51acec610b0b4bc95f1f0229f2c5c923c54fff592b6f2a79d5a221"
+      }
+    },
+    {
+      "id": "F03:P02:raw_tool_response",
+      "pass": true,
+      "evidence": {
+        "path": "evidence/raw/typeb_prices.json",
+        "actual_sha256": "a61752478a8e827c1f48283728c2b4c690cf467839c3a2c6bf0dbcfbc76c10b9",
+        "expected_sha256": "a61752478a8e827c1f48283728c2b4c690cf467839c3a2c6bf0dbcfbc76c10b9"
+      }
+    },
+    {
+      "id": "F03:P03:page_text",
+      "pass": true,
+      "evidence": {
+        "path": "evidence/pages/okeefe_price_page3.md",
+        "actual_sha256": "1c8dceb68b7a31c16355baba669d847d6c44e4fcaff5cafcc0b5e30d6d8f09b9",
+        "expected_sha256": "1c8dceb68b7a31c16355baba669d847d6c44e4fcaff5cafcc0b5e30d6d8f09b9"
+      }
+    },
+    {
+      "id": "F03:P03:raw_tool_response",
+      "pass": true,
+      "evidence": {
+        "path": "evidence/raw/typeb_prices.json",
+        "actual_sha256": "a61752478a8e827c1f48283728c2b4c690cf467839c3a2c6bf0dbcfbc76c10b9",
+        "expected_sha256": "a61752478a8e827c1f48283728c2b4c690cf467839c3a2c6bf0dbcfbc76c10b9"
+      }
+    },
+    {
+      "id": "F03:P04:page_text",
+      "pass": true,
+      "evidence": {
+        "path": "evidence/pages/okeefe_price_page4.md",
+        "actual_sha256": "4128f9b26edb0d205c5a9f72c2cad0c6db3db1221d38bef81b42d985b7f62bbe",
+        "expected_sha256": "4128f9b26edb0d205c5a9f72c2cad0c6db3db1221d38bef81b42d985b7f62bbe"
+      }
+    },
+    {
+      "id": "F03:P04:raw_tool_response",
+      "pass": true,
+      "evidence": {
+        "path": "evidence/raw/typeb_prices.json",
+        "actual_sha256": "a61752478a8e827c1f48283728c2b4c690cf467839c3a2c6bf0dbcfbc76c10b9",
+        "expected_sha256": "a61752478a8e827c1f48283728c2b4c690cf467839c3a2c6bf0dbcfbc76c10b9"
+      }
+    },
+    {
+      "id": "F03:B01:page_text",
+      "pass": true,
+      "evidence": {
+        "path": "evidence/pages/okeefe_b-20-ss.md",
+        "actual_sha256": "937d7d62d476d55a10fe1eafdc02b6ae8c4bb5227ad9352c7792243e93873eda",
+        "expected_sha256": "937d7d62d476d55a10fe1eafdc02b6ae8c4bb5227ad9352c7792243e93873eda"
+      }
+    },
+    {
+      "id": "F03:B01:raw_tool_response",
+      "pass": true,
+      "evidence": {
+        "path": "evidence/raw/typeb_per_bore_fetch.json",
+        "actual_sha256": "9ea055f0982c318cc9cb6a7cb92d955a2538211e2b9550284363948a4bf6207c",
+        "expected_sha256": "9ea055f0982c318cc9cb6a7cb92d955a2538211e2b9550284363948a4bf6207c"
+      }
+    },
+    {
+      "id": "F03:B02:page_text",
+      "pass": true,
+      "evidence": {
+        "path": "evidence/pages/okeefe_b-28-ss.md",
+        "actual_sha256": "956ce8937939d3a64b338909e2c48c1d94921c2d42f8c50cebcaedd474e2ef62",
+        "expected_sha256": "956ce8937939d3a64b338909e2c48c1d94921c2d42f8c50cebcaedd474e2ef62"
+      }
+    },
+    {
+      "id": "F03:B02:raw_tool_response",
+      "pass": true,
+      "evidence": {
+        "path": "evidence/raw/typeb_per_bore_fetch.json",
+        "actual_sha256": "9ea055f0982c318cc9cb6a7cb92d955a2538211e2b9550284363948a4bf6207c",
+        "expected_sha256": "9ea055f0982c318cc9cb6a7cb92d955a2538211e2b9550284363948a4bf6207c"
+      }
+    },
+    {
+      "id": "F03:B03:page_text",
+      "pass": true,
+      "evidence": {
+        "path": "evidence/pages/okeefe_b-39-ss.md",
+        "actual_sha256": "371721ee996b8707a1d4c72d4bc1ef7d2f633d3e0bde59261e69a445fc3636de",
+        "expected_sha256": "371721ee996b8707a1d4c72d4bc1ef7d2f633d3e0bde59261e69a445fc3636de"
+      }
+    },
+    {
+      "id": "F03:B03:raw_tool_response",
+      "pass": true,
+      "evidence": {
+        "path": "evidence/raw/typeb_per_bore_fetch.json",
+        "actual_sha256": "9ea055f0982c318cc9cb6a7cb92d955a2538211e2b9550284363948a4bf6207c",
+        "expected_sha256": "9ea055f0982c318cc9cb6a7cb92d955a2538211e2b9550284363948a4bf6207c"
+      }
+    },
+    {
+      "id": "F03:B04:page_text",
+      "pass": true,
+      "evidence": {
+        "path": "evidence/pages/okeefe_b-47-ss.md",
+        "actual_sha256": "89a4b6d75873a8ef134cdbd07c6b5585002a397f2d16f815ab47e8a0942bd858",
+        "expected_sha256": "89a4b6d75873a8ef134cdbd07c6b5585002a397f2d16f815ab47e8a0942bd858"
+      }
+    },
+    {
+      "id": "F03:B04:raw_tool_response",
+      "pass": true,
+      "evidence": {
+        "path": "evidence/raw/typeb_per_bore_fetch.json",
+        "actual_sha256": "9ea055f0982c318cc9cb6a7cb92d955a2538211e2b9550284363948a4bf6207c",
+        "expected_sha256": "9ea055f0982c318cc9cb6a7cb92d955a2538211e2b9550284363948a4bf6207c"
+      }
+    },
+    {
+      "id": "F03:B05:page_text",
+      "pass": true,
+      "evidence": {
+        "path": "evidence/pages/okeefe_b-55-ss.md",
+        "actual_sha256": "880add9f3a31b9bdde695cbc94035b5d74a73be7cee738f28f8afe0d9543155a",
+        "expected_sha256": "880add9f3a31b9bdde695cbc94035b5d74a73be7cee738f28f8afe0d9543155a"
+      }
+    },
+    {
+      "id": "F03:B05:raw_tool_response",
+      "pass": true,
+      "evidence": {
+        "path": "evidence/raw/typeb_per_bore_fetch.json",
+        "actual_sha256": "9ea055f0982c318cc9cb6a7cb92d955a2538211e2b9550284363948a4bf6207c",
+        "expected_sha256": "9ea055f0982c318cc9cb6a7cb92d955a2538211e2b9550284363948a4bf6207c"
+      }
+    },
+    {
+      "id": "F03:G01:page_text",
+      "pass": true,
+      "evidence": {
+        "path": "evidence/pages/okeefe_gas_technical.md",
+        "actual_sha256": "72ba89385e1ad73dc8d7111f50db7c9ab7996c7f58667ec366b77270fd5abf8a",
+        "expected_sha256": "72ba89385e1ad73dc8d7111f50db7c9ab7996c7f58667ec366b77270fd5abf8a"
+      }
+    },
+    {
+      "id": "F03:G01:raw_tool_response",
+      "pass": true,
+      "evidence": {
+        "path": "evidence/raw/okeefe_gas_refetch.json",
+        "actual_sha256": "0896b68c06cad506128e2cfa860843203c937615aeef2875226b27aac0a64478",
+        "expected_sha256": "0896b68c06cad506128e2cfa860843203c937615aeef2875226b27aac0a64478"
+      }
+    },
+    {
+      "id": "F03:F01:page_text",
+      "pass": true,
+      "evidence": {
+        "path": "evidence/pages/bullfinch_catalog.md",
+        "actual_sha256": "3ecaad35986cb8bc545218860634c621d83348c2d8c54aa6e9496f24a2034c59",
+        "expected_sha256": "3ecaad35986cb8bc545218860634c621d83348c2d8c54aa6e9496f24a2034c59"
+      }
+    },
+    {
+      "id": "F03:F01:raw_tool_response",
+      "pass": true,
+      "evidence": {
+        "path": "evidence/raw/bullfinch_catalog_fetch.json",
+        "actual_sha256": "4540d6223ecb8580bf79227773ab9f05ec56ecdcb9ad800395f4f2c39cea58a8",
+        "expected_sha256": "4540d6223ecb8580bf79227773ab9f05ec56ecdcb9ad800395f4f2c39cea58a8"
+      }
+    },
+    {
+      "id": "F03:F03:page_text",
+      "pass": true,
+      "evidence": {
+        "path": "evidence/pages/bullfinch_standard_spares.md",
+        "actual_sha256": "f50de5496a8d79ba55416930d08638c46335593d228f43b3e400a5c9f8707402",
+        "expected_sha256": "f50de5496a8d79ba55416930d08638c46335593d228f43b3e400a5c9f8707402"
+      }
+    },
+    {
+      "id": "F03:F03:raw_tool_response",
+      "pass": true,
+      "evidence": {
+        "path": "evidence/raw/bullfinch_primary_fetch.json",
+        "actual_sha256": "dea5f330c62f868616289df18c70698da974b9c5491600b9d338c1dee8d99410",
+        "expected_sha256": "dea5f330c62f868616289df18c70698da974b9c5491600b9d338c1dee8d99410"
+      }
+    },
+    {
+      "id": "F03:F02:page_text",
+      "pass": true,
+      "evidence": {
+        "path": "evidence/pages/bullfinch_standard_torches.md",
+        "actual_sha256": "6e523b11b77c274b7b737aed24670c358013869e4f1b3caca451a1b9eb1f0259",
+        "expected_sha256": "6e523b11b77c274b7b737aed24670c358013869e4f1b3caca451a1b9eb1f0259"
+      }
+    },
+    {
+      "id": "F03:F02:raw_tool_response",
+      "pass": true,
+      "evidence": {
+        "path": "evidence/raw/bullfinch_primary_fetch.json",
+        "actual_sha256": "dea5f330c62f868616289df18c70698da974b9c5491600b9d338c1dee8d99410",
+        "expected_sha256": "dea5f330c62f868616289df18c70698da974b9c5491600b9d338c1dee8d99410"
+      }
+    },
+    {
+      "id": "F03:F04:page_text",
+      "pass": true,
+      "evidence": {
+        "path": "evidence/pages/bullfinch_spares_prices.md",
+        "actual_sha256": "bf0f8a8cf3d31afdd159ad2705e348f8554c0d198854eb8ff22df20e803877ab",
+        "expected_sha256": "bf0f8a8cf3d31afdd159ad2705e348f8554c0d198854eb8ff22df20e803877ab"
+      }
+    },
+    {
+      "id": "F03:F04:raw_tool_response",
+      "pass": true,
+      "evidence": {
+        "path": "evidence/raw/bullfinch_primary_fetch.json",
+        "actual_sha256": "dea5f330c62f868616289df18c70698da974b9c5491600b9d338c1dee8d99410",
+        "expected_sha256": "dea5f330c62f868616289df18c70698da974b9c5491600b9d338c1dee8d99410"
+      }
+    },
+    {
+      "id": "F03:A02:page_text",
+      "pass": true,
+      "evidence": {
+        "path": "evidence/pages/amal_old_pdf_redirect.md",
+        "actual_sha256": "7b348448dba5ae51b61854326c649455447d1380c9ae2da077318461732ee196",
+        "expected_sha256": "7b348448dba5ae51b61854326c649455447d1380c9ae2da077318461732ee196"
+      }
+    },
+    {
+      "id": "F03:A02:raw_tool_response",
+      "pass": true,
+      "evidence": {
+        "path": "evidence/raw/amal_primary_fetch.json",
+        "actual_sha256": "5e00d814b4f8efb366a438abed1f8161c946dc39869763e069cd1efdd7953b89",
+        "expected_sha256": "5e00d814b4f8efb366a438abed1f8161c946dc39869763e069cd1efdd7953b89"
+      }
+    },
+    {
+      "id": "F03:A03:page_text",
+      "pass": true,
+      "evidence": {
+        "path": "evidence/pages/amal_jet_categories.md",
+        "actual_sha256": "47427d65cc6c35ccd8d7a795af244a26767ad14614d48098e681411b10d1caac",
+        "expected_sha256": "47427d65cc6c35ccd8d7a795af244a26767ad14614d48098e681411b10d1caac"
+      }
+    },
+    {
+      "id": "F03:A03:raw_tool_response",
+      "pass": true,
+      "evidence": {
+        "path": "evidence/raw/amal_primary_fetch.json",
+        "actual_sha256": "5e00d814b4f8efb366a438abed1f8161c946dc39869763e069cd1efdd7953b89",
+        "expected_sha256": "5e00d814b4f8efb366a438abed1f8161c946dc39869763e069cd1efdd7953b89"
+      }
+    },
+    {
+      "id": "F03:A01:page_text",
+      "pass": true,
+      "evidence": {
+        "path": "evidence/pages/amal_technical.md",
+        "actual_sha256": "4f5802765e2b8ac633edcc2c359dcd3f6254db121c96b9a339091a797de8cd8e",
+        "expected_sha256": "4f5802765e2b8ac633edcc2c359dcd3f6254db121c96b9a339091a797de8cd8e"
+      }
+    },
+    {
+      "id": "F03:A01:raw_tool_response",
+      "pass": true,
+      "evidence": {
+        "path": "evidence/raw/amal_primary_fetch.json",
+        "actual_sha256": "5e00d814b4f8efb366a438abed1f8161c946dc39869763e069cd1efdd7953b89",
+        "expected_sha256": "5e00d814b4f8efb366a438abed1f8161c946dc39869763e069cd1efdd7953b89"
+      }
+    },
+    {
+      "id": "F03:A04:page_text",
+      "pass": true,
+      "evidence": {
+        "path": "evidence/pages/amal_354_27PSC.md",
+        "actual_sha256": "d92a8db39517ee32fb1102bed10e47fa0e0b1cae8c5a73d523ab778ad2cb8ef2",
+        "expected_sha256": "d92a8db39517ee32fb1102bed10e47fa0e0b1cae8c5a73d523ab778ad2cb8ef2"
+      }
+    },
+    {
+      "id": "F03:A04:raw_tool_response",
+      "pass": true,
+      "evidence": {
+        "path": "evidence/raw/amal_exact_fetch.json",
+        "actual_sha256": "1fda884c9f772fd6c47f649667c532d885d4625f92cedc2685bda19c0ea9a77a",
+        "expected_sha256": "1fda884c9f772fd6c47f649667c532d885d4625f92cedc2685bda19c0ea9a77a"
+      }
+    },
+    {
+      "id": "F03:A05:page_text",
+      "pass": true,
+      "evidence": {
+        "path": "evidence/pages/amal_187_series.md",
+        "actual_sha256": "24d3bb7e9789174c45efc7bf5726cebc68bc1bd70eaf204033759d7179bc2a0b",
+        "expected_sha256": "24d3bb7e9789174c45efc7bf5726cebc68bc1bd70eaf204033759d7179bc2a0b"
+      }
+    },
+    {
+      "id": "F03:A05:raw_tool_response",
+      "pass": true,
+      "evidence": {
+        "path": "evidence/raw/amal_exact_fetch.json",
+        "actual_sha256": "1fda884c9f772fd6c47f649667c532d885d4625f92cedc2685bda19c0ea9a77a",
+        "expected_sha256": "1fda884c9f772fd6c47f649667c532d885d4625f92cedc2685bda19c0ea9a77a"
+      }
+    },
+    {
+      "id": "F03:A06:page_text",
+      "pass": true,
+      "evidence": {
+        "path": "evidence/pages/amal_357_series.md",
+        "actual_sha256": "f7a84e5bc3d66babb0443832652a9337eb4ed2c0ef46d1075cc06fc66f6c0286",
+        "expected_sha256": "f7a84e5bc3d66babb0443832652a9337eb4ed2c0ef46d1075cc06fc66f6c0286"
+      }
+    },
+    {
+      "id": "F03:A06:raw_tool_response",
+      "pass": true,
+      "evidence": {
+        "path": "evidence/raw/amal_exact_fetch.json",
+        "actual_sha256": "1fda884c9f772fd6c47f649667c532d885d4625f92cedc2685bda19c0ea9a77a",
+        "expected_sha256": "1fda884c9f772fd6c47f649667c532d885d4625f92cedc2685bda19c0ea9a77a"
+      }
+    },
+    {
+      "id": "F03:A07:page_text",
+      "pass": true,
+      "evidence": {
+        "path": "evidence/pages/amal_357_003_55.md",
+        "actual_sha256": "99fc93d1f1d7839f747ddaf765c76957f72e8e97bb75d732b66b1752ed69503d",
+        "expected_sha256": "99fc93d1f1d7839f747ddaf765c76957f72e8e97bb75d732b66b1752ed69503d"
+      }
+    },
+    {
+      "id": "F03:A07:raw_tool_response",
+      "pass": true,
+      "evidence": {
+        "path": "evidence/raw/amal_55_exact_fetch.json",
+        "actual_sha256": "608983701872d8a1473de776f989e63bf6f07179b1cf6e25c6de934db6eca0bf",
+        "expected_sha256": "608983701872d8a1473de776f989e63bf6f07179b1cf6e25c6de934db6eca0bf"
+      }
+    },
+    {
+      "id": "F03:H01:page",
+      "pass": true,
+      "evidence": {
+        "source_id": "H01",
+        "url": "https://sievert.se/en/products/gas-and-control-systems/pressure-regulation-devices/adjustable-pressure-regulators/",
+        "page": "02_supply_hardware/evidence/pages/H01.md",
+        "expected_sha256": "2ea1e10949f3213a59b86365541011de06c3078de422ca58a57d80ee3d426316",
+        "actual_sha256": "2ea1e10949f3213a59b86365541011de06c3078de422ca58a57d80ee3d426316",
+        "raw_wrapper_current_sha256": "24a397a07a8f1ce06096f2b0b85670b2b923906da2d591ce1160999a99606666",
+        "scope": "saved extracted text; hardware ledger does not declare an original-document byte hash"
+      }
+    },
+    {
+      "id": "F03:H02:page",
+      "pass": true,
+      "evidence": {
+        "source_id": "H02",
+        "url": "https://cnu604.saas.contentserv.com/admin/ImageServer.php?ID=4aedba367660%40cnu604&download=true&downloadname=Regulator+instruction.pdf&rand=2ec1cc5dc643069a258e1862b6f9c6f9",
+        "page": "02_supply_hardware/evidence/pages/H02.md",
+        "expected_sha256": "754df25989fc20630ebffd468201d96eb6e332f5d3d5fb70d7b1c80bb7fd9df3",
+        "actual_sha256": "754df25989fc20630ebffd468201d96eb6e332f5d3d5fb70d7b1c80bb7fd9df3",
+        "raw_wrapper_current_sha256": "698bcbd810f5e1aa2e4dbb97943114f55aa3b54731cf7002c0db29b771b54fe8",
+        "scope": "saved extracted text; hardware ledger does not declare an original-document byte hash"
+      }
+    },
+    {
+      "id": "F03:H03:page",
+      "pass": true,
+      "evidence": {
+        "source_id": "H03",
+        "url": "https://gok.pl/produkt/reduktor-12-kg-h-05-4-bar-kombi-x-3-8-lh-kn-z-man/",
+        "page": "02_supply_hardware/evidence/pages/H03.md",
+        "expected_sha256": "f0257e2af843feca3e0dbbc136414e896a99905c96256648aead8de8d9fa19a3",
+        "actual_sha256": "f0257e2af843feca3e0dbbc136414e896a99905c96256648aead8de8d9fa19a3",
+        "raw_wrapper_current_sha256": "2cd7cd8fe50ae284110a790b965ed9c75a985aa5af627e9693df552c868adfb2",
+        "scope": "saved extracted text; hardware ledger does not declare an original-document byte hash"
+      }
+    },
+    {
+      "id": "F03:H04:page",
+      "pass": true,
+      "evidence": {
+        "source_id": "H04",
+        "url": "https://www.gok.de/media/9b/71/1e/1714740522/0157350_DRG_DE.pdf?ts=1777339637",
+        "page": "02_supply_hardware/evidence/pages/H04.md",
+        "expected_sha256": "428f63214e0e45cef473adc8fa467f64a8a83755f0bd5bb07c187b923393a77d",
+        "actual_sha256": "428f63214e0e45cef473adc8fa467f64a8a83755f0bd5bb07c187b923393a77d",
+        "raw_wrapper_current_sha256": "09d25758a1a560868d9737074141d404e19452b70ec283a7e3c708b77953243c",
+        "scope": "saved extracted text; hardware ledger does not declare an original-document byte hash"
+      }
+    },
+    {
+      "id": "F03:H05:page",
+      "pass": true,
+      "evidence": {
+        "source_id": "H05",
+        "url": "https://www.gok.de/media/b2/ca/ae/1721823812/Gas_Eingangsanschluesse_EN.pdf?ts=1778664629",
+        "page": "02_supply_hardware/evidence/pages/H05.md",
+        "expected_sha256": "90b618f365bacb626a2f23f0fa17298461c94aec61140dc68928268c528e025f",
+        "actual_sha256": "90b618f365bacb626a2f23f0fa17298461c94aec61140dc68928268c528e025f",
+        "raw_wrapper_current_sha256": "767e1952c7b6e7d15ee6b6d0e1ec437b1704293ca8839fc51d6278d3b0a6c6ea",
+        "scope": "saved extracted text; hardware ledger does not declare an original-document byte hash"
+      }
+    },
+    {
+      "id": "F03:H06:page",
+      "pass": true,
+      "evidence": {
+        "source_id": "H06",
+        "url": "http://www.dk-star.co.kr/02_product/product05.php",
+        "page": "02_supply_hardware/evidence/pages/H06.md",
+        "expected_sha256": "affc6029df0069ad3cdf0b276070b6807acab08ca82a9a60c281d28988f4007b",
+        "actual_sha256": "affc6029df0069ad3cdf0b276070b6807acab08ca82a9a60c281d28988f4007b",
+        "raw_wrapper_current_sha256": "e1f9ed5c488841f81254500eb44e9bcda0ff4f26493367c87df0055d6ccb2401",
+        "scope": "saved extracted text; hardware ledger does not declare an original-document byte hash"
+      }
+    },
+    {
+      "id": "F03:H07:page",
+      "pass": true,
+      "evidence": {
+        "source_id": "H07",
+        "url": "https://www.toolnshop.co.kr/Shop/Shop_view/?code=19499",
+        "page": "02_supply_hardware/evidence/pages/H07.md",
+        "expected_sha256": "9d4c420ce2e198ff24fbf21eb0cdc14b0dfd204776605bad84f58b58ce73f233",
+        "actual_sha256": "9d4c420ce2e198ff24fbf21eb0cdc14b0dfd204776605bad84f58b58ce73f233",
+        "raw_wrapper_current_sha256": "e1f9ed5c488841f81254500eb44e9bcda0ff4f26493367c87df0055d6ccb2401",
+        "scope": "saved extracted text; hardware ledger does not declare an original-document byte hash"
+      }
+    },
+    {
+      "id": "F03:H08:page",
+      "pass": true,
+      "evidence": {
+        "source_id": "H08",
+        "url": "https://pages.regoproducts.com/wp-content/uploads/2021/08/LPG_High_Pressure_Industrial_Commercial_Regulators_597F.pdf",
+        "page": "02_supply_hardware/evidence/pages/H08.md",
+        "expected_sha256": "72f094d1e0359dbceea1168769c1738d4c1dfc910f2cfe5e15ec6dd972684df9",
+        "actual_sha256": "72f094d1e0359dbceea1168769c1738d4c1dfc910f2cfe5e15ec6dd972684df9",
+        "raw_wrapper_current_sha256": "8bc81b856c768c20779af3f5cf0a148b0292399443b65d793800ddd1bbb6d47a",
+        "scope": "saved extracted text; hardware ledger does not declare an original-document byte hash"
+      }
+    },
+    {
+      "id": "F03:H09:page",
+      "pass": true,
+      "evidence": {
+        "source_id": "H09",
+        "url": "https://www.regoproducts.com/productdetails.597FA.html",
+        "page": "02_supply_hardware/evidence/pages/H09.md",
+        "expected_sha256": "ba556ab5599189227be58b7c0c2a7fdc3c4e0fb60bd64b781cd528e70489b548",
+        "actual_sha256": "ba556ab5599189227be58b7c0c2a7fdc3c4e0fb60bd64b781cd528e70489b548",
+        "raw_wrapper_current_sha256": "8bc81b856c768c20779af3f5cf0a148b0292399443b65d793800ddd1bbb6d47a",
+        "scope": "saved extracted text; hardware ledger does not declare an original-document byte hash"
+      }
+    },
+    {
+      "id": "F03:H10:page",
+      "pass": true,
+      "evidence": {
+        "source_id": "H10",
+        "url": "https://www.regoproducts.com/products/pressure-regulators-and-accessories/first-stage-regulators/597f-series.html",
+        "page": "02_supply_hardware/evidence/pages/H10.md",
+        "expected_sha256": "ddc3417562df2fb8ea5c37953bc5134fc2db13030d0feb79df5ee728cddb74d7",
+        "actual_sha256": "ddc3417562df2fb8ea5c37953bc5134fc2db13030d0feb79df5ee728cddb74d7",
+        "raw_wrapper_current_sha256": "2cd7cd8fe50ae284110a790b965ed9c75a985aa5af627e9693df552c868adfb2",
+        "scope": "saved extracted text; hardware ledger does not declare an original-document byte hash"
+      }
+    },
+    {
+      "id": "F03:H11:page",
+      "pass": true,
+      "evidence": {
+        "source_id": "H11",
+        "url": "https://www.burkert.com/en/Media/plm/DTS/DS/ds6027-standard-eu-en.pdf",
+        "page": "02_supply_hardware/evidence/pages/H11.md",
+        "expected_sha256": "003d086024d68838e8f664dd225f44f8f3b73c9412e2b5d3bf2bb58e7e5eba49",
+        "actual_sha256": "003d086024d68838e8f664dd225f44f8f3b73c9412e2b5d3bf2bb58e7e5eba49",
+        "raw_wrapper_current_sha256": "b754073f2aeba51d276eefef5ca774e330ccd5772cfc224aab7d2ed942eebdad",
+        "scope": "saved extracted text; hardware ledger does not declare an original-document byte hash"
+      }
+    },
+    {
+      "id": "F03:H12:page",
+      "pass": true,
+      "evidence": {
+        "source_id": "H12",
+        "url": "https://www.gok.de/en/Medium-pressure-hose-assembly-rubber-0450200",
+        "page": "02_supply_hardware/evidence/pages/H12.md",
+        "expected_sha256": "0e515b1f4ffdee40bd5a355f093fc27575d5a3bde1b7a2a8ee7d94874af99cbf",
+        "actual_sha256": "0e515b1f4ffdee40bd5a355f093fc27575d5a3bde1b7a2a8ee7d94874af99cbf",
+        "raw_wrapper_current_sha256": "cfd6f98c9a1a58b1ecf375ecbb23b9eed7c43d3e34e05c7c4adc90f6810cc4dc",
+        "scope": "saved extracted text; hardware ledger does not declare an original-document byte hash"
+      }
+    },
+    {
+      "id": "F03:H13:page",
+      "pass": true,
+      "evidence": {
+        "source_id": "H13",
+        "url": "https://www.toolnshop.co.kr/Shop/Shop_view/?code=82530",
+        "page": "02_supply_hardware/evidence/pages/H13.md",
+        "expected_sha256": "7c24dfd3c3c375121276609e1a802ce4c5922e9301a6922d726fe9240116627c",
+        "actual_sha256": "7c24dfd3c3c375121276609e1a802ce4c5922e9301a6922d726fe9240116627c",
+        "raw_wrapper_current_sha256": "b4a8379d3ebd03fc6da8d6c9935af8007ab20b9a9750df6bdb31bb8767fb7392",
+        "scope": "saved extracted text; hardware ledger does not declare an original-document byte hash"
+      }
+    },
+    {
+      "id": "F03:H14:page",
+      "pass": true,
+      "evidence": {
+        "source_id": "H14",
+        "url": "http://catalog.koreagaseng.com/products/gas-equipments/lpg-pressure-regulator",
+        "page": "02_supply_hardware/evidence/pages/H14.md",
+        "expected_sha256": "9a319bd2ec7da99bd59270b1d4b6a3aeb289c48b4114c87aece635e2a760c1cc",
+        "actual_sha256": "9a319bd2ec7da99bd59270b1d4b6a3aeb289c48b4114c87aece635e2a760c1cc",
+        "raw_wrapper_current_sha256": "e1f9ed5c488841f81254500eb44e9bcda0ff4f26493367c87df0055d6ccb2401",
+        "scope": "saved extracted text; hardware ledger does not declare an original-document byte hash"
+      }
+    },
+    {
+      "id": "F03:H15:page",
+      "pass": true,
+      "evidence": {
+        "source_id": "H15",
+        "url": "https://www.wolf-online-shop.de/GOK-Gasregler-M50-V-12kg-h-0-5-4bar-Komb-A-x-G3-8LH-KN-Man::379893.html",
+        "page": "02_supply_hardware/evidence/pages/H15.md",
+        "expected_sha256": "370c279e90f144c4d401b28ff41777b5a2e2f78dc17e09eba30bbd141f70e721",
+        "actual_sha256": "370c279e90f144c4d401b28ff41777b5a2e2f78dc17e09eba30bbd141f70e721",
+        "raw_wrapper_current_sha256": "2cd7cd8fe50ae284110a790b965ed9c75a985aa5af627e9693df552c868adfb2",
+        "scope": "saved extracted text; hardware ledger does not declare an original-document byte hash"
+      }
+    },
+    {
+      "id": "F03:H16:page",
+      "pass": true,
+      "evidence": {
+        "source_id": "H16",
+        "url": "https://www.cavagnagroup.com/wp-content/uploads/2026/03/Compressed-Gases-Regulators-Catalog.pdf",
+        "page": "02_supply_hardware/evidence/pages/H16.md",
+        "expected_sha256": "1f448bedd5f0e258bfe11f763650f21aafb2dfeb2ddfed6aa2222c0f5744756d",
+        "actual_sha256": "1f448bedd5f0e258bfe11f763650f21aafb2dfeb2ddfed6aa2222c0f5744756d",
+        "raw_wrapper_current_sha256": "bfa3eef30de069a9c8f5f43da52ac8cb692ffa70b15dfec0dfdcc8ae32e7b839",
+        "scope": "saved extracted text; hardware ledger does not declare an original-document byte hash"
+      }
+    },
+    {
+      "id": "F03:H17:page",
+      "pass": true,
+      "evidence": {
+        "source_id": "H17",
+        "url": "https://www.cavagnagroup.com/wp-content/uploads/2023/05/Uk-Ireland-%E2%80%93-LPG-Product-Guide.pdf",
+        "page": "02_supply_hardware/evidence/pages/H17.md",
+        "expected_sha256": "08a638cc8c339add387ca132d9f486f13dad6dea56d6e91ad00f7b83c2ba8a99",
+        "actual_sha256": "08a638cc8c339add387ca132d9f486f13dad6dea56d6e91ad00f7b83c2ba8a99",
+        "raw_wrapper_current_sha256": "bfa3eef30de069a9c8f5f43da52ac8cb692ffa70b15dfec0dfdcc8ae32e7b839",
+        "scope": "saved extracted text; hardware ledger does not declare an original-document byte hash"
+      }
+    },
+    {
+      "id": "F03:exact_SKU:B-28-SS",
+      "pass": true,
+      "evidence": {
+        "sku": "B-28-SS",
+        "bore_mm": 0.7112,
+        "raw_SCFH_points": {
+          "1.0": 4.68,
+          "5.0": 10.5,
+          "10.0": 15.2,
+          "15.0": 18.6,
+          "20.0": 21.8,
+          "25.0": 24.8,
+          "30.0": 28.0,
+          "40.0": 34.1,
+          "50.0": 40.3,
+          "60.0": 46.4,
+          "70.0": 52.5,
+          "80.0": 58.7,
+          "90.0": 65.0,
+          "100.0": 71.4
+        },
+        "14_points_match_raw_saved_manufacturer_extraction": true,
+        "hot_rating": null,
+        "propane_Cd": null,
+        "limits": "No numeric hot-assembly rating/propane calibration/flashback approval in reviewed snapshots;4000psig is not a hot derating curve"
+      }
+    },
+    {
+      "id": "F03:exact_SKU:B-39-SS",
+      "pass": true,
+      "evidence": {
+        "sku": "B-39-SS",
+        "bore_mm": 0.9906,
+        "raw_SCFH_points": {
+          "1.0": 9.45,
+          "5.0": 20.6,
+          "10.0": 28.8,
+          "15.0": 35.4,
+          "20.0": 41.5,
+          "25.0": 47.9,
+          "30.0": 54.2,
+          "40.0": 67.0,
+          "50.0": 79.7,
+          "60.0": 92.8,
+          "70.0": 106.0,
+          "80.0": 119.0,
+          "90.0": 132.0,
+          "100.0": 146.0
+        },
+        "14_points_match_raw_saved_manufacturer_extraction": true,
+        "hot_rating": null,
+        "propane_Cd": null,
+        "limits": "No numeric hot-assembly rating/propane calibration/flashback approval in reviewed snapshots;4000psig is not a hot derating curve"
+      }
+    },
+    {
+      "id": "F03:exact_SKU:B-55-SS",
+      "pass": true,
+      "evidence": {
+        "sku": "B-55-SS",
+        "bore_mm": 1.397,
+        "raw_SCFH_points": {
+          "1.0": 19.9,
+          "5.0": 43.0,
+          "10.0": 57.4,
+          "15.0": 69.7,
+          "20.0": 82.0,
+          "25.0": 94.5,
+          "30.0": 107.0,
+          "40.0": 132.0,
+          "50.0": 157.0,
+          "60.0": 182.0,
+          "70.0": 207.0,
+          "80.0": 231.0,
+          "90.0": 256.0,
+          "100.0": 282.0
+        },
+        "14_points_match_raw_saved_manufacturer_extraction": true,
+        "hot_rating": null,
+        "propane_Cd": null,
+        "limits": "No numeric hot-assembly rating/propane calibration/flashback approval in reviewed snapshots;4000psig is not a hot derating curve"
+      }
+    },
+    {
+      "id": "F06:C9_raw_mass:generic_ID6mm_L1m_K5_a0_droop0",
+      "pass": true,
+      "evidence": 2.220446049250313e-16
+    },
+    {
+      "id": "F06:C9_raw_energy:generic_ID6mm_L1m_K5_a0_droop0",
+      "pass": true,
+      "evidence": 7.477547133986361e-13
+    },
+    {
+      "id": "F04:C9_pressure_threshold:generic_ID6mm_L1m_K5_a0_droop0B-47-SS",
+      "pass": true,
+      "evidence": {
+        "group_id": "generic_ID6mm_L1m_K5_a0_droop0",
+        "sku": "B-47-SS",
+        "m600_kg": 2.388835520463992,
+        "p600_Pa_abs": 488021.8795570471,
+        "threshold_Pa_abs": 593066.513513725,
+        "margin_Pa": -105044.63395667792,
+        "crossing_s": 393.09857723416644,
+        "mass_max_abs_residual_kg": 2.220446049250313e-16,
+        "Qin_Simpson_J": 28569.035157419003,
+        "Hout_Simpson_J": 421988.2859416856,
+        "deltaU_J": -393419.25078458217,
+        "energy_dynamic_relative_residual": 7.477547133986361e-13,
+        "scope": "Prescribed withdrawal raw ledger; threshold after crossing is diagnostic, not actual delivered flow;zero upstream loss;pd assumption unresolved"
+      }
+    },
+    {
+      "id": "F06:C9_margin:generic_ID6mm_L1m_K5_a0_droop0B-47-SS",
+      "pass": true,
+      "evidence": {
+        "group_id": "generic_ID6mm_L1m_K5_a0_droop0",
+        "sku": "B-47-SS",
+        "m600_kg": 2.388835520463992,
+        "p600_Pa_abs": 488021.8795570471,
+        "threshold_Pa_abs": 593066.513513725,
+        "margin_Pa": -105044.63395667792,
+        "crossing_s": 393.09857723416644,
+        "mass_max_abs_residual_kg": 2.220446049250313e-16,
+        "Qin_Simpson_J": 28569.035157419003,
+        "Hout_Simpson_J": 421988.2859416856,
+        "deltaU_J": -393419.25078458217,
+        "energy_dynamic_relative_residual": 7.477547133986361e-13,
+        "scope": "Prescribed withdrawal raw ledger; threshold after crossing is diagnostic, not actual delivered flow;zero upstream loss;pd assumption unresolved"
+      }
+    },
+    {
+      "id": "F06:C9_crossing:generic_ID6mm_L1m_K5_a0_droop0B-47-SS",
+      "pass": true,
+      "evidence": {
+        "group_id": "generic_ID6mm_L1m_K5_a0_droop0",
+        "sku": "B-47-SS",
+        "m600_kg": 2.388835520463992,
+        "p600_Pa_abs": 488021.8795570471,
+        "threshold_Pa_abs": 593066.513513725,
+        "margin_Pa": -105044.63395667792,
+        "crossing_s": 393.09857723416644,
+        "mass_max_abs_residual_kg": 2.220446049250313e-16,
+        "Qin_Simpson_J": 28569.035157419003,
+        "Hout_Simpson_J": 421988.2859416856,
+        "deltaU_J": -393419.25078458217,
+        "energy_dynamic_relative_residual": 7.477547133986361e-13,
+        "scope": "Prescribed withdrawal raw ledger; threshold after crossing is diagnostic, not actual delivered flow;zero upstream loss;pd assumption unresolved"
+      }
+    },
+    {
+      "id": "F04:C9_pressure_threshold:generic_ID6mm_L1m_K5_a0_droop0B-55-SS",
+      "pass": true,
+      "evidence": {
+        "group_id": "generic_ID6mm_L1m_K5_a0_droop0",
+        "sku": "B-55-SS",
+        "m600_kg": 2.388835520463992,
+        "p600_Pa_abs": 488021.8795570471,
+        "threshold_Pa_abs": 470516.7299791686,
+        "margin_Pa": 17505.149577878474,
+        "crossing_s": null,
+        "mass_max_abs_residual_kg": 2.220446049250313e-16,
+        "Qin_Simpson_J": 28569.035157419003,
+        "Hout_Simpson_J": 421988.2859416856,
+        "deltaU_J": -393419.25078458217,
+        "energy_dynamic_relative_residual": 7.477547133986361e-13,
+        "scope": "Prescribed withdrawal raw ledger; threshold after crossing is diagnostic, not actual delivered flow;zero upstream loss;pd assumption unresolved"
+      }
+    },
+    {
+      "id": "F06:C9_margin:generic_ID6mm_L1m_K5_a0_droop0B-55-SS",
+      "pass": true,
+      "evidence": {
+        "group_id": "generic_ID6mm_L1m_K5_a0_droop0",
+        "sku": "B-55-SS",
+        "m600_kg": 2.388835520463992,
+        "p600_Pa_abs": 488021.8795570471,
+        "threshold_Pa_abs": 470516.7299791686,
+        "margin_Pa": 17505.149577878474,
+        "crossing_s": null,
+        "mass_max_abs_residual_kg": 2.220446049250313e-16,
+        "Qin_Simpson_J": 28569.035157419003,
+        "Hout_Simpson_J": 421988.2859416856,
+        "deltaU_J": -393419.25078458217,
+        "energy_dynamic_relative_residual": 7.477547133986361e-13,
+        "scope": "Prescribed withdrawal raw ledger; threshold after crossing is diagnostic, not actual delivered flow;zero upstream loss;pd assumption unresolved"
+      }
+    },
+    {
+      "id": "F06:C9_crossing:generic_ID6mm_L1m_K5_a0_droop0B-55-SS",
+      "pass": true,
+      "evidence": {
+        "group_id": "generic_ID6mm_L1m_K5_a0_droop0",
+        "sku": "B-55-SS",
+        "m600_kg": 2.388835520463992,
+        "p600_Pa_abs": 488021.8795570471,
+        "threshold_Pa_abs": 470516.7299791686,
+        "margin_Pa": 17505.149577878474,
+        "crossing_s": null,
+        "mass_max_abs_residual_kg": 2.220446049250313e-16,
+        "Qin_Simpson_J": 28569.035157419003,
+        "Hout_Simpson_J": 421988.2859416856,
+        "deltaU_J": -393419.25078458217,
+        "energy_dynamic_relative_residual": 7.477547133986361e-13,
+        "scope": "Prescribed withdrawal raw ledger; threshold after crossing is diagnostic, not actual delivered flow;zero upstream loss;pd assumption unresolved"
+      }
+    },
+    {
+      "id": "F06:C9_raw_mass:GOK0450200_ID6p3mm_L1p5m_K5assumed_a0_droop0",
+      "pass": true,
+      "evidence": 2.220446049250313e-16
+    },
+    {
+      "id": "F06:C9_raw_energy:GOK0450200_ID6p3mm_L1p5m_K5assumed_a0_droop0",
+      "pass": true,
+      "evidence": 7.477547133986361e-13
+    },
+    {
+      "id": "F04:C9_pressure_threshold:GOK0450200_ID6p3mm_L1p5m_K5assumed_a0_droop0B-47-SS",
+      "pass": true,
+      "evidence": {
+        "group_id": "GOK0450200_ID6p3mm_L1p5m_K5assumed_a0_droop0",
+        "sku": "B-47-SS",
+        "m600_kg": 2.388835520463992,
+        "p600_Pa_abs": 488021.8795570471,
+        "threshold_Pa_abs": 593068.6528553547,
+        "margin_Pa": -105046.77329830761,
+        "crossing_s": 393.0946486312464,
+        "mass_max_abs_residual_kg": 2.220446049250313e-16,
+        "Qin_Simpson_J": 28569.035157419003,
+        "Hout_Simpson_J": 421988.2859416856,
+        "deltaU_J": -393419.25078458217,
+        "energy_dynamic_relative_residual": 7.477547133986361e-13,
+        "scope": "Prescribed withdrawal raw ledger; threshold after crossing is diagnostic, not actual delivered flow;zero upstream loss;pd assumption unresolved"
+      }
+    },
+    {
+      "id": "F06:C9_margin:GOK0450200_ID6p3mm_L1p5m_K5assumed_a0_droop0B-47-SS",
+      "pass": true,
+      "evidence": {
+        "group_id": "GOK0450200_ID6p3mm_L1p5m_K5assumed_a0_droop0",
+        "sku": "B-47-SS",
+        "m600_kg": 2.388835520463992,
+        "p600_Pa_abs": 488021.8795570471,
+        "threshold_Pa_abs": 593068.6528553547,
+        "margin_Pa": -105046.77329830761,
+        "crossing_s": 393.0946486312464,
+        "mass_max_abs_residual_kg": 2.220446049250313e-16,
+        "Qin_Simpson_J": 28569.035157419003,
+        "Hout_Simpson_J": 421988.2859416856,
+        "deltaU_J": -393419.25078458217,
+        "energy_dynamic_relative_residual": 7.477547133986361e-13,
+        "scope": "Prescribed withdrawal raw ledger; threshold after crossing is diagnostic, not actual delivered flow;zero upstream loss;pd assumption unresolved"
+      }
+    },
+    {
+      "id": "F06:C9_crossing:GOK0450200_ID6p3mm_L1p5m_K5assumed_a0_droop0B-47-SS",
+      "pass": true,
+      "evidence": {
+        "group_id": "GOK0450200_ID6p3mm_L1p5m_K5assumed_a0_droop0",
+        "sku": "B-47-SS",
+        "m600_kg": 2.388835520463992,
+        "p600_Pa_abs": 488021.8795570471,
+        "threshold_Pa_abs": 593068.6528553547,
+        "margin_Pa": -105046.77329830761,
+        "crossing_s": 393.0946486312464,
+        "mass_max_abs_residual_kg": 2.220446049250313e-16,
+        "Qin_Simpson_J": 28569.035157419003,
+        "Hout_Simpson_J": 421988.2859416856,
+        "deltaU_J": -393419.25078458217,
+        "energy_dynamic_relative_residual": 7.477547133986361e-13,
+        "scope": "Prescribed withdrawal raw ledger; threshold after crossing is diagnostic, not actual delivered flow;zero upstream loss;pd assumption unresolved"
+      }
+    },
+    {
+      "id": "F04:C9_pressure_threshold:GOK0450200_ID6p3mm_L1p5m_K5assumed_a0_droop0B-55-SS",
+      "pass": true,
+      "evidence": {
+        "group_id": "GOK0450200_ID6p3mm_L1p5m_K5assumed_a0_droop0",
+        "sku": "B-55-SS",
+        "m600_kg": 2.388835520463992,
+        "p600_Pa_abs": 488021.8795570471,
+        "threshold_Pa_abs": 470519.58964280464,
+        "margin_Pa": 17502.289914242458,
+        "crossing_s": null,
+        "mass_max_abs_residual_kg": 2.220446049250313e-16,
+        "Qin_Simpson_J": 28569.035157419003,
+        "Hout_Simpson_J": 421988.2859416856,
+        "deltaU_J": -393419.25078458217,
+        "energy_dynamic_relative_residual": 7.477547133986361e-13,
+        "scope": "Prescribed withdrawal raw ledger; threshold after crossing is diagnostic, not actual delivered flow;zero upstream loss;pd assumption unresolved"
+      }
+    },
+    {
+      "id": "F06:C9_margin:GOK0450200_ID6p3mm_L1p5m_K5assumed_a0_droop0B-55-SS",
+      "pass": true,
+      "evidence": {
+        "group_id": "GOK0450200_ID6p3mm_L1p5m_K5assumed_a0_droop0",
+        "sku": "B-55-SS",
+        "m600_kg": 2.388835520463992,
+        "p600_Pa_abs": 488021.8795570471,
+        "threshold_Pa_abs": 470519.58964280464,
+        "margin_Pa": 17502.289914242458,
+        "crossing_s": null,
+        "mass_max_abs_residual_kg": 2.220446049250313e-16,
+        "Qin_Simpson_J": 28569.035157419003,
+        "Hout_Simpson_J": 421988.2859416856,
+        "deltaU_J": -393419.25078458217,
+        "energy_dynamic_relative_residual": 7.477547133986361e-13,
+        "scope": "Prescribed withdrawal raw ledger; threshold after crossing is diagnostic, not actual delivered flow;zero upstream loss;pd assumption unresolved"
+      }
+    },
+    {
+      "id": "F06:C9_crossing:GOK0450200_ID6p3mm_L1p5m_K5assumed_a0_droop0B-55-SS",
+      "pass": true,
+      "evidence": {
+        "group_id": "GOK0450200_ID6p3mm_L1p5m_K5assumed_a0_droop0",
+        "sku": "B-55-SS",
+        "m600_kg": 2.388835520463992,
+        "p600_Pa_abs": 488021.8795570471,
+        "threshold_Pa_abs": 470519.58964280464,
+        "margin_Pa": 17502.289914242458,
+        "crossing_s": null,
+        "mass_max_abs_residual_kg": 2.220446049250313e-16,
+        "Qin_Simpson_J": 28569.035157419003,
+        "Hout_Simpson_J": 421988.2859416856,
+        "deltaU_J": -393419.25078458217,
+        "energy_dynamic_relative_residual": 7.477547133986361e-13,
+        "scope": "Prescribed withdrawal raw ledger; threshold after crossing is diagnostic, not actual delivered flow;zero upstream loss;pd assumption unresolved"
+      }
+    }
+  ],
+  "all_required_checks_pass": true,
+  "execution_status": "RUN_COMPLETED",
+  "numerical_status": "PASS",
+  "model_status": "GEOMETRY_AND_STORED_C9_LEDGER_ONLY; SHARED_SOURCE_AND_EOS_LIMITATIONS",
+  "experimental_status": "NOT_RUN",
+  "actual_engine_validated": false
+}

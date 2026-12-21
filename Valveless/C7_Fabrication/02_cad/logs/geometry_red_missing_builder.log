@@ -1,0 +1,83 @@
+unittest.case.FunctionTestCase (test_eight_separate_valid_positive_solids) ... FAIL
+unittest.case.FunctionTestCase (test_exact_main_volume_matches_independent_analytic_total) ... FAIL
+unittest.case.FunctionTestCase (test_fluid_is_single_domain_and_cap_is_physical) ... FAIL
+unittest.case.FunctionTestCase (test_return_is_exact_half_torus_with_leftmost_x_four_point_five) ... FAIL
+unittest.case.FunctionTestCase (test_separate_mouth_caps_are_faces_and_wall_is_open_shell) ... FAIL
+unittest.case.FunctionTestCase (test_service_has_no_duplicate_metal_and_no_lower_wall_hole) ... FAIL
+
+======================================================================
+FAIL: unittest.case.FunctionTestCase (test_eight_separate_valid_positive_solids)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/workspace/rocket-planer/Valveless/C7_Fabrication/02_cad/tests/test_geometry.py", line 22, in test_eight_separate_valid_positive_solids
+    result = model()
+             ^^^^^^^
+  File "/workspace/rocket-planer/Valveless/C7_Fabrication/02_cad/tests/test_geometry.py", line 14, in model
+    assert importlib.util.find_spec('geometry') is not None, 'Exact C7 geometry builder is missing'
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError: Exact C7 geometry builder is missing
+
+======================================================================
+FAIL: unittest.case.FunctionTestCase (test_exact_main_volume_matches_independent_analytic_total)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/workspace/rocket-planer/Valveless/C7_Fabrication/02_cad/tests/test_geometry.py", line 31, in test_exact_main_volume_matches_independent_analytic_total
+    shape = model()['main_bore']
+            ^^^^^^^
+  File "/workspace/rocket-planer/Valveless/C7_Fabrication/02_cad/tests/test_geometry.py", line 14, in model
+    assert importlib.util.find_spec('geometry') is not None, 'Exact C7 geometry builder is missing'
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError: Exact C7 geometry builder is missing
+
+======================================================================
+FAIL: unittest.case.FunctionTestCase (test_fluid_is_single_domain_and_cap_is_physical)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/workspace/rocket-planer/Valveless/C7_Fabrication/02_cad/tests/test_geometry.py", line 49, in test_fluid_is_single_domain_and_cap_is_physical
+    result = model()
+             ^^^^^^^
+  File "/workspace/rocket-planer/Valveless/C7_Fabrication/02_cad/tests/test_geometry.py", line 14, in model
+    assert importlib.util.find_spec('geometry') is not None, 'Exact C7 geometry builder is missing'
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError: Exact C7 geometry builder is missing
+
+======================================================================
+FAIL: unittest.case.FunctionTestCase (test_return_is_exact_half_torus_with_leftmost_x_four_point_five)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/workspace/rocket-planer/Valveless/C7_Fabrication/02_cad/tests/test_geometry.py", line 74, in test_return_is_exact_half_torus_with_leftmost_x_four_point_five
+    result = model()
+             ^^^^^^^
+  File "/workspace/rocket-planer/Valveless/C7_Fabrication/02_cad/tests/test_geometry.py", line 14, in model
+    assert importlib.util.find_spec('geometry') is not None, 'Exact C7 geometry builder is missing'
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError: Exact C7 geometry builder is missing
+
+======================================================================
+FAIL: unittest.case.FunctionTestCase (test_separate_mouth_caps_are_faces_and_wall_is_open_shell)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/workspace/rocket-planer/Valveless/C7_Fabrication/02_cad/tests/test_geometry.py", line 61, in test_separate_mouth_caps_are_faces_and_wall_is_open_shell
+    result = model()
+             ^^^^^^^
+  File "/workspace/rocket-planer/Valveless/C7_Fabrication/02_cad/tests/test_geometry.py", line 14, in model
+    assert importlib.util.find_spec('geometry') is not None, 'Exact C7 geometry builder is missing'
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError: Exact C7 geometry builder is missing
+
+======================================================================
+FAIL: unittest.case.FunctionTestCase (test_service_has_no_duplicate_metal_and_no_lower_wall_hole)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/workspace/rocket-planer/Valveless/C7_Fabrication/02_cad/tests/test_geometry.py", line 39, in test_service_has_no_duplicate_metal_and_no_lower_wall_hole
+    result = model()
+             ^^^^^^^
+  File "/workspace/rocket-planer/Valveless/C7_Fabrication/02_cad/tests/test_geometry.py", line 14, in model
+    assert importlib.util.find_spec('geometry') is not None, 'Exact C7 geometry builder is missing'
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError: Exact C7 geometry builder is missing
+
+----------------------------------------------------------------------
+Ran 6 tests in 1.054s
+
+FAILED (failures=6)

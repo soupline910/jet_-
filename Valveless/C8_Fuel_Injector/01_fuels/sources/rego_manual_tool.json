@@ -1,0 +1,76 @@
+{
+  "content": [
+    {
+      "type": "text",
+      "text": "Parameters failed connector schema validation: objective [required]: Missing required property; objective [required]: Missing required property"
+    }
+  ],
+  "structuredContent": {
+    "error": "Parameters failed connector schema validation: objective [required]: Missing required property; objective [required]: Missing required property",
+    "error_code": "INVALID_ARGUMENT",
+    "error_data": {
+      "reason": "INVALID_PARAMETERS",
+      "clamp_errors": [
+        {
+          "path": [
+            "objective"
+          ],
+          "message": "Missing required property",
+          "keyword": "required"
+        },
+        {
+          "path": [
+            "objective"
+          ],
+          "message": "Missing required property",
+          "keyword": "required"
+        }
+      ],
+      "clamp_rewrites": [
+        {
+          "path": [
+            "_meta"
+          ],
+          "message": "Removed additional property '_meta'",
+          "original_value": {
+            "callId": "exec-ab8ef385-ab0d-45cb-a253-8fa337513933",
+            "sessionId": "01a129a5-3be2-73b9-b6cc-8ade205bd0a5",
+            "windowId": "01a18c1b-d748-7143-92e2-2faff4cf3097:0",
+            "itemId": "ctc_0b5cf2fbf843a4d9016ae4618c61c481919655ea580085018c",
+            "traceparent": "00-6ae45cae00000000902931a12d69836a-c457ad2a53ae6f43-00",
+            "tracestate": "dd=p:2c03c46265330f8b;s:-1;t.tid:6ae45cae00000000",
+            "io.modelcontextprotocol/protocolVersion": "2026-07-28",
+            "io.modelcontextprotocol/clientInfo": {
+              "name": "codex-mcp-client",
+              "title": "Codex",
+              "version": "0.0.0"
+            },
+            "io.modelcontextprotocol/clientCapabilities": {
+              "extensions": {
+                "io.modelcontextprotocol/ui": {
+                  "mimeTypes": [
+                    "text/html;profile=mcp-app"
+                  ]
+                },
+                "openai/elicitation": {
+                  "userVerification": {}
+                }
+              },
+              "elicitation": {
+                "form": {},
+                "url": {}
+              }
+            },
+            "progressToken": 20,
+            "openai/userLocation": {
+              "country": "KR"
+            }
+          },
+          "new_value": null,
+          "keyword": "additionalProperties"
+        }
+      ]
+    }
+  },
+  "isError": true
+}

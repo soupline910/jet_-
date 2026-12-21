@@ -1,0 +1,164 @@
+{
+  "engine": "Valveless",
+  "case_id": "C6_IND_Valveless_medium_half_dt",
+  "candidate": "minimum_change",
+  "source_case": "Valveless/C5_Integrated_Pulsejet/03_gas_exchange/cfd/cases/medium_half_dt",
+  "four_statuses": {
+    "execution": "COMPLETED",
+    "numerical": "FAIL",
+    "model_applicability": "CONDITIONAL",
+    "experimental_validation": "NOT_AVAILABLE"
+  },
+  "identity": {
+    "shared_sha256": "abb802ff587a17f38d548d365171625064bcc04f59b475b85d60a0306cccaafa",
+    "shared_saved_match": true,
+    "cold_config_exact_match": true,
+    "wedge_factor_saved_difference": 0.0
+  },
+  "calculated": {
+    "nCells": 3888,
+    "nSaved": 401,
+    "final_s": 0.02,
+    "mass_balance_error_kg": -4.486444574910564e-10,
+    "gross_mass_throughput_kg": 7.718027292620358e-06,
+    "mass_error_relative_gross_throughput": 5.8129420962275e-05,
+    "energy_balance_error_J": -0.00013161859684107657,
+    "gross_total_enthalpy_throughput_J": 2.2731173057825327,
+    "energy_error_relative_gross_total_enthalpy": 5.79022457425558e-05,
+    "gauge_energy_balance_error_J": 5.163822020683934e-07,
+    "initial_linear_acoustic_energy_J": 3.077477537522555e-05,
+    "gauge_energy_error_relative_initial_linear_acoustic_energy": 0.016779397924837295,
+    "primitive_phi_L1_relative_gross_throughput": 3.850407194266279e-05,
+    "final_half_mass_error_relative_gross": 0.00013539593135858903,
+    "G_minus_A_max_abs_J": 3.90017611825266e-06,
+    "entropy_departure_max_cv_units": 4.252531273454699e-07,
+    "saved_50_vs_100us_gauge_flux_difference_over_A0": 0.00039317096113328513,
+    "EOS_R_max_relative_error": 1.1389778009629481e-11
+  },
+  "saved_scalar_arithmetic": {
+    "nCells": {
+      "status": "PASS",
+      "max_abs_difference": 0.0,
+      "exceedances": 0
+    },
+    "nSaved": {
+      "status": "PASS",
+      "max_abs_difference": 0.0,
+      "exceedances": 0
+    },
+    "final_s": {
+      "status": "PASS",
+      "max_abs_difference": 0.0,
+      "exceedances": 0
+    },
+    "mass_balance_error_kg": {
+      "status": "PASS",
+      "max_abs_difference": 3.469446951953614e-18,
+      "exceedances": 0
+    },
+    "gross_mass_throughput_kg": {
+      "status": "PASS",
+      "max_abs_difference": 0.0,
+      "exceedances": 0
+    },
+    "mass_error_relative_gross_throughput": {
+      "status": "PASS",
+      "max_abs_difference": 4.495250946110439e-13,
+      "exceedances": 0
+    },
+    "energy_balance_error_J": {
+      "status": "PASS",
+      "max_abs_difference": 4.547473508864641e-13,
+      "exceedances": 0
+    },
+    "energy_error_relative_gross_total_enthalpy": {
+      "status": "PASS",
+      "max_abs_difference": 6.1058682253051916e-12,
+      "exceedances": 0
+    },
+    "gauge_energy_balance_error_J": {
+      "status": "PASS",
+      "max_abs_difference": 1.9058241313221758e-21,
+      "exceedances": 0
+    },
+    "initial_linear_acoustic_energy_J": {
+      "status": "PASS",
+      "max_abs_difference": 4.743384504624082e-20,
+      "exceedances": 0
+    },
+    "gauge_energy_error_relative_initial_linear_acoustic_energy": {
+      "status": "PASS",
+      "max_abs_difference": 8.673617379884035e-17,
+      "exceedances": 0
+    },
+    "primitive_phi_L1_relative_gross_throughput": {
+      "status": "PASS",
+      "max_abs_difference": 7.258367626557238e-14,
+      "exceedances": 0
+    },
+    "EOS_R_max_relative_error": {
+      "status": "PASS",
+      "max_abs_difference": 0.0,
+      "exceedances": 0
+    }
+  },
+  "saved_history_arithmetic": {
+    "chamber_pressure": {
+      "status": "PASS",
+      "max_abs_difference": 5.684341886080802e-14,
+      "exceedances": 0
+    },
+    "mass": {
+      "status": "PASS",
+      "max_abs_difference": 2.42861286636753e-17,
+      "exceedances": 0
+    },
+    "energy": {
+      "status": "PASS",
+      "max_abs_difference": 5.002220859751105e-12,
+      "exceedances": 0
+    },
+    "G": {
+      "status": "PASS",
+      "max_abs_difference": 1.2536087619363645e-19,
+      "exceedances": 0
+    },
+    "A": {
+      "status": "PASS",
+      "max_abs_difference": 1.2197274440461925e-19,
+      "exceedances": 0
+    }
+  },
+  "initialization": {
+    "strict_ideal_perturbation": {
+      "status": "FAIL",
+      "max_abs_difference": 4.918547347187996e-09,
+      "exceedances": 492
+    },
+    "ideal_absolute_pressure_max_error_Pa": 4.918547347187996e-09,
+    "independent_centres_serialized_p_exact": true,
+    "independent_centres_serialized_T_exact": true,
+    "executed_centres_serialized_p_exact": true,
+    "executed_centres_serialized_T_exact": true,
+    "independent_minus_executed_centres_max_m": 1.9761969838327786e-13,
+    "initial_rho": "derived p/(RT), not saved",
+    "initial_phi": "derived zero from saved U=0, not saved"
+  },
+  "gates": {
+    "mass": "PASS",
+    "final_half_mass": "PASS",
+    "conventional_energy": "PASS",
+    "acoustic_scale_energy": "FAIL",
+    "initial_ideal_strict": "FAIL",
+    "saved_serialization_exact": "PASS",
+    "GCI": "INSUFFICIENT"
+  },
+  "limits": [
+    "Saved 50us endpoint trapezoids do not verify backward-scheme substep conservation.",
+    "Ambient-subtracted G is not positive quadratic A; entropy/mean/nonlinear contributions remain.",
+    "Mouth viscous work is only declared historical axial-normal approximation.",
+    "Fixed-open straight wedge is a cold surrogate, not actual curved gas path, hot operation or two-way FSI.",
+    "No experimental comparison or sustained thrust/lifetime inference."
+  ],
+  "reed_contact_FSI_applicability": "NOT_APPLICABLE"
+}

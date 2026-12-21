@@ -1,0 +1,1116 @@
+{
+  "parameters": {
+    "schema": "integrated_pulsejet_review_v1",
+    "revision": "P5-R1",
+    "engine_kind": "valveless",
+    "frozen_utc": "2026-10-22T23:50:13.875046+00:00",
+    "status": "conditional_local_review_not_manufacturing_or_hot_test_release",
+    "baseline": {
+      "path": "Valveless/01_valveless_concept.blend",
+      "sha256": "a943eb48172d58552750bb36bb66c810b26649694c8840b7b4cbbe5183862b35",
+      "git_HEAD": "0a861a5f580cd7b7ad486930a502c59ea69a4c64"
+    },
+    "units": {
+      "calculation": "SI",
+      "cad_model": "metre",
+      "drawing": "millimetre",
+      "original_blender": "one_model_unit_mm; scene scale_length approximately0.001",
+      "cad_to_calculation_scale": 1,
+      "coordinate": "right_handed_X_along_assembly_Y_lateral_Z_up",
+      "gltf_basis": "standard_glTF_Y_up; exporter_coordinate_conversion_recorded"
+    },
+    "historical_targets": {
+      "total_mass_kg": 30,
+      "speed_m_s": 15,
+      "duration_s": 600,
+      "budget_KRW": 500000,
+      "status": "historical_not_reconfirmed_current_acceptance",
+      "missing": [
+        "acceleration_time",
+        "rolling_resistance",
+        "drag_area",
+        "budget_scope",
+        "test_site_conditions"
+      ]
+    },
+    "system": {
+      "model": "distributed_linear_acoustic_FV_graph_v1",
+      "status": "conditional_unmeasured_passive_network_not_operating_engine",
+      "ambient": {
+        "p0_Pa": 101325.0,
+        "T0_K": 293.15,
+        "R_J_kgK": 287.05,
+        "gamma": 1.4,
+        "cp_J_kgK": 1004.675,
+        "provenance": "design_choice_standard_cold_reference_not_site_measurement"
+      },
+      "temperature_sensitivity_K": [
+        293.15,
+        600.0,
+        900.0
+      ],
+      "transient": {
+        "duration_s": 0.12,
+        "initial_chamber_pressure_Pa": 100.0,
+        "mean_volume_flow_m3_s": 0.0,
+        "dx_m": [
+          0.02,
+          0.01,
+          0.005
+        ],
+        "dt_s": [
+          2e-05,
+          1e-05,
+          5e-06
+        ],
+        "integrator": "implicit_midpoint",
+        "initial_profile": "gaussian",
+        "gaussian_sigma_m": 0.05,
+        "gaussian_sigma_fraction_chamber_length": 0.16666666666666669,
+        "gaussian_center": "chamber_midpoint",
+        "initial_velocity_m_s": 0,
+        "main_gaussian_support": "chamber_only",
+        "cold_comparison_gaussian_support": "full_straightened_path_as_cold_CFD"
+      },
+      "boundary": {
+        "pressure_perturbation_ambient_Pa": 0.0,
+        "radiation_reference_frequency_Hz": 100.0,
+        "unflanged_end_correction_radius_factor": 0.6133,
+        "end_correction_radius_factor_sensitivity": [
+          0.0,
+          0.6133,
+          0.8216
+        ],
+        "radiation_resistance_scale": 1.0,
+        "radiation_resistance_scale_sensitivity": [
+          0.0,
+          1.0,
+          2.0
+        ],
+        "inlet_alternatives_valved": [
+          "fixed_open",
+          "closed"
+        ],
+        "coupling_status": "open_and_closed_snapshots_not_two_way_reed_FSI"
+      },
+      "loss": {
+        "momentum_decay_rate_s_inv": 20.0,
+        "momentum_decay_rate_s_inv_sensitivity": [
+          0.0,
+          20.0,
+          80.0
+        ],
+        "status": "uncalibrated_linear_passive_loss_proxy_not_measured_bend_or_viscous_loss"
+      },
+      "forced_heat_release": {
+        "status": "separate_harmonic_small_signal_sensitivity_no_mean_combustion_or_feedback",
+        "amplitude_W": 10.0,
+        "phase_deg": [
+          -180.0,
+          -90.0,
+          0.0,
+          90.0,
+          180.0
+        ],
+        "frequency_ratio_to_passive_fundamental": [
+          0.8,
+          1.0,
+          1.2
+        ],
+        "cycles": 20,
+        "pressure_ratio_limit": 0.05
+      },
+      "predeclared_gates": {
+        "closed_mass_relative": 1e-09,
+        "passive_energy_relative": 1e-06,
+        "sealed_energy_relative": 1e-09,
+        "analytic_frequency_relative": 0.005,
+        "grid_fundamental_relative": 0.01,
+        "grid_phase_deg": 2.0,
+        "time_fundamental_relative": 0.005,
+        "time_phase_deg": 1.0,
+        "mass_ledger_relative": 1e-08,
+        "harmonic_energy_ledger_relative": 1e-07
+      },
+      "interface": {
+        "pressure": "static acoustic perturbation about p0 [Pa]",
+        "flow": "acoustic volume flow [m3/s], outward-positive at each branch mouth; not mean mass flow",
+        "measurement_planes_required": [
+          "inlet_mouth",
+          "inlet_chamber_junction",
+          "tail_chamber_junction",
+          "tail_mouth"
+        ],
+        "forbidden_interpretation": [
+          "thrust",
+          "mean_gas_exchange",
+          "chemical_energy_balance",
+          "self_running",
+          "thermal_or_reed_release"
+        ]
+      }
+    },
+    "geometry": {
+      "variants": {
+        "minimum_change": {
+          "engine_kind": "valveless",
+          "status": "conditional_review_geometry_not_build_release",
+          "mesh": {
+            "circumferential_segments": 128,
+            "bend_segments": 96
+          },
+          "fuel_placeholder": {
+            "axial_fraction": 0.25,
+            "outer_radius_m": 0.003,
+            "inner_radius_m": 0.0015,
+            "intrusion_m": 0.002,
+            "external_length_m": 0.02,
+            "azimuth_deg": 90,
+            "cold_cap_thickness_m": 0.001,
+            "cold_cap_fitted": true,
+            "status": "capped_service_placeholder_not_working_injector"
+          },
+          "chamber": {
+            "x0_m": 0.17,
+            "x1_m": 0.47,
+            "y_m": -0.09,
+            "z_m": 0.2,
+            "outer_radius_m": 0.06,
+            "inner_radius_m": 0.056
+          },
+          "inlet": {
+            "mouth_x_m": 0.72,
+            "transition_x0_m": 0.47,
+            "transition_x1_m": 0.54,
+            "outer_radius_m": 0.0225,
+            "inner_radius_m": 0.0195
+          },
+          "rear_transition": {
+            "x0_m": 0.125,
+            "x1_m": 0.17,
+            "outer_radius_start_m": 0.0325,
+            "outer_radius_end_m": 0.06,
+            "inner_radius_start_m": 0.0295,
+            "inner_radius_end_m": 0.056
+          },
+          "tail": {
+            "x0_m": 0.125,
+            "mouth_x_m": 1.4,
+            "outer_radius_m": 0.0325,
+            "inner_radius_m": 0.0295,
+            "y_m": 0.09,
+            "z_m": 0.2
+          },
+          "return_bend": {
+            "junction_x_m": 0.125,
+            "center_y_m": 0,
+            "center_z_m": 0.2,
+            "centerline_radius_m": 0.09,
+            "outer_radius_m": 0.0325,
+            "inner_radius_m": 0.0295
+          }
+        },
+        "acoustic_layout": {
+          "engine_kind": "valveless",
+          "status": "conditional_review_geometry_not_build_release",
+          "mesh": {
+            "circumferential_segments": 128,
+            "bend_segments": 96
+          },
+          "fuel_placeholder": {
+            "axial_fraction": 0.25,
+            "outer_radius_m": 0.003,
+            "inner_radius_m": 0.0015,
+            "intrusion_m": 0.002,
+            "external_length_m": 0.02,
+            "azimuth_deg": 90,
+            "cold_cap_thickness_m": 0.001,
+            "cold_cap_fitted": true,
+            "status": "capped_service_placeholder_not_working_injector"
+          },
+          "chamber": {
+            "x0_m": 0.17,
+            "x1_m": 0.47,
+            "y_m": -0.09,
+            "z_m": 0.2,
+            "outer_radius_m": 0.06,
+            "inner_radius_m": 0.056
+          },
+          "inlet": {
+            "mouth_x_m": 0.84,
+            "transition_x0_m": 0.47,
+            "transition_x1_m": 0.54,
+            "outer_radius_m": 0.0225,
+            "inner_radius_m": 0.0195
+          },
+          "rear_transition": {
+            "x0_m": 0.125,
+            "x1_m": 0.17,
+            "outer_radius_start_m": 0.0325,
+            "outer_radius_end_m": 0.06,
+            "inner_radius_start_m": 0.0295,
+            "inner_radius_end_m": 0.056
+          },
+          "tail": {
+            "x0_m": 0.125,
+            "mouth_x_m": 1.4,
+            "outer_radius_m": 0.0325,
+            "inner_radius_m": 0.0295,
+            "y_m": 0.09,
+            "z_m": 0.2
+          },
+          "return_bend": {
+            "junction_x_m": 0.125,
+            "center_y_m": 0,
+            "center_z_m": 0.2,
+            "centerline_radius_m": 0.09,
+            "outer_radius_m": 0.0325,
+            "inner_radius_m": 0.0295
+          }
+        }
+      }
+    },
+    "candidates": {
+      "minimum_change": {
+        "status": "conditional_candidate",
+        "geometry_ref": "geometry.variants.minimum_change",
+        "network": {
+          "chamber": [
+            {
+              "id": "chamber",
+              "length_m": 0.3,
+              "diameter_start_m": 0.112,
+              "diameter_end_m": 0.112,
+              "provenance": "design_choice_from_repaired_CAD_geometry"
+            }
+          ],
+          "inlet": [
+            {
+              "id": "inlet_transition",
+              "length_m": 0.07,
+              "diameter_start_m": 0.112,
+              "diameter_end_m": 0.039,
+              "provenance": "design_choice_from_repaired_CAD_geometry"
+            },
+            {
+              "id": "inlet_straight",
+              "length_m": 0.17999999999999994,
+              "diameter_start_m": 0.039,
+              "diameter_end_m": 0.039,
+              "provenance": "design_choice_from_repaired_CAD_geometry"
+            }
+          ],
+          "tail": [
+            {
+              "id": "rear_transition",
+              "length_m": 0.045,
+              "diameter_start_m": 0.112,
+              "diameter_end_m": 0.059,
+              "provenance": "design_choice_from_repaired_CAD_geometry"
+            },
+            {
+              "id": "U_centerline_straightened",
+              "length_m": 0.2827433388230814,
+              "diameter_start_m": 0.059,
+              "diameter_end_m": 0.059,
+              "provenance": "design_choice_from_repaired_CAD_geometry"
+            },
+            {
+              "id": "tail_straight",
+              "length_m": 1.275,
+              "diameter_start_m": 0.059,
+              "diameter_end_m": 0.059,
+              "provenance": "design_choice_from_repaired_CAD_geometry"
+            }
+          ]
+        }
+      },
+      "acoustic_layout": {
+        "status": "conditional_candidate",
+        "geometry_ref": "geometry.variants.acoustic_layout",
+        "network": {
+          "chamber": [
+            {
+              "id": "chamber",
+              "length_m": 0.3,
+              "diameter_start_m": 0.112,
+              "diameter_end_m": 0.112,
+              "provenance": "design_choice_from_repaired_CAD_geometry"
+            }
+          ],
+          "inlet": [
+            {
+              "id": "inlet_transition",
+              "length_m": 0.07,
+              "diameter_start_m": 0.112,
+              "diameter_end_m": 0.039,
+              "provenance": "design_choice_from_repaired_CAD_geometry"
+            },
+            {
+              "id": "inlet_straight",
+              "length_m": 0.29999999999999993,
+              "diameter_start_m": 0.039,
+              "diameter_end_m": 0.039,
+              "provenance": "design_choice_from_repaired_CAD_geometry"
+            }
+          ],
+          "tail": [
+            {
+              "id": "rear_transition",
+              "length_m": 0.045,
+              "diameter_start_m": 0.112,
+              "diameter_end_m": 0.059,
+              "provenance": "design_choice_from_repaired_CAD_geometry"
+            },
+            {
+              "id": "U_centerline_straightened",
+              "length_m": 0.2827433388230814,
+              "diameter_start_m": 0.059,
+              "diameter_end_m": 0.059,
+              "provenance": "design_choice_from_repaired_CAD_geometry"
+            },
+            {
+              "id": "tail_straight",
+              "length_m": 1.275,
+              "diameter_start_m": 0.059,
+              "diameter_end_m": 0.059,
+              "provenance": "design_choice_from_repaired_CAD_geometry"
+            }
+          ]
+        }
+      },
+      "baseline_proxy": {
+        "status": "reconstructed_acoustic_proxy_not_literal_halfcut_source",
+        "geometry_ref": "saved_original",
+        "network": {
+          "chamber": [
+            {
+              "id": "chamber",
+              "length_m": 0.3,
+              "diameter_start_m": 0.112,
+              "diameter_end_m": 0.112,
+              "provenance": "design_choice_from_repaired_CAD_geometry"
+            }
+          ],
+          "inlet": [
+            {
+              "id": "inlet_transition",
+              "length_m": 0.07,
+              "diameter_start_m": 0.112,
+              "diameter_end_m": 0.037,
+              "provenance": "design_choice_from_repaired_CAD_geometry"
+            },
+            {
+              "id": "inlet_straight",
+              "length_m": 0.17999999999999994,
+              "diameter_start_m": 0.039,
+              "diameter_end_m": 0.039,
+              "provenance": "design_choice_from_repaired_CAD_geometry"
+            }
+          ],
+          "tail": [
+            {
+              "id": "rear_transition",
+              "length_m": 0.045,
+              "diameter_start_m": 0.114,
+              "diameter_end_m": 0.059,
+              "provenance": "design_choice_from_repaired_CAD_geometry"
+            },
+            {
+              "id": "U_centerline_straightened",
+              "length_m": 0.2827433388230814,
+              "diameter_start_m": 0.059,
+              "diameter_end_m": 0.059,
+              "provenance": "design_choice_from_repaired_CAD_geometry"
+            },
+            {
+              "id": "tail_straight",
+              "length_m": 1.275,
+              "diameter_start_m": 0.059,
+              "diameter_end_m": 0.059,
+              "provenance": "design_choice_from_repaired_CAD_geometry"
+            }
+          ]
+        },
+        "omitted": [
+          "display_halfcut_void",
+          "supports",
+          "fuel_service_branch",
+          "local_junction_3D_losses"
+        ]
+      }
+    },
+    "cold_cfd": {
+      "enabled": true,
+      "geometry": "straightened_axisymmetric_fixed_open",
+      "selected_candidate": "minimum_change",
+      "stations_m": [
+        [
+          0,
+          0.0195
+        ],
+        [
+          0.18,
+          0.0195
+        ],
+        [
+          0.25,
+          0.056
+        ],
+        [
+          0.55,
+          0.056
+        ],
+        [
+          0.595,
+          0.0295
+        ],
+        [
+          0.8777433388230813,
+          0.0295
+        ],
+        [
+          2.152743338823081,
+          0.0295
+        ]
+      ],
+      "chamber_center_m": 0.4,
+      "wedge_angle_deg": 5,
+      "initial_pulse": {
+        "amplitude_Pa": 100,
+        "sigma_m": 0.05,
+        "profile": "exp(-0.5*((s-center)/sigma)^2)",
+        "support": "all_cells"
+      },
+      "ambient_static_p_Pa": 101325,
+      "ambient_static_T_K": 293.15,
+      "R_J_kgK": 287.05,
+      "gamma": 1.4,
+      "mu_Pa_s": 1.8e-05,
+      "Pr": 0.71,
+      "wall_velocity": "slip",
+      "wall_heat": "adiabatic",
+      "mouth_p": "fixed_ambient",
+      "mouth_U": "pressureInletOutletVelocity",
+      "mouth_T": "inletOutlet_ambient",
+      "radiation_end_correction_m": 0,
+      "reed_state": "fixed_open_duct",
+      "U_initial_m_s": [
+        0,
+        0,
+        0
+      ],
+      "T_initial": "ambient*(p/pamb)^((gamma-1)/gamma)",
+      "end_time_s": 0.02,
+      "numerical": {
+        "mesh_refinement_ratio": 1.5,
+        "mesh_levels": 3,
+        "dt_s": 2e-06,
+        "time_refined_dt_s": 1e-06,
+        "write_interval_s": 5e-05,
+        "max_concurrent_processes": 2,
+        "state": "predeclared_before_final_runs"
+      },
+      "equivalent_network": {
+        "chamber": [
+          {
+            "id": "chamber",
+            "length_m": 0.3,
+            "diameter_start_m": 0.112,
+            "diameter_end_m": 0.112,
+            "provenance": "design_choice_from_repaired_CAD_geometry"
+          }
+        ],
+        "inlet": [
+          {
+            "id": "inlet_transition",
+            "length_m": 0.07,
+            "diameter_start_m": 0.112,
+            "diameter_end_m": 0.039,
+            "provenance": "design_choice_from_repaired_CAD_geometry"
+          },
+          {
+            "id": "inlet_straight",
+            "length_m": 0.17999999999999994,
+            "diameter_start_m": 0.039,
+            "diameter_end_m": 0.039,
+            "provenance": "design_choice_from_repaired_CAD_geometry"
+          }
+        ],
+        "tail": [
+          {
+            "id": "rear_transition",
+            "length_m": 0.045,
+            "diameter_start_m": 0.112,
+            "diameter_end_m": 0.059,
+            "provenance": "design_choice_from_repaired_CAD_geometry"
+          },
+          {
+            "id": "U_centerline_straightened",
+            "length_m": 0.2827433388230814,
+            "diameter_start_m": 0.059,
+            "diameter_end_m": 0.059,
+            "provenance": "design_choice_from_repaired_CAD_geometry"
+          },
+          {
+            "id": "tail_straight",
+            "length_m": 1.275,
+            "diameter_start_m": 0.059,
+            "diameter_end_m": 0.059,
+            "provenance": "design_choice_from_repaired_CAD_geometry"
+          }
+        ]
+      },
+      "excluded_physics": [
+        "combustion",
+        "spray",
+        "hot_walls",
+        "fuel_service_dead_leg",
+        "structural_motion",
+        "radiation",
+        "viscous_no_slip_wall_boundary_layer",
+        "true_U_curvature"
+      ],
+      "interpretation": "cold_small_signal_surrogate_only_no_operating_thrust_or_self_running_validation"
+    },
+    "valve": {
+      "status": "not_present_in_valveless"
+    },
+    "combustion_thermal": {
+      "schema": "pulsejet_D_combustion_thermal_proposal_v1",
+      "status": "uncalibrated_sensitivity_no_combustion_or_hot_life_validation",
+      "fuel": {
+        "identity": null,
+        "identity_provenance": "unknown",
+        "LHV_J_kg_scenarios": [
+          42000000,
+          43000000,
+          44000000
+        ],
+        "density_kg_m3_scenarios": [
+          760,
+          800,
+          840
+        ],
+        "values_provenance": "choice: liquid hydrocarbon surrogate sensitivity; not actual fuel",
+        "dynamic_viscosity_Pa_s": null,
+        "kinematic_viscosity_m2_s": null,
+        "temperature_K": null,
+        "atomizer": {
+          "manufacturer": null,
+          "model": null,
+          "flow_pressure_curve": null,
+          "SMD_m": null,
+          "Dv90_m": null,
+          "spray_angle_deg": null
+        },
+        "mean_chemical_power_W_scenarios": [
+          1000,
+          5000,
+          10000
+        ],
+        "burn_fraction_scenarios": [
+          0.7,
+          0.9,
+          0.98
+        ],
+        "external_heat_fraction_of_released_scenarios": [
+          0,
+          0.1,
+          0.3
+        ]
+      },
+      "thermal": {
+        "ambient_K": 293.15,
+        "local_gas_temperature_K_scenarios": [
+          900,
+          1300,
+          1700
+        ],
+        "gas_heat_transfer_W_m2K_scenarios": [
+          30,
+          100,
+          300
+        ],
+        "external_heat_transfer_W_m2K_scenarios": [
+          10,
+          25,
+          50
+        ],
+        "effective_hot_radiation_emissivity_scenarios": [
+          0.1,
+          0.3,
+          0.6
+        ],
+        "outer_emissivity": 0.6,
+        "material_k_W_mK": 15,
+        "material_rho_kg_m3": 8000,
+        "material_cp_J_kgK": 500,
+        "material_alpha_per_K": 1.7e-05,
+        "material_E_Pa": 200000000000,
+        "material_nu": 0.3,
+        "insulation_m_scenarios": [
+          0,
+          0.005,
+          0.01
+        ],
+        "insulation_k_W_mK": 0.1,
+        "property_provenance": "choice: constant-property diagnostic only; no certified wall alloy or hot allowable"
+      },
+      "delay": {
+        "frequency_Hz_scenarios": [
+          100,
+          250,
+          500
+        ],
+        "heat_delay_s_scenarios": [
+          0,
+          0.00025,
+          0.0005,
+          0.001,
+          0.002,
+          0.004
+        ],
+        "droplet_D_m_scenarios": [
+          2e-05,
+          5e-05,
+          0.0001,
+          0.0002
+        ],
+        "D2_evaporation_K_m2_s_scenarios": [
+          1e-07,
+          5e-07,
+          1e-06
+        ],
+        "gas_throughflow_kg_s_scenarios": [
+          0.01,
+          0.03,
+          0.1
+        ],
+        "bulk_gas_temperature_K_scenarios": [
+          600,
+          1000,
+          1400
+        ],
+        "actual_evaporation_s": null,
+        "actual_residence_s": null,
+        "provenance": "choice; not inferred from passive acoustic branch Q; no fluid parcel residence prediction"
+      },
+      "numerical_tolerances": {
+        "energy_absolute_J": 1e-08,
+        "energy_relative": 1e-06,
+        "wall_flux_residual_W_m2": 0.0001,
+        "temperature_root_K": 1e-07,
+        "rayleigh_relative": 1e-06,
+        "cycle_zero_mean_fraction": 0.0001,
+        "chemical_energy_absolute_W": 1e-08
+      },
+      "fuel_interface": {
+        "axis": "+Z radial",
+        "chamber_fraction": 0.25,
+        "visual_outer_diameter_m": 0.006,
+        "visual_inner_diameter_m": 0.003,
+        "open_tip_protrusion_m": 0.002,
+        "external_extension_m": 0.02,
+        "provenance": "choice: service lumen placeholder, not nozzle construction or operating specification",
+        "cold_cap_fitted": true,
+        "cold_cap_thickness_m": 0.001,
+        "operational_atomizer_fitted": false
+      },
+      "reed_reference": {
+        "k_W_mK": 24.0,
+        "rho_kg_m3": 7700.0,
+        "cp_J_kgK": 460.0,
+        "thickness_m_scenarios": [
+          0.000152,
+          0.000203
+        ],
+        "source": "https://www.alleima.com/en/technical-center/material-datasheets/strip-steel/alleima-7c27mo2-compressor-valve-steel/",
+        "property_conditions": "k at20C;rho reference;cp mean50–100C;no high-temperature extrapolation validation",
+        "provenance": "literature manufacturer reference, thickness scenario choice; not hot material allowables"
+      }
+    },
+    "interface": {
+      "pressure": "static_absolute_Pa_and_static_acoustic_perturbation_labelled_separately",
+      "total_state": "No steady compressor-style total state assigned to oscillating reacting flow",
+      "branch_flow_sign": "positive_from_chamber_to_branch_mouth; mouth_surface_normal_physical_below",
+      "physical_mouth_outward_normals": {
+        "inlet": [
+          1,
+          0,
+          0
+        ],
+        "tail": [
+          1,
+          0,
+          0
+        ]
+      },
+      "main_network_chamber_order": "inlet_junction_to_tail_junction; not_global_X",
+      "averaging": "chamber_volume_weighted_pressure; instantaneous_mouth_integrated_mass_flux",
+      "required_planes": [
+        "inlet_mouth",
+        "inlet_chamber_junction",
+        "tail_chamber_junction",
+        "tail_mouth"
+      ],
+      "side_ports": "cold_fuel_service_physical_cap_fitted; no_independent_mass_injection",
+      "shaft_power_W": 0,
+      "compressor_pressure_ratio": "not_applicable",
+      "bleed_and_leakage": "no_designed_bleed; reed_leakage_sensitivity_in_separate_one_way_model",
+      "downstream": "open_tail_fixed_ambient_in_cold_surrogate; radiation_in_1D_main_network"
+    },
+    "provenance_policy": {
+      "numeric_default": "design_choice_or_derived_geometry_not_measurement",
+      "literature": "explicit_source_and_applicability_in_component_ledgers",
+      "calculated": "results_include_this_input_SHA256_and_reproduction_command",
+      "unknown": "null_means_unknown_not_zero",
+      "model_gap": "no_component_or_benchmark_success_transfers_to_engine_validation"
+    },
+    "unresolved": [
+      "actual_fuel_and_atomizer_characteristics",
+      "U_bend_large_amplitude_loss",
+      "pressure_heat_release_phase_and_gain",
+      "mean_gas_exchange_with_reaction",
+      "measured_pressure_frequency_thrust_fuel_consumption",
+      "wall_temperature_material_weld_fatigue",
+      "sound_level_and_cart_resistance"
+    ]
+  },
+  "geometry": {
+    "parameters_sha256": "abb802ff587a17f38d548d365171625064bcc04f59b475b85d60a0306cccaafa",
+    "variants": {
+      "baseline_proxy": {
+        "engine_kind": "valveless",
+        "status": "conditional_review_geometry_not_build_release",
+        "mesh": {
+          "circumferential_segments": 128,
+          "bend_segments": 96
+        },
+        "fuel_placeholder": {
+          "axial_fraction": 0.25,
+          "outer_radius_m": 0.003,
+          "inner_radius_m": 0.0015,
+          "intrusion_m": 0.002,
+          "external_length_m": 0.02,
+          "azimuth_deg": 90,
+          "cold_cap_thickness_m": 0.001,
+          "cold_cap_fitted": true,
+          "status": "capped_service_placeholder_not_working_injector"
+        },
+        "chamber": {
+          "x0_m": 0.17,
+          "x1_m": 0.47,
+          "y_m": -0.09,
+          "z_m": 0.2,
+          "outer_radius_m": 0.06,
+          "inner_radius_m": 0.056
+        },
+        "inlet": {
+          "mouth_x_m": 0.72,
+          "transition_x0_m": 0.47,
+          "transition_x1_m": 0.54,
+          "outer_radius_m": 0.0225,
+          "inner_radius_m": 0.0195
+        },
+        "rear_transition": {
+          "x0_m": 0.125,
+          "x1_m": 0.17,
+          "outer_radius_start_m": 0.0325,
+          "outer_radius_end_m": 0.06,
+          "inner_radius_start_m": 0.0295,
+          "inner_radius_end_m": 0.056
+        },
+        "tail": {
+          "x0_m": 0.125,
+          "mouth_x_m": 1.4,
+          "outer_radius_m": 0.0325,
+          "inner_radius_m": 0.0295,
+          "y_m": 0.09,
+          "z_m": 0.2
+        },
+        "return_bend": {
+          "junction_x_m": 0.125,
+          "center_y_m": 0,
+          "center_z_m": 0.2,
+          "centerline_radius_m": 0.09,
+          "outer_radius_m": 0.0325,
+          "inner_radius_m": 0.0295
+        },
+        "scope": "nominal full-cylinder straight chamber proxy only; original cutaway not fluid domain",
+        "provenance": "original generate_concepts.py chamber nominal dimensions equal minimum-change; transitions/reeds not represented here"
+      },
+      "minimum_change": {
+        "engine_kind": "valveless",
+        "status": "conditional_review_geometry_not_build_release",
+        "mesh": {
+          "circumferential_segments": 128,
+          "bend_segments": 96
+        },
+        "fuel_placeholder": {
+          "axial_fraction": 0.25,
+          "outer_radius_m": 0.003,
+          "inner_radius_m": 0.0015,
+          "intrusion_m": 0.002,
+          "external_length_m": 0.02,
+          "azimuth_deg": 90,
+          "cold_cap_thickness_m": 0.001,
+          "cold_cap_fitted": true,
+          "status": "capped_service_placeholder_not_working_injector"
+        },
+        "chamber": {
+          "x0_m": 0.17,
+          "x1_m": 0.47,
+          "y_m": -0.09,
+          "z_m": 0.2,
+          "outer_radius_m": 0.06,
+          "inner_radius_m": 0.056
+        },
+        "inlet": {
+          "mouth_x_m": 0.72,
+          "transition_x0_m": 0.47,
+          "transition_x1_m": 0.54,
+          "outer_radius_m": 0.0225,
+          "inner_radius_m": 0.0195
+        },
+        "rear_transition": {
+          "x0_m": 0.125,
+          "x1_m": 0.17,
+          "outer_radius_start_m": 0.0325,
+          "outer_radius_end_m": 0.06,
+          "inner_radius_start_m": 0.0295,
+          "inner_radius_end_m": 0.056
+        },
+        "tail": {
+          "x0_m": 0.125,
+          "mouth_x_m": 1.4,
+          "outer_radius_m": 0.0325,
+          "inner_radius_m": 0.0295,
+          "y_m": 0.09,
+          "z_m": 0.2
+        },
+        "return_bend": {
+          "junction_x_m": 0.125,
+          "center_y_m": 0,
+          "center_z_m": 0.2,
+          "centerline_radius_m": 0.09,
+          "outer_radius_m": 0.0325,
+          "inner_radius_m": 0.0295
+        }
+      },
+      "acoustic_layout": {
+        "engine_kind": "valveless",
+        "status": "conditional_review_geometry_not_build_release",
+        "mesh": {
+          "circumferential_segments": 128,
+          "bend_segments": 96
+        },
+        "fuel_placeholder": {
+          "axial_fraction": 0.25,
+          "outer_radius_m": 0.003,
+          "inner_radius_m": 0.0015,
+          "intrusion_m": 0.002,
+          "external_length_m": 0.02,
+          "azimuth_deg": 90,
+          "cold_cap_thickness_m": 0.001,
+          "cold_cap_fitted": true,
+          "status": "capped_service_placeholder_not_working_injector"
+        },
+        "chamber": {
+          "x0_m": 0.17,
+          "x1_m": 0.47,
+          "y_m": -0.09,
+          "z_m": 0.2,
+          "outer_radius_m": 0.06,
+          "inner_radius_m": 0.056
+        },
+        "inlet": {
+          "mouth_x_m": 0.84,
+          "transition_x0_m": 0.47,
+          "transition_x1_m": 0.54,
+          "outer_radius_m": 0.0225,
+          "inner_radius_m": 0.0195
+        },
+        "rear_transition": {
+          "x0_m": 0.125,
+          "x1_m": 0.17,
+          "outer_radius_start_m": 0.0325,
+          "outer_radius_end_m": 0.06,
+          "inner_radius_start_m": 0.0295,
+          "inner_radius_end_m": 0.056
+        },
+        "tail": {
+          "x0_m": 0.125,
+          "mouth_x_m": 1.4,
+          "outer_radius_m": 0.0325,
+          "inner_radius_m": 0.0295,
+          "y_m": 0.09,
+          "z_m": 0.2
+        },
+        "return_bend": {
+          "junction_x_m": 0.125,
+          "center_y_m": 0,
+          "center_z_m": 0.2,
+          "centerline_radius_m": 0.09,
+          "outer_radius_m": 0.0325,
+          "inner_radius_m": 0.0295
+        }
+      }
+    }
+  },
+  "assumptions": {
+    "schema": "pulsejet_D_combustion_thermal_proposal_v1",
+    "status": "uncalibrated_sensitivity_no_combustion_or_hot_life_validation",
+    "fuel": {
+      "identity": null,
+      "identity_provenance": "unknown",
+      "LHV_J_kg_scenarios": [
+        42000000,
+        43000000,
+        44000000
+      ],
+      "density_kg_m3_scenarios": [
+        760,
+        800,
+        840
+      ],
+      "values_provenance": "choice: liquid hydrocarbon surrogate sensitivity; not actual fuel",
+      "dynamic_viscosity_Pa_s": null,
+      "kinematic_viscosity_m2_s": null,
+      "temperature_K": null,
+      "atomizer": {
+        "manufacturer": null,
+        "model": null,
+        "flow_pressure_curve": null,
+        "SMD_m": null,
+        "Dv90_m": null,
+        "spray_angle_deg": null
+      },
+      "mean_chemical_power_W_scenarios": [
+        1000,
+        5000,
+        10000
+      ],
+      "burn_fraction_scenarios": [
+        0.7,
+        0.9,
+        0.98
+      ],
+      "external_heat_fraction_of_released_scenarios": [
+        0,
+        0.1,
+        0.3
+      ]
+    },
+    "thermal": {
+      "ambient_K": 293.15,
+      "local_gas_temperature_K_scenarios": [
+        900,
+        1300,
+        1700
+      ],
+      "gas_heat_transfer_W_m2K_scenarios": [
+        30,
+        100,
+        300
+      ],
+      "external_heat_transfer_W_m2K_scenarios": [
+        10,
+        25,
+        50
+      ],
+      "effective_hot_radiation_emissivity_scenarios": [
+        0.1,
+        0.3,
+        0.6
+      ],
+      "outer_emissivity": 0.6,
+      "material_k_W_mK": 15,
+      "material_rho_kg_m3": 8000,
+      "material_cp_J_kgK": 500,
+      "material_alpha_per_K": 1.7e-05,
+      "material_E_Pa": 200000000000,
+      "material_nu": 0.3,
+      "insulation_m_scenarios": [
+        0,
+        0.005,
+        0.01
+      ],
+      "insulation_k_W_mK": 0.1,
+      "property_provenance": "choice: constant-property diagnostic only; no certified wall alloy or hot allowable"
+    },
+    "delay": {
+      "frequency_Hz_scenarios": [
+        100,
+        250,
+        500
+      ],
+      "heat_delay_s_scenarios": [
+        0,
+        0.00025,
+        0.0005,
+        0.001,
+        0.002,
+        0.004
+      ],
+      "droplet_D_m_scenarios": [
+        2e-05,
+        5e-05,
+        0.0001,
+        0.0002
+      ],
+      "D2_evaporation_K_m2_s_scenarios": [
+        1e-07,
+        5e-07,
+        1e-06
+      ],
+      "gas_throughflow_kg_s_scenarios": [
+        0.01,
+        0.03,
+        0.1
+      ],
+      "bulk_gas_temperature_K_scenarios": [
+        600,
+        1000,
+        1400
+      ],
+      "actual_evaporation_s": null,
+      "actual_residence_s": null,
+      "provenance": "choice; not inferred from passive acoustic branch Q; no fluid parcel residence prediction"
+    },
+    "numerical_tolerances": {
+      "energy_absolute_J": 1e-08,
+      "energy_relative": 1e-06,
+      "wall_flux_residual_W_m2": 0.0001,
+      "temperature_root_K": 1e-07,
+      "rayleigh_relative": 1e-06,
+      "cycle_zero_mean_fraction": 0.0001,
+      "chemical_energy_absolute_W": 1e-08
+    },
+    "fuel_interface": {
+      "axis": "+Z radial",
+      "chamber_fraction": 0.25,
+      "visual_outer_diameter_m": 0.006,
+      "visual_inner_diameter_m": 0.003,
+      "open_tip_protrusion_m": 0.002,
+      "external_extension_m": 0.02,
+      "provenance": "choice: service lumen placeholder, not nozzle construction or operating specification",
+      "cold_cap_fitted": true,
+      "cold_cap_thickness_m": 0.001,
+      "operational_atomizer_fitted": false
+    },
+    "reed_reference": {
+      "k_W_mK": 24.0,
+      "rho_kg_m3": 7700.0,
+      "cp_J_kgK": 460.0,
+      "thickness_m_scenarios": [
+        0.000152,
+        0.000203
+      ],
+      "source": "https://www.alleima.com/en/technical-center/material-datasheets/strip-steel/alleima-7c27mo2-compressor-valve-steel/",
+      "property_conditions": "k at20C;rho reference;cp mean50–100C;no high-temperature extrapolation validation",
+      "provenance": "literature manufacturer reference, thickness scenario choice; not hot material allowables"
+    }
+  },
+  "assumption_source": "shared.parameters.combustion_thermal"
+}

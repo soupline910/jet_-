@@ -1,0 +1,346 @@
+{
+  "id": "valveless::acoustic_layout::open::physical",
+  "scope": "C5_P5_candidate",
+  "role_contract": "physical_full360",
+  "glb_path": "Valveless/C5_Integrated_Pulsejet/06_geometry/candidate/acoustic_layout/acoustic_layout_open_physical_full360.glb",
+  "glb_sha256": "b5436e8299c187e833218acca8eef38df48956f6af820a11366ad27f4fa475f1",
+  "blend_path": "Valveless/C5_Integrated_Pulsejet/06_geometry/candidate/acoustic_layout/acoustic_layout_open_physical_full360.blend",
+  "blend_sha256": "fdb90c0e1013937e3da40ebcc3371d1ccd2e7dcc2aca7326593205cd9c366cef",
+  "baseline_manifest_hash_match": true,
+  "glb_asset": {
+    "generator": "Khronos glTF Blender I/O v4.3.47",
+    "version": "2.0"
+  },
+  "axes_units": "glTF world SI metres inverse rotation [x,-z,y] to Blender world SI metres; no data-dependent fit/scaling",
+  "fresh_blend_evidence": "Valveless/C6_Verification/geometry/fresh_blend/acoustic_layout_open_physical_full360/fresh_blend.json",
+  "scene_role_readback": "physical_full360",
+  "scene_role_contract_match": true,
+  "scene_role_semantic_alias": null,
+  "object_membership": {
+    "glb_count": 2,
+    "fresh_count": 2,
+    "source_only": [],
+    "glb_only": [],
+    "note": "Legacy frame/helper membership preserved and separately disclosed; it is not evidence of physical/fluid completeness"
+  },
+  "objects": [
+    {
+      "name": "Connected_U_wall_with_hollow_fuel_stub",
+      "extras": {
+        "model_role": "physical_full360",
+        "geometry_units": "m",
+        "assembly_stage": "shell",
+        "parameters_sha256": "abb802ff587a17f38d548d365171625064bcc04f59b475b85d60a0306cccaafa",
+        "reed_state": "open",
+        "source_mesh_volume_m3": 0.0015729192477330642,
+        "boundary_interfaces_json": "[{\"tag\": \"inlet_mouth\", \"normal\": [1, 0, 0], \"x_m\": 0.84, \"center_y_m\": -0.09, \"center_z_m\": 0.2, \"radius_m\": 0.0195}, {\"tag\": \"tail_mouth\", \"normal\": [1, 0, 0], \"x_m\": 1.4, \"center_y_m\": 0.09, \"center_z_m\": 0.2, \"radius_m\": 0.0295}]",
+        "physical_scope": "Conditional CAD; no working engine validation"
+      },
+      "glb_metrics": {
+        "vertices_raw": 115685,
+        "vertices_exact_coordinate_welded": 26570,
+        "triangles": 53144,
+        "bbox_m": {
+          "min": [
+            0.0024999999441206455,
+            -0.15000000596046448,
+            0.14000000059604645
+          ],
+          "max": [
+            1.399999976158142,
+            0.12250000238418579,
+            0.2800000011920929
+          ],
+          "size": [
+            1.3974999762140214,
+            0.27250000834465027,
+            0.14000000059604645
+          ]
+        },
+        "surface_area_m2": 0.9748235155159622,
+        "signed_volume_m3": 0.001572919141309023,
+        "area_centroid_m": [
+          0.5495181232046925,
+          0.011977981360624845,
+          0.20004557512932786
+        ],
+        "oriented_area_sum_m2": [
+          0.0,
+          0.0,
+          2.7755575615628914e-17
+        ],
+        "connected_vertex_components": 1,
+        "component_signed_volumes_m3": [
+          0.001572919141309023
+        ],
+        "boundary_edges": 0,
+        "nonmanifold_edges": 0,
+        "nonmanifold_nonzero_coordinate_edges": 0,
+        "collapsed_zero_length_edge_occurrences": 0,
+        "inconsistent_edge_orientation": 0,
+        "degenerate_faces_area_le_1e_20_m2": 0,
+        "duplicate_faces": 0,
+        "oriented_triangle_membership_sha256_at_1nm": "e22ae5805514bb19cd588018bcf661f00856321a4cd0f07a784501f40bb8b768",
+        "outward_normals_status": "NOT_ASSESSED: signed positive volume and edge orientation do not establish every local outward normal",
+        "self_intersection": "NOT_ASSESSED",
+        "solid_overlap": "NOT_ASSESSED"
+      },
+      "fresh_blend_comparison": {
+        "numerical": "PASS",
+        "method": "Complete oriented triangle bijection; convex barycentric interpolation bounds both surface-distance directions by maximum corner displacement",
+        "source_triangles": 53144,
+        "target_triangles": 53144,
+        "bidirectional_surface_distance_upper_bound_m": 0.0,
+        "same_oriented_membership_at_1nm": true,
+        "execution": "COMPLETED",
+        "source_metrics": {
+          "vertices_raw": 26570,
+          "vertices_exact_coordinate_welded": 26570,
+          "triangles": 53144,
+          "bbox_m": {
+            "min": [
+              0.0024999999441206455,
+              -0.15000000596046448,
+              0.14000000059604645
+            ],
+            "max": [
+              1.399999976158142,
+              0.12250000238418579,
+              0.2800000011920929
+            ],
+            "size": [
+              1.3974999762140214,
+              0.27250000834465027,
+              0.14000000059604645
+            ]
+          },
+          "surface_area_m2": 0.9748235155159622,
+          "signed_volume_m3": 0.001572919141309023,
+          "area_centroid_m": [
+            0.5495181232046925,
+            0.011977981360624845,
+            0.20004557512932786
+          ],
+          "oriented_area_sum_m2": [
+            0.0,
+            0.0,
+            2.7755575615628914e-17
+          ],
+          "connected_vertex_components": 1,
+          "component_signed_volumes_m3": [
+            0.001572919141309023
+          ],
+          "boundary_edges": 0,
+          "nonmanifold_edges": 0,
+          "nonmanifold_nonzero_coordinate_edges": 0,
+          "collapsed_zero_length_edge_occurrences": 0,
+          "inconsistent_edge_orientation": 0,
+          "degenerate_faces_area_le_1e_20_m2": 0,
+          "duplicate_faces": 0,
+          "oriented_triangle_membership_sha256_at_1nm": "e22ae5805514bb19cd588018bcf661f00856321a4cd0f07a784501f40bb8b768",
+          "outward_normals_status": "NOT_ASSESSED: signed positive volume and edge orientation do not establish every local outward normal",
+          "self_intersection": "NOT_ASSESSED",
+          "solid_overlap": "NOT_ASSESSED"
+        },
+        "source_vertices_sha256": "457284a6ac67ef50c0176ba88225a3556568d0201db5564146419a86c72cc6c6",
+        "source_triangles_sha256": "c2e77e9df22f2eac5e588f264812ce697d37171ac57c4eb99136e9c967c22812",
+        "bbox_max_absolute_difference_m": 0.0,
+        "area_relative_difference": 0.0,
+        "volume_relative_difference": 0.0,
+        "source_object_properties": {
+          "model_role": "physical_full360",
+          "geometry_units": "m",
+          "assembly_stage": "shell",
+          "parameters_sha256": "abb802ff587a17f38d548d365171625064bcc04f59b475b85d60a0306cccaafa",
+          "reed_state": "open",
+          "source_mesh_volume_m3": 0.0015729192477330642,
+          "boundary_interfaces_json": "[{\"tag\": \"inlet_mouth\", \"normal\": [1, 0, 0], \"x_m\": 0.84, \"center_y_m\": -0.09, \"center_z_m\": 0.2, \"radius_m\": 0.0195}, {\"tag\": \"tail_mouth\", \"normal\": [1, 0, 0], \"x_m\": 1.4, \"center_y_m\": 0.09, \"center_z_m\": 0.2, \"radius_m\": 0.0295}]",
+          "physical_scope": "Conditional CAD; no working engine validation"
+        },
+        "self_intersection_candidate_check": {
+          "execution": "COMPLETED",
+          "numerical": "NOT_ASSESSED",
+          "nonadjacent_BVH_overlap_pairs": 0,
+          "first_100_pairs": [],
+          "scope": "BVH candidates only; coplanar contact, crossing and penetration not classified"
+        },
+        "numerical_gates": {
+          "complete_oriented_triangle_surface_correspondence": "PASS",
+          "bbox_absolute_1e_7_m": "PASS",
+          "surface_area_relative_1e_5": "PASS",
+          "signed_volume_relative_1e_5": "PASS"
+        }
+      },
+      "reed_feature": null
+    },
+    {
+      "name": "Removable_cold_fuel_service_cap_PHYSICAL",
+      "extras": {
+        "model_role": "physical_full360",
+        "geometry_units": "m",
+        "assembly_stage": "fuelcap",
+        "parameters_sha256": "abb802ff587a17f38d548d365171625064bcc04f59b475b85d60a0306cccaafa",
+        "reed_state": "open",
+        "source_mesh_volume_m3": 2.8228936414913422e-08,
+        "boundary_interfaces_json": "[{\"tag\": \"inlet_mouth\", \"normal\": [1, 0, 0], \"x_m\": 0.84, \"center_y_m\": -0.09, \"center_z_m\": 0.2, \"radius_m\": 0.0195}, {\"tag\": \"tail_mouth\", \"normal\": [1, 0, 0], \"x_m\": 1.4, \"center_y_m\": 0.09, \"center_z_m\": 0.2, \"radius_m\": 0.0295}]",
+        "physical_scope": "Conditional CAD; no working engine validation",
+        "cap_role": "physical_cold_test_seal",
+        "cold_cap_fitted": true,
+        "working_fuel_system": false
+      },
+      "glb_metrics": {
+        "vertices_raw": 582,
+        "vertices_exact_coordinate_welded": 128,
+        "triangles": 252,
+        "bbox_m": {
+          "min": [
+            0.24199999868869781,
+            -0.09300000220537186,
+            0.2800000011920929
+          ],
+          "max": [
+            0.24799999594688416,
+            -0.08699999749660492,
+            0.2809999883174896
+          ],
+          "size": [
+            0.00599999725818634,
+            0.006000004708766937,
+            0.0009999871253967285
+          ]
+        },
+        "surface_area_m2": 7.529964918662934e-05,
+        "signed_volume_m3": 2.8228586688412265e-08,
+        "area_centroid_m": [
+          0.24500000018175386,
+          -0.08999999985133879,
+          0.28049999475479115
+        ],
+        "oriented_area_sum_m2": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "connected_vertex_components": 1,
+        "component_signed_volumes_m3": [
+          2.8228586688412265e-08
+        ],
+        "boundary_edges": 0,
+        "nonmanifold_edges": 0,
+        "nonmanifold_nonzero_coordinate_edges": 0,
+        "collapsed_zero_length_edge_occurrences": 0,
+        "inconsistent_edge_orientation": 0,
+        "degenerate_faces_area_le_1e_20_m2": 0,
+        "duplicate_faces": 0,
+        "oriented_triangle_membership_sha256_at_1nm": "c143a2a02a522dd168facf2d6555a01ac396418c4536c3594901e7bd79f3e4bf",
+        "outward_normals_status": "NOT_ASSESSED: signed positive volume and edge orientation do not establish every local outward normal",
+        "self_intersection": "NOT_ASSESSED",
+        "solid_overlap": "NOT_ASSESSED"
+      },
+      "fresh_blend_comparison": {
+        "numerical": "PASS",
+        "method": "Complete oriented triangle bijection; convex barycentric interpolation bounds both surface-distance directions by maximum corner displacement",
+        "source_triangles": 252,
+        "target_triangles": 252,
+        "bidirectional_surface_distance_upper_bound_m": 0.0,
+        "same_oriented_membership_at_1nm": true,
+        "execution": "COMPLETED",
+        "source_metrics": {
+          "vertices_raw": 128,
+          "vertices_exact_coordinate_welded": 128,
+          "triangles": 252,
+          "bbox_m": {
+            "min": [
+              0.24199999868869781,
+              -0.09300000220537186,
+              0.2800000011920929
+            ],
+            "max": [
+              0.24799999594688416,
+              -0.08699999749660492,
+              0.2809999883174896
+            ],
+            "size": [
+              0.00599999725818634,
+              0.006000004708766937,
+              0.0009999871253967285
+            ]
+          },
+          "surface_area_m2": 7.529964918662934e-05,
+          "signed_volume_m3": 2.8228586688412265e-08,
+          "area_centroid_m": [
+            0.24500000018175386,
+            -0.08999999985133879,
+            0.28049999475479115
+          ],
+          "oriented_area_sum_m2": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "connected_vertex_components": 1,
+          "component_signed_volumes_m3": [
+            2.8228586688412265e-08
+          ],
+          "boundary_edges": 0,
+          "nonmanifold_edges": 0,
+          "nonmanifold_nonzero_coordinate_edges": 0,
+          "collapsed_zero_length_edge_occurrences": 0,
+          "inconsistent_edge_orientation": 0,
+          "degenerate_faces_area_le_1e_20_m2": 0,
+          "duplicate_faces": 0,
+          "oriented_triangle_membership_sha256_at_1nm": "c143a2a02a522dd168facf2d6555a01ac396418c4536c3594901e7bd79f3e4bf",
+          "outward_normals_status": "NOT_ASSESSED: signed positive volume and edge orientation do not establish every local outward normal",
+          "self_intersection": "NOT_ASSESSED",
+          "solid_overlap": "NOT_ASSESSED"
+        },
+        "source_vertices_sha256": "b20ea4ab8fa5e958a574e32b71d589d5c70bfd42a8128d9bb449fd5dc1692c4b",
+        "source_triangles_sha256": "c477cd85327e0a549fd1ca9246696a4a505531bbc6d26f88ddd153ffefb1d563",
+        "bbox_max_absolute_difference_m": 0.0,
+        "area_relative_difference": 0.0,
+        "volume_relative_difference": 0.0,
+        "source_object_properties": {
+          "model_role": "physical_full360",
+          "geometry_units": "m",
+          "assembly_stage": "fuelcap",
+          "parameters_sha256": "abb802ff587a17f38d548d365171625064bcc04f59b475b85d60a0306cccaafa",
+          "reed_state": "open",
+          "source_mesh_volume_m3": 2.8228936414913422e-08,
+          "boundary_interfaces_json": "[{\"tag\": \"inlet_mouth\", \"normal\": [1, 0, 0], \"x_m\": 0.84, \"center_y_m\": -0.09, \"center_z_m\": 0.2, \"radius_m\": 0.0195}, {\"tag\": \"tail_mouth\", \"normal\": [1, 0, 0], \"x_m\": 1.4, \"center_y_m\": 0.09, \"center_z_m\": 0.2, \"radius_m\": 0.0295}]",
+          "physical_scope": "Conditional CAD; no working engine validation",
+          "cap_role": "physical_cold_test_seal",
+          "cold_cap_fitted": true,
+          "working_fuel_system": false
+        },
+        "self_intersection_candidate_check": {
+          "execution": "COMPLETED",
+          "numerical": "NOT_ASSESSED",
+          "nonadjacent_BVH_overlap_pairs": 0,
+          "first_100_pairs": [],
+          "scope": "BVH candidates only; coplanar contact, crossing and penetration not classified"
+        },
+        "numerical_gates": {
+          "complete_oriented_triangle_surface_correspondence": "PASS",
+          "bbox_absolute_1e_7_m": "PASS",
+          "surface_area_relative_1e_5": "PASS",
+          "signed_volume_relative_1e_5": "PASS"
+        }
+      },
+      "reed_feature": null
+    }
+  ],
+  "boundary_patches": [],
+  "execution": "COMPLETED",
+  "numerical": "NOT_ASSESSED",
+  "model_applicability": "CONDITIONAL",
+  "experimental_validation": "NOT_AVAILABLE",
+  "not_assessed": [
+    "complete solid-solid overlap volume",
+    "exact global minimum surface gap",
+    "fluid-metal complement/region leakage",
+    "unclassified BVH candidate intersections",
+    "CFD volume mesh quality/layers/y+",
+    "FE material/elset/Jacobian/contact/support readback",
+    "hot hardware clearance and life"
+  ]
+}

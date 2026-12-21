@@ -1,0 +1,1025 @@
+{
+  "content": [
+    {
+      "type": "text",
+      "text": "{\"success\":true,\"data\":{\"web\":[{\"url\":\"https://delavan.com/products/sna-nozzle/\",\"title\":\"SNA™ Nozzle - Delavan®\",\"description\":\"The Siphon Type SNATM Air Atomizing Nozzles are primarily used for extremely fine spray particle sizes at low air pressure. All fuel and airline connections ...\",\"position\":1,\"source\":\"web\"},{\"url\":\"https://delavan.fr/wp-content/uploads/2025/02/020425-Combustion-Brochure-Master.pdf\",\"title\":\"[PDF] Combustion Nozzles & Accessories\",\"description\":\"Siphon Nozzle Capacity Chart 6 oil preheated to approximately 100 SSU. Angle varies with air pressure and flow ・ fuel-air ratio ・ pressure at 100 PSI and 145 ...\",\"position\":2,\"source\":\"web\"},{\"url\":\"https://delavan.com/\",\"title\":\"Delavan®\",\"description\":\"# Our Nozzles Come With Technical Expertise & Training\\n**Andy Nixon**\\n\\n# Delavan | The Global Leader in High-Quality Spray Nozzles and Fluid Handling Systems\\n![](https://delavan.com/wp-content/uploads/2022/03/Delavan-site.png)\",\"position\":3,\"source\":\"web\"},{\"url\":\"https://5476519.fs1.hubspotusercontent-na1.net/hubfs/5476519/Delavan%20Look%20Book%20020725.pdf?hsCtaAttrib=170876595513\",\"title\":\"[PDF] Delavan Look Book 020725.pdf\",\"description\":\"Q2 and P2 are the known flow rate and pressure taken from the charts given for each nozzle type. Increasing Fuel Pressure reduces droplet size. the table on ...\",\"position\":4,\"source\":\"web\"},{\"url\":\"https://resource.ecmdi.com/is/content/Watscocom/Gemaire/delavan_00085-60a1_article_1485502768796_en_ss.pdf\",\"title\":\"[PDF] Oil Burner Nozzles and Accessories\",\"description\":\"Our nozzles are flow rated at 100 psi. regularly calibrated pressure gauges and flow meters. SIPHON TYPE SNA® Air Atomizing Nozzles for extremely fine spray ...\",\"position\":5,\"source\":\"web\"}],\"tools\":[{\"provider\":\"turo-com\",\"capability\":\"car-rentals/filters\",\"name\":\"Filters\",\"description\":\"Read Turo's public US vehicle-type, sort and fuel labels. vehicle_types and sort_options supply values accepted by search. Fuel labels are descriptive; this version does not expose a fuel filter.\",\"options\":[],\"response\":{\"about\":\"Read Turo's public US vehicle-type, sort and fuel labels. vehicle_types and sort_options supply values accepted by search. Fuel labels are descriptive; this version does not expose a fuel filter.\",\"key\":\"\",\"fields\":[{\"name\":\"country\",\"type\":\"string\"},{\"name\":\"fuel_types\",\"type\":\"object[]\"},{\"name\":\"observed_at_ms\",\"type\":\"number\"},{\"name\":\"price_display_title\",\"type\":\"string\"},{\"name\":\"price_display_type\",\"type\":\"string\"},{\"name\":\"sort_options\",\"type\":\"object[]\"},{\"name\":\"source_url\",\"type\":\"string\"},{\"name\":\"vehicle_types\",\"type\":\"object[]\"}],\"paginated\":false},\"id\":\"turo-com/car-rentals/filters\",\"example\":{\"request\":{},\"response\":{\"country\":\"US\",\"fuel_types\":[{\"label\":\"Gas\",\"value\":\"GAS\"},{\"label\":\"Hybrid\",\"value\":\"HYBRID\"},{\"label\":\"Electric\",\"value\":\"ELECTRIC\"},{\"label\":\"Diesel\",\"value\":\"DIESEL\"}],\"observed_at_ms\":1790036715790,\"price_display_title\":\"Total price before taxes\",\"price_display_type\":\"TOTAL\",\"sort_options\":[{\"label\":\"Relevance\",\"value\":\"RELEVANCE\"},{\"label\":\"Price: low to high\",\"value\":\"PRICE_LOW\"},{\"label\":\"Price: high to low\",\"value\":\"PRICE_HIGH\"},{\"label\":\"Distance away\",\"value\":\"DISTANCE\"}],\"source_url\":\"https://turo.com/api/v2/search/filters?country=US\",\"vehicle_types\":[{\"label\":\"Cars\",\"value\":\"CAR\"},{\"label\":\"SUVs\",\"value\":\"SUV\"},{\"label\":\"Minivans\",\"value\":\"MINIVAN\"},{\"label\":\"Trucks\",\"value\":\"TRUCK\"},{\"label\":\"Vans\",\"value\":\"VAN\"},{\"label\":\"Cargo vans\",\"value\":\"CARGO_VAN\"},{\"label\":\"Box trucks\",\"value\":\"BOX_TRUCK\"}]},\"recordedAt\":\"2026-09-22\"},\"execute\":{\"provider\":\"turo-com\",\"capability\":\"car-rentals/filters\"},\"similarity\":0.22843796014785767,\"matchedBy\":[\"semantic\"],\"matchedUrls\":[]},{\"provider\":\"hertzcarsales-com\",\"capability\":\"vehicles/suggest_inventory\",\"name\":\"Suggest inventory\",\"description\":\"To turn a user's phrase into make/model facets for search_inventory, or for a quick first look at matching cars.\",\"options\":[{\"name\":\"postal_code\",\"type\":\"string\",\"in\":\"body\",\"about\":\"Optional US ZIP the site may use for location hints. Pattern: ^[0-9]{5}$.\"},{\"name\":\"query\",\"type\":\"string\",\"in\":\"body\",\"about\":\"Free text, e.g. 'toyota camry'.\",\"required\":true}],\"response\":{\"about\":\"The site's natural-language inventory search: a free-text query such as 'toyota camry' or 'hybrid suv under 25000' is interpreted into facets (make, model, ...) with matching vehicle cards and facet suggestions. The interpretation is the site's; an unmapped query legitimately returns no vehicles with a justification.\",\"key\":\"\",\"fields\":[{\"name\":\"confidence\",\"type\":\"number\",\"about\":\"The site's confidence in its interpretation, 0..1.\"},{\"name\":\"count\",\"type\":\"number\"},{\"name\":\"country\",\"type\":\"string\"},{\"name\":\"currency\",\"type\":\"string\"},{\"name\":\"interpreted_facets\",\"type\":\"object\",\"about\":\"The site's natural-language interpretation as facet id -> values (nlsFacets), passed through.\"},{\"name\":\"justification\",\"type\":\"string\",\"about\":\"The site's one-line explanation of its interpretation.\"},{\"name\":\"observed_at_ms\",\"type\":\"number\"},{\"name\":\"query\",\"type\":\"string\"},{\"name\":\"suggestions\",\"type\":\"object[]\"},{\"name\":\"vehicles\",\"type\":\"object[]\",\"about\":\"Matching vehicle cards; empty when the site could not map the query to inventory.\"}],\"paginated\":false},\"id\":\"hertzcarsales-com/vehicles/suggest_inventory\",\"example\":{\"request\":{\"query\":\"toyota camry\"},\"response\":{\"confidence\":0.95,\"count\":5,\"country\":\"US\",\"currency\":\"USD\",\"interpreted_facets\":{\"make\":[\"Toyota\"],\"model\":[\"Camry\"]},\"justification\":\"User explicitly requested a Toyota Camry\",\"observed_at_ms\":1791134295087,\"query\":\"toyota camry\",\"suggestions\":[{\"count\":9,\"facets\":{\"make\":\"Toyota\"},\"suggestion\":\"Make: Toyota\"},{\"count\":9,\"facets\":{\"model\":\"Camry\"},\"suggestion\":\"Model: Camry\"}],\"vehicles\":[{\"city\":\"Denver\",\"condition\":\"used\",\"images\":[\"https://pictures.dealer.com/h/hertzcarsalesdenver/0426/c87267d6eb45d01757bb3fe3428662e8x.jpg\",\"https://pictures.dealer.com/h/hertzcarsalesdenver/1206/19cba97f0723a7813becbd2a140ea04bx.jpg\"],\"odometer_miles\":17875,\"odometer_unit\":\"miles\",\"price_usd\":29299,\"state\":\"CO\",\"title\":\"2026 Toyota Camry LE\",\"url\":\"https://www.hertzcarsales.com/used/toyota/2026-toyota-camry-edf9e9bcac18102d29ca7f4ba858e4c7.htm\",\"uuid\":\"edf9e9bcac18102d29ca7f4ba858e4c7\"},{\"city\":\"Oklahoma City\",\"condition\":\"used\",\"images\":[\"https://pictures.dealer.com/h/hertzcarsalesoklahomacity/1612/72a383e8ef5c75637c075c7b29918cf0x.jpg\",\"https://pictures.dealer.com/h/hertzcarsalesoklahomacity/0933/c4bee82934e3beaab56b9db3f6bce7d2x.jpg\"],\"odometer_miles\":12930,\"odometer_unit\":\"miles\",\"price_usd\":28999,\"state\":\"OK\",\"title\":\"2026 Toyota Camry SE\",\"url\":\"https://www.hertzcarsales.com/used/toyota/2026-toyota-camry-ef0dad3dac18436083e27fb6d74e0abc.htm\",\"uuid\":\"ef0dad3dac18436083e27fb6d74e0abc\"},{\"city\":\"Stockton\",\"condition\":\"used\",\"images\":[\"https://pictures.dealer.com/h/hertzcarsalesstockton/0091/bb265b0d7c3bed8666fe03c45d7f5839x.jpg\"],\"odometer_miles\":92107,\"odometer_unit\":\"miles\",\"price_usd\":20399,\"state\":\"CA\",\"title\":\"2021 Toyota Camry SE\",\"url\":\"https://www.hertzcarsales.com/used/toyota/2021-toyota-camry-ba062dfdac184067335a66bec223e01b.htm\",\"uuid\":\"ba062dfdac184067335a66bec223e01b\"},{\"city\":\"Bedford\",\"condition\":\"used\",\"images\":[\"https://pictures.dealer.com/h/hertzcarsalesirving/1974/737ec874acb3d3ecbd8aa49fae0b34b2x.jpg\",\"https://pictures.dealer.com/h/hertzcarsalesirving/1881/03d60177e7b73b292c6345dca402f853x.jpg\"],\"odometer_miles\":9915,\"odometer_unit\":\"miles\",\"price_usd\":29698,\"state\":\"TX\",\"title\":\"2026 Toyota Camry LE\",\"url\":\"https://www.hertzcarsales.com/used/toyota/2026-toyota-camry-3ebc2fd8ac18393e40fc343045615378.htm\",\"uuid\":\"3ebc2fd8ac18393e40fc343045615378\"},{\"city\":\"Bedford\",\"condition\":\"used\",\"images\":[\"https://pictures.dealer.com/h/hertzcarsalesirving/1053/c74be7db97b4f8628cbf88c657922cc0x.jpg\",\"https://pictures.dealer.com/h/hertzcarsalesirving/0543/c7a1042fbe16bffe2951764e03c16d59x.jpg\"],\"odometer_miles\":36665,\"odometer_unit\":\"miles\",\"price_usd\":27749,\"state\":\"TX\",\"title\":\"2026 Toyota Camry LE\",\"url\":\"https://www.hertzcarsales.com/used/toyota/2026-toyota-camry-3ef03ba5ac180b4132bfb571e5024abb.htm\",\"uuid\":\"3ef03ba5ac180b4132bfb571e5024abb\"}]},\"recordedAt\":\"2026-10-04\"},\"execute\":{\"provider\":\"hertzcarsales-com\",\"capability\":\"vehicles/suggest_inventory\"},\"similarity\":0.22330838441848755,\"matchedBy\":[\"semantic\"],\"matchedUrls\":[]},{\"provider\":\"hertzcarsales-com\",\"capability\":\"vehicles/check_availability\",\"name\":\"Check availability\",\"description\":\"After search_inventory, to confirm a vehicle is still available before pointing a user at it, or to get a payment estimate.\",\"options\":[{\"name\":\"credit_score\",\"type\":\"number\",\"in\":\"body\",\"about\":\"credit_score\",\"min\":300,\"max\":850},{\"name\":\"down_payment_usd\",\"type\":\"number\",\"in\":\"body\",\"about\":\"down_payment_usd\",\"min\":0,\"max\":1000000},{\"name\":\"include_payment_estimate\",\"type\":\"boolean\",\"in\":\"body\",\"about\":\"Also fetch the financing estimate for Available vehicles (default true; one extra request).\"},{\"name\":\"term_months\",\"type\":\"number\",\"in\":\"body\",\"about\":\"term_months\",\"min\":12,\"max\":96},{\"name\":\"vins\",\"type\":\"string[]\",\"in\":\"body\",\"about\":\"1 to 24 VINs.\",\"required\":true}],\"response\":{\"about\":\"Buy Online status for up to 24 VINs (Available, PendingSale, Sold, Deleted) and, for Available vehicles, the site's financing estimate (monthly payment, APR, taxes and fees) for the given down payment, term and credit score (defaults: 2000 USD, 60 months, 825, what the site's own page assumes first). VINs Buy Online does not know are listed in unknown_vins; not found when it knows none.\",\"key\":\"\",\"fields\":[{\"name\":\"count\",\"type\":\"number\"},{\"name\":\"country\",\"type\":\"string\"},{\"name\":\"currency\",\"type\":\"string\"},{\"name\":\"observed_at_ms\",\"type\":\"number\"},{\"name\":\"requested\",\"type\":\"string[]\",\"about\":\"The normalized VINs asked for, in input order.\"},{\"name\":\"unknown_vins\",\"type\":\"string[]\",\"about\":\"Requested VINs Buy Online does not know (never listed or long gone).\"},{\"name\":\"vehicles\",\"type\":\"object[]\"}],\"paginated\":false},\"id\":\"hertzcarsales-com/vehicles/check_availability\",\"example\":{\"request\":{\"vins\":[\"1N4BL4DV2SN401039\",\"4T1DAACK9TU210526\",\"1HGCM82633A000000\"]},\"response\":{\"count\":2,\"country\":\"US\",\"currency\":\"USD\",\"observed_at_ms\":1791134301501,\"requested\":[\"1N4BL4DV2SN401039\",\"4T1DAACK9TU210526\",\"1HGCM82633A000000\"],\"unknown_vins\":[\"1HGCM82633A000000\"],\"vehicles\":[{\"payment_estimate\":{\"apr_percent\":6.3,\"down_payment_usd\":2000,\"monthly_payment_usd\":377.85,\"taxes_and_fees_usd\":2554.94,\"term_months\":60},\"price_usd\":18799,\"status\":\"Available\",\"vin\":\"1N4BL4DV2SN401039\"},{\"payment_estimate\":{\"apr_percent\":6.3,\"down_payment_usd\":2000,\"monthly_payment_usd\":527.3,\"taxes_and_fees_usd\":459,\"term_months\":60},\"price_usd\":28550,\"status\":\"Available\",\"vin\":\"4T1DAACK9TU210526\"}]},\"recordedAt\":\"2026-10-04\"},\"execute\":{\"provider\":\"hertzcarsales-com\",\"capability\":\"vehicles/check_availability\"},\"similarity\":0.22294402122497559,\"matchedBy\":[\"semantic\"],\"matchedUrls\":[]},{\"provider\":\"sdmx-oecd-org\",\"capability\":\"datasets/dataflows_list\",\"name\":\"Dataflows list\",\"description\":\"Start here to find a dataflow_ref such as OECD.CTP.TPS:DSD_REV_COMP_OECD@DF_RSOECD(2.0) (Revenue Statistics) or OECD.SDD.STES:DSD_STES@DF_FINMARK(4.0) (Financial market).\",\"options\":[{\"name\":\"agency\",\"type\":\"string\",\"in\":\"body\",\"about\":\"SDMX agency id, e.g. OECD.CTP.TPS, OECD.SDD.STES, OECD.SDD.TPS, or `all` (1,550 flows, ~570 KB upstream). Pattern: ^(all|[A-Za-z0-9_.]{1,64})$.\",\"default\":\"all\"},{\"name\":\"cursor\",\"type\":\"string\",\"in\":\"body\",\"about\":\"`next_cursor` from the previous page.\"},{\"name\":\"page_size\",\"type\":\"number\",\"in\":\"body\",\"about\":\"page_size\",\"default\":100,\"min\":1,\"max\":500},{\"name\":\"q\",\"type\":\"string\",\"in\":\"body\",\"about\":\"Case-insensitive substring filter on the dataflow name or id.\"}],\"response\":{\"about\":\"Find OECD dataflows by keyword: id, agency, version, name and the `dataflow_ref` every other function takes, from GET dataflow/{agency}/all/latest?detail=allstubs (about 1,500 public dataflows with `agency` = all). `q` filters by a case-insensitive substring of the name or id (e.g. `revenue statistics`, `social expenditure`, `sector accounts`, `merchandise trade`). Common dataflows: G20/OECD merchandise trade OECD.SDD.TPS:DSD_IMTS@DF_IMTS (REF_AREA incl. G20, G7, OECD; TRADE_FLOW X exports, M imports, TB balance; FREQ Q/M/A; UNIT_MEASURE USD_EXC); quarterly trade in services and goods from balance of payments OECD.SDD.TPS:DSD_BOP@DF_BOP (MEASURE S services, G goods; ACCOUNTING_ENTRY C credit (exports), D debit (imports), B balance; FREQ Q); annual services by partner and category OECD.SDD.TPS:DSD_BOP@DF_TIS; Revenue Statistics OECD.CTP.TPS:DSD_REV_COMP_OECD@DF_RSOECD (STANDARD_REVENUE _T total tax, T_1000 income, T_1100 personal income, T_1200 corporate, T_2000 social security, T_4000 property, T_5000 goods and services; UNIT_MEASURE PT_B1GQ % of GDP; SECTOR S13 general government); Social expenditure (SOCX) OECD.ELS.SPD:DSD_SOCX_AGG@DF_SOCX_AGG (EXPEND_SOURCE ES10 public, ES20 mandatory private; PROGRAMME_TYPE _T total, TP11 old age...; UNIT_MEASURE PT_B1GQ % of GDP); quarterly sector accounts OECD.SDD.NAD:DSD_NASEC1@DF_QSA (SECTOR S1 total economy, S11 non-financial corporations, S13 government, S14 households, S1M households and NPISH; TRANSACTION B6G disposable income, B8G saving, B9 net lending...); annual sector accounts OECD.SDD.NAD:DSD_NASEC10@DF_TABLE14. Countries are ISO3 codes in REF_AREA; periods are 2024, 2024-Q3, 2024-07.\",\"key\":\"dataflows\",\"fields\":[{\"name\":\"agency_id\",\"type\":\"string\"},{\"name\":\"dataflow_ref\",\"type\":\"string\",\"about\":\"AGENCY:ID(VERSION), the `dataflow` input of the other functions.\"},{\"name\":\"id\",\"type\":\"string\"},{\"name\":\"is_final\",\"type\":\"boolean\"},{\"name\":\"name\",\"type\":\"string\"},{\"name\":\"structure_url\",\"type\":\"string\",\"about\":\"GET dataflow/{agency}/{id}/{version} URL for this flow.\"},{\"name\":\"version\",\"type\":\"string\"}],\"paginated\":true},\"id\":\"sdmx-oecd-org/datasets/dataflows_list\",\"example\":{\"request\":{\"agency\":\"OECD.CTP.TPS\",\"page_size\":10,\"q\":\"Revenue Statistics in OECD\"},\"response\":{\"agency\":\"OECD.CTP.TPS\",\"attribution\":\"Source: OECD Data Explorer, https://data-explorer.oecd.org/ (SDMX API https://sdmx.oecd.org/public/rest/). OECD terms: https://www.oecd.org/en/about/terms-conditions.html; cite the OECD and the dataflow; check the dataflow metadata for third-party owners.\",\"count\":2,\"dataflows\":[{\"agency_id\":\"OECD.CTP.TPS\",\"dataflow_ref\":\"OECD.CTP.TPS:DSD_REF_OECD@DF_REFSERIES_OECD(2.0)\",\"id\":\"DSD_REF_OECD@DF_REFSERIES_OECD\",\"is_final\":true,\"name\":\"Revenue Statistics in OECD member countries - Reference series\",\"structure_url\":\"https://sdmx.oecd.org/public/rest/dataflow/OECD.CTP.TPS/DSD_REF_OECD@DF_REFSERIES_OECD/2.0\",\"version\":\"2.0\"},{\"agency_id\":\"OECD.CTP.TPS\",\"dataflow_ref\":\"OECD.CTP.TPS:DSD_REV_COMP_OECD@DF_RSOECD(2.0)\",\"id\":\"DSD_REV_COMP_OECD@DF_RSOECD\",\"is_final\":true,\"name\":\"Revenue Statistics in OECD member countries - Comparative tax revenues\",\"structure_url\":\"https://sdmx.oecd.org/public/rest/dataflow/OECD.CTP.TPS/DSD_REV_COMP_OECD@DF_RSOECD/2.0\",\"version\":\"2.0\"}],\"next_cursor\":null,\"observed_at_ms\":1792360036093,\"query\":\"Revenue Statistics in OECD\",\"retrieved_at\":\"2026-10-18T21:47:16Z\",\"source_url\":\"https://sdmx.oecd.org/public/rest/dataflow/OECD.CTP.TPS/all/latest?detail=allstubs\",\"total\":2},\"recordedAt\":\"2026-10-18\"},\"execute\":{\"provider\":\"sdmx-oecd-org\",\"capability\":\"datasets/dataflows_list\"},\"similarity\":0.2314550280570984,\"matchedBy\":[\"semantic\"],\"matchedUrls\":[]},{\"provider\":\"kbb-com\",\"capability\":\"vehicles/listing\",\"name\":\"Listing\",\"description\":\"One kbb.com listing by its numeric listing id (from `listings`): full description, features, every photo URL, seller address and rating, warranties, price history and KBB Fair Purchase Price. Expired or unknown ids are an error.\",\"options\":[{\"name\":\"listing_id\",\"type\":\"number\",\"in\":\"body\",\"about\":\"KBB / Autotrader listing id, e.g. 761906797.\",\"required\":true},{\"name\":\"zip\",\"type\":\"string\",\"in\":\"body\",\"about\":\"Optional ZIP used for the seller distance. Pattern: ^[0-9]{5}$.\"}],\"response\":{\"about\":\"One kbb.com listing by its numeric listing id (from `listings`): full description, features, every photo URL, seller address and rating, warranties, price history and KBB Fair Purchase Price. Expired or unknown ids are an error.\",\"key\":\"\",\"fields\":[{\"name\":\"body_style\",\"type\":\"string\"},{\"name\":\"days_on_site\",\"type\":\"number\"},{\"name\":\"deal_indicator\",\"type\":\"string\",\"about\":\"KBB deal rating (Great, Good or Fair) where KBB publishes one; null for listings KBB does not rate.\"},{\"name\":\"description\",\"type\":\"string\"},{\"name\":\"display_price\",\"type\":\"number\"},{\"name\":\"distance_miles\",\"type\":\"number\"},{\"name\":\"drive_type\",\"type\":\"string\"},{\"name\":\"engine\",\"type\":\"string\"},{\"name\":\"exterior_color\",\"type\":\"string\"},{\"name\":\"features\",\"type\":\"object\",\"about\":\"Source-native feature groups containing their descriptions.\"},{\"name\":\"fuel_type\",\"type\":\"string\"},{\"name\":\"image_count\",\"type\":\"number\"},{\"name\":\"image_url\",\"type\":\"string\"},{\"name\":\"images\",\"type\":\"string[]\"},{\"name\":\"interior_color\",\"type\":\"string\"},{\"name\":\"is_certified\",\"type\":\"boolean\"},{\"name\":\"is_newly_listed\",\"type\":\"boolean\"},{\"name\":\"is_reduced_price\",\"type\":\"boolean\"},{\"name\":\"kbb_fair_purchase_price\",\"type\":\"object\"},{\"name\":\"kbb_vehicle_id\",\"type\":\"string\"},{\"name\":\"listing_id\",\"type\":\"string\"},{\"name\":\"listing_type\",\"type\":\"string\"},{\"name\":\"make\",\"type\":\"string\"},{\"name\":\"mileage\",\"type\":\"number\"},{\"name\":\"model\",\"type\":\"string\"},{\"name\":\"mpg_city\",\"type\":\"number\"},{\"name\":\"mpg_highway\",\"type\":\"number\"},{\"name\":\"observed_at_ms\",\"type\":\"number\"},{\"name\":\"packages\",\"type\":\"string[]\"},{\"name\":\"price\",\"type\":\"number\",\"about\":\"Advertised sale price in USD; null when the seller hides the price.\"},{\"name\":\"price_history\",\"type\":\"object[]\"},{\"name\":\"price_valid_until\",\"type\":\"string\"},{\"name\":\"seller\",\"type\":\"object\"},{\"name\":\"source_url\",\"type\":\"string\"},{\"name\":\"stock_number\",\"type\":\"string\"},{\"name\":\"style_id\",\"type\":\"string\"},{\"name\":\"title\",\"type\":\"string\"},{\"name\":\"transmission\",\"type\":\"string\"},{\"name\":\"trim\",\"type\":\"string\"},{\"name\":\"url\",\"type\":\"string\"},{\"name\":\"vehicle_history_preview\",\"type\":\"string[]\"},{\"name\":\"vin\",\"type\":\"string\"},{\"name\":\"warranties\",\"type\":\"object\",\"about\":\"Source-native warranty categories and remaining coverage.\"},{\"name\":\"year\",\"type\":\"number\"}],\"paginated\":false},\"id\":\"kbb-com/vehicles/listing\",\"example\":{\"request\":{\"listing_id\":761906797},\"response\":{\"body_style\":null,\"days_on_site\":336,\"deal_indicator\":\"Great\",\"description\":\"Up for sale is my 2012 Toyota Camry SE Sedan 4D. This black beauty with a gray interior has served me well and is in good condition. With 209,302 miles on the odometer, it's priced lower than average for its age and mileage.<br><br>Key features:<br> 2.5L 4-cylinder engine<br> 6-speed automatic transmission<br> Front-wheel drive<br> Premium wheels<br> Moon roof<br> Bluetooth connectivity<br> CD/MP3 player<br> Cruise control<br> Keyless entry<br><br>Safety features include ABS, stability control, and multiple airbags. The car also has fog lights and a rear spoiler for a sporty look.<br><br>Feel free to chat me if you have any questions about this reliable Camry.\",\"display_price\":5999,\"distance_miles\":364.79,\"drive_type\":\"FWD\",\"engine\":\"4-Cylinder\",\"exterior_color\":\"Black\",\"features\":{\"exterior\":[\"Fog Lights\",\"Premium Wheels\",\"Rear Spoiler\"],\"interior\":[\"Air Conditioning\",\"Leather\",\"Moon Roof\",\"Power Door Locks\",\"Power Seat\",\"Power Windows\"],\"mechanical\":[\"Power Steering\"],\"other\":[\"Entune\",\"Tilt & Telescoping Wheel\"],\"safety\":[\"ABS (4-Wheel)\",\"Anti-Theft System\",\"Daytime Running Lights\",\"Dual Air Bags\",\"F&R Head Curtain Air Bags\",\"F&R Side Air Bags\",\"Knee Air Bags\",\"Stability Control\",\"Traction Control\"],\"technology\":[\"AM/FM Stereo\",\"Bluetooth Wireless\",\"CD/MP3 (Single Disc)\",\"Cruise Control\",\"JBL Premium Sound\",\"Keyless Entry\",\"Navigation System\"]},\"fuel_type\":\"Gasoline\",\"image_count\":8,\"image_url\":\"https://assets.cai-media-management.com/ps-vehicle-media/2380be8d-d853-4477-a406-bf35b3382268.jpg\",\"images\":[\"https://assets.cai-media-management.com/ps-vehicle-media/2380be8d-d853-4477-a406-bf35b3382268.jpg\",\"https://assets.cai-media-management.com/ps-vehicle-media/f5558887-58d7-461d-b494-dd030083900b.jpg\",\"https://www.kbb.com/cm-api/content/static/img/psx/psx_value_prop_1.jpg\",\"https://assets.cai-media-management.com/ps-vehicle-media/c6821e21-7134-497e-9de2-e3af429e0f28.jpg\",\"https://assets.cai-media-management.com/ps-vehicle-media/c6fb86ff-ac91-42c9-a4af-82fe5f06a3ad.jpg\",\"https://assets.cai-media-management.com/ps-vehicle-media/c6435161-30fd-45a0-96f1-a3ca24849ff3.jpg\",\"https://assets.cai-media-management.com/ps-vehicle-media/e11c65d1-6f31-4d62-b953-cec8785a478a.jpg\",\"https://www.kbb.com/cm-api/content/static/img/psx/psx_value_prop_2.jpg\"],\"interior_color\":\"Black\",\"is_certified\":null,\"is_newly_listed\":false,\"is_reduced_price\":false,\"kbb_fair_purchase_price\":{\"amount\":6368,\"delta\":369,\"high\":6868,\"low\":5843},\"kbb_vehicle_id\":\"370421\",\"listing_id\":\"761906797\",\"listing_type\":\"Used\",\"make\":\"Toyota\",\"mileage\":209302,\"model\":\"Camry\",\"mpg_city\":24,\"mpg_highway\":34,\"observed_at_ms\":1789010000000,\"packages\":[],\"price\":5999,\"price_history\":[],\"price_valid_until\":\"2026-10-08\",\"seller\":{\"address\":null,\"city\":\"Long Beach\",\"disclaimer\":\"Price excludes government taxes and fees.\",\"id\":\"75563471\",\"is_private_seller\":true,\"latitude\":null,\"longitude\":null,\"name\":\"Dorothy Dawn M\",\"phone\":null,\"rating\":null,\"review_count\":null,\"state\":\"CA\",\"website\":null,\"zip\":\"90802\"},\"source_url\":\"https://www.kbb.com/cars-for-sale/vehicle/761906797\",\"stock_number\":\"4T1BF1FK9CU578015\",\"style_id\":\"332536\",\"title\":\"Used 2012 Toyota Camry SE\",\"transmission\":\"6-Speed Automatic\",\"trim\":\"SE\",\"url\":\"https://www.kbb.com/cars-for-sale/vehicle/761906797\",\"vehicle_history_preview\":[\"NO_SALVAGE_TITLE\",\"NO_ACCIDENTS_REPORTED\",\"ONE_OWNER\"],\"vin\":\"4T1BF1FK9CU578015\",\"warranties\":{\"basic\":{\"details\":\"3 Years/36,000 Miles\",\"miles\":36000,\"remaining_miles\":-173302,\"remaining_years\":-11,\"years\":3},\"corrosion\":{\"details\":\"5 Years/Unlimited Miles\",\"miles\":-1,\"remaining_miles\":-1,\"remaining_years\":-9,\"years\":5},\"drivetrain\":{\"details\":\"5 Years/60,000 Miles\",\"miles\":60000,\"remaining_miles\":-149302,\"remaining_years\":-9,\"years\":5},\"roadsideAssistance\":{\"details\":\"2 Years/25,000 Miles 24/7 Roadside Assistance\",\"miles\":25000,\"remaining_miles\":-184302,\"remaining_years\":-12,\"years\":2}},\"year\":2012},\"recordedAt\":\"2026-09-10T00:00:00Z\"},\"execute\":{\"provider\":\"kbb-com\",\"capability\":\"vehicles/listing\"},\"similarity\":0.21046769618988037,\"matchedBy\":[\"semantic\"],\"matchedUrls\":[]}]},\"creditsUsed\":2,\"id\":\"01a18c1d-8fc9-718a-b33c-c1d88489aed9\",\"agent_hints\":[\"All 5 web results are excerpts only (#1 \\\"https://delavan.com/products/sna-nozzle/\\\", #2 \\\"https://delavan.fr/wp-content/uploads/2025/02/020425-Combustion-Brochure-Master.pdf\\\", #3 \\\"https://delavan.com/\\\" and 2 more). If you need more than an excerpt, use firecrawl_scrape with {\\\"url\\\":\\\"<one of these URLs>\\\",\\\"formats\\\":[\\\"markdown\\\"]}. Retrieve only needed pages; do not re-scrape results that already contain the required content.\"]}"
+    }
+  ],
+  "structuredContent": {
+    "success": true,
+    "data": {
+      "web": [
+        {
+          "url": "https://delavan.com/products/sna-nozzle/",
+          "title": "SNA™ Nozzle - Delavan®",
+          "description": "The Siphon Type SNATM Air Atomizing Nozzles are primarily used for extremely fine spray particle sizes at low air pressure. All fuel and airline connections ...",
+          "position": 1,
+          "source": "web"
+        },
+        {
+          "url": "https://delavan.fr/wp-content/uploads/2025/02/020425-Combustion-Brochure-Master.pdf",
+          "title": "[PDF] Combustion Nozzles & Accessories",
+          "description": "Siphon Nozzle Capacity Chart 6 oil preheated to approximately 100 SSU. Angle varies with air pressure and flow ・ fuel-air ratio ・ pressure at 100 PSI and 145 ...",
+          "position": 2,
+          "source": "web"
+        },
+        {
+          "url": "https://delavan.com/",
+          "title": "Delavan®",
+          "description": "# Our Nozzles Come With Technical Expertise & Training\n**Andy Nixon**\n\n# Delavan | The Global Leader in High-Quality Spray Nozzles and Fluid Handling Systems\n![](https://delavan.com/wp-content/uploads/2022/03/Delavan-site.png)",
+          "position": 3,
+          "source": "web"
+        },
+        {
+          "url": "https://5476519.fs1.hubspotusercontent-na1.net/hubfs/5476519/Delavan%20Look%20Book%20020725.pdf?hsCtaAttrib=170876595513",
+          "title": "[PDF] Delavan Look Book 020725.pdf",
+          "description": "Q2 and P2 are the known flow rate and pressure taken from the charts given for each nozzle type. Increasing Fuel Pressure reduces droplet size. the table on ...",
+          "position": 4,
+          "source": "web"
+        },
+        {
+          "url": "https://resource.ecmdi.com/is/content/Watscocom/Gemaire/delavan_00085-60a1_article_1485502768796_en_ss.pdf",
+          "title": "[PDF] Oil Burner Nozzles and Accessories",
+          "description": "Our nozzles are flow rated at 100 psi. regularly calibrated pressure gauges and flow meters. SIPHON TYPE SNA® Air Atomizing Nozzles for extremely fine spray ...",
+          "position": 5,
+          "source": "web"
+        }
+      ],
+      "tools": [
+        {
+          "provider": "turo-com",
+          "capability": "car-rentals/filters",
+          "name": "Filters",
+          "description": "Read Turo's public US vehicle-type, sort and fuel labels. vehicle_types and sort_options supply values accepted by search. Fuel labels are descriptive; this version does not expose a fuel filter.",
+          "options": [],
+          "response": {
+            "about": "Read Turo's public US vehicle-type, sort and fuel labels. vehicle_types and sort_options supply values accepted by search. Fuel labels are descriptive; this version does not expose a fuel filter.",
+            "key": "",
+            "fields": [
+              {
+                "name": "country",
+                "type": "string"
+              },
+              {
+                "name": "fuel_types",
+                "type": "object[]"
+              },
+              {
+                "name": "observed_at_ms",
+                "type": "number"
+              },
+              {
+                "name": "price_display_title",
+                "type": "string"
+              },
+              {
+                "name": "price_display_type",
+                "type": "string"
+              },
+              {
+                "name": "sort_options",
+                "type": "object[]"
+              },
+              {
+                "name": "source_url",
+                "type": "string"
+              },
+              {
+                "name": "vehicle_types",
+                "type": "object[]"
+              }
+            ],
+            "paginated": false
+          },
+          "id": "turo-com/car-rentals/filters",
+          "example": {
+            "request": {},
+            "response": {
+              "country": "US",
+              "fuel_types": [
+                {
+                  "label": "Gas",
+                  "value": "GAS"
+                },
+                {
+                  "label": "Hybrid",
+                  "value": "HYBRID"
+                },
+                {
+                  "label": "Electric",
+                  "value": "ELECTRIC"
+                },
+                {
+                  "label": "Diesel",
+                  "value": "DIESEL"
+                }
+              ],
+              "observed_at_ms": 1790036715790,
+              "price_display_title": "Total price before taxes",
+              "price_display_type": "TOTAL",
+              "sort_options": [
+                {
+                  "label": "Relevance",
+                  "value": "RELEVANCE"
+                },
+                {
+                  "label": "Price: low to high",
+                  "value": "PRICE_LOW"
+                },
+                {
+                  "label": "Price: high to low",
+                  "value": "PRICE_HIGH"
+                },
+                {
+                  "label": "Distance away",
+                  "value": "DISTANCE"
+                }
+              ],
+              "source_url": "https://turo.com/api/v2/search/filters?country=US",
+              "vehicle_types": [
+                {
+                  "label": "Cars",
+                  "value": "CAR"
+                },
+                {
+                  "label": "SUVs",
+                  "value": "SUV"
+                },
+                {
+                  "label": "Minivans",
+                  "value": "MINIVAN"
+                },
+                {
+                  "label": "Trucks",
+                  "value": "TRUCK"
+                },
+                {
+                  "label": "Vans",
+                  "value": "VAN"
+                },
+                {
+                  "label": "Cargo vans",
+                  "value": "CARGO_VAN"
+                },
+                {
+                  "label": "Box trucks",
+                  "value": "BOX_TRUCK"
+                }
+              ]
+            },
+            "recordedAt": "2026-09-22"
+          },
+          "execute": {
+            "provider": "turo-com",
+            "capability": "car-rentals/filters"
+          },
+          "similarity": 0.22843796014785767,
+          "matchedBy": [
+            "semantic"
+          ],
+          "matchedUrls": []
+        },
+        {
+          "provider": "hertzcarsales-com",
+          "capability": "vehicles/suggest_inventory",
+          "name": "Suggest inventory",
+          "description": "To turn a user's phrase into make/model facets for search_inventory, or for a quick first look at matching cars.",
+          "options": [
+            {
+              "name": "postal_code",
+              "type": "string",
+              "in": "body",
+              "about": "Optional US ZIP the site may use for location hints. Pattern: ^[0-9]{5}$."
+            },
+            {
+              "name": "query",
+              "type": "string",
+              "in": "body",
+              "about": "Free text, e.g. 'toyota camry'.",
+              "required": true
+            }
+          ],
+          "response": {
+            "about": "The site's natural-language inventory search: a free-text query such as 'toyota camry' or 'hybrid suv under 25000' is interpreted into facets (make, model, ...) with matching vehicle cards and facet suggestions. The interpretation is the site's; an unmapped query legitimately returns no vehicles with a justification.",
+            "key": "",
+            "fields": [
+              {
+                "name": "confidence",
+                "type": "number",
+                "about": "The site's confidence in its interpretation, 0..1."
+              },
+              {
+                "name": "count",
+                "type": "number"
+              },
+              {
+                "name": "country",
+                "type": "string"
+              },
+              {
+                "name": "currency",
+                "type": "string"
+              },
+              {
+                "name": "interpreted_facets",
+                "type": "object",
+                "about": "The site's natural-language interpretation as facet id -> values (nlsFacets), passed through."
+              },
+              {
+                "name": "justification",
+                "type": "string",
+                "about": "The site's one-line explanation of its interpretation."
+              },
+              {
+                "name": "observed_at_ms",
+                "type": "number"
+              },
+              {
+                "name": "query",
+                "type": "string"
+              },
+              {
+                "name": "suggestions",
+                "type": "object[]"
+              },
+              {
+                "name": "vehicles",
+                "type": "object[]",
+                "about": "Matching vehicle cards; empty when the site could not map the query to inventory."
+              }
+            ],
+            "paginated": false
+          },
+          "id": "hertzcarsales-com/vehicles/suggest_inventory",
+          "example": {
+            "request": {
+              "query": "toyota camry"
+            },
+            "response": {
+              "confidence": 0.95,
+              "count": 5,
+              "country": "US",
+              "currency": "USD",
+              "interpreted_facets": {
+                "make": [
+                  "Toyota"
+                ],
+                "model": [
+                  "Camry"
+                ]
+              },
+              "justification": "User explicitly requested a Toyota Camry",
+              "observed_at_ms": 1791134295087,
+              "query": "toyota camry",
+              "suggestions": [
+                {
+                  "count": 9,
+                  "facets": {
+                    "make": "Toyota"
+                  },
+                  "suggestion": "Make: Toyota"
+                },
+                {
+                  "count": 9,
+                  "facets": {
+                    "model": "Camry"
+                  },
+                  "suggestion": "Model: Camry"
+                }
+              ],
+              "vehicles": [
+                {
+                  "city": "Denver",
+                  "condition": "used",
+                  "images": [
+                    "https://pictures.dealer.com/h/hertzcarsalesdenver/0426/c87267d6eb45d01757bb3fe3428662e8x.jpg",
+                    "https://pictures.dealer.com/h/hertzcarsalesdenver/1206/19cba97f0723a7813becbd2a140ea04bx.jpg"
+                  ],
+                  "odometer_miles": 17875,
+                  "odometer_unit": "miles",
+                  "price_usd": 29299,
+                  "state": "CO",
+                  "title": "2026 Toyota Camry LE",
+                  "url": "https://www.hertzcarsales.com/used/toyota/2026-toyota-camry-edf9e9bcac18102d29ca7f4ba858e4c7.htm",
+                  "uuid": "edf9e9bcac18102d29ca7f4ba858e4c7"
+                },
+                {
+                  "city": "Oklahoma City",
+                  "condition": "used",
+                  "images": [
+                    "https://pictures.dealer.com/h/hertzcarsalesoklahomacity/1612/72a383e8ef5c75637c075c7b29918cf0x.jpg",
+                    "https://pictures.dealer.com/h/hertzcarsalesoklahomacity/0933/c4bee82934e3beaab56b9db3f6bce7d2x.jpg"
+                  ],
+                  "odometer_miles": 12930,
+                  "odometer_unit": "miles",
+                  "price_usd": 28999,
+                  "state": "OK",
+                  "title": "2026 Toyota Camry SE",
+                  "url": "https://www.hertzcarsales.com/used/toyota/2026-toyota-camry-ef0dad3dac18436083e27fb6d74e0abc.htm",
+                  "uuid": "ef0dad3dac18436083e27fb6d74e0abc"
+                },
+                {
+                  "city": "Stockton",
+                  "condition": "used",
+                  "images": [
+                    "https://pictures.dealer.com/h/hertzcarsalesstockton/0091/bb265b0d7c3bed8666fe03c45d7f5839x.jpg"
+                  ],
+                  "odometer_miles": 92107,
+                  "odometer_unit": "miles",
+                  "price_usd": 20399,
+                  "state": "CA",
+                  "title": "2021 Toyota Camry SE",
+                  "url": "https://www.hertzcarsales.com/used/toyota/2021-toyota-camry-ba062dfdac184067335a66bec223e01b.htm",
+                  "uuid": "ba062dfdac184067335a66bec223e01b"
+                },
+                {
+                  "city": "Bedford",
+                  "condition": "used",
+                  "images": [
+                    "https://pictures.dealer.com/h/hertzcarsalesirving/1974/737ec874acb3d3ecbd8aa49fae0b34b2x.jpg",
+                    "https://pictures.dealer.com/h/hertzcarsalesirving/1881/03d60177e7b73b292c6345dca402f853x.jpg"
+                  ],
+                  "odometer_miles": 9915,
+                  "odometer_unit": "miles",
+                  "price_usd": 29698,
+                  "state": "TX",
+                  "title": "2026 Toyota Camry LE",
+                  "url": "https://www.hertzcarsales.com/used/toyota/2026-toyota-camry-3ebc2fd8ac18393e40fc343045615378.htm",
+                  "uuid": "3ebc2fd8ac18393e40fc343045615378"
+                },
+                {
+                  "city": "Bedford",
+                  "condition": "used",
+                  "images": [
+                    "https://pictures.dealer.com/h/hertzcarsalesirving/1053/c74be7db97b4f8628cbf88c657922cc0x.jpg",
+                    "https://pictures.dealer.com/h/hertzcarsalesirving/0543/c7a1042fbe16bffe2951764e03c16d59x.jpg"
+                  ],
+                  "odometer_miles": 36665,
+                  "odometer_unit": "miles",
+                  "price_usd": 27749,
+                  "state": "TX",
+                  "title": "2026 Toyota Camry LE",
+                  "url": "https://www.hertzcarsales.com/used/toyota/2026-toyota-camry-3ef03ba5ac180b4132bfb571e5024abb.htm",
+                  "uuid": "3ef03ba5ac180b4132bfb571e5024abb"
+                }
+              ]
+            },
+            "recordedAt": "2026-10-04"
+          },
+          "execute": {
+            "provider": "hertzcarsales-com",
+            "capability": "vehicles/suggest_inventory"
+          },
+          "similarity": 0.22330838441848755,
+          "matchedBy": [
+            "semantic"
+          ],
+          "matchedUrls": []
+        },
+        {
+          "provider": "hertzcarsales-com",
+          "capability": "vehicles/check_availability",
+          "name": "Check availability",
+          "description": "After search_inventory, to confirm a vehicle is still available before pointing a user at it, or to get a payment estimate.",
+          "options": [
+            {
+              "name": "credit_score",
+              "type": "number",
+              "in": "body",
+              "about": "credit_score",
+              "min": 300,
+              "max": 850
+            },
+            {
+              "name": "down_payment_usd",
+              "type": "number",
+              "in": "body",
+              "about": "down_payment_usd",
+              "min": 0,
+              "max": 1000000
+            },
+            {
+              "name": "include_payment_estimate",
+              "type": "boolean",
+              "in": "body",
+              "about": "Also fetch the financing estimate for Available vehicles (default true; one extra request)."
+            },
+            {
+              "name": "term_months",
+              "type": "number",
+              "in": "body",
+              "about": "term_months",
+              "min": 12,
+              "max": 96
+            },
+            {
+              "name": "vins",
+              "type": "string[]",
+              "in": "body",
+              "about": "1 to 24 VINs.",
+              "required": true
+            }
+          ],
+          "response": {
+            "about": "Buy Online status for up to 24 VINs (Available, PendingSale, Sold, Deleted) and, for Available vehicles, the site's financing estimate (monthly payment, APR, taxes and fees) for the given down payment, term and credit score (defaults: 2000 USD, 60 months, 825, what the site's own page assumes first). VINs Buy Online does not know are listed in unknown_vins; not found when it knows none.",
+            "key": "",
+            "fields": [
+              {
+                "name": "count",
+                "type": "number"
+              },
+              {
+                "name": "country",
+                "type": "string"
+              },
+              {
+                "name": "currency",
+                "type": "string"
+              },
+              {
+                "name": "observed_at_ms",
+                "type": "number"
+              },
+              {
+                "name": "requested",
+                "type": "string[]",
+                "about": "The normalized VINs asked for, in input order."
+              },
+              {
+                "name": "unknown_vins",
+                "type": "string[]",
+                "about": "Requested VINs Buy Online does not know (never listed or long gone)."
+              },
+              {
+                "name": "vehicles",
+                "type": "object[]"
+              }
+            ],
+            "paginated": false
+          },
+          "id": "hertzcarsales-com/vehicles/check_availability",
+          "example": {
+            "request": {
+              "vins": [
+                "1N4BL4DV2SN401039",
+                "4T1DAACK9TU210526",
+                "1HGCM82633A000000"
+              ]
+            },
+            "response": {
+              "count": 2,
+              "country": "US",
+              "currency": "USD",
+              "observed_at_ms": 1791134301501,
+              "requested": [
+                "1N4BL4DV2SN401039",
+                "4T1DAACK9TU210526",
+                "1HGCM82633A000000"
+              ],
+              "unknown_vins": [
+                "1HGCM82633A000000"
+              ],
+              "vehicles": [
+                {
+                  "payment_estimate": {
+                    "apr_percent": 6.3,
+                    "down_payment_usd": 2000,
+                    "monthly_payment_usd": 377.85,
+                    "taxes_and_fees_usd": 2554.94,
+                    "term_months": 60
+                  },
+                  "price_usd": 18799,
+                  "status": "Available",
+                  "vin": "1N4BL4DV2SN401039"
+                },
+                {
+                  "payment_estimate": {
+                    "apr_percent": 6.3,
+                    "down_payment_usd": 2000,
+                    "monthly_payment_usd": 527.3,
+                    "taxes_and_fees_usd": 459,
+                    "term_months": 60
+                  },
+                  "price_usd": 28550,
+                  "status": "Available",
+                  "vin": "4T1DAACK9TU210526"
+                }
+              ]
+            },
+            "recordedAt": "2026-10-04"
+          },
+          "execute": {
+            "provider": "hertzcarsales-com",
+            "capability": "vehicles/check_availability"
+          },
+          "similarity": 0.22294402122497559,
+          "matchedBy": [
+            "semantic"
+          ],
+          "matchedUrls": []
+        },
+        {
+          "provider": "sdmx-oecd-org",
+          "capability": "datasets/dataflows_list",
+          "name": "Dataflows list",
+          "description": "Start here to find a dataflow_ref such as OECD.CTP.TPS:DSD_REV_COMP_OECD@DF_RSOECD(2.0) (Revenue Statistics) or OECD.SDD.STES:DSD_STES@DF_FINMARK(4.0) (Financial market).",
+          "options": [
+            {
+              "name": "agency",
+              "type": "string",
+              "in": "body",
+              "about": "SDMX agency id, e.g. OECD.CTP.TPS, OECD.SDD.STES, OECD.SDD.TPS, or `all` (1,550 flows, ~570 KB upstream). Pattern: ^(all|[A-Za-z0-9_.]{1,64})$.",
+              "default": "all"
+            },
+            {
+              "name": "cursor",
+              "type": "string",
+              "in": "body",
+              "about": "`next_cursor` from the previous page."
+            },
+            {
+              "name": "page_size",
+              "type": "number",
+              "in": "body",
+              "about": "page_size",
+              "default": 100,
+              "min": 1,
+              "max": 500
+            },
+            {
+              "name": "q",
+              "type": "string",
+              "in": "body",
+              "about": "Case-insensitive substring filter on the dataflow name or id."
+            }
+          ],
+          "response": {
+            "about": "Find OECD dataflows by keyword: id, agency, version, name and the `dataflow_ref` every other function takes, from GET dataflow/{agency}/all/latest?detail=allstubs (about 1,500 public dataflows with `agency` = all). `q` filters by a case-insensitive substring of the name or id (e.g. `revenue statistics`, `social expenditure`, `sector accounts`, `merchandise trade`). Common dataflows: G20/OECD merchandise trade OECD.SDD.TPS:DSD_IMTS@DF_IMTS (REF_AREA incl. G20, G7, OECD; TRADE_FLOW X exports, M imports, TB balance; FREQ Q/M/A; UNIT_MEASURE USD_EXC); quarterly trade in services and goods from balance of payments OECD.SDD.TPS:DSD_BOP@DF_BOP (MEASURE S services, G goods; ACCOUNTING_ENTRY C credit (exports), D debit (imports), B balance; FREQ Q); annual services by partner and category OECD.SDD.TPS:DSD_BOP@DF_TIS; Revenue Statistics OECD.CTP.TPS:DSD_REV_COMP_OECD@DF_RSOECD (STANDARD_REVENUE _T total tax, T_1000 income, T_1100 personal income, T_1200 corporate, T_2000 social security, T_4000 property, T_5000 goods and services; UNIT_MEASURE PT_B1GQ % of GDP; SECTOR S13 general government); Social expenditure (SOCX) OECD.ELS.SPD:DSD_SOCX_AGG@DF_SOCX_AGG (EXPEND_SOURCE ES10 public, ES20 mandatory private; PROGRAMME_TYPE _T total, TP11 old age...; UNIT_MEASURE PT_B1GQ % of GDP); quarterly sector accounts OECD.SDD.NAD:DSD_NASEC1@DF_QSA (SECTOR S1 total economy, S11 non-financial corporations, S13 government, S14 households, S1M households and NPISH; TRANSACTION B6G disposable income, B8G saving, B9 net lending...); annual sector accounts OECD.SDD.NAD:DSD_NASEC10@DF_TABLE14. Countries are ISO3 codes in REF_AREA; periods are 2024, 2024-Q3, 2024-07.",
+            "key": "dataflows",
+            "fields": [
+              {
+                "name": "agency_id",
+                "type": "string"
+              },
+              {
+                "name": "dataflow_ref",
+                "type": "string",
+                "about": "AGENCY:ID(VERSION), the `dataflow` input of the other functions."
+              },
+              {
+                "name": "id",
+                "type": "string"
+              },
+              {
+                "name": "is_final",
+                "type": "boolean"
+              },
+              {
+                "name": "name",
+                "type": "string"
+              },
+              {
+                "name": "structure_url",
+                "type": "string",
+                "about": "GET dataflow/{agency}/{id}/{version} URL for this flow."
+              },
+              {
+                "name": "version",
+                "type": "string"
+              }
+            ],
+            "paginated": true
+          },
+          "id": "sdmx-oecd-org/datasets/dataflows_list",
+          "example": {
+            "request": {
+              "agency": "OECD.CTP.TPS",
+              "page_size": 10,
+              "q": "Revenue Statistics in OECD"
+            },
+            "response": {
+              "agency": "OECD.CTP.TPS",
+              "attribution": "Source: OECD Data Explorer, https://data-explorer.oecd.org/ (SDMX API https://sdmx.oecd.org/public/rest/). OECD terms: https://www.oecd.org/en/about/terms-conditions.html; cite the OECD and the dataflow; check the dataflow metadata for third-party owners.",
+              "count": 2,
+              "dataflows": [
+                {
+                  "agency_id": "OECD.CTP.TPS",
+                  "dataflow_ref": "OECD.CTP.TPS:DSD_REF_OECD@DF_REFSERIES_OECD(2.0)",
+                  "id": "DSD_REF_OECD@DF_REFSERIES_OECD",
+                  "is_final": true,
+                  "name": "Revenue Statistics in OECD member countries - Reference series",
+                  "structure_url": "https://sdmx.oecd.org/public/rest/dataflow/OECD.CTP.TPS/DSD_REF_OECD@DF_REFSERIES_OECD/2.0",
+                  "version": "2.0"
+                },
+                {
+                  "agency_id": "OECD.CTP.TPS",
+                  "dataflow_ref": "OECD.CTP.TPS:DSD_REV_COMP_OECD@DF_RSOECD(2.0)",
+                  "id": "DSD_REV_COMP_OECD@DF_RSOECD",
+                  "is_final": true,
+                  "name": "Revenue Statistics in OECD member countries - Comparative tax revenues",
+                  "structure_url": "https://sdmx.oecd.org/public/rest/dataflow/OECD.CTP.TPS/DSD_REV_COMP_OECD@DF_RSOECD/2.0",
+                  "version": "2.0"
+                }
+              ],
+              "next_cursor": null,
+              "observed_at_ms": 1792360036093,
+              "query": "Revenue Statistics in OECD",
+              "retrieved_at": "2026-10-18T21:47:16Z",
+              "source_url": "https://sdmx.oecd.org/public/rest/dataflow/OECD.CTP.TPS/all/latest?detail=allstubs",
+              "total": 2
+            },
+            "recordedAt": "2026-10-18"
+          },
+          "execute": {
+            "provider": "sdmx-oecd-org",
+            "capability": "datasets/dataflows_list"
+          },
+          "similarity": 0.2314550280570984,
+          "matchedBy": [
+            "semantic"
+          ],
+          "matchedUrls": []
+        },
+        {
+          "provider": "kbb-com",
+          "capability": "vehicles/listing",
+          "name": "Listing",
+          "description": "One kbb.com listing by its numeric listing id (from `listings`): full description, features, every photo URL, seller address and rating, warranties, price history and KBB Fair Purchase Price. Expired or unknown ids are an error.",
+          "options": [
+            {
+              "name": "listing_id",
+              "type": "number",
+              "in": "body",
+              "about": "KBB / Autotrader listing id, e.g. 761906797.",
+              "required": true
+            },
+            {
+              "name": "zip",
+              "type": "string",
+              "in": "body",
+              "about": "Optional ZIP used for the seller distance. Pattern: ^[0-9]{5}$."
+            }
+          ],
+          "response": {
+            "about": "One kbb.com listing by its numeric listing id (from `listings`): full description, features, every photo URL, seller address and rating, warranties, price history and KBB Fair Purchase Price. Expired or unknown ids are an error.",
+            "key": "",
+            "fields": [
+              {
+                "name": "body_style",
+                "type": "string"
+              },
+              {
+                "name": "days_on_site",
+                "type": "number"
+              },
+              {
+                "name": "deal_indicator",
+                "type": "string",
+                "about": "KBB deal rating (Great, Good or Fair) where KBB publishes one; null for listings KBB does not rate."
+              },
+              {
+                "name": "description",
+                "type": "string"
+              },
+              {
+                "name": "display_price",
+                "type": "number"
+              },
+              {
+                "name": "distance_miles",
+                "type": "number"
+              },
+              {
+                "name": "drive_type",
+                "type": "string"
+              },
+              {
+                "name": "engine",
+                "type": "string"
+              },
+              {
+                "name": "exterior_color",
+                "type": "string"
+              },
+              {
+                "name": "features",
+                "type": "object",
+                "about": "Source-native feature groups containing their descriptions."
+              },
+              {
+                "name": "fuel_type",
+                "type": "string"
+              },
+              {
+                "name": "image_count",
+                "type": "number"
+              },
+              {
+                "name": "image_url",
+                "type": "string"
+              },
+              {
+                "name": "images",
+                "type": "string[]"
+              },
+              {
+                "name": "interior_color",
+                "type": "string"
+              },
+              {
+                "name": "is_certified",
+                "type": "boolean"
+              },
+              {
+                "name": "is_newly_listed",
+                "type": "boolean"
+              },
+              {
+                "name": "is_reduced_price",
+                "type": "boolean"
+              },
+              {
+                "name": "kbb_fair_purchase_price",
+                "type": "object"
+              },
+              {
+                "name": "kbb_vehicle_id",
+                "type": "string"
+              },
+              {
+                "name": "listing_id",
+                "type": "string"
+              },
+              {
+                "name": "listing_type",
+                "type": "string"
+              },
+              {
+                "name": "make",
+                "type": "string"
+              },
+              {
+                "name": "mileage",
+                "type": "number"
+              },
+              {
+                "name": "model",
+                "type": "string"
+              },
+              {
+                "name": "mpg_city",
+                "type": "number"
+              },
+              {
+                "name": "mpg_highway",
+                "type": "number"
+              },
+              {
+                "name": "observed_at_ms",
+                "type": "number"
+              },
+              {
+                "name": "packages",
+                "type": "string[]"
+              },
+              {
+                "name": "price",
+                "type": "number",
+                "about": "Advertised sale price in USD; null when the seller hides the price."
+              },
+              {
+                "name": "price_history",
+                "type": "object[]"
+              },
+              {
+                "name": "price_valid_until",
+                "type": "string"
+              },
+              {
+                "name": "seller",
+                "type": "object"
+              },
+              {
+                "name": "source_url",
+                "type": "string"
+              },
+              {
+                "name": "stock_number",
+                "type": "string"
+              },
+              {
+                "name": "style_id",
+                "type": "string"
+              },
+              {
+                "name": "title",
+                "type": "string"
+              },
+              {
+                "name": "transmission",
+                "type": "string"
+              },
+              {
+                "name": "trim",
+                "type": "string"
+              },
+              {
+                "name": "url",
+                "type": "string"
+              },
+              {
+                "name": "vehicle_history_preview",
+                "type": "string[]"
+              },
+              {
+                "name": "vin",
+                "type": "string"
+              },
+              {
+                "name": "warranties",
+                "type": "object",
+                "about": "Source-native warranty categories and remaining coverage."
+              },
+              {
+                "name": "year",
+                "type": "number"
+              }
+            ],
+            "paginated": false
+          },
+          "id": "kbb-com/vehicles/listing",
+          "example": {
+            "request": {
+              "listing_id": 761906797
+            },
+            "response": {
+              "body_style": null,
+              "days_on_site": 336,
+              "deal_indicator": "Great",
+              "description": "Up for sale is my 2012 Toyota Camry SE Sedan 4D. This black beauty with a gray interior has served me well and is in good condition. With 209,302 miles on the odometer, it's priced lower than average for its age and mileage.<br><br>Key features:<br> 2.5L 4-cylinder engine<br> 6-speed automatic transmission<br> Front-wheel drive<br> Premium wheels<br> Moon roof<br> Bluetooth connectivity<br> CD/MP3 player<br> Cruise control<br> Keyless entry<br><br>Safety features include ABS, stability control, and multiple airbags. The car also has fog lights and a rear spoiler for a sporty look.<br><br>Feel free to chat me if you have any questions about this reliable Camry.",
+              "display_price": 5999,
+              "distance_miles": 364.79,
+              "drive_type": "FWD",
+              "engine": "4-Cylinder",
+              "exterior_color": "Black",
+              "features": {
+                "exterior": [
+                  "Fog Lights",
+                  "Premium Wheels",
+                  "Rear Spoiler"
+                ],
+                "interior": [
+                  "Air Conditioning",
+                  "Leather",
+                  "Moon Roof",
+                  "Power Door Locks",
+                  "Power Seat",
+                  "Power Windows"
+                ],
+                "mechanical": [
+                  "Power Steering"
+                ],
+                "other": [
+                  "Entune",
+                  "Tilt & Telescoping Wheel"
+                ],
+                "safety": [
+                  "ABS (4-Wheel)",
+                  "Anti-Theft System",
+                  "Daytime Running Lights",
+                  "Dual Air Bags",
+                  "F&R Head Curtain Air Bags",
+                  "F&R Side Air Bags",
+                  "Knee Air Bags",
+                  "Stability Control",
+                  "Traction Control"
+                ],
+                "technology": [
+                  "AM/FM Stereo",
+                  "Bluetooth Wireless",
+                  "CD/MP3 (Single Disc)",
+                  "Cruise Control",
+                  "JBL Premium Sound",
+                  "Keyless Entry",
+                  "Navigation System"
+                ]
+              },
+              "fuel_type": "Gasoline",
+              "image_count": 8,
+              "image_url": "https://assets.cai-media-management.com/ps-vehicle-media/2380be8d-d853-4477-a406-bf35b3382268.jpg",
+              "images": [
+                "https://assets.cai-media-management.com/ps-vehicle-media/2380be8d-d853-4477-a406-bf35b3382268.jpg",
+                "https://assets.cai-media-management.com/ps-vehicle-media/f5558887-58d7-461d-b494-dd030083900b.jpg",
+                "https://www.kbb.com/cm-api/content/static/img/psx/psx_value_prop_1.jpg",
+                "https://assets.cai-media-management.com/ps-vehicle-media/c6821e21-7134-497e-9de2-e3af429e0f28.jpg",
+                "https://assets.cai-media-management.com/ps-vehicle-media/c6fb86ff-ac91-42c9-a4af-82fe5f06a3ad.jpg",
+                "https://assets.cai-media-management.com/ps-vehicle-media/c6435161-30fd-45a0-96f1-a3ca24849ff3.jpg",
+                "https://assets.cai-media-management.com/ps-vehicle-media/e11c65d1-6f31-4d62-b953-cec8785a478a.jpg",
+                "https://www.kbb.com/cm-api/content/static/img/psx/psx_value_prop_2.jpg"
+              ],
+              "interior_color": "Black",
+              "is_certified": null,
+              "is_newly_listed": false,
+              "is_reduced_price": false,
+              "kbb_fair_purchase_price": {
+                "amount": 6368,
+                "delta": 369,
+                "high": 6868,
+                "low": 5843
+              },
+              "kbb_vehicle_id": "370421",
+              "listing_id": "761906797",
+              "listing_type": "Used",
+              "make": "Toyota",
+              "mileage": 209302,
+              "model": "Camry",
+              "mpg_city": 24,
+              "mpg_highway": 34,
+              "observed_at_ms": 1789010000000,
+              "packages": [],
+              "price": 5999,
+              "price_history": [],
+              "price_valid_until": "2026-10-08",
+              "seller": {
+                "address": null,
+                "city": "Long Beach",
+                "disclaimer": "Price excludes government taxes and fees.",
+                "id": "75563471",
+                "is_private_seller": true,
+                "latitude": null,
+                "longitude": null,
+                "name": "Dorothy Dawn M",
+                "phone": null,
+                "rating": null,
+                "review_count": null,
+                "state": "CA",
+                "website": null,
+                "zip": "90802"
+              },
+              "source_url": "https://www.kbb.com/cars-for-sale/vehicle/761906797",
+              "stock_number": "4T1BF1FK9CU578015",
+              "style_id": "332536",
+              "title": "Used 2012 Toyota Camry SE",
+              "transmission": "6-Speed Automatic",
+              "trim": "SE",
+              "url": "https://www.kbb.com/cars-for-sale/vehicle/761906797",
+              "vehicle_history_preview": [
+                "NO_SALVAGE_TITLE",
+                "NO_ACCIDENTS_REPORTED",
+                "ONE_OWNER"
+              ],
+              "vin": "4T1BF1FK9CU578015",
+              "warranties": {
+                "basic": {
+                  "details": "3 Years/36,000 Miles",
+                  "miles": 36000,
+                  "remaining_miles": -173302,
+                  "remaining_years": -11,
+                  "years": 3
+                },
+                "corrosion": {
+                  "details": "5 Years/Unlimited Miles",
+                  "miles": -1,
+                  "remaining_miles": -1,
+                  "remaining_years": -9,
+                  "years": 5
+                },
+                "drivetrain": {
+                  "details": "5 Years/60,000 Miles",
+                  "miles": 60000,
+                  "remaining_miles": -149302,
+                  "remaining_years": -9,
+                  "years": 5
+                },
+                "roadsideAssistance": {
+                  "details": "2 Years/25,000 Miles 24/7 Roadside Assistance",
+                  "miles": 25000,
+                  "remaining_miles": -184302,
+                  "remaining_years": -12,
+                  "years": 2
+                }
+              },
+              "year": 2012
+            },
+            "recordedAt": "2026-09-10T00:00:00Z"
+          },
+          "execute": {
+            "provider": "kbb-com",
+            "capability": "vehicles/listing"
+          },
+          "similarity": 0.21046769618988037,
+          "matchedBy": [
+            "semantic"
+          ],
+          "matchedUrls": []
+        }
+      ]
+    },
+    "id": "01a18c1d-8fc9-718a-b33c-c1d88489aed9",
+    "creditsUsed": 2,
+    "agent_hints": [
+      "All 5 web results are excerpts only (#1 \"https://delavan.com/products/sna-nozzle/\", #2 \"https://delavan.fr/wp-content/uploads/2025/02/020425-Combustion-Brochure-Master.pdf\", #3 \"https://delavan.com/\" and 2 more). If you need more than an excerpt, use firecrawl_scrape with {\"url\":\"<one of these URLs>\",\"formats\":[\"markdown\"]}. Retrieve only needed pages; do not re-scrape results that already contain the required content."
+    ]
+  },
+  "isError": false
+}

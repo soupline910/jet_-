@@ -1,0 +1,14 @@
+{
+  "declared_utc": "2026-10-23T15:16:16.015349+00:00",
+  "source_path": "Shared/C6_Verification/sources/OpenFOAM_v1912/applications/solvers/compressible/rhoPimpleFoam/EEqn.H",
+  "source_sha256": "540e93491eaed429d143c6a52a0eba6bc2999f2947cb5d2d0aff8887d722a181",
+  "source_equation": "ddt(rho,h)+div(phi,h)+ddt(rho,K)+div(phi,K)-dpdt-laplacian(alphaEff,h)=fvOptions(rho,h)",
+  "fixed_mesh_total_energy": "d integral rho(e+K)/dt + sum phi(h+K) + heat_out = source",
+  "viscous_work": "EEqn does not contain boundary viscous traction-work. Preserve historical ledger including its work term; source-matched new diagnostic excludes it. No extra term inserted into solver.",
+  "historical_gate": "unchanged residual normalized by initial quadratic Ea<=0.01",
+  "source_matched_gate": "same0.01 project threshold, separately named new calculation; not historical PASS substitution",
+  "native_periodic": "paired cyclic interfaces are internal; no external flux. Do not reconstruct nonexistent cyclic boundary values from owner-cell fallback.",
+  "native_discrete_time": "at uniform dt, first Euler then backward BDF2; sum storage operator = DeltaG+0.5*(lastDeltaG-firstDeltaG) if oldTime startup confirmed; compare per-step stored fields, not50us snapshots",
+  "native_reference": "conservative 8-point Gauss cell averages; reference primitive reconstructed from exact average rho, momentum,totalE",
+  "native_no_long_record_claim": "0.4ms is local mathematical verification; not multiple-cycle modal/decay evidence"
+}

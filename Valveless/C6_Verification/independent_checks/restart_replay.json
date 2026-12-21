@@ -1,0 +1,300 @@
+{
+  "schema": "C6-independent-restart-replay-v1",
+  "utc": "2026-10-23T15:43:32.008189+00:00",
+  "four_statuses": {
+    "execution": "COMPLETED",
+    "numerical": "FAIL",
+    "model_applicability": "APPLICABLE",
+    "experimental_validation": "NOT_APPLICABLE"
+  },
+  "field_comparisons": {
+    "p": {
+      "maximum_absolute_difference": 0.0007703843584749848,
+      "nonzero_scale": 1.0,
+      "normalized_max_difference": 0.0007703843584749848,
+      "allowed_absolute_difference": 1e-06,
+      "status": "FAIL"
+    },
+    "T": {
+      "maximum_absolute_difference": 2.387185816132842e-06,
+      "nonzero_scale": 0.0008266187303937119,
+      "normalized_max_difference": 0.0028878922390203334,
+      "allowed_absolute_difference": 1e-09,
+      "status": "FAIL"
+    },
+    "U": {
+      "maximum_absolute_difference": 8.484939057317592e-07,
+      "nonzero_scale": 0.0024195973189306396,
+      "normalized_max_difference": 0.0003506756678449114,
+      "allowed_absolute_difference": 2.4195973189306394e-09,
+      "status": "FAIL"
+    },
+    "rho": {
+      "maximum_absolute_difference": 6.59392318524965e-10,
+      "nonzero_scale": 8.488374159350152e-06,
+      "normalized_max_difference": 7.768181587502576e-05,
+      "allowed_absolute_difference": 8.488374159350152e-12,
+      "status": "FAIL"
+    },
+    "phi": {
+      "maximum_absolute_difference": 2.784516682867003e-11,
+      "nonzero_scale": 7.935207492316265e-08,
+      "normalized_max_difference": 0.0003509066001819456,
+      "allowed_absolute_difference": 7.935207492316265e-14,
+      "status": "FAIL",
+      "boundary": {
+        "inlet": {
+          "maximum_absolute_difference": 2.531838581965349e-11,
+          "allowed_absolute_difference": 7.935207492316265e-14,
+          "status": "FAIL"
+        },
+        "outlet": {
+          "maximum_absolute_difference": 2.5318385819792456e-11,
+          "allowed_absolute_difference": 7.935207492316265e-14,
+          "status": "FAIL"
+        }
+      }
+    }
+  },
+  "mesh_byte_comparisons": {
+    "points": true,
+    "faces": true,
+    "owner": true,
+    "neighbour": true,
+    "boundary": true
+  },
+  "segment_log_evidence": [
+    {
+      "run_id": "C6_TUBE_RESTART_SEGMENT1",
+      "execution": "COMPLETED",
+      "completed_markers": 100,
+      "last_log_time": "0.0002",
+      "record_sha256": "32fe81401302aeee8a4bbe1209de69e649b316d74205f6c85e97ed53e41b9cd5",
+      "log_sha256": "82eea1825a30b9d7280fe207d6b4f1aa8f790c9e5d2a9c036970b8b85fe946e2"
+    },
+    {
+      "run_id": "C6_TUBE_RESTART_SEGMENT2",
+      "execution": "COMPLETED",
+      "completed_markers": 100,
+      "last_log_time": "0.0004",
+      "record_sha256": "ef1cdc8238e8c7e903476ff03ce9fa1d185a64af31391cd3ae23830ae392a352",
+      "log_sha256": "c4d35e3aae5f0f605c879c121881d32872bd3cdd161094a9d7d57b141e6edbe5"
+    }
+  ],
+  "G_h_final_continuous_J": 6.896950911776285e-09,
+  "G_h_final_restarted_J": 6.896846447402273e-09,
+  "G_h_difference_over_A0": 1.509926619745373e-05,
+  "G_h_difference_gate": "PASS",
+  "checkpoint_hash_checks": [
+    {
+      "path": "fixture_manifest.json",
+      "status": "PASS"
+    },
+    {
+      "path": "0/p",
+      "status": "PASS"
+    },
+    {
+      "path": "0/T",
+      "status": "PASS"
+    },
+    {
+      "path": "0/U",
+      "status": "PASS"
+    },
+    {
+      "path": "constant/thermophysicalProperties",
+      "status": "PASS"
+    },
+    {
+      "path": "constant/turbulenceProperties",
+      "status": "PASS"
+    },
+    {
+      "path": "0.000198/phi_0",
+      "status": "PASS"
+    },
+    {
+      "path": "0.000198/p",
+      "status": "PASS"
+    },
+    {
+      "path": "0.000198/p_0",
+      "status": "PASS"
+    },
+    {
+      "path": "0.000198/U_0",
+      "status": "PASS"
+    },
+    {
+      "path": "0.000198/T",
+      "status": "PASS"
+    },
+    {
+      "path": "0.000198/rho_0",
+      "status": "PASS"
+    },
+    {
+      "path": "0.000198/U",
+      "status": "PASS"
+    },
+    {
+      "path": "0.000198/phi",
+      "status": "PASS"
+    },
+    {
+      "path": "0.000198/rho",
+      "status": "PASS"
+    },
+    {
+      "path": "0.0002/phi_0",
+      "status": "PASS"
+    },
+    {
+      "path": "0.0002/p",
+      "status": "PASS"
+    },
+    {
+      "path": "0.0002/p_0",
+      "status": "PASS"
+    },
+    {
+      "path": "0.0002/U_0",
+      "status": "PASS"
+    },
+    {
+      "path": "0.0002/T",
+      "status": "PASS"
+    },
+    {
+      "path": "0.0002/rho_0",
+      "status": "PASS"
+    },
+    {
+      "path": "0.0002/U",
+      "status": "PASS"
+    },
+    {
+      "path": "0.0002/phi",
+      "status": "PASS"
+    },
+    {
+      "path": "0.0002/rho",
+      "status": "PASS"
+    },
+    {
+      "path": "system/blockMeshDict",
+      "status": "PASS"
+    },
+    {
+      "path": "system/controlDict",
+      "status": "PASS"
+    },
+    {
+      "path": "system/fvSchemes",
+      "status": "PASS"
+    },
+    {
+      "path": "system/fvSolution",
+      "status": "PASS"
+    },
+    {
+      "path": "constant/polyMesh/faces",
+      "status": "PASS"
+    },
+    {
+      "path": "constant/polyMesh/owner",
+      "status": "PASS"
+    },
+    {
+      "path": "constant/polyMesh/boundary",
+      "status": "PASS"
+    },
+    {
+      "path": "constant/polyMesh/faceZones",
+      "status": "PASS"
+    },
+    {
+      "path": "constant/polyMesh/cellZones",
+      "status": "PASS"
+    },
+    {
+      "path": "constant/polyMesh/pointZones",
+      "status": "PASS"
+    },
+    {
+      "path": "constant/polyMesh/neighbour",
+      "status": "PASS"
+    },
+    {
+      "path": "constant/polyMesh/points",
+      "status": "PASS"
+    },
+    {
+      "path": "constant/polyMesh/sets/underdeterminedCells",
+      "status": "PASS"
+    },
+    {
+      "path": "constant/polyMesh/sets/twoInternalFacesCells",
+      "status": "PASS"
+    },
+    {
+      "path": "0.000198/uniform/cumulativeContErr",
+      "status": "PASS"
+    },
+    {
+      "path": "0.000198/uniform/time",
+      "status": "PASS"
+    },
+    {
+      "path": "0.000198/uniform/functionObjects/functionObjectProperties",
+      "status": "PASS"
+    },
+    {
+      "path": "0.0002/uniform/cumulativeContErr",
+      "status": "PASS"
+    },
+    {
+      "path": "0.0002/uniform/time",
+      "status": "PASS"
+    },
+    {
+      "path": "0.0002/uniform/functionObjects/functionObjectProperties",
+      "status": "PASS"
+    },
+    {
+      "path": "segment1_qoi_summary.json",
+      "status": "PASS"
+    }
+  ],
+  "old_time_files_present": {
+    "p_0": true,
+    "rho_0": true,
+    "U_0": true,
+    "phi_0": true,
+    "T_0": false,
+    "h_0": false,
+    "e_0": false
+  },
+  "old_time_comparison": {
+    "p": {
+      "max_difference_vs_previous_saved_snapshot": 0.0
+    },
+    "rho": {
+      "max_difference_vs_previous_saved_snapshot": 0.0
+    },
+    "U": {
+      "max_difference_vs_previous_saved_snapshot": 0.0
+    },
+    "phi": {
+      "max_difference_vs_previous_saved_snapshot": 0.0
+    }
+  },
+  "checkpoint_manifest_sha256": "7853f92444b7e3564282708f88030a89159d0789f0c433e256dc20cb60cbf5cf",
+  "phase2_manifest_sha256": "51a816181613a8182b56d97cd71c6c47b0cea522c0f0fe398367d53b85a23b59",
+  "thermal_old_time_sufficiency": "INSUFFICIENT: h_0/T_0 absent; previous T snapshot exists but automatic reconstruction/use by native he time derivative is not demonstrated",
+  "continuation_claim": "BLOCKED: declared field equivalence FAIL; no long-run, actual-engine or FSI restart claim",
+  "cumulative_integrals": "Unique raw physical times retained; source h final-storage difference is checked separately. Full serialized nonlinear-stage integration state is not proven.",
+  "contract_sha256": "5c85d38b81cd7f8bee7631f5f425687d7575029558d8857f841257fb504a31f6",
+  "code_sha256": "2a862290769899ec7e2ff6be9b6b6dbdea9434e69e42d98ee7f52d3dd55b338b"
+}

@@ -1,0 +1,441 @@
+{
+  "manifest": {
+    "input_sha256": "14f000ba65977670e3343fd69f3fda95023d06f89ef3562fe554f22e3867b168",
+    "solver_sha256": "5920eeedf42047fe9f013cffa5f202a337be06d7ee945bceec9f06fb36567b26",
+    "shared_sha256": "abb802ff587a17f38d548d365171625064bcc04f59b475b85d60a0306cccaafa",
+    "sources": {
+      "outokumpu_fetch_raw.json": "eff969f07baf994025caf89b9de4373206317d720a46ac5b691a33da0d2e544f",
+      "outokumpu_search_raw.json": "c0c89dc6e073ca25217b2d4336f6a69a8e4fa053e3e3f9b79c4e023bc7baf7a5",
+      "source_ledger.json": "8c8b2438f931888630f0554f2909db820fe9bdc48f66a58a4e8b5dabd5e89568"
+    },
+    "python": "3.12.14",
+    "scope": "declared engine topology; straight-barrel closed-form mechanics and axial thermal bar support bound only",
+    "frozen_bundle_sha256": "c15ee761608f1e094d5c9bca73c07dd5522500854405eb0442e8c1737de32e64"
+  },
+  "gates": {
+    "valve_topology": {
+      "status": "PASS",
+      "meaning": "presence matches declared engine topology"
+    },
+    "lame_radial_boundary": {
+      "status": "PASS",
+      "max_absolute_Pa": 2.9103830456733704e-11
+    },
+    "closed_end_equilibrium": {
+      "status": "PASS",
+      "max_relative": 2.9740010170745136e-16
+    },
+    "thermal_bar_compatibility": {
+      "status": "PASS",
+      "max_relative": 2.1134545272621918e-16
+    },
+    "thin_wall_approximation": {
+      "status": "FAIL",
+      "max_relative_error": 0.07614213197969544,
+      "meaning": "fails5% gate, therefore exact Lame values used"
+    },
+    "hot_weld_fatigue": {
+      "status": "INSUFFICIENT",
+      "reason": "INSUFFICIENT_no_weld_procedure_quality_temperature_history_stress_concentration_or_S_N_data"
+    },
+    "support_release": {
+      "status": "INSUFFICIENT",
+      "reason": "INSUFFICIENT_no_friction_clearance_stiffness_temperature_field_or_external_load_specification"
+    },
+    "pressure_stability_and_bend": {
+      "status": "INSUFFICIENT",
+      "reason": "external-pressure ovalization, local bend stress, weld residual stress and geometric imperfections absent"
+    }
+  },
+  "pressure_rows": [
+    {
+      "section": "chamber",
+      "pressure_amplitude_Pa": 100.0,
+      "wall_m": 0.003999999999999997,
+      "mass_kg": 3.45474660929962,
+      "hoop_inner_amplitude_Pa": 1451.7241379310358,
+      "axial_closed_end_amplitude_Pa": 675.862068965518,
+      "radial_inner_amplitude_Pa": -99.99999999999989,
+      "von_mises_closed_end_amplitude_Pa": 1343.8325231137853,
+      "thin_wall_hoop_Pa": 1400.0000000000014,
+      "thin_wall_relative_error": 0.03562945368171011,
+      "applicability": "straight intact barrel only; U-bend ovalization/weld notch/buckling omitted"
+    },
+    {
+      "section": "chamber",
+      "pressure_amplitude_Pa": 1000.0,
+      "wall_m": 0.003999999999999997,
+      "mass_kg": 3.45474660929962,
+      "hoop_inner_amplitude_Pa": 14517.241379310357,
+      "axial_closed_end_amplitude_Pa": 6758.620689655179,
+      "radial_inner_amplitude_Pa": -999.9999999999982,
+      "von_mises_closed_end_amplitude_Pa": 13438.325231137851,
+      "thin_wall_hoop_Pa": 14000.000000000013,
+      "thin_wall_relative_error": 0.03562945368171011,
+      "applicability": "straight intact barrel only; U-bend ovalization/weld notch/buckling omitted"
+    },
+    {
+      "section": "chamber",
+      "pressure_amplitude_Pa": 5000.0,
+      "wall_m": 0.003999999999999997,
+      "mass_kg": 3.45474660929962,
+      "hoop_inner_amplitude_Pa": 72586.20689655178,
+      "axial_closed_end_amplitude_Pa": 33793.10344827589,
+      "radial_inner_amplitude_Pa": -5000.0,
+      "von_mises_closed_end_amplitude_Pa": 67191.62615568926,
+      "thin_wall_hoop_Pa": 70000.00000000006,
+      "thin_wall_relative_error": 0.03562945368171022,
+      "applicability": "straight intact barrel only; U-bend ovalization/weld notch/buckling omitted"
+    },
+    {
+      "section": "chamber",
+      "pressure_amplitude_Pa": 30000.0,
+      "wall_m": 0.003999999999999997,
+      "mass_kg": 3.45474660929962,
+      "hoop_inner_amplitude_Pa": 435517.2413793107,
+      "axial_closed_end_amplitude_Pa": 202758.62068965536,
+      "radial_inner_amplitude_Pa": -30000.0,
+      "von_mises_closed_end_amplitude_Pa": 403149.75693413557,
+      "thin_wall_hoop_Pa": 420000.00000000035,
+      "thin_wall_relative_error": 0.03562945368171022,
+      "applicability": "straight intact barrel only; U-bend ovalization/weld notch/buckling omitted"
+    },
+    {
+      "section": "inlet",
+      "pressure_amplitude_Pa": 100.0,
+      "wall_m": 0.002999999999999999,
+      "mass_kg": 0.5628854389289902,
+      "hoop_inner_amplitude_Pa": 703.5714285714287,
+      "axial_closed_end_amplitude_Pa": 301.78571428571433,
+      "radial_inner_amplitude_Pa": -99.99999999999994,
+      "von_mises_closed_end_amplitude_Pa": 695.9132708982097,
+      "thin_wall_hoop_Pa": 650.0000000000001,
+      "thin_wall_relative_error": 0.07614213197969544,
+      "applicability": "straight intact barrel only; U-bend ovalization/weld notch/buckling omitted"
+    },
+    {
+      "section": "inlet",
+      "pressure_amplitude_Pa": 1000.0,
+      "wall_m": 0.002999999999999999,
+      "mass_kg": 0.5628854389289902,
+      "hoop_inner_amplitude_Pa": 7035.714285714286,
+      "axial_closed_end_amplitude_Pa": 3017.857142857143,
+      "radial_inner_amplitude_Pa": -1000.0,
+      "von_mises_closed_end_amplitude_Pa": 6959.132708982096,
+      "thin_wall_hoop_Pa": 6500.000000000002,
+      "thin_wall_relative_error": 0.07614213197969522,
+      "applicability": "straight intact barrel only; U-bend ovalization/weld notch/buckling omitted"
+    },
+    {
+      "section": "inlet",
+      "pressure_amplitude_Pa": 5000.0,
+      "wall_m": 0.002999999999999999,
+      "mass_kg": 0.5628854389289902,
+      "hoop_inner_amplitude_Pa": 35178.571428571435,
+      "axial_closed_end_amplitude_Pa": 15089.28571428572,
+      "radial_inner_amplitude_Pa": -4999.999999999998,
+      "von_mises_closed_end_amplitude_Pa": 34795.66354491049,
+      "thin_wall_hoop_Pa": 32500.000000000007,
+      "thin_wall_relative_error": 0.07614213197969544,
+      "applicability": "straight intact barrel only; U-bend ovalization/weld notch/buckling omitted"
+    },
+    {
+      "section": "inlet",
+      "pressure_amplitude_Pa": 30000.0,
+      "wall_m": 0.002999999999999999,
+      "mass_kg": 0.5628854389289902,
+      "hoop_inner_amplitude_Pa": 211071.42857142864,
+      "axial_closed_end_amplitude_Pa": 90535.7142857143,
+      "radial_inner_amplitude_Pa": -30000.000000000015,
+      "von_mises_closed_end_amplitude_Pa": 208773.98126946294,
+      "thin_wall_hoop_Pa": 195000.00000000006,
+      "thin_wall_relative_error": 0.07614213197969544,
+      "applicability": "straight intact barrel only; U-bend ovalization/weld notch/buckling omitted"
+    },
+    {
+      "section": "U_return_equivalent_straight_barrel",
+      "pressure_amplitude_Pa": 100.0,
+      "wall_m": 0.0030000000000000027,
+      "mass_kg": 1.3052157036264647,
+      "hoop_inner_amplitude_Pa": 1035.7526881720419,
+      "axial_closed_end_amplitude_Pa": 467.876344086021,
+      "radial_inner_amplitude_Pa": -99.99999999999994,
+      "von_mises_closed_end_amplitude_Pa": 983.5906803734541,
+      "thin_wall_hoop_Pa": 983.3333333333323,
+      "thin_wall_relative_error": 0.050609914352452545,
+      "applicability": "straight intact barrel only; U-bend ovalization/weld notch/buckling omitted"
+    },
+    {
+      "section": "U_return_equivalent_straight_barrel",
+      "pressure_amplitude_Pa": 1000.0,
+      "wall_m": 0.0030000000000000027,
+      "mass_kg": 1.3052157036264647,
+      "hoop_inner_amplitude_Pa": 10357.52688172042,
+      "axial_closed_end_amplitude_Pa": 4678.76344086021,
+      "radial_inner_amplitude_Pa": -1000.0,
+      "von_mises_closed_end_amplitude_Pa": 9835.906803734542,
+      "thin_wall_hoop_Pa": 9833.333333333325,
+      "thin_wall_relative_error": 0.050609914352452545,
+      "applicability": "straight intact barrel only; U-bend ovalization/weld notch/buckling omitted"
+    },
+    {
+      "section": "U_return_equivalent_straight_barrel",
+      "pressure_amplitude_Pa": 5000.0,
+      "wall_m": 0.0030000000000000027,
+      "mass_kg": 1.3052157036264647,
+      "hoop_inner_amplitude_Pa": 51787.6344086021,
+      "axial_closed_end_amplitude_Pa": 23393.81720430105,
+      "radial_inner_amplitude_Pa": -4999.999999999996,
+      "von_mises_closed_end_amplitude_Pa": 49179.53401867271,
+      "thin_wall_hoop_Pa": 49166.66666666662,
+      "thin_wall_relative_error": 0.050609914352452545,
+      "applicability": "straight intact barrel only; U-bend ovalization/weld notch/buckling omitted"
+    },
+    {
+      "section": "U_return_equivalent_straight_barrel",
+      "pressure_amplitude_Pa": 30000.0,
+      "wall_m": 0.0030000000000000027,
+      "mass_kg": 1.3052157036264647,
+      "hoop_inner_amplitude_Pa": 310725.8064516126,
+      "axial_closed_end_amplitude_Pa": 140362.9032258063,
+      "radial_inner_amplitude_Pa": -29999.99999999997,
+      "von_mises_closed_end_amplitude_Pa": 295077.20411203627,
+      "thin_wall_hoop_Pa": 294999.9999999997,
+      "thin_wall_relative_error": 0.050609914352452656,
+      "applicability": "straight intact barrel only; U-bend ovalization/weld notch/buckling omitted"
+    },
+    {
+      "section": "tail",
+      "pressure_amplitude_Pa": 100.0,
+      "wall_m": 0.0030000000000000027,
+      "mass_kg": 5.885726712610679,
+      "hoop_inner_amplitude_Pa": 1035.7526881720419,
+      "axial_closed_end_amplitude_Pa": 467.876344086021,
+      "radial_inner_amplitude_Pa": -99.99999999999994,
+      "von_mises_closed_end_amplitude_Pa": 983.5906803734541,
+      "thin_wall_hoop_Pa": 983.3333333333323,
+      "thin_wall_relative_error": 0.050609914352452545,
+      "applicability": "straight intact barrel only; U-bend ovalization/weld notch/buckling omitted"
+    },
+    {
+      "section": "tail",
+      "pressure_amplitude_Pa": 1000.0,
+      "wall_m": 0.0030000000000000027,
+      "mass_kg": 5.885726712610679,
+      "hoop_inner_amplitude_Pa": 10357.52688172042,
+      "axial_closed_end_amplitude_Pa": 4678.76344086021,
+      "radial_inner_amplitude_Pa": -1000.0,
+      "von_mises_closed_end_amplitude_Pa": 9835.906803734542,
+      "thin_wall_hoop_Pa": 9833.333333333325,
+      "thin_wall_relative_error": 0.050609914352452545,
+      "applicability": "straight intact barrel only; U-bend ovalization/weld notch/buckling omitted"
+    },
+    {
+      "section": "tail",
+      "pressure_amplitude_Pa": 5000.0,
+      "wall_m": 0.0030000000000000027,
+      "mass_kg": 5.885726712610679,
+      "hoop_inner_amplitude_Pa": 51787.6344086021,
+      "axial_closed_end_amplitude_Pa": 23393.81720430105,
+      "radial_inner_amplitude_Pa": -4999.999999999996,
+      "von_mises_closed_end_amplitude_Pa": 49179.53401867271,
+      "thin_wall_hoop_Pa": 49166.66666666662,
+      "thin_wall_relative_error": 0.050609914352452545,
+      "applicability": "straight intact barrel only; U-bend ovalization/weld notch/buckling omitted"
+    },
+    {
+      "section": "tail",
+      "pressure_amplitude_Pa": 30000.0,
+      "wall_m": 0.0030000000000000027,
+      "mass_kg": 5.885726712610679,
+      "hoop_inner_amplitude_Pa": 310725.8064516126,
+      "axial_closed_end_amplitude_Pa": 140362.9032258063,
+      "radial_inner_amplitude_Pa": -29999.99999999997,
+      "von_mises_closed_end_amplitude_Pa": 295077.20411203627,
+      "thin_wall_hoop_Pa": 294999.9999999997,
+      "thin_wall_relative_error": 0.050609914352452656,
+      "applicability": "straight intact barrel only; U-bend ovalization/weld notch/buckling omitted"
+    }
+  ],
+  "thermal_rows": [
+    {
+      "section": "chamber",
+      "uniform_metal_temperature_C": 100.0,
+      "alpha_mean_K_inv": 1.6e-05,
+      "free_growth_m": 0.00038399999999999996,
+      "fully_restrained_linear_elastic_stress_Pa": 255999999.99999997,
+      "status": "bound only; plasticity relaxation creep gradients and hot fatigue not modeled"
+    },
+    {
+      "section": "chamber",
+      "uniform_metal_temperature_C": 400.0,
+      "alpha_mean_K_inv": 1.8e-05,
+      "free_growth_m": 0.002052,
+      "fully_restrained_linear_elastic_stress_Pa": 1176480000.0,
+      "status": "bound only; plasticity relaxation creep gradients and hot fatigue not modeled"
+    },
+    {
+      "section": "inlet",
+      "uniform_metal_temperature_C": 100.0,
+      "alpha_mean_K_inv": 1.6e-05,
+      "free_growth_m": 0.00023039999999999996,
+      "fully_restrained_linear_elastic_stress_Pa": 255999999.99999997,
+      "status": "bound only; plasticity relaxation creep gradients and hot fatigue not modeled"
+    },
+    {
+      "section": "inlet",
+      "uniform_metal_temperature_C": 400.0,
+      "alpha_mean_K_inv": 1.8e-05,
+      "free_growth_m": 0.0012312,
+      "fully_restrained_linear_elastic_stress_Pa": 1176480000.0,
+      "status": "bound only; plasticity relaxation creep gradients and hot fatigue not modeled"
+    },
+    {
+      "section": "U_return_equivalent_straight_barrel",
+      "uniform_metal_temperature_C": 100.0,
+      "alpha_mean_K_inv": 1.6e-05,
+      "free_growth_m": 0.00036191147369354416,
+      "fully_restrained_linear_elastic_stress_Pa": 255999999.99999997,
+      "status": "bound only; plasticity relaxation creep gradients and hot fatigue not modeled"
+    },
+    {
+      "section": "U_return_equivalent_straight_barrel",
+      "uniform_metal_temperature_C": 400.0,
+      "alpha_mean_K_inv": 1.8e-05,
+      "free_growth_m": 0.0019339644375498768,
+      "fully_restrained_linear_elastic_stress_Pa": 1176480000.0,
+      "status": "bound only; plasticity relaxation creep gradients and hot fatigue not modeled"
+    },
+    {
+      "section": "tail",
+      "uniform_metal_temperature_C": 100.0,
+      "alpha_mean_K_inv": 1.6e-05,
+      "free_growth_m": 0.0016319999999999998,
+      "fully_restrained_linear_elastic_stress_Pa": 255999999.99999997,
+      "status": "bound only; plasticity relaxation creep gradients and hot fatigue not modeled"
+    },
+    {
+      "section": "tail",
+      "uniform_metal_temperature_C": 400.0,
+      "alpha_mean_K_inv": 1.8e-05,
+      "free_growth_m": 0.008721,
+      "fully_restrained_linear_elastic_stress_Pa": 1176480000.0,
+      "status": "bound only; plasticity relaxation creep gradients and hot fatigue not modeled"
+    }
+  ],
+  "travel": [
+    {
+      "T_C": 100,
+      "support_pair_growth_m": 0.0008243199999999999,
+      "fixed_to_exit_growth_m": 0.0013977599999999996,
+      "note": "kinematic axial growth projection, not bend flexibility or required total clearance",
+      "U_centreline_arc_growth_m": 0.00036191147369354416
+    },
+    {
+      "T_C": 400,
+      "support_pair_growth_m": 0.00440496,
+      "fixed_to_exit_growth_m": 0.00746928,
+      "note": "kinematic axial growth projection, not bend flexibility or required total clearance",
+      "U_centreline_arc_growth_m": 0.0019339644375498768
+    }
+  ],
+  "variant_lengths": [
+    {
+      "variant": "minimum_change",
+      "section": "chamber",
+      "length_m": 0.29999999999999993,
+      "uniform_metal_temperature_C": 100,
+      "free_growth_m": 0.0003839999999999999,
+      "source": "authoritative shared.geometry.variants"
+    },
+    {
+      "variant": "minimum_change",
+      "section": "chamber",
+      "length_m": 0.29999999999999993,
+      "uniform_metal_temperature_C": 400,
+      "free_growth_m": 0.0020519999999999996,
+      "source": "authoritative shared.geometry.variants"
+    },
+    {
+      "variant": "minimum_change",
+      "section": "inlet",
+      "length_m": 0.17999999999999994,
+      "uniform_metal_temperature_C": 100,
+      "free_growth_m": 0.0002303999999999999,
+      "source": "authoritative shared.geometry.variants"
+    },
+    {
+      "variant": "minimum_change",
+      "section": "inlet",
+      "length_m": 0.17999999999999994,
+      "uniform_metal_temperature_C": 400,
+      "free_growth_m": 0.0012311999999999996,
+      "source": "authoritative shared.geometry.variants"
+    },
+    {
+      "variant": "minimum_change",
+      "section": "tail",
+      "length_m": 1.275,
+      "uniform_metal_temperature_C": 100,
+      "free_growth_m": 0.0016319999999999998,
+      "source": "authoritative shared.geometry.variants"
+    },
+    {
+      "variant": "minimum_change",
+      "section": "tail",
+      "length_m": 1.275,
+      "uniform_metal_temperature_C": 400,
+      "free_growth_m": 0.008721,
+      "source": "authoritative shared.geometry.variants"
+    },
+    {
+      "variant": "acoustic_layout",
+      "section": "chamber",
+      "length_m": 0.29999999999999993,
+      "uniform_metal_temperature_C": 100,
+      "free_growth_m": 0.0003839999999999999,
+      "source": "authoritative shared.geometry.variants"
+    },
+    {
+      "variant": "acoustic_layout",
+      "section": "chamber",
+      "length_m": 0.29999999999999993,
+      "uniform_metal_temperature_C": 400,
+      "free_growth_m": 0.0020519999999999996,
+      "source": "authoritative shared.geometry.variants"
+    },
+    {
+      "variant": "acoustic_layout",
+      "section": "inlet",
+      "length_m": 0.29999999999999993,
+      "uniform_metal_temperature_C": 100,
+      "free_growth_m": 0.0003839999999999999,
+      "source": "authoritative shared.geometry.variants"
+    },
+    {
+      "variant": "acoustic_layout",
+      "section": "inlet",
+      "length_m": 0.29999999999999993,
+      "uniform_metal_temperature_C": 400,
+      "free_growth_m": 0.0020519999999999996,
+      "source": "authoritative shared.geometry.variants"
+    },
+    {
+      "variant": "acoustic_layout",
+      "section": "tail",
+      "length_m": 1.275,
+      "uniform_metal_temperature_C": 100,
+      "free_growth_m": 0.0016319999999999998,
+      "source": "authoritative shared.geometry.variants"
+    },
+    {
+      "variant": "acoustic_layout",
+      "section": "tail",
+      "length_m": 1.275,
+      "uniform_metal_temperature_C": 400,
+      "free_growth_m": 0.008721,
+      "source": "authoritative shared.geometry.variants"
+    }
+  ],
+  "caveat": "all temperature/pressure scenarios are imposed assumptions, not operating predictions or pressure qualification"
+}

@@ -1,0 +1,174 @@
+{
+  "revision": "C11-DECISIONS-R1",
+  "claim": "Analysis reference and conditional candidates only; no complete hot engine or fabrication release",
+  "actual_required_fuel_kg_s": null,
+  "actual_pressure_trace": null,
+  "actual_joint_temperature_trace": null,
+  "all_undetermined_elements_resolved": false,
+  "items": [
+    {
+      "id": "D01",
+      "item": "해석 기준 연료",
+      "value": "순수 프로판 C3H8 기상",
+      "status": "REFERENCE_SELECTED",
+      "basis_or_remaining_closure": "모델 입력으로 선정. 실제 납품 연료 조성·기상 취출·가격은 별도 확인",
+      "fabrication_released": false
+    },
+    {
+      "id": "D02",
+      "item": "계량/분사 구조",
+      "value": "저온 계량부와 별도 금속 공급관·란스",
+      "status": "DEVELOPMENT_CANDIDATE",
+      "basis_or_remaining_closure": "온도·복사·압력파와 실제 장착/팁/접속 미폐합",
+      "fabrication_released": false
+    },
+    {
+      "id": "D03",
+      "item": "명목 본체 형상",
+      "value": "C7-VL-MC-S15-R1",
+      "status": "FROZEN_ANALYSIS_BASELINE",
+      "basis_or_remaining_closure": "기존 형상 보존. 기능·구조·제조 승인으로 변경하지 않음",
+      "fabrication_released": false
+    },
+    {
+      "id": "D04",
+      "item": "비교 외기 상태",
+      "value": "101325Pa(abs),293.15K",
+      "status": "REFERENCE_SELECTED",
+      "basis_or_remaining_closure": "실제 날씨 측정값이나 운전 허용범위가 아님",
+      "fabrication_released": false
+    },
+    {
+      "id": "U01",
+      "item": "실제 요구 연료 질량유량",
+      "value": null,
+      "status": "MISSING_INPUT_OR_VALIDATED_ENGINE_MODEL",
+      "basis_or_remaining_closure": "실제 목표 부하·공기/연료/추력 운전점·연소/역류 폐합",
+      "fabrication_released": false
+    },
+    {
+      "id": "U02",
+      "item": "분사 위치 후압 파형",
+      "value": null,
+      "status": "MISSING_INPUT_OR_VALIDATED_ENGINE_MODEL",
+      "basis_or_remaining_closure": "공간 반응/외부 방사·공급 피드백 또는 동기 압력 계측",
+      "fabrication_released": false
+    },
+    {
+      "id": "U03",
+      "item": "접속 금속/씰 온도",
+      "value": null,
+      "status": "MISSING_INPUT_OR_VALIDATED_THERMAL_MODEL",
+      "basis_or_remaining_closure": "가스·벽 열유속·복사·접촉·냉각·무유량 후 열침투 및 실제 장착",
+      "fabrication_released": false
+    },
+    {
+      "id": "U04",
+      "item": "공급압 설정",
+      "value": null,
+      "status": "UNRELEASED",
+      "basis_or_remaining_closure": "국소 계량부 전압과 조압기 표시/부하압은 다름; 실제후압·손실·droop·lock-up 필요",
+      "fabrication_released": false
+    },
+    {
+      "id": "U05",
+      "item": "계량 오리피스 SKU",
+      "value": [
+        "B-28-SS",
+        "B-39-SS",
+        "B-55-SS"
+      ],
+      "status": "CONDITIONAL_REFERENCE_SET",
+      "basis_or_remaining_closure": "공기 CdA를 프로판으로 이전한 가정; 실제 교정·온도·수요 미확정",
+      "fabrication_released": false
+    },
+    {
+      "id": "U06",
+      "item": "연소실 분사공 구경·개수·위치",
+      "value": null,
+      "status": "UNRELEASED",
+      "basis_or_remaining_closure": "계량 제한기/배관 내경과 구별; 제트운동량·혼합/체류/잔류가스/화염 유지",
+      "fabrication_released": false
+    },
+    {
+      "id": "U07",
+      "item": "금속 공급관 내경",
+      "value": "ID6mm가 C10의 두 냉간 진단점에서 후보",
+      "status": "CONDITIONAL",
+      "basis_or_remaining_closure": "열간 연계·전체 운전범위에서 검증 안 됨; 최종 분사공 지름 아님",
+      "fabrication_released": false
+    },
+    {
+      "id": "U08",
+      "item": "조압기·차단밸브·호스·씰·어댑터 완성조합",
+      "value": null,
+      "status": "UNRELEASED",
+      "basis_or_remaining_closure": "C10 포트/좌면/실런트 및 실제 매질·압력·열·납품품 확인 필요",
+      "fabrication_released": false
+    },
+    {
+      "id": "U09",
+      "item": "용기·밸브와 조압기 접속",
+      "value": null,
+      "status": "UNRELEASED",
+      "basis_or_remaining_closure": "국내 용기와 후보 조압기의 나사·좌면·씰 대응·취출 방식 미확인",
+      "fabrication_released": false
+    },
+    {
+      "id": "U10",
+      "item": "본체 재료/구조 최소벽",
+      "value": "310S 벽면 법선 방향 명목 두께1.5mm 후보",
+      "status": "CONDITIONAL",
+      "basis_or_remaining_closure": "실제 압력·금속온도·열과도·산화/피로/크리프·이음/공차 필요",
+      "fabrication_released": false
+    },
+    {
+      "id": "U11",
+      "item": "고정대·슬라이드·차열판",
+      "value": null,
+      "status": "UNRELEASED",
+      "basis_or_remaining_closure": "하중/지지·열팽창 행정·온도·실제 공급관 반력 미확정",
+      "fabrication_released": false
+    },
+    {
+      "id": "U12",
+      "item": "점화기·포트·운전 제어 및 한계값",
+      "value": null,
+      "status": "UNRELEASED",
+      "basis_or_remaining_closure": "선정 부품·연료/혼합·전원·실제 응답/온도/압력 조건 필요",
+      "fabrication_released": false
+    },
+    {
+      "id": "U13",
+      "item": "절단폭·루트갭·수축 보정·용접 공정",
+      "value": null,
+      "status": "PROCESS_MEASUREMENT_REQUIRED",
+      "basis_or_remaining_closure": "장비·실제 소재/두께·용접/성형 쿠폰의 공정 결과 필요",
+      "fabrication_released": false
+    },
+    {
+      "id": "U14",
+      "item": "정확 U관 조달·성형 후 치수/최소벽",
+      "value": null,
+      "status": "SUPPLIER_AND_INSPECTION_REQUIRED",
+      "basis_or_remaining_closure": "업체 능력/견적과 성형 후 실제 벽·타원도·기하 검사 필요",
+      "fabrication_released": false
+    },
+    {
+      "id": "U15",
+      "item": "완성 납품 비용",
+      "value": null,
+      "status": "MISSING_QUOTES",
+      "basis_or_remaining_closure": "부품·공정·계측·배송·세금 포함 가격 미확인; 50만원 충족 미확정",
+      "fabrication_released": false
+    },
+    {
+      "id": "U16",
+      "item": "자율 연소·추력·600초 운전·수명",
+      "value": null,
+      "status": "NOT_VALIDATED",
+      "basis_or_remaining_closure": "C7 통합 열간 운전과 목표 부하/허용오차 및 적용성 있는 검증 필요",
+      "fabrication_released": false
+    }
+  ]
+}

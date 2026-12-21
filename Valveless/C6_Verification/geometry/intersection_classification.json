@@ -1,0 +1,77 @@
+{
+  "execution": "COMPLETED",
+  "numerical": "NOT_ASSESSED",
+  "model_applicability": "CONDITIONAL",
+  "experimental_validation": "NOT_APPLICABLE",
+  "mathematical_tests": [
+    {
+      "name": "crossing",
+      "expected": "proper_noncoplanar_crossing",
+      "actual": {
+        "kind": "proper_noncoplanar_crossing",
+        "intersection_segment_length_m": 0.6000000000000001,
+        "both_triangles_straddle_other_plane": true
+      }
+    },
+    {
+      "name": "separate",
+      "expected": "separated_planes_at_declared_epsilon",
+      "actual": {
+        "kind": "separated_planes_at_declared_epsilon"
+      }
+    },
+    {
+      "name": "coplanar",
+      "expected": "coplanar_positive_area_overlap",
+      "actual": {
+        "kind": "coplanar_positive_area_overlap",
+        "overlap_area_m2": 0.04499999999999994
+      }
+    }
+  ],
+  "declaration": {
+    "distance_epsilon_m": 1e-10,
+    "area_floor_m2": 1e-20,
+    "scope": "Mathematical candidate classification only; no geometry mutation. Shared geometric vertices and edge contacts remain unclassified. Prefer separately tagged complete candidate readback when available; otherwise declare any unstored pairs.",
+    "declared_before_results": true
+  },
+  "models": [
+    {
+      "model": "minimum_change_open_fluid_full360",
+      "fresh_readback_sha256": "7537132849b4e20b57519aba8b05033dd65be2e8a305effab0dd80820f8d7aad",
+      "objects": []
+    },
+    {
+      "model": "minimum_change_open_physical_full360",
+      "fresh_readback_sha256": "15b00b57ce156baacd822dc79cf7a5bb952e7f690c2d4f6a3b60ff84305505af",
+      "objects": []
+    },
+    {
+      "model": "minimum_change_open_presentation_cutaway",
+      "fresh_readback_sha256": "913bd4090c54bddce92bf0845bff1c3379a4003b574752e5141ff45708e710a0",
+      "objects": []
+    },
+    {
+      "model": "acoustic_layout_open_fluid_full360",
+      "fresh_readback_sha256": "e02c4f8928dc2601639b9f5249714afd661ee9cd62c3f1fbcd4d6b313bab5be6",
+      "objects": []
+    },
+    {
+      "model": "acoustic_layout_open_physical_full360",
+      "fresh_readback_sha256": "1764e1407eb2d6a557cea7b6fcac0242fd7a7f3664e24db166913ea9befd3f95",
+      "objects": []
+    },
+    {
+      "model": "acoustic_layout_open_presentation_cutaway",
+      "fresh_readback_sha256": "8c1f1ba4b9558222d6fcce430ce5094ad185b170e5768456da24f178e88a9f15",
+      "objects": []
+    },
+    {
+      "model": "legacy_saved_display_double_unit_scale",
+      "fresh_readback_sha256": "7ee2c89d9bbcc02547619b4491d55f53d8ff797e8a20984bbe987ae2bd478f23",
+      "objects": []
+    }
+  ],
+  "script_sha256": "7b76d048a117473418e2302ae6c8870c88e68874ab6e25efe277c702203da91c",
+  "interpretation": "Proper crossing/coplanar area overlap is a geometric finding for those saved pairs only. Unknown pairs, overlap volumes and fluid-metal partition remain NOT_ASSESSED; zero confirmed crossings is not an engine geometry PASS."
+}

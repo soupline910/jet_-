@@ -1,0 +1,74 @@
+{
+  "parameters_sha256": "abb802ff587a17f38d548d365171625064bcc04f59b475b85d60a0306cccaafa",
+  "revision": "P5-R1",
+  "engine_kind": "valveless",
+  "candidates": [
+    {
+      "candidate": "minimum_change",
+      "physical_state": "open",
+      "network_branch_gas_volume_m3": {
+        "chamber": 0.0029556103684972774,
+        "inlet": 0.0005528286772460739,
+        "tail": 0.0045254638738397475
+      },
+      "network_total_gas_volume_m3": 0.0080339029195831,
+      "saved_CAD_gas_volume_m3": 0.008030666937335711,
+      "CAD_minus_network_gas_volume_relative": -0.0004027908078775059,
+      "saved_metal_union_volume_m3": 0.0015254656695763231,
+      "uniform_7900kg_m3_metal_mass_proxy_kg": 12.051178789652953,
+      "mass_proxy_status": "uniform_reference_density_screen_only; no mounts,lines,fuel,cart or material purchase validation",
+      "chamber_inner_area_m2": 0.009852034561657591,
+      "chamber_inner_volume_m3": 0.0029556103684972765,
+      "chamber_wall_m": 0.003999999999999997,
+      "inlet_area_m2": 0.001194590606527519,
+      "tail_area_m2": 0.002733971006786517,
+      "physical_fluid_connected_components": 1,
+      "network_and_CAD_identical": false,
+      "intentional_differences": [
+        "CAD mesh faceting",
+        "cold fuel dead-leg omitted by network",
+        "U centreline straightened in1D; volume is not 3D bend loss"
+      ]
+    },
+    {
+      "candidate": "acoustic_layout",
+      "physical_state": "open",
+      "network_branch_gas_volume_m3": {
+        "chamber": 0.0029556103684972774,
+        "inlet": 0.0006961795500293762,
+        "tail": 0.0045254638738397475
+      },
+      "network_total_gas_volume_m3": 0.0081772537923664,
+      "saved_CAD_gas_volume_m3": 0.008173960248027558,
+      "CAD_minus_network_gas_volume_relative": -0.000402769000751496,
+      "saved_metal_union_volume_m3": 0.0015729474766694792,
+      "uniform_7900kg_m3_metal_mass_proxy_kg": 12.426285065688885,
+      "mass_proxy_status": "uniform_reference_density_screen_only; no mounts,lines,fuel,cart or material purchase validation",
+      "chamber_inner_area_m2": 0.009852034561657591,
+      "chamber_inner_volume_m3": 0.0029556103684972765,
+      "chamber_wall_m": 0.003999999999999997,
+      "inlet_area_m2": 0.001194590606527519,
+      "tail_area_m2": 0.002733971006786517,
+      "physical_fluid_connected_components": 1,
+      "network_and_CAD_identical": false,
+      "intentional_differences": [
+        "CAD mesh faceting",
+        "cold fuel dead-leg omitted by network",
+        "U centreline straightened in1D; volume is not 3D bend loss"
+      ]
+    }
+  ],
+  "cold_CFD_surrogate_network_volume_m3": 0.0080339029195831,
+  "matching_status": "conditional_geometric_comparison_only_not_physical_flow_validation",
+  "frame_note": "Actualmouthnormals are inshared.interface; straightenedU CFDmomentum cannot giveactual thrust",
+  "cold_CFD_excluded_physics": [
+    "combustion",
+    "spray",
+    "hot_walls",
+    "fuel_service_dead_leg",
+    "structural_motion",
+    "radiation",
+    "viscous_no_slip_wall_boundary_layer",
+    "true_U_curvature"
+  ]
+}

@@ -1,0 +1,58 @@
+{
+  "checks": {
+    "F01_properties": true,
+    "F02_choke": true,
+    "F03_signed": true,
+    "F04_zero_storage": true,
+    "F05_ports": true,
+    "F06_steady": true,
+    "F13_liquid_and_actuator": true
+  },
+  "details": {
+    "choke_relative_error_max": 1.4218213173476948e-16,
+    "critical_continuity_error_max": 2.5517276554747182e-12,
+    "critical_scaled_slope_max": 1.275863827737359e-06,
+    "same_gas_donor_antisymmetry_error_max": 0.0,
+    "exit_total_enthalpy_error_max": 1.605416770012781e-16,
+    "ports_error_max": 0.0,
+    "reverse_donor_test": {
+      "q": -0.00018381874370554063,
+      "donor": 1,
+      "R": 288.1865406176613,
+      "gamma": 1.3746036872452128,
+      "T0": 600.0,
+      "p0": 130000.0,
+      "h0": 310929.3862487696,
+      "h_exit": 267147.31091926736,
+      "ke_exit": 43782.07532950223,
+      "T_exit": 558.5983934916228,
+      "p_exit": 100000.0,
+      "choked": 0.0,
+      "ratio": 0.7692307692307693
+    },
+    "steady_two_choked": {
+      "computed_p_Pa": 150000.0,
+      "analytic_p_Pa": 150000.0,
+      "p_relative_error": 0.0,
+      "mass_residual": 0.0,
+      "q_kg_s": 0.000399792985006339
+    },
+    "steady_general": {
+      "p_Pa": 246992.12060815498,
+      "q_kg_s": 0.0006583047811398664,
+      "mass_residual": 0.0
+    },
+    "liquid_derivative_error": 8.209099226124186e-09
+  },
+  "manufacturer_benchmark": {
+    "fit_point_psig": 50.0,
+    "fitted_CdA_m2": 1.6603331564027354e-06,
+    "fitted_Cd_from_catalog_bore": 0.9101970536881957,
+    "rho_std_kg_m3": 1.195170192600578,
+    "heldout_max_relative_error": 0.026007117258330714,
+    "F15_manufacturer_holdout": true,
+    "source_path": "/workspace/rocket-planer/Valveless/C8_Fuel_Injector/02_injectors/evidence/pages/okeefe_b60.md",
+    "source_sha256": "8250888493c242907c98d8fdc4b23527ec4663439eb8725031cf5021dc966eda",
+    "limits": "generic catalog air data; fitted Cd not transferable to new bore/fuel; no C7 selection; separate tech-PDF outlet OCR conflict excluded"
+  }
+}

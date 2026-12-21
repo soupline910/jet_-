@@ -1,0 +1,30 @@
+{
+  "revision": "C11-PRERUN-GATES-R0",
+  "frozen_before_primary_computation": true,
+  "scope": "Numerical checks only. Model/experimental/hardware verdicts separate. No engine accuracy or qualification claimed.",
+  "gates": {
+    "sonic_M_abs_error": 1e-08,
+    "entropy_relative_error": 1e-10,
+    "enthalpy_kinetic_relative_error": 1e-08,
+    "constant_cp_analytic_flux_relative_error": 1e-09,
+    "constant_cp_analytic_critical_ratio_relative_error": 1e-09,
+    "max_flux_vs_sonic_relative_error": 1e-07,
+    "temperature_in_species_range": true,
+    "mass_flux_scaling_relative_error": 1e-10,
+    "pressure_scaling_relative_error": 1e-10,
+    "independent_NASA_nozzle_relative_error": 1e-07,
+    "source_hashes_unchanged": true
+  },
+  "monotonic_or_invalid_policy": "At pb<p0 ideal forward flow must be nonnegative; mark pb>=p0 OUT_OF_SCOPE_REVERSE_OR_NO_FORWARD rather than pretend no physical reverse flow",
+  "decision_criteria_missing": "No actual required flow, pb history, hot boundary or objective given; no engineering ranking gate can be asserted",
+  "operations": {
+    "heavy_jobs_concurrent": 1,
+    "OMP_threads": 1,
+    "OPENBLAS_threads": 1,
+    "pilot_or_primary_deadline_s": 180,
+    "case_budget_s": 1800,
+    "solver_campaign_wall_budget_s": 7200,
+    "memory_cap_rule": "L-max(.25L,2GiB)",
+    "disk_initial_reserve_bytes": 2147483648
+  }
+}

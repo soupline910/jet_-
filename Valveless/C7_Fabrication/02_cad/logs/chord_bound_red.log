@@ -1,0 +1,57 @@
+unittest.case.FunctionTestCase (test_cylinder_bound_covers_exact_midpoint_sag) ... FAIL
+unittest.case.FunctionTestCase (test_minimal_cyclic_cover_unwraps_seam) ... FAIL
+unittest.case.FunctionTestCase (test_torus_bound_covers_dense_barycentric_triangle) ... FAIL
+unittest.case.FunctionTestCase (test_wide_angle_and_spindle_torus_are_rejected) ... FAIL
+
+======================================================================
+FAIL: unittest.case.FunctionTestCase (test_cylinder_bound_covers_exact_midpoint_sag)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/workspace/rocket-planer/Valveless/C7_Fabrication/02_cad/tests/test_chord_bound.py", line 28, in test_cylinder_bound_covers_exact_midpoint_sag
+    m = module()
+        ^^^^^^^^
+  File "/workspace/rocket-planer/Valveless/C7_Fabrication/02_cad/tests/test_chord_bound.py", line 15, in module
+    assert importlib.util.find_spec('verify_chord_bounds') is not None, 'Global analytic chord-bound validator is missing'
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError: Global analytic chord-bound validator is missing
+
+======================================================================
+FAIL: unittest.case.FunctionTestCase (test_minimal_cyclic_cover_unwraps_seam)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/workspace/rocket-planer/Valveless/C7_Fabrication/02_cad/tests/test_chord_bound.py", line 21, in test_minimal_cyclic_cover_unwraps_seam
+    m = module()
+        ^^^^^^^^
+  File "/workspace/rocket-planer/Valveless/C7_Fabrication/02_cad/tests/test_chord_bound.py", line 15, in module
+    assert importlib.util.find_spec('verify_chord_bounds') is not None, 'Global analytic chord-bound validator is missing'
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError: Global analytic chord-bound validator is missing
+
+======================================================================
+FAIL: unittest.case.FunctionTestCase (test_torus_bound_covers_dense_barycentric_triangle)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/workspace/rocket-planer/Valveless/C7_Fabrication/02_cad/tests/test_chord_bound.py", line 37, in test_torus_bound_covers_dense_barycentric_triangle
+    m = module()
+        ^^^^^^^^
+  File "/workspace/rocket-planer/Valveless/C7_Fabrication/02_cad/tests/test_chord_bound.py", line 15, in module
+    assert importlib.util.find_spec('verify_chord_bounds') is not None, 'Global analytic chord-bound validator is missing'
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError: Global analytic chord-bound validator is missing
+
+======================================================================
+FAIL: unittest.case.FunctionTestCase (test_wide_angle_and_spindle_torus_are_rejected)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/workspace/rocket-planer/Valveless/C7_Fabrication/02_cad/tests/test_chord_bound.py", line 53, in test_wide_angle_and_spindle_torus_are_rejected
+    m = module()
+        ^^^^^^^^
+  File "/workspace/rocket-planer/Valveless/C7_Fabrication/02_cad/tests/test_chord_bound.py", line 15, in module
+    assert importlib.util.find_spec('verify_chord_bounds') is not None, 'Global analytic chord-bound validator is missing'
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError: Global analytic chord-bound validator is missing
+
+----------------------------------------------------------------------
+Ran 4 tests in 0.001s
+
+FAILED (failures=4)

@@ -1,0 +1,126 @@
+{
+  "parameters_sha256": "d630e9327610a5fa5f3f35a21a99c85a76565dac515d06cd6e14ccb84904b959",
+  "revision": "P5-R1",
+  "variant": "minimum_change",
+  "engine_kind": "valved",
+  "reed_state": "closed",
+  "coordinate_units": "m",
+  "scene_scale_length": 1,
+  "source_original_coordinate_transform": "original Blender units*0.001 = SI m",
+  "scope": "Conditional geometry only. No hot running, thrust, atomization, acoustic tuning or fabrication validation.",
+  "interface": {
+    "gas_components_expected": 2,
+    "reed_state": "closed",
+    "fuel_interface": {
+      "axis_start_m": [
+        0.175,
+        0,
+        0.23399999999999999
+      ],
+      "axis_end_m": [
+        0.175,
+        0,
+        0.26
+      ],
+      "outer_radius_m": 0.003,
+      "inner_radius_m": 0.0015,
+      "open_tip_in_main_gas_m": 0.002,
+      "physical_lumen_connected": true,
+      "atomizer_selected": false,
+      "fuel_flow_validated": false,
+      "service_boundary_cap_is_physical_wall": true,
+      "cold_cap_fitted": true,
+      "cold_cap_thickness_m": 0.001,
+      "cap_scope": "removable physical cold-test service seal, not working fuel hardware"
+    },
+    "port_count": 6,
+    "port_analytic_area_m2": 0.0017280000000000002,
+    "seat_x_faces_m": [
+      0.08925,
+      0.09075
+    ],
+    "seat_is_solid_except_actual_rectangular_ports": true,
+    "prescribed_lift_not_FSI": true,
+    "mouths": [
+      {
+        "tag": "inlet_mouth",
+        "normal": [
+          -1,
+          0,
+          0
+        ],
+        "x_m": 0,
+        "center_y_m": 0,
+        "center_z_m": 0.185,
+        "radius_m": 0.041
+      },
+      {
+        "tag": "tail_mouth",
+        "normal": [
+          1,
+          0,
+          0
+        ],
+        "x_m": 1.1,
+        "center_y_m": 0,
+        "center_z_m": 0.185,
+        "radius_m": 0.0295
+      }
+    ],
+    "analytic_section_areas_m2": {
+      "inlet": 0.005281017250684443,
+      "chamber": 0.00817128249198705,
+      "tail": 0.002733971006786517
+    },
+    "upstream_plenum": {
+      "status": "Error.NoError",
+      "volume_m3": 0.0004909805703136156,
+      "surface_area_m2": 0.0377963212891389,
+      "triangles": 764,
+      "boundary_components": 1,
+      "component_volumes_m3": [
+        0.0004909805703136156
+      ]
+    },
+    "downstream_domain": {
+      "status": "Error.NoError",
+      "volume_m3": 0.004436827604568309,
+      "surface_area_m2": 0.24093550058288868,
+      "triangles": 1020,
+      "boundary_components": 1,
+      "component_volumes_m3": [
+        0.004436827604568309
+      ]
+    }
+  },
+  "fluid": {
+    "status": "Error.NoError",
+    "volume_m3": 0.004928679364495667,
+    "surface_area_m2": 0.2809990181784181,
+    "triangles": 4498,
+    "boundary_components": 2,
+    "component_volumes_m3": [
+      0.0004935725703136155,
+      0.004435106794182051
+    ]
+  },
+  "metal": {
+    "status": "Error.NoError",
+    "volume_m3": 0.001127823545799988,
+    "surface_area_m2": 0.5705209223591331,
+    "triangles": 6140,
+    "boundary_components": 1,
+    "component_volumes_m3": [
+      0.001127823545799988
+    ]
+  },
+  "fluid_metal_residual_intersection_m3": 1.3232834774014131e-20,
+  "solid_backend": "manifold3d3.5.1",
+  "solid_kernel_pass": true,
+  "predeclared_gates": {
+    "fluid_metal_intersection_max_m3": "max(1e-15,fluid_volume*1e-9)",
+    "expected_positive_fluid_components": 2,
+    "all_part_signed_volume_positive": true,
+    "all_solid_status_NoError": true
+  }
+}

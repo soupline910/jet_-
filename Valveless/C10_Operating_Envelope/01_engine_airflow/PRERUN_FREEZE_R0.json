@@ -1,0 +1,30 @@
+{
+  "revision": "A01_R0_FROZEN",
+  "frozen_UTC": "2026-10-31T06:44:11.886748+00:00",
+  "files_sha256": {
+    "code/acoustic_study.py": "3c0e12b91f42b651eab20461df86c352b5319deabe8fa0266da946fc59fb35d7",
+    "inputs/common_parameters_snapshot.json": "97d609dc57f54d1a244efed78118b35069c32d69d47b9ec2ad329d8c0e346434",
+    "inputs/gates_prerun.json": "684277551e6e5551ca7873df3872f7d0ef646924ad6c4a9a8c4f3c3e5387db6d",
+    "inputs/master_nominal_snapshot.json": "8ca402aa73bad6076f3a043d9ae8d182d15407c93b94ac2c8b6397743f480146",
+    "inputs/model_inputs.json": "a0604884c30bf44307f08477e9243f665e0c99702fed2c9f72c4ea1f6a61faba",
+    "sources/SOURCE_LEDGER.json": "ff158ba53472c00a76ca2a45fc3e3091f104a8f4c079f2e04e7753df9f79a6ac",
+    "sources/raw/acoustic_fetch_exa.json": "59c2009089317b5117a7b148b2ff61e73fd552beadbd705471b58611e3f4bacc",
+    "sources/raw/end_constants_exa.json": "0b51b4dc7456f9e3abce924f1487caa4b4b9625e86968a28182dd327b11baee6",
+    "sources/raw/end_primary_fetch_exa.json": "44275ecc9e135725ee6db2ed8f11531971f3670252083082dee1807ed7eb13b0",
+    "sources/raw/linear_exa.json": "82599dbdcabb94632515bf6830e1586508bf7513a7e96d3c196a1ffc981ca3f2",
+    "sources/raw/radiation_exa.json": "8e843d811167c2395f3a8123f4c3209202683ec0c91c0d69683c7fbd162ae0f0",
+    "sources/raw/webster_exa.json": "136e31ee9a5a87aa510e1da2289e9dace904ca927c52a706d1cf8278feaae043"
+  },
+  "commands": {
+    "pilot": "env OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 /workspace/.venvs/rocket-c8/bin/python /workspace/rocket-planer/Valveless/C10_Operating_Envelope/01_engine_airflow/code/acoustic_study.py --stage pilot --out /workspace/rocket-planer/Valveless/C10_Operating_Envelope/01_engine_airflow/results/pilot_r0",
+    "campaign": "env OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 /workspace/.venvs/rocket-c8/bin/python /workspace/rocket-planer/Valveless/C10_Operating_Envelope/01_engine_airflow/code/acoustic_study.py --stage campaign --out /workspace/rocket-planer/Valveless/C10_Operating_Envelope/01_engine_airflow/results/campaign_r0"
+  },
+  "estimated_resources": {
+    "pilot_wall_s": 10,
+    "campaign_wall_s": 30,
+    "peak_memory_MiB": 200,
+    "disk_MiB": 5,
+    "CPU_threads": 1
+  },
+  "frozen_no_edit_until_root_finished": true
+}

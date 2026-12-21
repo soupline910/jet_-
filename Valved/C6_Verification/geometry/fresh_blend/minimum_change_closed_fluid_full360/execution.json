@@ -1,0 +1,30 @@
+{
+  "id": "valved::minimum_change::closed::fluid",
+  "command": [
+    "/usr/bin/blender",
+    "--background",
+    "--factory-startup",
+    "-t",
+    "1",
+    "--python-exit-code",
+    "1",
+    "--python",
+    "/workspace/rocket-planer/Turbojet/C6_Verification/geometry/blender_extract.py",
+    "--",
+    "--blend",
+    "/workspace/rocket-planer/Valved/C5_Integrated_Pulsejet/06_geometry/candidate/minimum_change/minimum_change_closed_fluid_full360.blend",
+    "--out",
+    "/workspace/rocket-planer/Valved/C6_Verification/geometry/fresh_blend/minimum_change_closed_fluid_full360",
+    "--source-unit-m",
+    "1.0",
+    "--bvh-audit"
+  ],
+  "execution": "COMPLETED",
+  "exit_code": 0,
+  "elapsed_s": 1.0161123189973296,
+  "engine": "Valved",
+  "output": "Valved/C6_Verification/geometry/fresh_blend/minimum_change_closed_fluid_full360",
+  "numerical": "NOT_ASSESSED",
+  "model_applicability": "UNDETERMINED",
+  "experimental_validation": "NOT_AVAILABLE"
+}

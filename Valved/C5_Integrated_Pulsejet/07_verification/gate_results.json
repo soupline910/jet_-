@@ -1,0 +1,233 @@
+{
+  "shared_sha256": "d630e9327610a5fa5f3f35a21a99c85a76565dac515d06cd6e14ccb84904b959",
+  "revision": "P5-R1",
+  "engine": "valved",
+  "verification_utc": "2026-10-23T00:34:30.444117+00:00",
+  "phase": "FINAL",
+  "gates": {
+    "predeclared_criteria": {
+      "status": "PASS",
+      "reason": "Scalar rtol1e-8/atol1e-9, acoustic energy1%, dimensions max0.1mm/0.1%, unmodified after outputs. Initial weaker draft archived and tightened before producer outputs.",
+      "evidence": "ACCEPTANCE_KO.md; predeclared_acceptance_v0_KO.md"
+    },
+    "frozen_shared_input": {
+      "status": "PASS",
+      "reason": "Current shared matches independently captured root freeze.",
+      "evidence": "frozen_input_contract.json; frozen_parameters_snapshot.json"
+    },
+    "preexisting_3204_files_preserved": {
+      "status": "PASS",
+      "reason": "All originally present files including untracked Turbojet C5 checked by content hash.",
+      "evidence": "preservation_check.json"
+    },
+    "baseline_saved_display_export": {
+      "status": "PASS",
+      "reason": "Fresh saved source reread, original mm scale, actual source-export membership and standard glTF basis conversion.",
+      "evidence": "baseline_geometry_audit.json; baseline_glb_audit.json"
+    },
+    "baseline_operating_wet_geometry": {
+      "status": "FAIL",
+      "reason": "Original source has half-cut display walls and bore steps; Valved additionally35mm unsealed cassette span/5mm axis shift. This FAIL concerns the unchanged conceptual source.",
+      "evidence": "baseline_geometry_audit.json"
+    },
+    "primary_source_locators_and_limits": {
+      "status": "PASS",
+      "reason": "Direct primary excerpts/page/section/figure and conditions preserved; abstract-only Saito and incomplete publisher sections explicitly restricted.",
+      "evidence": "SOURCE_AUDIT_KO.md; sources/"
+    },
+    "manufacturer_property_reference_conditions": {
+      "status": "PASS",
+      "reason": "Official Alleima20C/reference-temperature properties and OutokumpuTable13 EN1.4307 RT/400C columns read independently; no hot allowable or lot qualification.",
+      "evidence": "material_source_audit.json; SOURCE_AUDIT_KO.md"
+    },
+    "measured_flame_phase_transfer": {
+      "status": "INSUFFICIENT",
+      "reason": "No same-candidate measured heat-release/pressure/flame transfer response. Literature phase not transplanted.",
+      "evidence": "SOURCE_AUDIT_KO.md"
+    },
+    "saved_full360_cold_geometry": {
+      "status": "PASS",
+      "reason": "Independently reread world triangles; closed positive wet components, state-specific topology, actual section areas, gas-metal/stop Boolean screen. Shared Manifold3D kernel disclosed.",
+      "evidence": "geometry_replay.json; saved_geometry/"
+    },
+    "GLB_membership_units_coordinates": {
+      "status": "PASS",
+      "reason": "Exact node membership and independently parsed glTF metres/Y-up transformed to Blender Z-up; bidirectional saved-vertex distances.",
+      "evidence": "geometry_replay.json"
+    },
+    "six_ports_reed_state_and_cold_stop": {
+      "status": "PASS",
+      "reason": "Port corners R40.607881mm within41mm bore: minimum0.392119mm cold radial margin; prescribed first-mode lifted/closed surfaces, no stop penetration.",
+      "evidence": "geometry_replay.json"
+    },
+    "acoustic_producer_version": {
+      "status": "PASS",
+      "reason": "Producer outputs match current frozen inputs and actual model code. V historical closed-at-chamber-front state archived; current retains19.25mm downstream pocket at physical seat.",
+      "evidence": "acoustic_replay.json"
+    },
+    "acoustic_open_independent_arithmetic": {
+      "status": "PASS",
+      "reason": "Physical generalized eigenproblem, damped state eigenvalues, eliminated-pressure harmonic response and raw per-step storage/loss/mass replay; no primary imports.",
+      "evidence": "acoustic_replay.json"
+    },
+    "acoustic_open_energy_and_linear_mass": {
+      "status": "PASS",
+      "reason": "E=.5ΣCp²+.5ΣMQ²; mass proxy includes entropy correction under imposed heat; acoustic rho0Q is not mean gas transport.",
+      "evidence": "acoustic_replay.json"
+    },
+    "acoustic_closed_independent_arithmetic": {
+      "status": "PASS",
+      "reason": "Physical generalized eigenproblem, damped state eigenvalues, eliminated-pressure harmonic response and raw per-step storage/loss/mass replay; no primary imports.",
+      "evidence": "acoustic_replay.json"
+    },
+    "acoustic_closed_energy_and_linear_mass": {
+      "status": "PASS",
+      "reason": "E=.5ΣCp²+.5ΣMQ²; mass proxy includes entropy correction under imposed heat; acoustic rho0Q is not mean gas transport.",
+      "evidence": "acoustic_replay.json"
+    },
+    "same_boundary_acoustic_variant_comparison": {
+      "status": "PASS",
+      "reason": "Baseline_proxy/minimum_change/acoustic_layout share frozen ambient, zero meanQ,100Pa/.05m initial pulse and loss/radiation definitions. Baseline full-wall/connection completion and borrowed closed-seat proxy remain explicit conditional assumptions.",
+      "evidence": "frozen_parameters_snapshot.json; acoustic_replay.json"
+    },
+    "acoustic_sensitivity_arithmetic": {
+      "status": "PASS",
+      "reason": "72 one-at-a-time rows independently reconstructed; no confidence interval or measurement calibration.",
+      "evidence": "acoustic_replay.json"
+    },
+    "acoustic_grid_time_refinement": {
+      "status": "PASS",
+      "reason": "36 rows; same boundary, frequency2%,phase5deg,amplitude5% gates. Fine auxiliary keeps endpoint fields only, explicitly scoped. No CFD GCI inferred.",
+      "evidence": "acoustic_replay.json"
+    },
+    "forced_heat_Rayleigh_energy_replay": {
+      "status": "PASS",
+      "reason": "Imposed q prime source and pressure correlation independently replayed from all-cell/all-face states. Positive phase driving is conditional and must exceed losses; not a flame loop.",
+      "evidence": "acoustic_replay.json"
+    },
+    "chemical_thermal_scalar_arithmetic": {
+      "status": "PASS",
+      "reason": "39426 comparisons including independent inner-temperature wall roots, chemical partition, phase, D2 and thermal penetration. Explicit incompatible heat-source pairings retained.",
+      "evidence": "thermal_replay.json; thermal_scalar_checks.csv"
+    },
+    "thermal_producer_version": {
+      "status": "PASS",
+      "reason": "Numeric CSV equality and producer code hash are separate checks; current code provenance required.",
+      "evidence": "thermal_replay.json"
+    },
+    "straight_barrel_support_arithmetic": {
+      "status": "PASS",
+      "reason": "180 exact thick-cylinder/equilibrium and series spring support checks; no curved-bend/hot-weld/stability validation.",
+      "evidence": "structure_replay.json; structure_scalar_checks.csv"
+    },
+    "thin_wall_5percent_approximation": {
+      "status": "FAIL",
+      "reason": "Worst thin-wall hoop approximation relative error 5.060991%; exact Lame calculation used separately. Threshold remains5%.",
+      "evidence": "structure_replay.json"
+    },
+    "reed_producer_version": {
+      "status": "PASS",
+      "reason": "Current C actual input/code/shared hashes match producer manifest; consumed one-way trace provenance checked separately.",
+      "evidence": "reed_replay.json"
+    },
+    "reed_modal_work_impact_and_signed_transport": {
+      "status": "PASS",
+      "reason": "21 raw traces; closed-form exact mode integrals and matrix-exponential segments/10-point quadrature independently reconstruct displacement, damping, impact pre/post energy, signed mass and enthalpy.",
+      "evidence": "reed_replay.json"
+    },
+    "reed_time_refinement": {
+      "status": "PASS",
+      "reason": "Independently compared raw same-forcing RMS tip, retained inflow/backflow, contact energy and phase projections; producer2% metric gate and F5%/5deg remain fixed.",
+      "evidence": "reed_refinement_replay.json"
+    },
+    "reed_linear_geometry_at_benchmark": {
+      "status": "FAIL",
+      "reason": "Producer predeclared linear-mode tip/L<=0.05; benchmark reaches about0.10. Work arithmetic pass does not establish small-deformation validity.",
+      "evidence": "reed_replay.json"
+    },
+    "actual_seat_pressure_oneway_handoff": {
+      "status": "PASS",
+      "reason": "Actual upstream/downstream seat pressures passed to C; independently checked used metadata fields and exact trace bytes.",
+      "evidence": "oneway_coupling_audit.json"
+    },
+    "two_way_mass_work_swept_volume_FSI": {
+      "status": "INSUFFICIENT",
+      "reason": "Independent C/A gross signed-throughput ratio 0.000473846517, relative L2 flow mismatch 1.00000684. No feedback closure; effective piston swept volume is not actual whole-leaf CAD swept volume (independent whole-leaf/port modal-area ratio1.533671792).",
+      "evidence": "oneway_coupling_audit.json; reed_replay.json"
+    },
+    "CFD_raw_arithmetic": {
+      "status": "PASS",
+      "reason": "Independent ASCII mesh/fields and every saved snapshot; signed phi/storage/energy/conduction/normal-viscous-work replay. Completed 4/4 cases.",
+      "evidence": "cfd_replay.json; *_cfd_independent_history.csv"
+    },
+    "CFD_mass_conservation": {
+      "status": "PASS",
+      "reason": "Gross transient mass<=0.5%; separately final-half-window<=1%. Completed 4/4 cases.",
+      "evidence": "cfd_replay.json; *_cfd_independent_history.csv"
+    },
+    "CFD_total_energy_conservation": {
+      "status": "PASS",
+      "reason": "Conventional total-energy residual / gross enthalpy<=1%; separate from acoustic energy. Completed 4/4 cases.",
+      "evidence": "cfd_replay.json; *_cfd_independent_history.csv"
+    },
+    "CFD_gauge_acoustic_energy": {
+      "status": "FAIL",
+      "reason": "Ambient-subtracted E−h0M storage+flux / initial acoustic energy<=1%; no tolerance relaxation. Completed 4/4 cases.",
+      "evidence": "cfd_replay.json; *_cfd_independent_history.csv"
+    },
+    "CFD_actual_boundary_mesh_properties": {
+      "status": "PASS",
+      "reason": "Actual0 p/T/U mouth/wall types and values, stationary sleeve/wedge stations/volume, Cp/R/mu/Pr/endTime/dt match frozen cold contract.",
+      "evidence": "cfd_contract_replay.json"
+    },
+    "CFD_initial_Gaussian_perturbation_strict_arithmetic": {
+      "status": "FAIL",
+      "reason": "Ideal unrounded Gaussian versus saved .14g absolute-pressure serialization: About5e-9Pa serialization/binary quantization exceeds1e-9Pa absolute floor for some near-zero perturbations. Strict ideal comparison FAIL retained; actual .14g serialization contract separately checked, no tolerance relaxation.",
+      "evidence": "cfd_contract_replay.json"
+    },
+    "CFD_raw_pressure_and_finite_window_refinement": {
+      "status": "PASS",
+      "reason": "Raw-p chamber averages; fixed20ms RMS and100Hz projection changes<=5% amplitude/5deg. Only1–2 low-frequency cycles; no precise mode/decay/GCI claim.",
+      "evidence": "cfd_refinement_replay.json"
+    },
+    "CFD_full_CAD_physics_correspondence": {
+      "status": "INSUFFICIENT",
+      "reason": "Cold surrogate straightens U and replaces actual port/reed geometry by fixed-open sleeve; only minimum_change is simulated, so no baseline/new-variant CFD performance ranking. Its mesh is not saved full CAD or reacting engine.",
+      "evidence": "cfd_contract_replay.json; geometry_replay.json"
+    },
+    "CFD_grid_time_GCI": {
+      "status": "INSUFFICIENT",
+      "reason": "No independently established three-grid asymptotic converged regime that also passes acoustic-scale energy gate. A small residual or visually similar cold trace is insufficient.",
+      "evidence": "cfd_replay.json"
+    },
+    "self_excitation_and_hot_cycle": {
+      "status": "INSUFFICIENT",
+      "reason": "No measured flame response or self-consistent heat/valve/gas feedback; forced cold/heat response is not self-excitation.",
+      "evidence": "SOURCE_AUDIT_KO.md; report_KO.md"
+    },
+    "mean_thrust": {
+      "status": "INSUFFICIENT",
+      "reason": "No reacting full control-volume momentum balance/validated mean inflow or thrust measurement.",
+      "evidence": "SOURCE_AUDIT_KO.md; report_KO.md"
+    },
+    "hot_fatigue_and_life": {
+      "status": "INSUFFICIENT",
+      "reason": "No actual metal/reed temperature/load spectrum/impact-material fatigue/creep/weld evidence.",
+      "evidence": "SOURCE_AUDIT_KO.md; report_KO.md"
+    },
+    "bench_validation": {
+      "status": "INSUFFICIENT",
+      "reason": "No same-candidate calibrated physical pressure/flow/phase/thrust/temperature/endurance measurements.",
+      "evidence": "SOURCE_AUDIT_KO.md; report_KO.md"
+    },
+    "historical_mission_and_budget": {
+      "status": "INSUFFICIENT",
+      "reason": "30kg,15m/s,600s,500kKRW are historical unconfirmed targets, not current acceptance.",
+      "evidence": "SOURCE_AUDIT_KO.md; report_KO.md"
+    }
+  },
+  "operating_or_manufacturing_release": "INSUFFICIENT",
+  "independent_author_scope": "F owns verification only; no primary model/geometry/source input authored or changed",
+  "actual_agent_model_setting": "GPT-6.1-sol / max requested by parent; physical validation does not depend on model setting",
+  "shared_numerical_assumptions": "Same gas/material/scenario assumptions and NumPy/SciPy/Blender; Boolean intersection uses shared Manifold3D library, not an independent geometry kernel."
+}

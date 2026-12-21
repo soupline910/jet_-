@@ -1,0 +1,65 @@
+{
+  "schema": "C6-independent-Valved-oneway-storage-v1",
+  "utc": "2026-10-23T15:40:33.999140+00:00",
+  "four_statuses": {
+    "execution": "COMPLETED",
+    "numerical": "INSUFFICIENT",
+    "model_applicability": "CONDITIONAL",
+    "experimental_validation": "NOT_AVAILABLE"
+  },
+  "threshold": null,
+  "historical_coupling_FAIL_preserved": true,
+  "n_saved": 12001,
+  "window_s": [
+    0.0,
+    0.12000000000000001
+  ],
+  "network_gross_kg": 2.8166944443517808e-05,
+  "reed_gross_kg": 1.3346808523973687e-08,
+  "reed_to_network_gross_ratio": 0.0004738465171732623,
+  "relative_L2_flow_mismatch": 1.0000068359191088,
+  "cell_mass_storage_change_kg": -1.891546402459034e-11,
+  "cell_integrated_outward_mass_kg": 1.8915464024559396e-11,
+  "cell_mass_residual_kg": -3.0944955962579477e-23,
+  "cell_initial_acoustic_energy_J": 0.0,
+  "cell_acoustic_energy_change_J": 5.421380597370722e-10,
+  "cell_outward_pressure_work_J": -1.5552538136756025e-07,
+  "cell_acoustic_loss_J": 1.5498324330782817e-07,
+  "cell_energy_residual_J": 5.0027883447207114e-21,
+  "gross_interface_work_J": 0.0005233848109964545,
+  "provenance": [
+    {
+      "path": "Valved/C5_Integrated_Pulsejet/shared/parameters.json",
+      "sha256": "d630e9327610a5fa5f3f35a21a99c85a76565dac515d06cd6e14ccb84904b959",
+      "bytes": 26830,
+      "original_raw_manifest_match": null
+    },
+    {
+      "path": "Valved/C5_Integrated_Pulsejet/02_system/results/minimum_change__fixed_open__mesh.json",
+      "sha256": "d75149a38e1e59831c06f5c62dd7a760f2f13505a939bd685e4d928d6d3b3e04",
+      "bytes": 103898,
+      "original_raw_manifest_match": null
+    },
+    {
+      "path": "Valved/C5_Integrated_Pulsejet/02_system/results/minimum_change__fixed_open.npz",
+      "sha256": "2a4b0e760ed851859061fb4e72e0803533dfd07810247215ac3be814bbe6435e",
+      "bytes": 21034373,
+      "original_raw_manifest_match": true
+    },
+    {
+      "path": "Valved/C5_Integrated_Pulsejet/04_valve_structure/results/network_oneway_baseline_dt10us.csv",
+      "sha256": "6e45876db7b0da9a0f6658d2c8fccbb1c801cbc61bebf43bbadc474692ea13c2",
+      "bytes": 5584545,
+      "original_raw_manifest_match": null
+    }
+  ],
+  "code_sha256": "6f6c4ae0952569d0d8a69dee970d65b4f9293d8da5b1f93c8e76662042ad6f2c",
+  "contract_sha256": "e22152b4b89a00b3f5a4237446801ca99e35c463347f0a1270ee5476efc27902",
+  "parser": "ZIP NPY header + 256-row chunks, required columns only; no full-array np.load",
+  "process_max_rss_KiB": 54684,
+  "limits": [
+    "Seat cell is linear acoustic compliance plus assigned half-inertance storage, not thermodynamic total-energy valve or resolved FSI.",
+    "Different upstream/downstream port fluxes are balanced by explicit storage; identical shared-interface exchanges still use equal/opposite signs.",
+    "No acceptance threshold declared for the storage illustration; tiny arithmetic residuals do not justify engineering PASS or experimental validation."
+  ]
+}

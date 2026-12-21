@@ -1,0 +1,39 @@
+{
+  "definition": "C=integral(pprime*exp(-i*2*pi*100*t))dt/window; one-sided projected amplitude=2*abs(C)",
+  "previous_v1": "existing C6 finite_window_diagnostics real/imag columns before this correction were2*C; preserved byte-unchanged. Phase/RMS and relative amplitude/phase changes unaffected.",
+  "threshold_change": false,
+  "numerical_engineering_PASS": false,
+  "code_sha256": "58be28da3d3ca7e5610ab9d935a101c8413ba7103484c040e71dd4bf8886aaa5",
+  "outputs": [
+    {
+      "source": "Valved/C6_Verification/postprocess/coarse_raw_replay.csv",
+      "source_sha256": "476f1567eff00a341f83c2e522b6274296c257e7d02a64a6d027db785555b3aa",
+      "output": "Valved/C6_Verification/postprocess/finite_window_contract_consistent_v2.csv",
+      "output_sha256": "f5e1d58222fb93ca09157bffce492a1f6732ed2df7b7527feecbacd4a4482061"
+    },
+    {
+      "source": "Valved/C6_Verification/postprocess/dt_half/coarse_raw_replay.csv",
+      "source_sha256": "79c97e7841ed8ab2ff007efff8421e605d33210325a52d9833ec01fa6c131bf1",
+      "output": "Valved/C6_Verification/postprocess/dt_half/finite_window_contract_consistent_v2.csv",
+      "output_sha256": "f7628809efacb0f8de0360e5385508e7af81c37cb1071633a62b39266b414983"
+    },
+    {
+      "source": "Valved/C6_Verification/postprocess/exact_coarse/coarse_raw_replay.csv",
+      "source_sha256": "11a5e12b6ebb4c7ebe703aeefc426943e81e1b96f25afcdfa7fa9bca7513bf79",
+      "output": "Valved/C6_Verification/postprocess/exact_coarse/finite_window_contract_consistent_v2.csv",
+      "output_sha256": "f5e1d58222fb93ca09157bffce492a1f6732ed2df7b7527feecbacd4a4482061"
+    },
+    {
+      "source": "Valved/C6_Verification/postprocess/outer8/coarse_raw_replay.csv",
+      "source_sha256": "934cf8ee673949353b50bdc14538af25bd9126ba25a771acf644e03456624c3b",
+      "output": "Valved/C6_Verification/postprocess/outer8/finite_window_contract_consistent_v2.csv",
+      "output_sha256": "5e5b8800541c9f1d2d5ae6c6a1c696ab2a4a1e8eaf6b2e8c34eca73a12dbad5b"
+    },
+    {
+      "source": "Valved/C6_Verification/postprocess/source_h_form_v2/coarse_raw_replay.csv",
+      "source_sha256": "38e8799857ddb4db117a621b05837e7ea62b262b26274b28aaf366add09b26bf",
+      "output": "Valved/C6_Verification/postprocess/source_h_form_v2/finite_window_contract_consistent_v2.csv",
+      "output_sha256": "f5e1d58222fb93ca09157bffce492a1f6732ed2df7b7527feecbacd4a4482061"
+    }
+  ]
+}

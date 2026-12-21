@@ -1,0 +1,1039 @@
+{
+  "schema": "C7_drawing_dimensions_v1",
+  "units": "mm unless specified",
+  "master_path": "../01_parameters/master.json",
+  "master_sha256": "8ca402aa73bad6076f3a043d9ae8d182d15407c93b94ac2c8b6397743f480146",
+  "dimensions": [
+    {
+      "id": "D-P001-L",
+      "part": "P001",
+      "description_KO": "축방향 순길이",
+      "value": 300.0,
+      "unit": "mm",
+      "master_refs": [
+        "gaspath.chamber.x0_mm",
+        "gaspath.chamber.x1_mm"
+      ],
+      "formula": "x1-x0",
+      "status": "NOMINAL_NOT_MEASURED",
+      "master_sha256": "8ca402aa73bad6076f3a043d9ae8d182d15407c93b94ac2c8b6397743f480146"
+    },
+    {
+      "id": "D-P001-X0",
+      "part": "P001",
+      "description_KO": "시작 조립 X",
+      "value": 170.0,
+      "unit": "mm",
+      "master_refs": [
+        "gaspath.chamber.x0_mm"
+      ],
+      "formula": null,
+      "status": "NOMINAL_NOT_MEASURED",
+      "master_sha256": "8ca402aa73bad6076f3a043d9ae8d182d15407c93b94ac2c8b6397743f480146"
+    },
+    {
+      "id": "D-P001-X1",
+      "part": "P001",
+      "description_KO": "끝 조립 X",
+      "value": 470.0,
+      "unit": "mm",
+      "master_refs": [
+        "gaspath.chamber.x1_mm"
+      ],
+      "formula": null,
+      "status": "NOMINAL_NOT_MEASURED",
+      "master_sha256": "8ca402aa73bad6076f3a043d9ae8d182d15407c93b94ac2c8b6397743f480146"
+    },
+    {
+      "id": "D-P001-WRAP",
+      "part": "P001",
+      "description_KO": "기하 중립면 전개 둘레",
+      "value": 356.5707661824415,
+      "unit": "mm",
+      "master_refs": [
+        "gaspath.chamber.inner_diameter_mm",
+        "fabrication.wall_nominal_mm",
+        "fabrication.neutral_fraction"
+      ],
+      "formula": "pi*(ID+2*K*t)",
+      "status": "NOMINAL_NOT_MEASURED",
+      "master_sha256": "8ca402aa73bad6076f3a043d9ae8d182d15407c93b94ac2c8b6397743f480146"
+    },
+    {
+      "id": "D-P001-BLANK-L",
+      "part": "P001",
+      "description_KO": "트림 포함 축방향 블랭크",
+      "value": 306.0,
+      "unit": "mm",
+      "master_refs": [
+        "gaspath.chamber",
+        "fabrication.trim_allowance_mm"
+      ],
+      "formula": "L+2*a",
+      "status": "NOMINAL_NOT_MEASURED",
+      "master_sha256": "8ca402aa73bad6076f3a043d9ae8d182d15407c93b94ac2c8b6397743f480146"
+    },
+    {
+      "id": "D-P001-BLANK-W",
+      "part": "P001",
+      "description_KO": "트림 포함 둘레방향 블랭크",
+      "value": 362.5707661824415,
+      "unit": "mm",
+      "master_refs": [
+        "gaspath.chamber",
+        "fabrication.trim_allowance_mm"
+      ],
+      "formula": "pi*(ID+2*K*t)+2*a",
+      "status": "NOMINAL_NOT_MEASURED",
+      "master_sha256": "8ca402aa73bad6076f3a043d9ae8d182d15407c93b94ac2c8b6397743f480146"
+    },
+    {
+      "id": "D-P001-ID",
+      "part": "P001",
+      "description_KO": "내경",
+      "value": 112.0,
+      "unit": "mm",
+      "master_refs": [
+        "gaspath.chamber.inner_diameter_mm"
+      ],
+      "formula": null,
+      "status": "NOMINAL_NOT_MEASURED",
+      "master_sha256": "8ca402aa73bad6076f3a043d9ae8d182d15407c93b94ac2c8b6397743f480146"
+    },
+    {
+      "id": "D-P001-OD",
+      "part": "P001",
+      "description_KO": "외경",
+      "value": 115.0,
+      "unit": "mm",
+      "master_refs": [
+        "gaspath.chamber.inner_diameter_mm",
+        "fabrication.wall_nominal_mm"
+      ],
+      "formula": "ID+2*t",
+      "status": "NOMINAL_NOT_MEASURED",
+      "master_sha256": "8ca402aa73bad6076f3a043d9ae8d182d15407c93b94ac2c8b6397743f480146"
+    },
+    {
+      "id": "D-P001-T",
+      "part": "P001",
+      "description_KO": "명목 법선 판두께",
+      "value": 1.5,
+      "unit": "mm",
+      "master_refs": [
+        "fabrication.wall_nominal_mm"
+      ],
+      "formula": null,
+      "status": "PROPOSED_STOCK_NOT_STRUCTURAL_MINIMUM",
+      "master_sha256": "8ca402aa73bad6076f3a043d9ae8d182d15407c93b94ac2c8b6397743f480146"
+    },
+    {
+      "id": "D-P002-L",
+      "part": "P002",
+      "description_KO": "축방향 순길이",
+      "value": 45.0,
+      "unit": "mm",
+      "master_refs": [
+        "gaspath.rear_transition.x0_mm",
+        "gaspath.rear_transition.x1_mm"
+      ],
+      "formula": "x1-x0",
+      "status": "NOMINAL_NOT_MEASURED",
+      "master_sha256": "8ca402aa73bad6076f3a043d9ae8d182d15407c93b94ac2c8b6397743f480146"
+    },
+    {
+      "id": "D-P002-X0",
+      "part": "P002",
+      "description_KO": "시작 조립 X",
+      "value": 125.0,
+      "unit": "mm",
+      "master_refs": [
+        "gaspath.rear_transition.x0_mm"
+      ],
+      "formula": null,
+      "status": "NOMINAL_NOT_MEASURED",
+      "master_sha256": "8ca402aa73bad6076f3a043d9ae8d182d15407c93b94ac2c8b6397743f480146"
+    },
+    {
+      "id": "D-P002-X1",
+      "part": "P002",
+      "description_KO": "끝 조립 X",
+      "value": 170.0,
+      "unit": "mm",
+      "master_refs": [
+        "gaspath.rear_transition.x1_mm"
+      ],
+      "formula": null,
+      "status": "NOMINAL_NOT_MEASURED",
+      "master_sha256": "8ca402aa73bad6076f3a043d9ae8d182d15407c93b94ac2c8b6397743f480146"
+    },
+    {
+      "id": "D-P002-S",
+      "part": "P002",
+      "description_KO": "내면 모선 길이",
+      "value": 52.22307918918608,
+      "unit": "mm",
+      "master_refs": [
+        "gaspath.rear_transition",
+        "fabrication.wall_nominal_mm",
+        "fabrication.neutral_fraction"
+      ],
+      "formula": "hypot(L,delta_inner_radius)",
+      "status": "NOMINAL_NOT_MEASURED",
+      "master_sha256": "8ca402aa73bad6076f3a043d9ae8d182d15407c93b94ac2c8b6397743f480146"
+    },
+    {
+      "id": "D-P002-DR",
+      "part": "P002",
+      "description_KO": "법선두께의 반경방향 증가",
+      "value": 1.7407693063062024,
+      "unit": "mm",
+      "master_refs": [
+        "gaspath.rear_transition",
+        "fabrication.wall_nominal_mm",
+        "fabrication.neutral_fraction"
+      ],
+      "formula": "t*sqrt(1+(dr/dx)^2)",
+      "status": "NOMINAL_NOT_MEASURED",
+      "master_sha256": "8ca402aa73bad6076f3a043d9ae8d182d15407c93b94ac2c8b6397743f480146"
+    },
+    {
+      "id": "D-P002-STEP",
+      "part": "P002",
+      "description_KO": "콘-원통 외면 반경 단차",
+      "value": 0.2407693063062024,
+      "unit": "mm",
+      "master_refs": [
+        "gaspath.rear_transition",
+        "fabrication.wall_nominal_mm",
+        "fabrication.neutral_fraction"
+      ],
+      "formula": "radial_increment-t",
+      "status": "NOMINAL_NOT_MEASURED",
+      "master_sha256": "8ca402aa73bad6076f3a043d9ae8d182d15407c93b94ac2c8b6397743f480146"
+    },
+    {
+      "id": "D-P002-RIN",
+      "part": "P002",
+      "description_KO": "전개 섹터 안쪽 반경",
+      "value": 59.8503774621757,
+      "unit": "mm",
+      "master_refs": [
+        "gaspath.rear_transition",
+        "fabrication.wall_nominal_mm",
+        "fabrication.neutral_fraction"
+      ],
+      "formula": "r_mid_small*slant/abs(dr)",
+      "status": "NOMINAL_NOT_MEASURED",
+      "master_sha256": "8ca402aa73bad6076f3a043d9ae8d182d15407c93b94ac2c8b6397743f480146"
+    },
+    {
+      "id": "D-P002-ROUT",
+      "part": "P002",
+      "description_KO": "전개 섹터 바깥쪽 반경",
+      "value": 112.0734566513618,
+      "unit": "mm",
+      "master_refs": [
+        "gaspath.rear_transition",
+        "fabrication.wall_nominal_mm",
+        "fabrication.neutral_fraction"
+      ],
+      "formula": "r_mid_large*slant/abs(dr)",
+      "status": "NOMINAL_NOT_MEASURED",
+      "master_sha256": "8ca402aa73bad6076f3a043d9ae8d182d15407c93b94ac2c8b6397743f480146"
+    },
+    {
+      "id": "D-P002-THETA",
+      "part": "P002",
+      "description_KO": "전개 섹터 중심각",
+      "value": 182.67785331921723,
+      "unit": "deg",
+      "master_refs": [
+        "gaspath.rear_transition",
+        "fabrication.wall_nominal_mm",
+        "fabrication.neutral_fraction"
+      ],
+      "formula": "360*abs(dr)/slant",
+      "status": "NOMINAL_NOT_MEASURED",
+      "master_sha256": "8ca402aa73bad6076f3a043d9ae8d182d15407c93b94ac2c8b6397743f480146"
+    },
+    {
+      "id": "D-P002-ID0",
+      "part": "P002",
+      "description_KO": "X0 내경",
+      "value": 59.0,
+      "unit": "mm",
+      "master_refs": [
+        "gaspath.rear_transition.inner_diameter_x0_mm"
+      ],
+      "formula": null,
+      "status": "NOMINAL_NOT_MEASURED",
+      "master_sha256": "8ca402aa73bad6076f3a043d9ae8d182d15407c93b94ac2c8b6397743f480146"
+    },
+    {
+      "id": "D-P002-OD0",
+      "part": "P002",
+      "description_KO": "X0 끝면 외경",
+      "value": 62.481538612612404,
+      "unit": "mm",
+      "master_refs": [
+        "gaspath.rear_transition",
+        "fabrication.wall_nominal_mm"
+      ],
+      "formula": "ID+2*t*sqrt(1+k*k)",
+      "status": "NOMINAL_NOT_MEASURED",
+      "master_sha256": "8ca402aa73bad6076f3a043d9ae8d182d15407c93b94ac2c8b6397743f480146"
+    },
+    {
+      "id": "D-P002-ID1",
+      "part": "P002",
+      "description_KO": "X1 내경",
+      "value": 112.0,
+      "unit": "mm",
+      "master_refs": [
+        "gaspath.rear_transition.inner_diameter_x1_mm"
+      ],
+      "formula": null,
+      "status": "NOMINAL_NOT_MEASURED",
+      "master_sha256": "8ca402aa73bad6076f3a043d9ae8d182d15407c93b94ac2c8b6397743f480146"
+    },
+    {
+      "id": "D-P002-OD1",
+      "part": "P002",
+      "description_KO": "X1 끝면 외경",
+      "value": 115.48153861261241,
+      "unit": "mm",
+      "master_refs": [
+        "gaspath.rear_transition",
+        "fabrication.wall_nominal_mm"
+      ],
+      "formula": "ID+2*t*sqrt(1+k*k)",
+      "status": "NOMINAL_NOT_MEASURED",
+      "master_sha256": "8ca402aa73bad6076f3a043d9ae8d182d15407c93b94ac2c8b6397743f480146"
+    },
+    {
+      "id": "D-P002-T",
+      "part": "P002",
+      "description_KO": "명목 법선 판두께",
+      "value": 1.5,
+      "unit": "mm",
+      "master_refs": [
+        "fabrication.wall_nominal_mm"
+      ],
+      "formula": null,
+      "status": "PROPOSED_STOCK_NOT_STRUCTURAL_MINIMUM",
+      "master_sha256": "8ca402aa73bad6076f3a043d9ae8d182d15407c93b94ac2c8b6397743f480146"
+    },
+    {
+      "id": "D-P003-CLR",
+      "part": "P003",
+      "description_KO": "曲管 중심선 반경",
+      "value": 90.0,
+      "unit": "mm",
+      "master_refs": [
+        "gaspath.return_bend.centerline_radius_mm"
+      ],
+      "formula": null,
+      "status": "NOMINAL_NOT_MEASURED",
+      "master_sha256": "8ca402aa73bad6076f3a043d9ae8d182d15407c93b94ac2c8b6397743f480146"
+    },
+    {
+      "id": "D-P003-ANG",
+      "part": "P003",
+      "description_KO": "곡관 굽힘각",
+      "value": 180.0,
+      "unit": "deg",
+      "master_refs": [
+        "gaspath.return_bend.angle_deg"
+      ],
+      "formula": null,
+      "status": "NOMINAL_NOT_MEASURED",
+      "master_sha256": "8ca402aa73bad6076f3a043d9ae8d182d15407c93b94ac2c8b6397743f480146"
+    },
+    {
+      "id": "D-P003-SPAN",
+      "part": "P003",
+      "description_KO": "다리 중심 간격",
+      "value": 180.0,
+      "unit": "mm",
+      "master_refs": [
+        "gaspath.return_bend.centerline_radius_mm"
+      ],
+      "formula": "2*CLR",
+      "status": "NOMINAL_NOT_MEASURED",
+      "master_sha256": "8ca402aa73bad6076f3a043d9ae8d182d15407c93b94ac2c8b6397743f480146"
+    },
+    {
+      "id": "D-P003-ARC",
+      "part": "P003",
+      "description_KO": "완성 중심선 호길이",
+      "value": 282.7433388230814,
+      "unit": "mm",
+      "master_refs": [
+        "gaspath.return_bend.centerline_radius_mm",
+        "gaspath.return_bend.angle_deg"
+      ],
+      "formula": "CLR*angle_rad",
+      "status": "NOMINAL_NOT_MEASURED",
+      "master_sha256": "8ca402aa73bad6076f3a043d9ae8d182d15407c93b94ac2c8b6397743f480146"
+    },
+    {
+      "id": "D-P003-ID",
+      "part": "P003",
+      "description_KO": "내경",
+      "value": 59.0,
+      "unit": "mm",
+      "master_refs": [
+        "gaspath.return_bend.inner_diameter_mm"
+      ],
+      "formula": null,
+      "status": "NOMINAL_NOT_MEASURED",
+      "master_sha256": "8ca402aa73bad6076f3a043d9ae8d182d15407c93b94ac2c8b6397743f480146"
+    },
+    {
+      "id": "D-P003-OD",
+      "part": "P003",
+      "description_KO": "외경",
+      "value": 62.0,
+      "unit": "mm",
+      "master_refs": [
+        "gaspath.return_bend.inner_diameter_mm",
+        "fabrication.wall_nominal_mm"
+      ],
+      "formula": "ID+2*t",
+      "status": "NOMINAL_NOT_MEASURED",
+      "master_sha256": "8ca402aa73bad6076f3a043d9ae8d182d15407c93b94ac2c8b6397743f480146"
+    },
+    {
+      "id": "D-P003-T",
+      "part": "P003",
+      "description_KO": "명목 법선 판두께",
+      "value": 1.5,
+      "unit": "mm",
+      "master_refs": [
+        "fabrication.wall_nominal_mm"
+      ],
+      "formula": null,
+      "status": "PROPOSED_STOCK_NOT_STRUCTURAL_MINIMUM",
+      "master_sha256": "8ca402aa73bad6076f3a043d9ae8d182d15407c93b94ac2c8b6397743f480146"
+    },
+    {
+      "id": "D-P004-L",
+      "part": "P004",
+      "description_KO": "축방향 순길이",
+      "value": 1275.0,
+      "unit": "mm",
+      "master_refs": [
+        "gaspath.tail.x0_mm",
+        "gaspath.tail.x1_mm"
+      ],
+      "formula": "x1-x0",
+      "status": "NOMINAL_NOT_MEASURED",
+      "master_sha256": "8ca402aa73bad6076f3a043d9ae8d182d15407c93b94ac2c8b6397743f480146"
+    },
+    {
+      "id": "D-P004-X0",
+      "part": "P004",
+      "description_KO": "시작 조립 X",
+      "value": 125.0,
+      "unit": "mm",
+      "master_refs": [
+        "gaspath.tail.x0_mm"
+      ],
+      "formula": null,
+      "status": "NOMINAL_NOT_MEASURED",
+      "master_sha256": "8ca402aa73bad6076f3a043d9ae8d182d15407c93b94ac2c8b6397743f480146"
+    },
+    {
+      "id": "D-P004-X1",
+      "part": "P004",
+      "description_KO": "끝 조립 X",
+      "value": 1400.0,
+      "unit": "mm",
+      "master_refs": [
+        "gaspath.tail.x1_mm"
+      ],
+      "formula": null,
+      "status": "NOMINAL_NOT_MEASURED",
+      "master_sha256": "8ca402aa73bad6076f3a043d9ae8d182d15407c93b94ac2c8b6397743f480146"
+    },
+    {
+      "id": "D-P004-WRAP",
+      "part": "P004",
+      "description_KO": "기하 중립면 전개 둘레",
+      "value": 190.0663555421825,
+      "unit": "mm",
+      "master_refs": [
+        "gaspath.tail.inner_diameter_mm",
+        "fabrication.wall_nominal_mm",
+        "fabrication.neutral_fraction"
+      ],
+      "formula": "pi*(ID+2*K*t)",
+      "status": "NOMINAL_NOT_MEASURED",
+      "master_sha256": "8ca402aa73bad6076f3a043d9ae8d182d15407c93b94ac2c8b6397743f480146"
+    },
+    {
+      "id": "D-P004-BLANK-L",
+      "part": "P004",
+      "description_KO": "트림 포함 축방향 블랭크",
+      "value": 1281.0,
+      "unit": "mm",
+      "master_refs": [
+        "gaspath.tail",
+        "fabrication.trim_allowance_mm"
+      ],
+      "formula": "L+2*a",
+      "status": "NOMINAL_NOT_MEASURED",
+      "master_sha256": "8ca402aa73bad6076f3a043d9ae8d182d15407c93b94ac2c8b6397743f480146"
+    },
+    {
+      "id": "D-P004-BLANK-W",
+      "part": "P004",
+      "description_KO": "트림 포함 둘레방향 블랭크",
+      "value": 196.0663555421825,
+      "unit": "mm",
+      "master_refs": [
+        "gaspath.tail",
+        "fabrication.trim_allowance_mm"
+      ],
+      "formula": "pi*(ID+2*K*t)+2*a",
+      "status": "NOMINAL_NOT_MEASURED",
+      "master_sha256": "8ca402aa73bad6076f3a043d9ae8d182d15407c93b94ac2c8b6397743f480146"
+    },
+    {
+      "id": "D-P004-ID",
+      "part": "P004",
+      "description_KO": "내경",
+      "value": 59.0,
+      "unit": "mm",
+      "master_refs": [
+        "gaspath.tail.inner_diameter_mm"
+      ],
+      "formula": null,
+      "status": "NOMINAL_NOT_MEASURED",
+      "master_sha256": "8ca402aa73bad6076f3a043d9ae8d182d15407c93b94ac2c8b6397743f480146"
+    },
+    {
+      "id": "D-P004-OD",
+      "part": "P004",
+      "description_KO": "외경",
+      "value": 62.0,
+      "unit": "mm",
+      "master_refs": [
+        "gaspath.tail.inner_diameter_mm",
+        "fabrication.wall_nominal_mm"
+      ],
+      "formula": "ID+2*t",
+      "status": "NOMINAL_NOT_MEASURED",
+      "master_sha256": "8ca402aa73bad6076f3a043d9ae8d182d15407c93b94ac2c8b6397743f480146"
+    },
+    {
+      "id": "D-P004-T",
+      "part": "P004",
+      "description_KO": "명목 법선 판두께",
+      "value": 1.5,
+      "unit": "mm",
+      "master_refs": [
+        "fabrication.wall_nominal_mm"
+      ],
+      "formula": null,
+      "status": "PROPOSED_STOCK_NOT_STRUCTURAL_MINIMUM",
+      "master_sha256": "8ca402aa73bad6076f3a043d9ae8d182d15407c93b94ac2c8b6397743f480146"
+    },
+    {
+      "id": "D-P005-L",
+      "part": "P005",
+      "description_KO": "축방향 순길이",
+      "value": 70.0,
+      "unit": "mm",
+      "master_refs": [
+        "gaspath.intake_transition.x0_mm",
+        "gaspath.intake_transition.x1_mm"
+      ],
+      "formula": "x1-x0",
+      "status": "NOMINAL_NOT_MEASURED",
+      "master_sha256": "8ca402aa73bad6076f3a043d9ae8d182d15407c93b94ac2c8b6397743f480146"
+    },
+    {
+      "id": "D-P005-X0",
+      "part": "P005",
+      "description_KO": "시작 조립 X",
+      "value": 470.0,
+      "unit": "mm",
+      "master_refs": [
+        "gaspath.intake_transition.x0_mm"
+      ],
+      "formula": null,
+      "status": "NOMINAL_NOT_MEASURED",
+      "master_sha256": "8ca402aa73bad6076f3a043d9ae8d182d15407c93b94ac2c8b6397743f480146"
+    },
+    {
+      "id": "D-P005-X1",
+      "part": "P005",
+      "description_KO": "끝 조립 X",
+      "value": 540.0,
+      "unit": "mm",
+      "master_refs": [
+        "gaspath.intake_transition.x1_mm"
+      ],
+      "formula": null,
+      "status": "NOMINAL_NOT_MEASURED",
+      "master_sha256": "8ca402aa73bad6076f3a043d9ae8d182d15407c93b94ac2c8b6397743f480146"
+    },
+    {
+      "id": "D-P005-S",
+      "part": "P005",
+      "description_KO": "내면 모선 길이",
+      "value": 78.94460082868238,
+      "unit": "mm",
+      "master_refs": [
+        "gaspath.intake_transition",
+        "fabrication.wall_nominal_mm",
+        "fabrication.neutral_fraction"
+      ],
+      "formula": "hypot(L,delta_inner_radius)",
+      "status": "NOMINAL_NOT_MEASURED",
+      "master_sha256": "8ca402aa73bad6076f3a043d9ae8d182d15407c93b94ac2c8b6397743f480146"
+    },
+    {
+      "id": "D-P005-DR",
+      "part": "P005",
+      "description_KO": "법선두께의 반경방향 증가",
+      "value": 1.6916700177574797,
+      "unit": "mm",
+      "master_refs": [
+        "gaspath.intake_transition",
+        "fabrication.wall_nominal_mm",
+        "fabrication.neutral_fraction"
+      ],
+      "formula": "t*sqrt(1+(dr/dx)^2)",
+      "status": "NOMINAL_NOT_MEASURED",
+      "master_sha256": "8ca402aa73bad6076f3a043d9ae8d182d15407c93b94ac2c8b6397743f480146"
+    },
+    {
+      "id": "D-P005-STEP",
+      "part": "P005",
+      "description_KO": "콘-원통 외면 반경 단차",
+      "value": 0.19167001775747972,
+      "unit": "mm",
+      "master_refs": [
+        "gaspath.intake_transition",
+        "fabrication.wall_nominal_mm",
+        "fabrication.neutral_fraction"
+      ],
+      "formula": "radial_increment-t",
+      "status": "NOMINAL_NOT_MEASURED",
+      "master_sha256": "8ca402aa73bad6076f3a043d9ae8d182d15407c93b94ac2c8b6397743f480146"
+    },
+    {
+      "id": "D-P005-RIN",
+      "part": "P005",
+      "description_KO": "전개 섹터 안쪽 반경",
+      "value": 44.00531022745653,
+      "unit": "mm",
+      "master_refs": [
+        "gaspath.intake_transition",
+        "fabrication.wall_nominal_mm",
+        "fabrication.neutral_fraction"
+      ],
+      "formula": "r_mid_small*slant/abs(dr)",
+      "status": "NOMINAL_NOT_MEASURED",
+      "master_sha256": "8ca402aa73bad6076f3a043d9ae8d182d15407c93b94ac2c8b6397743f480146"
+    },
+    {
+      "id": "D-P005-ROUT",
+      "part": "P005",
+      "description_KO": "전개 섹터 바깥쪽 반경",
+      "value": 122.94991105613892,
+      "unit": "mm",
+      "master_refs": [
+        "gaspath.intake_transition",
+        "fabrication.wall_nominal_mm",
+        "fabrication.neutral_fraction"
+      ],
+      "formula": "r_mid_large*slant/abs(dr)",
+      "status": "NOMINAL_NOT_MEASURED",
+      "master_sha256": "8ca402aa73bad6076f3a043d9ae8d182d15407c93b94ac2c8b6397743f480146"
+    },
+    {
+      "id": "D-P005-THETA",
+      "part": "P005",
+      "description_KO": "전개 섹터 중심각",
+      "value": 166.44583495348976,
+      "unit": "deg",
+      "master_refs": [
+        "gaspath.intake_transition",
+        "fabrication.wall_nominal_mm",
+        "fabrication.neutral_fraction"
+      ],
+      "formula": "360*abs(dr)/slant",
+      "status": "NOMINAL_NOT_MEASURED",
+      "master_sha256": "8ca402aa73bad6076f3a043d9ae8d182d15407c93b94ac2c8b6397743f480146"
+    },
+    {
+      "id": "D-P005-ID0",
+      "part": "P005",
+      "description_KO": "X0 내경",
+      "value": 112.0,
+      "unit": "mm",
+      "master_refs": [
+        "gaspath.intake_transition.inner_diameter_x0_mm"
+      ],
+      "formula": null,
+      "status": "NOMINAL_NOT_MEASURED",
+      "master_sha256": "8ca402aa73bad6076f3a043d9ae8d182d15407c93b94ac2c8b6397743f480146"
+    },
+    {
+      "id": "D-P005-OD0",
+      "part": "P005",
+      "description_KO": "X0 끝면 외경",
+      "value": 115.38334003551496,
+      "unit": "mm",
+      "master_refs": [
+        "gaspath.intake_transition",
+        "fabrication.wall_nominal_mm"
+      ],
+      "formula": "ID+2*t*sqrt(1+k*k)",
+      "status": "NOMINAL_NOT_MEASURED",
+      "master_sha256": "8ca402aa73bad6076f3a043d9ae8d182d15407c93b94ac2c8b6397743f480146"
+    },
+    {
+      "id": "D-P005-ID1",
+      "part": "P005",
+      "description_KO": "X1 내경",
+      "value": 39.0,
+      "unit": "mm",
+      "master_refs": [
+        "gaspath.intake_transition.inner_diameter_x1_mm"
+      ],
+      "formula": null,
+      "status": "NOMINAL_NOT_MEASURED",
+      "master_sha256": "8ca402aa73bad6076f3a043d9ae8d182d15407c93b94ac2c8b6397743f480146"
+    },
+    {
+      "id": "D-P005-OD1",
+      "part": "P005",
+      "description_KO": "X1 끝면 외경",
+      "value": 42.38334003551496,
+      "unit": "mm",
+      "master_refs": [
+        "gaspath.intake_transition",
+        "fabrication.wall_nominal_mm"
+      ],
+      "formula": "ID+2*t*sqrt(1+k*k)",
+      "status": "NOMINAL_NOT_MEASURED",
+      "master_sha256": "8ca402aa73bad6076f3a043d9ae8d182d15407c93b94ac2c8b6397743f480146"
+    },
+    {
+      "id": "D-P005-T",
+      "part": "P005",
+      "description_KO": "명목 법선 판두께",
+      "value": 1.5,
+      "unit": "mm",
+      "master_refs": [
+        "fabrication.wall_nominal_mm"
+      ],
+      "formula": null,
+      "status": "PROPOSED_STOCK_NOT_STRUCTURAL_MINIMUM",
+      "master_sha256": "8ca402aa73bad6076f3a043d9ae8d182d15407c93b94ac2c8b6397743f480146"
+    },
+    {
+      "id": "D-P006-L",
+      "part": "P006",
+      "description_KO": "축방향 순길이",
+      "value": 180.0,
+      "unit": "mm",
+      "master_refs": [
+        "gaspath.intake_straight.x0_mm",
+        "gaspath.intake_straight.x1_mm"
+      ],
+      "formula": "x1-x0",
+      "status": "NOMINAL_NOT_MEASURED",
+      "master_sha256": "8ca402aa73bad6076f3a043d9ae8d182d15407c93b94ac2c8b6397743f480146"
+    },
+    {
+      "id": "D-P006-X0",
+      "part": "P006",
+      "description_KO": "시작 조립 X",
+      "value": 540.0,
+      "unit": "mm",
+      "master_refs": [
+        "gaspath.intake_straight.x0_mm"
+      ],
+      "formula": null,
+      "status": "NOMINAL_NOT_MEASURED",
+      "master_sha256": "8ca402aa73bad6076f3a043d9ae8d182d15407c93b94ac2c8b6397743f480146"
+    },
+    {
+      "id": "D-P006-X1",
+      "part": "P006",
+      "description_KO": "끝 조립 X",
+      "value": 720.0,
+      "unit": "mm",
+      "master_refs": [
+        "gaspath.intake_straight.x1_mm"
+      ],
+      "formula": null,
+      "status": "NOMINAL_NOT_MEASURED",
+      "master_sha256": "8ca402aa73bad6076f3a043d9ae8d182d15407c93b94ac2c8b6397743f480146"
+    },
+    {
+      "id": "D-P006-WRAP",
+      "part": "P006",
+      "description_KO": "기하 중립면 전개 둘레",
+      "value": 127.23450247038662,
+      "unit": "mm",
+      "master_refs": [
+        "gaspath.intake_straight.inner_diameter_mm",
+        "fabrication.wall_nominal_mm",
+        "fabrication.neutral_fraction"
+      ],
+      "formula": "pi*(ID+2*K*t)",
+      "status": "NOMINAL_NOT_MEASURED",
+      "master_sha256": "8ca402aa73bad6076f3a043d9ae8d182d15407c93b94ac2c8b6397743f480146"
+    },
+    {
+      "id": "D-P006-BLANK-L",
+      "part": "P006",
+      "description_KO": "트림 포함 축방향 블랭크",
+      "value": 186.0,
+      "unit": "mm",
+      "master_refs": [
+        "gaspath.intake_straight",
+        "fabrication.trim_allowance_mm"
+      ],
+      "formula": "L+2*a",
+      "status": "NOMINAL_NOT_MEASURED",
+      "master_sha256": "8ca402aa73bad6076f3a043d9ae8d182d15407c93b94ac2c8b6397743f480146"
+    },
+    {
+      "id": "D-P006-BLANK-W",
+      "part": "P006",
+      "description_KO": "트림 포함 둘레방향 블랭크",
+      "value": 133.23450247038662,
+      "unit": "mm",
+      "master_refs": [
+        "gaspath.intake_straight",
+        "fabrication.trim_allowance_mm"
+      ],
+      "formula": "pi*(ID+2*K*t)+2*a",
+      "status": "NOMINAL_NOT_MEASURED",
+      "master_sha256": "8ca402aa73bad6076f3a043d9ae8d182d15407c93b94ac2c8b6397743f480146"
+    },
+    {
+      "id": "D-P006-ID",
+      "part": "P006",
+      "description_KO": "내경",
+      "value": 39.0,
+      "unit": "mm",
+      "master_refs": [
+        "gaspath.intake_straight.inner_diameter_mm"
+      ],
+      "formula": null,
+      "status": "NOMINAL_NOT_MEASURED",
+      "master_sha256": "8ca402aa73bad6076f3a043d9ae8d182d15407c93b94ac2c8b6397743f480146"
+    },
+    {
+      "id": "D-P006-OD",
+      "part": "P006",
+      "description_KO": "외경",
+      "value": 42.0,
+      "unit": "mm",
+      "master_refs": [
+        "gaspath.intake_straight.inner_diameter_mm",
+        "fabrication.wall_nominal_mm"
+      ],
+      "formula": "ID+2*t",
+      "status": "NOMINAL_NOT_MEASURED",
+      "master_sha256": "8ca402aa73bad6076f3a043d9ae8d182d15407c93b94ac2c8b6397743f480146"
+    },
+    {
+      "id": "D-P006-T",
+      "part": "P006",
+      "description_KO": "명목 법선 판두께",
+      "value": 1.5,
+      "unit": "mm",
+      "master_refs": [
+        "fabrication.wall_nominal_mm"
+      ],
+      "formula": null,
+      "status": "PROPOSED_STOCK_NOT_STRUCTURAL_MINIMUM",
+      "master_sha256": "8ca402aa73bad6076f3a043d9ae8d182d15407c93b94ac2c8b6397743f480146"
+    },
+    {
+      "id": "D-SVC-axis_x_mm",
+      "part": "P007/P008",
+      "description_KO": "axis_x_mm",
+      "value": 245.0,
+      "unit": "mm",
+      "master_refs": [
+        "service_interface.axis_x_mm"
+      ],
+      "formula": null,
+      "status": "NOMINAL_GEOMETRY_ATTACHMENT_SEAL_HOLD",
+      "master_sha256": "8ca402aa73bad6076f3a043d9ae8d182d15407c93b94ac2c8b6397743f480146"
+    },
+    {
+      "id": "D-SVC-axis_y_mm",
+      "part": "P007/P008",
+      "description_KO": "axis_y_mm",
+      "value": -90.0,
+      "unit": "mm",
+      "master_refs": [
+        "service_interface.axis_y_mm"
+      ],
+      "formula": null,
+      "status": "NOMINAL_GEOMETRY_ATTACHMENT_SEAL_HOLD",
+      "master_sha256": "8ca402aa73bad6076f3a043d9ae8d182d15407c93b94ac2c8b6397743f480146"
+    },
+    {
+      "id": "D-SVC-tip_z_mm",
+      "part": "P007/P008",
+      "description_KO": "tip_z_mm",
+      "value": 254.0,
+      "unit": "mm",
+      "master_refs": [
+        "service_interface.tip_z_mm"
+      ],
+      "formula": null,
+      "status": "NOMINAL_GEOMETRY_ATTACHMENT_SEAL_HOLD",
+      "master_sha256": "8ca402aa73bad6076f3a043d9ae8d182d15407c93b94ac2c8b6397743f480146"
+    },
+    {
+      "id": "D-SVC-end_z_mm",
+      "part": "P007/P008",
+      "description_KO": "end_z_mm",
+      "value": 280.0,
+      "unit": "mm",
+      "master_refs": [
+        "service_interface.end_z_mm"
+      ],
+      "formula": null,
+      "status": "NOMINAL_GEOMETRY_ATTACHMENT_SEAL_HOLD",
+      "master_sha256": "8ca402aa73bad6076f3a043d9ae8d182d15407c93b94ac2c8b6397743f480146"
+    },
+    {
+      "id": "D-SVC-cap_z0_mm",
+      "part": "P007/P008",
+      "description_KO": "cap_z0_mm",
+      "value": 280.0,
+      "unit": "mm",
+      "master_refs": [
+        "service_interface.cap_z0_mm"
+      ],
+      "formula": null,
+      "status": "NOMINAL_GEOMETRY_ATTACHMENT_SEAL_HOLD",
+      "master_sha256": "8ca402aa73bad6076f3a043d9ae8d182d15407c93b94ac2c8b6397743f480146"
+    },
+    {
+      "id": "D-SVC-cap_z1_mm",
+      "part": "P007/P008",
+      "description_KO": "cap_z1_mm",
+      "value": 281.0,
+      "unit": "mm",
+      "master_refs": [
+        "service_interface.cap_z1_mm"
+      ],
+      "formula": null,
+      "status": "NOMINAL_GEOMETRY_ATTACHMENT_SEAL_HOLD",
+      "master_sha256": "8ca402aa73bad6076f3a043d9ae8d182d15407c93b94ac2c8b6397743f480146"
+    },
+    {
+      "id": "D-SVC-outer_diameter_mm",
+      "part": "P007/P008",
+      "description_KO": "outer_diameter_mm",
+      "value": 6.0,
+      "unit": "mm",
+      "master_refs": [
+        "service_interface.outer_diameter_mm"
+      ],
+      "formula": null,
+      "status": "NOMINAL_GEOMETRY_ATTACHMENT_SEAL_HOLD",
+      "master_sha256": "8ca402aa73bad6076f3a043d9ae8d182d15407c93b94ac2c8b6397743f480146"
+    },
+    {
+      "id": "D-SVC-inner_diameter_mm",
+      "part": "P007/P008",
+      "description_KO": "inner_diameter_mm",
+      "value": 3.0,
+      "unit": "mm",
+      "master_refs": [
+        "service_interface.inner_diameter_mm"
+      ],
+      "formula": null,
+      "status": "NOMINAL_GEOMETRY_ATTACHMENT_SEAL_HOLD",
+      "master_sha256": "8ca402aa73bad6076f3a043d9ae8d182d15407c93b94ac2c8b6397743f480146"
+    },
+    {
+      "id": "D-SVC-cap_diameter_mm",
+      "part": "P007/P008",
+      "description_KO": "cap_diameter_mm",
+      "value": 6.0,
+      "unit": "mm",
+      "master_refs": [
+        "service_interface.cap_diameter_mm"
+      ],
+      "formula": null,
+      "status": "NOMINAL_GEOMETRY_ATTACHMENT_SEAL_HOLD",
+      "master_sha256": "8ca402aa73bad6076f3a043d9ae8d182d15407c93b94ac2c8b6397743f480146"
+    },
+    {
+      "id": "D-SVC-nominal_chamber_hole_diameter_mm",
+      "part": "P007/P008",
+      "description_KO": "nominal_chamber_hole_diameter_mm",
+      "value": 6.0,
+      "unit": "mm",
+      "master_refs": [
+        "service_interface.nominal_chamber_hole_diameter_mm"
+      ],
+      "formula": null,
+      "status": "NOMINAL_GEOMETRY_ATTACHMENT_SEAL_HOLD",
+      "master_sha256": "8ca402aa73bad6076f3a043d9ae8d182d15407c93b94ac2c8b6397743f480146"
+    },
+    {
+      "id": "D-GA-X",
+      "part": "ASSEMBLY",
+      "description_KO": "총조립 x 외형범위",
+      "value": 1396.0,
+      "unit": "mm",
+      "master_refs": [
+        "gaspath",
+        "fabrication.wall_nominal_mm",
+        "service_interface"
+      ],
+      "formula": "max_bound-min_bound",
+      "status": "NOMINAL_NOT_MEASURED",
+      "master_sha256": "8ca402aa73bad6076f3a043d9ae8d182d15407c93b94ac2c8b6397743f480146"
+    },
+    {
+      "id": "D-GA-Y",
+      "part": "ASSEMBLY",
+      "description_KO": "총조립 y 외형범위",
+      "value": 268.7407693063062,
+      "unit": "mm",
+      "master_refs": [
+        "gaspath",
+        "fabrication.wall_nominal_mm",
+        "service_interface"
+      ],
+      "formula": "max_bound-min_bound",
+      "status": "NOMINAL_NOT_MEASURED",
+      "master_sha256": "8ca402aa73bad6076f3a043d9ae8d182d15407c93b94ac2c8b6397743f480146"
+    },
+    {
+      "id": "D-GA-Z",
+      "part": "ASSEMBLY",
+      "description_KO": "총조립 z 외형범위",
+      "value": 138.74076930630622,
+      "unit": "mm",
+      "master_refs": [
+        "gaspath",
+        "fabrication.wall_nominal_mm",
+        "service_interface"
+      ],
+      "formula": "max_bound-min_bound",
+      "status": "NOMINAL_NOT_MEASURED",
+      "master_sha256": "8ca402aa73bad6076f3a043d9ae8d182d15407c93b94ac2c8b6397743f480146"
+    }
+  ]
+}

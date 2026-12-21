@@ -1,0 +1,24 @@
+ERROR Draco mesh compression is not available because library could not be found at /usr/bin/4.3/python/lib/python3.13/site-packages/libextern_draco.so
+23:53:16 | INFO: Starting glTF 2.0 export
+23:53:16 | INFO: Extracting primitive: Actual_gas_component_1_closed_mesh
+23:53:16 | INFO: Primitives created: 1
+23:53:16 | INFO: Extracting primitive: Actual_gas_component_2_closed_mesh
+23:53:16 | INFO: Primitives created: 1
+23:53:16 | INFO: Finished glTF 2.0 export in 0.032217979431152344 s
+Traceback (most recent call last):
+  File "/workspace/rocket-planer/Valved/C5_Integrated_Pulsejet/06_geometry/tools/audit_export.py", line 78, in <module>
+    if __name__=='__main__':main()
+                            ~~~~^^
+  File "/workspace/rocket-planer/Valved/C5_Integrated_Pulsejet/06_geometry/tools/audit_export.py", line 67, in main
+    loops=section(objs,x);chosen=min(loops,key=lambda q:math.dist(q['centroid_yz_m'],[cy,c['z_m']]))
+  File "/workspace/rocket-planer/Valved/C5_Integrated_Pulsejet/06_geometry/tools/audit_export.py", line 36, in section
+    assert all(len(n)==2 for n in adjacency.values()),('unclosed_section',x,{str(k):len(v) for k,v in adjacency.items() if len(v)!=2})
+           ~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError: ('unclosed_section', 0.7675000000000001, {'(-2696106, 17304897)': 1, '(-2135885, 16466467)': 1, '(-1195102, 15803893)': 1, '(-1698123, 16088852)': 1, '(2696107, 17304897)': 1, '(-1814386, 16175078)': 1, '(2842283, 17713435)': 1, '(2324921, 20314388)': 1, '(2696107, 17304899)': 1, '(2634218, 19825955)': 1, '(-1061371, 15748499)': 1, '(-2800264, 17574917)': 1, '(1577768, 20991568)': 1, '(1577768, 20991567)': 1, '(2634218, 19825953)': 1, '(-1814387, 16175079)': 1, '(-1698123, 16088851)': 1, '(2941121, 18716951)': 1, '(1698123, 20911148)': 1, '(-2800265, 17574918)': 1, '(-2696107, 19695103)': 1, '(2926933, 18861003)': 1, '(2926933, 18861002)': 1, '(-2324921, 16685612)': 1, '(1698123, 20911150)': 1, '(-2696107, 17304897)': 1, '(-2233093, 16573720)': 1, '(-1195102, 15803894)': 1, '(2941121, 18716949)': 1, '(1814387, 20824921)': 1, '(2800265, 19425082)': 1, '(72375, 15551777)': 1, '(-2324921, 16685614)': 1, '(361003, 15573068)': 1, '(-1325954, 21134217)': 1, '(361003, 15573066)': 1, '(2800264, 19425084)': 1, '(2135886, 20533532)': 1, '(-1453612, 15934016)': 1, '(1195102, 21196106)': 1, '(-925082, 21300265)': 1, '(1814386, 20824923)': 1, '(2324921, 20314386)': 1, '(-1926279, 20733094)': 1, '(-1325954, 21134219)': 1, '(-2135886, 16466469)': 1, '(2233093, 20426281)': 1, '(-2233093, 16573721)': 1, '(72375, 15551776)': 1, '(1926279, 16266906)': 1, '(-2696107, 19695102)': 1, '(2233093, 20426279)': 1, '(-1577768, 16008432)': 1, '(1926280, 16266906)': 1, '(2842283, 17713434)': 1, '(1195102, 21196108)': 1, '(216950, 21441121)': 1, '(2135885, 20533532)': 1, '(-1061371, 15748501)': 1, '(-1926280, 20733093)': 1, '(216950, 21441120)': 1, '(2905694, 17995815)': 1, '(-2565983, 17046387)': 1, '(-925082, 21300264)': 1, '(-1453612, 15934017)': 1, '(2905694, 17995813)': 1, '(2696107, 19695103)': 1, '(-1577768, 16008434)': 1, '(-2565983, 17046389)': 1, '(2696106, 19695103)': 1})
+
+Error: script failed, file: '/workspace/rocket-planer/Valved/C5_Integrated_Pulsejet/06_geometry/tools/audit_export.py', exiting.
+
+Blender 4.3.2
+Read blend: "/workspace/rocket-planer/Valved/C5_Integrated_Pulsejet/06_geometry/candidate/minimum_change/minimum_change_closed_fluid_full360.blend"
+
+Blender quit

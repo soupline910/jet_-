@@ -1,0 +1,255 @@
+{
+  "baseline_commit": "4074f119b0a5ab248ac49bd7eab3a0234c9f9a41",
+  "parameters_path": "Valveless/C5_Integrated_Pulsejet/shared/parameters.json",
+  "parameters_sha256": "abb802ff587a17f38d548d365171625064bcc04f59b475b85d60a0306cccaafa",
+  "created_utc": "2026-10-23T15:28:56.249942+00:00",
+  "source_assumption_ledger": [
+    {
+      "id": "ambient",
+      "path": "system.ambient",
+      "classification": "ASSUMED_SCENARIO",
+      "value": {
+        "p0_Pa": 101325.0,
+        "T0_K": 293.15,
+        "R_J_kgK": 287.05,
+        "gamma": 1.4,
+        "cp_J_kgK": 1004.675,
+        "provenance": "design_choice_standard_cold_reference_not_site_measurement"
+      },
+      "measured": false,
+      "affected_QOI": [
+        "cold pressure/velocity/energy",
+        "network eigenvalues"
+      ]
+    },
+    {
+      "id": "candidate_identity",
+      "path": "candidates",
+      "classification": "DESIGN_VARIANT",
+      "value": [
+        "minimum_change",
+        "acoustic_layout",
+        "baseline_proxy"
+      ],
+      "measured": false,
+      "limit": "baseline_proxy remains reconstructed proxy; no promotion to original complete hardware"
+    },
+    {
+      "id": "fuel",
+      "path": "combustion_thermal.fuel",
+      "classification": "MISSING_INPUT + ASSUMED_SCENARIOS",
+      "value": {
+        "identity": null,
+        "identity_provenance": "unknown",
+        "LHV_J_kg_scenarios": [
+          42000000,
+          43000000,
+          44000000
+        ],
+        "density_kg_m3_scenarios": [
+          760,
+          800,
+          840
+        ],
+        "values_provenance": "choice: liquid hydrocarbon surrogate sensitivity; not actual fuel",
+        "dynamic_viscosity_Pa_s": null,
+        "kinematic_viscosity_m2_s": null,
+        "temperature_K": null,
+        "atomizer": {
+          "manufacturer": null,
+          "model": null,
+          "flow_pressure_curve": null,
+          "SMD_m": null,
+          "Dv90_m": null,
+          "spray_angle_deg": null
+        },
+        "mean_chemical_power_W_scenarios": [
+          1000,
+          5000,
+          10000
+        ],
+        "burn_fraction_scenarios": [
+          0.7,
+          0.9,
+          0.98
+        ],
+        "external_heat_fraction_of_released_scenarios": [
+          0,
+          0.1,
+          0.3
+        ]
+      },
+      "measured": false,
+      "affected_QOI": [
+        "chemistry",
+        "spray",
+        "flame anchoring/response",
+        "autonomous hot cycle",
+        "fuel consumption"
+      ]
+    },
+    {
+      "id": "wall",
+      "path": "combustion_thermal.thermal",
+      "classification": "ASSUMED_SCENARIO",
+      "value": {
+        "ambient_K": 293.15,
+        "local_gas_temperature_K_scenarios": [
+          900,
+          1300,
+          1700
+        ],
+        "gas_heat_transfer_W_m2K_scenarios": [
+          30,
+          100,
+          300
+        ],
+        "external_heat_transfer_W_m2K_scenarios": [
+          10,
+          25,
+          50
+        ],
+        "effective_hot_radiation_emissivity_scenarios": [
+          0.1,
+          0.3,
+          0.6
+        ],
+        "outer_emissivity": 0.6,
+        "material_k_W_mK": 15,
+        "material_rho_kg_m3": 8000,
+        "material_cp_J_kgK": 500,
+        "material_alpha_per_K": 1.7e-05,
+        "material_E_Pa": 200000000000,
+        "material_nu": 0.3,
+        "insulation_m_scenarios": [
+          0,
+          0.005,
+          0.01
+        ],
+        "insulation_k_W_mK": 0.1,
+        "property_provenance": "choice: constant-property diagnostic only; no certified wall alloy or hot allowable"
+      },
+      "measured": false,
+      "limit": "gas boundary T differs from solved metal T; generic constant wall properties are not material lot/hot allowables"
+    },
+    {
+      "id": "flame_response",
+      "path": "system.forced_heat_release",
+      "classification": "IMPOSED_FORCING_ASSUMPTION",
+      "value": {
+        "status": "separate_harmonic_small_signal_sensitivity_no_mean_combustion_or_feedback",
+        "amplitude_W": 10.0,
+        "phase_deg": [
+          -180.0,
+          -90.0,
+          0.0,
+          90.0,
+          180.0
+        ],
+        "frequency_ratio_to_passive_fundamental": [
+          0.8,
+          1.0,
+          1.2
+        ],
+        "cycles": 20,
+        "pressure_ratio_limit": 0.05
+      },
+      "measured": false,
+      "limit": "10W external harmonic response is not measured flame transfer function or mean fuel supply"
+    },
+    {
+      "id": "cold_geometry",
+      "path": "cold_cfd",
+      "classification": "NUMERICAL_SURROGATE",
+      "value": {
+        "geometry": "straightened_axisymmetric_fixed_open",
+        "selected_candidate": "minimum_change",
+        "excluded_physics": [
+          "combustion",
+          "spray",
+          "hot_walls",
+          "fuel_service_dead_leg",
+          "structural_motion",
+          "radiation",
+          "viscous_no_slip_wall_boundary_layer",
+          "true_U_curvature"
+        ]
+      },
+      "measured": false,
+      "limit": "actual U-bend/two-mouth radiation/deadleg excluded"
+    },
+    {
+      "id": "bench_validation",
+      "classification": "MISSING_MEASUREMENTS",
+      "value": null,
+      "measured": false,
+      "limit": "no same-candidate pressure/flow/heat/reed/thrust/endurance data acquired in this campaign"
+    },
+    {
+      "id": "historic_mission",
+      "path": "historical_targets",
+      "classification": "HISTORICAL_UNCONFIRMED",
+      "value": {
+        "total_mass_kg": 30,
+        "speed_m_s": 15,
+        "duration_s": 600,
+        "budget_KRW": 500000,
+        "status": "historical_not_reconfirmed_current_acceptance",
+        "missing": [
+          "acceleration_time",
+          "rolling_resistance",
+          "drag_area",
+          "budget_scope",
+          "test_site_conditions"
+        ]
+      },
+      "current_acceptance": null,
+      "limit": "no assumed acceleration time/drag; no speed-to-thrust conversion"
+    },
+    {
+      "id": "valve",
+      "path": "valve",
+      "classification": "NOT_APPLICABLE",
+      "value": {
+        "status": "not_present_in_valveless"
+      },
+      "limit": "C5 unresolved boilerplate reed/FSI rows do not apply to Valveless; original document preserved"
+    }
+  ],
+  "measurement_requests": [
+    {
+      "id": "cold_pressure_flow",
+      "same_candidate_conditions": "same complete actual gas path, ambient, temperature and specified valve state",
+      "observables": "synchronized chamber/each mouth pressure and signed bidirectional mass/volume transport; absolute/gauge reference and mouth normals",
+      "uncertainty": "static accuracy, dynamic gain/phase, channel time offset, bidirectional-flow calibration, sampling/filtering and frequency range",
+      "connects_QOI": "finite-window p/U, reflection/radiation, signed mass and energy/impulse; calibration and independent validation datasets separated"
+    },
+    {
+      "id": "fuel_injector",
+      "observables": "actual fuel composition/T/viscosity/LHV; injector manufacturer/model, pressure-flow law, droplet distribution/SMD/Dv90/spray angle, evaporation/wetting evidence",
+      "uncertainty": "fuel batch, pressure/flow calibration, distribution repeatability, mechanism validity domain",
+      "connects_QOI": "species/chemical/latent-heat conservation, ignition/flame time scales and mean fuel supply"
+    },
+    {
+      "id": "thermal",
+      "observables": "separate gas and metal temperatures, exterior heat transfer/radiation, actual wall/reed alloy and lot, supports/welds",
+      "uncertainty": "sensor thermal response/bias, surface emissivity, property temperature ranges",
+      "connects_QOI": "CHT, thermal drift, expansion/stress; no direct gas-T to metal-T mapping"
+    },
+    {
+      "id": "flame",
+      "observables": "same-geometry synchronized pressure and calibrated heat-release surrogate, mean fuel/air supply, forcing removal state",
+      "uncertainty": "proxy validity, response phase/gain, nonlinear saturation and initial-condition variability",
+      "connects_QOI": "autonomous growth/saturation and heat-loss balance; positive Rayleigh correlation alone insufficient"
+    }
+  ],
+  "actual_measurements_in_campaign": [],
+  "physical_test_execution": false,
+  "hot_branch": {
+    "execution": "MISSING_INPUT",
+    "numerical": "NOT_ASSESSED",
+    "model_applicability": "UNDETERMINED",
+    "experimental_validation": "NOT_AVAILABLE",
+    "reason": "actual fuel/injector/flame response/thermal boundaries absent; conditional scalar computations completed separately"
+  }
+}

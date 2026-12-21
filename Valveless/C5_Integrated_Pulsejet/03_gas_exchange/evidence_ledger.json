@@ -1,0 +1,107 @@
+{
+  "schema": "pulsejet_gas_exchange_evidence_v1",
+  "method": "Exa search/fetch connector; extracted primary text retained under evidence/raw_exa. Extracted text is not an archived original PDF or a calibrated dataset.",
+  "primary": [
+    {
+      "id": "P1",
+      "title": "Development and augmentation of intermittent thrust producing fluid flows",
+      "authors": "Raymond M. Lockwood",
+      "date": "1965-09-21",
+      "url": "https://patents.google.com/patent/US3206926A/en",
+      "document": "US3206926A",
+      "locator": "Description; two drawing sheets; intermittent nozzle/reverse-ingestion discussion",
+      "type": "original patent, not measured performance map",
+      "supports": "Intermittent aligned parallel discharge nozzles, reverse ingestion and a separate ejector/augmenter; historically cited by P2. Explicit U-shaped single-combustor architecture is attributed to P2, not confirmed in the retrieved P1 text.",
+      "does_not_support": "Our dimensions, measured port split, losses, efficiency, starting, thrust, or self-running"
+    },
+    {
+      "id": "P2",
+      "title": "Pulse jet engine",
+      "authors": "Raymond M. Lockwood; Edward L. Bennett; David A. Graber",
+      "date": "1969-08-26",
+      "url": "https://patents.google.com/patent/US3462955A/en",
+      "document": "US3462955A",
+      "locator": "Single drawing: chamber12, inlet13/15, transitions14/16, arcuate17, tail18/19; description paragraphs discussing reverse flow",
+      "type": "original patent, not measured map",
+      "supports": "Both mouths face the same direction; inlet as well as tail discharges; reverse flow can occur at both; nonuniform duct geometry intentionally matters",
+      "does_not_support": "Patent claims of superior performance, 60/40 split, example frequencies or geometric ratios as measured/calibrated data for this model"
+    },
+    {
+      "id": "P3",
+      "title": "High Speed Shadowgraph Visualization of the Unsteady Flow Phenomena in a Valveless Pulsejet Engine",
+      "authors": "C. Rajashekar; M. Janaki Rami Reddy; H. S. Raghukumar; J. J. Isaac",
+      "date": "2012-07",
+      "url": "http://nal-ir.nal.res.in/10656/1/PD-PR-1222.pdf",
+      "document": "NAL PD-PR-1222; 15th International Symposium on Flow Visualization",
+      "locator": "Experimental studies section; Fig4 pressure/FFT; Fig5 twin-beam layout; Fig7 frames7.2,7.8,7.12",
+      "type": "primary experimental report; full extracted text",
+      "supports": "Simultaneous qualitative visualization of inlet, tail exit and chamber: hot product expulsion through both at7.2, fresh inlet induction at7.8, ignition at7.12; phase must be resolved",
+      "applicability": "Rectangular hydrogen-fuelled inline engine766mm long; intake22x17mm and90/100mm; chamber60x76x76mm; tail25x17x500mm; pressure spectrum about250Hz on that engine",
+      "does_not_support": "Calibrated phase-resolved port mass-flow/velocity map, hydrocarbon U-engine timing, current performance. Shadowgraph measures density gradients and visible structures, not directly signed mass flow"
+    },
+    {
+      "id": "P4",
+      "title": "Comparison Between Numerically Simulated and Experimentally Measured Flowfield Quantities Behind a Pulsejet",
+      "authors": "Tao Geng; Daniel E. Paxson; Fei Zheng; Andrey V. Kuznetsov; William L. Roberts",
+      "date": "2008-10",
+      "url": "https://ntrs.nasa.gov/api/citations/20080045534/downloads/20080045534.pdf",
+      "landing_url": "https://ntrs.nasa.gov/citations/20080045534",
+      "doi": "10.2514/6.2008-5046",
+      "journal_extension_doi": "10.1007/s10494-010-9247-6",
+      "document": "NASA/TM-2008-215432 / AIAA2008-5046",
+      "locator": "Inlet sub-model; Figs4–7; phase-locked exhaust Fig9; Appendix fiber-optic reed sensor",
+      "type": "primary experimental/numerical comparison; full extracted text",
+      "supports": "Measured Fig6 reed timing lags pressure crossings; Fig9 phase-locked centerline PIV velocity at7 and210mm. Finite inlet inertia and reed dynamics alter phase; prescribed diode is insufficient",
+      "limitations": [
+        "Fig6 sensor explicitly uncalibrated: timing only, not calibrated lift.",
+        "Fig7 instantaneous inlet mass flow is simulated; negative inlet flow is explicitly prohibited for numerical stability.",
+        "Reported measured mean inlet mass flow is not a phase-resolved two-port measurement.",
+        "Fig9 experimental centerline value averages an approximately6mm span; numerical point value is different averaging.",
+        "PIV125us spacing and approximately300us trigger delay are reported; the paper applies that delay to simulation."
+      ],
+      "does_not_support": "Current reed bank coefficients, hot life, current mean exchange, throat performance, or a CFD correction factor"
+    }
+  ],
+  "supporting_not_calibration": [
+    {
+      "id": "S5",
+      "url": "https://doi.org/10.2514/6.2008-118",
+      "title": "Fluid Mechanics of Pulse Pressure-Gain Combustors",
+      "authors": "Sam Mason; Robert J. Miller; Mark Taylor",
+      "locator": "Abstract only available in this retrieval",
+      "supports": "Distinguishes flow transported inlet-to-exit from flow ingested then ejected without combustion; exchange and acoustic shuttle differ",
+      "limitations": "No full figures/numerical map inspected; not used to calibrate our model"
+    },
+    {
+      "id": "S6",
+      "url": "https://doi.org/10.2514/6.2008-120",
+      "title": "Improving the Performance of a Valveless Pulse Combustor Using Unsteady Fuel Injection",
+      "locator": "Abstract only available",
+      "supports": "Experiments are sensitive to fuel/pressure phase; cold passive acoustics cannot establish combustion gain",
+      "limitations": "No injection phase prescription transferred; no65% saving or optimal2/9cycle claimed for our engines"
+    },
+    {
+      "id": "S7",
+      "url": "https://doi.org/10.1016/j.expthermflusci.2006.06.005",
+      "title": "Experimental and numerical investigation of an8-cm valveless pulsejet",
+      "locator": "Bibliographic/abstract retrieval only",
+      "supports": "Relevant small scale literature lead",
+      "limitations": "No numerical calibration used; hydrogen and scale differ"
+    }
+  ],
+  "unavailable_primary": [
+    {
+      "title": "Summary Report on Investigation of Miniature Valveless Pulsejets",
+      "document": "Hiller ARD-307 / Army TRECOM TR-64-20 / AD0604028",
+      "url": "https://apps.dtic.mil/sti/tr/pdf/AD0604028.pdf",
+      "status": "Exa full PDF fetch CRAWL_TIMEOUT; abstract found, not used as a measured map"
+    },
+    {
+      "title": "Thrust Augmented Intermittent Jet Lift-Propulsion System",
+      "document": "AD0825218",
+      "url": "https://apps.dtic.mil/sti/tr/pdf/AD0825218.pdf",
+      "status": "Exa full PDF fetch CRAWL_LIVECRAWL_TIMEOUT; not used to calibrate"
+    }
+  ],
+  "unresolved_evidence_gap": "No calibrated simultaneous valveless inlet-and-tail phase-resolved signed mass-flow dataset for either proposed engine was retrieved. Qualitative NAL frames and valved exhaust PIV are explicitly distinguished."
+}

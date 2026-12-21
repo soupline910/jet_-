@@ -1,0 +1,91 @@
+{
+  "schema": "C8_published_catalog_air_curve_v1",
+  "source_id": "I01",
+  "purpose": "한 제조사 generic 공기 곡선과 모델을 비교하는 벤치마크. 운전점/품목 선정/실제 시편 교정 아님.",
+  "product_example": "O'Keefe B-60-SS",
+  "product_is_selected": false,
+  "manufacturer_url": "https://catalog.okeefecontrols.com/item/precision-metal-orifices-npt-connections/precision-metal-orifices-npt-hex-nipple/b-60-ss",
+  "extracted_text": "evidence/pages/okeefe_b60.md",
+  "source_section": "Air Flow at Pressure - Standard Liters Per Minute (SLPM)",
+  "source_status": "Generic",
+  "diameter_m": 0.001524,
+  "standard_temperature_K": 294.26111111111106,
+  "standard_absolute_pressure_Pa": 101352.9322095696,
+  "downstream_pressure_interpretation": "14.7 psia = atmosphere/standard outlet; current product standard condition and Technical Brief p2 example + p3 exhaust-to-atmosphere diagram. Disputed p3 rotameter sentence says 14.7 psig and is excluded.",
+  "gas": "air",
+  "manufacturer_air_composition": null,
+  "massflow_conversion_R_J_kg_K": null,
+  "pressure_axis": "gauge supply pressure; not chamber differential pressure under arbitrary backpressure",
+  "data": [
+    {
+      "supply_psig": 1,
+      "flow_SLPM": 11.2
+    },
+    {
+      "supply_psig": 5,
+      "flow_SLPM": 23.9
+    },
+    {
+      "supply_psig": 10,
+      "flow_SLPM": 32.2
+    },
+    {
+      "supply_psig": 15,
+      "flow_SLPM": 39
+    },
+    {
+      "supply_psig": 20,
+      "flow_SLPM": 45.9
+    },
+    {
+      "supply_psig": 25,
+      "flow_SLPM": 52.8
+    },
+    {
+      "supply_psig": 30,
+      "flow_SLPM": 59.7
+    },
+    {
+      "supply_psig": 40,
+      "flow_SLPM": 73.6
+    },
+    {
+      "supply_psig": 50,
+      "flow_SLPM": 87.4
+    },
+    {
+      "supply_psig": 60,
+      "flow_SLPM": 101
+    },
+    {
+      "supply_psig": 70,
+      "flow_SLPM": 115
+    },
+    {
+      "supply_psig": 80,
+      "flow_SLPM": 129
+    },
+    {
+      "supply_psig": 90,
+      "flow_SLPM": 143
+    },
+    {
+      "supply_psig": 100,
+      "flow_SLPM": 156
+    }
+  ],
+  "manufacturer_other_gas_approximation": {
+    "source_id": "I02",
+    "propane_specific_gravity_relative_to_air": 1.56,
+    "propane_volumetric_flow_multiplier": 0.8,
+    "reference": "70°F, 14.7 psia",
+    "caveat": "SG 기반 제조사 근사이며 실제 프로판 시편 교정/기체별 gamma 보증/Cd 이전이 아님."
+  },
+  "limitations": [
+    "No manufacturer-declared Cd or unit-specific uncertainty supplied.",
+    "The gas data is from Type B; actual assembly, seal, line length, backpressure and temperature change the installed characteristic.",
+    "Do not transfer fitted Cd to a different bore, drilled hole, manifold, fuel or transient hot operation.",
+    "Manufacturer did not state air composition. R=287.05 and gamma=1.4 engineering air or Cantera O2:N2=1:3.76 must be recorded separately; a small reference-gas mismatch remains.",
+    "Catalog data dates are mixed: Technical Brief copyright2021; chart images copyright2003; current online retrieval is not a new2026 flow test."
+  ]
+}

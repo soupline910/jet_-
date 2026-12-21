@@ -1,0 +1,63 @@
+{
+  "root_master_path": "Valveless/C7_Fabrication/01_parameters/master.json",
+  "root_master_sha256": "8ca402aa73bad6076f3a043d9ae8d182d15407c93b94ac2c8b6397743f480146",
+  "units": "mm",
+  "scale": "1:1 in DXF modelspace and SVG physical dimensions",
+  "layers": [
+    "NET_GEOMETRY",
+    "TRIM_ALLOWANCE",
+    "DIMENSIONS",
+    "TEXT"
+  ],
+  "status": "NOMINAL_REFERENCE_NOT_MACHINE_READY_UNTIL_STOCK_KERF_AND_WELD_COUPON_CONFIRMED",
+  "patterns": [
+    {
+      "part_id": "P001",
+      "name": "chamber",
+      "dxf": "patterns/chamber.dxf",
+      "svg": "patterns/chamber.svg",
+      "dimensions_ref": "geometric_developments.json#/parts/chamber",
+      "post_form_machining": "nominal diameter6 hole at master service-interface axis after forming; see P001 part drawing"
+    },
+    {
+      "part_id": "P002",
+      "name": "rear_cone",
+      "dxf": "patterns/rear_cone.dxf",
+      "svg": "patterns/rear_cone.svg",
+      "dimensions_ref": "geometric_developments.json#/parts/rear_cone",
+      "post_form_machining": null
+    },
+    {
+      "part_id": "P004",
+      "name": "tail",
+      "dxf": "patterns/tail.dxf",
+      "svg": "patterns/tail.svg",
+      "dimensions_ref": "geometric_developments.json#/parts/tail",
+      "post_form_machining": null
+    },
+    {
+      "part_id": "P005",
+      "name": "inlet_cone",
+      "dxf": "patterns/inlet_cone.dxf",
+      "svg": "patterns/inlet_cone.svg",
+      "dimensions_ref": "geometric_developments.json#/parts/inlet_cone",
+      "post_form_machining": null
+    },
+    {
+      "part_id": "P006",
+      "name": "inlet",
+      "dxf": "patterns/inlet.dxf",
+      "svg": "patterns/inlet.svg",
+      "dimensions_ref": "geometric_developments.json#/parts/inlet",
+      "post_form_machining": null
+    }
+  ],
+  "nondevelopable_part": {
+    "part_id": "P003",
+    "reason": "true torus cannot be flattened exactly without stretch; procure or form continuous bend"
+  },
+  "other_parts": {
+    "P007": "OD6 ID3 wall1.5 independently from its own OD/ID; lathe/verified tube process",
+    "P008": "OD6 axial1mm disk independently from its own end planes; permanent TIG edge-seal cold candidate, process qualification HOLD"
+  }
+}

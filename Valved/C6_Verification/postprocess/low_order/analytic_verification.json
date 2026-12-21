@@ -1,0 +1,83 @@
+{
+  "tests": [
+    {
+      "test": "uniform_tube_eigenfrequency",
+      "boundary": "open_open",
+      "cells": 25,
+      "numerical_Hz": 171.50309233105085,
+      "analytic_Hz": 171.61598883845292,
+      "relative_error": 0.000657843760165866,
+      "tolerance": 0.005,
+      "pass": true
+    },
+    {
+      "test": "uniform_tube_eigenfrequency",
+      "boundary": "closed_open",
+      "cells": 25,
+      "numerical_Hz": 85.79388026643096,
+      "analytic_Hz": 85.80799441922646,
+      "relative_error": 0.00016448528940726792,
+      "tolerance": 0.005,
+      "pass": true
+    },
+    {
+      "test": "uniform_tube_eigenfrequency",
+      "boundary": "open_open",
+      "cells": 50,
+      "numerical_Hz": 171.5877605328573,
+      "analytic_Hz": 171.61598883845292,
+      "relative_error": 0.00016448528943424634,
+      "tolerance": 0.005,
+      "pass": true
+    },
+    {
+      "test": "uniform_tube_eigenfrequency",
+      "boundary": "closed_open",
+      "cells": 50,
+      "numerical_Hz": 85.80446575044417,
+      "analytic_Hz": 85.80799441922646,
+      "relative_error": 4.112284416124545e-05,
+      "tolerance": 0.005,
+      "pass": true
+    },
+    {
+      "test": "uniform_tube_eigenfrequency",
+      "boundary": "open_open",
+      "cells": 100,
+      "numerical_Hz": 171.60893150088367,
+      "analytic_Hz": 171.61598883845292,
+      "relative_error": 4.112284418844592e-05,
+      "tolerance": 0.005,
+      "pass": true
+    },
+    {
+      "test": "uniform_tube_eigenfrequency",
+      "boundary": "closed_open",
+      "cells": 100,
+      "numerical_Hz": 85.8071122438374,
+      "analytic_Hz": 85.80799441922646,
+      "relative_error": 1.028080652665242e-05,
+      "tolerance": 0.005,
+      "pass": true
+    },
+    {
+      "test": "sealed_midpoint_energy",
+      "relative_error": 9.314771176605063e-14,
+      "tolerance": 1e-09,
+      "pass": true
+    },
+    {
+      "test": "sealed_linear_mass",
+      "relative_error": 4.329609494786774e-14,
+      "tolerance": 1e-09,
+      "pass": true
+    },
+    {
+      "test": "sealed_skew_symmetry",
+      "maximum_absolute": 0.0,
+      "pass": true
+    }
+  ],
+  "all_pass": true,
+  "scope": "Numerical/mathematical verification only, not physical validation"
+}

@@ -1,0 +1,901 @@
+{
+  "schema": "c7_independent_system_table_audit_v1",
+  "code_sha256": "6fbc139c44fa7e5e365ab26afb62007a9b0fabc0d9141391d11d70cf7196782f",
+  "inputs": [
+    {
+      "path": "Valveless/C5_Integrated_Pulsejet/shared/parameters.json",
+      "sha256": "abb802ff587a17f38d548d365171625064bcc04f59b475b85d60a0306cccaafa"
+    },
+    {
+      "path": "Valveless/C6_Verification/geometry/structure/material_support_load_ledger.json",
+      "sha256": "d3c7915228d5e62be786a2538dda8d5aac13c0a93b542ba981e1a3e58b0173cd"
+    },
+    {
+      "path": "Valveless/C7_Fabrication/05_systems/results/calculation_manifest.json",
+      "sha256": "d4f01cea3152105aea3d16fc5e873ceb6f7c3b4633dd68e513ffec1ff6f3fc7f"
+    },
+    {
+      "path": "Valveless/C7_Fabrication/05_systems/results/wall_capacity_sensitivity.csv",
+      "sha256": "20420d8a8b75c4a00e326c5e7eb8eb69ed0abc0587249bb3863b0e7eea7c482c"
+    },
+    {
+      "path": "Valveless/C7_Fabrication/05_systems/results/thermal_wall_sensitivity.csv",
+      "sha256": "0df7b74d5da9a8c54a18a7983c774afa5a021d6a5914dab3bbe7f573f2b81342"
+    },
+    {
+      "path": "Valveless/C7_Fabrication/05_systems/results/uniform_temperature_acoustic_check.csv",
+      "sha256": "fa668ed4497500f926116d19c6dd013db9b0b9f8c842e12777e4275d3a492d86"
+    },
+    {
+      "path": "Valveless/C7_Fabrication/05_systems/results/sourced_temperature_endpoint_free_expansion.csv",
+      "sha256": "1a6da7e6b0629ef4ad4d1e090890e504155f5e4e56cb0a91f6ea21b21b0c31c2"
+    }
+  ],
+  "independence": "No producer imports; independent algebra and direct substitution into heat balances",
+  "scope": "Specified nominal/scenario arithmetic only; no fuel, operating cycle, hot-material, fabrication or life acceptance",
+  "limits_source": "Predeclared NUM-10 arithmetic plus inherited C5 thermal residual/temperature tolerances",
+  "checks": [
+    {
+      "id": "manifest_inputs:Valveless/C5_Integrated_Pulsejet/shared/parameters.json",
+      "expected_sha256": "abb802ff587a17f38d548d365171625064bcc04f59b475b85d60a0306cccaafa",
+      "actual_sha256": "abb802ff587a17f38d548d365171625064bcc04f59b475b85d60a0306cccaafa",
+      "status": "PASS"
+    },
+    {
+      "id": "manifest_inputs:Valveless/C7_Fabrication/01_parameters/master.json",
+      "expected_sha256": "8ca402aa73bad6076f3a043d9ae8d182d15407c93b94ac2c8b6397743f480146",
+      "actual_sha256": "8ca402aa73bad6076f3a043d9ae8d182d15407c93b94ac2c8b6397743f480146",
+      "status": "PASS"
+    },
+    {
+      "id": "manifest_inputs:Valveless/C5_Integrated_Pulsejet/05_combustion_thermal/results/thermal_scenarios.csv",
+      "expected_sha256": "dee647270b99761926ccc3493d1ec1e43f4e3bce66c8b9c08745d19b052dc37b",
+      "actual_sha256": "dee647270b99761926ccc3493d1ec1e43f4e3bce66c8b9c08745d19b052dc37b",
+      "status": "PASS"
+    },
+    {
+      "id": "manifest_inputs:Valveless/C5_Integrated_Pulsejet/02_system/results/sensitivities.csv",
+      "expected_sha256": "d0c4f3ea41d3b7c3007a318610df336e523af43a9e9337a0f319262f78128931",
+      "actual_sha256": "d0c4f3ea41d3b7c3007a318610df336e523af43a9e9337a0f319262f78128931",
+      "status": "PASS"
+    },
+    {
+      "id": "manifest_inputs:Valveless/C7_Fabrication/05_systems/CALCULATION_PLAN_KO.md",
+      "expected_sha256": "143571c3535f87cd65951649249edb22fbf9f66f7924ebe547fa7d976f7e6903",
+      "actual_sha256": "143571c3535f87cd65951649249edb22fbf9f66f7924ebe547fa7d976f7e6903",
+      "status": "PASS"
+    },
+    {
+      "id": "manifest_inputs:Valveless/C7_Fabrication/05_systems/check_system_sensitivities.py",
+      "expected_sha256": "0a2ce455d20b4eb42ff722f3554459c437a92f75b97e7b59784f8b9019731dda",
+      "actual_sha256": "0a2ce455d20b4eb42ff722f3554459c437a92f75b97e7b59784f8b9019731dda",
+      "status": "PASS"
+    },
+    {
+      "id": "manifest_inputs:Valveless/C6_Verification/geometry/structure/material_support_load_ledger.json",
+      "expected_sha256": "d3c7915228d5e62be786a2538dda8d5aac13c0a93b542ba981e1a3e58b0173cd",
+      "actual_sha256": "d3c7915228d5e62be786a2538dda8d5aac13c0a93b542ba981e1a3e58b0173cd",
+      "status": "PASS"
+    },
+    {
+      "id": "manifest_inputs:Valveless/C5_Integrated_Pulsejet/04_valve_structure/results/source_confirmation/S3_table13_numbered_excerpt.txt",
+      "expected_sha256": "65d56a11bb502eae20c20ae8ff8b6d39c44376574ed72903abd3e4572d533341",
+      "actual_sha256": "65d56a11bb502eae20c20ae8ff8b6d39c44376574ed72903abd3e4572d533341",
+      "status": "PASS"
+    },
+    {
+      "id": "manifest_outputs:Valveless/C7_Fabrication/05_systems/results/geometry_screen.json",
+      "expected_sha256": "3c520725fe7f2ff93da8e18feddfcbfc9ad1412a3cbaa62a43caee296978a102",
+      "actual_sha256": "3c520725fe7f2ff93da8e18feddfcbfc9ad1412a3cbaa62a43caee296978a102",
+      "status": "PASS"
+    },
+    {
+      "id": "manifest_outputs:Valveless/C7_Fabrication/05_systems/results/ideal_gaspath_segments.csv",
+      "expected_sha256": "94b02702c538bbca2409be7826ebfa515e015b6eeed3548df555bec71f34cab9",
+      "actual_sha256": "94b02702c538bbca2409be7826ebfa515e015b6eeed3548df555bec71f34cab9",
+      "status": "PASS"
+    },
+    {
+      "id": "manifest_outputs:Valveless/C7_Fabrication/05_systems/results/sourced_temperature_endpoint_free_expansion.csv",
+      "expected_sha256": "1a6da7e6b0629ef4ad4d1e090890e504155f5e4e56cb0a91f6ea21b21b0c31c2",
+      "actual_sha256": "1a6da7e6b0629ef4ad4d1e090890e504155f5e4e56cb0a91f6ea21b21b0c31c2",
+      "status": "PASS"
+    },
+    {
+      "id": "manifest_outputs:Valveless/C7_Fabrication/05_systems/results/thermal_wall_sensitivity.csv",
+      "expected_sha256": "0df7b74d5da9a8c54a18a7983c774afa5a021d6a5914dab3bbe7f573f2b81342",
+      "actual_sha256": "0df7b74d5da9a8c54a18a7983c774afa5a021d6a5914dab3bbe7f573f2b81342",
+      "status": "PASS"
+    },
+    {
+      "id": "manifest_outputs:Valveless/C7_Fabrication/05_systems/results/uniform_temperature_acoustic_check.csv",
+      "expected_sha256": "fa668ed4497500f926116d19c6dd013db9b0b9f8c842e12777e4275d3a492d86",
+      "actual_sha256": "fa668ed4497500f926116d19c6dd013db9b0b9f8c842e12777e4275d3a492d86",
+      "status": "PASS"
+    },
+    {
+      "id": "manifest_outputs:Valveless/C7_Fabrication/05_systems/results/verification.json",
+      "expected_sha256": "5fc17080258d25075c9a7234677422ed681d77887b7626a5e67fd1ce111993e8",
+      "actual_sha256": "5fc17080258d25075c9a7234677422ed681d77887b7626a5e67fd1ce111993e8",
+      "status": "PASS"
+    },
+    {
+      "id": "manifest_outputs:Valveless/C7_Fabrication/05_systems/results/wall_capacity_sensitivity.csv",
+      "expected_sha256": "20420d8a8b75c4a00e326c5e7eb8eb69ed0abc0587249bb3863b0e7eea7c482c",
+      "actual_sha256": "20420d8a8b75c4a00e326c5e7eb8eb69ed0abc0587249bb3863b0e7eea7c482c",
+      "status": "PASS"
+    },
+    {
+      "id": "capacity[0].chamber_inner_radius_m",
+      "actual": 0.056,
+      "expected": 0.056,
+      "tolerance": 5.6e-12,
+      "status": "PASS"
+    },
+    {
+      "id": "capacity[0].chamber_outer_radius_m",
+      "actual": 0.06,
+      "expected": 0.06,
+      "tolerance": 6e-12,
+      "status": "PASS"
+    },
+    {
+      "id": "capacity[0].chamber_wall_mass_kg",
+      "actual": 3.4984775790375897,
+      "expected": 3.498477579037593,
+      "tolerance": 3.498477579037593e-10,
+      "status": "PASS"
+    },
+    {
+      "id": "capacity[0].chamber_wall_heat_capacity_J_K",
+      "actual": 1749.2387895187949,
+      "expected": 1749.2387895187965,
+      "tolerance": 1.7492387895187966e-07,
+      "status": "PASS"
+    },
+    {
+      "id": "capacity[0].areal_heat_capacity_J_m2K",
+      "actual": 16000.0,
+      "expected": 16000.0,
+      "tolerance": 1.6000000000000001e-06,
+      "status": "PASS"
+    },
+    {
+      "id": "capacity[0].diffusivity_m2_s",
+      "actual": 3.75e-06,
+      "expected": 3.7499999999999997e-06,
+      "tolerance": 1e-13,
+      "status": "PASS"
+    },
+    {
+      "id": "capacity[0].thickness_diffusion_time_proxy_s",
+      "actual": 4.266666666666667,
+      "expected": 4.266666666666667,
+      "tolerance": 4.266666666666667e-10,
+      "status": "PASS"
+    },
+    {
+      "id": "capacity[0].harmonic_penetration_250Hz_m",
+      "actual": 6.90988298942671e-05,
+      "expected": 6.90988298942671e-05,
+      "tolerance": 1e-13,
+      "status": "PASS"
+    },
+    {
+      "id": "capacity[1].chamber_inner_radius_m",
+      "actual": 0.056,
+      "expected": 0.056,
+      "tolerance": 5.6e-12,
+      "status": "PASS"
+    },
+    {
+      "id": "capacity[1].chamber_outer_radius_m",
+      "actual": 0.057,
+      "expected": 0.057,
+      "tolerance": 5.7e-12,
+      "status": "PASS"
+    },
+    {
+      "id": "capacity[1].chamber_wall_mass_kg",
+      "actual": 0.8519999276535504,
+      "expected": 0.8519999276535517,
+      "tolerance": 8.519999276535518e-11,
+      "status": "PASS"
+    },
+    {
+      "id": "capacity[1].chamber_wall_heat_capacity_J_K",
+      "actual": 425.9999638267752,
+      "expected": 425.99996382677585,
+      "tolerance": 4.2599996382677584e-08,
+      "status": "PASS"
+    },
+    {
+      "id": "capacity[1].areal_heat_capacity_J_m2K",
+      "actual": 4000.0,
+      "expected": 4000.0,
+      "tolerance": 4.0000000000000003e-07,
+      "status": "PASS"
+    },
+    {
+      "id": "capacity[1].diffusivity_m2_s",
+      "actual": 3.75e-06,
+      "expected": 3.7499999999999997e-06,
+      "tolerance": 1e-13,
+      "status": "PASS"
+    },
+    {
+      "id": "capacity[1].thickness_diffusion_time_proxy_s",
+      "actual": 0.26666666666666666,
+      "expected": 0.26666666666666666,
+      "tolerance": 2.6666666666666668e-11,
+      "status": "PASS"
+    },
+    {
+      "id": "capacity[1].harmonic_penetration_250Hz_m",
+      "actual": 6.90988298942671e-05,
+      "expected": 6.90988298942671e-05,
+      "tolerance": 1e-13,
+      "status": "PASS"
+    },
+    {
+      "id": "capacity[2].chamber_inner_radius_m",
+      "actual": 0.056,
+      "expected": 0.056,
+      "tolerance": 5.6e-12,
+      "status": "PASS"
+    },
+    {
+      "id": "capacity[2].chamber_outer_radius_m",
+      "actual": 0.0575,
+      "expected": 0.0575,
+      "tolerance": 5.75e-12,
+      "status": "PASS"
+    },
+    {
+      "id": "capacity[2].chamber_wall_mass_kg",
+      "actual": 1.283654758256788,
+      "expected": 1.2836547582567894,
+      "tolerance": 1.2836547582567894e-10,
+      "status": "PASS"
+    },
+    {
+      "id": "capacity[2].chamber_wall_heat_capacity_J_K",
+      "actual": 641.827379128394,
+      "expected": 641.8273791283947,
+      "tolerance": 6.418273791283946e-08,
+      "status": "PASS"
+    },
+    {
+      "id": "capacity[2].areal_heat_capacity_J_m2K",
+      "actual": 6000.0,
+      "expected": 6000.0,
+      "tolerance": 6e-07,
+      "status": "PASS"
+    },
+    {
+      "id": "capacity[2].diffusivity_m2_s",
+      "actual": 3.75e-06,
+      "expected": 3.7499999999999997e-06,
+      "tolerance": 1e-13,
+      "status": "PASS"
+    },
+    {
+      "id": "capacity[2].thickness_diffusion_time_proxy_s",
+      "actual": 0.6,
+      "expected": 0.6000000000000001,
+      "tolerance": 6.000000000000001e-11,
+      "status": "PASS"
+    },
+    {
+      "id": "capacity[2].harmonic_penetration_250Hz_m",
+      "actual": 6.90988298942671e-05,
+      "expected": 6.90988298942671e-05,
+      "tolerance": 1e-13,
+      "status": "PASS"
+    },
+    {
+      "id": "thermal[0].hot_flux_balance_W_m2",
+      "actual": -2.5848317411259063e-11,
+      "expected": 0,
+      "tolerance": 0.0001,
+      "status": "PASS"
+    },
+    {
+      "id": "thermal[0].cold_flux_balance_W_m2",
+      "actual": 0.0,
+      "expected": 0,
+      "tolerance": 0.0001,
+      "status": "PASS"
+    },
+    {
+      "id": "thermal[0].metal_conduction_temperature_balance_K",
+      "actual": 1.0835776720341528e-13,
+      "expected": 0,
+      "tolerance": 1e-07,
+      "status": "PASS"
+    },
+    {
+      "id": "thermal[0].insulation_conduction_temperature_balance_K",
+      "actual": 0.0,
+      "expected": 0,
+      "tolerance": 1e-07,
+      "status": "PASS"
+    },
+    {
+      "id": "thermal[0].metal_resistance_K_W",
+      "actual": 0.0024401236745004895,
+      "expected": 0.002440123674500489,
+      "tolerance": 2.440123674500489e-13,
+      "status": "PASS"
+    },
+    {
+      "id": "thermal[0].insulation_resistance_K_W",
+      "actual": 0.0,
+      "expected": 0.0,
+      "tolerance": 1e-13,
+      "status": "PASS"
+    },
+    {
+      "id": "thermal[0].wall_drop_K",
+      "actual": 14.711130101905155,
+      "expected": 14.711130101905155,
+      "tolerance": 1.4711130101905155e-09,
+      "status": "PASS"
+    },
+    {
+      "id": "thermal[0].temperature_order",
+      "status": "PASS"
+    },
+    {
+      "id": "thermal[1].hot_flux_balance_W_m2",
+      "actual": -2.5848317411259063e-11,
+      "expected": 0,
+      "tolerance": 0.0001,
+      "status": "PASS"
+    },
+    {
+      "id": "thermal[1].cold_flux_balance_W_m2",
+      "actual": 3.7115532693089935e-12,
+      "expected": 0,
+      "tolerance": 0.0001,
+      "status": "PASS"
+    },
+    {
+      "id": "thermal[1].metal_conduction_temperature_balance_K",
+      "actual": 1.199040866595169e-14,
+      "expected": 0,
+      "tolerance": 1e-07,
+      "status": "PASS"
+    },
+    {
+      "id": "thermal[1].insulation_conduction_temperature_balance_K",
+      "actual": 3.410605131648481e-13,
+      "expected": 0,
+      "tolerance": 1e-07,
+      "status": "PASS"
+    },
+    {
+      "id": "thermal[1].metal_resistance_K_W",
+      "actual": 0.0024401236745004895,
+      "expected": 0.002440123674500489,
+      "tolerance": 2.440123674500489e-13,
+      "status": "PASS"
+    },
+    {
+      "id": "thermal[1].insulation_resistance_K_W",
+      "actual": 0.4246397528234309,
+      "expected": 0.4246397528234306,
+      "tolerance": 4.246397528234306e-11,
+      "status": "PASS"
+    },
+    {
+      "id": "thermal[1].wall_drop_K",
+      "actual": 3.630622804611221,
+      "expected": 3.630622804611221,
+      "tolerance": 3.6306228046112213e-10,
+      "status": "PASS"
+    },
+    {
+      "id": "thermal[1].temperature_order",
+      "status": "PASS"
+    },
+    {
+      "id": "thermal[2].hot_flux_balance_W_m2",
+      "actual": -2.4771304185789934e-11,
+      "expected": 0,
+      "tolerance": 0.0001,
+      "status": "PASS"
+    },
+    {
+      "id": "thermal[2].cold_flux_balance_W_m2",
+      "actual": 8.616105803753022e-13,
+      "expected": 0,
+      "tolerance": 0.0001,
+      "status": "PASS"
+    },
+    {
+      "id": "thermal[2].metal_conduction_temperature_balance_K",
+      "actual": 1.7763568394002505e-14,
+      "expected": 0,
+      "tolerance": 1e-07,
+      "status": "PASS"
+    },
+    {
+      "id": "thermal[2].insulation_conduction_temperature_balance_K",
+      "actual": -5.684341886080801e-13,
+      "expected": 0,
+      "tolerance": 1e-07,
+      "status": "PASS"
+    },
+    {
+      "id": "thermal[2].metal_resistance_K_W",
+      "actual": 0.0024401236745004895,
+      "expected": 0.002440123674500489,
+      "tolerance": 2.440123674500489e-13,
+      "status": "PASS"
+    },
+    {
+      "id": "thermal[2].insulation_resistance_K_W",
+      "actual": 0.8177947558494751,
+      "expected": 0.8177947558494757,
+      "tolerance": 8.177947558494757e-11,
+      "status": "PASS"
+    },
+    {
+      "id": "thermal[2].wall_drop_K",
+      "actual": 2.2715047815893286,
+      "expected": 2.2715047815893286,
+      "tolerance": 2.2715047815893287e-10,
+      "status": "PASS"
+    },
+    {
+      "id": "thermal[2].temperature_order",
+      "status": "PASS"
+    },
+    {
+      "id": "thermal[3].hot_flux_balance_W_m2",
+      "actual": 8.616105803753021e-12,
+      "expected": 0,
+      "tolerance": 0.0001,
+      "status": "PASS"
+    },
+    {
+      "id": "thermal[3].cold_flux_balance_W_m2",
+      "actual": -5.925462236966989e-11,
+      "expected": 0,
+      "tolerance": 0.0001,
+      "status": "PASS"
+    },
+    {
+      "id": "thermal[3].metal_conduction_temperature_balance_K",
+      "actual": -6.306066779870889e-14,
+      "expected": 0,
+      "tolerance": 1e-07,
+      "status": "PASS"
+    },
+    {
+      "id": "thermal[3].insulation_conduction_temperature_balance_K",
+      "actual": 0.0,
+      "expected": 0,
+      "tolerance": 1e-07,
+      "status": "PASS"
+    },
+    {
+      "id": "thermal[3].metal_resistance_K_W",
+      "actual": 0.0006259944857790572,
+      "expected": 0.00062599448577906,
+      "tolerance": 1e-13,
+      "status": "PASS"
+    },
+    {
+      "id": "thermal[3].insulation_resistance_K_W",
+      "actual": 0.0,
+      "expected": 0.0,
+      "tolerance": 1e-13,
+      "status": "PASS"
+    },
+    {
+      "id": "thermal[3].wall_drop_K",
+      "actual": 3.741712059583506,
+      "expected": 3.741712059583506,
+      "tolerance": 3.741712059583506e-10,
+      "status": "PASS"
+    },
+    {
+      "id": "thermal[3].temperature_order",
+      "status": "PASS"
+    },
+    {
+      "id": "thermal[4].hot_flux_balance_W_m2",
+      "actual": -3.6618449665950337e-11,
+      "expected": 0,
+      "tolerance": 0.0001,
+      "status": "PASS"
+    },
+    {
+      "id": "thermal[4].cold_flux_balance_W_m2",
+      "actual": -1.945572278266811e-12,
+      "expected": 0,
+      "tolerance": 0.0001,
+      "status": "PASS"
+    },
+    {
+      "id": "thermal[4].metal_conduction_temperature_balance_K",
+      "actual": 4.063416270128073e-14,
+      "expected": 0,
+      "tolerance": 1e-07,
+      "status": "PASS"
+    },
+    {
+      "id": "thermal[4].insulation_conduction_temperature_balance_K",
+      "actual": 5.684341886080801e-13,
+      "expected": 0,
+      "tolerance": 1e-07,
+      "status": "PASS"
+    },
+    {
+      "id": "thermal[4].metal_resistance_K_W",
+      "actual": 0.0006259944857790572,
+      "expected": 0.00062599448577906,
+      "tolerance": 1e-13,
+      "status": "PASS"
+    },
+    {
+      "id": "thermal[4].insulation_resistance_K_W",
+      "actual": 0.44607479115442966,
+      "expected": 0.4460747911544293,
+      "tolerance": 4.460747911544293e-11,
+      "status": "PASS"
+    },
+    {
+      "id": "thermal[4].wall_drop_K",
+      "actual": 0.8926135643919224,
+      "expected": 0.8926135643919224,
+      "tolerance": 8.926135643919225e-11,
+      "status": "PASS"
+    },
+    {
+      "id": "thermal[4].temperature_order",
+      "status": "PASS"
+    },
+    {
+      "id": "thermal[5].hot_flux_balance_W_m2",
+      "actual": 2.800234386219732e-11,
+      "expected": 0,
+      "tolerance": 0.0001,
+      "status": "PASS"
+    },
+    {
+      "id": "thermal[5].cold_flux_balance_W_m2",
+      "actual": -1.8003803172021236e-12,
+      "expected": 0,
+      "tolerance": 0.0001,
+      "status": "PASS"
+    },
+    {
+      "id": "thermal[5].metal_conduction_temperature_balance_K",
+      "actual": -8.426592756904938e-14,
+      "expected": 0,
+      "tolerance": 1e-07,
+      "status": "PASS"
+    },
+    {
+      "id": "thermal[5].insulation_conduction_temperature_balance_K",
+      "actual": -1.1368683772161603e-13,
+      "expected": 0,
+      "tolerance": 1e-07,
+      "status": "PASS"
+    },
+    {
+      "id": "thermal[5].metal_resistance_K_W",
+      "actual": 0.0006259944857790572,
+      "expected": 0.00062599448577906,
+      "tolerance": 1e-13,
+      "status": "PASS"
+    },
+    {
+      "id": "thermal[5].insulation_resistance_K_W",
+      "actual": 0.8575340036086145,
+      "expected": 0.8575340036086144,
+      "tolerance": 8.575340036086144e-11,
+      "status": "PASS"
+    },
+    {
+      "id": "thermal[5].wall_drop_K",
+      "actual": 0.5580636640215744,
+      "expected": 0.5580636640215744,
+      "tolerance": 5.580636640215744e-11,
+      "status": "PASS"
+    },
+    {
+      "id": "thermal[5].temperature_order",
+      "status": "PASS"
+    },
+    {
+      "id": "thermal[6].hot_flux_balance_W_m2",
+      "actual": -4.3080529018765106e-11,
+      "expected": 0,
+      "tolerance": 0.0001,
+      "status": "PASS"
+    },
+    {
+      "id": "thermal[6].cold_flux_balance_W_m2",
+      "actual": -8.391337826263811e-12,
+      "expected": 0,
+      "tolerance": 0.0001,
+      "status": "PASS"
+    },
+    {
+      "id": "thermal[6].metal_conduction_temperature_balance_K",
+      "actual": 1.2612133559741778e-13,
+      "expected": 0,
+      "tolerance": 1e-07,
+      "status": "PASS"
+    },
+    {
+      "id": "thermal[6].insulation_conduction_temperature_balance_K",
+      "actual": 0.0,
+      "expected": 0,
+      "tolerance": 1e-07,
+      "status": "PASS"
+    },
+    {
+      "id": "thermal[6].metal_resistance_K_W",
+      "actual": 0.0009348852276479451,
+      "expected": 0.0009348852276479416,
+      "tolerance": 1e-13,
+      "status": "PASS"
+    },
+    {
+      "id": "thermal[6].insulation_resistance_K_W",
+      "actual": 0.0,
+      "expected": 0.0,
+      "tolerance": 1e-13,
+      "status": "PASS"
+    },
+    {
+      "id": "thermal[6].wall_drop_K",
+      "actual": 5.596411129475655,
+      "expected": 5.596411129475655,
+      "tolerance": 5.596411129475655e-10,
+      "status": "PASS"
+    },
+    {
+      "id": "thermal[6].temperature_order",
+      "status": "PASS"
+    },
+    {
+      "id": "thermal[7].hot_flux_balance_W_m2",
+      "actual": 4.7388581920641616e-11,
+      "expected": 0,
+      "tolerance": 0.0001,
+      "status": "PASS"
+    },
+    {
+      "id": "thermal[7].cold_flux_balance_W_m2",
+      "actual": -9.650038500203383e-12,
+      "expected": 0,
+      "tolerance": 0.0001,
+      "status": "PASS"
+    },
+    {
+      "id": "thermal[7].metal_conduction_temperature_balance_K",
+      "actual": 1.0058620603103918e-13,
+      "expected": 0,
+      "tolerance": 1e-07,
+      "status": "PASS"
+    },
+    {
+      "id": "thermal[7].insulation_conduction_temperature_balance_K",
+      "actual": -2.2737367544323206e-13,
+      "expected": 0,
+      "tolerance": 1e-07,
+      "status": "PASS"
+    },
+    {
+      "id": "thermal[7].metal_resistance_K_W",
+      "actual": 0.0009348852276479451,
+      "expected": 0.0009348852276479416,
+      "tolerance": 1e-13,
+      "status": "PASS"
+    },
+    {
+      "id": "thermal[7].insulation_resistance_K_W",
+      "actual": 0.4423531741868445,
+      "expected": 0.4423531741868446,
+      "tolerance": 4.4235317418684464e-11,
+      "status": "PASS"
+    },
+    {
+      "id": "thermal[7].wall_drop_K",
+      "actual": 1.3427842884207166,
+      "expected": 1.3427842884207166,
+      "tolerance": 1.3427842884207167e-10,
+      "status": "PASS"
+    },
+    {
+      "id": "thermal[7].temperature_order",
+      "status": "PASS"
+    },
+    {
+      "id": "thermal[8].hot_flux_balance_W_m2",
+      "actual": 9.693119029222149e-12,
+      "expected": 0,
+      "tolerance": 0.0001,
+      "status": "PASS"
+    },
+    {
+      "id": "thermal[8].cold_flux_balance_W_m2",
+      "actual": -1.7870441667043298e-12,
+      "expected": 0,
+      "tolerance": 0.0001,
+      "status": "PASS"
+    },
+    {
+      "id": "thermal[8].metal_conduction_temperature_balance_K",
+      "actual": 9.015010959956271e-14,
+      "expected": 0,
+      "tolerance": 1e-07,
+      "status": "PASS"
+    },
+    {
+      "id": "thermal[8].insulation_conduction_temperature_balance_K",
+      "actual": 1.1368683772161603e-13,
+      "expected": 0,
+      "tolerance": 1e-07,
+      "status": "PASS"
+    },
+    {
+      "id": "thermal[8].metal_resistance_K_W",
+      "actual": 0.0009348852276479451,
+      "expected": 0.0009348852276479416,
+      "tolerance": 1e-13,
+      "status": "PASS"
+    },
+    {
+      "id": "thermal[8].insulation_resistance_K_W",
+      "actual": 0.8506441782639627,
+      "expected": 0.8506441782639623,
+      "tolerance": 8.506441782639624e-11,
+      "status": "PASS"
+    },
+    {
+      "id": "thermal[8].wall_drop_K",
+      "actual": 0.8395990792221255,
+      "expected": 0.8395990792221255,
+      "tolerance": 8.395990792221255e-11,
+      "status": "PASS"
+    },
+    {
+      "id": "thermal[8].temperature_order",
+      "status": "PASS"
+    },
+    {
+      "id": "acoustic[0].archived_passive_frequency_Hz",
+      "actual": 61.52515532194093,
+      "expected": 61.52515532194093,
+      "tolerance": 6.152515532194093e-09,
+      "status": "PASS"
+    },
+    {
+      "id": "acoustic[0].ideal_sqrt_T_scaling_Hz",
+      "actual": 61.52515532194093,
+      "expected": 61.52515532194093,
+      "tolerance": 6.152515532194093e-09,
+      "status": "PASS"
+    },
+    {
+      "id": "acoustic[1].archived_passive_frequency_Hz",
+      "actual": 88.02041152330719,
+      "expected": 88.02041152330885,
+      "tolerance": 8.802041152330885e-09,
+      "status": "PASS"
+    },
+    {
+      "id": "acoustic[1].ideal_sqrt_T_scaling_Hz",
+      "actual": 88.02041152330885,
+      "expected": 88.02041152330885,
+      "tolerance": 8.802041152330885e-09,
+      "status": "PASS"
+    },
+    {
+      "id": "acoustic[2].archived_passive_frequency_Hz",
+      "actual": 107.80254759095101,
+      "expected": 107.80254759094964,
+      "tolerance": 1.0780254759094966e-08,
+      "status": "PASS"
+    },
+    {
+      "id": "acoustic[2].ideal_sqrt_T_scaling_Hz",
+      "actual": 107.80254759094964,
+      "expected": 107.80254759094964,
+      "tolerance": 1.0780254759094966e-08,
+      "status": "PASS"
+    },
+    {
+      "id": "expansion[0].length_m",
+      "actual": 0.644,
+      "expected": 0.644,
+      "tolerance": 6.44e-11,
+      "status": "PASS"
+    },
+    {
+      "id": "expansion[0].alpha_per_K",
+      "actual": 1.6e-05,
+      "expected": 1.6e-05,
+      "tolerance": 1e-13,
+      "status": "PASS"
+    },
+    {
+      "id": "expansion[0].free_growth_m",
+      "actual": 0.00082432,
+      "expected": 0.00082432,
+      "tolerance": 1e-13,
+      "status": "PASS"
+    },
+    {
+      "id": "expansion[1].length_m",
+      "actual": 1.0919999999999999,
+      "expected": 1.0919999999999999,
+      "tolerance": 1.092e-10,
+      "status": "PASS"
+    },
+    {
+      "id": "expansion[1].alpha_per_K",
+      "actual": 1.6e-05,
+      "expected": 1.6e-05,
+      "tolerance": 1e-13,
+      "status": "PASS"
+    },
+    {
+      "id": "expansion[1].free_growth_m",
+      "actual": 0.0013977599999999998,
+      "expected": 0.0013977599999999998,
+      "tolerance": 1.39776e-13,
+      "status": "PASS"
+    },
+    {
+      "id": "expansion[2].length_m",
+      "actual": 0.644,
+      "expected": 0.644,
+      "tolerance": 6.44e-11,
+      "status": "PASS"
+    },
+    {
+      "id": "expansion[2].alpha_per_K",
+      "actual": 1.8e-05,
+      "expected": 1.8e-05,
+      "tolerance": 1e-13,
+      "status": "PASS"
+    },
+    {
+      "id": "expansion[2].free_growth_m",
+      "actual": 0.00440496,
+      "expected": 0.00440496,
+      "tolerance": 4.4049600000000005e-13,
+      "status": "PASS"
+    },
+    {
+      "id": "expansion[3].length_m",
+      "actual": 1.0919999999999999,
+      "expected": 1.0919999999999999,
+      "tolerance": 1.092e-10,
+      "status": "PASS"
+    },
+    {
+      "id": "expansion[3].alpha_per_K",
+      "actual": 1.8e-05,
+      "expected": 1.8e-05,
+      "tolerance": 1e-13,
+      "status": "PASS"
+    },
+    {
+      "id": "expansion[3].free_growth_m",
+      "actual": 0.00746928,
+      "expected": 0.00746928,
+      "tolerance": 7.46928e-13,
+      "status": "PASS"
+    }
+  ],
+  "status": "PASS"
+}

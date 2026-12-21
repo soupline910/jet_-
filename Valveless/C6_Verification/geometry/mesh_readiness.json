@@ -1,0 +1,223 @@
+{
+  "engine": "Valveless",
+  "actual_candidate_geometry_audit": {
+    "execution": "COMPLETED",
+    "numerical": "PASS",
+    "model_applicability": "CONDITIONAL",
+    "experimental_validation": "NOT_AVAILABLE",
+    "PASS_scope_if_any": "Candidate exported oriented-triangle correspondence and readback incidence only; not physical solids/engine readiness"
+  },
+  "actual_3D_CFD_mesh": {
+    "execution": "TOOL_BLOCKED",
+    "numerical": "NOT_ASSESSED",
+    "model_applicability": "UNDETERMINED",
+    "experimental_validation": "NOT_AVAILABLE",
+    "tool_blocker": "Unready production-tool/geometry-to-mesh pipeline for these actual CAD domains; this does not mean all mesh tools are absent.",
+    "input_geometry_missing": false,
+    "resource_admission_denied": false,
+    "prerequisite_verification_missing": [
+      "Exact complete gas-metal boundary/complement classification beyond bounded samples",
+      "Verified per-face wall/opening/interface and material assignment",
+      "Prepared actual-domain mesh/deck pipeline and native quality readback"
+    ],
+    "blockers": [
+      "Independent complete fluid-metal complement/overlap/pocket/leak verification not performed; input geometry is supplied",
+      "Complete source-face boundary/material partition not yet computed and verified; target-domain BC mapping not prepared",
+      "Native mesher/checkMesh execution for these specific actual CAD domains not performed; no actual target mesh/startup pilot",
+      "No positive-cell/skewness/nonorthogonality/layer/y+ readback exists for these actual domains"
+    ]
+  },
+  "actual_native_FE": {
+    "execution": "MISSING_INPUT",
+    "numerical": "NOT_ASSESSED",
+    "model_applicability": "UNDETERMINED",
+    "experimental_validation": "NOT_AVAILABLE"
+  },
+  "self_intersection_audit": {
+    "execution": "COMPLETED",
+    "numerical": "NOT_ASSESSED",
+    "evidence": "intersection_classification.json",
+    "evidence_sha256": "24272e7743cbe3be420febabad2fd9a5438edd61d4326b01d65c8bf782c3cf7e",
+    "scope": "Valveless local candidate coverage: 6 files, 10 mesh objects; 0/0 nonadjacent BVH candidate pairs classified, 0 unstored. Local fluid files: valveless::minimum_change::open::fluid: 0/0 pairs; valveless::acoustic_layout::open::fluid: 0/0 pairs. Retained original coverage is separate: 1 file(s), 0/0 pairs classified, 0 unstored. Contact/precision ambiguities remain unclassified; no comprehensive solid-overlap PASS.",
+    "candidate_coverage": [
+      {
+        "id": "valveless::minimum_change::open::fluid",
+        "source_scope": "C5_P5_candidate",
+        "role": "fluid",
+        "fresh_evidence": "Valveless/C6_Verification/geometry/fresh_blend/minimum_change_open_fluid_full360/fresh_blend.json",
+        "fresh_evidence_sha256": "7537132849b4e20b57519aba8b05033dd65be2e8a305effab0dd80820f8d7aad",
+        "audited_mesh_objects": 1,
+        "BVH_candidate_pairs": 0,
+        "classified_pairs": 0,
+        "unstored_pairs": 0,
+        "classification_counts": {}
+      },
+      {
+        "id": "valveless::minimum_change::open::physical",
+        "source_scope": "C5_P5_candidate",
+        "role": "physical",
+        "fresh_evidence": "Valveless/C6_Verification/geometry/fresh_blend/minimum_change_open_physical_full360/fresh_blend.json",
+        "fresh_evidence_sha256": "15b00b57ce156baacd822dc79cf7a5bb952e7f690c2d4f6a3b60ff84305505af",
+        "audited_mesh_objects": 2,
+        "BVH_candidate_pairs": 0,
+        "classified_pairs": 0,
+        "unstored_pairs": 0,
+        "classification_counts": {}
+      },
+      {
+        "id": "valveless::minimum_change::open::cutaway",
+        "source_scope": "C5_P5_candidate",
+        "role": "cutaway",
+        "fresh_evidence": "Valveless/C6_Verification/geometry/fresh_blend/minimum_change_open_presentation_cutaway/fresh_blend.json",
+        "fresh_evidence_sha256": "913bd4090c54bddce92bf0845bff1c3379a4003b574752e5141ff45708e710a0",
+        "audited_mesh_objects": 2,
+        "BVH_candidate_pairs": 0,
+        "classified_pairs": 0,
+        "unstored_pairs": 0,
+        "classification_counts": {}
+      },
+      {
+        "id": "valveless::acoustic_layout::open::fluid",
+        "source_scope": "C5_P5_candidate",
+        "role": "fluid",
+        "fresh_evidence": "Valveless/C6_Verification/geometry/fresh_blend/acoustic_layout_open_fluid_full360/fresh_blend.json",
+        "fresh_evidence_sha256": "e02c4f8928dc2601639b9f5249714afd661ee9cd62c3f1fbcd4d6b313bab5be6",
+        "audited_mesh_objects": 1,
+        "BVH_candidate_pairs": 0,
+        "classified_pairs": 0,
+        "unstored_pairs": 0,
+        "classification_counts": {}
+      },
+      {
+        "id": "valveless::acoustic_layout::open::physical",
+        "source_scope": "C5_P5_candidate",
+        "role": "physical",
+        "fresh_evidence": "Valveless/C6_Verification/geometry/fresh_blend/acoustic_layout_open_physical_full360/fresh_blend.json",
+        "fresh_evidence_sha256": "1764e1407eb2d6a557cea7b6fcac0242fd7a7f3664e24db166913ea9befd3f95",
+        "audited_mesh_objects": 2,
+        "BVH_candidate_pairs": 0,
+        "classified_pairs": 0,
+        "unstored_pairs": 0,
+        "classification_counts": {}
+      },
+      {
+        "id": "valveless::acoustic_layout::open::cutaway",
+        "source_scope": "C5_P5_candidate",
+        "role": "cutaway",
+        "fresh_evidence": "Valveless/C6_Verification/geometry/fresh_blend/acoustic_layout_open_presentation_cutaway/fresh_blend.json",
+        "fresh_evidence_sha256": "8c1f1ba4b9558222d6fcce430ce5094ad185b170e5768456da24f178e88a9f15",
+        "audited_mesh_objects": 2,
+        "BVH_candidate_pairs": 0,
+        "classified_pairs": 0,
+        "unstored_pairs": 0,
+        "classification_counts": {}
+      }
+    ],
+    "retained_original_coverage": [
+      {
+        "id": "valveless::legacy_saved_display",
+        "source_scope": "retained_original",
+        "role": "legacy_display_only",
+        "fresh_evidence": "Valveless/C6_Verification/geometry/fresh_blend/legacy_saved_display_double_unit_scale/fresh_blend.json",
+        "fresh_evidence_sha256": "7ee2c89d9bbcc02547619b4491d55f53d8ff797e8a20984bbe987ae2bd478f23",
+        "audited_mesh_objects": 19,
+        "BVH_candidate_pairs": 0,
+        "classified_pairs": 0,
+        "unstored_pairs": 0,
+        "classification_counts": {}
+      }
+    ],
+    "limits": {
+      "BVH_epsilon_m": 0.0,
+      "classification_distance_epsilon_m": 1e-10,
+      "classification_area_floor_m2": 1e-20,
+      "source_vertex_adjacent_pairs_excluded": true,
+      "inter_object_solid_overlap_in_this_audit": false,
+      "scope_note": "Per-object broadphase plus stored triangle-pair classification. Shared geometric vertices, edge/tolerance contacts and solid penetration volumes are not resolved by this audit; zero candidates is not a physical geometry PASS."
+    }
+  },
+  "complete_gas_metal_partition": {
+    "execution": "COMPLETED",
+    "numerical": "INSUFFICIENT",
+    "model_applicability": "CONDITIONAL",
+    "experimental_validation": "NOT_AVAILABLE",
+    "assessment_scope": "Bounded supplied-geometry and region/partition audit; execution completion is not a complete partition proof.",
+    "input_geometry_missing": false,
+    "global_partition_proof_established": false,
+    "resource_admission_denied": false,
+    "reason": "Bounded audit completed and its findings/coverage recorded. Full volumetric/complement and all-face semantic partition proof remains unestablished; no resource-cap exhaustion or admission denial is claimed.",
+    "prerequisite_verification_missing": [
+      "Exact complete gas-metal complement/overlap/pocket/leak verification",
+      "Resolution of ambiguous containment/contact samples",
+      "Complete per-face semantic boundary/material partition"
+    ],
+    "bounded_sampling_evidence": [
+      "Valveless/C6_Verification/geometry/region_sampling/acoustic_layout_open/results.json",
+      "Valveless/C6_Verification/geometry/region_sampling/minimum_change_open/results.json"
+    ]
+  },
+  "completed_fluid_domain_audit": {
+    "execution": "COMPLETED",
+    "numerical": "INSUFFICIENT",
+    "model_applicability": "CONDITIONAL",
+    "experimental_validation": "NOT_AVAILABLE",
+    "input_geometry_missing": false,
+    "bounded_region_sampling": [
+      {
+        "id": "Valveless_acoustic_layout_open",
+        "evidence": "Valveless/C6_Verification/geometry/region_sampling/acoustic_layout_open/results.json",
+        "evidence_sha256": "44e2aaefac588ea5bbfeb572e8516cf8af0365071fdd146adbaa96a13c65beae",
+        "execution": "COMPLETED",
+        "numerical": "INSUFFICIENT",
+        "model_applicability": "CONDITIONAL",
+        "experimental_validation": "NOT_AVAILABLE",
+        "gas_face_offset_samples": 80898,
+        "jointly_confirmed_gas_metal_overlap_points": 0,
+        "ambiguous_gas_samples": 1195,
+        "wall_plus_not_confirmed_metal_samples": 596,
+        "physical_inward_samples": 160188,
+        "sampled_solid_overlap_points": 0,
+        "physical_parts": 2,
+        "scope": "All face centroids/3 offsets against all parts, finite sample diagnostic only. Uncertain tangencies and full volumetric complement are not PASS."
+      },
+      {
+        "id": "Valveless_minimum_change_open",
+        "evidence": "Valveless/C6_Verification/geometry/region_sampling/minimum_change_open/results.json",
+        "evidence_sha256": "70c63eca8868c2fc36e7baaec2c626372db74ac69aac35413ee75c458fa78f11",
+        "execution": "COMPLETED",
+        "numerical": "INSUFFICIENT",
+        "model_applicability": "CONDITIONAL",
+        "experimental_validation": "NOT_AVAILABLE",
+        "gas_face_offset_samples": 80898,
+        "jointly_confirmed_gas_metal_overlap_points": 0,
+        "ambiguous_gas_samples": 1129,
+        "wall_plus_not_confirmed_metal_samples": 566,
+        "physical_inward_samples": 160188,
+        "sampled_solid_overlap_points": 0,
+        "physical_parts": 2,
+        "scope": "All face centroids/3 offsets against all parts, finite sample diagnostic only. Uncertain tangencies and full volumetric complement are not PASS."
+      }
+    ],
+    "remaining_work": "Exact complete volume/complement/solid-overlap, unresolved contact intent, source-face semantic partition and actual target mesh quality are unfinished verification, separate from absent hardware material/load inputs."
+  },
+  "minimum_gap_audit": {
+    "execution": "COMPLETED",
+    "numerical": "NOT_ASSESSED",
+    "evidence": "feature_gap_checks.json",
+    "scope": "Targeted plane/feature measurements; global surface minimum/contact remains unassessed"
+  },
+  "thermal_coupons": "Turbojet/C6_Verification/geometry/structure/coupon_manifest.json (separate synthetic verification; no actual engine FE claim)",
+  "eligible_next_steps": [
+    "Diagnose source coordinate degeneracies and classifier findings; create any reconstruction as separate hash/version with all features preserved",
+    "Independent gas-solid complement, opening/deadleg connectivity and per-face patch/material assignment",
+    "Resource-admitted tiny actual mesh and quality readback before solver startup/refinement"
+  ],
+  "all_source_files_preserved": true,
+  "moving_valve_FSI": {
+    "execution": "COMPLETED",
+    "numerical": "NOT_APPLICABLE",
+    "model_applicability": "NOT_APPLICABLE",
+    "experimental_validation": "NOT_APPLICABLE",
+    "reason": "Valveless physical topology has no reed/valve"
+  }
+}

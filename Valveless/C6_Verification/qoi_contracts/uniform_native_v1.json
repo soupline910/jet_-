@@ -1,0 +1,26 @@
+{
+  "declared_utc": "2026-10-23T15:09:59.865522+00:00",
+  "scope": "v1912 historical tool verification; fixed uniform periodic tube, not GCL/ALE",
+  "geometry": "1m,D0.05m,5deg wedge; axial N50,N100; one radial cell",
+  "state": {
+    "p_Pa": 101325,
+    "T_K": 293.15,
+    "U_m_s": [
+      0.05,
+      0,
+      0
+    ]
+  },
+  "numerics": "same original backward, Gauss linear, PIMPLE4/2/1; inviscid mu0",
+  "record": "dt2e-6,endTime4e-4,200 steps; each step17sig output",
+  "reference": "exact constant conservative state; normalized max drift per p/rho/T/U",
+  "nonzero_scales": {
+    "p_Pa": 101325,
+    "T_K": 293.15,
+    "rho_kg_m3": "p0/(R*T0)",
+    "U_m_s": 0.05
+  },
+  "maximum_normalized_drift_gate": 1e-08,
+  "engineering_meaning": "mathematical uniform-state preservation only",
+  "restart": "tiny20+20 vs continuous40 steps with same timestep; use solver write state including needed old time data, compare allcell p,T,rho,U,phi and cumulativeQOI; no long continuation claim before actual comparison"
+}

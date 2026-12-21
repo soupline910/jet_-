@@ -1,0 +1,91 @@
+{
+  "mode": "campaign",
+  "started_utc": "2026-10-30T09:37:44.279166+00:00",
+  "python": "3.12.14 (main, Aug 25 2026, 14:00:49) [Clang 22.1.3 ]",
+  "platform": "Linux-6.18.57-x86_64-with-glibc2.41",
+  "cantera_version": "3.2.0",
+  "coolprop_version": "7.2.0",
+  "coolprop_git_revision": "98b3523d5daa98454618d381d2ae53f7471d216b",
+  "numpy_version": "2.3.5",
+  "inputs_sha256": "3c63ce28d878a3e3ed4161e06b4aedeb81ad4c27769915698d19c66a81a503e2",
+  "gates_sha256": "8dbfd0e9eff258db54e74d32f80322ea03710c84d9ff281c00acf0f110e897a1",
+  "script_sha256": "f2a055545af23d1a2cc10ff0d208f3536bbb4ec34f50e002028625e68aabd9df",
+  "command_argv": [
+    "/workspace/rocket-planer/Valveless/C8_Fuel_Injector/03_thermochemistry/run_thermochemistry.py",
+    "--mode",
+    "campaign",
+    "--output",
+    "/workspace/rocket-planer/Valveless/C8_Fuel_Injector/03_thermochemistry/results/campaign_r1"
+  ],
+  "max_threads_requested": 1,
+  "completed_utc": "2026-10-30T09:38:05.189319+00:00",
+  "wall_elapsed_s": 20.910172968000552,
+  "baseline_state_count": 450,
+  "sensitivity_state_count": 90,
+  "planned_state_attempt_count": 540,
+  "total_state_count": 540,
+  "failed_gate_count": 0,
+  "numerical_and_sensitivity_gate_pass": true,
+  "failures": [],
+  "binary_VLE_row_count": 16,
+  "binary_VLE_all_pass": true,
+  "mechanism_sources_sha256": [
+    {
+      "source": "/workspace/.venvs/rocket-c8/lib/python3.12/site-packages/cantera/data/nasa_gas.yaml",
+      "archived_path": "data/nasa_gas.yaml",
+      "sha256": "4de6199d65d2d3db782e30573720c723130953707336add59713b02d8667e4db",
+      "size_bytes": 276140
+    },
+    {
+      "source": "/workspace/.venvs/rocket-c8/lib/python3.12/site-packages/cantera/data/nDodecane_Reitz.yaml",
+      "archived_path": "data/nDodecane_Reitz.yaml",
+      "sha256": "3d3b59ed91dec0d0bcbac2fa2ef2cba13fbd565bfff8f266ca847ed6aa92f7f1",
+      "size_bytes": 109264
+    },
+    {
+      "source": "CoolProp 7.2.0 embedded HEOS JSON: Propane",
+      "archived_path": "data/Propane_CoolProp_HEOS.json",
+      "sha256": "a4f0d4926ec3b1b4dec95da0962eab691dc1e4dfc04d4ba70b36bf568513de25",
+      "size_bytes": 221336
+    },
+    {
+      "source": "CoolProp 7.2.0 embedded HEOS JSON: n-Butane",
+      "archived_path": "data/n-Butane_CoolProp_HEOS.json",
+      "sha256": "ab796d659a1846d682fca6ea5058121c52922d9236e8d924201aec6334b49101",
+      "size_bytes": 204711
+    },
+    {
+      "source": "CoolProp 7.2.0 embedded HEOS JSON: Ethanol",
+      "archived_path": "data/Ethanol_CoolProp_HEOS.json",
+      "sha256": "2c1f9f88d37eacfb3bfbed223380cd853b27b6df9fe59ff3d96461e1cd61e13b",
+      "size_bytes": 224557
+    },
+    {
+      "source": "CoolProp 7.2.0 embedded HEOS JSON: n-Dodecane",
+      "archived_path": "data/n-Dodecane_CoolProp_HEOS.json",
+      "sha256": "d68b051b6e37ba62142ed02379f1f07a20d5ae92e061fa14c8d8da30ad1cfe81",
+      "size_bytes": 211988
+    },
+    {
+      "source": "CoolProp 7.2.0 embedded HEOS JSON: Methane",
+      "archived_path": "data/Methane_CoolProp_HEOS.json",
+      "sha256": "164612322e013ccf5121812a19e36b0563ad06294064781a856806ae671ee054",
+      "size_bytes": 188618
+    },
+    {
+      "source": "CoolProp 7.2.0 embedded HEOS JSON: Water",
+      "archived_path": "data/Water_CoolProp_HEOS.json",
+      "sha256": "c928fdf290447aeb53b5c0bba1496f9a80b43d1b39ef973dffaf62ff65b0aa89",
+      "size_bytes": 210124
+    }
+  ],
+  "scope": {
+    "gas_thermodynamic_equilibrium_only": true,
+    "condensed_carbon_soot_excluded": true,
+    "finite_rate_kinetics_not_run": true,
+    "flame_stability_ignition_thrust_600s_not_validated": true,
+    "pure_n_butane_not_LPG_mixture": true,
+    "n_dodecane_not_kerosene": true,
+    "numerical_pass_not_engine_operating_release": true
+  }
+}

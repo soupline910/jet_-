@@ -1,0 +1,31 @@
+{
+  "schema": "C11_literature_dimension_comparison_v1",
+  "scope": "Unit conversion and nominal dimensional comparison only. No flow, supply-pressure or thermal scaling.",
+  "sources": [
+    "C7 master revision C7-VL-MC-S15-R1",
+    "P2 Maqbool 2015 §2.2, Table 2-1"
+  ],
+  "c7_over_umd_configuration_1": {
+    "chamber_diameter": 1.4363025468721948,
+    "chamber_length": 1.7117425539198905,
+    "tail_first_diameter": 1.6832135113545592,
+    "tail_extension_diameter": 1.4427544383039077,
+    "tail_straight_length_vs_table_length": 1.6732283464566928,
+    "inlet_diameter": 1.4623172103487065,
+    "inlet_straight_length_vs_table_length": 1.1811023622047245,
+    "cylindrical_chamber_volume": 3.531264988277222
+  },
+  "ratios": {
+    "c7_inlet_tail_area": 0.4369434070669348,
+    "umd_inlet_first_tail_area": 0.5789224952741021,
+    "umd_inlet_extension_tail_area": 0.42533081285444235,
+    "c7_bend_CL_R_over_ID": 1.5254237288135593,
+    "c7_180deg_bend_centerline_length_mm": 282.7433388230814
+  },
+  "caveats": [
+    "The source tail is telescoping and flared; no single source tail ID.",
+    "C7 tail and inlet straight-segment lengths exclude its transitions and 180-degree return bend.",
+    "Ratios differing by 1.18..1.71 prove this is not uniform geometric scaling; volume ratio is descriptive only.",
+    "UND inch sizes are design/pipe nominal values; not treated as certified IDs. UPV 50mm tail diameter ID/OD basis unresolved."
+  ]
+}

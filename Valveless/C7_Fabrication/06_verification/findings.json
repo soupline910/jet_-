@@ -1,0 +1,136 @@
+{
+  "schema": "c7_independent_findings_v1",
+  "phase": "FINAL_R1_SCOPED_DIGITAL_REVIEW",
+  "findings": [
+    {
+      "id": "C7-IV-001",
+      "severity": "BLOCKER",
+      "gate": "HOT-FUEL/HOT-FUNCTION",
+      "release_scope": "functional_hot_engine",
+      "status": "OPEN_MISSING_INPUT",
+      "evidence": [
+        "Valveless/C5_Integrated_Pulsejet/shared/parameters.json:combustion_thermal.fuel.identity=null",
+        "Valveless/C5_Integrated_Pulsejet/shared/parameters.json:combustion_thermal.fuel.atomizer",
+        "Valveless/C6_Verification/REPORT_KO.md:VALVELESS_HOT_AUTONOMOUS=MISSING_INPUT",
+        "Valveless/C6_Verification/REPORT_KO.md:VALVELESS_THRUST_LIFE=MISSING_INPUT"
+      ],
+      "implication": "A complete functioning hot engine and its performance are unverified",
+      "required_fix": "Actual fuel, delivery, mission acceptance and operational systems, followed by applicable hot-cycle/performance evidence; keep explicit unreleased status",
+      "blocks_nominal_body_CAD": false,
+      "producer_response": null,
+      "recheck_evidence": null
+    },
+    {
+      "id": "C7-IV-002",
+      "severity": "MAJOR",
+      "gate": "HOT-LOAD/BOM",
+      "release_scope": "fabrication_process",
+      "status": "OPEN_MISSING_INPUT",
+      "evidence": [
+        "Valveless/C5_Integrated_Pulsejet/shared/parameters.json:combustion_thermal.thermal.property_provenance",
+        "Valveless/C6_Verification/geometry/REPORT_KO.md:actual hardware FE/thermal stress/life=MISSING_INPUT"
+      ],
+      "implication": "Geometry cannot establish hot wall/weld life, forming capability or manufacturing quality",
+      "required_fix": "Freeze actual material/product form, process tolerances, forming route, weld/joint/inspection, restraints and load cycles, with applicable verification evidence",
+      "blocks_nominal_body_CAD": false,
+      "producer_response": null,
+      "recheck_evidence": null
+    },
+    {
+      "id": "C7-IV-003",
+      "severity": "OBSERVATION",
+      "gate": "BASIS/CENTRELINE",
+      "release_scope": "measurement_provenance",
+      "status": "CLOSED_DISCLOSURE_VERIFIED_NO_MEASUREMENTS_CLAIMED",
+      "evidence": [
+        "Valveless/C7_Fabrication/00_basis/BASELINE.json:scope",
+        "Valveless/C5_Integrated_Pulsejet/shared/parameters.json:provenance_policy"
+      ],
+      "implication": "Nominal dimensions must not be labelled measured or guaranteed as-built dimensions",
+      "required_fix": "Consistently label nominal, mesh-derived, literature and measured values; any real measurement needs method/instrument/date/specimen/uncertainty",
+      "blocks_nominal_body_CAD": false,
+      "producer_response": "R1 master and all23 PDF sheets label nominal design and NOT AS BUILT; blank inspection fields do not invent measurements",
+      "recheck_evidence": "independent_drawings_results.json:545 checks PASS, all23 pages have NOT AS BUILT and HOT RELEASE=FALSE; visual inspection of sheets02/03/10/15/22"
+    },
+    {
+      "id": "C7-IV-004",
+      "severity": "MAJOR",
+      "gate": "THICKNESS/FLAT",
+      "release_scope": "nominal_body_definition",
+      "status": "CLOSED_RECHECKED",
+      "evidence": [
+        "Valveless/C7_Fabrication/06_verification/independent_reference_results.json:nominal_reference.cone_thickness_and_ideal_development"
+      ],
+      "implication": "A radial 1 mm cone offset would contradict a 1 mm normal sheet callout",
+      "required_fix": "Freeze normal thickness, neutral surface, end trims and butt-joint convention if 1 mm sheet is selected; quantify gas-path changes",
+      "blocks_nominal_body_CAD": false,
+      "producer_response": "R1 freezes1.5mm normal main shells, exact normal cone offsets, X-normal end trims, geometric midsurface and explicit rim steps",
+      "recheck_evidence": "independent_step_package_results.json:380 checks PASS; independent_geometry_summary_results.json:actual two cone surfaces yield1.5mm normal thickness,384 checks PASS"
+    },
+    {
+      "id": "C7-IV-005",
+      "severity": "MINOR",
+      "gate": "FLAT/DOCUMENT",
+      "release_scope": "digital_pattern_contract",
+      "status": "CLOSED_RECHECKED",
+      "evidence": [
+        "Initial raw DXF layers CUT_NOMINAL/BLANK_TRIM/NOTES disagreed with master.fabrication.flat_pattern_layers",
+        "history/independent_patterns_results_9b069a927e0da324.json:initial raw-file hashes and contour audit"
+      ],
+      "implication": "Layer names used to select machine/reference paths could be inconsistent",
+      "required_fix": "Align raw path layers and catalog to frozen master",
+      "blocks_nominal_body_CAD": false,
+      "producer_response": "Manufacturing regenerated paths with NET_GEOMETRY/TRIM_ALLOWANCE/TEXT and aligned catalog",
+      "recheck_evidence": "independent_patterns_results.json: raw DXF layer membership checked against frozen master;76 geometry checks PASS"
+    },
+    {
+      "id": "C7-IV-006",
+      "severity": "MINOR",
+      "gate": "DOCUMENT",
+      "release_scope": "pattern_legibility",
+      "status": "CLOSED_RECHECKED",
+      "evidence": [
+        "Initial inlet_cone.svg and rear_cone.svg check-bar text extended beyond page; Inkscape text bounds recorded in preserved initial independent_patterns_results receipt"
+      ],
+      "implication": "Print calibration instructions were clipped",
+      "required_fix": "Place complete check-bar instructions within canvas",
+      "blocks_nominal_body_CAD": false,
+      "producer_response": "Manufacturing moved and shortened the check-bar note and wrapped long notes",
+      "recheck_evidence": "independent_patterns_results.json: fresh Inkscape bounds show0 clipped text items across all5 SVGs"
+    },
+    {
+      "id": "C7-IV-007",
+      "severity": "MINOR",
+      "gate": "THICKNESS/DOCUMENT",
+      "release_scope": "wall_callout_scope",
+      "status": "CLOSED_RECHECKED",
+      "evidence": [
+        "Historical R0 master5adbf2ca… had main wall1mm while preserved P007 OD6/ID3 defines1.5mm; original finding retained in history"
+      ],
+      "implication": "A blanket R0 1mm wall callout could misdescribe the service stub",
+      "required_fix": "Explicitly identify P007 as1.5mm exception and P008 axial1mm in downstream drawing/BOM",
+      "blocks_nominal_body_CAD": false,
+      "producer_response": "R1 wall_scope applies1.5mm toP001–P006 only; P007 remains own OD6/ID3 and P008 axial1mm; sheet10 explicitly states stock wall does not define this stub",
+      "recheck_evidence": "R1 master fabrication.wall_scope; current PDFsheet10 viewed and textchecked; independent_master_results.json P007normal1.5/P008axial1"
+    },
+    {
+      "id": "C7-IV-008",
+      "severity": "MAJOR",
+      "gate": "FLAT/DOCUMENT",
+      "release_scope": "one_to_one_P005_print_template",
+      "status": "CLOSED_RECHECKED",
+      "evidence": [
+        "history/C7_IV_008_initial/22.pdf",
+        "history/C7_IV_008_initial/22.png",
+        "history/C7_IV_008_initial/finding_evidence.json"
+      ],
+      "implication": "Initial R0 sheet22 cone net/trim crossed header/footer/title and print note",
+      "required_fix": "Reflow or enlarge page while retaining actual1:1 geometry",
+      "blocks_nominal_body_CAD": false,
+      "producer_response": "P005 sheet22 enlarged to420x330mm; print note moved to right; P001 sheet19 enlarged420x500mm; P002 note moved clear of pattern",
+      "recheck_evidence": "independent_drawings_results.json:R1 actual PDF545checksPASS, physical net/trim and100mm bars; fresh sheet22 preview inspected with no frame/title interference"
+    }
+  ],
+  "master_revision": "C7-VL-MC-S15-R1",
+  "master_sha256": "8ca402aa73bad6076f3a043d9ae8d182d15407c93b94ac2c8b6397743f480146"
+}

@@ -1,0 +1,76 @@
+﻿id,part,description_KO,value,unit,master_refs,formula,status,master_sha256
+D-P001-L,P001,축방향 순길이,300.0,mm,gaspath.chamber.x0_mm;gaspath.chamber.x1_mm,x1-x0,NOMINAL_NOT_MEASURED,8ca402aa73bad6076f3a043d9ae8d182d15407c93b94ac2c8b6397743f480146
+D-P001-X0,P001,시작 조립 X,170.0,mm,gaspath.chamber.x0_mm,,NOMINAL_NOT_MEASURED,8ca402aa73bad6076f3a043d9ae8d182d15407c93b94ac2c8b6397743f480146
+D-P001-X1,P001,끝 조립 X,470.0,mm,gaspath.chamber.x1_mm,,NOMINAL_NOT_MEASURED,8ca402aa73bad6076f3a043d9ae8d182d15407c93b94ac2c8b6397743f480146
+D-P001-WRAP,P001,기하 중립면 전개 둘레,356.5707661824415,mm,gaspath.chamber.inner_diameter_mm;fabrication.wall_nominal_mm;fabrication.neutral_fraction,pi*(ID+2*K*t),NOMINAL_NOT_MEASURED,8ca402aa73bad6076f3a043d9ae8d182d15407c93b94ac2c8b6397743f480146
+D-P001-BLANK-L,P001,트림 포함 축방향 블랭크,306.0,mm,gaspath.chamber;fabrication.trim_allowance_mm,L+2*a,NOMINAL_NOT_MEASURED,8ca402aa73bad6076f3a043d9ae8d182d15407c93b94ac2c8b6397743f480146
+D-P001-BLANK-W,P001,트림 포함 둘레방향 블랭크,362.5707661824415,mm,gaspath.chamber;fabrication.trim_allowance_mm,pi*(ID+2*K*t)+2*a,NOMINAL_NOT_MEASURED,8ca402aa73bad6076f3a043d9ae8d182d15407c93b94ac2c8b6397743f480146
+D-P001-ID,P001,내경,112.0,mm,gaspath.chamber.inner_diameter_mm,,NOMINAL_NOT_MEASURED,8ca402aa73bad6076f3a043d9ae8d182d15407c93b94ac2c8b6397743f480146
+D-P001-OD,P001,외경,115.0,mm,gaspath.chamber.inner_diameter_mm;fabrication.wall_nominal_mm,ID+2*t,NOMINAL_NOT_MEASURED,8ca402aa73bad6076f3a043d9ae8d182d15407c93b94ac2c8b6397743f480146
+D-P001-T,P001,명목 법선 판두께,1.5,mm,fabrication.wall_nominal_mm,,PROPOSED_STOCK_NOT_STRUCTURAL_MINIMUM,8ca402aa73bad6076f3a043d9ae8d182d15407c93b94ac2c8b6397743f480146
+D-P002-L,P002,축방향 순길이,45.0,mm,gaspath.rear_transition.x0_mm;gaspath.rear_transition.x1_mm,x1-x0,NOMINAL_NOT_MEASURED,8ca402aa73bad6076f3a043d9ae8d182d15407c93b94ac2c8b6397743f480146
+D-P002-X0,P002,시작 조립 X,125.0,mm,gaspath.rear_transition.x0_mm,,NOMINAL_NOT_MEASURED,8ca402aa73bad6076f3a043d9ae8d182d15407c93b94ac2c8b6397743f480146
+D-P002-X1,P002,끝 조립 X,170.0,mm,gaspath.rear_transition.x1_mm,,NOMINAL_NOT_MEASURED,8ca402aa73bad6076f3a043d9ae8d182d15407c93b94ac2c8b6397743f480146
+D-P002-S,P002,내면 모선 길이,52.22307918918608,mm,gaspath.rear_transition;fabrication.wall_nominal_mm;fabrication.neutral_fraction,"hypot(L,delta_inner_radius)",NOMINAL_NOT_MEASURED,8ca402aa73bad6076f3a043d9ae8d182d15407c93b94ac2c8b6397743f480146
+D-P002-DR,P002,법선두께의 반경방향 증가,1.7407693063062024,mm,gaspath.rear_transition;fabrication.wall_nominal_mm;fabrication.neutral_fraction,t*sqrt(1+(dr/dx)^2),NOMINAL_NOT_MEASURED,8ca402aa73bad6076f3a043d9ae8d182d15407c93b94ac2c8b6397743f480146
+D-P002-STEP,P002,콘-원통 외면 반경 단차,0.2407693063062024,mm,gaspath.rear_transition;fabrication.wall_nominal_mm;fabrication.neutral_fraction,radial_increment-t,NOMINAL_NOT_MEASURED,8ca402aa73bad6076f3a043d9ae8d182d15407c93b94ac2c8b6397743f480146
+D-P002-RIN,P002,전개 섹터 안쪽 반경,59.8503774621757,mm,gaspath.rear_transition;fabrication.wall_nominal_mm;fabrication.neutral_fraction,r_mid_small*slant/abs(dr),NOMINAL_NOT_MEASURED,8ca402aa73bad6076f3a043d9ae8d182d15407c93b94ac2c8b6397743f480146
+D-P002-ROUT,P002,전개 섹터 바깥쪽 반경,112.0734566513618,mm,gaspath.rear_transition;fabrication.wall_nominal_mm;fabrication.neutral_fraction,r_mid_large*slant/abs(dr),NOMINAL_NOT_MEASURED,8ca402aa73bad6076f3a043d9ae8d182d15407c93b94ac2c8b6397743f480146
+D-P002-THETA,P002,전개 섹터 중심각,182.67785331921723,deg,gaspath.rear_transition;fabrication.wall_nominal_mm;fabrication.neutral_fraction,360*abs(dr)/slant,NOMINAL_NOT_MEASURED,8ca402aa73bad6076f3a043d9ae8d182d15407c93b94ac2c8b6397743f480146
+D-P002-ID0,P002,X0 내경,59.0,mm,gaspath.rear_transition.inner_diameter_x0_mm,,NOMINAL_NOT_MEASURED,8ca402aa73bad6076f3a043d9ae8d182d15407c93b94ac2c8b6397743f480146
+D-P002-OD0,P002,X0 끝면 외경,62.481538612612404,mm,gaspath.rear_transition;fabrication.wall_nominal_mm,ID+2*t*sqrt(1+k*k),NOMINAL_NOT_MEASURED,8ca402aa73bad6076f3a043d9ae8d182d15407c93b94ac2c8b6397743f480146
+D-P002-ID1,P002,X1 내경,112.0,mm,gaspath.rear_transition.inner_diameter_x1_mm,,NOMINAL_NOT_MEASURED,8ca402aa73bad6076f3a043d9ae8d182d15407c93b94ac2c8b6397743f480146
+D-P002-OD1,P002,X1 끝면 외경,115.48153861261241,mm,gaspath.rear_transition;fabrication.wall_nominal_mm,ID+2*t*sqrt(1+k*k),NOMINAL_NOT_MEASURED,8ca402aa73bad6076f3a043d9ae8d182d15407c93b94ac2c8b6397743f480146
+D-P002-T,P002,명목 법선 판두께,1.5,mm,fabrication.wall_nominal_mm,,PROPOSED_STOCK_NOT_STRUCTURAL_MINIMUM,8ca402aa73bad6076f3a043d9ae8d182d15407c93b94ac2c8b6397743f480146
+D-P003-CLR,P003,曲管 중심선 반경,90.0,mm,gaspath.return_bend.centerline_radius_mm,,NOMINAL_NOT_MEASURED,8ca402aa73bad6076f3a043d9ae8d182d15407c93b94ac2c8b6397743f480146
+D-P003-ANG,P003,곡관 굽힘각,180.0,deg,gaspath.return_bend.angle_deg,,NOMINAL_NOT_MEASURED,8ca402aa73bad6076f3a043d9ae8d182d15407c93b94ac2c8b6397743f480146
+D-P003-SPAN,P003,다리 중심 간격,180.0,mm,gaspath.return_bend.centerline_radius_mm,2*CLR,NOMINAL_NOT_MEASURED,8ca402aa73bad6076f3a043d9ae8d182d15407c93b94ac2c8b6397743f480146
+D-P003-ARC,P003,완성 중심선 호길이,282.7433388230814,mm,gaspath.return_bend.centerline_radius_mm;gaspath.return_bend.angle_deg,CLR*angle_rad,NOMINAL_NOT_MEASURED,8ca402aa73bad6076f3a043d9ae8d182d15407c93b94ac2c8b6397743f480146
+D-P003-ID,P003,내경,59.0,mm,gaspath.return_bend.inner_diameter_mm,,NOMINAL_NOT_MEASURED,8ca402aa73bad6076f3a043d9ae8d182d15407c93b94ac2c8b6397743f480146
+D-P003-OD,P003,외경,62.0,mm,gaspath.return_bend.inner_diameter_mm;fabrication.wall_nominal_mm,ID+2*t,NOMINAL_NOT_MEASURED,8ca402aa73bad6076f3a043d9ae8d182d15407c93b94ac2c8b6397743f480146
+D-P003-T,P003,명목 법선 판두께,1.5,mm,fabrication.wall_nominal_mm,,PROPOSED_STOCK_NOT_STRUCTURAL_MINIMUM,8ca402aa73bad6076f3a043d9ae8d182d15407c93b94ac2c8b6397743f480146
+D-P004-L,P004,축방향 순길이,1275.0,mm,gaspath.tail.x0_mm;gaspath.tail.x1_mm,x1-x0,NOMINAL_NOT_MEASURED,8ca402aa73bad6076f3a043d9ae8d182d15407c93b94ac2c8b6397743f480146
+D-P004-X0,P004,시작 조립 X,125.0,mm,gaspath.tail.x0_mm,,NOMINAL_NOT_MEASURED,8ca402aa73bad6076f3a043d9ae8d182d15407c93b94ac2c8b6397743f480146
+D-P004-X1,P004,끝 조립 X,1400.0,mm,gaspath.tail.x1_mm,,NOMINAL_NOT_MEASURED,8ca402aa73bad6076f3a043d9ae8d182d15407c93b94ac2c8b6397743f480146
+D-P004-WRAP,P004,기하 중립면 전개 둘레,190.0663555421825,mm,gaspath.tail.inner_diameter_mm;fabrication.wall_nominal_mm;fabrication.neutral_fraction,pi*(ID+2*K*t),NOMINAL_NOT_MEASURED,8ca402aa73bad6076f3a043d9ae8d182d15407c93b94ac2c8b6397743f480146
+D-P004-BLANK-L,P004,트림 포함 축방향 블랭크,1281.0,mm,gaspath.tail;fabrication.trim_allowance_mm,L+2*a,NOMINAL_NOT_MEASURED,8ca402aa73bad6076f3a043d9ae8d182d15407c93b94ac2c8b6397743f480146
+D-P004-BLANK-W,P004,트림 포함 둘레방향 블랭크,196.0663555421825,mm,gaspath.tail;fabrication.trim_allowance_mm,pi*(ID+2*K*t)+2*a,NOMINAL_NOT_MEASURED,8ca402aa73bad6076f3a043d9ae8d182d15407c93b94ac2c8b6397743f480146
+D-P004-ID,P004,내경,59.0,mm,gaspath.tail.inner_diameter_mm,,NOMINAL_NOT_MEASURED,8ca402aa73bad6076f3a043d9ae8d182d15407c93b94ac2c8b6397743f480146
+D-P004-OD,P004,외경,62.0,mm,gaspath.tail.inner_diameter_mm;fabrication.wall_nominal_mm,ID+2*t,NOMINAL_NOT_MEASURED,8ca402aa73bad6076f3a043d9ae8d182d15407c93b94ac2c8b6397743f480146
+D-P004-T,P004,명목 법선 판두께,1.5,mm,fabrication.wall_nominal_mm,,PROPOSED_STOCK_NOT_STRUCTURAL_MINIMUM,8ca402aa73bad6076f3a043d9ae8d182d15407c93b94ac2c8b6397743f480146
+D-P005-L,P005,축방향 순길이,70.0,mm,gaspath.intake_transition.x0_mm;gaspath.intake_transition.x1_mm,x1-x0,NOMINAL_NOT_MEASURED,8ca402aa73bad6076f3a043d9ae8d182d15407c93b94ac2c8b6397743f480146
+D-P005-X0,P005,시작 조립 X,470.0,mm,gaspath.intake_transition.x0_mm,,NOMINAL_NOT_MEASURED,8ca402aa73bad6076f3a043d9ae8d182d15407c93b94ac2c8b6397743f480146
+D-P005-X1,P005,끝 조립 X,540.0,mm,gaspath.intake_transition.x1_mm,,NOMINAL_NOT_MEASURED,8ca402aa73bad6076f3a043d9ae8d182d15407c93b94ac2c8b6397743f480146
+D-P005-S,P005,내면 모선 길이,78.94460082868238,mm,gaspath.intake_transition;fabrication.wall_nominal_mm;fabrication.neutral_fraction,"hypot(L,delta_inner_radius)",NOMINAL_NOT_MEASURED,8ca402aa73bad6076f3a043d9ae8d182d15407c93b94ac2c8b6397743f480146
+D-P005-DR,P005,법선두께의 반경방향 증가,1.6916700177574797,mm,gaspath.intake_transition;fabrication.wall_nominal_mm;fabrication.neutral_fraction,t*sqrt(1+(dr/dx)^2),NOMINAL_NOT_MEASURED,8ca402aa73bad6076f3a043d9ae8d182d15407c93b94ac2c8b6397743f480146
+D-P005-STEP,P005,콘-원통 외면 반경 단차,0.19167001775747972,mm,gaspath.intake_transition;fabrication.wall_nominal_mm;fabrication.neutral_fraction,radial_increment-t,NOMINAL_NOT_MEASURED,8ca402aa73bad6076f3a043d9ae8d182d15407c93b94ac2c8b6397743f480146
+D-P005-RIN,P005,전개 섹터 안쪽 반경,44.00531022745653,mm,gaspath.intake_transition;fabrication.wall_nominal_mm;fabrication.neutral_fraction,r_mid_small*slant/abs(dr),NOMINAL_NOT_MEASURED,8ca402aa73bad6076f3a043d9ae8d182d15407c93b94ac2c8b6397743f480146
+D-P005-ROUT,P005,전개 섹터 바깥쪽 반경,122.94991105613892,mm,gaspath.intake_transition;fabrication.wall_nominal_mm;fabrication.neutral_fraction,r_mid_large*slant/abs(dr),NOMINAL_NOT_MEASURED,8ca402aa73bad6076f3a043d9ae8d182d15407c93b94ac2c8b6397743f480146
+D-P005-THETA,P005,전개 섹터 중심각,166.44583495348976,deg,gaspath.intake_transition;fabrication.wall_nominal_mm;fabrication.neutral_fraction,360*abs(dr)/slant,NOMINAL_NOT_MEASURED,8ca402aa73bad6076f3a043d9ae8d182d15407c93b94ac2c8b6397743f480146
+D-P005-ID0,P005,X0 내경,112.0,mm,gaspath.intake_transition.inner_diameter_x0_mm,,NOMINAL_NOT_MEASURED,8ca402aa73bad6076f3a043d9ae8d182d15407c93b94ac2c8b6397743f480146
+D-P005-OD0,P005,X0 끝면 외경,115.38334003551496,mm,gaspath.intake_transition;fabrication.wall_nominal_mm,ID+2*t*sqrt(1+k*k),NOMINAL_NOT_MEASURED,8ca402aa73bad6076f3a043d9ae8d182d15407c93b94ac2c8b6397743f480146
+D-P005-ID1,P005,X1 내경,39.0,mm,gaspath.intake_transition.inner_diameter_x1_mm,,NOMINAL_NOT_MEASURED,8ca402aa73bad6076f3a043d9ae8d182d15407c93b94ac2c8b6397743f480146
+D-P005-OD1,P005,X1 끝면 외경,42.38334003551496,mm,gaspath.intake_transition;fabrication.wall_nominal_mm,ID+2*t*sqrt(1+k*k),NOMINAL_NOT_MEASURED,8ca402aa73bad6076f3a043d9ae8d182d15407c93b94ac2c8b6397743f480146
+D-P005-T,P005,명목 법선 판두께,1.5,mm,fabrication.wall_nominal_mm,,PROPOSED_STOCK_NOT_STRUCTURAL_MINIMUM,8ca402aa73bad6076f3a043d9ae8d182d15407c93b94ac2c8b6397743f480146
+D-P006-L,P006,축방향 순길이,180.0,mm,gaspath.intake_straight.x0_mm;gaspath.intake_straight.x1_mm,x1-x0,NOMINAL_NOT_MEASURED,8ca402aa73bad6076f3a043d9ae8d182d15407c93b94ac2c8b6397743f480146
+D-P006-X0,P006,시작 조립 X,540.0,mm,gaspath.intake_straight.x0_mm,,NOMINAL_NOT_MEASURED,8ca402aa73bad6076f3a043d9ae8d182d15407c93b94ac2c8b6397743f480146
+D-P006-X1,P006,끝 조립 X,720.0,mm,gaspath.intake_straight.x1_mm,,NOMINAL_NOT_MEASURED,8ca402aa73bad6076f3a043d9ae8d182d15407c93b94ac2c8b6397743f480146
+D-P006-WRAP,P006,기하 중립면 전개 둘레,127.23450247038662,mm,gaspath.intake_straight.inner_diameter_mm;fabrication.wall_nominal_mm;fabrication.neutral_fraction,pi*(ID+2*K*t),NOMINAL_NOT_MEASURED,8ca402aa73bad6076f3a043d9ae8d182d15407c93b94ac2c8b6397743f480146
+D-P006-BLANK-L,P006,트림 포함 축방향 블랭크,186.0,mm,gaspath.intake_straight;fabrication.trim_allowance_mm,L+2*a,NOMINAL_NOT_MEASURED,8ca402aa73bad6076f3a043d9ae8d182d15407c93b94ac2c8b6397743f480146
+D-P006-BLANK-W,P006,트림 포함 둘레방향 블랭크,133.23450247038662,mm,gaspath.intake_straight;fabrication.trim_allowance_mm,pi*(ID+2*K*t)+2*a,NOMINAL_NOT_MEASURED,8ca402aa73bad6076f3a043d9ae8d182d15407c93b94ac2c8b6397743f480146
+D-P006-ID,P006,내경,39.0,mm,gaspath.intake_straight.inner_diameter_mm,,NOMINAL_NOT_MEASURED,8ca402aa73bad6076f3a043d9ae8d182d15407c93b94ac2c8b6397743f480146
+D-P006-OD,P006,외경,42.0,mm,gaspath.intake_straight.inner_diameter_mm;fabrication.wall_nominal_mm,ID+2*t,NOMINAL_NOT_MEASURED,8ca402aa73bad6076f3a043d9ae8d182d15407c93b94ac2c8b6397743f480146
+D-P006-T,P006,명목 법선 판두께,1.5,mm,fabrication.wall_nominal_mm,,PROPOSED_STOCK_NOT_STRUCTURAL_MINIMUM,8ca402aa73bad6076f3a043d9ae8d182d15407c93b94ac2c8b6397743f480146
+D-SVC-axis_x_mm,P007/P008,axis_x_mm,245.0,mm,service_interface.axis_x_mm,,NOMINAL_GEOMETRY_ATTACHMENT_SEAL_HOLD,8ca402aa73bad6076f3a043d9ae8d182d15407c93b94ac2c8b6397743f480146
+D-SVC-axis_y_mm,P007/P008,axis_y_mm,-90.0,mm,service_interface.axis_y_mm,,NOMINAL_GEOMETRY_ATTACHMENT_SEAL_HOLD,8ca402aa73bad6076f3a043d9ae8d182d15407c93b94ac2c8b6397743f480146
+D-SVC-tip_z_mm,P007/P008,tip_z_mm,254.0,mm,service_interface.tip_z_mm,,NOMINAL_GEOMETRY_ATTACHMENT_SEAL_HOLD,8ca402aa73bad6076f3a043d9ae8d182d15407c93b94ac2c8b6397743f480146
+D-SVC-end_z_mm,P007/P008,end_z_mm,280.0,mm,service_interface.end_z_mm,,NOMINAL_GEOMETRY_ATTACHMENT_SEAL_HOLD,8ca402aa73bad6076f3a043d9ae8d182d15407c93b94ac2c8b6397743f480146
+D-SVC-cap_z0_mm,P007/P008,cap_z0_mm,280.0,mm,service_interface.cap_z0_mm,,NOMINAL_GEOMETRY_ATTACHMENT_SEAL_HOLD,8ca402aa73bad6076f3a043d9ae8d182d15407c93b94ac2c8b6397743f480146
+D-SVC-cap_z1_mm,P007/P008,cap_z1_mm,281.0,mm,service_interface.cap_z1_mm,,NOMINAL_GEOMETRY_ATTACHMENT_SEAL_HOLD,8ca402aa73bad6076f3a043d9ae8d182d15407c93b94ac2c8b6397743f480146
+D-SVC-outer_diameter_mm,P007/P008,outer_diameter_mm,6.0,mm,service_interface.outer_diameter_mm,,NOMINAL_GEOMETRY_ATTACHMENT_SEAL_HOLD,8ca402aa73bad6076f3a043d9ae8d182d15407c93b94ac2c8b6397743f480146
+D-SVC-inner_diameter_mm,P007/P008,inner_diameter_mm,3.0,mm,service_interface.inner_diameter_mm,,NOMINAL_GEOMETRY_ATTACHMENT_SEAL_HOLD,8ca402aa73bad6076f3a043d9ae8d182d15407c93b94ac2c8b6397743f480146
+D-SVC-cap_diameter_mm,P007/P008,cap_diameter_mm,6.0,mm,service_interface.cap_diameter_mm,,NOMINAL_GEOMETRY_ATTACHMENT_SEAL_HOLD,8ca402aa73bad6076f3a043d9ae8d182d15407c93b94ac2c8b6397743f480146
+D-SVC-nominal_chamber_hole_diameter_mm,P007/P008,nominal_chamber_hole_diameter_mm,6.0,mm,service_interface.nominal_chamber_hole_diameter_mm,,NOMINAL_GEOMETRY_ATTACHMENT_SEAL_HOLD,8ca402aa73bad6076f3a043d9ae8d182d15407c93b94ac2c8b6397743f480146
+D-GA-X,ASSEMBLY,총조립 x 외형범위,1396.0,mm,gaspath;fabrication.wall_nominal_mm;service_interface,max_bound-min_bound,NOMINAL_NOT_MEASURED,8ca402aa73bad6076f3a043d9ae8d182d15407c93b94ac2c8b6397743f480146
+D-GA-Y,ASSEMBLY,총조립 y 외형범위,268.7407693063062,mm,gaspath;fabrication.wall_nominal_mm;service_interface,max_bound-min_bound,NOMINAL_NOT_MEASURED,8ca402aa73bad6076f3a043d9ae8d182d15407c93b94ac2c8b6397743f480146
+D-GA-Z,ASSEMBLY,총조립 z 외형범위,138.74076930630622,mm,gaspath;fabrication.wall_nominal_mm;service_interface,max_bound-min_bound,NOMINAL_NOT_MEASURED,8ca402aa73bad6076f3a043d9ae8d182d15407c93b94ac2c8b6397743f480146

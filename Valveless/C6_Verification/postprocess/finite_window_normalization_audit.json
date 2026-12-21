@@ -1,0 +1,39 @@
+{
+  "definition": "C=integral(pprime*exp(-i*2*pi*100*t))dt/window; one-sided projected amplitude=2*abs(C)",
+  "previous_v1": "existing C6 finite_window_diagnostics real/imag columns before this correction were2*C; preserved byte-unchanged. Phase/RMS and relative amplitude/phase changes unaffected.",
+  "threshold_change": false,
+  "numerical_engineering_PASS": false,
+  "code_sha256": "58be28da3d3ca7e5610ab9d935a101c8413ba7103484c040e71dd4bf8886aaa5",
+  "outputs": [
+    {
+      "source": "Valveless/C6_Verification/postprocess/coarse_raw_replay.csv",
+      "source_sha256": "3a3dc8166a250e24f1f9e2c57e533a2d7e695bdeb1e4709eb1e23515a8493bb1",
+      "output": "Valveless/C6_Verification/postprocess/finite_window_contract_consistent_v2.csv",
+      "output_sha256": "e2f8043c3939790dfbaefe64166bd12e58d4bd383a7ea21b156a12fd72e01715"
+    },
+    {
+      "source": "Valveless/C6_Verification/postprocess/dt_half/coarse_raw_replay.csv",
+      "source_sha256": "df0a61cb080070c7715112a991518f5aa7e35e2a4091ad9a728c07e4b7a6997e",
+      "output": "Valveless/C6_Verification/postprocess/dt_half/finite_window_contract_consistent_v2.csv",
+      "output_sha256": "26df81a1a25c2f9a5d9b580c75ddcc5d872452bf32e7d8a78340a9d5c2649467"
+    },
+    {
+      "source": "Valveless/C6_Verification/postprocess/exact_coarse/coarse_raw_replay.csv",
+      "source_sha256": "121498f9859c5fdc43bd8a1cdbfd3d0bbf6486a86cab24616f5ef0ea5d027144",
+      "output": "Valveless/C6_Verification/postprocess/exact_coarse/finite_window_contract_consistent_v2.csv",
+      "output_sha256": "e2f8043c3939790dfbaefe64166bd12e58d4bd383a7ea21b156a12fd72e01715"
+    },
+    {
+      "source": "Valveless/C6_Verification/postprocess/outer8/coarse_raw_replay.csv",
+      "source_sha256": "b6e3780a3a4bd019210f20474f15b53fa1f81ec09481e177c265c5854fc10c86",
+      "output": "Valveless/C6_Verification/postprocess/outer8/finite_window_contract_consistent_v2.csv",
+      "output_sha256": "d1355101534c7c26370edf648cffb1afc710ea0d4e035c696d2f11824f25d514"
+    },
+    {
+      "source": "Valveless/C6_Verification/postprocess/source_h_form_v2/coarse_raw_replay.csv",
+      "source_sha256": "6f6f1855736720247f69ff0641562a7aa39ed16c4b9aac2203707bd4e675df87",
+      "output": "Valveless/C6_Verification/postprocess/source_h_form_v2/finite_window_contract_consistent_v2.csv",
+      "output_sha256": "e2f8043c3939790dfbaefe64166bd12e58d4bd383a7ea21b156a12fd72e01715"
+    }
+  ]
+}

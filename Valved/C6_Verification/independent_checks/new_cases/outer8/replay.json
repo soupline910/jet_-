@@ -1,0 +1,179 @@
+{
+  "engine": "Valved",
+  "case_id": "C6_IND_Valved_outer8",
+  "candidate": "minimum_change",
+  "source_case": "Valved/C6_Verification/cases/outer8",
+  "four_statuses": {
+    "execution": "COMPLETED",
+    "numerical": "PASS",
+    "model_applicability": "CONDITIONAL",
+    "experimental_validation": "NOT_AVAILABLE"
+  },
+  "identity": {
+    "shared_sha256": "d630e9327610a5fa5f3f35a21a99c85a76565dac515d06cd6e14ccb84904b959",
+    "shared_saved_match": true,
+    "cold_config_exact_match": true,
+    "wedge_factor_saved_difference": 0.0
+  },
+  "calculated": {
+    "nCells": 1296,
+    "nSaved": 401,
+    "final_s": 0.02,
+    "mass_balance_error_kg": -6.649692903587978e-10,
+    "gross_mass_throughput_kg": 1.5089088630893171e-05,
+    "mass_error_relative_gross_throughput": 4.4069546320865914e-05,
+    "energy_balance_error_J": -0.00019582579938048905,
+    "gross_total_enthalpy_throughput_J": 4.444045878657506,
+    "energy_error_relative_gross_total_enthalpy": 4.406475646908617e-05,
+    "gauge_energy_balance_error_J": 2.127269479079611e-08,
+    "initial_linear_acoustic_energy_J": 2.5523481290678795e-05,
+    "gauge_energy_error_relative_initial_linear_acoustic_energy": 0.0008334558498712683,
+    "primitive_phi_L1_relative_gross_throughput": 0.00011436133728964593,
+    "final_half_mass_error_relative_gross": 1.9843506867310916e-05,
+    "G_minus_A_max_abs_J": 4.012619100378394e-06,
+    "entropy_departure_max_cv_units": 1.5237589037737437e-07,
+    "saved_50_vs_100us_gauge_flux_difference_over_A0": 0.00024614442645767913,
+    "EOS_R_max_relative_error": 1.1358025631125201e-11,
+    "direct_h_gauge_balance_error_J": 2.098430033369747e-08,
+    "direct_h_relative_initial_acoustic": 0.0008221566679997122,
+    "Cp_literal_J_kgK": 1004.675
+  },
+  "saved_scalar_arithmetic": {},
+  "saved_history_arithmetic": {},
+  "initialization": {
+    "strict_ideal_perturbation": {
+      "status": "FAIL",
+      "max_abs_difference": 4.94765117764473e-09,
+      "exceedances": 268
+    },
+    "ideal_absolute_pressure_max_error_Pa": 4.94765117764473e-09,
+    "independent_centres_serialized_p_exact": true,
+    "independent_centres_serialized_T_exact": true,
+    "executed_centres_serialized_p_exact": true,
+    "executed_centres_serialized_T_exact": true,
+    "independent_minus_executed_centres_max_m": 4.241051954068098e-14,
+    "initial_rho": "derived p/(RT), not saved",
+    "initial_phi": "derived zero from saved U=0, not saved"
+  },
+  "gates": {
+    "mass": "PASS",
+    "final_half_mass": "PASS",
+    "conventional_energy": "PASS",
+    "acoustic_scale_energy": "PASS",
+    "initial_ideal_strict": "FAIL",
+    "saved_serialization_exact": "PASS",
+    "GCI": "INSUFFICIENT",
+    "source_h_acoustic_scale_energy": "PASS"
+  },
+  "limits": [
+    "Saved 50us endpoint trapezoids do not verify backward-scheme substep conservation.",
+    "Ambient-subtracted G is not positive quadratic A; entropy/mean/nonlinear contributions remain.",
+    "Mouth viscous work is only declared historical axial-normal approximation.",
+    "Fixed-open straight wedge is a cold surrogate, not actual curved gas path, hot operation or two-way FSI.",
+    "No experimental comparison or sustained thrust/lifetime inference."
+  ],
+  "reed_contact_FSI_applicability": "CONDITIONAL",
+  "schema": "C6-independent-new-cold-case-v1",
+  "utc": "2026-10-23T16:24:14.749713+00:00",
+  "effective_discretization": {
+    "deltaT_s": 2e-06,
+    "endTime_s": 0.02,
+    "PIMPLE_outer_correctors": 8
+  },
+  "copied_historical_manifest_is_source_record": true,
+  "numerical_scope": "Frozen mass/gross, conventional energy/gross, historical acoustic1%, direct-h acoustic1%, executed saved serialization and prepared-input hashes. Strict unrounded-ideal initialization FAIL remains separate; this scoped PASS is not an all-check or engineering PASS.",
+  "prepared_inputs_sha_checks": [
+    {
+      "path": "0/T",
+      "match_prepared_sha256": true
+    },
+    {
+      "path": "0/U",
+      "match_prepared_sha256": true
+    },
+    {
+      "path": "0/p",
+      "match_prepared_sha256": true
+    },
+    {
+      "path": "case_manifest.json",
+      "match_prepared_sha256": true
+    },
+    {
+      "path": "constant/polyMesh/boundary",
+      "match_prepared_sha256": true
+    },
+    {
+      "path": "constant/polyMesh/faces",
+      "match_prepared_sha256": true
+    },
+    {
+      "path": "constant/polyMesh/neighbour",
+      "match_prepared_sha256": true
+    },
+    {
+      "path": "constant/polyMesh/owner",
+      "match_prepared_sha256": true
+    },
+    {
+      "path": "constant/polyMesh/points",
+      "match_prepared_sha256": true
+    },
+    {
+      "path": "constant/polyMesh/sets/twoInternalFacesCells",
+      "match_prepared_sha256": true
+    },
+    {
+      "path": "constant/thermophysicalProperties",
+      "match_prepared_sha256": true
+    },
+    {
+      "path": "constant/turbulenceProperties",
+      "match_prepared_sha256": true
+    },
+    {
+      "path": "initial_profile.json",
+      "match_prepared_sha256": true
+    },
+    {
+      "path": "system/blockMeshDict",
+      "match_prepared_sha256": true
+    },
+    {
+      "path": "system/controlDict",
+      "match_prepared_sha256": true
+    },
+    {
+      "path": "system/fvSchemes",
+      "match_prepared_sha256": true
+    },
+    {
+      "path": "system/fvSolution",
+      "match_prepared_sha256": true
+    }
+  ],
+  "provenance": {
+    "new_consumed_file_counts": {
+      "files": 2017,
+      "bytes": 92293883,
+      "matched": 7,
+      "mismatched": 0,
+      "unlisted": 2010
+    },
+    "original_source_manifest_hashes": {
+      "Shared/ReviewData/Valved/manifest.json": "9ce14352abdbba38edb5a6b027f75c9bbd092d3fa5d0840314d1d8e93e21a517",
+      "Valved/C5_Integrated_Pulsejet/07_verification/verification_manifest.json": "e0d23acc6e56a128fc19f6d954fe2bb5b7b2058d737362ddecabb16f082f31c1"
+    },
+    "note": "New C6 field hashes are recorded in consumed_files.csv; they are a new result version, not expected to exist in original C5 raw manifest.",
+    "job_record_path": "Shared/C6_Verification/resource_pilot/jobs/C6_V_OUTER8.json",
+    "job_record_sha256": "52fc53abc7bce8ec8e1d17f7f40204c9bdb9caf7415beb5af628497fb3073945",
+    "prepared_manifest_sha256": "dfa991ecda7ab70d5cc861db29c6358c794bb1a9f7c25f83878b9083339bda62",
+    "checker_sha256": "8fe17b3ea9d3da06d2468a957b5fc60864349c77e1a3175210047f5307113736",
+    "independent_parser_formula_sha256": "dcce53c370f23f6e551fe0afcf7476d7a41462731eace740a710b1fbf105a654",
+    "contract_sha256": "be34f88e4d57fec498671f9a44512117b6fe591eb67593ae5c574b18776a0df6"
+  },
+  "resource": {
+    "wall_seconds": 14.336628015000315,
+    "checker_max_rss_KiB": 54684
+  }
+}

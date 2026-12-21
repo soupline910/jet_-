@@ -1,0 +1,1 @@
+최초 F station 검사는 같은 x=0.11m에 존재하는 상류R41mm/하류R51mm의 의도한 annular step에서 모든 정점의 최대반경R51을 상류R41과 비교했다. CFD 결함이 아니라 검사 위치의 side 선택 누락이었다. 독립 polyMesh owner/neighbour 인접 cell의 x 위치로 각 상류/하류 planar face를 구별하여 실제반경을 측정했다. 허용오차/동결 입력/CFD 결과는 변경하지 않았다.

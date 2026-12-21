@@ -1,0 +1,21 @@
+﻿inspection_id,stage,feature,proposed_cold_target,method,record,acceptance_scope,measured_value,instrument_id,inspector,date,record_id,disposition
+I01,입고,재료 로트,310S UNS S31008 EN1.4845 후보와 발주 규격 대조,공급사 성적서/로트 대조; 필요시 PMI,성적서ID와 실제 등급/상태/로트,일반 SUS 표기만으로 고온 성능 승인 안됨,,,,,,HOLD_UNMEASURED
+I02,입고,판재 두께,명목1.5mm; 구매 제안1.40to1.60mm,마이크로미터 교정확인 후 각 절단재 여러 지점,최소/최대/위치,가공 관리 목표; 구조 감육 허용치 아님,,,,,,HOLD_UNMEASURED
+I03,절단,원통/콘 패턴,geometric_developments.json 및 pattern_net_and_blank.csv와 대조,테이프/스케일/프로파일 템플릿; 재료 두께 확인,부품ID/절단 파일해시/실측치,kerf와 용접수축은 별도 실측,,,,,,HOLD_UNMEASURED
+I04,쿠폰,절단폭/변형,실제 절단기의 절단폭과 열영향/버 제거 확인,동일 로트 쿠폰; 절단 후 측정,kerf mm 및 사용 공구,미보정 DXF를 최종 CNC 승인으로 사용 안함,,,,,,HOLD_UNMEASURED
+I05,성형,챔버 내경,112 plusminus0.5mm,축3곳 각0/90도 내경 게이지,모든 원시 측정과 계기분해능,냉간 기하만,,,,,,HOLD_UNMEASURED
+I06,성형,흡입관 내경,39 plusminus0.3mm,축3곳 각0/90도 내경 게이지,모든 원시 측정과 계기분해능,냉간 기하만,,,,,,HOLD_UNMEASURED
+I07,성형,배기관 내경,59 plusminus0.3mm,양단/중앙과 추가 지점 내경 게이지/내시경,축위치/방위/실측값,냉간 기하만,,,,,,HOLD_UNMEASURED
+I08,절단 후,챔버/흡입관 순길이,300 plusminus0.5 and180 plusminus0.5mm,평행 기준면과 길이 게이지,실측길이와 온도,용접 후 최종 총조립도 재측정,,,,,,HOLD_UNMEASURED
+I09,절단 후,배기관 순길이,1275 plusminus1.0mm,평행 기준면과 길이 게이지,실측길이와 온도,용접 후 최종 총조립도 재측정,,,,,,HOLD_UNMEASURED
+I10,전이콘,내부 끝단/축길이,흡입39to112 axial70 plusminus0.5; 후단59to112 axial45 plusminus0.5mm,내경 게이지와 축방향 끝면 지그,두 끝 내경/길이/외경,법선1.5mm와 반경1.5mm 혼용 금지,,,,,,HOLD_UNMEASURED
+I11,곡관 입고,CLR/각도/간격,90 plusminus1mm;180 plusminus0.5deg;180 plusminus1mm,접선 지그/중심선 템플릿 또는 CMM/스캔,곡선 좌표/피팅 잔차/장비,실제 U형상 확인; 표기 CLR만으로 합격 안함,,,,,,HOLD_UNMEASURED
+I12,곡관 입고,내경/타원화,평균ID59 plusminus0.5mm; 최소ID58.5mm; (Dmax-Dmin)/59 <=2percent,양단/45/90/135도 단면 계측 또는 검증된 스캔,각 위치 Dmax/Dmin 및 접근 불가 항목,공급공정 실현성 확인이 필요한 제안 목표,,,,,,HOLD_UNMEASURED
+I13,곡관 입고,최소벽/주름/균열,최소벽 수치기준은 구조/공정 자격에서 미정; 실측누락은 승인불가,얇은벽 측정에 검증된 UT 또는 단면 쿠폰/공정자료; VT/PT,최소벽 값/위치/검증방법과 실제 성형상태,명목1.5mm를 벤드 최저벽으로 간주 안함,,,,,,HOLD_UNMEASURED
+I14,TIG 전,기하 맞춤,겹침0; 내면 단차 제안<=0.20mm; 루트 갭은 쿠폰결정,분할 게이지/필러게이지/내시경,갭/단차/지그/가접순서,스퀘어 버트 쿠폰 필요,,,,,,HOLD_UNMEASURED
+I15,TIG 후,내면 루트/외면 결함,미용입/뚫림/균열 관찰시 보류; 내면 돌출 기하 목표<=0.20mm,VT100percent/PT/보어스코프; 필요한 추가 NDT 별도결정,사진과 검사자/절차/결함지도,용접 규격의 합격수준/열간피로 승인 아님,,,,,,HOLD_UNMEASURED
+I16,TIG 후,직진/직각/조립위치,배기관 직진도1mm/1275; 끝면직각0.5mm/100; 입구X720와출구X1400 각plusminus2mm,정반/축지그/각도게이지,냉각 후 클램프 해제 상태값,변형을 강제구속하여 숨기지 않음,,,,,,HOLD_UNMEASURED
+I17,서비스 포트,HOLD 치수/밀봉,스텁축X245/Y-90 plusminus0.5;tipZ254;endZ280;캡1mm의 고정/밀봉은별도확정,내시경/현장 치수/밀봉 도면 대조,체결방법/실측치/고정상태,디스크만 올린 CAD접촉은 실물 기밀성 증거 아님,,,,,,HOLD_UNMEASURED
+I18,완성 냉간,누설계획,P_leak/t_hold/leak_rate_limit 모두 미정; 승인된 별도 계획 없으면 수행/합격표시 안함,시험계기/차압/최대저장에너지/안전한 배출/고정 확인,서명된 계획과 원시 누설/차압이력,CFD100Pa나과거30000Pa를시험압력으로전용금지,,,,,,HOLD_UNMEASURED
+I19,조립 지지,슬라이더/구속,하나의 축방향 기준과 나머지 팽창 허용; 스트로크/마찰/체결토크 미정,상온 수동 이동 확인 및 별도 지지설계검토,실제 간극/스트로크/마찰과 제약방향,상온 이동 가능을 고온 지지승인으로표현금지,,,,,,HOLD_UNMEASURED
+I20,최종,상태/추적성,부품/판재/절단파일/쿠폰/WPS/검사기록의 개정 일치,기록 대조,실제 중량/개정/미완항목,HOT release=false 유지,,,,,,HOLD_UNMEASURED

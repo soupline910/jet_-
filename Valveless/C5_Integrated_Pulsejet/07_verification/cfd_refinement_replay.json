@@ -1,0 +1,71 @@
+{
+  "records": {
+    "coarse": {
+      "raw_pch_mean_comparison": {
+        "max_abs_error": 1.4210854715202004e-14,
+        "pass_all": true
+      },
+      "finite_window_RMS_Pa": 16.40652355491537,
+      "projection_frequency_Hz": 100.0,
+      "projection_amplitude_Pa": 2.383125805488981,
+      "projection_phase_deg": 150.29291650485294,
+      "duration_s": 0.02,
+      "samples": 401
+    },
+    "fine": {
+      "raw_pch_mean_comparison": {
+        "max_abs_error": 2.1316282072803006e-14,
+        "pass_all": true
+      },
+      "finite_window_RMS_Pa": 16.464061011014355,
+      "projection_frequency_Hz": 100.0,
+      "projection_amplitude_Pa": 2.379460527521904,
+      "projection_phase_deg": 152.5038592253475,
+      "duration_s": 0.02,
+      "samples": 401
+    },
+    "medium": {
+      "raw_pch_mean_comparison": {
+        "max_abs_error": 4.263256414560601e-14,
+        "pass_all": true
+      },
+      "finite_window_RMS_Pa": 16.44781319430822,
+      "projection_frequency_Hz": 100.0,
+      "projection_amplitude_Pa": 2.382687724006858,
+      "projection_phase_deg": 152.09721202932073,
+      "duration_s": 0.02,
+      "samples": 401
+    },
+    "medium_half_dt": {
+      "raw_pch_mean_comparison": {
+        "max_abs_error": 3.552713678800501e-14,
+        "pass_all": true
+      },
+      "finite_window_RMS_Pa": 16.44383224871977,
+      "projection_frequency_Hz": 100.0,
+      "projection_amplitude_Pa": 2.3778375066634845,
+      "projection_phase_deg": 151.66151628099206,
+      "duration_s": 0.02,
+      "samples": 401
+    }
+  },
+  "comparisons": [
+    {
+      "study": "space_medium_to_fine",
+      "amplitude_relative_change": 0.000986865676412596,
+      "phase_change_deg": 0.4066471960267677,
+      "whole_waveform_relative_L2": 0.01906910874990598,
+      "pass_all": true
+    },
+    {
+      "study": "time_medium_to_half_dt",
+      "amplitude_relative_change": 0.00024209354171444986,
+      "phase_change_deg": 0.4356957483286692,
+      "whole_waveform_relative_L2": 0.0048652556868649995,
+      "pass_all": true
+    }
+  ],
+  "all_pressure_averages_pass": true,
+  "scope": "Fixed20ms-window RMS and100Hz complex projection only; 20ms spans about1–2 low-frequency cycles, so no precise modal-frequency/decay/GCI validation claimed.",
+  "GCI": "INSUFFICIENT"
+}

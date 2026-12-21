@@ -1,0 +1,73 @@
+{
+  "candidate": "baseline_proxy",
+  "boundary": "fixed_open",
+  "parameters_sha256": "abb802ff587a17f38d548d365171625064bcc04f59b475b85d60a0306cccaafa",
+  "engine_kind": "valveless",
+  "planes": {
+    "inlet_chamber_junction": {
+      "xyz_m": [
+        0.47,
+        -0.09,
+        0.2
+      ],
+      "normal_from_chamber": [
+        1,
+        0,
+        0
+      ],
+      "p_column": "inlet_chamber_p_prime_Pa",
+      "Q_column": "inlet_junction_Q_out_m3_s"
+    },
+    "tail_chamber_junction": {
+      "xyz_m": [
+        0.17,
+        -0.09,
+        0.2
+      ],
+      "normal_from_chamber": [
+        -1,
+        0,
+        0
+      ],
+      "p_column": "tail_chamber_p_prime_Pa",
+      "Q_column": "tail_junction_Q_out_m3_s"
+    },
+    "inlet_mouth": {
+      "xyz_m": [
+        0.72,
+        -0.09,
+        0.2
+      ],
+      "normal_outward": [
+        1,
+        0,
+        0
+      ],
+      "p_column": "inlet_mouth_p_prime_Pa",
+      "Q_column": "inlet_mouth_Q_out_m3_s",
+      "status": "active"
+    },
+    "tail_mouth": {
+      "xyz_m": [
+        1.4,
+        0.09,
+        0.2
+      ],
+      "normal_outward": [
+        1,
+        0,
+        0
+      ],
+      "p_column": "tail_mouth_p_prime_Pa",
+      "Q_column": "tail_mouth_Q_out_m3_s"
+    }
+  },
+  "coordinate_status": "proxy_reference_mapping_from_minimum_change_not_literal_source",
+  "pressure_basis": "static perturbation relative absolute ambient, SI Pa",
+  "temperature_basis": "uniform prescribed reference gas temperature; no solved entropy/temperature field",
+  "volume_flow_basis": "acoustic signed m3/s; positive outward from chamber",
+  "mass_flow_basis": "rho0 times Qprime, no mean engine transport",
+  "chamber_front_closed_boundary_gap": null,
+  "two_way_reed_coupling": false,
+  "thrust_or_self_running_validated": false
+}
