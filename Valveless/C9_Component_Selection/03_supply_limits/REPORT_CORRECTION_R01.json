@@ -1,0 +1,26 @@
+{
+  "finding": "R-01",
+  "scope": "Report presentation and run-completion accounting; physics/code/frozen inputs/gates/raw outputs unchanged",
+  "original_bad_table_excerpt": "positive_minimum_total_thermal_capacity | -3109.7751 | 0 | PASS",
+  "reason": "The numerical gate internally uses the transformed inequality -min(thermal capacity)<=0. Reporting that transformed value without its meaning looked like a negative physical thermal capacity.",
+  "physical_source_metric": {
+    "path": "results/campaign_r0/checks.json",
+    "metric": "metrics.minimum_total_thermal_capacity_J_K",
+    "value_J_K": 3109.775054978562
+  },
+  "corrected_display": "minimum_total_thermal_capacity_J_K | 3109.7751 | >0 | PASS",
+  "run_accounting_added": {
+    "requested_conditions": 864,
+    "initial_pressure_stop_only": 216,
+    "advanced_time_integration": 648,
+    "reached_600s": 259,
+    "advanced_then_stopped_prefix": 389,
+    "interpretation": "864 requested cases are not864 completed600s trajectories. Stop prefixes remain valid conservation/event evidence over their saved intervals."
+  },
+  "independent_result_added": "../06_independent/raw/tank_campaign_audit.json; pass;864 ledgers and4 alternate cases/1712 common states; HEOS property model shared",
+  "whole_pre_correction_report_bytes_archived": false,
+  "preservation_note": "The original bad row is preserved in this record. The unaltered checks.json retains both positive raw metric and transformed gate value, so the discrepancy can be reconstructed without inventing an old report file hash.",
+  "unchanged_frozen_primary_code_sha256": "5c87b6aee6212fc30d838d53a69e01ec6e4d17dffe5bc008a6a754ac16d693c8",
+  "unchanged_frozen_primary_inputs_sha256": "703247506575bfce249dcd663ad6f29b8bc75ca5bda25e63a3cf858017bd3ba2",
+  "unchanged_frozen_primary_gates_sha256": "08a024909be372f8b61ed16dc9c86bbb51f1b193e758ec3e933d57cd021ca566"
+}

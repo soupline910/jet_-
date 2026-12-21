@@ -1,0 +1,180 @@
+{
+  "status": "PASS",
+  "metrics": {
+    "dt1": {
+      "mass_balance_absolute_kg_max": 2.220446049250313e-16,
+      "dynamic_energy_closure_relative_max": 1.2580160444054444e-10,
+      "dynamic_energy_closure_absolute_J_max": 1.171603798866272e-06,
+      "reference_shift_energy_closure_difference_J_max": 7.566995918750763e-10,
+      "two_phase_volume_residual_relative_max": 1.4456028966473392e-16,
+      "minimum_total_thermal_capacity_J_K": 11360.190980228212
+    },
+    "dt0p5": {
+      "mass_balance_absolute_kg_max": 2.220446049250313e-16,
+      "dynamic_energy_closure_relative_max": 2.469371482719017e-11,
+      "dynamic_energy_closure_absolute_J_max": 3.150780685245991e-07,
+      "reference_shift_energy_closure_difference_J_max": 8.149072527885437e-10,
+      "two_phase_volume_residual_relative_max": 1.4456028966473392e-16,
+      "minimum_total_thermal_capacity_J_K": 11360.190980225749
+    }
+  },
+  "time_refinement": {
+    "T_max_K": 1.078319655789528e-10,
+    "p_relative_max": 3.2395330802481865e-12,
+    "liquid_mass_over_initial_max": 8.099450110097966e-14,
+    "pressure_crossing_time_max_s": 1.6511710441591276e-05
+  },
+  "tests": [
+    {
+      "name": "dt1_mass_balance_absolute_kg_max",
+      "value": 2.220446049250313e-16,
+      "bound": 1e-10,
+      "pass": true
+    },
+    {
+      "name": "dt1_dynamic_energy_closure_relative_max",
+      "value": 1.2580160444054444e-10,
+      "bound": 0.001,
+      "pass": true
+    },
+    {
+      "name": "dt1_reference_shift_energy_closure_difference_J_max",
+      "value": 7.566995918750763e-10,
+      "bound": 1e-05,
+      "pass": true
+    },
+    {
+      "name": "dt1_two_phase_volume_residual_relative_max",
+      "value": 1.4456028966473392e-16,
+      "bound": 1e-09,
+      "pass": true
+    },
+    {
+      "name": "dt1_negative_minimum_thermal_capacity",
+      "value": -11360.190980228212,
+      "bound": 0,
+      "pass": true
+    },
+    {
+      "name": "dt0p5_mass_balance_absolute_kg_max",
+      "value": 2.220446049250313e-16,
+      "bound": 1e-10,
+      "pass": true
+    },
+    {
+      "name": "dt0p5_dynamic_energy_closure_relative_max",
+      "value": 2.469371482719017e-11,
+      "bound": 0.001,
+      "pass": true
+    },
+    {
+      "name": "dt0p5_reference_shift_energy_closure_difference_J_max",
+      "value": 8.149072527885437e-10,
+      "bound": 1e-05,
+      "pass": true
+    },
+    {
+      "name": "dt0p5_two_phase_volume_residual_relative_max",
+      "value": 1.4456028966473392e-16,
+      "bound": 1e-09,
+      "pass": true
+    },
+    {
+      "name": "dt0p5_negative_minimum_thermal_capacity",
+      "value": -11360.190980225749,
+      "bound": 0,
+      "pass": true
+    },
+    {
+      "name": "dt1_vs_dt0p5_T_max_K",
+      "value": 1.078319655789528e-10,
+      "bound": 0.2,
+      "pass": true
+    },
+    {
+      "name": "dt1_vs_dt0p5_p_relative_max",
+      "value": 3.2395330802481865e-12,
+      "bound": 0.01,
+      "pass": true
+    },
+    {
+      "name": "dt1_vs_dt0p5_liquid_mass_over_initial_max",
+      "value": 8.099450110097966e-14,
+      "bound": 0.002,
+      "pass": true
+    },
+    {
+      "name": "same600sclassification_generic_ID6mm_L1m_K5_a0_droop0_B-47-SS",
+      "value": 0,
+      "bound": 0,
+      "pass": true
+    },
+    {
+      "name": "same600sclassification_generic_ID6mm_L1m_K5_a0_droop0_B-55-SS",
+      "value": 0,
+      "bound": 0,
+      "pass": true
+    },
+    {
+      "name": "same600sclassification_GOK0450200_ID6p3mm_L1p5m_K5assumed_a0_droop0_B-47-SS",
+      "value": 0,
+      "bound": 0,
+      "pass": true
+    },
+    {
+      "name": "same600sclassification_GOK0450200_ID6p3mm_L1p5m_K5assumed_a0_droop0_B-55-SS",
+      "value": 0,
+      "bound": 0,
+      "pass": true
+    },
+    {
+      "name": "pressure_crossing_time_delta",
+      "value": 1.6511710441591276e-05,
+      "bound": 2.0,
+      "pass": true
+    },
+    {
+      "name": "headroom_arithmetic_error_Pa",
+      "value": 0.0,
+      "bound": 1e-06,
+      "pass": true
+    },
+    {
+      "name": "initial_mass_above_nominal_label_kg",
+      "value": 0,
+      "bound": 0.0,
+      "pass": true
+    }
+  ],
+  "root_source_provenance": [
+    {
+      "group_id": "generic_ID6mm_L1m_K5_a0_droop0",
+      "sku": "B-47-SS",
+      "source_csv_sha256": "6055dac6df00b3308f62140e78e2d469aa042bb8994cbeb1eab9ce525bd5c350",
+      "row_line_1based": 528,
+      "headroom_arithmetic_error_Pa": 0.0
+    },
+    {
+      "group_id": "generic_ID6mm_L1m_K5_a0_droop0",
+      "sku": "B-55-SS",
+      "source_csv_sha256": "6055dac6df00b3308f62140e78e2d469aa042bb8994cbeb1eab9ce525bd5c350",
+      "row_line_1based": 696,
+      "headroom_arithmetic_error_Pa": 0.0
+    },
+    {
+      "group_id": "GOK0450200_ID6p3mm_L1p5m_K5assumed_a0_droop0",
+      "sku": "B-47-SS",
+      "source_csv_sha256": "6883c74f84d2c67e955d888e7bb60ecb8044b0a1034d3b57c81b154ea0e02712",
+      "row_line_1based": 183,
+      "headroom_arithmetic_error_Pa": 0.0
+    },
+    {
+      "group_id": "GOK0450200_ID6p3mm_L1p5m_K5assumed_a0_droop0",
+      "sku": "B-55-SS",
+      "source_csv_sha256": "6883c74f84d2c67e955d888e7bb60ecb8044b0a1034d3b57c81b154ea0e02712",
+      "row_line_1based": 135,
+      "headroom_arithmetic_error_Pa": 0.0
+    }
+  ],
+  "physical_status": "CONDITIONAL_SOURCE_HEADROOM_ONLY; actualUA,fullwallparticipation,composition,regulatorandtipTresponseunqualified"
+}

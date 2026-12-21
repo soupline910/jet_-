@@ -1,0 +1,122 @@
+{
+  "revision": "C9-SUPPLY-R0",
+  "status": "pre-run proposed input; no actual cylinder qualification",
+  "fluid": "Propane",
+  "backend": "HEOS",
+  "duration_s": 600.0,
+  "ambient_pressure_Pa": 101325.0,
+  "ambient_and_initial_temperature_C": [
+    -20.0,
+    -10.0,
+    0.0,
+    20.0
+  ],
+  "vessels_assumed": [
+    {
+      "id": "V0071L",
+      "volume_m3": 0.0071,
+      "advertised_empty_mass_kg": 6.1,
+      "wall_heat_capacity_J_K": 3050.0
+    },
+    {
+      "id": "V12L",
+      "volume_m3": 0.012,
+      "advertised_empty_mass_kg": 9.6,
+      "wall_heat_capacity_J_K": 4800.0
+    },
+    {
+      "id": "V24L",
+      "volume_m3": 0.024,
+      "advertised_empty_mass_kg": 11.9,
+      "wall_heat_capacity_J_K": 5950.0
+    }
+  ],
+  "vessel_geometry_source": "https://www.toolnshop.co.kr/Shop/Shop_view/?code=82530, retailer Campmaster LPG3/5/10kg cylinders. Empty shell mass as advertised, not an inspected drawing or vapor-withdrawal approval.",
+  "wall_heat_capacity_assumption": "Advertised empty mass times assumed constant cp=500 J/(kg K); all wall participates at fluid temperature; no measured calorimetry or real transient wall-fluid resistance.",
+  "initial_liquid_volume_fractions_assumed": [
+    0.2,
+    0.5,
+    0.8
+  ],
+  "effective_ambient_UA_W_K_assumed": [
+    0.0,
+    5.0,
+    15.0,
+    30.0
+  ],
+  "candidate_withdrawal_g_s_assumed": [
+    0.2,
+    0.5,
+    1.0,
+    2.0,
+    3.3333333333333335,
+    5.0
+  ],
+  "regulator_link": {
+    "candidate": "GOK M50-V 01 542 16",
+    "source": "https://www.gok.de/media/9b/71/1e/1714740522/0157350_DRG_DE.pdf?ts=1777339637",
+    "source_location": "TECHNICAL DATA, reported by C9 supply hardware task",
+    "outlet_gauge_bar_assumed": [
+      0.5,
+      1.0,
+      2.0,
+      3.0,
+      4.0
+    ],
+    "minimum_inlet_above_outlet_Pa": 150000.0,
+    "minimum_inlet_interpretation": "p_in_abs >= p_out_abs + 1.5 bar; outlet gauge reference pending manufacturer evidence confirmation",
+    "nominal_capacity_kg_h": 12.0,
+    "nominal_capacity_use": "catalog reference only; no recovered flow/droop/temperature curve, so not a verified delivered capacity",
+    "not_included": "line pressure losses upstream of regulator, pulsation, droop, icing and regulator outlet gas temperature",
+    "source_ids": [
+      "H03",
+      "H04"
+    ],
+    "evidence_paths": [
+      "../02_supply_hardware/evidence/pages/H03.md",
+      "../02_supply_hardware/evidence/pages/H04.md"
+    ]
+  },
+  "saturation_table": {
+    "T_min_K": 230.0,
+    "T_max_K": 300.0,
+    "base_spacing_K": 0.1,
+    "refined_spacing_K": 0.05
+  },
+  "rk4_timesteps_s": [
+    4.0,
+    2.0,
+    1.0
+  ],
+  "capacity_bisection": {
+    "flow_upper_g_s": 5.0,
+    "iterations": 12,
+    "timestep_s": 2.0
+  },
+  "pilot": {
+    "maximum_steps": 200,
+    "duration_s": 600.0,
+    "timestep_s": 4.0
+  },
+  "minimum_remaining_mass_kg": 1e-06,
+  "enthalpy_reference_shift_J_kg": 1000000.0,
+  "propane_LHV_J_kg": 46331852.76409546,
+  "LHV_source": "../../C8_Fuel_Injector/03_thermochemistry/results/campaign_r1/fuel_properties.json, propane; 300 K ideal gas fuel and gas CO2/H2O products",
+  "assumption_limits": [
+    "None of the vessel volumes, wall heat capacities, fills or UAs is a measured or selected cylinder.",
+    "Single uniform temperature for fluid and wall, instantaneous phase equilibrium, rigid fixed volume, pure propane.",
+    "UA is an assumed constant effective ambient-to-lumped-fluid conductance; no inferred wetted area or heater, and no changing external heat source.",
+    "Withdrawal is prescribed saturated vapor while two phase; gas EOS after liquid exhaustion. No liquid carryover or vapor line condensation model.",
+    "A commanded-flow trajectory after its first regulator pressure crossing is an infeasible demand diagnostic, not predicted delivered flow.",
+    "This model gives conditional source-side availability. It does not infer engine fuel demand, stable combustion, thrust or a safe physical operating setting."
+  ],
+  "vessel_geometry_source_ids": [
+    "H13"
+  ],
+  "vessel_geometry_evidence_path": "../02_supply_hardware/evidence/pages/H13.md",
+  "source_files_sha256": {
+    "02_supply_hardware/evidence/pages/H13.md": "7c24dfd3c3c375121276609e1a802ce4c5922e9301a6922d726fe9240116627c",
+    "02_supply_hardware/evidence/pages/H03.md": "3f4d4952a0d06ec99f6fc52c17c7e2f032b13db111fc1fa5470705d6af373103",
+    "02_supply_hardware/evidence/pages/H04.md": "428f63214e0e45cef473adc8fa467f64a8a83755f0bd5bb07c187b923393a77d"
+  }
+}

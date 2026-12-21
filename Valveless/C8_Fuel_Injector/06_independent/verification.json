@@ -1,0 +1,52 @@
+{
+  "schema": "C8_independent_scoped_verdict_v1",
+  "revision": "C8-IV-R1",
+  "recorded_utc": "2026-10-30T09:47:12.916807+00:00",
+  "numerical_verdict": "PASS_WITHIN_DECLARED_MODELS",
+  "primary_function_imports": false,
+  "independent_algorithms": [
+    "NASA7 polynomial and atom balance",
+    "element-potential constrained HP solve, 7 checkpoints",
+    "exit-Mach/rho/velocity signed nozzle",
+    "own Simpson quadrature, all 165 raw histories",
+    "DOP853 m,T storage dynamics, 3 nontrivial checkpoints"
+  ],
+  "thermochemistry_raw_states": 540,
+  "feed_raw_files": 165,
+  "feed_raw_time_states": 4680165,
+  "all_four_audit_receipts_pass": true,
+  "evidence": [
+    {
+      "path": "raw/thermo_campaign_audit.json",
+      "sha256": "2c54ce0fed8d4e2671833afe31fb1be7ae0e264ca6aef99be8748889d4073a68",
+      "pass": true
+    },
+    {
+      "path": "raw/feed_campaign_audit.json",
+      "sha256": "99955ca6e6ca3737475304ca7eee8d01c446b11858d455894aa447cc5f52be22",
+      "pass": true
+    },
+    {
+      "path": "raw/source_audit_campaign.json",
+      "sha256": "30197087138a9f93b6d0d731a992a6cf22364714619f07a1ccae6c6f995a547a",
+      "pass": true
+    },
+    {
+      "path": "raw/phase_mixture_audit.json",
+      "sha256": "d9f2b665e2fa9996ac75ab3befd39e3c5fd99e3f7762e4c03d4cff97233a377d",
+      "pass": true
+    }
+  ],
+  "model_applicability": "CONDITIONAL_SCREENING_ONLY",
+  "experimental_engine_performance": "NOT_VERIFIED",
+  "mission600s": "NOT_VERIFIED",
+  "full_system_budget500k": "UNRESOLVED",
+  "absolute_property_model_independence": false,
+  "shared_dependencies": "NASA/Cantera/CoolProp property data and NumPy/SciPy numerical environment; independent equations/algorithms do not validate the shared property models",
+  "scope_holds": [
+    "C8-IV-08",
+    "C8-IV-09"
+  ],
+  "report": "REPORT_KO.md",
+  "findings": "findings.json"
+}

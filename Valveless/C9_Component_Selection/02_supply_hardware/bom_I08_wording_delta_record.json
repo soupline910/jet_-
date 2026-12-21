@@ -1,0 +1,48 @@
+{
+  "reason": "I08 wording clarified to preserve existing C7 P007/P008 and target separate new hot jet/mount. Two prose strings changed after 04 hose campaign.",
+  "old_snapshot_path": "evidence/history/2026-10-30_bom_I08_wording_correction/supply_bom_candidates_before_I08.json",
+  "old_snapshot_sha256": "3a69e92116f4b1ce5c7968c47a3724b15ea6f874e3d657141d4e746a6772cb01",
+  "old_snapshot_bytes": 8570,
+  "reconstruction": "Exact inverse of known I08 to_part/reason patch; JSON serialization unchanged; verified against the recorded 04 execution-time SHA256 before writing snapshot.",
+  "current_path": "supply_bom_candidates.json",
+  "current_sha256": "8312e969d2efe843fac963d758949d5c6cc253ecd2e707781fc2dd1297cdf09c",
+  "current_bytes": 8704,
+  "changes": [
+    {
+      "path": "/interfaces/7/reason",
+      "old": "Stub is capped cold geometry, not an injector or pressure fitting; separate pressure/thermal interface drawing required",
+      "current": "Existing C7 P007/P008 capped cold geometry is preserved and is not converted into a hot lance; separate new pressure/thermal interface design and assembly calibration required"
+    },
+    {
+      "path": "/interfaces/7/to_part",
+      "old": "C7 OD6/ID3 capped service stub/hot lance",
+      "current": "separate new hot jet and mount under a dedicated revised interface drawing; preserve existing C7 P007/P008 capped stub"
+    }
+  ],
+  "verification": {
+    "exact_old_sha_matches_04": true,
+    "current_BOM_bytes_preserved": true,
+    "entire_hose_candidate_equal": true,
+    "hose_candidate_canonical_sha256_old": "2b603f5903ce63cd2aa4de77ebcc24cbc72ec100f2f1d3a7c0bfa0f5f92da8fd",
+    "hose_candidate_canonical_sha256_current": "2b603f5903ce63cd2aa4de77ebcc24cbc72ec100f2f1d3a7c0bfa0f5f92da8fd",
+    "hose_numerical_projection_old": {
+      "/length_m": 1.5,
+      "/inside_diameter_mm": 6.3,
+      "/wall_thickness_mm": 3.5,
+      "/maximum_permissible_PS_bar": 10,
+      "/cold_resistance_C": -30
+    },
+    "hose_numerical_projection_current": {
+      "/length_m": 1.5,
+      "/inside_diameter_mm": 6.3,
+      "/wall_thickness_mm": 3.5,
+      "/maximum_permissible_PS_bar": 10,
+      "/cold_resistance_C": -30
+    },
+    "all_BOM_numerical_fields_equal": true,
+    "all_BOM_numerical_projection_sha256_old": "f41d1249398bfe644091b88f411843b459a252c4edaf649ec3a2bfa53a9fb2cd",
+    "all_BOM_numerical_projection_sha256_current": "f41d1249398bfe644091b88f411843b459a252c4edaf649ec3a2bfa53a9fb2cd"
+  },
+  "original_04_inputs_manifests_modified": false,
+  "manufacturer_raw_source_pages_modified": false
+}

@@ -1,0 +1,18 @@
+{
+  "schema": "C9_post_model_interpretation_plan_v1",
+  "does_not_change_primary_input_gates_code": true,
+  "phase": {
+    "method": "For every retained phase sample, inspect17 evenly spaced pressure-ratio stations between upstream and modeled isentropic nozzle exit. Compare local p to HEOS dew pressure at T rounded downward0.01K; check dew pressure monotonic on usedT grid. No external underexpanded-jet or equilibrium real-EOS nozzle simulation is claimed.",
+    "phase_enum_conflict": "Raw mixture PhaseSI may label low-density,p<dew states liquid; preserve enum alongside density,Z,dew; do not rank by enum alone",
+    "acceptance": "all sampled internal path pressure/dew ratios<1 AND monotonic dew(T); this is a supplementary phase-domain diagnostic, not fuel calibration"
+  },
+  "partial_coverage": {
+    "method": "Enumerate all admitted-SKU subsets to reproduce attainable robust union clipped to original0.15–1.5g/s envelope",
+    "role": "Exploratory secondary metric only; original envelopeFAIL remainsFAIL and is never replaced by partial-coveragePASS"
+  },
+  "supply_join": {
+    "method": "No source-capacity interpolation. At exact nozzle-minimum pressureP bracket03grid withPlo/Phi. Since capacity decreases with minimum acceptable cylinder pressure, use source capacity_lower(Phi) as conservative lower and capacity_upper(Plo) as upper. Preserve UNRESOLVED between bounds; verify table ordering.",
+    "scope": "GOK pure-propane600s mean draw/headroom assumptions only. DK has no known comparable headroom and must not inherit GOK curve. Unmeasured cylinder/UA, peak delivery and regulator dynamics remain unresolved.",
+    "acceptance": "No order-inconsistent source groups; exact inputs/hashes recorded; classifications retain unresolved and outside-grid states"
+  }
+}

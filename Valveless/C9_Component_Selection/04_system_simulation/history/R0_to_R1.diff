@@ -1,0 +1,75 @@
+--- run_coupled_screen_R0_pilot.py
++++ run_coupled_screen.py
+@@ -680,12 +680,31 @@
+         return
+ 
+     maprows=[]
++    all_phase_refinement=[]
+     all_numerical=[]
+     for model,a,set_g,gas_id in itertools.product(models.values(),
+             inp["backpressure"]["amplitudes_over_atm"],inp["operating_map_setpoints_Pa_g"],gases):
+         r,s=evaluate(inp,set_g,0.,a,gases[gas_id],model,inp["line_base"],n=1600)
+         if "q" in r:
+             all_numerical.append(s)
++            # Nested phase sampling is an independent quadrature refinement of
++            # the identical imposed boundary map. Quasi-steady roots do not
++            # carry time state from one phase to the next.
++            for ns in [400,800,1600]:
++                step=1600//ns
++                qs=r["q"][::step]
++                mean=float(qs.mean())
++                ac=float(np.sqrt(np.mean((qs-mean)**2)))
++                pmin=float(r["p20"][::step].min())
++                all_phase_refinement.append({
++                    "sku":model.sku,"gas":gas_id,"a":a,"setpoint_Pa_g":set_g,
++                    "n":ns,"mean_kg_s":mean,"AC_rms_kg_s":ac,
++                    "p20_min_Pa_abs":pmin,
++                    "mean_relative_error_to1600":abs(mean-s["mean_kg_s"])/s["mean_kg_s"],
++                    "ACrms_relative_error_to1600":abs(ac-s["AC_rms_kg_s"])/max(s["AC_rms_kg_s"],s["mean_kg_s"]*1e-6),
++                    "p20min_relative_error_to1600":abs(pmin-s["p20_min_Pa_abs"])/s["p20_min_Pa_abs"],
++                    "choked_fraction_abs_error_to1600":abs(float(r["choked"][::step].mean())-s["choked_fraction"]),
++                    "role":"nested phase quadrature; point states are independent steady roots"})
+             th,_=phase_back(inp,a,1600)
+             raw(out/"raw_phase"/f"{model.sku}_{gas_id}_g{set_g:.0f}_a{a:.1f}.csv.gz",
+                 {"theta_rad":th,"pb_Pa_abs":r["pb"],"p2_static_Pa_abs":r["p2"],
+@@ -701,6 +720,11 @@
+                             cylinder_min_for_setpoint_Pa_abs=inp["p_atm_Pa_abs"]+set_g+inp["regulator_primary"]["inlet_headroom_Pa"],
+                             heat_normalization_W=(s["mean_kg_s"]*inp["heat_normalization_LHV_J_kg"] if "mean_kg_s" in s else None),**s))
+     table(out/"operating_map.csv",maprows)
++    table(out/"all_operating_phase_refinement.csv",all_phase_refinement)
++    checks["S07_phase_refinement"] &= all(
++        max(r[k] for k in ["mean_relative_error_to1600","ACrms_relative_error_to1600","p20min_relative_error_to1600"])<=.002
++        and r["choked_fraction_abs_error_to1600"]<=.005
++        for r in all_phase_refinement if r["n"]==800)
+     print(json.dumps({"event":"operating_map_complete","rows":len(maprows),"wall_s":time.monotonic()-start}),flush=True)
+ 
+     minrows=[]
+@@ -708,6 +732,18 @@
+             inp["backpressure"]["amplitudes_over_atm"],inp["demand_g_s"],
+             [inp["regulator_primary"],inp["regulator_secondary"]]):
+         rr=minimum_pressure(inp,target/1000,a,gas,model,inp["line_base"],reg,n=400)
++        if rr["classification"]=="INTERIOR_ROOT":
++            # A400-point equality root is accepted only after the independent
++            # phase-quadrature refinement. Tighten the root at1600 if its flow
++            # residual at that resolution exceeds the predeclared tolerance.
++            ss=evaluate(inp,rr["minimum_setpoint_Pa_g"],0.,a,gas,model,inp["line_base"],n=1600)[1]
++            fine_res=abs(ss["mean_kg_s"]-target/1000)/(target/1000)
++            coarse_p=rr["minimum_setpoint_Pa_g"]
++            if fine_res>1e-6:
++                rr=minimum_pressure(inp,target/1000,a,gas,model,inp["line_base"],reg,n=1600)
++            rr["phase400_setting_Pa_g"]=coarse_p
++            rr["phase400_to1600_pressure_relative_change"]=abs(rr["minimum_setpoint_Pa_g"]-coarse_p)/coarse_p
++            rr["mean_phase1600_pre_refinement_relative_residual"]=fine_res
+         minrows.append(dict(regulator=reg["model"],sku=model.sku,bore_mm=model.bore_m*1000,
+                             demand_g_s=target,a=a,gas="propane",droop=0.,Cd_multiplier=1.,**rr))
+     table(out/"minimum_pressure_nominal.csv",minrows)
+@@ -826,7 +862,8 @@
+     checks["S06_domain"] = all(r["status"]=="VALID_MODEL_DOMAIN" or r["status"].startswith("INVALID_") for r in maprows)
+     checks["S09_selection_stability"] = (max(root_res,default=0.)<=1e-6 and min_count==refined_count
+                                                and {r["skus"] for r in winners}=={r["skus"] for r in refined_winners}
+-                                               and max(r["max_relative_change"] for r in refinement)<=.005)
++                                               and max(r["max_relative_change"] for r in refinement)<=.005
++                                               and max((r.get("phase400_to1600_pressure_relative_change",0.) for r in minrows),default=0.)<=.005)
+     checks["S10_scope"]=True
+     winning_summary={"declared_arbitrary_envelope_g_s":[.15,1.5],
+                      "minimum_SKU_count":min_count,"minimum_cover_subsets":winners,

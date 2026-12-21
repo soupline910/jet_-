@@ -1,0 +1,663 @@
+{
+  "schema": "C8_fresh_final_review_v1",
+  "reviewer": "/root/c8_final_review",
+  "observed_utc": "2026-10-30T09:53:48.419350+00:00",
+  "verdict": "ACCEPT_WITH_DECLARED_SCOPE_LIMITS",
+  "blocking_findings": 0,
+  "checks_all_pass": true,
+  "numerical_and_architecture_scope": "Reviewed numbers/provenance are consistent with archived thermodynamic equilibrium and prescribed-pressure feed screening. Provisional fabrication-led architecture is defensible.",
+  "actual_engine_verdict": "UNVALIDATED: no actual C7 reacting CFD/hot test, thrust, self-sustained operation, thermal endurance or600s mission validation.",
+  "review_method": "Read-only narrative/source/model/receipt review, archived result counts,45 hash-reference checks, stdlib reintegration of4 representative stored histories, actualPDF text and six-page visual inspection, local link and ZIP core-directory checks. No primary solver imports, installations, network calls or new primary simulations.",
+  "zip_link_status": "present",
+  "zip_hash_omitted": "ZIP is deliberately omitted from reviewed hashes to avoid a hash cycle when this review is included inside it.",
+  "checks": [
+    {
+      "id": "FR-C01",
+      "pass": true,
+      "evidence": "Thermochemistry receipt counts and declared numerical status"
+    },
+    {
+      "id": "FR-C02",
+      "pass": true,
+      "evidence": "Feed manifest numerical pass is explicitly screening only; no physical test"
+    },
+    {
+      "id": "FR-C03",
+      "pass": true,
+      "evidence": "Independent raw audit counts and pass flags"
+    },
+    {
+      "id": "FR-C04",
+      "pass": true,
+      "evidence": "All maxima in the two independent audits remain within their recorded limits"
+    },
+    {
+      "id": "FR-C05",
+      "pass": true,
+      "evidence": {
+        "hash_reference_count": 45,
+        "failures": []
+      }
+    },
+    {
+      "id": "FR-C06",
+      "pass": true,
+      "evidence": "Actual archived states: 540 passed, 450 baseline, zero kinetic reactions throughout"
+    },
+    {
+      "id": "FR-C07",
+      "pass": true,
+      "evidence": [
+        {
+          "fuel": "propane",
+          "LHV_MJ_kg": 46.33185276409546,
+          "AFR_kg_kg": 15.571426627661744,
+          "equilibrium_K": 2266.1395143860805,
+          "match": true
+        },
+        {
+          "fuel": "n_butane",
+          "LHV_MJ_kg": 45.718038905672586,
+          "AFR_kg_kg": 15.357669121189183,
+          "equilibrium_K": 2269.4860057920823,
+          "match": true
+        },
+        {
+          "fuel": "ethanol",
+          "LHV_MJ_kg": 26.809984702947283,
+          "AFR_kg_kg": 8.942931689422386,
+          "equilibrium_K": 2195.255931179161,
+          "match": true
+        },
+        {
+          "fuel": "n_dodecane",
+          "LHV_MJ_kg": 44.10402556740997,
+          "AFR_kg_kg": 14.91497499119408,
+          "equilibrium_K": 2267.29933436042,
+          "match": true
+        },
+        {
+          "fuel": "methane",
+          "LHV_MJ_kg": 50.0242579150417,
+          "AFR_kg_kg": 17.120319142305053,
+          "equilibrium_K": 2225.6904670766703,
+          "match": true
+        }
+      ]
+    },
+    {
+      "id": "FR-C08",
+      "pass": true,
+      "evidence": "Actual feed summary row counts 144/18"
+    },
+    {
+      "id": "FR-C09",
+      "pass": true,
+      "evidence": [
+        {
+          "case": "propane_s1.15_a0.6_n1600",
+          "raw_rows_in_window": 16001,
+          "mean_kg_s": 8.320477522086394e-05,
+          "AC_rms_kg_s": 0.0002354815433249313,
+          "AC_rms_over_qref": 1.0468869745126266,
+          "reverse_duration_fraction": 0.4195833333333333,
+          "match": true
+        },
+        {
+          "case": "propane_s1.4_a0.6_n1600",
+          "raw_rows_in_window": 16001,
+          "mean_kg_s": 0.00020768093178460766,
+          "AC_rms_kg_s": 0.00021982709396712078,
+          "AC_rms_over_qref": 0.6194825005448987,
+          "reverse_duration_fraction": 0.2679166666666667,
+          "match": true
+        },
+        {
+          "case": "propane_s2_a0.6_n1600",
+          "raw_rows_in_window": 16001,
+          "mean_kg_s": 0.0005175869235785883,
+          "AC_rms_kg_s": 2.5068488195041648e-05,
+          "AC_rms_over_qref": 0.04702775399118903,
+          "reverse_duration_fraction": 0.0,
+          "match": true
+        },
+        {
+          "case": "propane_s3_a0.6_n1600",
+          "raw_rows_in_window": 16001,
+          "mean_kg_s": 0.0007995859700127,
+          "AC_rms_kg_s": 0.0,
+          "AC_rms_over_qref": 0.0,
+          "reverse_duration_fraction": 0.0,
+          "match": true
+        }
+      ]
+    },
+    {
+      "id": "FR-C10",
+      "pass": true,
+      "evidence": {
+        "heldout_count": 6,
+        "maximum_relative_error": 0.026007117258330714,
+        "pressure_units": "inlet psig; standard/outlet 14.7 psia",
+        "volume_reference": "70 deg F"
+      }
+    },
+    {
+      "id": "FR-C11",
+      "pass": true,
+      "evidence": [
+        {
+          "temperature_K": "253.15",
+          "bubble_liquid_x_propane": "0.3",
+          "bubble_vapor_y_propane": "0.6837095930586371",
+          "bubble_pressure_Pa_abs_given_liquid_x": "102927.27172489557"
+        },
+        {
+          "temperature_K": "293.15",
+          "bubble_liquid_x_propane": "0.3",
+          "bubble_vapor_y_propane": "0.596434788866225",
+          "bubble_pressure_Pa_abs_given_liquid_x": "382725.1175571696"
+        }
+      ]
+    },
+    {
+      "id": "FR-C12",
+      "pass": true,
+      "evidence": [
+        {
+          "gas": "n_butane",
+          "T_K": 300.0,
+          "supply_p_over_pref": 3.0,
+          "supply_p_abs_Pa": 300000.0,
+          "CoolProp_purefluid": "n-Butane",
+          "CoolProp_phase": "liquid",
+          "critical_T_K": 425.125000000008,
+          "pure_Psat_at300K_Pa_abs": 257596.1341639972,
+          "gas_state_comparison_mask": false,
+          "classification": "EXCLUDE_STABLE_GAS_COMPARISON",
+          "map_retained": true,
+          "operating_recommendation": false
+        }
+      ]
+    },
+    {
+      "id": "FR-C13",
+      "pass": true,
+      "evidence": {
+        "unreleased_fields": [
+          "actual_product",
+          "exact_injector_SKU",
+          "orifice_m",
+          "Cd",
+          "actual_supply_setpoint_Pa_abs",
+          "actual_fuel_demand_kg_s",
+          "new_fuel_port_thread",
+          "new_fuel_port_location",
+          "full_system_cost_KRW",
+          "budget_target_met"
+        ],
+        "scope": "ENGINEERING_ARCHITECTURE_SELECTED_PART_RELEASE_CONDITIONAL"
+      }
+    },
+    {
+      "id": "FR-C14",
+      "pass": true,
+      "evidence": {
+        "local_link_count": 150,
+        "missing": [],
+        "external_urls": "not fetched in this review"
+      }
+    },
+    {
+      "id": "FR-C15",
+      "pass": true,
+      "evidence": {
+        "pages": 6,
+        "embedded_link_annotations": 0,
+        "source_hash_current": true,
+        "visual_inspection": "All six supplied PNG previews inspected; readable body/tables, no visible clipping; figures present. PDF image text is rasterized. Architecture fine print benefits from standalone PNG/SVG."
+      }
+    },
+    {
+      "id": "FR-C16",
+      "pass": true,
+      "evidence": "Representative visible PDF table/report values match archived results"
+    },
+    {
+      "id": "FR-C17",
+      "pass": true,
+      "evidence": {
+        "archives": [
+          {
+            "archive": "C8_Fuel_Injector_Review_Package.zip",
+            "valid_central_directory_and_core_documents": true
+          },
+          {
+            "archive": "C8_Fuel_Injector_Light_Review.zip",
+            "valid_central_directory_and_core_documents": true
+          }
+        ],
+        "scope": "Existence and central-directory/core-file check. Root rebuilds after this review freeze and owns final CRC/full-payload comparison; no archive hash is embedded here."
+      }
+    }
+  ],
+  "findings": [
+    {
+      "id": "FR-C8-001",
+      "severity": "info",
+      "status": "scope_limit_acknowledged",
+      "file": "REPORT_KO.md",
+      "evidence": "Selection explicitly favors fabrication burden; no matched actual-engine mixing, thrust, or hot-duration comparison was run.",
+      "recommendation": "Accept propane-family vapour + regulated continuous single gas jet as the current engineering architecture. Do not describe it as a demonstrated absolute engine-performance optimum."
+    },
+    {
+      "id": "FR-C8-002",
+      "severity": "info",
+      "status": "release_inputs_open_and_explicit",
+      "file": "05_selection/selection_decision.json",
+      "evidence": "Actual product, fuel demand, tip pressure/temperature, SKU, Cd, orifice, supply setting, interface and full-system total remain null/unreleased.",
+      "recommendation": "Preserve these nulls until measured demand/backpressure and supplier assembly curves/ratings close them. The normalization is not a hardware drawing or operating table."
+    },
+    {
+      "id": "FR-C8-003",
+      "severity": "info",
+      "status": "scope_limit_acknowledged",
+      "file": "06_independent/REPORT_KO.md",
+      "evidence": "All raw-state audits and 7 separate HP / 3 separate DOP853 solves pass, while sharing NASA/HEOS data and assumptions. Finite plenum excludes boundary reversal and actual engine feedback.",
+      "recommendation": "Report numerical consistency separately from phase applicability and actual C7 operation. Retain the n-butane300K/3bar exclusion and conditional catalog boundaries."
+    },
+    {
+      "id": "FR-C8-004",
+      "severity": "low",
+      "status": "optional_visual_polish",
+      "file": "07_release/C8_Fuel_Injector_Selection_KO.pdf#page=5",
+      "evidence": "The catalog chart uses the same blue marker for the fit point and six holdouts. The legend correctly says CdA was fit at50psig only.",
+      "recommendation": "Optionally give the50psig point a separate marker or callout. Existing text/CSV clearly identifies fit versus holdout, so this does not block scoped release."
+    },
+    {
+      "id": "FR-C8-005",
+      "severity": "info",
+      "status": "budget_open_and_explicit",
+      "file": "REPORT_KO.md",
+      "evidence": "C7 partial estimate380,996–1,007,490KRW leaves119,004KRW only under the low assumption; fuel/feed/ignition/control/test quotes are incomplete.",
+      "recommendation": "Keep budget_target_met null. No evidence yet establishes a complete500,000KRW system or lowest overall cost."
+    }
+  ],
+  "reviewed_file_hashes": [
+    {
+      "path": "00_basis/EXECUTION_PLAN_KO.md",
+      "bytes": 2318,
+      "sha256": "c948f995554830874719469ef7d6ec7be14ba10e6d4ccf792aca5ce10772b6fb"
+    },
+    {
+      "path": "00_basis/team.json",
+      "bytes": 2572,
+      "sha256": "9a1fb5ac96822a1308a30b0240a5d84a13148c770cce9d5e87f85d805ce6a50f"
+    },
+    {
+      "path": "01_fuels/REPORT_KO.md",
+      "bytes": 16429,
+      "sha256": "a23eb61bf538648bb46a0a20a7af697707b88fd5bc39e79e53cf58e39e7584c9"
+    },
+    {
+      "path": "01_fuels/source_ledger.json",
+      "bytes": 18051,
+      "sha256": "b323604d2ce60825798b8b5761afde29f42799fd73024ec527dfa1cf45a15daf"
+    },
+    {
+      "path": "01_fuels/vapor_pressure_reference.csv",
+      "bytes": 2279,
+      "sha256": "304ce2ef47c95d8377f979659aa98cb5bb16a004a5a4416d58bb30b5d0a0a370"
+    },
+    {
+      "path": "02_injectors/INJECTOR_SELECTION_KO.md",
+      "bytes": 15925,
+      "sha256": "91a9e0abd5d611cb648b931a99172de92b2ea97c1c6752cc42c08958da22069d"
+    },
+    {
+      "path": "02_injectors/SOURCE_LEDGER.json",
+      "bytes": 21300,
+      "sha256": "8e9047575e8d36ccca24006b578fc03d2d117864dc1448ee725602559a783012"
+    },
+    {
+      "path": "02_injectors/procurement_spec.json",
+      "bytes": 4695,
+      "sha256": "acfec7b218ecb167059a0fbe356471f24134f0f8ec51d5a3dd548375c63b12a1"
+    },
+    {
+      "path": "03_thermochemistry/REPORT_KO.md",
+      "bytes": 14941,
+      "sha256": "421ca463c4ced08cf1b0cb54e7ef7aa427465f1b527f3c716ebd112e57ca8d4d"
+    },
+    {
+      "path": "03_thermochemistry/gates.json",
+      "bytes": 2873,
+      "sha256": "8dbfd0e9eff258db54e74d32f80322ea03710c84d9ff281c00acf0f110e897a1"
+    },
+    {
+      "path": "03_thermochemistry/inputs.json",
+      "bytes": 4772,
+      "sha256": "3c63ce28d878a3e3ed4161e06b4aedeb81ad4c27769915698d19c66a81a503e2"
+    },
+    {
+      "path": "03_thermochemistry/results/campaign_r1/binary_propane_nbutane_VLE.csv",
+      "bytes": 4593,
+      "sha256": "f339c4535fe35c936c81a06ec39b277f597d513a2b2927675783721649fe7983"
+    },
+    {
+      "path": "03_thermochemistry/results/campaign_r1/equilibrium_states.jsonl",
+      "bytes": 3303086,
+      "sha256": "03d00e59b03643e4afbb1289461a555190a2aed1e42209e90bda1d35b741556f"
+    },
+    {
+      "path": "03_thermochemistry/results/campaign_r1/equilibrium_summary.csv",
+      "bytes": 304152,
+      "sha256": "d34935532847b955f837c5ce492bd618a3de9274600d78f5a995f82b7bbeaed9"
+    },
+    {
+      "path": "03_thermochemistry/results/campaign_r1/fuel_properties.csv",
+      "bytes": 3367,
+      "sha256": "5f587f58352e066c201bbdb8aa4c7b6d0a29bc46fc1d2de4d12ef8e81af831e7"
+    },
+    {
+      "path": "03_thermochemistry/results/campaign_r1/fuel_properties.json",
+      "bytes": 7440,
+      "sha256": "fe63a8a3e4b87fbfdebc5de8d5b0631cb97583116d3fc64d205ca7572aa7decc"
+    },
+    {
+      "path": "03_thermochemistry/results/campaign_r1/gates_frozen_copy.json",
+      "bytes": 2873,
+      "sha256": "8dbfd0e9eff258db54e74d32f80322ea03710c84d9ff281c00acf0f110e897a1"
+    },
+    {
+      "path": "03_thermochemistry/results/campaign_r1/heating_vaporization.csv",
+      "bytes": 2933,
+      "sha256": "706afddf353da822e37aa568f7effdfba21d38ab912b5a18ad194fc027da36d7"
+    },
+    {
+      "path": "03_thermochemistry/results/campaign_r1/inputs_frozen_copy.json",
+      "bytes": 4772,
+      "sha256": "3c63ce28d878a3e3ed4161e06b4aedeb81ad4c27769915698d19c66a81a503e2"
+    },
+    {
+      "path": "03_thermochemistry/results/campaign_r1/models_metadata.json",
+      "bytes": 189371,
+      "sha256": "c8f3c8a49341f12550eb8b5e6729d574d61acc21c232b0e17980f277438f11dc"
+    },
+    {
+      "path": "03_thermochemistry/results/campaign_r1/property_checks.json",
+      "bytes": 2772,
+      "sha256": "54c21d50cb4e43535a13eaa6c5edc5e231cefeb5339b7141ae3ddbaaa93d80e4"
+    },
+    {
+      "path": "03_thermochemistry/results/campaign_r1/run_receipt.json",
+      "bytes": 3710,
+      "sha256": "8978b74e83fd46c2d9d7d49ffe88a6e23ec4a8ba657ee5ffe2d5fb44d172f190"
+    },
+    {
+      "path": "03_thermochemistry/results/campaign_r1/saturation_properties.csv",
+      "bytes": 3517,
+      "sha256": "32bac5b886d8cb142142c3f66d22eac2fb076f8ca77e1d5359b9b0ad7198b504"
+    },
+    {
+      "path": "03_thermochemistry/run_thermochemistry.py",
+      "bytes": 33152,
+      "sha256": "f2a055545af23d1a2cc10ff0d208f3536bbb4ec34f50e002028625e68aabd9df"
+    },
+    {
+      "path": "04_feed_dynamics/REPORT_KO.md",
+      "bytes": 20175,
+      "sha256": "e6fe546d0b871881054673b1b7e2aaed5aa07d2f2e2c9209b3de8232000837d6"
+    },
+    {
+      "path": "04_feed_dynamics/conditional_normalized_sizing.csv",
+      "bytes": 8044,
+      "sha256": "ec5716bbe00ed2cbbdad9b0dfd92a5b92ffd2564d54965bd1c4119864067baf5"
+    },
+    {
+      "path": "04_feed_dynamics/gates.json",
+      "bytes": 4181,
+      "sha256": "12ef5df9b0ec5482b9cdf0bd2a5cfc2816b22ea39de50ff5c61447e37b97c234"
+    },
+    {
+      "path": "04_feed_dynamics/input_proposal.json",
+      "bytes": 8556,
+      "sha256": "588682d0b8c0ba8d7efee09fc41324da935aba6e84bd631b97a8e854c6268f7a"
+    },
+    {
+      "path": "04_feed_dynamics/phase_validity_supplement.json",
+      "bytes": 6339,
+      "sha256": "e7b6d6b79ee6fe96003db5f2d779bdbd85cb3b62d5eda8d7c1527b300688c0fe"
+    },
+    {
+      "path": "04_feed_dynamics/results_r1/analytic_checks.json",
+      "bytes": 2338,
+      "sha256": "331f65e8a10a34c4ce9bf367d1cad02934732b0cd7bf28337bb079a27dca36da"
+    },
+    {
+      "path": "04_feed_dynamics/results_r1/gates_frozen.json",
+      "bytes": 4181,
+      "sha256": "12ef5df9b0ec5482b9cdf0bd2a5cfc2816b22ea39de50ff5c61447e37b97c234"
+    },
+    {
+      "path": "04_feed_dynamics/results_r1/inputs_frozen.json",
+      "bytes": 8556,
+      "sha256": "588682d0b8c0ba8d7efee09fc41324da935aba6e84bd631b97a8e854c6268f7a"
+    },
+    {
+      "path": "04_feed_dynamics/results_r1/manufacturer_holdout.csv",
+      "bytes": 771,
+      "sha256": "25e1d0baf05c788f4d687c0d7b8ec850ab513a97536683ceb8ee87811e944fc9"
+    },
+    {
+      "path": "04_feed_dynamics/results_r1/plenum_refinement.csv",
+      "bytes": 1480,
+      "sha256": "44433ba7fce1ad8a1f76e35e86f1f3d31a1d1385dee7aaa1f6027991774a3df7"
+    },
+    {
+      "path": "04_feed_dynamics/results_r1/plenum_summary.csv",
+      "bytes": 18317,
+      "sha256": "fbe9363501424a481adf6e597e49ff2877b3a5aa313fd0823eb020b2912373a6"
+    },
+    {
+      "path": "04_feed_dynamics/results_r1/properties.json",
+      "bytes": 2922,
+      "sha256": "967547e79ccf25c6f5bfa8723519724811035728b12812b882875c9bd8e86a7e"
+    },
+    {
+      "path": "04_feed_dynamics/results_r1/quasi_refinement.csv",
+      "bytes": 3792,
+      "sha256": "7b0180834ed2356462c2c7fbde42f58eebb1d01706798e0408f85a285088bd3a"
+    },
+    {
+      "path": "04_feed_dynamics/results_r1/quasi_summary.csv",
+      "bytes": 55530,
+      "sha256": "e0240788cb18544915b5ee6ce33125d0b762192c2f14946f12fc7bde957ddf1b"
+    },
+    {
+      "path": "04_feed_dynamics/results_r1/raw_quasi/propane_s1.15_a0.6_n1600.csv.gz",
+      "bytes": 2534274,
+      "sha256": "59d8b0992cd935682845fa22fe6bb76ba5793cf2c252c39cb1533611206411d0"
+    },
+    {
+      "path": "04_feed_dynamics/results_r1/raw_quasi/propane_s1.4_a0.6_n1600.csv.gz",
+      "bytes": 2342031,
+      "sha256": "bf867f348c73ea36082e451909d7bcb5e01893b4242eb363614964ff32660c65"
+    },
+    {
+      "path": "04_feed_dynamics/results_r1/raw_quasi/propane_s2_a0.6_n1600.csv.gz",
+      "bytes": 1858362,
+      "sha256": "f7fadd978284cd0449270917801f6abcfa4bf702d18fb80e33cba73f38d2faeb"
+    },
+    {
+      "path": "04_feed_dynamics/results_r1/raw_quasi/propane_s3_a0.6_n1600.csv.gz",
+      "bytes": 978754,
+      "sha256": "b938c8329213c0d298838ca08be2324dd7bda08c12981ee13530e5a2a1ec0706"
+    },
+    {
+      "path": "04_feed_dynamics/results_r1/run_manifest.json",
+      "bytes": 1302,
+      "sha256": "e6e46559ab5a32f6c68f3f67c25528b99eadc379f90263a0228eea6bc4dcd6c1"
+    },
+    {
+      "path": "04_feed_dynamics/run_feed_screen.py",
+      "bytes": 39244,
+      "sha256": "ce703c4f0ff0953710cacb42e515b4d7463d835c1065934bdca1276629969fa5"
+    },
+    {
+      "path": "05_selection/README_KO.md",
+      "bytes": 2767,
+      "sha256": "53e25a39d8993cc9037ad475df2eec4a0a426f3e621568e2beebf7e753ef9d37"
+    },
+    {
+      "path": "05_selection/SELECTION_INTEGRATION_KO.md",
+      "bytes": 14736,
+      "sha256": "fcb9b19ba96c2faf06286c98092c5fb3001256fbca7b2569e4b3e48b4f8eb4f6"
+    },
+    {
+      "path": "05_selection/decision_criteria.json",
+      "bytes": 3903,
+      "sha256": "cf22d58c12698e31996ebe6565f568d4a243f2afb6e895aba8f79e0768bea8c0"
+    },
+    {
+      "path": "05_selection/selection_decision.json",
+      "bytes": 2922,
+      "sha256": "7ef7327e151ad890d88ca5482e8472d81ca32c633c7d5fffa0a3ea2db7aa363f"
+    },
+    {
+      "path": "05_selection/selection_evidence_snapshot.json",
+      "bytes": 13802,
+      "sha256": "54cbcb405bd35db757850afbbb378b20c0be82aaa4b778f9267dca817b375180"
+    },
+    {
+      "path": "05_selection/selection_inputs.json",
+      "bytes": 7077,
+      "sha256": "02dea515ba46c3d15be759a1a67bb5135fd9c6189b076bbfdf899c1edd52fb71"
+    },
+    {
+      "path": "06_independent/REPORT_KO.md",
+      "bytes": 12723,
+      "sha256": "19648d3128b0abe17508e51b47b6930a9fee34513140eb36f248ce62e1b03487"
+    },
+    {
+      "path": "06_independent/gates.json",
+      "bytes": 2562,
+      "sha256": "0ab5ff54d9d84bc22f6c9b377fe911d2e4c6ab4bec1f3ecff064f8ad489fcb1d"
+    },
+    {
+      "path": "06_independent/independent_algorithms.py",
+      "bytes": 6571,
+      "sha256": "94179e2c36d859764f9effae2671beec81599be19ad92ceba08effe44f772ad6"
+    },
+    {
+      "path": "06_independent/raw/checkpoint_lineage.json",
+      "bytes": 101614,
+      "sha256": "faa053f11e07f5ebbc4fb41c4055310ad9f1d66cae390587c5f4746de6dc638c"
+    },
+    {
+      "path": "06_independent/raw/feed_campaign_audit.json",
+      "bytes": 143467,
+      "sha256": "99955ca6e6ca3737475304ca7eee8d01c446b11858d455894aa447cc5f52be22"
+    },
+    {
+      "path": "06_independent/raw/phase_mixture_audit.json",
+      "bytes": 12180,
+      "sha256": "d9f2b665e2fa9996ac75ab3befd39e3c5fd99e3f7762e4c03d4cff97233a377d"
+    },
+    {
+      "path": "06_independent/raw/source_audit_campaign.json",
+      "bytes": 32425,
+      "sha256": "30197087138a9f93b6d0d731a992a6cf22364714619f07a1ccae6c6f995a547a"
+    },
+    {
+      "path": "06_independent/raw/thermo_campaign_audit.json",
+      "bytes": 186980,
+      "sha256": "2c54ce0fed8d4e2671833afe31fb1be7ae0e264ca6aef99be8748889d4073a68"
+    },
+    {
+      "path": "06_independent/review_feed.py",
+      "bytes": 20645,
+      "sha256": "f928524c197830df5b2660faad97ba3026fe9debef518ea002e2a47eed709182"
+    },
+    {
+      "path": "06_independent/review_thermochemistry.py",
+      "bytes": 11755,
+      "sha256": "94567a391c60cf69258141ca374348831543669f21cbfbab7761cc43635f45d7"
+    },
+    {
+      "path": "07_release/ARCHIVE_CONTENTS_KO.md",
+      "bytes": 1352,
+      "sha256": "5de2f959ce0d661d8b1ae6608b8148581ed83fd6d2e666c82189ade9524a0c93"
+    },
+    {
+      "path": "07_release/C8_Fuel_Injector_Selection_KO.pdf",
+      "bytes": 668771,
+      "sha256": "00e80fb5f152a8932213103b547d6a95c6081bfc9491d8470b4194e8e66a0ada"
+    },
+    {
+      "path": "07_release/RELEASE_STATUS.json",
+      "bytes": 1480,
+      "sha256": "57635683361baea545eb4f22a7db2cacb616d72d1c88ee02932e77d31434c401"
+    },
+    {
+      "path": "07_release/REPRODUCE_KO.md",
+      "bytes": 4207,
+      "sha256": "3369b5cce2460dd85f537b09f89c9147e21d43b687cdb89948b5a546c9fca333"
+    },
+    {
+      "path": "07_release/fresh_review/audit_release.py",
+      "bytes": 21806,
+      "sha256": "c135d02fb0e6460b603f62af03631baab67a54d9e6fae3958ee432a97e611891"
+    },
+    {
+      "path": "07_release/pdf_verification.json",
+      "bytes": 486,
+      "sha256": "73e2d5083ba15e9414ec9593e712f075360856f212b6f4499809dcdb15dda652"
+    },
+    {
+      "path": "07_release/previews/01.png",
+      "bytes": 167190,
+      "sha256": "a7cb9efcf01c252eda39bdd2bb475881636c4489ebe133ae5f87e61b3319b933"
+    },
+    {
+      "path": "07_release/previews/02.png",
+      "bytes": 106298,
+      "sha256": "d4b0ca13fb7499b7e3a92020b519fc5174bd3380afe4bd9929286085e03f4886"
+    },
+    {
+      "path": "07_release/previews/03.png",
+      "bytes": 181143,
+      "sha256": "7d3a3d2c0744095702fe25967397410d632cd5a0900200857bf7fb90033e8fa9"
+    },
+    {
+      "path": "07_release/previews/04.png",
+      "bytes": 159143,
+      "sha256": "e95ee3afef00e1a8bf3268fd779fbc19108a079264a7b6140ca6531309a58c9c"
+    },
+    {
+      "path": "07_release/previews/05.png",
+      "bytes": 139603,
+      "sha256": "b7adb498e7444f768339d50c61572b983409495056c2873b2778839ec51c96df"
+    },
+    {
+      "path": "07_release/previews/06.png",
+      "bytes": 123172,
+      "sha256": "95f2897d12df9978f156f71d651f3acfa49f6c349ca9423ad7d995f1a0e81917"
+    },
+    {
+      "path": "07_release/requirements.txt",
+      "bytes": 128,
+      "sha256": "2c22906ad6b78ff553da069745625831010dfa4851dd77dedeac223ac9140e4e"
+    },
+    {
+      "path": "README_KO.md",
+      "bytes": 2262,
+      "sha256": "90fcf3ac39c43075e59b3bd1ff23b9f4d21c518f9b8a25e7de7d1c007816e1f1"
+    },
+    {
+      "path": "REPORT_KO.md",
+      "bytes": 14864,
+      "sha256": "1375acb839c47213346224016c8d71945f966cb224480063bfe9b007ded81227"
+    }
+  ]
+}

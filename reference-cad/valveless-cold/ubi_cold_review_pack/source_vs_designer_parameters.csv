@@ -1,0 +1,22 @@
+﻿Parameter,Value,Classification,Basis
+chamber OD large/small mm,"[120.6, 60.3]",SOURCE,B4 PDF108/printed84; finished OD
+chamber axial L mm,274,SOURCE,B4 PDF108/printed84
+body normal sheet wall mm,2,SOURCE_INTERPRETED,Text printed32 bulk sheet; interpreted as normal wall in CAD
+branch OD mm,46.4,SOURCE,B1 PDF105/printed81; diameter extension line
+branch axis reference x mm,161,SOURCE_INTERPRETED,B1 rim-plane to branch-axis / cone-OD crossing
+branch outward angle deg,32,DERIVED,180−B1 included148 degrees
+branch C mm,"[161.0, 42.584124087591235, 0.0]",DERIVED,r(x)=60.3−30.15*x/274 at x161
+straight intake axis y mm,80,SOURCE,B1 section/front view axes offset
+miter axis corner J mm,"[220.87791815694305, 80.0, 0.0]",DERIVED,C+s*u with y=80
+intake wall mm,2,DESIGNER_SELECTED,Review tube wall; source finished intake wall not established
+straight intake centerline L mm,187.0,DESIGNER_SELECTED,Source187 is an edge-reference dimension; not claimed to be this centerline length
+miter plane normal,"[0.9612616959383189, 0.27563735581699916, 0]",DESIGNER_SELECTED_GEOMETRY,Equal-angle miter between32-degree branch and axial straight pipe
+cap projection mm,15,DERIVED,B1 chamber region289 − B4 cone274
+cap profile,spherical,DESIGNER_SELECTED,Source shows cap but does not define its curve/profile
+cap outer sphere radius mm,128.703,DERIVED_FROM_DESIGNER_CHOICE,(60.3²+15²)/(2*15); NOT source sphere radius
+cap normal wall mm,2,DESIGNER_SELECTED,Cold geometry closure only; forming/joint procedure not released
+straight exhaust L/OD mm,"[806, 60.3]",SOURCE,B1 PDF105/printed81
+straight exhaust wall mm,2,DESIGNER_SELECTED,Bulk2mm sheet adopted for this review; dedicated tube-wall callout not found
+original angled-piece dimension mm,110,SOURCE_NOT_APPLIED,"B1 edge/miter reference, not asserted as centerline cut length"
+original intake edge dimension mm,187,SOURCE_NOT_APPLIED,B1 original callout retained separately from chosen centerline187
+all seam/fit/kerf/weld allowances mm,0,DESIGNER_SELECTED_REVIEW,Nominal touching geometry only; fabrication allowances unresolved

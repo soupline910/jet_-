@@ -1,0 +1,142 @@
+{
+  "schema": "c9-independent-findings-v2",
+  "created_utc": "2026-10-30T10:55:32.467862+00:00",
+  "findings": [
+    {
+      "id": "C9-I01",
+      "severity": "major",
+      "issue": "B20 constant and empirical interpolation models fail predeclared own-SKU heldout limits",
+      "status": "FAIL_RETAINED_CANDIDATE_EXCLUDED",
+      "evidence": "raw/catalog_source_audit_r1.json",
+      "disposition": "Constant max10.5729041%>10%; interpolation7.0471976%>5%. B20 excluded from kit. No physical part defect inferred."
+    },
+    {
+      "id": "C9-I02",
+      "severity": "critical",
+      "issue": "Actual C7 engine optimum is not identifiable from absent demand/backpressure/thermal measurements",
+      "status": "KNOWN_SCOPE_LIMIT",
+      "evidence": "raw/demand_counterexample_r1.json",
+      "disposition": "Same declared minimum-pressure objective selects B28 at0.25g/s and B55 at1.2g/s. Exact cold candidate selection remains possible; actual engine optimum remains unknown."
+    },
+    {
+      "id": "C9-I03",
+      "severity": "major",
+      "issue": "Regulator nominal capacity is not a guaranteed flat output pressure-flow curve",
+      "status": "MISSING_PHYSICAL_INPUT",
+      "evidence": "raw/hardware_lineage_audit_r3.json",
+      "disposition": "All droop/K/Cd scenarios retain assumed labels; exact loaded gas curve and delivery capacity remain unqualified."
+    },
+    {
+      "id": "C9-I04",
+      "severity": "major",
+      "issue": "Actual600s vapor delivery requires actual cylinder/fill/UA/composition qualification",
+      "status": "MISSING_INPUT_NOT_NUMERICAL_FAILURE",
+      "evidence": "raw/tank_campaign_audit.json",
+      "disposition": "Assumed source trajectories and exact-root comparisons can pass or fail conditionally; no actual cylinder or mission certificate."
+    },
+    {
+      "id": "C9-I05",
+      "severity": "major",
+      "issue": "Restrictor role, thermal/fuel approval and full connection chain are incomplete",
+      "status": "HOT_AND_PHYSICAL_ASSEMBLY_RELEASE_BLOCKED",
+      "evidence": "raw/hardware_lineage_audit_r3.json",
+      "disposition": "TypeB is a cold catalogue restrictor. LH/BSP/NPT/seat/seal adapters, separate hot injector, protection and full cost remain open."
+    },
+    {
+      "id": "C9-I06",
+      "severity": "major",
+      "issue": "Rigid two-phase vessel energy and finite gas storage require vapor enthalpy without doubled latent heat",
+      "status": "RESOLVED_NUMERICAL_AUDIT_PASS",
+      "evidence": "raw/tank_campaign_audit.json",
+      "disposition": "All saved raw ledgers independently reintegrated;4 direct-HEOS implicit(U,m) examples agree, including a saved two-phase-to-gas transition."
+    },
+    {
+      "id": "C9-I07",
+      "severity": "major",
+      "issue": "Pressure stations, choking and independent coupled-line root must agree",
+      "status": "RESOLVED_NUMERICAL_AUDIT_PASS",
+      "evidence": "raw/coupled_campaign_audit.json",
+      "disposition": "S1/S2 static and S20/T20 stagnation distinctions reconstructed for193 traces;3 simultaneous(m,p2) scalar solves agree. Gauge and manufacturer pressure-role uncertainty remains separate."
+    },
+    {
+      "id": "C9-I08",
+      "severity": "minor",
+      "issue": "Frozen inputs, approved code revisions and saved source hashes require exact lineage",
+      "status": "RESOLVED_EFFECTIVE_FREEZE_AND_HISTORY_VERIFIED",
+      "evidence": "raw/run_lineage_audit_r5.json",
+      "disposition": "13 effective frozen files, preserved original pilot code,8 manifests and C7/C8baseline5 files checked. Older inspector receipts and code retained."
+    },
+    {
+      "id": "C9-I09",
+      "severity": "minor",
+      "issue": "Hardware page extractor truncated repeated title sections, leaving source locators without their evidence",
+      "status": "RESOLVED_SOURCE_ARCHIVE_CORRECTION",
+      "evidence": "../02_supply_hardware/source_correction_record.json",
+      "disposition": "Raw responses unchanged. Six page extracts corrected and old byte versions/hashes retained;17source/83artifact audit passed."
+    },
+    {
+      "id": "C9-I10",
+      "severity": "minor",
+      "issue": "Independent supplement auditR0 could not serialize numpy.bool_ diagnostics",
+      "status": "FAILED_R0_PRESERVED_R1_PASS",
+      "evidence": "SUPPLEMENT_AUDIT_R1_CORRECTION.json",
+      "disposition": "Only NumPy scalar JSON normalization changed. Original failed code/log/exit1 retained; equations, inputs, predicates and gates unchanged."
+    },
+    {
+      "id": "C9-I11",
+      "severity": "major",
+      "issue": "HEOS mixture PhaseSI enum conflicts with low density and dew-side state",
+      "status": "CONFLICT_PRESERVED_DOMAIN_DIAGNOSTIC_PASS",
+      "evidence": "raw/supplement_audit_r1.json",
+      "disposition": "Direct EOS-path samples remain below dew; enum remains liquid in raw output. Same EOS does not validate actual mixture or a real-gas nozzle."
+    },
+    {
+      "id": "C9-I12",
+      "severity": "minor",
+      "issue": "R-01 report transformed positive thermal-capacity inequality looked like a negative physical heat capacity",
+      "status": "RESOLVED_PRESENTATION_ONLY",
+      "evidence": "../03_supply_limits/REPORT_CORRECTION_R01.json",
+      "disposition": "Underlying minimum heat capacity is +3109.77505498J/K. Report now shows positive>0. No numerical code, input, gate or raw result changed."
+    },
+    {
+      "id": "C9-I13",
+      "severity": "minor",
+      "issue": "Tank-audit wrapper transport disconnected while the child completed",
+      "status": "RUN_COMPLETED_RESOURCE_TELEMETRY_GAP_RETAINED",
+      "evidence": "../07_release/jobs/INDEPENDENT_TANK_AUDIT_R0/receipt.json",
+      "disposition": "Saved raw/stdout and kernel waitstatus0 observed.114.21s is conservative start-to-zombie wall upper bound; peak RSS/cgroup memory unknown and not invented."
+    },
+    {
+      "id": "C9-I14",
+      "severity": "major",
+      "issue": "Declared0.15–1.5g/s characterization envelope is not covered",
+      "status": "FAIL_RETAINED_SEPARATE_PARTIAL_UNION_MINIMUM_VERIFIED",
+      "evidence": "raw/coupled_campaign_audit.json",
+      "disposition": "Original lower/upper gaps retained. Fifteen admissible subsets show B28+B39+B55 uniquely preserves attainable union with3SKUs.72 sampled scenario combinations per SKU are not a continuum uncertainty proof or actual C7 demand."
+    },
+    {
+      "id": "C9-I15",
+      "severity": "major",
+      "issue": "Manufacturer pd is unresolved between nominal setting and loaded output pressure",
+      "status": "MISSING_MANUFACTURER_PRESSURE_ROLE_INPUT",
+      "evidence": "../02_supply_hardware/pressure_handoff.json",
+      "disposition": "A larger droop-compensated setting plus1.5bar does not prove actual hardware failure if manual pd means loaded output. Headroom-based conclusions retain interpretation labels. Targeted0%droop examples have identical setting/loaded definitions."
+    },
+    {
+      "id": "C9-I16",
+      "severity": "minor",
+      "issue": "Independent metadata checkers required assumption-field and separately frozen targeted-run schema corrections",
+      "status": "CHECKER_CORRECTIONS_AND_FAILED_RECEIPTS_PRESERVED",
+      "evidence": "history/",
+      "disposition": "Hardwarer0 searched an English substring inside a valid assumption explanation; lineager1 treated new targeted run as original campaign. A later local BOM variable shadowed the preserved-code list before report serialization and was renamed; failed code/trace retained. Corrected checker labels/schema/names only; no primary hash/arithmetic or acceptance threshold changed."
+    },
+    {
+      "id": "C9-I17",
+      "severity": "minor",
+      "issue": "Current BOM wording changed after the hose run recorded its hardware handoff hash",
+      "status": "RESOLVED_EXACT_HASH_RECONSTRUCTION_AND_DOCUMENTATION_DELTA",
+      "evidence": "../02_supply_hardware/bom_I08_wording_delta_record.json",
+      "disposition": "Execution handoff reconstructed by reversing only I08 to_part/reason; exact original SHA256 verified. Whole hose object and all other BOM fields unchanged. Historical file is explicitly posthoc reconstruction, not a claimed contemporaneous snapshot. Original mismatch receipt retained."
+    }
+  ]
+}

@@ -1,0 +1,126 @@
+{
+  "schema": "c9-independent-coupled-campaign-audit-v1",
+  "created_utc": "2026-10-30T10:31:02.899593+00:00",
+  "independence": "No primary functions imported/called/copied; same declared R/gamma/mu and shared source/EOS data. Exit-Mach algebra and simultaneous2-variable least-squares algorithm are separate.",
+  "inputs": {
+    "primary_inputs": "48d980c502c4e24e9312e39b1b7e7b58002bc359187eb3563feec5f2b1804e6c",
+    "properties": "2e9607b7d88901699c95708de436cf19f10bbe1d3740da12fc668012087c6d84",
+    "catalogue_raw": "2e6fa29d7f123d22a6d0540debd340658dd3170e046d0b9afa9806cb370b5f86",
+    "audit_code": "824ac6e80181cf69454c3592b233ec94699445945db4d0535830ec5963591bef",
+    "math_code": "429c5f1c00c4b5d2ceb4bbcb8aacf6f87d7fd466eb1e76200766387b16b91c5b",
+    "trace_hashes": {
+      "04_system_simulation/pilot_r1/raw_phase/pilot_B-55-SS_n1600.csv.gz": "728e64b43c658ee47929be80924976a42aaaa6c610e05be52d3253bc6b1161b4",
+      "04_system_simulation/pilot_r1/raw_phase/pilot_B-55-SS_n400.csv.gz": "3e7c8234e47d30db99d1fab685342480d24c60cd1c876d0802fe9179d57949c3",
+      "04_system_simulation/pilot_r1/raw_phase/pilot_B-55-SS_n800.csv.gz": "26d1c25fc60deb3a1c72b527b1ae9167e78d813a27bb7ab90f17fed39d7574b0"
+    }
+  },
+  "calibration_checks": [
+    {
+      "sku": "B-20-SS",
+      "CdA_max_relative_difference": 1.1347436441049958e-15,
+      "constant_gate": "FAIL",
+      "interpolation_gate": "FAIL",
+      "pass": true
+    },
+    {
+      "sku": "B-28-SS",
+      "CdA_max_relative_difference": 9.227585677337329e-16,
+      "constant_gate": "PASS",
+      "interpolation_gate": "PASS",
+      "pass": true
+    },
+    {
+      "sku": "B-39-SS",
+      "CdA_max_relative_difference": 9.139703908981734e-16,
+      "constant_gate": "PASS",
+      "interpolation_gate": "PASS",
+      "pass": true
+    },
+    {
+      "sku": "B-47-SS",
+      "CdA_max_relative_difference": 1.0584583571063408e-15,
+      "constant_gate": "PASS",
+      "interpolation_gate": "PASS",
+      "pass": true
+    },
+    {
+      "sku": "B-55-SS",
+      "CdA_max_relative_difference": 1.1573896407353759e-15,
+      "constant_gate": "PASS",
+      "interpolation_gate": "PASS",
+      "pass": true
+    }
+  ],
+  "raw_trace_checks": [
+    {
+      "file": "04_system_simulation/pilot_r1/raw_phase/pilot_B-55-SS_n1600.csv.gz",
+      "samples": 1600,
+      "sku": "B-55-SS",
+      "gas": "propane",
+      "q_Mach_relative_error": 5.700796983785873e-14,
+      "station_relative_error": 5.0999017149896734e-14,
+      "line_scaled_residual": 8.946448970112035e-12,
+      "choke_mismatches": 0,
+      "total_pressure_loss_min_Pa": 793.0755807181704,
+      "inside_calibration_domain": true,
+      "mean_flow_g_s": 0.6965616905741671,
+      "phase_refinement": [
+        {
+          "n": 400,
+          "mean_relative": 4.5490479375929206e-10,
+          "AC_relative": 2.4956401729746393e-08,
+          "p0min_relative": 2.0983870881089511e-13,
+          "choked_fraction_difference": 0.00187499999999996
+        },
+        {
+          "n": 800,
+          "mean_relative": 8.32154589205343e-11,
+          "AC_relative": 4.571230036544431e-09,
+          "p0min_relative": 2.0983870881089511e-13,
+          "choked_fraction_difference": 0.0006249999999999867
+        }
+      ],
+      "catalogue_is_excluded": false,
+      "pass": true
+    },
+    {
+      "file": "04_system_simulation/pilot_r1/raw_phase/pilot_B-55-SS_n400.csv.gz",
+      "samples": 400,
+      "sku": "B-55-SS",
+      "gas": "propane",
+      "q_Mach_relative_error": 4.467793779734353e-14,
+      "station_relative_error": 4.566359092719583e-14,
+      "line_scaled_residual": 8.946448970112035e-12,
+      "choke_mismatches": 0,
+      "total_pressure_loss_min_Pa": 793.0755807181704,
+      "inside_calibration_domain": true,
+      "mean_flow_g_s": 0.6965616908910363,
+      "phase_refinement": [],
+      "catalogue_is_excluded": false,
+      "pass": true
+    },
+    {
+      "file": "04_system_simulation/pilot_r1/raw_phase/pilot_B-55-SS_n800.csv.gz",
+      "samples": 800,
+      "sku": "B-55-SS",
+      "gas": "propane",
+      "q_Mach_relative_error": 5.3940829657235365e-14,
+      "station_relative_error": 4.6421773003185675e-14,
+      "line_scaled_residual": 8.946448970112035e-12,
+      "choke_mismatches": 0,
+      "total_pressure_loss_min_Pa": 793.0755807181704,
+      "inside_calibration_domain": true,
+      "mean_flow_g_s": 0.6965616906321317,
+      "phase_refinement": [],
+      "catalogue_is_excluded": false,
+      "pass": true
+    }
+  ],
+  "alternate_scalar_checks": [],
+  "kit_coverage_audit": null,
+  "traces_count": 3,
+  "states_count": 2800,
+  "max_nozzle_relative_error": 5.700796983785873e-14,
+  "max_line_normalized_residual": 8.946448970112035e-12,
+  "numerical_audit_pass": true
+}

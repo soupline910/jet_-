@@ -1,0 +1,437 @@
+{
+  "schema": "C8_selection_claim_evidence_map_v1",
+  "created_utc": "2026-10-30T09:44:37.427730+00:00",
+  "claims": [
+    {
+      "id": "SC01",
+      "claim": "엔진 질량 최적화 제외; 제작/성능 및 약500000원 선호; 실제 요구추력/소비량 미정",
+      "type": "user_and_C7_requirement",
+      "evidence": [
+        {
+          "path": "05_selection/selection_inputs.json",
+          "sha256": "02dea515ba46c3d15be759a1a67bb5135fd9c6189b076bbfdf899c1edd52fb71",
+          "locator": "user_priority; budget; actual_operating_inputs; C7-M/C7-L"
+        }
+      ],
+      "limitation": "속도/기간은 목표이며 실제 카트 하중/추력/소비량 측정값 아님"
+    },
+    {
+      "id": "SC02",
+      "claim": "기상 프로판+교체형 연속 단일 제트를 현재 1차 개발 아키텍처로 선택",
+      "type": "engineering_judgment",
+      "evidence": [
+        {
+          "path": "05_selection/decision_criteria.json",
+          "sha256": "cf22d58c12698e31996ebe6565f568d4a243f2afb6e895aba8f79e0768bea8c0",
+          "locator": "P1–P4 and reversal_conditions"
+        },
+        {
+          "path": "05_selection/candidate_comparison.json",
+          "sha256": "591d1684308c99c03647bf9fc4a3397ed0833e7d0c8030c0f76f17ce95c485b1",
+          "locator": "all four candidates"
+        }
+      ],
+      "limitation": "실험으로 증명된 추력·효율·수명·최저원가 최적 아님"
+    },
+    {
+      "id": "SC03",
+      "claim": "기준300K에서 상 일관 LHV/AFR와 화학양론 공기당 열량을 비교; 열량/평형온도로 단독 순위화하지 않음",
+      "type": "calculated_thermodynamic_screen",
+      "evidence": [
+        {
+          "path": "03_thermochemistry/results/campaign_r1/fuel_properties.csv",
+          "sha256": "5f587f58352e066c201bbdb8aa4c7b6d0a29bc46fc1d2de4d12ef8e81af831e7",
+          "locator": "all five fuel_id rows; LHV_phase_correct_MJ_kg; stoichiometric_dry_air_fuel_mass_ratio"
+        },
+        {
+          "path": "05_selection/thermodynamic_comparison.csv",
+          "sha256": "7a501d8f6aa9a29752b5b1abfc92df7c172bd98ea0d92a20d7d6773d8780a08e",
+          "locator": "LHV_per_stoichiometric_air_MJ_kg_air"
+        }
+      ],
+      "limitation": "간략 O2:N2=1:3.76 공기; 실제 공기량/연소효율/추력 미계산"
+    },
+    {
+      "id": "SC04",
+      "claim": "상 일관 액체 초기 상태는 all-gas 초기화와 다름; 액체 공급의 기화/분무 변수는 남음",
+      "type": "calculated_phase_screen",
+      "evidence": [
+        {
+          "path": "03_thermochemistry/results/campaign_r1/equilibrium_summary.csv",
+          "sha256": "d34935532847b955f837c5ce492bd618a3de9274600d78f5a995f82b7bbeaed9",
+          "locator": "fuel=ethanol/n_dodecane, phi=1, Ta=300K,P=100000Pa,base,phase_correct vs all_gas_ideal"
+        },
+        {
+          "path": "03_thermochemistry/results/campaign_r1/heating_vaporization.csv",
+          "sha256": "706afddf353da822e37aa568f7effdfba21d38ab912b5a18ad194fc027da36d7",
+          "locator": "Ta=293.15K, ethanol/n_dodecane total_heating_vaporization_J_kg"
+        }
+      ],
+      "limitation": "대기압 bulk 액체→포화증기의 에너지 장부; 실제 액적 증발시간/금속온도 아님; 기화에너지를 LHV에서 두 번 공제하지 않음"
+    },
+    {
+      "id": "SC05",
+      "claim": "순수 프로판은 순수 n-부탄보다 비교 저온에서 평형 증기압 여유가 큼",
+      "type": "primary_property_and_calculation",
+      "external_sources": [
+        {
+          "id": "F01",
+          "url": "https://webbook.nist.gov/cgi/cbook.cgi?ID=C74986&Units=SI&Mask=7",
+          "locator": "Formula/Molecular weight; Gas phase thermochemistry; Phase change data; Antoine Equation Parameters"
+        },
+        {
+          "id": "F02",
+          "url": "https://webbook.nist.gov/cgi/cbook.cgi?ID=C106978&Units=SI&Mask=7",
+          "locator": "Formula/Molecular weight; Gas phase thermochemistry; Phase change data; Antoine Equation Parameters"
+        }
+      ],
+      "evidence": [
+        {
+          "path": "01_fuels/vapor_pressure_reference.csv",
+          "sha256": "304ce2ef47c95d8377f979659aa98cb5bb16a004a5a4416d58bb30b5d0a0a370",
+          "locator": "T_C=-10/0/20 rows, valid_source_fit=True"
+        }
+      ],
+      "limitation": "실제 상용 LPG 조성·용기 냉각/잔량·연속 인출능력·조압 설정 아님"
+    },
+    {
+      "id": "SC06",
+      "claim": "국내 부탄 제품은 순수 n-부탄과 다를 수 있고, 액상/기상 조성도 다름",
+      "type": "primary_supplier_and_hypothetical_VLE",
+      "external_sources": [
+        {
+          "id": "F07",
+          "url": "https://skgas.co.kr/uploaded/%EC%B6%A9%EC%A0%84%EC%86%8C%EB%B6%80%ED%83%84_LPG_MSDS.pdf",
+          "locator": "Printed p2/10, §3 구성성분의 명칭 및 함유량, table and footnotes"
+        },
+        {
+          "id": "F08",
+          "url": [
+            "https://e1.co.kr/file/download?fileNo=445",
+            "https://www.e1.co.kr/file/download?fileNo=446",
+            "https://www.e1.co.kr/file/download?fileNo=444"
+          ],
+          "locator": "§3 구성성분의 명칭 및 함유량 and adjacent butane-mixture footnote"
+        }
+      ],
+      "evidence": [
+        {
+          "path": "01_fuels/source_ledger.json",
+          "sha256": "b323604d2ce60825798b8b5761afde29f42799fd73024ec527dfa1cf45a15daf",
+          "locator": "F07 section3 excerpt; F08 mixture-identity excerpt"
+        },
+        {
+          "path": "03_thermochemistry/results/campaign_r1/binary_propane_nbutane_VLE.csv",
+          "sha256": "f339c4535fe35c936c81a06ec39b277f597d513a2b2927675783721649fe7983",
+          "locator": "nominal_propane_mole_fraction=0.3,T=253.15K"
+        }
+      ],
+      "limitation": "가정 이성분 VLE는 실제 로트·시간별 취출 조성·iso-butane/pentane 포함 모델 아님"
+    },
+    {
+      "id": "SC07",
+      "claim": "기상 취출도 용기 내부 기화열·외기 열공급·젖은 면적·잔량의 영향을 받음",
+      "type": "primary_manufacturer",
+      "external_sources": [
+        {
+          "id": "F06",
+          "url": "https://www.regoproducts.com/content/dam/pes/pdfs/L-545_Servicemans_Manual.pdf",
+          "locator": "printed p5; p7 cylinder table"
+        }
+      ],
+      "evidence": [
+        {
+          "path": "01_fuels/sources/rego_manual_v1.md",
+          "sha256": "b92d5f1238a525fa29c197c4b6595189a1d930bf67c21ae90e6ba40d3bb957fd",
+          "locator": "Propane Storage Vessels and 100 LB. Cylinders"
+        }
+      ],
+      "limitation": "US 예시를 실제 한국 용기나600초 인출량으로 축소 대입하지 않음"
+    },
+    {
+      "id": "SC08",
+      "claim": "맥동 후압에서 공급/후압 상대관계가 역류·choke·유량변동을 바꿈",
+      "type": "actual_signed_feed_screen",
+      "evidence": [
+        {
+          "path": "04_feed_dynamics/results_r1/quasi_summary.csv",
+          "sha256": "e0240788cb18544915b5ee6ce33125d0b762192c2f14946f12fc7bde957ddf1b",
+          "locator": "gas=propane,amplitude=0.6,steps_per_cycle=1600,supply_p_over_pref=1.15/1.4/2/3"
+        }
+      ],
+      "limitation": "가정 압력비/정규화면적; 상류 저장 없는 모델; 역방향 donor는600K 비반응 건조공기 대리물; C7 압력/유량 아님"
+    },
+    {
+      "id": "SC09",
+      "claim": "같은 총CdA와 국소 상태를 강제로 같게 둔1공/4공의 공급량은 동등; 혼합 우열은 미판정",
+      "type": "actual_model_consistency_check",
+      "evidence": [
+        {
+          "path": "04_feed_dynamics/results_r1/analytic_checks.json",
+          "sha256": "331f65e8a10a34c4ce9bf367d1cad02934732b0cd7bf28337bb079a27dca36da",
+          "locator": "details.ports_error_max=0"
+        }
+      ],
+      "limitation": "실제 다공 분배압력/Cd/열/위치/막힘/혼합이 같다는 증거 아님"
+    },
+    {
+      "id": "SC10",
+      "claim": "공개 공기표의1점 적합 후 별도6점 최대상대편차 약2.601%",
+      "type": "conditional_manufacturer_curve_benchmark",
+      "external_sources": [
+        {
+          "id": "I01",
+          "url": "https://catalog.okeefecontrols.com/item/precision-metal-orifices-npt-connections/precision-metal-orifices-npt-hex-nipple/b-60-ss",
+          "locator": "Air Flow Notes; Flow Data Status; SLPM table"
+        }
+      ],
+      "evidence": [
+        {
+          "path": "04_feed_dynamics/results_r1/manufacturer_holdout.csv",
+          "sha256": "25e1d0baf05c788f4d687c0d7b8ec850ab513a97536683ceb8ee87811e944fc9",
+          "locator": "50psig FIT_ONLY,6otherpoints HELD_OUT"
+        },
+        {
+          "path": "04_feed_dynamics/results_r1/analytic_checks.json",
+          "sha256": "331f65e8a10a34c4ce9bf367d1cad02934732b0cd7bf28337bb079a27dca36da",
+          "locator": "manufacturer_benchmark"
+        }
+      ],
+      "limitation": "generic air catalog; 실품/프로판/다른구멍/열간동특성 검증 아님; 논란14.7psig rotameter문장 제외"
+    },
+    {
+      "id": "SC11",
+      "claim": "액체 압력분무/공기보조/펄스 기체 제품은 존재하지만 조건·추가 계통 부담이 있음",
+      "type": "primary_manufacturer_comparison",
+      "external_sources": [
+        {
+          "id": "I05",
+          "url": "https://mystag.pl/en/product/stag-ac-w031-std/",
+          "locator": [
+            {
+              "needle": "### Gas injector",
+              "extracted_text_lines": [
+                8
+              ]
+            },
+            {
+              "needle": "### Technical materials",
+              "extracted_text_lines": [
+                50
+              ]
+            },
+            {
+              "needle": "| Operating pressure",
+              "extracted_text_lines": [
+                54
+              ]
+            }
+          ]
+        },
+        {
+          "id": "I06",
+          "url": "https://mystag.pl/wp-content/uploads/2026/06/M6M-0219-EAC_20-03-2025-INSTRUKCJA-WTRYSKIWACZA-AC-W031-i-AC-W031-BFC-EAC_PL-EN-RU-ES.pdf",
+          "locator": [
+            {
+              "needle": "| Technical parameters",
+              "extracted_text_lines": [
+                64
+              ]
+            },
+            {
+              "needle": "Installation:",
+              "extracted_text_lines": [
+                101
+              ]
+            }
+          ]
+        },
+        {
+          "id": "I07",
+          "url": "https://assets.danfoss.com/documents/516894/AI000086447539en-010301.pdf",
+          "locator": [
+            {
+              "needle": "### Description",
+              "extracted_text_lines": [
+                8
+              ]
+            },
+            {
+              "needle": "Identification",
+              "extracted_text_lines": [
+                70
+              ]
+            },
+            {
+              "needle": "| OFTEC specification point",
+              "extracted_text_lines": [
+                76
+              ]
+            },
+            {
+              "needle": "| Reference specification point",
+              "extracted_text_lines": [
+                80
+              ]
+            },
+            {
+              "needle": "#### Dimensions & weights",
+              "extracted_text_lines": [
+                157
+              ]
+            }
+          ]
+        },
+        {
+          "id": "I08",
+          "url": "https://designcenter.danfoss.com/products/climate-solutions-for-heating/burner-components/oil-nozzles/eh-es/p/030F6312",
+          "locator": [
+            {
+              "needle": "### Product specifications",
+              "extracted_text_lines": [
+                12
+              ]
+            },
+            {
+              "needle": "| LE anti-drip valve",
+              "extracted_text_lines": [
+                29
+              ]
+            },
+            {
+              "needle": "| Reference point",
+              "extracted_text_lines": [
+                41
+              ]
+            },
+            {
+              "needle": "| Specification point",
+              "extracted_text_lines": [
+                45
+              ]
+            }
+          ]
+        },
+        {
+          "id": "I09",
+          "url": "https://delavan.fr/wp-content/uploads/2025/02/020425-Combustion-Brochure-Master.pdf",
+          "locator": [
+            {
+              "needle": "#### SNA",
+              "extracted_text_lines": [
+                1326
+              ]
+            },
+            {
+              "needle": "| Siphon Nozzle Capacity Chart",
+              "extracted_text_lines": [
+                1368
+              ]
+            },
+            {
+              "needle": "| 30609-005",
+              "extracted_text_lines": [
+                1374
+              ]
+            },
+            {
+              "needle": "***30609",
+              "extracted_text_lines": [
+                1380
+              ]
+            },
+            {
+              "needle": "***30610",
+              "extracted_text_lines": [
+                1382
+              ]
+            }
+          ]
+        },
+        {
+          "id": "I10",
+          "url": "https://delavan.com/products/sna-nozzle/",
+          "locator": [
+            {
+              "needle": "# SNA",
+              "extracted_text_lines": [
+                1
+              ]
+            },
+            {
+              "needle": "The Siphon Type",
+              "extracted_text_lines": [
+                3
+              ]
+            },
+            {
+              "needle": "- The air compressor",
+              "extracted_text_lines": [
+                7
+              ]
+            }
+          ]
+        }
+      ],
+      "evidence": [
+        {
+          "path": "02_injectors/candidate_comparison.json",
+          "sha256": "506e096c17540ecb89dbe477daa5201583e65e5b822da0b94bafaea7a211524b",
+          "locator": "G3/L1/L2"
+        },
+        {
+          "path": "02_injectors/INJECTOR_SELECTION_KO.md",
+          "sha256": "91a9e0abd5d611cb648b931a99172de92b2ea97c1c6752cc42c08958da22069d",
+          "locator": "1차 제조사 후보와 사양 경계"
+        }
+      ],
+      "limitation": "압력기준/시험유체/기준체적/온도/연료적합의 미확정 항목 유지; 에탄올에 등유노즐 전용 보증 없음"
+    },
+    {
+      "id": "SC12",
+      "claim": "완성계50만원 충족 미확정; 정확 SKU/orifice/setting 미정; P007/P008 보존",
+      "type": "integration_acceptance_state",
+      "evidence": [
+        {
+          "path": "05_selection/selection_inputs.json",
+          "sha256": "02dea515ba46c3d15be759a1a67bb5135fd9c6189b076bbfdf899c1edd52fb71",
+          "locator": "budget; C7_physical_baseline.service_interface"
+        },
+        {
+          "path": "05_selection/procurement_acceptance_matrix.json",
+          "sha256": "54b8b0f2321430b6016fd42a811963daa169233b73dab9be48160d06403c56b8",
+          "locator": "22rows, all exact SKU/orifice/unit_price null"
+        },
+        {
+          "path": "05_selection/C7_RETROFIT_CHANGE_PLAN_KO.md",
+          "sha256": "bf343c3537e70d0cd0a82a1843c4f93eb2adcd5f3764ebdbac1ad4e41a29d15c",
+          "locator": "기존 형상의 유지"
+        }
+      ],
+      "limitation": "부분 본체 계획가정을 실견적/완성계 가격으로 바꾸지 않음; 새 운전형상 개정 필요"
+    }
+  ],
+  "independent_review_status": "passed",
+  "independent_evidence": [
+    {
+      "path": "06_independent/raw/thermo_campaign_audit.json",
+      "sha256": "2c54ce0fed8d4e2671833afe31fb1be7ae0e264ca6aef99be8748889d4073a68",
+      "explicit_pass": true
+    },
+    {
+      "path": "06_independent/raw/feed_campaign_audit.json",
+      "sha256": "99955ca6e6ca3737475304ca7eee8d01c446b11858d455894aa447cc5f52be22",
+      "explicit_pass": true
+    },
+    {
+      "path": "06_independent/raw/phase_mixture_audit.json",
+      "sha256": "d9f2b665e2fa9996ac75ab3befd39e3c5fd99e3f7762e4c03d4cff97233a377d",
+      "explicit_pass": true
+    },
+    {
+      "path": "06_independent/raw/source_audit_campaign.json",
+      "sha256": "30197087138a9f93b6d0d731a992a6cf22364714619f07a1ccae6c6f995a547a",
+      "explicit_pass": true
+    }
+  ]
+}

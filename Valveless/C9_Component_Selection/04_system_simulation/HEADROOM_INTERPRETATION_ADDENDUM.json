@@ -1,0 +1,21 @@
+{
+  "schema": "C9_04_headroom_interpretation_v1",
+  "primary_inputs_code_results_modified": false,
+  "source_fact": "Reviewed GOK documentation requires inlet pressure at least outlet pd plus1.5bar; reviewed text does not resolve pd as nominal setpoint versus actual loaded outlet",
+  "primary_model_acceptance_choice": "Use Pset+150000Pa+p_atm as a conservative screening boundary. It is not a manufacturer-proven failure threshold or delivered-pressure guarantee.",
+  "alternative_interpretation": "Use actual loaded static outlet p1_abs+150000Pa. For declared positive droop this is below the selected Pset-based boundary.",
+  "p_atm_Pa_abs": 101325.0,
+  "illustration_named_hose_B55_q1p2_a0p3_droop0p1": {
+    "source_csv": "hose_supplement_r0/named_hose_minimum_pressure.csv",
+    "row_line_1based": 144,
+    "source_csv_sha256": "6883c74f84d2c67e955d888e7bb60ecb8044b0a1034d3b57c81b154ea0e02712",
+    "setpoint_Pa_g": 243549.54404708685,
+    "loaded_outlet_Pa_g": 219194.58964237818,
+    "headroom_boundary_using_loaded_outlet_Pa_abs": 470519.5896423782,
+    "headroom_boundary_using_setpoint_Pa_abs": 494874.54404708685,
+    "interpretation": "Between these two limits the screening conclusion depends on unresolved pressure-reference meaning. No physical regulator curve was measured."
+  },
+  "targeted_source_comparison_droop0": "Both interpretations coincide for the frozen B47/B55 q1.2g/s droop0 cases; the targeted conditional source-headroom flip remains numerically unchanged.",
+  "capacity_join_scope": "03 capacity and04 join retain their declared Pset-based acceptance condition; labels are conditional project screening only, not manufacturer-certified hardware pass/fail.",
+  "source_owner": "02_supply_hardware clarification; original H04/manual bytes retained"
+}

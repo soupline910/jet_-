@@ -1,0 +1,32 @@
+{
+  "schema": "C8_independent_prerun_gates_v1",
+  "status": "ROOT_APPROVED_BEFORE_PRIMARY_RESULTS_READ",
+  "recorded_utc": "2026-10-30T09:27:22Z",
+  "approval_note": "Root message approved independent stationarity and separate equilibrium thresholds before output review. The timestamp is the observed time of recording this preregistration, not an external signature or the exact approval-message time.",
+  "chemical_potential_projection": {
+    "active_species_mole_fraction_min": 1e-8,
+    "max_dimensionless_residual": 1e-5,
+    "meaning": "For the same neutral ideal-gas species set, mu/(RT) must lie in the span of elemental stoichiometry. This is numerical stationarity, not thermochemical model or physical-engine validation."
+  },
+  "independent_element_potential_HP_solve": {
+    "absolute_temperature_difference_K_max": 0.1,
+    "same_species_and_NASA_coefficients": true,
+    "max_transformed_balance_residual": 1e-8,
+    "meaning": "Tolerance matches primary cross-solver gate and exceeds expected floating point/polynomial evaluation noise. Separate constrained-element algorithm uses shared NASA data; no kinetic or multiphase validation."
+  },
+  "source_model_compatibility": {
+    "root_approved_before_results_read": true,
+    "pure_saturation_Antoine_vs_HEOS_relative_difference_max": 0.05,
+    "HHV_NIST_vs_simulated_relative_difference_max": 0.03,
+    "meaning": "Broad cross-model sanity screens, not agreement within reported experimental uncertainty. Antoine is compared only at identical in-range T. Named NIST combustion rows retain gas/liquid fuel phase and liquid-water complete-combustion endpoint; NIST standard reference near298.15K differs from the simulation300K."
+  },
+  "reference_invariant_plenum_energy": {
+    "root_approved_before_feed_results_read": true,
+    "finest_resolution_scaled_residual_max": 1e-7,
+    "equation": "E_sensible=U-h_const*m; dE_sensible/dt=qin*cp*T_supply-qout*cp*T_plenum+Q",
+    "scale": "max(initial sensible internal energy, integral(abs(qin*cp*T_supply)+abs(qout*cp*T_plenum)+abs(Q))dt)",
+    "meaning": "Independent energy audit removes arbitrary formation enthalpy and associated mass-residual cancellation. It retains the primary constant-cp/ideal-gas and unidirectional pure-fuel assumptions."
+  },
+  "other_limits": "Use the root-frozen primary numerical/conservation/sensitivity gates, unmodified, when directly checking corresponding raw outputs.",
+  "heavy_reproduction_policy": "Root schedules separately after primary jobs; light raw-output and algebra checks can run in parallel."
+}

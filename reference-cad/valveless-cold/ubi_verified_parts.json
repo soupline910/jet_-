@@ -1,0 +1,172 @@
+{
+  "source_id": "ubi_santos_2024",
+  "source_url": "https://ubibliorum.ubi.pt/server/api/core/bitstreams/50e91576-4326-40c2-9f65-b00927c6e9b0/content",
+  "pixels_inspected": true,
+  "units": "mm",
+  "parts": [
+    {
+      "id": "B2_admission_flare",
+      "printed_page": 82,
+      "pdf_one_based": 106,
+      "screenshot_zero_based": 105,
+      "units": "mm",
+      "material": "EN 1.4835",
+      "sheet_normal_thickness_from_text": 2,
+      "length_axial": 30,
+      "small_end_OD": 46.4,
+      "large_end_OD": 73,
+      "flat_sector": {
+        "inner_radius": 55,
+        "outer_radius": 88,
+        "included_angle_degrees": 145.5
+      },
+      "dimensional_callouts_visually_verified": true,
+      "diameter_type_visually_verified": "finished OD",
+      "complete_geometric_callouts_for_uncut_frustum": true,
+      "source_seam_allowance": null,
+      "tolerances_for_new_part": "to be specified as proposed fabrication requirements, not attributed to source",
+      "manufacturing_caution": "source flat-sector rounding is preserved separately from recalculated neutral-surface flat"
+    },
+    {
+      "id": "B3_exhaust_flare",
+      "printed_page": 83,
+      "pdf_one_based": 107,
+      "screenshot_zero_based": 106,
+      "units": "mm",
+      "material": "EN 1.4835",
+      "sheet_normal_thickness_from_text": 2,
+      "length_axial": 63,
+      "small_end_OD": 60.3,
+      "large_end_OD": 85,
+      "flat_sector": {
+        "inner_radius": 152,
+        "outer_radius": 215.8,
+        "included_angle_degrees": 69
+      },
+      "dimensional_callouts_visually_verified": true,
+      "diameter_type_visually_verified": "finished OD",
+      "complete_geometric_callouts_for_uncut_frustum": true,
+      "source_seam_allowance": null,
+      "tolerances_for_new_part": "to be specified as proposed fabrication requirements, not attributed to source",
+      "manufacturing_caution": "source flat-sector rounding is preserved separately from recalculated neutral-surface flat"
+    },
+    {
+      "id": "B4_combustion_chamber",
+      "printed_page": 84,
+      "pdf_one_based": 108,
+      "screenshot_zero_based": 107,
+      "units": "mm",
+      "material": "EN 1.4835",
+      "sheet_normal_thickness_from_text": 2,
+      "length_axial": 274,
+      "small_end_OD": 60.3,
+      "large_end_OD": 120.6,
+      "flat_sector": {
+        "inner_radius": 267,
+        "outer_radius": 542,
+        "included_angle_degrees": 39
+      },
+      "dimensional_callouts_visually_verified": true,
+      "diameter_type": "OD by outer-rim extension lines",
+      "side_port_present": true,
+      "side_port_callout": "Laser cut",
+      "side_port_coordinates": null,
+      "side_port_profile_dimensions": null,
+      "complete_geometric_callouts_for_uncut_frustum": true,
+      "complete_geometric_callouts_for_operational_chamber": false,
+      "source_seam_allowance": null
+    }
+  ],
+  "assembly_observations": {
+    "printed_page": 81,
+    "pdf_one_based": 105,
+    "units": "mm",
+    "overall_axial_length": 1158,
+    "length_to_exhaust_flare_start": 1095,
+    "exhaust_straight_length": 806,
+    "chamber_region_axial_length": 289,
+    "large_end_diameter": 121,
+    "exhaust_straight_diameter": 60.3,
+    "intake_straight_diameter": 46.4,
+    "intake_flare_mouth_diameter": 73,
+    "intake_straight_dimension": 187,
+    "intake_angled_piece_dimension": 110,
+    "intake_bend_degrees": 148,
+    "intake_exhaust_axes_offset": 80,
+    "axial_dimension_to_intake_region": 161,
+    "axial_dimension_161_reference": "cone large-end rim plane to branch centerline crossing cone outer wall, as interpreted from enlarged B1 pixels",
+    "read_error_corrected": "initial upside-down reading 44.40 corrected to 46.40 on upright enlarged pixels"
+  },
+  "port_synthesis_review": {
+    "status": "reference_grounded_proposed_intersection_geometry_possible_original_B4_cut_not_proven_identical",
+    "source_pages": {
+      "B1_printed": 81,
+      "B1_pdf": 105,
+      "B4_printed": 84,
+      "B4_pdf": 108
+    },
+    "enlarged_image": "/workspace/work/rev2/ubi_105_intake_cap_detail.png",
+    "observed_reference_interpretation": "161-mm dimension starts at cone large-end plane (not dome apex) and terminates where branch centerline meets cone outside wall; consistent with B1 enlarged pixels",
+    "coordinate_convention": {
+      "x": "engine axis from cone large-end plane toward small-end",
+      "y": "radial direction toward intake straight axis",
+      "z": "perpendicular to B1 side-view plane",
+      "cone_large_end_x_mm": 0,
+      "cone_small_end_x_mm": 274
+    },
+    "cone_outer_radius_function": "r(x)=60.3-(30.15/274)*x",
+    "proposed_branch_axis_point_mm": [
+      161,
+      42.584124087591235,
+      0
+    ],
+    "proposed_branch_axis_outward_unit": [
+      0.848048096156426,
+      0.5299192642332049,
+      0
+    ],
+    "branch_axis_angle_to_engine_degrees": 32,
+    "branch_angle_derived_from": "180-148 degrees",
+    "straight_intake_axis_y_mm": 80,
+    "derived_axis_corner_x_mm": 220.87791815694305,
+    "branch_finished_OD_mm": 46.4,
+    "proposed_port_operation": "intersect cone OD surface with Ø46.4 cylinder on this branch axis; fit/weld allowance is a separate new manufacturing specification",
+    "qualifications": [
+      "calculated intersection is a proposed mechanical drawing derived from B1, not a visually copied B4 cut contour",
+      "161-mm dimension-reference interpretation should be labeled on the proposed drawing",
+      "110-mm dimension is across angled-piece outside edge/miter references; do not assume pure centerline segment length without constructing the miter",
+      "flat-seam orientation must be chosen and explicitly shown",
+      "fuel injector and spark-hole coordinates remain unprovided"
+    ]
+  },
+  "dome_review": {
+    "status": "15_mm_projection_derived_from_assembly_dimension_difference_profile_still_unspecified",
+    "source_values_mm": {
+      "assembly_chamber_region": 289,
+      "cone_length": 274
+    },
+    "derived_projection_mm": 15,
+    "image_observation": "B1 289 dimension starts at dome apex; B4 cone begins at the rim plane; B1 161 starts at rim plane",
+    "source_profile_radius_mm": null,
+    "source_profile_type": null,
+    "possible_new_design_note": "If a spherical cap is explicitly chosen as a new fabrication design, rim radius60.3 and sag15 imply sphere radius128.703 mm; source does not specify a sphere",
+    "sphere_radius_if_chosen_mm": 128.703
+  },
+  "source_internal_differences": [
+    {
+      "description": "B1 chamber region 289 mm vs B4 cone 274 mm",
+      "difference_mm": 15,
+      "resolution": "15 mm dome projection is derived from B1 apex-to-end dimension minus B4 rim-to-end dimension; exact dome profile remains absent"
+    },
+    {
+      "description": "B1 large chamber diameter 121 mm vs B4 120.6 mm",
+      "difference_mm": 0.4,
+      "resolution": "use B4 part value for B4; do not silently modify original callouts"
+    },
+    {
+      "description": "B2/B3/B4 rounded original sector dimensions versus frustum neutral-surface calculations",
+      "resolution": "preserve source sector as separate reference; calculated fabrication sector must carry proposed K factor, wall, seam and tolerance assumptions"
+    }
+  ],
+  "target_compliance_demonstrated": false
+}

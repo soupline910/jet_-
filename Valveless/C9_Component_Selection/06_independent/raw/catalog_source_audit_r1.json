@@ -1,0 +1,1820 @@
+{
+  "schema": "c9-independent-catalog-source-audit-v1",
+  "created_utc": "2026-10-30T10:17:58.935396+00:00",
+  "source_scope": "saved manufacturer text and tool response; no new original HTML retrieval",
+  "inputs": {
+    "01_injector_catalog/SOURCE_LEDGER.json": "99cd6193c7a026b8b4ea083b0d9b6333fa97faae920fbb536fc69a79e99728d6",
+    "01_injector_catalog/air_curves.json": "2e6fa29d7f123d22a6d0540debd340658dd3170e046d0b9afa9806cb370b5f86",
+    "independent_math.py": "429c5f1c00c4b5d2ceb4bbcb8aacf6f87d7fd466eb1e76200766387b16b91c5b",
+    "audit_catalog_sources.py": "65de4948d53bccc13c039a0f41843203cebcc359cbc1818f8a9b7c079319e7f9"
+  },
+  "hash_checks": [
+    {
+      "source_id": "P02",
+      "file": "01_injector_catalog/evidence/pages/okeefe_price_page2.md",
+      "expected": "fa344b669e51acec610b0b4bc95f1f0229f2c5c923c54fff592b6f2a79d5a221",
+      "actual": "fa344b669e51acec610b0b4bc95f1f0229f2c5c923c54fff592b6f2a79d5a221",
+      "pass": true
+    },
+    {
+      "source_id": "P02",
+      "file": "01_injector_catalog/evidence/raw/typeb_prices.json",
+      "expected": "a61752478a8e827c1f48283728c2b4c690cf467839c3a2c6bf0dbcfbc76c10b9",
+      "actual": "a61752478a8e827c1f48283728c2b4c690cf467839c3a2c6bf0dbcfbc76c10b9",
+      "pass": true
+    },
+    {
+      "source_id": "P03",
+      "file": "01_injector_catalog/evidence/pages/okeefe_price_page3.md",
+      "expected": "1c8dceb68b7a31c16355baba669d847d6c44e4fcaff5cafcc0b5e30d6d8f09b9",
+      "actual": "1c8dceb68b7a31c16355baba669d847d6c44e4fcaff5cafcc0b5e30d6d8f09b9",
+      "pass": true
+    },
+    {
+      "source_id": "P03",
+      "file": "01_injector_catalog/evidence/raw/typeb_prices.json",
+      "expected": "a61752478a8e827c1f48283728c2b4c690cf467839c3a2c6bf0dbcfbc76c10b9",
+      "actual": "a61752478a8e827c1f48283728c2b4c690cf467839c3a2c6bf0dbcfbc76c10b9",
+      "pass": true
+    },
+    {
+      "source_id": "P04",
+      "file": "01_injector_catalog/evidence/pages/okeefe_price_page4.md",
+      "expected": "4128f9b26edb0d205c5a9f72c2cad0c6db3db1221d38bef81b42d985b7f62bbe",
+      "actual": "4128f9b26edb0d205c5a9f72c2cad0c6db3db1221d38bef81b42d985b7f62bbe",
+      "pass": true
+    },
+    {
+      "source_id": "P04",
+      "file": "01_injector_catalog/evidence/raw/typeb_prices.json",
+      "expected": "a61752478a8e827c1f48283728c2b4c690cf467839c3a2c6bf0dbcfbc76c10b9",
+      "actual": "a61752478a8e827c1f48283728c2b4c690cf467839c3a2c6bf0dbcfbc76c10b9",
+      "pass": true
+    },
+    {
+      "source_id": "B01",
+      "file": "01_injector_catalog/evidence/pages/okeefe_b-20-ss.md",
+      "expected": "937d7d62d476d55a10fe1eafdc02b6ae8c4bb5227ad9352c7792243e93873eda",
+      "actual": "937d7d62d476d55a10fe1eafdc02b6ae8c4bb5227ad9352c7792243e93873eda",
+      "pass": true
+    },
+    {
+      "source_id": "B01",
+      "file": "01_injector_catalog/evidence/raw/typeb_per_bore_fetch.json",
+      "expected": "9ea055f0982c318cc9cb6a7cb92d955a2538211e2b9550284363948a4bf6207c",
+      "actual": "9ea055f0982c318cc9cb6a7cb92d955a2538211e2b9550284363948a4bf6207c",
+      "pass": true
+    },
+    {
+      "source_id": "B02",
+      "file": "01_injector_catalog/evidence/pages/okeefe_b-28-ss.md",
+      "expected": "956ce8937939d3a64b338909e2c48c1d94921c2d42f8c50cebcaedd474e2ef62",
+      "actual": "956ce8937939d3a64b338909e2c48c1d94921c2d42f8c50cebcaedd474e2ef62",
+      "pass": true
+    },
+    {
+      "source_id": "B02",
+      "file": "01_injector_catalog/evidence/raw/typeb_per_bore_fetch.json",
+      "expected": "9ea055f0982c318cc9cb6a7cb92d955a2538211e2b9550284363948a4bf6207c",
+      "actual": "9ea055f0982c318cc9cb6a7cb92d955a2538211e2b9550284363948a4bf6207c",
+      "pass": true
+    },
+    {
+      "source_id": "B03",
+      "file": "01_injector_catalog/evidence/pages/okeefe_b-39-ss.md",
+      "expected": "371721ee996b8707a1d4c72d4bc1ef7d2f633d3e0bde59261e69a445fc3636de",
+      "actual": "371721ee996b8707a1d4c72d4bc1ef7d2f633d3e0bde59261e69a445fc3636de",
+      "pass": true
+    },
+    {
+      "source_id": "B03",
+      "file": "01_injector_catalog/evidence/raw/typeb_per_bore_fetch.json",
+      "expected": "9ea055f0982c318cc9cb6a7cb92d955a2538211e2b9550284363948a4bf6207c",
+      "actual": "9ea055f0982c318cc9cb6a7cb92d955a2538211e2b9550284363948a4bf6207c",
+      "pass": true
+    },
+    {
+      "source_id": "B04",
+      "file": "01_injector_catalog/evidence/pages/okeefe_b-47-ss.md",
+      "expected": "89a4b6d75873a8ef134cdbd07c6b5585002a397f2d16f815ab47e8a0942bd858",
+      "actual": "89a4b6d75873a8ef134cdbd07c6b5585002a397f2d16f815ab47e8a0942bd858",
+      "pass": true
+    },
+    {
+      "source_id": "B04",
+      "file": "01_injector_catalog/evidence/raw/typeb_per_bore_fetch.json",
+      "expected": "9ea055f0982c318cc9cb6a7cb92d955a2538211e2b9550284363948a4bf6207c",
+      "actual": "9ea055f0982c318cc9cb6a7cb92d955a2538211e2b9550284363948a4bf6207c",
+      "pass": true
+    },
+    {
+      "source_id": "B05",
+      "file": "01_injector_catalog/evidence/pages/okeefe_b-55-ss.md",
+      "expected": "880add9f3a31b9bdde695cbc94035b5d74a73be7cee738f28f8afe0d9543155a",
+      "actual": "880add9f3a31b9bdde695cbc94035b5d74a73be7cee738f28f8afe0d9543155a",
+      "pass": true
+    },
+    {
+      "source_id": "B05",
+      "file": "01_injector_catalog/evidence/raw/typeb_per_bore_fetch.json",
+      "expected": "9ea055f0982c318cc9cb6a7cb92d955a2538211e2b9550284363948a4bf6207c",
+      "actual": "9ea055f0982c318cc9cb6a7cb92d955a2538211e2b9550284363948a4bf6207c",
+      "pass": true
+    },
+    {
+      "source_id": "G01",
+      "file": "01_injector_catalog/evidence/pages/okeefe_gas_technical.md",
+      "expected": "72ba89385e1ad73dc8d7111f50db7c9ab7996c7f58667ec366b77270fd5abf8a",
+      "actual": "72ba89385e1ad73dc8d7111f50db7c9ab7996c7f58667ec366b77270fd5abf8a",
+      "pass": true
+    },
+    {
+      "source_id": "G01",
+      "file": "01_injector_catalog/evidence/raw/okeefe_gas_refetch.json",
+      "expected": "0896b68c06cad506128e2cfa860843203c937615aeef2875226b27aac0a64478",
+      "actual": "0896b68c06cad506128e2cfa860843203c937615aeef2875226b27aac0a64478",
+      "pass": true
+    },
+    {
+      "source_id": "F01",
+      "file": "01_injector_catalog/evidence/pages/bullfinch_catalog.md",
+      "expected": "3ecaad35986cb8bc545218860634c621d83348c2d8c54aa6e9496f24a2034c59",
+      "actual": "3ecaad35986cb8bc545218860634c621d83348c2d8c54aa6e9496f24a2034c59",
+      "pass": true
+    },
+    {
+      "source_id": "F01",
+      "file": "01_injector_catalog/evidence/raw/bullfinch_catalog_fetch.json",
+      "expected": "4540d6223ecb8580bf79227773ab9f05ec56ecdcb9ad800395f4f2c39cea58a8",
+      "actual": "4540d6223ecb8580bf79227773ab9f05ec56ecdcb9ad800395f4f2c39cea58a8",
+      "pass": true
+    },
+    {
+      "source_id": "F03",
+      "file": "01_injector_catalog/evidence/pages/bullfinch_standard_spares.md",
+      "expected": "f50de5496a8d79ba55416930d08638c46335593d228f43b3e400a5c9f8707402",
+      "actual": "f50de5496a8d79ba55416930d08638c46335593d228f43b3e400a5c9f8707402",
+      "pass": true
+    },
+    {
+      "source_id": "F03",
+      "file": "01_injector_catalog/evidence/raw/bullfinch_primary_fetch.json",
+      "expected": "dea5f330c62f868616289df18c70698da974b9c5491600b9d338c1dee8d99410",
+      "actual": "dea5f330c62f868616289df18c70698da974b9c5491600b9d338c1dee8d99410",
+      "pass": true
+    },
+    {
+      "source_id": "F02",
+      "file": "01_injector_catalog/evidence/pages/bullfinch_standard_torches.md",
+      "expected": "6e523b11b77c274b7b737aed24670c358013869e4f1b3caca451a1b9eb1f0259",
+      "actual": "6e523b11b77c274b7b737aed24670c358013869e4f1b3caca451a1b9eb1f0259",
+      "pass": true
+    },
+    {
+      "source_id": "F02",
+      "file": "01_injector_catalog/evidence/raw/bullfinch_primary_fetch.json",
+      "expected": "dea5f330c62f868616289df18c70698da974b9c5491600b9d338c1dee8d99410",
+      "actual": "dea5f330c62f868616289df18c70698da974b9c5491600b9d338c1dee8d99410",
+      "pass": true
+    },
+    {
+      "source_id": "F04",
+      "file": "01_injector_catalog/evidence/pages/bullfinch_spares_prices.md",
+      "expected": "bf0f8a8cf3d31afdd159ad2705e348f8554c0d198854eb8ff22df20e803877ab",
+      "actual": "bf0f8a8cf3d31afdd159ad2705e348f8554c0d198854eb8ff22df20e803877ab",
+      "pass": true
+    },
+    {
+      "source_id": "F04",
+      "file": "01_injector_catalog/evidence/raw/bullfinch_primary_fetch.json",
+      "expected": "dea5f330c62f868616289df18c70698da974b9c5491600b9d338c1dee8d99410",
+      "actual": "dea5f330c62f868616289df18c70698da974b9c5491600b9d338c1dee8d99410",
+      "pass": true
+    },
+    {
+      "source_id": "A02",
+      "file": "01_injector_catalog/evidence/pages/amal_old_pdf_redirect.md",
+      "expected": "7b348448dba5ae51b61854326c649455447d1380c9ae2da077318461732ee196",
+      "actual": "7b348448dba5ae51b61854326c649455447d1380c9ae2da077318461732ee196",
+      "pass": true
+    },
+    {
+      "source_id": "A02",
+      "file": "01_injector_catalog/evidence/raw/amal_primary_fetch.json",
+      "expected": "5e00d814b4f8efb366a438abed1f8161c946dc39869763e069cd1efdd7953b89",
+      "actual": "5e00d814b4f8efb366a438abed1f8161c946dc39869763e069cd1efdd7953b89",
+      "pass": true
+    },
+    {
+      "source_id": "A03",
+      "file": "01_injector_catalog/evidence/pages/amal_jet_categories.md",
+      "expected": "47427d65cc6c35ccd8d7a795af244a26767ad14614d48098e681411b10d1caac",
+      "actual": "47427d65cc6c35ccd8d7a795af244a26767ad14614d48098e681411b10d1caac",
+      "pass": true
+    },
+    {
+      "source_id": "A03",
+      "file": "01_injector_catalog/evidence/raw/amal_primary_fetch.json",
+      "expected": "5e00d814b4f8efb366a438abed1f8161c946dc39869763e069cd1efdd7953b89",
+      "actual": "5e00d814b4f8efb366a438abed1f8161c946dc39869763e069cd1efdd7953b89",
+      "pass": true
+    },
+    {
+      "source_id": "A01",
+      "file": "01_injector_catalog/evidence/pages/amal_technical.md",
+      "expected": "4f5802765e2b8ac633edcc2c359dcd3f6254db121c96b9a339091a797de8cd8e",
+      "actual": "4f5802765e2b8ac633edcc2c359dcd3f6254db121c96b9a339091a797de8cd8e",
+      "pass": true
+    },
+    {
+      "source_id": "A01",
+      "file": "01_injector_catalog/evidence/raw/amal_primary_fetch.json",
+      "expected": "5e00d814b4f8efb366a438abed1f8161c946dc39869763e069cd1efdd7953b89",
+      "actual": "5e00d814b4f8efb366a438abed1f8161c946dc39869763e069cd1efdd7953b89",
+      "pass": true
+    },
+    {
+      "source_id": "A04",
+      "file": "01_injector_catalog/evidence/pages/amal_354_27PSC.md",
+      "expected": "d92a8db39517ee32fb1102bed10e47fa0e0b1cae8c5a73d523ab778ad2cb8ef2",
+      "actual": "d92a8db39517ee32fb1102bed10e47fa0e0b1cae8c5a73d523ab778ad2cb8ef2",
+      "pass": true
+    },
+    {
+      "source_id": "A04",
+      "file": "01_injector_catalog/evidence/raw/amal_exact_fetch.json",
+      "expected": "1fda884c9f772fd6c47f649667c532d885d4625f92cedc2685bda19c0ea9a77a",
+      "actual": "1fda884c9f772fd6c47f649667c532d885d4625f92cedc2685bda19c0ea9a77a",
+      "pass": true
+    },
+    {
+      "source_id": "A05",
+      "file": "01_injector_catalog/evidence/pages/amal_187_series.md",
+      "expected": "24d3bb7e9789174c45efc7bf5726cebc68bc1bd70eaf204033759d7179bc2a0b",
+      "actual": "24d3bb7e9789174c45efc7bf5726cebc68bc1bd70eaf204033759d7179bc2a0b",
+      "pass": true
+    },
+    {
+      "source_id": "A05",
+      "file": "01_injector_catalog/evidence/raw/amal_exact_fetch.json",
+      "expected": "1fda884c9f772fd6c47f649667c532d885d4625f92cedc2685bda19c0ea9a77a",
+      "actual": "1fda884c9f772fd6c47f649667c532d885d4625f92cedc2685bda19c0ea9a77a",
+      "pass": true
+    },
+    {
+      "source_id": "A06",
+      "file": "01_injector_catalog/evidence/pages/amal_357_series.md",
+      "expected": "f7a84e5bc3d66babb0443832652a9337eb4ed2c0ef46d1075cc06fc66f6c0286",
+      "actual": "f7a84e5bc3d66babb0443832652a9337eb4ed2c0ef46d1075cc06fc66f6c0286",
+      "pass": true
+    },
+    {
+      "source_id": "A06",
+      "file": "01_injector_catalog/evidence/raw/amal_exact_fetch.json",
+      "expected": "1fda884c9f772fd6c47f649667c532d885d4625f92cedc2685bda19c0ea9a77a",
+      "actual": "1fda884c9f772fd6c47f649667c532d885d4625f92cedc2685bda19c0ea9a77a",
+      "pass": true
+    },
+    {
+      "source_id": "A07",
+      "file": "01_injector_catalog/evidence/pages/amal_357_003_55.md",
+      "expected": "99fc93d1f1d7839f747ddaf765c76957f72e8e97bb75d732b66b1752ed69503d",
+      "actual": "99fc93d1f1d7839f747ddaf765c76957f72e8e97bb75d732b66b1752ed69503d",
+      "pass": true
+    },
+    {
+      "source_id": "A07",
+      "file": "01_injector_catalog/evidence/raw/amal_55_exact_fetch.json",
+      "expected": "608983701872d8a1473de776f989e63bf6f07179b1cf6e25c6de934db6eca0bf",
+      "actual": "608983701872d8a1473de776f989e63bf6f07179b1cf6e25c6de934db6eca0bf",
+      "pass": true
+    }
+  ],
+  "raw_air_table_checks": [
+    {
+      "sku": "B-20-SS",
+      "psig": 1.0,
+      "raw_scfh": 2.22,
+      "stored_scfh": 2.22,
+      "raw_slpm": 1.05,
+      "stored_slpm": 1.05,
+      "pass": true
+    },
+    {
+      "sku": "B-20-SS",
+      "psig": 5.0,
+      "raw_scfh": 5.23,
+      "stored_scfh": 5.23,
+      "raw_slpm": 2.47,
+      "stored_slpm": 2.47,
+      "pass": true
+    },
+    {
+      "sku": "B-20-SS",
+      "psig": 10.0,
+      "raw_scfh": 6.7,
+      "stored_scfh": 6.7,
+      "raw_slpm": 3.16,
+      "stored_slpm": 3.16,
+      "pass": true
+    },
+    {
+      "sku": "B-20-SS",
+      "psig": 15.0,
+      "raw_scfh": 8.5,
+      "stored_scfh": 8.5,
+      "raw_slpm": 4.01,
+      "stored_slpm": 4.01,
+      "pass": true
+    },
+    {
+      "sku": "B-20-SS",
+      "psig": 20.0,
+      "raw_scfh": 10.3,
+      "stored_scfh": 10.3,
+      "raw_slpm": 4.84,
+      "stored_slpm": 4.84,
+      "pass": true
+    },
+    {
+      "sku": "B-20-SS",
+      "psig": 25.0,
+      "raw_scfh": 11.8,
+      "stored_scfh": 11.8,
+      "raw_slpm": 5.59,
+      "stored_slpm": 5.59,
+      "pass": true
+    },
+    {
+      "sku": "B-20-SS",
+      "psig": 30.0,
+      "raw_scfh": 13.4,
+      "stored_scfh": 13.4,
+      "raw_slpm": 6.33,
+      "stored_slpm": 6.33,
+      "pass": true
+    },
+    {
+      "sku": "B-20-SS",
+      "psig": 40.0,
+      "raw_scfh": 16.5,
+      "stored_scfh": 16.5,
+      "raw_slpm": 7.81,
+      "stored_slpm": 7.81,
+      "pass": true
+    },
+    {
+      "sku": "B-20-SS",
+      "psig": 50.0,
+      "raw_scfh": 19.6,
+      "stored_scfh": 19.6,
+      "raw_slpm": 9.26,
+      "stored_slpm": 9.26,
+      "pass": true
+    },
+    {
+      "sku": "B-20-SS",
+      "psig": 60.0,
+      "raw_scfh": 22.7,
+      "stored_scfh": 22.7,
+      "raw_slpm": 10.7,
+      "stored_slpm": 10.7,
+      "pass": true
+    },
+    {
+      "sku": "B-20-SS",
+      "psig": 70.0,
+      "raw_scfh": 25.9,
+      "stored_scfh": 25.9,
+      "raw_slpm": 12.2,
+      "stored_slpm": 12.2,
+      "pass": true
+    },
+    {
+      "sku": "B-20-SS",
+      "psig": 80.0,
+      "raw_scfh": 29.0,
+      "stored_scfh": 29.0,
+      "raw_slpm": 13.7,
+      "stored_slpm": 13.7,
+      "pass": true
+    },
+    {
+      "sku": "B-20-SS",
+      "psig": 90.0,
+      "raw_scfh": 32.2,
+      "stored_scfh": 32.2,
+      "raw_slpm": 15.2,
+      "stored_slpm": 15.2,
+      "pass": true
+    },
+    {
+      "sku": "B-20-SS",
+      "psig": 100.0,
+      "raw_scfh": 35.2,
+      "stored_scfh": 35.2,
+      "raw_slpm": 16.6,
+      "stored_slpm": 16.6,
+      "pass": true
+    },
+    {
+      "sku": "B-28-SS",
+      "psig": 1.0,
+      "raw_scfh": 4.68,
+      "stored_scfh": 4.68,
+      "raw_slpm": 2.21,
+      "stored_slpm": 2.21,
+      "pass": true
+    },
+    {
+      "sku": "B-28-SS",
+      "psig": 5.0,
+      "raw_scfh": 10.5,
+      "stored_scfh": 10.5,
+      "raw_slpm": 4.94,
+      "stored_slpm": 4.94,
+      "pass": true
+    },
+    {
+      "sku": "B-28-SS",
+      "psig": 10.0,
+      "raw_scfh": 15.2,
+      "stored_scfh": 15.2,
+      "raw_slpm": 7.18,
+      "stored_slpm": 7.18,
+      "pass": true
+    },
+    {
+      "sku": "B-28-SS",
+      "psig": 15.0,
+      "raw_scfh": 18.6,
+      "stored_scfh": 18.6,
+      "raw_slpm": 8.78,
+      "stored_slpm": 8.78,
+      "pass": true
+    },
+    {
+      "sku": "B-28-SS",
+      "psig": 20.0,
+      "raw_scfh": 21.8,
+      "stored_scfh": 21.8,
+      "raw_slpm": 10.3,
+      "stored_slpm": 10.3,
+      "pass": true
+    },
+    {
+      "sku": "B-28-SS",
+      "psig": 25.0,
+      "raw_scfh": 24.8,
+      "stored_scfh": 24.8,
+      "raw_slpm": 11.7,
+      "stored_slpm": 11.7,
+      "pass": true
+    },
+    {
+      "sku": "B-28-SS",
+      "psig": 30.0,
+      "raw_scfh": 28.0,
+      "stored_scfh": 28.0,
+      "raw_slpm": 13.2,
+      "stored_slpm": 13.2,
+      "pass": true
+    },
+    {
+      "sku": "B-28-SS",
+      "psig": 40.0,
+      "raw_scfh": 34.1,
+      "stored_scfh": 34.1,
+      "raw_slpm": 16.1,
+      "stored_slpm": 16.1,
+      "pass": true
+    },
+    {
+      "sku": "B-28-SS",
+      "psig": 50.0,
+      "raw_scfh": 40.3,
+      "stored_scfh": 40.3,
+      "raw_slpm": 19.0,
+      "stored_slpm": 19.0,
+      "pass": true
+    },
+    {
+      "sku": "B-28-SS",
+      "psig": 60.0,
+      "raw_scfh": 46.4,
+      "stored_scfh": 46.4,
+      "raw_slpm": 21.9,
+      "stored_slpm": 21.9,
+      "pass": true
+    },
+    {
+      "sku": "B-28-SS",
+      "psig": 70.0,
+      "raw_scfh": 52.5,
+      "stored_scfh": 52.5,
+      "raw_slpm": 24.8,
+      "stored_slpm": 24.8,
+      "pass": true
+    },
+    {
+      "sku": "B-28-SS",
+      "psig": 80.0,
+      "raw_scfh": 58.7,
+      "stored_scfh": 58.7,
+      "raw_slpm": 27.7,
+      "stored_slpm": 27.7,
+      "pass": true
+    },
+    {
+      "sku": "B-28-SS",
+      "psig": 90.0,
+      "raw_scfh": 65.0,
+      "stored_scfh": 65.0,
+      "raw_slpm": 30.7,
+      "stored_slpm": 30.7,
+      "pass": true
+    },
+    {
+      "sku": "B-28-SS",
+      "psig": 100.0,
+      "raw_scfh": 71.4,
+      "stored_scfh": 71.4,
+      "raw_slpm": 33.7,
+      "stored_slpm": 33.7,
+      "pass": true
+    },
+    {
+      "sku": "B-39-SS",
+      "psig": 1.0,
+      "raw_scfh": 9.45,
+      "stored_scfh": 9.45,
+      "raw_slpm": 4.46,
+      "stored_slpm": 4.46,
+      "pass": true
+    },
+    {
+      "sku": "B-39-SS",
+      "psig": 5.0,
+      "raw_scfh": 20.6,
+      "stored_scfh": 20.6,
+      "raw_slpm": 9.7,
+      "stored_slpm": 9.7,
+      "pass": true
+    },
+    {
+      "sku": "B-39-SS",
+      "psig": 10.0,
+      "raw_scfh": 28.8,
+      "stored_scfh": 28.8,
+      "raw_slpm": 13.6,
+      "stored_slpm": 13.6,
+      "pass": true
+    },
+    {
+      "sku": "B-39-SS",
+      "psig": 15.0,
+      "raw_scfh": 35.4,
+      "stored_scfh": 35.4,
+      "raw_slpm": 16.7,
+      "stored_slpm": 16.7,
+      "pass": true
+    },
+    {
+      "sku": "B-39-SS",
+      "psig": 20.0,
+      "raw_scfh": 41.5,
+      "stored_scfh": 41.5,
+      "raw_slpm": 19.6,
+      "stored_slpm": 19.6,
+      "pass": true
+    },
+    {
+      "sku": "B-39-SS",
+      "psig": 25.0,
+      "raw_scfh": 47.9,
+      "stored_scfh": 47.9,
+      "raw_slpm": 22.6,
+      "stored_slpm": 22.6,
+      "pass": true
+    },
+    {
+      "sku": "B-39-SS",
+      "psig": 30.0,
+      "raw_scfh": 54.2,
+      "stored_scfh": 54.2,
+      "raw_slpm": 25.6,
+      "stored_slpm": 25.6,
+      "pass": true
+    },
+    {
+      "sku": "B-39-SS",
+      "psig": 40.0,
+      "raw_scfh": 67.0,
+      "stored_scfh": 67.0,
+      "raw_slpm": 31.6,
+      "stored_slpm": 31.6,
+      "pass": true
+    },
+    {
+      "sku": "B-39-SS",
+      "psig": 50.0,
+      "raw_scfh": 79.7,
+      "stored_scfh": 79.7,
+      "raw_slpm": 37.6,
+      "stored_slpm": 37.6,
+      "pass": true
+    },
+    {
+      "sku": "B-39-SS",
+      "psig": 60.0,
+      "raw_scfh": 92.8,
+      "stored_scfh": 92.8,
+      "raw_slpm": 43.8,
+      "stored_slpm": 43.8,
+      "pass": true
+    },
+    {
+      "sku": "B-39-SS",
+      "psig": 70.0,
+      "raw_scfh": 106.0,
+      "stored_scfh": 106.0,
+      "raw_slpm": 50.0,
+      "stored_slpm": 50.0,
+      "pass": true
+    },
+    {
+      "sku": "B-39-SS",
+      "psig": 80.0,
+      "raw_scfh": 119.0,
+      "stored_scfh": 119.0,
+      "raw_slpm": 56.2,
+      "stored_slpm": 56.2,
+      "pass": true
+    },
+    {
+      "sku": "B-39-SS",
+      "psig": 90.0,
+      "raw_scfh": 132.0,
+      "stored_scfh": 132.0,
+      "raw_slpm": 62.4,
+      "stored_slpm": 62.4,
+      "pass": true
+    },
+    {
+      "sku": "B-39-SS",
+      "psig": 100.0,
+      "raw_scfh": 146.0,
+      "stored_scfh": 146.0,
+      "raw_slpm": 68.7,
+      "stored_slpm": 68.7,
+      "pass": true
+    },
+    {
+      "sku": "B-47-SS",
+      "psig": 1.0,
+      "raw_scfh": 13.6,
+      "stored_scfh": 13.6,
+      "raw_slpm": 6.43,
+      "stored_slpm": 6.43,
+      "pass": true
+    },
+    {
+      "sku": "B-47-SS",
+      "psig": 5.0,
+      "raw_scfh": 30.1,
+      "stored_scfh": 30.1,
+      "raw_slpm": 14.2,
+      "stored_slpm": 14.2,
+      "pass": true
+    },
+    {
+      "sku": "B-47-SS",
+      "psig": 10.0,
+      "raw_scfh": 41.0,
+      "stored_scfh": 41.0,
+      "raw_slpm": 19.4,
+      "stored_slpm": 19.4,
+      "pass": true
+    },
+    {
+      "sku": "B-47-SS",
+      "psig": 15.0,
+      "raw_scfh": 50.0,
+      "stored_scfh": 50.0,
+      "raw_slpm": 23.6,
+      "stored_slpm": 23.6,
+      "pass": true
+    },
+    {
+      "sku": "B-47-SS",
+      "psig": 20.0,
+      "raw_scfh": 58.7,
+      "stored_scfh": 58.7,
+      "raw_slpm": 27.7,
+      "stored_slpm": 27.7,
+      "pass": true
+    },
+    {
+      "sku": "B-47-SS",
+      "psig": 25.0,
+      "raw_scfh": 67.6,
+      "stored_scfh": 67.6,
+      "raw_slpm": 31.9,
+      "stored_slpm": 31.9,
+      "pass": true
+    },
+    {
+      "sku": "B-47-SS",
+      "psig": 30.0,
+      "raw_scfh": 76.3,
+      "stored_scfh": 76.3,
+      "raw_slpm": 36.0,
+      "stored_slpm": 36.0,
+      "pass": true
+    },
+    {
+      "sku": "B-47-SS",
+      "psig": 40.0,
+      "raw_scfh": 94.3,
+      "stored_scfh": 94.3,
+      "raw_slpm": 44.5,
+      "stored_slpm": 44.5,
+      "pass": true
+    },
+    {
+      "sku": "B-47-SS",
+      "psig": 50.0,
+      "raw_scfh": 112.0,
+      "stored_scfh": 112.0,
+      "raw_slpm": 52.9,
+      "stored_slpm": 52.9,
+      "pass": true
+    },
+    {
+      "sku": "B-47-SS",
+      "psig": 60.0,
+      "raw_scfh": 130.0,
+      "stored_scfh": 130.0,
+      "raw_slpm": 61.5,
+      "stored_slpm": 61.5,
+      "pass": true
+    },
+    {
+      "sku": "B-47-SS",
+      "psig": 70.0,
+      "raw_scfh": 148.0,
+      "stored_scfh": 148.0,
+      "raw_slpm": 70.0,
+      "stored_slpm": 70.0,
+      "pass": true
+    },
+    {
+      "sku": "B-47-SS",
+      "psig": 80.0,
+      "raw_scfh": 167.0,
+      "stored_scfh": 167.0,
+      "raw_slpm": 78.6,
+      "stored_slpm": 78.6,
+      "pass": true
+    },
+    {
+      "sku": "B-47-SS",
+      "psig": 90.0,
+      "raw_scfh": 185.0,
+      "stored_scfh": 185.0,
+      "raw_slpm": 87.2,
+      "stored_slpm": 87.2,
+      "pass": true
+    },
+    {
+      "sku": "B-47-SS",
+      "psig": 100.0,
+      "raw_scfh": 203.0,
+      "stored_scfh": 203.0,
+      "raw_slpm": 95.8,
+      "stored_slpm": 95.8,
+      "pass": true
+    },
+    {
+      "sku": "B-55-SS",
+      "psig": 1.0,
+      "raw_scfh": 19.9,
+      "stored_scfh": 19.9,
+      "raw_slpm": 9.4,
+      "stored_slpm": 9.4,
+      "pass": true
+    },
+    {
+      "sku": "B-55-SS",
+      "psig": 5.0,
+      "raw_scfh": 43.0,
+      "stored_scfh": 43.0,
+      "raw_slpm": 20.3,
+      "stored_slpm": 20.3,
+      "pass": true
+    },
+    {
+      "sku": "B-55-SS",
+      "psig": 10.0,
+      "raw_scfh": 57.4,
+      "stored_scfh": 57.4,
+      "raw_slpm": 27.1,
+      "stored_slpm": 27.1,
+      "pass": true
+    },
+    {
+      "sku": "B-55-SS",
+      "psig": 15.0,
+      "raw_scfh": 69.7,
+      "stored_scfh": 69.7,
+      "raw_slpm": 32.9,
+      "stored_slpm": 32.9,
+      "pass": true
+    },
+    {
+      "sku": "B-55-SS",
+      "psig": 20.0,
+      "raw_scfh": 82.0,
+      "stored_scfh": 82.0,
+      "raw_slpm": 38.7,
+      "stored_slpm": 38.7,
+      "pass": true
+    },
+    {
+      "sku": "B-55-SS",
+      "psig": 25.0,
+      "raw_scfh": 94.5,
+      "stored_scfh": 94.5,
+      "raw_slpm": 44.6,
+      "stored_slpm": 44.6,
+      "pass": true
+    },
+    {
+      "sku": "B-55-SS",
+      "psig": 30.0,
+      "raw_scfh": 107.0,
+      "stored_scfh": 107.0,
+      "raw_slpm": 50.4,
+      "stored_slpm": 50.4,
+      "pass": true
+    },
+    {
+      "sku": "B-55-SS",
+      "psig": 40.0,
+      "raw_scfh": 132.0,
+      "stored_scfh": 132.0,
+      "raw_slpm": 62.2,
+      "stored_slpm": 62.2,
+      "pass": true
+    },
+    {
+      "sku": "B-55-SS",
+      "psig": 50.0,
+      "raw_scfh": 157.0,
+      "stored_scfh": 157.0,
+      "raw_slpm": 74.0,
+      "stored_slpm": 74.0,
+      "pass": true
+    },
+    {
+      "sku": "B-55-SS",
+      "psig": 60.0,
+      "raw_scfh": 182.0,
+      "stored_scfh": 182.0,
+      "raw_slpm": 85.8,
+      "stored_slpm": 85.8,
+      "pass": true
+    },
+    {
+      "sku": "B-55-SS",
+      "psig": 70.0,
+      "raw_scfh": 207.0,
+      "stored_scfh": 207.0,
+      "raw_slpm": 97.6,
+      "stored_slpm": 97.6,
+      "pass": true
+    },
+    {
+      "sku": "B-55-SS",
+      "psig": 80.0,
+      "raw_scfh": 231.0,
+      "stored_scfh": 231.0,
+      "raw_slpm": 109.0,
+      "stored_slpm": 109.0,
+      "pass": true
+    },
+    {
+      "sku": "B-55-SS",
+      "psig": 90.0,
+      "raw_scfh": 256.0,
+      "stored_scfh": 256.0,
+      "raw_slpm": 121.0,
+      "stored_slpm": 121.0,
+      "pass": true
+    },
+    {
+      "sku": "B-55-SS",
+      "psig": 100.0,
+      "raw_scfh": 282.0,
+      "stored_scfh": 282.0,
+      "raw_slpm": 133.0,
+      "stored_slpm": 133.0,
+      "pass": true
+    }
+  ],
+  "independent_reference_singlefit": [
+    {
+      "sku": "B-20-SS",
+      "independent_reference_R": 287.05,
+      "independent_reference_gamma": 1.4,
+      "fit_psig": 50,
+      "CdA_m2": 1.760135175174991e-07,
+      "Cd": 0.8684177991165569,
+      "holdouts": [
+        {
+          "psig": 1.0,
+          "observed_kg_s": 2.095276092435749e-05,
+          "predicted_kg_s": 2.2585862162482803e-05,
+          "relative_error": 0.07794205470205304
+        },
+        {
+          "psig": 5.0,
+          "observed_kg_s": 4.936168451999535e-05,
+          "predicted_kg_s": 5.001793480453321e-05,
+          "relative_error": 0.013294730334254061
+        },
+        {
+          "psig": 10.0,
+          "observed_kg_s": 6.323580999693477e-05,
+          "predicted_kg_s": 6.99216715442111e-05,
+          "relative_error": 0.10572904099117914
+        },
+        {
+          "psig": 15.0,
+          "observed_kg_s": 8.022453507073813e-05,
+          "predicted_kg_s": 8.491736767956738e-05,
+          "relative_error": 0.058496226929720785
+        },
+        {
+          "psig": 20.0,
+          "observed_kg_s": 9.721326014454151e-05,
+          "predicted_kg_s": 9.92132208242757e-05,
+          "relative_error": 0.02057292057442109
+        },
+        {
+          "psig": 25.0,
+          "observed_kg_s": 0.00011137053103937765,
+          "predicted_kg_s": 0.000113509073968984,
+          "relative_error": 0.019202053807665008
+        },
+        {
+          "psig": 30.0,
+          "observed_kg_s": 0.00012647161999386955,
+          "predicted_kg_s": 0.0001278049271136923,
+          "relative_error": 0.010542342383906965
+        },
+        {
+          "psig": 40.0,
+          "observed_kg_s": 0.00015572997984319753,
+          "predicted_kg_s": 0.00015639663340310893,
+          "relative_error": 0.004280829937707852
+        },
+        {
+          "psig": 60.0,
+          "observed_kg_s": 0.00021424669954185358,
+          "predicted_kg_s": 0.00021358004598194218,
+          "relative_error": -0.003111616474545355
+        },
+        {
+          "psig": 70.0,
+          "observed_kg_s": 0.00024444887745083733,
+          "predicted_kg_s": 0.0002421717522713588,
+          "relative_error": -0.009315343163874843
+        },
+        {
+          "psig": 80.0,
+          "observed_kg_s": 0.00027370723730016545,
+          "predicted_kg_s": 0.00027076345856077543,
+          "relative_error": -0.010755209721260225
+        },
+        {
+          "psig": 90.0,
+          "observed_kg_s": 0.0003039094152091492,
+          "predicted_kg_s": 0.00029935516485019205,
+          "relative_error": -0.014985552046233619
+        },
+        {
+          "psig": 100.0,
+          "observed_kg_s": 0.0003322239569988215,
+          "predicted_kg_s": 0.00032794687113960866,
+          "relative_error": -0.012874104257412092
+        }
+      ],
+      "max_abs_holdout_relative_error": 0.10572904099117914,
+      "single_CdA_gate_pass": false,
+      "linear_CdA_fit_indices": [
+        0,
+        2,
+        4,
+        6,
+        8,
+        10,
+        12,
+        13
+      ],
+      "linear_CdA_holdout_indices": [
+        1,
+        3,
+        5,
+        7,
+        9,
+        11
+      ],
+      "linear_CdA_holdout": [
+        {
+          "psig": 5.0,
+          "predicted_kg_s": 4.5883069058401814e-05,
+          "observed_kg_s": 4.936168451999535e-05,
+          "relative_error": -0.07047197629943981
+        },
+        {
+          "psig": 15.0,
+          "predicted_kg_s": 8.000160694065754e-05,
+          "observed_kg_s": 8.022453507073813e-05,
+          "relative_error": -0.0027788023936071594
+        },
+        {
+          "psig": 25.0,
+          "predicted_kg_s": 0.00011177292043248834,
+          "observed_kg_s": 0.00011137053103937765,
+          "relative_error": 0.0036130688195104175
+        },
+        {
+          "psig": 40.0,
+          "predicted_kg_s": 0.00015558084034433594,
+          "observed_kg_s": 0.00015572997984319753,
+          "relative_error": -0.0009576800755497048
+        },
+        {
+          "psig": 60.0,
+          "predicted_kg_s": 0.00021458418559768623,
+          "observed_kg_s": 0.00021424669954185358,
+          "relative_error": 0.0015752217259557772
+        },
+        {
+          "psig": 80.0,
+          "predicted_kg_s": 0.0002740960788379446,
+          "observed_kg_s": 0.00027370723730016545,
+          "relative_error": 0.001420647629250446
+        }
+      ],
+      "linear_CdA_max_error": 0.07047197629943981,
+      "linear_CdA_independent_5pct_gate_pass": false,
+      "linear_CdA_primary_10pct_gate_pass": true
+    },
+    {
+      "sku": "B-28-SS",
+      "independent_reference_R": 287.05,
+      "independent_reference_gamma": 1.4,
+      "fit_psig": 50,
+      "CdA_m2": 3.6190534469159244e-07,
+      "Cd": 0.9110068019678582,
+      "holdouts": [
+        {
+          "psig": 1.0,
+          "observed_kg_s": 4.417068519188876e-05,
+          "predicted_kg_s": 4.6439298221839625e-05,
+          "relative_error": 0.05136015029188315
+        },
+        {
+          "psig": 5.0,
+          "observed_kg_s": 9.9100896263853e-05,
+          "predicted_kg_s": 0.00010284299860319837,
+          "relative_error": 0.0377605297270183
+        },
+        {
+          "psig": 10.0,
+          "observed_kg_s": 0.0001434603450676729,
+          "predicted_kg_s": 0.00014376751853222992,
+          "relative_error": 0.00214117332850495
+        },
+        {
+          "psig": 15.0,
+          "observed_kg_s": 0.00017555015909596815,
+          "predicted_kg_s": 0.00017460050599421245,
+          "relative_error": -0.005409582689335874
+        },
+        {
+          "psig": 20.0,
+          "observed_kg_s": 0.00020575233700495193,
+          "predicted_kg_s": 0.0002039945305723627,
+          "relative_error": -0.008543312110943018
+        },
+        {
+          "psig": 25.0,
+          "observed_kg_s": 0.0002340668787946242,
+          "predicted_kg_s": 0.00023338855515051297,
+          "relative_error": -0.0028979907264299986
+        },
+        {
+          "psig": 30.0,
+          "observed_kg_s": 0.000264269056703608,
+          "predicted_kg_s": 0.00026278257972866317,
+          "relative_error": -0.005624862000442151
+        },
+        {
+          "psig": 40.0,
+          "observed_kg_s": 0.00032184195834260824,
+          "predicted_kg_s": 0.0003215706288849637,
+          "relative_error": -0.000843051847688828
+        },
+        {
+          "psig": 60.0,
+          "observed_kg_s": 0.00043793157968026464,
+          "predicted_kg_s": 0.0004391467271975647,
+          "relative_error": 0.0027747428449605223
+        },
+        {
+          "psig": 70.0,
+          "observed_kg_s": 0.000495504481319265,
+          "predicted_kg_s": 0.0004979347763538651,
+          "relative_error": 0.004904688304996885
+        },
+        {
+          "psig": 80.0,
+          "observed_kg_s": 0.000554021201017921,
+          "predicted_kg_s": 0.0005567228255101657,
+          "relative_error": 0.0048763918912867335
+        },
+        {
+          "psig": 90.0,
+          "observed_kg_s": 0.0006134817387762328,
+          "predicted_kg_s": 0.0006155108746664662,
+          "relative_error": 0.003307573415764717
+        },
+        {
+          "psig": 100.0,
+          "observed_kg_s": 0.0006738860945942004,
+          "predicted_kg_s": 0.0006742989238227666,
+          "relative_error": 0.0006126098043539785
+        }
+      ],
+      "max_abs_holdout_relative_error": 0.05136015029188315,
+      "single_CdA_gate_pass": true,
+      "linear_CdA_fit_indices": [
+        0,
+        2,
+        4,
+        6,
+        8,
+        10,
+        12,
+        13
+      ],
+      "linear_CdA_holdout_indices": [
+        1,
+        3,
+        5,
+        7,
+        9,
+        11
+      ],
+      "linear_CdA_holdout": [
+        {
+          "psig": 5.0,
+          "predicted_kg_s": 9.995422865779518e-05,
+          "observed_kg_s": 9.9100896263853e-05,
+          "relative_error": 0.008610743455540712
+        },
+        {
+          "psig": 15.0,
+          "predicted_kg_s": 0.00017516624050609573,
+          "observed_kg_s": 0.00017555015909596815,
+          "relative_error": -0.0021869452688023107
+        },
+        {
+          "psig": 25.0,
+          "predicted_kg_s": 0.00023505420367288198,
+          "observed_kg_s": 0.0002340668787946242,
+          "relative_error": 0.0042181315158394145
+        },
+        {
+          "psig": 40.0,
+          "predicted_kg_s": 0.0003224801399647118,
+          "observed_kg_s": 0.00032184195834260824,
+          "relative_error": 0.001982903737567338
+        },
+        {
+          "psig": 60.0,
+          "predicted_kg_s": 0.0004380750445583401,
+          "observed_kg_s": 0.00043793157968026464,
+          "relative_error": 0.00032759655784633443
+        },
+        {
+          "psig": 80.0,
+          "predicted_kg_s": 0.0005544465475522059,
+          "observed_kg_s": 0.000554021201017921,
+          "relative_error": 0.0007677441468006244
+        }
+      ],
+      "linear_CdA_max_error": 0.008610743455540712,
+      "linear_CdA_independent_5pct_gate_pass": true,
+      "linear_CdA_primary_10pct_gate_pass": true
+    },
+    {
+      "sku": "B-39-SS",
+      "independent_reference_R": 287.05,
+      "independent_reference_gamma": 1.4,
+      "fit_psig": 50,
+      "CdA_m2": 7.157284360277896e-07,
+      "Cd": 0.928670699856292,
+      "holdouts": [
+        {
+          "psig": 1.0,
+          "observed_kg_s": 8.91908066374677e-05,
+          "predicted_kg_s": 9.184149052805505e-05,
+          "relative_error": 0.0297192501169044
+        },
+        {
+          "psig": 5.0,
+          "observed_kg_s": 0.00019442652028908301,
+          "predicted_kg_s": 0.00020338925530210696,
+          "relative_error": 0.04609831518713446
+        },
+        {
+          "psig": 10.0,
+          "observed_kg_s": 0.0002718196011808539,
+          "predicted_kg_s": 0.00028432434806498083,
+          "relative_error": 0.04600384530697229
+        },
+        {
+          "psig": 15.0,
+          "observed_kg_s": 0.0003341115931181329,
+          "predicted_kg_s": 0.0003453017451051795,
+          "relative_error": 0.03349225892646611
+        },
+        {
+          "psig": 20.0,
+          "observed_kg_s": 0.0003916844947571332,
+          "predicted_kg_s": 0.0004034333520252434,
+          "relative_error": 0.029995717025753474
+        },
+        {
+          "psig": 25.0,
+          "observed_kg_s": 0.0004520888505751008,
+          "predicted_kg_s": 0.0004615649589453073,
+          "relative_error": 0.020960721234668717
+        },
+        {
+          "psig": 30.0,
+          "observed_kg_s": 0.0005115493883334126,
+          "predicted_kg_s": 0.0005196965658653711,
+          "relative_error": 0.01592647302052576
+        },
+        {
+          "psig": 40.0,
+          "observed_kg_s": 0.0006323580999693475,
+          "predicted_kg_s": 0.0006359597797054989,
+          "relative_error": 0.005695633117257376
+        },
+        {
+          "psig": 60.0,
+          "observed_kg_s": 0.0008758631593605293,
+          "predicted_kg_s": 0.0008684862073857545,
+          "relative_error": -0.00842249373767551
+        },
+        {
+          "psig": 70.0,
+          "observed_kg_s": 0.0010004471432350872,
+          "predicted_kg_s": 0.0009847494212258823,
+          "relative_error": -0.015690706016156006
+        },
+        {
+          "psig": 80.0,
+          "observed_kg_s": 0.001123143490990334,
+          "predicted_kg_s": 0.0011010126350660102,
+          "relative_error": -0.019704388710662317
+        },
+        {
+          "psig": 90.0,
+          "observed_kg_s": 0.0012458398387455803,
+          "predicted_kg_s": 0.001217275848906138,
+          "relative_error": -0.02292749754109886
+        },
+        {
+          "psig": 100.0,
+          "observed_kg_s": 0.0013779743670973845,
+          "predicted_kg_s": 0.0013335390627462658,
+          "relative_error": -0.03224682941288588
+        }
+      ],
+      "max_abs_holdout_relative_error": 0.04609831518713446,
+      "single_CdA_gate_pass": true,
+      "linear_CdA_fit_indices": [
+        0,
+        2,
+        4,
+        6,
+        8,
+        10,
+        12,
+        13
+      ],
+      "linear_CdA_holdout_indices": [
+        1,
+        3,
+        5,
+        7,
+        9,
+        11
+      ],
+      "linear_CdA_holdout": [
+        {
+          "psig": 5.0,
+          "predicted_kg_s": 0.00019615244370925348,
+          "observed_kg_s": 0.00019442652028908301,
+          "relative_error": 0.0088769958830939
+        },
+        {
+          "psig": 15.0,
+          "predicted_kg_s": 0.00033268049214787293,
+          "observed_kg_s": 0.0003341115931181329,
+          "relative_error": -0.004283302344896383
+        },
+        {
+          "psig": 25.0,
+          "predicted_kg_s": 0.0004512261407865717,
+          "observed_kg_s": 0.0004520888505751008,
+          "relative_error": -0.001908274861084679
+        },
+        {
+          "psig": 40.0,
+          "predicted_kg_s": 0.0006309748735422088,
+          "observed_kg_s": 0.0006323580999693475,
+          "relative_error": -0.0021874099931760028
+        },
+        {
+          "psig": 60.0,
+          "predicted_kg_s": 0.0008754084023921747,
+          "observed_kg_s": 0.0008758631593605293,
+          "relative_error": -0.0005192100655158815
+        },
+        {
+          "psig": 80.0,
+          "predicted_kg_s": 0.0011227060696036332,
+          "observed_kg_s": 0.001123143490990334,
+          "relative_error": -0.00038946171189138055
+        }
+      ],
+      "linear_CdA_max_error": 0.0088769958830939,
+      "linear_CdA_independent_5pct_gate_pass": true,
+      "linear_CdA_primary_10pct_gate_pass": true
+    },
+    {
+      "sku": "B-47-SS",
+      "independent_reference_R": 287.05,
+      "independent_reference_gamma": 1.4,
+      "fit_psig": 50,
+      "CdA_m2": 1.0057915286714233e-06,
+      "Cd": 0.8985762650109882,
+      "holdouts": [
+        {
+          "psig": 1.0,
+          "observed_kg_s": 0.00012835925611318102,
+          "predicted_kg_s": 0.0001290620694999017,
+          "relative_error": 0.005475361948973715
+        },
+        {
+          "psig": 5.0,
+          "observed_kg_s": 0.0002840892359563786,
+          "predicted_kg_s": 0.0002858167703116183,
+          "relative_error": 0.00608095674383447
+        },
+        {
+          "psig": 10.0,
+          "observed_kg_s": 0.0003869654044588545,
+          "predicted_kg_s": 0.0003995524088240634,
+          "relative_error": 0.032527466848905943
+        },
+        {
+          "psig": 15.0,
+          "observed_kg_s": 0.0004719090298278713,
+          "predicted_kg_s": 0.00048524210102609915,
+          "relative_error": 0.02825347758887148
+        },
+        {
+          "psig": 20.0,
+          "observed_kg_s": 0.000554021201017921,
+          "predicted_kg_s": 0.0005669326904244324,
+          "relative_error": 0.023305045696425903
+        },
+        {
+          "psig": 25.0,
+          "observed_kg_s": 0.0006380210083272821,
+          "predicted_kg_s": 0.0006486232798227656,
+          "relative_error": 0.016617433214745986
+        },
+        {
+          "psig": 30.0,
+          "observed_kg_s": 0.0007201331795173316,
+          "predicted_kg_s": 0.0007303138692210986,
+          "relative_error": 0.014137231825077978
+        },
+        {
+          "psig": 40.0,
+          "observed_kg_s": 0.0008900204302553655,
+          "predicted_kg_s": 0.0008936950480177652,
+          "relative_error": 0.004128689227218588
+        },
+        {
+          "psig": 60.0,
+          "observed_kg_s": 0.0012269634775524656,
+          "predicted_kg_s": 0.0012204574056110982,
+          "relative_error": -0.005302579954821228
+        },
+        {
+          "psig": 70.0,
+          "observed_kg_s": 0.0013968507282904994,
+          "predicted_kg_s": 0.0013838385844077642,
+          "relative_error": -0.009315343163875285
+        },
+        {
+          "psig": 80.0,
+          "observed_kg_s": 0.0015761761596250906,
+          "predicted_kg_s": 0.001547219763204431,
+          "relative_error": -0.018371294505271054
+        },
+        {
+          "psig": 90.0,
+          "observed_kg_s": 0.001746063410363124,
+          "predicted_kg_s": 0.0017106009420010974,
+          "relative_error": -0.020309954467605296
+        },
+        {
+          "psig": 100.0,
+          "observed_kg_s": 0.0019159506611011578,
+          "predicted_kg_s": 0.0018739821207977637,
+          "relative_error": -0.02190481266322039
+        }
+      ],
+      "max_abs_holdout_relative_error": 0.032527466848905943,
+      "single_CdA_gate_pass": true,
+      "linear_CdA_fit_indices": [
+        0,
+        2,
+        4,
+        6,
+        8,
+        10,
+        12,
+        13
+      ],
+      "linear_CdA_holdout_indices": [
+        1,
+        3,
+        5,
+        7,
+        9,
+        11
+      ],
+      "linear_CdA_holdout": [
+        {
+          "psig": 5.0,
+          "predicted_kg_s": 0.00028095030232868647,
+          "observed_kg_s": 0.0002840892359563786,
+          "relative_error": -0.011049111442483816
+        },
+        {
+          "psig": 15.0,
+          "predicted_kg_s": 0.00047207334573851534,
+          "observed_kg_s": 0.0004719090298278713,
+          "relative_error": 0.00034819403795677945
+        },
+        {
+          "psig": 25.0,
+          "predicted_kg_s": 0.0006367163574923676,
+          "observed_kg_s": 0.0006380210083272821,
+          "relative_error": -0.00204483993142323
+        },
+        {
+          "psig": 40.0,
+          "predicted_kg_s": 0.0008874659235569592,
+          "observed_kg_s": 0.0008900204302553655,
+          "relative_error": -0.0028701663597466664
+        },
+        {
+          "psig": 60.0,
+          "predicted_kg_s": 0.0012261953462724931,
+          "observed_kg_s": 0.0012269634775524656,
+          "relative_error": -0.0006260424976175979
+        },
+        {
+          "psig": 80.0,
+          "predicted_kg_s": 0.001570531672986821,
+          "observed_kg_s": 0.0015761761596250906,
+          "relative_error": -0.0035811267692388974
+        }
+      ],
+      "linear_CdA_max_error": 0.011049111442483816,
+      "linear_CdA_independent_5pct_gate_pass": true,
+      "linear_CdA_primary_10pct_gate_pass": true
+    },
+    {
+      "sku": "B-55-SS",
+      "independent_reference_R": 287.05,
+      "independent_reference_gamma": 1.4,
+      "fit_psig": 50,
+      "CdA_m2": 1.4099041964411915e-06,
+      "Cd": 0.9198286015267291,
+      "holdouts": [
+        {
+          "psig": 1.0,
+          "observed_kg_s": 0.00018781979387149278,
+          "predicted_kg_s": 0.00018091736528111222,
+          "relative_error": -0.03675027241858884
+        },
+        {
+          "psig": 5.0,
+          "observed_kg_s": 0.0004058417656519694,
+          "predicted_kg_s": 0.0004006538655261078,
+          "relative_error": -0.012783061195112355
+        },
+        {
+          "psig": 10.0,
+          "observed_kg_s": 0.0005417515662423963,
+          "predicted_kg_s": 0.0005600868587980174,
+          "relative_error": 0.03384446616886624
+        },
+        {
+          "psig": 15.0,
+          "observed_kg_s": 0.0006578411875800527,
+          "predicted_kg_s": 0.0006802054451883711,
+          "relative_error": 0.03399643870063539
+        },
+        {
+          "psig": 20.0,
+          "observed_kg_s": 0.000773930808917709,
+          "predicted_kg_s": 0.0007947181463985347,
+          "relative_error": 0.02685942624495776
+        },
+        {
+          "psig": 25.0,
+          "observed_kg_s": 0.000891908066374677,
+          "predicted_kg_s": 0.0009092308476086982,
+          "relative_error": 0.01942216007130962
+        },
+        {
+          "psig": 30.0,
+          "observed_kg_s": 0.001009885323831645,
+          "predicted_kg_s": 0.0010237435488188616,
+          "relative_error": 0.013722572910195985
+        },
+        {
+          "psig": 40.0,
+          "observed_kg_s": 0.0012458398387455803,
+          "predicted_kg_s": 0.0012527689512391888,
+          "relative_error": 0.005561800384056882
+        },
+        {
+          "psig": 60.0,
+          "observed_kg_s": 0.0017177488685734517,
+          "predicted_kg_s": 0.0017108197560798428,
+          "relative_error": -0.004033833245579968
+        },
+        {
+          "psig": 70.0,
+          "observed_kg_s": 0.0019537033834873875,
+          "predicted_kg_s": 0.0019398451585001697,
+          "relative_error": -0.007093310634739543
+        },
+        {
+          "psig": 80.0,
+          "observed_kg_s": 0.002180219717804766,
+          "predicted_kg_s": 0.002168870560920497,
+          "relative_error": -0.005205510615093534
+        },
+        {
+          "psig": 90.0,
+          "observed_kg_s": 0.002416174232718701,
+          "predicted_kg_s": 0.002397895963340824,
+          "relative_error": -0.007564963292117547
+        },
+        {
+          "psig": 100.0,
+          "observed_kg_s": 0.002661566928229195,
+          "predicted_kg_s": 0.002626921365761151,
+          "relative_error": -0.013016979622261353
+        }
+      ],
+      "max_abs_holdout_relative_error": 0.03675027241858884,
+      "single_CdA_gate_pass": true,
+      "linear_CdA_fit_indices": [
+        0,
+        2,
+        4,
+        6,
+        8,
+        10,
+        12,
+        13
+      ],
+      "linear_CdA_holdout_indices": [
+        1,
+        3,
+        5,
+        7,
+        9,
+        11
+      ],
+      "linear_CdA_holdout": [
+        {
+          "psig": 5.0,
+          "predicted_kg_s": 0.00040331669344659845,
+          "observed_kg_s": 0.0004058417656519694,
+          "relative_error": -0.006221814556997361
+        },
+        {
+          "psig": 15.0,
+          "predicted_kg_s": 0.0006601756449349416,
+          "observed_kg_s": 0.0006578411875800527,
+          "relative_error": 0.0035486640225075626
+        },
+        {
+          "psig": 25.0,
+          "predicted_kg_s": 0.0008911854880936995,
+          "observed_kg_s": 0.000891908066374677,
+          "relative_error": -0.0008101488350862221
+        },
+        {
+          "psig": 40.0,
+          "predicted_kg_s": 0.001244289701722402,
+          "observed_kg_s": 0.0012458398387455803,
+          "relative_error": -0.0012442506452026037
+        },
+        {
+          "psig": 60.0,
+          "predicted_kg_s": 0.0017169307915376065,
+          "observed_kg_s": 0.0017177488685734517,
+          "relative_error": -0.0004762494977072113
+        },
+        {
+          "psig": 80.0,
+          "predicted_kg_s": 0.0021848839973940054,
+          "observed_kg_s": 0.002180219717804766,
+          "relative_error": 0.0021393621712291876
+        }
+      ],
+      "linear_CdA_max_error": 0.006221814556997361,
+      "linear_CdA_independent_5pct_gate_pass": true,
+      "linear_CdA_primary_10pct_gate_pass": true
+    }
+  ],
+  "nozzle_limit_checks": [
+    {
+      "gamma": 1.13,
+      "pressure_ratio": 0.01,
+      "mass_Mach": 0.0010362563043665074,
+      "mass_pressure_ratio": 0.0010362563043665074,
+      "relative_difference": 0.0
+    },
+    {
+      "gamma": 1.13,
+      "pressure_ratio": 0.5784539533346883,
+      "mass_Mach": 0.0010362563043665074,
+      "mass_pressure_ratio": 0.0010362563043665074,
+      "relative_difference": 0.0
+    },
+    {
+      "gamma": 1.13,
+      "pressure_ratio": 0.5784539539131422,
+      "mass_Mach": 0.0010362563043665074,
+      "mass_pressure_ratio": 0.0010362563043665074,
+      "relative_difference": 0.0
+    },
+    {
+      "gamma": 1.13,
+      "pressure_ratio": 0.5784539544915962,
+      "mass_Mach": 0.0010362563043665087,
+      "mass_pressure_ratio": 0.001036256304366509,
+      "relative_difference": 2.0925366975659677e-16
+    },
+    {
+      "gamma": 1.13,
+      "pressure_ratio": 0.9,
+      "mass_Mach": 0.0006808167758063344,
+      "mass_pressure_ratio": 0.0006808167758063312,
+      "relative_difference": 4.777506420290901e-15
+    },
+    {
+      "gamma": 1.13,
+      "pressure_ratio": 0.999999,
+      "mass_Mach": 2.309399543240666e-06,
+      "mass_pressure_ratio": 2.309399544623838e-06,
+      "relative_difference": 5.989313420457198e-10
+    },
+    {
+      "gamma": 1.4,
+      "pressure_ratio": 0.01,
+      "mass_Mach": 0.0011181617859714074,
+      "mass_pressure_ratio": 0.0011181617859714072,
+      "relative_difference": 1.9392581397218821e-16
+    },
+    {
+      "gamma": 1.4,
+      "pressure_ratio": 0.5282817871888924,
+      "mass_Mach": 0.0011181617859714074,
+      "mass_pressure_ratio": 0.0011181617859714072,
+      "relative_difference": 1.9392581397218821e-16
+    },
+    {
+      "gamma": 1.4,
+      "pressure_ratio": 0.5282817877171742,
+      "mass_Mach": 0.0011181617859714074,
+      "mass_pressure_ratio": 0.0011181617859714072,
+      "relative_difference": 1.9392581397218821e-16
+    },
+    {
+      "gamma": 1.4,
+      "pressure_ratio": 0.528281788245456,
+      "mass_Mach": 0.001118161785971407,
+      "mass_pressure_ratio": 0.0011181617859714074,
+      "relative_difference": 3.8785162794437643e-16
+    },
+    {
+      "gamma": 1.4,
+      "pressure_ratio": 0.9,
+      "mass_Mach": 0.000690071660946802,
+      "mass_pressure_ratio": 0.0006900716609468021,
+      "relative_difference": 1.5711443228924106e-16
+    },
+    {
+      "gamma": 1.4,
+      "pressure_ratio": 0.999999,
+      "mass_Mach": 2.309399839695968e-06,
+      "mass_pressure_ratio": 2.3093998395571836e-06,
+      "relative_difference": 6.009536696058656e-11
+    },
+    {
+      "gamma": 1.67,
+      "pressure_ratio": 0.01,
+      "mass_Mach": 0.001186633207280423,
+      "mass_pressure_ratio": 0.0011866332072804225,
+      "relative_difference": 3.6547171133709487e-16
+    },
+    {
+      "gamma": 1.67,
+      "pressure_ratio": 0.48666852865099275,
+      "mass_Mach": 0.001186633207280423,
+      "mass_pressure_ratio": 0.0011866332072804225,
+      "relative_difference": 3.6547171133709487e-16
+    },
+    {
+      "gamma": 1.67,
+      "pressure_ratio": 0.4866685291376613,
+      "mass_Mach": 0.001186633207280423,
+      "mass_pressure_ratio": 0.0011866332072804223,
+      "relative_difference": 5.482075670056423e-16
+    },
+    {
+      "gamma": 1.67,
+      "pressure_ratio": 0.4866685296243299,
+      "mass_Mach": 0.0011866332072804225,
+      "mass_pressure_ratio": 0.0011866332072804223,
+      "relative_difference": 1.8273585566854748e-16
+    },
+    {
+      "gamma": 1.67,
+      "pressure_ratio": 0.9,
+      "mass_Mach": 0.0006964105314556256,
+      "mass_pressure_ratio": 0.0006964105314556262,
+      "relative_difference": 9.341060683439025e-16
+    },
+    {
+      "gamma": 1.67,
+      "pressure_ratio": 0.999999,
+      "mass_Mach": 2.3094000394087583e-06,
+      "mass_pressure_ratio": 2.3094000395817555e-06,
+      "relative_difference": 7.491000222967076e-11
+    }
+  ],
+  "signed_donor_examples": [
+    {
+      "p_left": 200000.0,
+      "p_right": 100000.0,
+      "signed_kg_s": 0.0005335576409231918
+    },
+    {
+      "p_left": 100000.0,
+      "p_right": 100000.0,
+      "signed_kg_s": 0.0
+    },
+    {
+      "p_left": 100000.0,
+      "p_right": 200000.0,
+      "signed_kg_s": -0.0003299862733030493
+    }
+  ],
+  "source_transcription_pass": true,
+  "mach_formula_pass": true,
+  "interpretation": "Single-Cd failures are reported as failures for that formulation. The later empirical per-SKU interpolant is a different model and needs its own frozen holdout criterion. No engine demand, propane coefficient, hot rating or actual 600 s supply is inferred."
+}

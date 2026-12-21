@@ -1,0 +1,369 @@
+{
+  "schema": "c9-independent-identifiability-counterexample-v1",
+  "created_utc": "2026-10-30T10:20:17.750775+00:00",
+  "objective": "Match prescribed steady mass flow at minimum regulator setpoint in 0.5--4 bar(g); no probability or performance score",
+  "assumptions": {
+    "pure_propane": true,
+    "T_K": 293.15,
+    "p_back_abs_Pa": 101325.0,
+    "line_ID_m": 0.006,
+    "line_length_m": 1,
+    "line_K": 5,
+    "roughness_m": 1.5e-06,
+    "droop_fraction": 0,
+    "Cd_transfer_multiplier": 1,
+    "R_J_kgK": 188.55550732703156,
+    "gamma": 1.129816635845008,
+    "mu_Pa_s": 8.011311743681168e-06,
+    "coefficients": "each SKU own observed air table transformed to CdA; all14 knots linear; not measured propane calibration"
+  },
+  "inputs": {
+    "air_curves.json": "2e6fa29d7f123d22a6d0540debd340658dd3170e046d0b9afa9806cb370b5f86",
+    "demand_counterexample.py": "ccf4b1dc8c15f8d40d7aba66d0ec8f7ebadd4e016f7848145464480596c69b5b",
+    "independent_math.py": "429c5f1c00c4b5d2ceb4bbcb8aacf6f87d7fd466eb1e76200766387b16b91c5b"
+  },
+  "candidates": [
+    {
+      "sku": "B-20-SS",
+      "bore_mm": 0.508,
+      "low_setting": {
+        "valid": true,
+        "mass_kg_s": 6.679869248524365e-05,
+        "tip_static_Pa": 151313.75705901775,
+        "tip_stagnation_Pa": 151314.77652599808,
+        "tip_stagnation_T_K": 293.1502269372239,
+        "Mach": 0.0034534863388355095,
+        "scaled_equations": [
+          1.9206183562358754e-14,
+          -1.217237934907047e-15
+        ],
+        "nfev": 14
+      },
+      "high_setting": {
+        "valid": true,
+        "mass_kg_s": 0.00023873039948697016,
+        "tip_static_Pa": 501281.9810602332,
+        "tip_stagnation_Pa": 501285.9115731071,
+        "tip_stagnation_T_K": 293.15026410577997,
+        "Mach": 0.003725579423933007,
+        "scaled_equations": [
+          3.273033614487793e-10,
+          1.0217631621206902e-13
+        ],
+        "nfev": 13
+      },
+      "demands": [
+        {
+          "demand_g_s": 0.1,
+          "status": "INTERIOR_TARGET",
+          "setpoint_bar_g": 1.1805912388950788,
+          "state": {
+            "valid": true,
+            "mass_kg_s": 9.999999999901362e-05,
+            "tip_static_Pa": 219366.09460083384,
+            "tip_stagnation_Pa": 219367.6705646342,
+            "tip_stagnation_T_K": 293.15024198454915,
+            "Mach": 0.0035661424892790223,
+            "scaled_equations": [
+              3.0084826441620544e-15,
+              1.6261522255148816e-15
+            ],
+            "nfev": 14
+          }
+        },
+        {
+          "demand_g_s": 0.25,
+          "status": "ABOVE_MAXIMUM_FLOW",
+          "maximum_setting_flow_g_s": 0.23873039948697017
+        },
+        {
+          "demand_g_s": 1.2,
+          "status": "ABOVE_MAXIMUM_FLOW",
+          "maximum_setting_flow_g_s": 0.23873039948697017
+        }
+      ]
+    },
+    {
+      "sku": "B-28-SS",
+      "bore_mm": 0.7112,
+      "low_setting": {
+        "valid": true,
+        "mass_kg_s": 0.00014151095116680465,
+        "tip_static_Pa": 151270.32103485375,
+        "tip_stagnation_Pa": 151274.89767269074,
+        "tip_stagnation_T_K": 293.1510190589019,
+        "Mach": 0.007318204090472795,
+        "scaled_equations": [
+          4.156517953439017e-15,
+          -1.914457012146182e-15
+        ],
+        "nfev": 12
+      },
+      "high_setting": {
+        "valid": true,
+        "mass_kg_s": 0.0004884475917125901,
+        "tip_static_Pa": 501162.05749364704,
+        "tip_stagnation_Pa": 501178.51554578444,
+        "tip_stagnation_T_K": 293.15110613013013,
+        "Mach": 0.007624440587047121,
+        "scaled_equations": [
+          8.206090557556723e-15,
+          -1.5533351251640555e-15
+        ],
+        "nfev": 12
+      },
+      "demands": [
+        {
+          "demand_g_s": 0.1,
+          "status": "BELOW_MINIMUM_FLOW",
+          "minimum_setting_flow_g_s": 0.14151095116680465
+        },
+        {
+          "demand_g_s": 0.25,
+          "status": "INTERIOR_TARGET",
+          "setpoint_bar_g": 1.531539010098355,
+          "state": {
+            "valid": true,
+            "mass_kg_s": 0.00025000000000000223,
+            "tip_static_Pa": 254386.60610506564,
+            "tip_stagnation_Pa": 254395.09999352903,
+            "tip_stagnation_T_K": 293.15112465204936,
+            "Mach": 0.007688010413054727,
+            "scaled_equations": [
+              5.186453199166756e-16,
+              1.0838580151265907e-15
+            ],
+            "nfev": 12
+          }
+        },
+        {
+          "demand_g_s": 1.2,
+          "status": "ABOVE_MAXIMUM_FLOW",
+          "maximum_setting_flow_g_s": 0.4884475917125901
+        }
+      ]
+    },
+    {
+      "sku": "B-39-SS",
+      "bore_mm": 0.9906,
+      "low_setting": {
+        "valid": true,
+        "mass_kg_s": 0.000273009270216527,
+        "tip_static_Pa": 151142.250949299,
+        "tip_stagnation_Pa": 151159.30018606634,
+        "tip_stagnation_T_K": 293.1537993531273,
+        "Mach": 0.014130570743548003,
+        "scaled_equations": [
+          3.8566857820392007e-13,
+          1.982735693154504e-15
+        ],
+        "nfev": 10
+      },
+      "high_setting": {
+        "valid": true,
+        "mass_kg_s": 0.0009738920259984981,
+        "tip_static_Pa": 500725.4095838205,
+        "tip_stagnation_Pa": 500790.8975473088,
+        "tip_stagnation_T_K": 293.1544050313446,
+        "Mach": 0.01521525989112569,
+        "scaled_equations": [
+          1.6796949443670882e-13,
+          1.1120002382732524e-15
+        ],
+        "nfev": 10
+      },
+      "demands": [
+        {
+          "demand_g_s": 0.1,
+          "status": "BELOW_MINIMUM_FLOW",
+          "minimum_setting_flow_g_s": 0.273009270216527
+        },
+        {
+          "demand_g_s": 0.25,
+          "status": "BELOW_MINIMUM_FLOW",
+          "minimum_setting_flow_g_s": 0.273009270216527
+        },
+        {
+          "demand_g_s": 1.2,
+          "status": "ABOVE_MAXIMUM_FLOW",
+          "maximum_setting_flow_g_s": 0.9738920259984981
+        }
+      ]
+    },
+    {
+      "sku": "B-47-SS",
+      "bore_mm": 1.1938,
+      "low_setting": {
+        "valid": true,
+        "mass_kg_s": 0.00039383705625544525,
+        "tip_static_Pa": 150963.60855489777,
+        "tip_stagnation_Pa": 150999.13244088634,
+        "tip_stagnation_T_K": 293.15792529178344,
+        "Mach": 0.020408566629358988,
+        "scaled_equations": [
+          3.792045827298713e-13,
+          2.3337911578091934e-15
+        ],
+        "nfev": 9
+      },
+      "high_setting": {
+        "valid": true,
+        "mass_kg_s": 0.0013638099383256575,
+        "tip_static_Pa": 500185.5872446709,
+        "tip_stagnation_Pa": 500314.15743499657,
+        "tip_stagnation_T_K": 293.15865709132476,
+        "Mach": 0.021330000856330144,
+        "scaled_equations": [
+          6.110502410717091e-13,
+          5.87044954461864e-15
+        ],
+        "nfev": 9
+      },
+      "demands": [
+        {
+          "demand_g_s": 0.1,
+          "status": "BELOW_MINIMUM_FLOW",
+          "minimum_setting_flow_g_s": 0.39383705625544524
+        },
+        {
+          "demand_g_s": 0.25,
+          "status": "BELOW_MINIMUM_FLOW",
+          "minimum_setting_flow_g_s": 0.39383705625544524
+        },
+        {
+          "demand_g_s": 1.2,
+          "status": "INTERIOR_TARGET",
+          "setpoint_bar_g": 3.417417341338173,
+          "state": {
+            "valid": true,
+            "mass_kg_s": 0.0011999999999999943,
+            "tip_static_Pa": 442056.72635218175,
+            "tip_stagnation_Pa": 442169.3547257467,
+            "tip_stagnation_T_K": 293.15858090570936,
+            "Mach": 0.02123593749045787,
+            "scaled_equations": [
+              5.614087755609549e-13,
+              4.147407914987612e-15
+            ],
+            "nfev": 9
+          }
+        }
+      ]
+    },
+    {
+      "sku": "B-55-SS",
+      "bore_mm": 1.397,
+      "low_setting": {
+        "valid": true,
+        "mass_kg_s": 0.0005564940340550663,
+        "tip_static_Pa": 150633.37769801897,
+        "tip_stagnation_Pa": 150704.46709965984,
+        "tip_stagnation_T_K": 293.16589297647886,
+        "Mach": 0.028900642228018573,
+        "scaled_equations": [
+          5.20340735985666e-13,
+          8.338269266694468e-15
+        ],
+        "nfev": 8
+      },
+      "high_setting": {
+        "valid": true,
+        "mass_kg_s": 0.0019062731252781936,
+        "tip_static_Pa": 499158.45370059775,
+        "tip_stagnation_Pa": 499410.18840307137,
+        "tip_stagnation_T_K": 293.166983219909,
+        "Mach": 0.02987547988223029,
+        "scaled_equations": [
+          1.3709629467733233e-12,
+          2.9004933228783627e-14
+        ],
+        "nfev": 8
+      },
+      "demands": [
+        {
+          "demand_g_s": 0.1,
+          "status": "BELOW_MINIMUM_FLOW",
+          "minimum_setting_flow_g_s": 0.5564940340550664
+        },
+        {
+          "demand_g_s": 0.25,
+          "status": "BELOW_MINIMUM_FLOW",
+          "minimum_setting_flow_g_s": 0.5564940340550664
+        },
+        {
+          "demand_g_s": 1.2,
+          "status": "INTERIOR_TARGET",
+          "setpoint_bar_g": 2.191918879592593,
+          "state": {
+            "valid": true,
+            "mass_kg_s": 0.0011999999999999563,
+            "tip_static_Pa": 319118.5950507073,
+            "tip_stagnation_Pa": 319274.62885513593,
+            "tip_stagnation_T_K": 293.1664658787707,
+            "Mach": 0.02941692885856251,
+            "scaled_equations": [
+              1.109520172978961e-12,
+              1.4937399402009294e-14
+            ],
+            "nfev": 8
+          }
+        }
+      ]
+    }
+  ],
+  "choices": [
+    {
+      "demand_g_s": 0.1,
+      "ordered_feasible_choices": [
+        {
+          "sku": "B-20-SS",
+          "bore_mm": 0.508,
+          "setpoint_bar_g": 1.1805912388950788
+        }
+      ],
+      "minimum_pressure_choice": {
+        "sku": "B-20-SS",
+        "bore_mm": 0.508,
+        "setpoint_bar_g": 1.1805912388950788
+      }
+    },
+    {
+      "demand_g_s": 0.25,
+      "ordered_feasible_choices": [
+        {
+          "sku": "B-28-SS",
+          "bore_mm": 0.7112,
+          "setpoint_bar_g": 1.531539010098355
+        }
+      ],
+      "minimum_pressure_choice": {
+        "sku": "B-28-SS",
+        "bore_mm": 0.7112,
+        "setpoint_bar_g": 1.531539010098355
+      }
+    },
+    {
+      "demand_g_s": 1.2,
+      "ordered_feasible_choices": [
+        {
+          "sku": "B-55-SS",
+          "bore_mm": 1.397,
+          "setpoint_bar_g": 2.191918879592593
+        },
+        {
+          "sku": "B-47-SS",
+          "bore_mm": 1.1938,
+          "setpoint_bar_g": 3.417417341338173
+        }
+      ],
+      "minimum_pressure_choice": {
+        "sku": "B-55-SS",
+        "bore_mm": 1.397,
+        "setpoint_bar_g": 2.191918879592593
+      }
+    }
+  ],
+  "counterexample_proved": true,
+  "additional_case_reason": "Original0.1 and1.2g/s cases remain archived. Added0.25g/s to demonstrate demand-dependent choice using both SKU models that meet the independent5% air interpolation gate, because original0.1 example requires excluded B20.",
+  "interpretation": "All demands are compatible with the current missing C7 demand measurement. Different choices under an identical declared objective prove that the present evidence does not identify a unique actual engine optimum. Original0.1g/s B20 fails independent5% interpolation gate;0.25 and1.2g/s examples use accepted air interpolants. No example validates fuel-specific Cd, hot hardware or actual C7 demand."
+}

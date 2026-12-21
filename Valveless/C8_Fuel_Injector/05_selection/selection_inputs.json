@@ -1,0 +1,146 @@
+{
+  "schema": "C8_selection_input_snapshot_v1",
+  "created_utc": "2026-10-30T09:30:25.446016+00:00",
+  "criteria_frozen_utc": "2026-10-30T09:23:20.118244+00:00",
+  "source_authority": "C7 is read-only; this snapshot does not revise its master or physical files",
+  "sources": [
+    {
+      "id": "C7-M",
+      "path": "Valveless/C7_Fabrication/01_parameters/master.json",
+      "sha256": "8ca402aa73bad6076f3a043d9ae8d182d15407c93b94ac2c8b6397743f480146",
+      "locator": "revision; user_requirements; fabrication; gaspath; service_interface",
+      "supports": "C7 identity, no engine-mass objective, capped-stub preservation, nominal dimensions",
+      "limitation": "Nominal design, not as-built or hot qualification"
+    },
+    {
+      "id": "C7-R",
+      "path": "Valveless/C7_Fabrication/REPORT_KO.md",
+      "sha256": "abe3d126a87baf86c51150e6185547eb036cad7bf5cf294a537fa586f0a08267",
+      "locator": "sections 1, 2, 5 and 7",
+      "supports": "Fabrication-first body selection and remaining fuel/ignition/thermal/budget inputs",
+      "limitation": "Body design review; does not demonstrate hot operation"
+    },
+    {
+      "id": "C7-C",
+      "path": "Valveless/C7_Fabrication/04_manufacturing/procurement_cost_summary.json",
+      "sha256": "bb489e1424438b093db4bc45686320a4ab2425dff346c2bd09b16572f31e800a",
+      "locator": "if_VAT_10pct_total_low_high_KRW; excluded; complete_functional_system_cost_known",
+      "supports": "380996–1007490 KRW partial body planning scenario; exclusions remain unpriced",
+      "limitation": "Planning placeholders, not vendor quotes or full-system total"
+    },
+    {
+      "id": "C7-F",
+      "path": "Valveless/C7_Fabrication/04_manufacturing/full_system_cost_matrix.csv",
+      "sha256": "1351f2bd3f0092e261f629c8c1f924cc1584f874b854fb801ae55ecd3c9faf69",
+      "locator": "F01–F12 and TOTAL",
+      "supports": "Include body, fuel, ignition, support/cart, tests, tooling routes and avoid subtotal double counting",
+      "limitation": "F03 is subtotal; F10 labour and F11 existing tool capex are separate from new cash"
+    },
+    {
+      "id": "C7-B",
+      "path": "Valveless/C7_Fabrication/05_systems/system_bom.csv",
+      "sha256": "204bb80b2b4eff47529bb90372566993994f5abcc290b37c795b2fd150044133",
+      "locator": "B-F01–B-F13, B-E01–B-E02, B-I01–B-I08, B-M01–B-T01",
+      "supports": "Full functional component scope for selected gas branch",
+      "limitation": "Function list; exact parts/quantity/rating unresolved"
+    },
+    {
+      "id": "C7-I",
+      "path": "Valveless/C7_Fabrication/05_systems/input_requirements.csv",
+      "sha256": "901e9e841fe4a215a15953055217be6fabdc5fc31dcdf272827f648987510b81",
+      "locator": "R-F01–R-F10, R-E01–R-I01, R-P01",
+      "supports": "Supplier/measured evidence required to release fuel, injector, ignition, measurement and mission",
+      "limitation": "MISSING statuses are not converted to passes by architecture choice"
+    },
+    {
+      "id": "C7-S",
+      "path": "Valveless/C7_Fabrication/05_systems/complete_system_components.json",
+      "sha256": "02a258dbeab25dedb39982bed61389820dc72c2ec23ac98c6c0a57149443fc48",
+      "locator": "components; interface_definitions IF-F01, IF-F02, IF-E01, IF-I01",
+      "supports": "Unknown SKU/orifice/price and separate new operational interfaces",
+      "limitation": "Cold service stub is not working injector; all exact values pending"
+    },
+    {
+      "id": "C7-L",
+      "path": "Valveless/C7_Fabrication/05_systems/load_and_budget_contract.json",
+      "sha256": "63f216c4552cfb8f45a49d7d7f42a7483d8af91d688fc5fa1844233e17bb4704",
+      "locator": "load_equation; fuel_inventory_equation; mandatory_additional_price_scope",
+      "supports": "Speed does not specify thrust or fuel flow; 600s inventory is demand integral; full-system budget scope",
+      "limitation": "Actual completed cart mass, acceleration, rolling/aero loads not measured"
+    }
+  ],
+  "C7_master_revision": "C7-VL-MC-S15-R1",
+  "user_priority": {
+    "confirmed_total_cart_mass_kg": 30,
+    "confirmed_speed_m_s": 15,
+    "confirmed_duration_s": 600,
+    "budget_target_KRW": 500000,
+    "budget_preference": "Prefer less; only limited increase possible; hard maximum not supplied",
+    "fuel_identity": null,
+    "acceleration_time_s": null,
+    "rolling_resistance": null,
+    "drag_area_m2": null,
+    "equipment": [
+      "TIG/argon welder",
+      "lathe",
+      "sheet cutter"
+    ],
+    "external_processing": "possible within available budget; no quote yet",
+    "provenance": "Current user replies: fuel undecided; mission maintained and only small budget increase possible. Latest user removes engine mass optimization and prioritizes fabrication and performance.",
+    "engine_mass_optimization_required": false,
+    "latest_user_quote": "엔진 질량은 고려하지 않아도 돼. 가장 제작과 성능이 좋게 나오는 방식을 선택해.",
+    "mass_interpretation": "Engine mass excluded from design selection objective. Existing 30kg cart target retained as previously stated; actual completed cart mass must be confirmed. Do not infer 30kg payload plus engine."
+  },
+  "C7_physical_baseline": {
+    "main_shell_normal_thickness_mm": 1.5,
+    "main_shell_material_candidate": "310S / UNS S31008 / EN 1.4845",
+    "chamber_ID_mm": 112.0,
+    "inlet_ID_mm": 39.0,
+    "tail_ID_mm": 59.0,
+    "service_interface": {
+      "enabled": true,
+      "role": "CAPPED_COLD_SERVICE_GEOMETRY; NOT_INJECTOR",
+      "working_fuel_injector": false,
+      "stub_part_id": "P007",
+      "cap_part_id": "P008",
+      "axis": "+Z",
+      "axis_x_mm": 245.0,
+      "axis_y_mm": -90.0,
+      "outer_diameter_mm": 6.0,
+      "inner_diameter_mm": 3.0,
+      "tip_z_mm": 254.0,
+      "end_z_mm": 280.0,
+      "cap_z0_mm": 280.0,
+      "cap_z1_mm": 281.0,
+      "cap_diameter_mm": 6.0,
+      "nominal_chamber_hole_diameter_mm": 6.0,
+      "preservation": "Hold C5 absolute tip/end/cap positions; exterior stand-off=24-wall_nominal_mm=22.5mm. Do not apply old20mm exterior-length rule.",
+      "hole_and_joint_status": "Nominal zero-gap fitted model; production fit/root gap from coupon, not assumed",
+      "fuel_and_igniter_ports": "No operational nozzle/igniter selected; do not reinterpret cold stub as operating injector"
+    }
+  },
+  "budget": {
+    "target_KRW": 500000,
+    "hard_maximum_KRW": null,
+    "body_planning_incl_assumed10pctVAT_KRW": [
+      380996.00000000006,
+      1007490.0000000001
+    ],
+    "body_is_vendor_quote": false,
+    "planning_remainder_after_low_body_KRW": 119004,
+    "planning_overrun_at_high_body_KRW": 507490,
+    "full_system_cost_KRW": null,
+    "target_met": null,
+    "unpriced_is_zero": false
+  },
+  "actual_operating_inputs": {
+    "target_fuel_flow_kg_s": null,
+    "fuel_pressure_history_Pa_abs": null,
+    "injector_tip_backpressure_history_Pa_abs": null,
+    "injector_temperature_history_K": null,
+    "gas_demand_inferred_from_cart_speed": false,
+    "fuel_inventory_for_600s_kg": null,
+    "actual_completed_cart_mass_kg": null,
+    "required_thrust_N": null
+  }
+}

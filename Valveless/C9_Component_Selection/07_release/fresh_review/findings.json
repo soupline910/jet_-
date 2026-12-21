@@ -1,0 +1,98 @@
+{
+  "schema": "C9-fresh-final-review-findings-v1",
+  "reviewer": "/root/c9_final_review",
+  "stage": "TECHNICAL_CONTENT_REVIEW_COMPLETE_FROZEN_FOR_ROOT_PACKAGING",
+  "scope": "Independent agent claim/source/choice review and read-only arithmetic/count checks, not engine or physical validation. No primary calculation or report files modified by this reviewer.",
+  "findings": [
+    {
+      "id": "C9-FR-01",
+      "severity": "minor",
+      "location": "05_selection/REPORT_KO.md exact-root cylinder-pressure table; integrated REPORT_KO.md line72",
+      "evidence": "03_supply_limits/inputs.json excludes upstream-of-regulator losses. The exact-root table gives B55 a 0.175022899 bar margin against p_set_g+101325Pa+150000Pa. Manufacturer minimum inlet is at the regulator; tank valve/pigtail losses would consume some of that margin. The integrated report now explicitly states the zero-upstream-loss assumption beside the margin.",
+      "impact": "Without the nearby qualification, a nominal regulator-inlet headroom check could be mistaken for a measured cylinder-to-tip delivery margin.",
+      "fix": "State that the tabulated cylinder threshold assumes zero tank-to-regulator pressure loss and is not a completed assembly delivery margin; retain the numerical model and raw results.",
+      "status": "CLOSED:ZERO_UPSTREAM_LOSS_ASSUMPTION_EXPLICIT_IN_FINAL_ROOT_REPORT"
+    },
+    {
+      "id": "C9-FR-02",
+      "severity": "minor",
+      "location": "07_release/build_pdf.py font subset and bullet emission; PDF page7 source list",
+      "evidence": "Font chars are collected from source Markdown. The renderer then replaces ASCII list prefix with U+2022 after subsetting, so U+2022 is not in font cmap. All four source-list bullet markers appear as crossed missing-glyph boxes in page7 preview, despite missing_glyphs=[] from the source-only check.",
+      "impact": "Visible missing glyphs reduce PDF legibility; the existing missing_glyph check does not cover generated text. Numerical content is unaffected.",
+      "fix": "Include every renderer-generated character, specifically U+2022, in the font subset (or use an included ASCII list marker), regenerate PDF/previews, and inspect page7.",
+      "status": "CLOSED:FINAL_PDF_REGENERATED_AND_ALL7PAGES_VISUALLY_RECHECKED",
+      "fix_verification": "U+2022 included in subset; four bullet glyphs are extracted and visually rendered. Failed original PDF/generator/page7/receipt preserved by root in07/history/first_pdf_font_correction."
+    },
+    {
+      "id": "C9-FR-03",
+      "severity": "minor",
+      "location": "07_release/build_pdf.py inline() Markdown links; PDF page7 source list",
+      "evidence": "inline() replaces [label](target) with label alone. The PDF contains manufacturer/source names but no clickable URI annotations or displayed URLs; full links remain in the companion Markdown/source ledgers.",
+      "impact": "The standalone PDF cannot directly open the cited product/manufacturer sources. Companion files still provide full evidence, so this is document usability rather than a claim-source failure.",
+      "fix": "Prefer supported ReportLab link markup for external source URLs, or retain printable URLs, and verify URI annotations after regeneration.",
+      "status": "CLOSED:FIVE_EXTERNAL_MANUFACTURER_URI_ANNOTATIONS_CONFIRMED_IN_FINAL_PDF",
+      "fix_verification": "Three O’Keefe exact SKU links, GOK exact regulator link and GOK manual URI annotations present onPDFpage7."
+    }
+  ],
+  "open_technical_defects_found": 0,
+  "retained_adverse_results": [
+    "B-20-SS constant holdout 10.5729% exceeds10%; interpolation holdout7.0472% exceeds5%; primary all_required_pass remains false.",
+    "The arbitrary original0.15–1.5g/s diagnostic envelope remains uncovered; unique minimum3SKU applies only to the finite-sampled eligible union0.160254543–1.369414372g/s.",
+    "Actual engine optimum, hot fuel injector qualification, fully coupled600s delivery, complete interfaces and landed full-system cost remain unresolved.",
+    "At matching flow,10%droop requires higher nominal setting while loaded outlet pressure is unchanged; manufacturerpd definition is unresolved and no physical hardware failure is proven."
+  ],
+  "evidence_check": "existing_evidence_check.json",
+  "completed_utc": "2026-10-30T10:59:59.531347+00:00",
+  "technical_review_verdict": "PASS_FOR_DOCUMENTED_CONDITIONAL_SELECTION_AND_CLAIM_SCOPE",
+  "open_findings": 0,
+  "physical_or_engine_validation": false,
+  "packaging_generated_after_review_is_not_claimed_reviewed": true,
+  "documentation_status_history": [
+    {
+      "id": "C9-FR-P01",
+      "severity": "minor",
+      "location": "06_independent/REPORT_KO.md; 05_selection/selection_decision.json independent_review_status; 05_selection/REPORT_KO.md footer",
+      "evidence": "Final06report/verification/targeted/lineage audits were read; final05report72536e8819e8… and decisione713f248417f… now link completed independent numerical/ledger PASS while retaining B20/envelopeFAIL and physical scope limits.",
+      "impact": "The final package must not leave contradictory review-state statements or claim a pending targeted audit has passed.",
+      "fix": "Synchronize narrative/status files only after the remaining audit actually completes, then rerun final artifact/link/hash checks.",
+      "status": "CLOSED:05_AND06_FINAL_DOCUMENTATION_SYNCHRONIZED"
+    },
+    {
+      "id": "C9-FR-P02",
+      "severity": "minor",
+      "location": "REPORT_KO.md; final PDF; 07_release/RELEASE_STATUS.json and ARTIFACT_MANIFEST.json",
+      "evidence": "Final root report0970ee751082… and PDF8ee5ed3b143b… were read; all7PDFpages visually checked and five URI annotations confirmed. Root packaging metadata/ZIP will be generated after reviewer freeze.",
+      "impact": "Review cannot cover future generated bytes or certify completion before the final artifacts exist.",
+      "fix": "Review the provided final text/PDF, record their exact hashes, and distinguish reviewed content from later packaging metadata.",
+      "status": "CLOSED_FOR_TECHNICAL_CONTENT:PACKAGING_BYTES_OUTSIDE_RECORDED_REVIEW"
+    }
+  ],
+  "previous_root_bytes_reviewed": {
+    "REPORT_KO.md": "2752c89a39182ee60ff03b793681e5b208273420c82f0405fcebf9668618185e",
+    "07_release/C9_Component_Selection_KO.pdf": "ae7d0aad985cb52869a7555a9d710fc7f65091aeaf5c83c1e5283f72c98f3ce3",
+    "PDF_pages_viewed": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7
+    ]
+  },
+  "final_root_bytes_reviewed": {
+    "REPORT_KO.md": "0970ee751082cb209359232f26f8a48df17241f1c3066dad26d3515acfd18be4",
+    "07_release/C9_Component_Selection_KO.pdf": "8ee5ed3b143b0e1fb58a278bb1b132eb5e7c6b4b861942d8d60ba5e3675a4599",
+    "PDF_pages_viewed": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7
+    ]
+  },
+  "final_artifact_check": "final_artifact_check.json",
+  "BOM_wording_recheck": "BOM_wording_recheck.json"
+}

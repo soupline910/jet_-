@@ -1,0 +1,155 @@
+{
+  "schema": "c9-independent-run-lineage-v1",
+  "created_utc": "2026-10-30T10:33:54.380454+00:00",
+  "freeze_records": [
+    {
+      "path": "00_basis/COUPLED_CODE_R1_FREEZE.json",
+      "sha256": "484320ac2addbf3f03062653851a308444eac24bb9b3b7e323fc72b35d0db3cb",
+      "record": {
+        "utc": "2026-10-30T10:26:15.290904+00:00",
+        "change": "Post-old-pilot campaign phase/refinement coverage addition; unchanged physical input and gates, new code byte tested separately",
+        "old_pilot_code_sha256": "5413c90a67695d96a696ddeef62e1bf3ab7d087bd15135a547bb662c26cde7cb",
+        "new_code_sha256": "7bcc9e8c749bff6f66d140b7d3b302210dd0eecdb3268b1fec5d6e0277633074",
+        "new_pilot": "COUPLED_PILOT_R1"
+      }
+    },
+    {
+      "path": "00_basis/COUPLED_PRERUN_FREEZE_R0.json",
+      "sha256": "6f4c08c0ef4032318fb1b66652957869aa466778cce2c6441882c5fe36e85b4d",
+      "record": {
+        "stage": "COUPLED_PILOT_R0",
+        "frozen_utc": "2026-10-30T10:22:27.663709+00:00",
+        "catalog_gate": "constant10percent; interpolation5percent fixedbeforeinterpolationresults. B20knownmodelFAILwillremainexcluded.",
+        "files": {
+          "04_system_simulation/input_proposal.json": "bd64beae37a7d5ec5be9fea05490eb1eec773f59c2537e62a825a226c79a5ade",
+          "04_system_simulation/gates.json": "e501ddd41b8241d05a87fc1af7014e0bb4fd4543fdee78bc1655ee7e5c2bdf16",
+          "04_system_simulation/run_coupled_screen.py": "5413c90a67695d96a696ddeef62e1bf3ab7d087bd15135a547bb662c26cde7cb",
+          "01_injector_catalog/air_curves.json": "2e6fa29d7f123d22a6d0540debd340658dd3170e046d0b9afa9806cb370b5f86"
+        }
+      }
+    },
+    {
+      "path": "00_basis/SUPPLY_PRERUN_FREEZE_R0.json",
+      "sha256": "e15305748b4e6af3f806787d13819530c8068c0450485d5bad0463b837400344",
+      "record": {
+        "frozen_utc": "2026-10-30T10:21:13.621405+00:00",
+        "stage": "SUPPLY_PILOT_R0;04 proposal reference only until code freeze",
+        "root_review": "Named nominal cylinder sizes, assumed thermalcp/UA andfill; GOKheadroom/gaugeprovisional; independentgates beforeoutcome; actual600snotvalidated",
+        "files": {
+          "03_supply_limits/inputs.json": "703247506575bfce249dcd663ad6f29b8bc75ca5bda25e63a3cf858017bd3ba2",
+          "03_supply_limits/gates.json": "08a024909be372f8b61ed16dc9c86bbb51f1b193e758ec3e933d57cd021ca566",
+          "03_supply_limits/run_supply_limits.py": "5c87b6aee6212fc30d838d53a69e01ec6e4d17dffe5bc008a6a754ac16d693c8",
+          "04_system_simulation/input_proposal.json": "bd64beae37a7d5ec5be9fea05490eb1eec773f59c2537e62a825a226c79a5ade",
+          "04_system_simulation/gates.json": "e501ddd41b8241d05a87fc1af7014e0bb4fd4543fdee78bc1655ee7e5c2bdf16"
+        }
+      }
+    }
+  ],
+  "effective_frozen_file_checks": [
+    {
+      "path": "04_system_simulation/input_proposal.json",
+      "expected": "bd64beae37a7d5ec5be9fea05490eb1eec773f59c2537e62a825a226c79a5ade",
+      "actual": "bd64beae37a7d5ec5be9fea05490eb1eec773f59c2537e62a825a226c79a5ade",
+      "pass": true
+    },
+    {
+      "path": "04_system_simulation/gates.json",
+      "expected": "e501ddd41b8241d05a87fc1af7014e0bb4fd4543fdee78bc1655ee7e5c2bdf16",
+      "actual": "e501ddd41b8241d05a87fc1af7014e0bb4fd4543fdee78bc1655ee7e5c2bdf16",
+      "pass": true
+    },
+    {
+      "path": "04_system_simulation/run_coupled_screen.py",
+      "expected": "7bcc9e8c749bff6f66d140b7d3b302210dd0eecdb3268b1fec5d6e0277633074",
+      "actual": "7bcc9e8c749bff6f66d140b7d3b302210dd0eecdb3268b1fec5d6e0277633074",
+      "pass": true
+    },
+    {
+      "path": "01_injector_catalog/air_curves.json",
+      "expected": "2e6fa29d7f123d22a6d0540debd340658dd3170e046d0b9afa9806cb370b5f86",
+      "actual": "2e6fa29d7f123d22a6d0540debd340658dd3170e046d0b9afa9806cb370b5f86",
+      "pass": true
+    },
+    {
+      "path": "03_supply_limits/inputs.json",
+      "expected": "703247506575bfce249dcd663ad6f29b8bc75ca5bda25e63a3cf858017bd3ba2",
+      "actual": "703247506575bfce249dcd663ad6f29b8bc75ca5bda25e63a3cf858017bd3ba2",
+      "pass": true
+    },
+    {
+      "path": "03_supply_limits/gates.json",
+      "expected": "08a024909be372f8b61ed16dc9c86bbb51f1b193e758ec3e933d57cd021ca566",
+      "actual": "08a024909be372f8b61ed16dc9c86bbb51f1b193e758ec3e933d57cd021ca566",
+      "pass": true
+    },
+    {
+      "path": "03_supply_limits/run_supply_limits.py",
+      "expected": "5c87b6aee6212fc30d838d53a69e01ec6e4d17dffe5bc008a6a754ac16d693c8",
+      "actual": "5c87b6aee6212fc30d838d53a69e01ec6e4d17dffe5bc008a6a754ac16d693c8",
+      "pass": true
+    }
+  ],
+  "preserved_old_code_checks": [
+    {
+      "path": "04_system_simulation/history/run_coupled_screen_R0_pilot.py",
+      "expected": "5413c90a67695d96a696ddeef62e1bf3ab7d087bd15135a547bb662c26cde7cb",
+      "actual": "5413c90a67695d96a696ddeef62e1bf3ab7d087bd15135a547bb662c26cde7cb",
+      "pass": true
+    }
+  ],
+  "run_manifest_checks": [
+    {
+      "path": "03_supply_limits/results/campaign_r0/run_manifest.json",
+      "manifest_sha256": "cb7110174a6bd689264de0c14e482260e7f0394d7daf34260d22ab6b6ad94a67",
+      "code_sha256": "5c87b6aee6212fc30d838d53a69e01ec6e4d17dffe5bc008a6a754ac16d693c8",
+      "input_hash_matches": true,
+      "gate_hash_matches": true,
+      "frozen_input_structure_matches": true,
+      "code_has_effective_or_preserved_approved_version": true,
+      "pass": true
+    },
+    {
+      "path": "03_supply_limits/results/pilot_r0/run_manifest.json",
+      "manifest_sha256": "3fc6567c4f8b2c230dbe06eee2a41629a0d553d75fa968666ec0ba0f6442779a",
+      "code_sha256": "5c87b6aee6212fc30d838d53a69e01ec6e4d17dffe5bc008a6a754ac16d693c8",
+      "input_hash_matches": true,
+      "gate_hash_matches": true,
+      "frozen_input_structure_matches": true,
+      "code_has_effective_or_preserved_approved_version": true,
+      "pass": true
+    },
+    {
+      "path": "04_system_simulation/pilot_r0/run_manifest.json",
+      "manifest_sha256": "0bbcaf1d6846fab14ce5936d2df441f4ea2f603abd233b885c6af07bc44e613e",
+      "code_sha256": "5413c90a67695d96a696ddeef62e1bf3ab7d087bd15135a547bb662c26cde7cb",
+      "input_hash_matches": true,
+      "gate_hash_matches": true,
+      "frozen_input_structure_matches": true,
+      "code_has_effective_or_preserved_approved_version": true,
+      "pass": true
+    },
+    {
+      "path": "04_system_simulation/pilot_r1/run_manifest.json",
+      "manifest_sha256": "074abea4aed127be95badf38e30bc5fc594e5a698ddd010f833631e296a04347",
+      "code_sha256": "7bcc9e8c749bff6f66d140b7d3b302210dd0eecdb3268b1fec5d6e0277633074",
+      "input_hash_matches": true,
+      "gate_hash_matches": true,
+      "frozen_input_structure_matches": true,
+      "code_has_effective_or_preserved_approved_version": true,
+      "pass": true
+    },
+    {
+      "path": "04_system_simulation/results_r0/run_manifest.json",
+      "manifest_sha256": "ade03233d85178e3babbfc7acf56551696dd413c434dea43323a07f5feb14e05",
+      "code_sha256": "7bcc9e8c749bff6f66d140b7d3b302210dd0eecdb3268b1fec5d6e0277633074",
+      "input_hash_matches": true,
+      "gate_hash_matches": true,
+      "frozen_input_structure_matches": true,
+      "code_has_effective_or_preserved_approved_version": true,
+      "pass": true
+    }
+  ],
+  "independent_gate_sha256": "92a6f8c1e5faa5bc02a4200b1fca0f2e1a9d2e701a5f9b3ac93e4bd679744f6b",
+  "audit_code_sha256": "3ce79e93a3f9273183ce1861523fb1bb915c39a02caffde55615219695e94d5a",
+  "pass": true
+}

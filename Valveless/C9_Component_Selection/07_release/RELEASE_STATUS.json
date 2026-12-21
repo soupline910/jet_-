@@ -1,0 +1,134 @@
+{
+  "release": "C9-2026-10-30-r1",
+  "created_utc": "2026-10-30T11:01:53.533856+00:00",
+  "selection": "CONDITIONAL_COLD_CHARACTERIZATION_CANDIDATES",
+  "fuel": "Composition-verified propane-family vapor supply; actual lot composition missing",
+  "regulator_candidate": "GOK M50-V 01 542 16",
+  "replaceable_restrictor_candidates": [
+    {
+      "sku": "B-28-SS",
+      "bore_mm": 0.7112
+    },
+    {
+      "sku": "B-39-SS",
+      "bore_mm": 0.9906
+    },
+    {
+      "sku": "B-55-SS",
+      "bore_mm": 1.397
+    }
+  ],
+  "single_actual_engine_operating_pressure_Pa": null,
+  "actual_engine_optimum_identified": false,
+  "hot_injector_and_complete_assembly_released": false,
+  "complete_budget_KRW": null,
+  "budget_target_KRW": 500000,
+  "engine_mass_used_as_objective": false,
+  "all_physics_or_hardware_gates_pass": false,
+  "gates": [
+    {
+      "id": "selected_air_curve_model",
+      "execution_status": "RUN_COMPLETED",
+      "numerical_verdict": "PASS",
+      "scope": "Selected3 own manufacturer generic air curves, held-out errors<=5%; not actual propane calibration",
+      "experimental_status": "NO_SAME_ENGINE_TEST"
+    },
+    {
+      "id": "B20_air_curve_models",
+      "execution_status": "RUN_COMPLETED",
+      "numerical_verdict": "FAIL",
+      "scope": "Constant and interpolation gates retained",
+      "experimental_status": "NO_SAME_ENGINE_TEST"
+    },
+    {
+      "id": "original_0p15_to1p5_g_s_envelope",
+      "execution_status": "RUN_COMPLETED",
+      "numerical_verdict": "FAIL",
+      "scope": "Arbitrary diagnostic envelope, not actual engine demand",
+      "experimental_status": "NOT_APPLICABLE"
+    },
+    {
+      "id": "sampled_partial_union_minimum_set",
+      "execution_status": "RUN_COMPLETED",
+      "numerical_verdict": "PASS",
+      "scope": "3SKU minimum for72explicit scenarios per admitted SKU; not continuous-uncertainty or fixed-setting guarantee",
+      "experimental_status": "NO_SAME_ENGINE_TEST"
+    },
+    {
+      "id": "tank_line_nozzle_numerical_and_independent",
+      "execution_status": "RUN_COMPLETED",
+      "numerical_verdict": "PASS",
+      "scope": "Specified cold/lumped/quasi-static equations, raw ledgers and alternative algorithms; shared HEOS",
+      "experimental_status": "NO_SAME_ENGINE_TEST"
+    },
+    {
+      "id": "targeted_B55_600s_headroom",
+      "execution_status": "RUN_COMPLETED",
+      "numerical_verdict": "PASS",
+      "scope": "1.2g/s,12L,f.5,20C,UA5,Cwall4800,droop0,inletloss0,tip20C; not actual closed thermal delivery",
+      "experimental_status": "NO_SAME_ENGINE_TEST"
+    },
+    {
+      "id": "targeted_B47_600s_headroom",
+      "execution_status": "RUN_COMPLETED",
+      "numerical_verdict": "FAIL",
+      "scope": "Same assumptions; pressure threshold crossed393.09465s",
+      "experimental_status": "NO_SAME_ENGINE_TEST"
+    },
+    {
+      "id": "actual_hot_injector_assembly_supply_and_budget",
+      "execution_status": "MISSING_INPUT",
+      "numerical_verdict": "INSUFFICIENT",
+      "scope": "FuelCd,demand,pressuretrace,pddefinition,droop,heat,ratings,interfaces,landedtotal unclosed",
+      "experimental_status": "NOT_RUN"
+    },
+    {
+      "id": "reactive_engine_CFD_and_physical_tests",
+      "execution_status": "NOT_RUN",
+      "numerical_verdict": "NOT_APPLICABLE",
+      "scope": "ThisC9 campaign is component/supply screening",
+      "experimental_status": "NOT_RUN"
+    }
+  ],
+  "review_note": "Final reviewer covers explicitly recorded content hashes; packaging integrity is a separate check, not engine validation.",
+  "baseline_unchanged": [
+    {
+      "path": "Valveless/C7_Fabrication/01_parameters/master.json",
+      "expected_sha256": "8ca402aa73bad6076f3a043d9ae8d182d15407c93b94ac2c8b6397743f480146",
+      "actual_sha256": "8ca402aa73bad6076f3a043d9ae8d182d15407c93b94ac2c8b6397743f480146",
+      "unchanged": true
+    },
+    {
+      "path": "Valveless/C8_Fuel_Injector/REPORT_KO.md",
+      "expected_sha256": "1375acb839c47213346224016c8d71945f966cb224480063bfe9b007ded81227",
+      "actual_sha256": "1375acb839c47213346224016c8d71945f966cb224480063bfe9b007ded81227",
+      "unchanged": true
+    },
+    {
+      "path": "Valveless/C8_Fuel_Injector/07_release/RELEASE_STATUS.json",
+      "expected_sha256": "57635683361baea545eb4f22a7db2cacb616d72d1c88ee02932e77d31434c401",
+      "actual_sha256": "57635683361baea545eb4f22a7db2cacb616d72d1c88ee02932e77d31434c401",
+      "unchanged": true
+    },
+    {
+      "path": "Valveless/C8_Fuel_Injector/07_release/ARTIFACT_MANIFEST.json",
+      "expected_sha256": "528b1341d3307c8d562e27279fc7f04ddb22851d4381d4417278f9a1c96b2d3f",
+      "actual_sha256": "528b1341d3307c8d562e27279fc7f04ddb22851d4381d4417278f9a1c96b2d3f",
+      "unchanged": true
+    },
+    {
+      "path": "Valveless/C8_Fuel_Injector/07_release/C8_Fuel_Injector_Review_Package.zip",
+      "expected_sha256": "7e6877dafd22f5780ec7c39fbe68c41bf59a43111dd9ec6196e96e60ce04e521",
+      "actual_sha256": "7e6877dafd22f5780ec7c39fbe68c41bf59a43111dd9ec6196e96e60ce04e521",
+      "unchanged": true
+    }
+  ],
+  "original_model_failures_preserved": true,
+  "prior_C7_C8_and_ThreeJS_changed": false,
+  "external_purchase_message_push_or_autonomous_service": false,
+  "pdf": {
+    "path": "07_release/C9_Component_Selection_KO.pdf",
+    "sha256": "8ee5ed3b143b0e1fb58a278bb1b132eb5e7c6b4b861942d8d60ba5e3675a4599",
+    "pages": 7
+  }
+}

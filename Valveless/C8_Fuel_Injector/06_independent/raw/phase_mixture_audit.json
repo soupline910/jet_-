@@ -1,0 +1,258 @@
+{
+  "schema": "C8_independent_phase_mixture_audit_v1",
+  "observed_utc": "2026-10-30T09:41:19.761074+00:00",
+  "scope": "Source-based pure phase interpretation and binary raw-label/composition/order checks. Raoult comparison is an ideal-mixture reference, not an alternative validated EOS or an acceptance threshold. No independent HEOS VLE solve, fuel-grade or tank transient validation.",
+  "inputs_sha256": {
+    "01_fuels/primary_properties.json": "3daf6cb9035bb36dd6e7e4bc94088995835213352f0e560c5a73d69aa586bb9f",
+    "03_thermochemistry/results/campaign_r1/binary_propane_nbutane_VLE.json": "fbd47a2be7445a8709d1d53c2ea420ea4258fd371a8d9cd2b4a3aea49061219e",
+    "03_thermochemistry/results/campaign_r1/saturation_properties.csv": "32bac5b886d8cb142142c3f66d22eac2fb076f8ca77e1d5359b9b0ad7198b504",
+    "06_independent/audit_phase_mixture.py": "26641943c82e72f4d79d3e1627b9f72ae048c5e07ac5d219f98204ca152008c0"
+  },
+  "NIST_based_pure_gas_phase_screen": [
+    {
+      "fuel": "propane",
+      "temperature_K": 300.0,
+      "supply_pressure_Pa_abs": 115000.0,
+      "NIST_Antoine_Psat_Pa_abs": 1023209.31192953,
+      "below_pure_saturation_pressure": true,
+      "interpretation": "Necessary pure-reservoir gas-phase plausibility only; no constant-cp, jet-expansion, withdrawal or regulator validation."
+    },
+    {
+      "fuel": "propane",
+      "temperature_K": 300.0,
+      "supply_pressure_Pa_abs": 140000.0,
+      "NIST_Antoine_Psat_Pa_abs": 1023209.31192953,
+      "below_pure_saturation_pressure": true,
+      "interpretation": "Necessary pure-reservoir gas-phase plausibility only; no constant-cp, jet-expansion, withdrawal or regulator validation."
+    },
+    {
+      "fuel": "propane",
+      "temperature_K": 300.0,
+      "supply_pressure_Pa_abs": 200000.0,
+      "NIST_Antoine_Psat_Pa_abs": 1023209.31192953,
+      "below_pure_saturation_pressure": true,
+      "interpretation": "Necessary pure-reservoir gas-phase plausibility only; no constant-cp, jet-expansion, withdrawal or regulator validation."
+    },
+    {
+      "fuel": "propane",
+      "temperature_K": 300.0,
+      "supply_pressure_Pa_abs": 300000.0,
+      "NIST_Antoine_Psat_Pa_abs": 1023209.31192953,
+      "below_pure_saturation_pressure": true,
+      "interpretation": "Necessary pure-reservoir gas-phase plausibility only; no constant-cp, jet-expansion, withdrawal or regulator validation."
+    },
+    {
+      "fuel": "n_butane",
+      "temperature_K": 300.0,
+      "supply_pressure_Pa_abs": 115000.0,
+      "NIST_Antoine_Psat_Pa_abs": 256990.5764411086,
+      "below_pure_saturation_pressure": true,
+      "interpretation": "Necessary pure-reservoir gas-phase plausibility only; no constant-cp, jet-expansion, withdrawal or regulator validation."
+    },
+    {
+      "fuel": "n_butane",
+      "temperature_K": 300.0,
+      "supply_pressure_Pa_abs": 140000.0,
+      "NIST_Antoine_Psat_Pa_abs": 256990.5764411086,
+      "below_pure_saturation_pressure": true,
+      "interpretation": "Necessary pure-reservoir gas-phase plausibility only; no constant-cp, jet-expansion, withdrawal or regulator validation."
+    },
+    {
+      "fuel": "n_butane",
+      "temperature_K": 300.0,
+      "supply_pressure_Pa_abs": 200000.0,
+      "NIST_Antoine_Psat_Pa_abs": 256990.5764411086,
+      "below_pure_saturation_pressure": true,
+      "interpretation": "Necessary pure-reservoir gas-phase plausibility only; no constant-cp, jet-expansion, withdrawal or regulator validation."
+    },
+    {
+      "fuel": "n_butane",
+      "temperature_K": 300.0,
+      "supply_pressure_Pa_abs": 300000.0,
+      "NIST_Antoine_Psat_Pa_abs": 256990.5764411086,
+      "below_pure_saturation_pressure": false,
+      "interpretation": "Necessary pure-reservoir gas-phase plausibility only; no constant-cp, jet-expansion, withdrawal or regulator validation."
+    }
+  ],
+  "binary_mixture_checks": [
+    {
+      "temperature_K": 253.15,
+      "given_liquid_x_propane": 0.05,
+      "HEOS_bubble_pressure_Pa_abs": 54612.753684932766,
+      "HEOS_bubble_vapor_y_propane": 0.20954895207209598,
+      "ideal_Raoult_bubble_pressure_Pa_abs": 55177.965929861355,
+      "ideal_Raoult_bubble_vapor_y_propane": 0.22157239583373892,
+      "HEOS_vs_ideal_pressure_relative_difference": -0.010243441116460361,
+      "HEOS_minus_ideal_vapor_y": -0.012023443761642938,
+      "pure_endpoint_order_and_composition_check_pass": true
+    },
+    {
+      "temperature_K": 273.15,
+      "given_liquid_x_propane": 0.05,
+      "HEOS_bubble_pressure_Pa_abs": 120362.11134019858,
+      "HEOS_bubble_vapor_y_propane": 0.17916628286339653,
+      "ideal_Raoult_bubble_pressure_Pa_abs": 121787.37713118886,
+      "ideal_Raoult_bubble_vapor_y_propane": 0.1947892934318362,
+      "HEOS_vs_ideal_pressure_relative_difference": -0.011702902423581962,
+      "HEOS_minus_ideal_vapor_y": -0.015623010568439677,
+      "pure_endpoint_order_and_composition_check_pass": true
+    },
+    {
+      "temperature_K": 293.15,
+      "given_liquid_x_propane": 0.05,
+      "HEOS_bubble_pressure_Pa_abs": 235920.11672832264,
+      "HEOS_bubble_vapor_y_propane": 0.15525289451526597,
+      "ideal_Raoult_bubble_pressure_Pa_abs": 239090.34584437203,
+      "ideal_Raoult_bubble_vapor_y_propane": 0.17492569641247543,
+      "HEOS_vs_ideal_pressure_relative_difference": -0.013259544649757427,
+      "HEOS_minus_ideal_vapor_y": -0.019672801897209463,
+      "pure_endpoint_order_and_composition_check_pass": true
+    },
+    {
+      "temperature_K": 313.15,
+      "given_liquid_x_propane": 0.05,
+      "HEOS_bubble_pressure_Pa_abs": 421660.08538289287,
+      "HEOS_bubble_vapor_y_propane": 0.1358641321944984,
+      "ideal_Raoult_bubble_pressure_Pa_abs": 428031.92177568306,
+      "ideal_Raoult_bubble_vapor_y_propane": 0.15996708599710122,
+      "HEOS_vs_ideal_pressure_relative_difference": -0.014886357929466465,
+      "HEOS_minus_ideal_vapor_y": -0.024102953802602828,
+      "pure_endpoint_order_and_composition_check_pass": true
+    },
+    {
+      "temperature_K": 253.15,
+      "given_liquid_x_propane": 0.3,
+      "HEOS_bubble_pressure_Pa_abs": 102927.27172489557,
+      "HEOS_bubble_vapor_y_propane": 0.6837095930586371,
+      "ideal_Raoult_bubble_pressure_Pa_abs": 105004.36493943362,
+      "ideal_Raoult_bubble_vapor_y_propane": 0.6985946221586325,
+      "HEOS_vs_ideal_pressure_relative_difference": -0.01978101782469821,
+      "HEOS_minus_ideal_vapor_y": -0.01488502909999545,
+      "pure_endpoint_order_and_composition_check_pass": true
+    },
+    {
+      "temperature_K": 273.15,
+      "given_liquid_x_propane": 0.3,
+      "HEOS_bubble_pressure_Pa_abs": 208848.87913924793,
+      "HEOS_bubble_vapor_y_propane": 0.6387443653997922,
+      "ideal_Raoult_bubble_pressure_Pa_abs": 214595.3154666699,
+      "ideal_Raoult_bubble_vapor_y_propane": 0.6632822460838494,
+      "HEOS_vs_ideal_pressure_relative_difference": -0.02677801383933054,
+      "HEOS_minus_ideal_vapor_y": -0.024537880684057267,
+      "pure_endpoint_order_and_composition_check_pass": true
+    },
+    {
+      "temperature_K": 293.15,
+      "given_liquid_x_propane": 0.3,
+      "HEOS_bubble_pressure_Pa_abs": 382725.1175571696,
+      "HEOS_bubble_vapor_y_propane": 0.596434788866225,
+      "ideal_Raoult_bubble_pressure_Pa_abs": 396293.1245817814,
+      "ideal_Raoult_bubble_vapor_y_propane": 0.6332137903698937,
+      "HEOS_vs_ideal_pressure_relative_difference": -0.034237301085983995,
+      "HEOS_minus_ideal_vapor_y": -0.03677900150366864,
+      "pure_endpoint_order_and_composition_check_pass": true
+    },
+    {
+      "temperature_K": 313.15,
+      "given_liquid_x_propane": 0.3,
+      "HEOS_bubble_pressure_Pa_abs": 647297.4962818578,
+      "HEOS_bubble_vapor_y_propane": 0.5563340597995546,
+      "ideal_Raoult_bubble_pressure_Pa_abs": 675765.7278357411,
+      "ideal_Raoult_bubble_vapor_y_propane": 0.6079416260971301,
+      "HEOS_vs_ideal_pressure_relative_difference": -0.04212736808221662,
+      "HEOS_minus_ideal_vapor_y": -0.05160756629757546,
+      "pure_endpoint_order_and_composition_check_pass": true
+    },
+    {
+      "temperature_K": 253.15,
+      "given_liquid_x_propane": 0.8,
+      "HEOS_bubble_pressure_Pa_abs": 203129.97847525182,
+      "HEOS_bubble_vapor_y_propane": 0.9515203588035455,
+      "ideal_Raoult_bubble_pressure_Pa_abs": 204657.16295857818,
+      "ideal_Raoult_bubble_vapor_y_propane": 0.9558161703462118,
+      "HEOS_vs_ideal_pressure_relative_difference": -0.007462159942261404,
+      "HEOS_minus_ideal_vapor_y": -0.004295811542666339,
+      "pure_endpoint_order_and_composition_check_pass": true
+    },
+    {
+      "temperature_K": 273.15,
+      "given_liquid_x_propane": 0.8,
+      "HEOS_bubble_pressure_Pa_abs": 395658.2428013546,
+      "HEOS_bubble_vapor_y_propane": 0.9406515353075958,
+      "ideal_Raoult_bubble_pressure_Pa_abs": 400211.192137632,
+      "ideal_Raoult_bubble_vapor_y_propane": 0.9484143414816878,
+      "HEOS_vs_ideal_pressure_relative_difference": -0.01137636684261345,
+      "HEOS_minus_ideal_vapor_y": -0.007762806174091974,
+      "pure_endpoint_order_and_composition_check_pass": true
+    },
+    {
+      "temperature_K": 293.15,
+      "given_liquid_x_propane": 0.8,
+      "HEOS_bubble_pressure_Pa_abs": 699318.8525638154,
+      "HEOS_bubble_vapor_y_propane": 0.9287600750449224,
+      "ideal_Raoult_bubble_pressure_Pa_abs": 710698.6820566001,
+      "ideal_Raoult_bubble_vapor_y_propane": 0.9415646052709711,
+      "HEOS_vs_ideal_pressure_relative_difference": -0.01601217193741522,
+      "HEOS_minus_ideal_vapor_y": -0.01280453022604866,
+      "pure_endpoint_order_and_composition_check_pass": true
+    },
+    {
+      "temperature_K": 313.15,
+      "given_liquid_x_propane": 0.8,
+      "HEOS_bubble_pressure_Pa_abs": 1146038.24959737,
+      "HEOS_bubble_vapor_y_propane": 0.915512196137069,
+      "ideal_Raoult_bubble_pressure_Pa_abs": 1171233.3399558575,
+      "ideal_Raoult_bubble_vapor_y_propane": 0.9353698110100014,
+      "HEOS_vs_ideal_pressure_relative_difference": -0.02151158910780082,
+      "HEOS_minus_ideal_vapor_y": -0.01985761487293236,
+      "pure_endpoint_order_and_composition_check_pass": true
+    },
+    {
+      "temperature_K": 253.15,
+      "given_liquid_x_propane": 0.95,
+      "HEOS_bubble_pressure_Pa_abs": 234057.790364552,
+      "HEOS_bubble_vapor_y_propane": 0.9892220101327508,
+      "ideal_Raoult_bubble_pressure_Pa_abs": 234553.0023643215,
+      "ideal_Raoult_bubble_vapor_y_propane": 0.9903619468367069,
+      "HEOS_vs_ideal_pressure_relative_difference": -0.002111301048282055,
+      "HEOS_minus_ideal_vapor_y": -0.0011399367039560682,
+      "pure_endpoint_order_and_composition_check_pass": true
+    },
+    {
+      "temperature_K": 273.15,
+      "given_liquid_x_propane": 0.95,
+      "HEOS_bubble_pressure_Pa_abs": 454441.729191115,
+      "HEOS_bubble_vapor_y_propane": 0.9866345091656901,
+      "ideal_Raoult_bubble_pressure_Pa_abs": 455895.95513892063,
+      "ideal_Raoult_bubble_vapor_y_propane": 0.9886787995922625,
+      "HEOS_vs_ideal_pressure_relative_difference": -0.0031898198073779804,
+      "HEOS_minus_ideal_vapor_y": -0.0020442904265723927,
+      "pure_endpoint_order_and_composition_check_pass": true
+    },
+    {
+      "temperature_K": 293.15,
+      "given_liquid_x_propane": 0.95,
+      "HEOS_bubble_pressure_Pa_abs": 801385.8909937877,
+      "HEOS_bubble_vapor_y_propane": 0.9837052866070125,
+      "ideal_Raoult_bubble_pressure_Pa_abs": 805020.3492990457,
+      "ideal_Raoult_bubble_vapor_y_propane": 0.9871028235324922,
+      "HEOS_vs_ideal_pressure_relative_difference": -0.004514740911112036,
+      "HEOS_minus_ideal_vapor_y": -0.003397536925479727,
+      "pure_endpoint_order_and_composition_check_pass": true
+    },
+    {
+      "temperature_K": 313.15,
+      "given_liquid_x_propane": 0.95,
+      "HEOS_bubble_pressure_Pa_abs": 1311747.8114968783,
+      "HEOS_bubble_vapor_y_propane": 0.9802958358290073,
+      "ideal_Raoult_bubble_pressure_Pa_abs": 1319873.6235918922,
+      "ideal_Raoult_bubble_vapor_y_propane": 0.9856620681784038,
+      "HEOS_vs_ideal_pressure_relative_difference": -0.006156507676015499,
+      "HEOS_minus_ideal_vapor_y": -0.0053662323493965935,
+      "pure_endpoint_order_and_composition_check_pass": true
+    }
+  ],
+  "failure_count": 0,
+  "failures": [],
+  "pass": true
+}

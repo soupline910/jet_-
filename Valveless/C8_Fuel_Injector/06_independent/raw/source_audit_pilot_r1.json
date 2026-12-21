@@ -1,0 +1,1024 @@
+{
+  "schema": "C8_independent_sources_audit_v1",
+  "observed_utc": "2026-10-30T09:37:34.683615+00:00",
+  "input_hashes": {
+    "01_fuels/source_ledger.json": "b323604d2ce60825798b8b5761afde29f42799fd73024ec527dfa1cf45a15daf",
+    "01_fuels/primary_properties.json": "3daf6cb9035bb36dd6e7e4bc94088995835213352f0e560c5a73d69aa586bb9f",
+    "03_thermochemistry/results/pilot_r1/fuel_properties.json": "fe63a8a3e4b87fbfdebc5de8d5b0631cb97583116d3fc64d205ca7572aa7decc",
+    "03_thermochemistry/results/pilot_r1/saturation_properties.csv": "32bac5b886d8cb142142c3f66d22eac2fb076f8ca77e1d5359b9b0ad7198b504",
+    "06_independent/gates.json": "0ab5ff54d9d84bc22f6c9b377fe911d2e4c6ab4bec1f3ecff064f8ad489fcb1d",
+    "06_independent/audit_sources.py": "676111db5c032362485a2e7e24943a0a34145382ffd1bf07151fbfac68bbdd97"
+  },
+  "source_archive_checks": [
+    {
+      "source_id": "F01",
+      "role": "raw",
+      "path": "/workspace/rocket-planer/Valveless/C8_Fuel_Injector/01_fuels/sources/nist_propane_v1.json",
+      "sha256": "8aaba2b8acfeb99434d5b4aa93298039e6424fe7826be09fa3b1bbdd198eeed3",
+      "pass": true
+    },
+    {
+      "source_id": "F01",
+      "role": "text",
+      "path": "/workspace/rocket-planer/Valveless/C8_Fuel_Injector/01_fuels/sources/nist_propane_v1.md",
+      "sha256": "037978c9a92ba151554365c05f3c4ea1db364d2b56c996dad8770426bd7ee7a0",
+      "pass": true
+    },
+    {
+      "source_id": "F02",
+      "role": "raw",
+      "path": "/workspace/rocket-planer/Valveless/C8_Fuel_Injector/01_fuels/sources/nist_butane_v1.json",
+      "sha256": "db6700e88c88be741807d6c9334bd6b86d7fc9cedaac2cf87a1473e31f089fbc",
+      "pass": true
+    },
+    {
+      "source_id": "F02",
+      "role": "text",
+      "path": "/workspace/rocket-planer/Valveless/C8_Fuel_Injector/01_fuels/sources/nist_butane_v1.md",
+      "sha256": "b149290fab5efe20a3454c2964d80daa98187526fa53b577ee0da1cbcd14d146",
+      "pass": true
+    },
+    {
+      "source_id": "F03",
+      "role": "raw",
+      "path": "/workspace/rocket-planer/Valveless/C8_Fuel_Injector/01_fuels/sources/nist_ethanol_v1.json",
+      "sha256": "a5fb00df7cfedd08c778c4bd9ccf1af661b7c02e0da544e18049cb9966c78cca",
+      "pass": true
+    },
+    {
+      "source_id": "F03",
+      "role": "text",
+      "path": "/workspace/rocket-planer/Valveless/C8_Fuel_Injector/01_fuels/sources/nist_ethanol_v1.md",
+      "sha256": "e1d9f855f875bb86b54469836204cc70f91e7771fe7da2a94ceffbf10617370e",
+      "pass": true
+    },
+    {
+      "source_id": "F04",
+      "role": "raw",
+      "path": "/workspace/rocket-planer/Valveless/C8_Fuel_Injector/01_fuels/sources/nist_dodecane_v1.json",
+      "sha256": "9a08616a59deb21c807cba8c9a122c255114479b47b74750f0dcde15781dfa42",
+      "pass": true
+    },
+    {
+      "source_id": "F04",
+      "role": "text",
+      "path": "/workspace/rocket-planer/Valveless/C8_Fuel_Injector/01_fuels/sources/nist_dodecane_v1.md",
+      "sha256": "14030c58b55adeb7ea43e83ab491fa8e1680286ebf482f85623dcabadff013cd",
+      "pass": true
+    },
+    {
+      "source_id": "F05",
+      "role": "raw",
+      "path": "/workspace/rocket-planer/Valveless/C8_Fuel_Injector/01_fuels/sources/doe_properties_v1.json",
+      "sha256": "97ae00c0a5d61154006300916c01b71b13e82e0fec865286d3b00d1c6c35a22a",
+      "pass": true
+    },
+    {
+      "source_id": "F05",
+      "role": "text",
+      "path": "/workspace/rocket-planer/Valveless/C8_Fuel_Injector/01_fuels/sources/doe_properties_v1.md",
+      "sha256": "cbd1ca570ffae827f2e74aae6f6ec299bd8c37a3830881ae3213269d8ae0c24b",
+      "pass": true
+    },
+    {
+      "source_id": "F06",
+      "role": "raw",
+      "path": "/workspace/rocket-planer/Valveless/C8_Fuel_Injector/01_fuels/sources/rego_manual_v1.json",
+      "sha256": "a3c014053da560ce1cf1fc9fc1030c77f254f1c4f1247464265a8a0481ce1e75",
+      "pass": true
+    },
+    {
+      "source_id": "F06",
+      "role": "text",
+      "path": "/workspace/rocket-planer/Valveless/C8_Fuel_Injector/01_fuels/sources/rego_manual_v1.md",
+      "sha256": "b92d5f1238a525fa29c197c4b6595189a1d930bf67c21ae90e6ba40d3bb957fd",
+      "pass": true
+    },
+    {
+      "source_id": "F07",
+      "role": "raw",
+      "path": "/workspace/rocket-planer/Valveless/C8_Fuel_Injector/01_fuels/sources/skgas_fetch.json",
+      "sha256": "f7f6ac5183e6fda8d10af550df21125a3b97f20d6598ff3d7876645525647a41",
+      "pass": true
+    },
+    {
+      "source_id": "F07",
+      "role": "text",
+      "path": "/workspace/rocket-planer/Valveless/C8_Fuel_Injector/01_fuels/sources/skgas_fetch.md",
+      "sha256": "6ab59601e9cc5c2a8c378503893c316766ee88245cbacfee906123a910f3db6b",
+      "pass": true
+    },
+    {
+      "source_id": "F08",
+      "role": "raw",
+      "path": "/workspace/rocket-planer/Valveless/C8_Fuel_Injector/01_fuels/sources/propane_korea_1.json",
+      "sha256": "14e188141361c291c60c009e24375b93e3b48fadc23499e89c56d8fd6240b37c",
+      "pass": true
+    },
+    {
+      "source_id": "F08",
+      "role": "text",
+      "path": "/workspace/rocket-planer/Valveless/C8_Fuel_Injector/01_fuels/sources/propane_korea_1.md",
+      "sha256": "a0b6f9e5f9813d83cbd781db9c92afff2ec7b24ea638526184010450d42af5e2",
+      "pass": true
+    },
+    {
+      "source_id": "F09",
+      "role": "raw",
+      "path": "/workspace/rocket-planer/Valveless/C5_Integrated_Pulsejet/07_verification/sources/mccalley_full.json",
+      "sha256": "d701fc59e70b5e3548da0ef410f620a45c7e03eaef13c75b7142b1a43d027cbc",
+      "pass": true
+    },
+    {
+      "source_id": "F09",
+      "role": "text",
+      "path": "/workspace/rocket-planer/Valveless/C8_Fuel_Injector/01_fuels/sources/mccalley_read_excerpts.md",
+      "sha256": "43c5817a1e6d6786231ea739c99e223a7f5daaeb64fbec24c118b2d4d50c0391",
+      "pass": true
+    }
+  ],
+  "source_transcription_checks": [
+    {
+      "fuel": "propane",
+      "check": "Antoine_transcription_exact",
+      "pass": true,
+      "matches": [
+        {
+          "Tmin_K": 230.6,
+          "Tmax_K": 320.7,
+          "A": 3.98292,
+          "B": 819.296,
+          "C": -24.417,
+          "source_line_1based": 293,
+          "source_text": "| 230.6 to 320.7 | 3.98292 | 819.296 | -24.417 | [Rips, 1963](https://webbook.nist.gov/cgi/cbook.cgi?ID=C74986&Units=SI&Mask=7#ref-30) | Coefficents calculated by NIST from author's data. |"
+        }
+      ]
+    },
+    {
+      "fuel": "propane",
+      "check": "named_combustion_row_and_fuel_phase",
+      "pass": true,
+      "matches": [
+        {
+          "line_1based": 104,
+          "text": "| ΔcH°gas | -2219.2 ± 0.46 | kJ/mol | [Ccb](https://webbook.nist.gov/chemistry/enthalpy.html#Ccb) | [Pittam and Pilcher, 1972](https://webbook.nist.gov/cgi/cbook.cgi?ID=C74986&Units=SI&Mask=7#ref-1) | Corresponding ΔfHºgas = -104.7 kJ/mol (simple calculation by NIST; no Washburn corrections); _ALS_ |"
+        }
+      ]
+    },
+    {
+      "fuel": "n_butane",
+      "check": "Antoine_transcription_exact",
+      "pass": true,
+      "matches": [
+        {
+          "Tmin_K": 195.11,
+          "Tmax_K": 272.81,
+          "A": 3.85002,
+          "B": 909.65,
+          "C": -36.146,
+          "source_line_1based": 251,
+          "source_text": "| 195.11 to 272.81 | 3.85002 | 909.65 | -36.146 | [Aston and Messerly, 1940](https://webbook.nist.gov/cgi/cbook.cgi?ID=C106978&Units=SI&Mask=7#ref-10) | Coefficents calculated by NIST from author's data. |"
+        }
+      ]
+    },
+    {
+      "fuel": "n_butane",
+      "check": "Antoine_transcription_exact",
+      "pass": true,
+      "matches": [
+        {
+          "Tmin_K": 272.66,
+          "Tmax_K": 425.0,
+          "A": 4.35576,
+          "B": 1175.581,
+          "C": -2.071,
+          "source_line_1based": 250,
+          "source_text": "| 272.66 to 425. | 4.35576 | 1175.581 | -2.071 | [Das, Reed, et al., 1973](https://webbook.nist.gov/cgi/cbook.cgi?ID=C106978&Units=SI&Mask=7#ref-27) | Coefficents calculated by NIST from author's data. |"
+        }
+      ]
+    },
+    {
+      "fuel": "n_butane",
+      "check": "named_combustion_row_and_fuel_phase",
+      "pass": true,
+      "matches": [
+        {
+          "line_1based": 100,
+          "text": "| ΔcH°gas | -2877.5 ± 0.63 | kJ/mol | [Ccb](https://webbook.nist.gov/chemistry/enthalpy.html#Ccb) | [Pittam and Pilcher, 1972](https://webbook.nist.gov/cgi/cbook.cgi?ID=C106978&Units=SI&Mask=7#ref-1) | Corresponding ΔfHºgas = -125.6 kJ/mol (simple calculation by NIST; no Washburn corrections); _ALS_ |"
+        }
+      ]
+    },
+    {
+      "fuel": "ethanol_pure",
+      "check": "Antoine_transcription_exact",
+      "pass": true,
+      "matches": [
+        {
+          "Tmin_K": 273.0,
+          "Tmax_K": 351.7,
+          "A": 5.37229,
+          "B": 1670.409,
+          "C": -40.191,
+          "source_line_1based": 409,
+          "source_text": "| 273\\. to 351.70 | 5.37229 | 1670.409 | -40.191 | [Kretschmer and Wiebe, 1949](https://webbook.nist.gov/cgi/cbook.cgi?ID=C64175&Units=SI&Mask=7#ref-67) | Coefficents calculated by NIST from author's data. |"
+        }
+      ]
+    },
+    {
+      "fuel": "ethanol_pure",
+      "check": "named_combustion_row_and_fuel_phase",
+      "pass": true,
+      "matches": [
+        {
+          "line_1based": 242,
+          "text": "| ΔcH°liquid | -1367.6 ± 0.3 | kJ/mol | [Ccb](https://webbook.nist.gov/chemistry/enthalpy.html#Ccb) | [Chao and Rossini, 1965](https://webbook.nist.gov/cgi/cbook.cgi?ID=C64175&Units=SI&Mask=7#ref-17) | see [Rossini, 1934](https://webbook.nist.gov/cgi/cbook.cgi?ID=C64175&Units=SI&Mask=7#ref-18); Corresponding ΔfHºliquid = -276.9 kJ/mol (simple calculation by NIST; no Washburn corrections); _ALS_ |"
+        }
+      ]
+    },
+    {
+      "fuel": "n_dodecane_surrogate",
+      "check": "Antoine_transcription_exact",
+      "pass": true,
+      "matches": [
+        {
+          "Tmin_K": 399.53,
+          "Tmax_K": 490.49,
+          "A": 4.10549,
+          "B": 1625.928,
+          "C": -92.839,
+          "source_line_1based": 219,
+          "source_text": "| 399.53 to 490.49 | 4.10549 | 1625.928 | -92.839 | [Williamham, Taylor, et al., 1945](https://webbook.nist.gov/cgi/cbook.cgi?ID=C112403&Units=SI&Mask=7#ref-39) |"
+        }
+      ]
+    },
+    {
+      "fuel": "n_dodecane_surrogate",
+      "check": "named_combustion_row_and_fuel_phase",
+      "pass": true,
+      "matches": [
+        {
+          "line_1based": 117,
+          "text": "| ΔcH°liquid | -8086.0 ± 1.2 | kJ/mol | [Ccb](https://webbook.nist.gov/chemistry/enthalpy.html#Ccb) | [Prosen and Rossini, 1945](https://webbook.nist.gov/cgi/cbook.cgi?ID=C112403&Units=SI&Mask=7#ref-1) | Corresponding ΔfHºliquid = -352.0 kJ/mol (simple calculation by NIST; no Washburn corrections); _ALS_ |"
+        }
+      ]
+    }
+  ],
+  "injector_archive_and_locator_checks": [
+    {
+      "source_id": "I01",
+      "role": "page_text",
+      "path": "/workspace/rocket-planer/Valveless/C8_Fuel_Injector/02_injectors/evidence/pages/okeefe_b60.md",
+      "sha256": "8250888493c242907c98d8fdc4b23527ec4663439eb8725031cf5021dc966eda",
+      "pass": true
+    },
+    {
+      "source_id": "I01",
+      "role": "raw_tool_output",
+      "path": "/workspace/rocket-planer/Valveless/C8_Fuel_Injector/02_injectors/evidence/raw/okeefe_b60.json",
+      "sha256": "8d425f631ed4bd4f2f2a71ede1ea920350366afdff8e4a5e48842b3858c18390",
+      "pass": true
+    },
+    {
+      "source_id": "I01",
+      "role": "locator",
+      "needle": "## Air Flow Notes",
+      "observed_lines": [
+        72
+      ],
+      "pass": true
+    },
+    {
+      "source_id": "I01",
+      "role": "locator",
+      "needle": "## Maximum Operating Pressure",
+      "observed_lines": [
+        38
+      ],
+      "pass": true
+    },
+    {
+      "source_id": "I01",
+      "role": "locator",
+      "needle": "## Air Flow at Pressure - Standard Liters Per Minute (SLPM)",
+      "observed_lines": [
+        104
+      ],
+      "pass": true
+    },
+    {
+      "source_id": "I01",
+      "role": "locator",
+      "needle": "## Flow Data Status",
+      "observed_lines": [
+        124
+      ],
+      "pass": true
+    },
+    {
+      "source_id": "I02",
+      "role": "page_text",
+      "path": "/workspace/rocket-planer/Valveless/C8_Fuel_Injector/02_injectors/evidence/pages/okeefe_gas.md",
+      "sha256": "3185d94ed33e5ace7c489019c0d19a6ab6b65147353eea26aa1ae5f90bb58150",
+      "pass": true
+    },
+    {
+      "source_id": "I02",
+      "role": "raw_tool_output",
+      "path": "/workspace/rocket-planer/Valveless/C8_Fuel_Injector/02_injectors/evidence/raw/okeefe_gas.json",
+      "sha256": "c793b8e2c67c2fcc414778a6536fddbf94e6623ea31da54988074dbdce6fcebe",
+      "pass": true
+    },
+    {
+      "source_id": "I02",
+      "role": "locator",
+      "needle": "##### SPECIFIC GRAVITY",
+      "observed_lines": [
+        140
+      ],
+      "pass": true
+    },
+    {
+      "source_id": "I02",
+      "role": "locator",
+      "needle": "# Gas Flow Measurement",
+      "observed_lines": [
+        311
+      ],
+      "pass": true
+    },
+    {
+      "source_id": "I02",
+      "role": "locator",
+      "needle": "## Metal Orifice Air Flow",
+      "observed_lines": [
+        388
+      ],
+      "pass": true
+    },
+    {
+      "source_id": "I03",
+      "role": "page_text",
+      "path": "/workspace/rocket-planer/Valveless/C8_Fuel_Injector/02_injectors/evidence/pages/okeefe_products.md",
+      "sha256": "edde6e7ada0967aea5d89d59ec63c6b9e9287e6de7f6af539880d678fdcd907c",
+      "pass": true
+    },
+    {
+      "source_id": "I03",
+      "role": "raw_tool_output",
+      "path": "/workspace/rocket-planer/Valveless/C8_Fuel_Injector/02_injectors/evidence/raw/okeefe_products.json",
+      "sha256": "b02a80952ad7169dc015931deb7b77d214312fcd504f0485c9bc024be3f8c82d",
+      "pass": true
+    },
+    {
+      "source_id": "I03",
+      "role": "locator",
+      "needle": "## **Precision Metal Orifices**",
+      "observed_lines": [
+        65
+      ],
+      "pass": true
+    },
+    {
+      "source_id": "I03",
+      "role": "locator",
+      "needle": "## Standard Conditions in Flow Measurement",
+      "observed_lines": [
+        249
+      ],
+      "pass": true
+    },
+    {
+      "source_id": "I04",
+      "role": "page_text",
+      "path": "/workspace/rocket-planer/Valveless/C8_Fuel_Injector/02_injectors/evidence/pages/okeefe_price.md",
+      "sha256": "4128f9b26edb0d205c5a9f72c2cad0c6db3db1221d38bef81b42d985b7f62bbe",
+      "pass": true
+    },
+    {
+      "source_id": "I04",
+      "role": "raw_tool_output",
+      "path": "/workspace/rocket-planer/Valveless/C8_Fuel_Injector/02_injectors/evidence/raw/okeefe_price.json",
+      "sha256": "0a0794b439c62fb851e899838e9d3647096ac339b893df32009191a8a0e767dd",
+      "pass": true
+    },
+    {
+      "source_id": "I04",
+      "role": "locator",
+      "needle": "| B-60-SS |",
+      "observed_lines": [
+        23
+      ],
+      "pass": true
+    },
+    {
+      "source_id": "I04",
+      "role": "locator",
+      "needle": "| B-60-BR |",
+      "observed_lines": [
+        22
+      ],
+      "pass": true
+    },
+    {
+      "source_id": "I05",
+      "role": "page_text",
+      "path": "/workspace/rocket-planer/Valveless/C8_Fuel_Injector/02_injectors/evidence/pages/stag_w031.md",
+      "sha256": "0c38d8b0693f2226480994d0d91303728aa8b7fe0b2dcd6d4e4ab0ce1d1c4500",
+      "pass": true
+    },
+    {
+      "source_id": "I05",
+      "role": "raw_tool_output",
+      "path": "/workspace/rocket-planer/Valveless/C8_Fuel_Injector/02_injectors/evidence/raw/stag_w031.json",
+      "sha256": "32db3ddbdc4c163f718566f4086c76f003b8598071d5a592c96fcc0eee7afc0f",
+      "pass": true
+    },
+    {
+      "source_id": "I05",
+      "role": "locator",
+      "needle": "### Gas injector",
+      "observed_lines": [
+        8
+      ],
+      "pass": true
+    },
+    {
+      "source_id": "I05",
+      "role": "locator",
+      "needle": "### Technical materials",
+      "observed_lines": [
+        50
+      ],
+      "pass": true
+    },
+    {
+      "source_id": "I05",
+      "role": "locator",
+      "needle": "| Operating pressure",
+      "observed_lines": [
+        54
+      ],
+      "pass": true
+    },
+    {
+      "source_id": "I06",
+      "role": "page_text",
+      "path": "/workspace/rocket-planer/Valveless/C8_Fuel_Injector/02_injectors/evidence/pages/stag_manual.md",
+      "sha256": "c8f2d915b95757bbe49b205f048f060389a0953cc00908c9f5939d52f9f283d6",
+      "pass": true
+    },
+    {
+      "source_id": "I06",
+      "role": "raw_tool_output",
+      "path": "/workspace/rocket-planer/Valveless/C8_Fuel_Injector/02_injectors/evidence/raw/stag_manual.json",
+      "sha256": "73166515a343cc796456a75139dd5405d03d95ead9ab295723e1a958e56b5858",
+      "pass": true
+    },
+    {
+      "source_id": "I06",
+      "role": "locator",
+      "needle": "| Technical parameters",
+      "observed_lines": [
+        64
+      ],
+      "pass": true
+    },
+    {
+      "source_id": "I06",
+      "role": "locator",
+      "needle": "Installation:",
+      "observed_lines": [
+        101
+      ],
+      "pass": true
+    },
+    {
+      "source_id": "I07",
+      "role": "page_text",
+      "path": "/workspace/rocket-planer/Valveless/C8_Fuel_Injector/02_injectors/evidence/pages/danfoss_ehes.md",
+      "sha256": "79dfd4aee4f345cd31bd56bf322e2207ccb17a9fbfc2a2b1c19a456cb9a9a17b",
+      "pass": true
+    },
+    {
+      "source_id": "I07",
+      "role": "raw_tool_output",
+      "path": "/workspace/rocket-planer/Valveless/C8_Fuel_Injector/02_injectors/evidence/raw/danfoss_ehes.json",
+      "sha256": "657c68d1ec60af73a1ac8fccd9253b2534d0c87d1670f7a63195c22973707df0",
+      "pass": true
+    },
+    {
+      "source_id": "I07",
+      "role": "locator",
+      "needle": "### Description",
+      "observed_lines": [
+        8
+      ],
+      "pass": true
+    },
+    {
+      "source_id": "I07",
+      "role": "locator",
+      "needle": "Identification",
+      "observed_lines": [
+        70
+      ],
+      "pass": true
+    },
+    {
+      "source_id": "I07",
+      "role": "locator",
+      "needle": "| OFTEC specification point",
+      "observed_lines": [
+        76
+      ],
+      "pass": true
+    },
+    {
+      "source_id": "I07",
+      "role": "locator",
+      "needle": "| Reference specification point",
+      "observed_lines": [
+        80
+      ],
+      "pass": true
+    },
+    {
+      "source_id": "I07",
+      "role": "locator",
+      "needle": "#### Dimensions & weights",
+      "observed_lines": [
+        157
+      ],
+      "pass": true
+    },
+    {
+      "source_id": "I08",
+      "role": "page_text",
+      "path": "/workspace/rocket-planer/Valveless/C8_Fuel_Injector/02_injectors/evidence/pages/danfoss_030f6312.md",
+      "sha256": "2c0caed71adfb3cea8090a0258912cfb64e3ce116258761c743e2dc4b54090ce",
+      "pass": true
+    },
+    {
+      "source_id": "I08",
+      "role": "raw_tool_output",
+      "path": "/workspace/rocket-planer/Valveless/C8_Fuel_Injector/02_injectors/evidence/raw/danfoss_030f6312.json",
+      "sha256": "27cd57bce8f9e75b59b8f7ea11d06a0783a12ab48567ef5dae2dc40a7991c8ca",
+      "pass": true
+    },
+    {
+      "source_id": "I08",
+      "role": "locator",
+      "needle": "### Product specifications",
+      "observed_lines": [
+        12
+      ],
+      "pass": true
+    },
+    {
+      "source_id": "I08",
+      "role": "locator",
+      "needle": "| LE anti-drip valve",
+      "observed_lines": [
+        29
+      ],
+      "pass": true
+    },
+    {
+      "source_id": "I08",
+      "role": "locator",
+      "needle": "| Reference point",
+      "observed_lines": [
+        41
+      ],
+      "pass": true
+    },
+    {
+      "source_id": "I08",
+      "role": "locator",
+      "needle": "| Specification point",
+      "observed_lines": [
+        45
+      ],
+      "pass": true
+    },
+    {
+      "source_id": "I09",
+      "role": "page_text",
+      "path": "/workspace/rocket-planer/Valveless/C8_Fuel_Injector/02_injectors/evidence/pages/delavan_brochure.md",
+      "sha256": "32c27604dc5d6c67ea2a55921e814061a5231f9201dad01b6029dfe67ae8a8b0",
+      "pass": true
+    },
+    {
+      "source_id": "I09",
+      "role": "raw_tool_output",
+      "path": "/workspace/rocket-planer/Valveless/C8_Fuel_Injector/02_injectors/evidence/raw/delavan_brochure.json",
+      "sha256": "f3350f6b79bc59dd9bf5dfba839f6c7ba96a49b945b6670259eb6aaacd6bf970",
+      "pass": true
+    },
+    {
+      "source_id": "I09",
+      "role": "locator",
+      "needle": "#### SNA",
+      "observed_lines": [
+        1326
+      ],
+      "pass": true
+    },
+    {
+      "source_id": "I09",
+      "role": "locator",
+      "needle": "| Siphon Nozzle Capacity Chart",
+      "observed_lines": [
+        1368
+      ],
+      "pass": true
+    },
+    {
+      "source_id": "I09",
+      "role": "locator",
+      "needle": "| 30609-005",
+      "observed_lines": [
+        1374
+      ],
+      "pass": true
+    },
+    {
+      "source_id": "I09",
+      "role": "locator",
+      "needle": "***30609",
+      "observed_lines": [
+        1380
+      ],
+      "pass": true
+    },
+    {
+      "source_id": "I09",
+      "role": "locator",
+      "needle": "***30610",
+      "observed_lines": [
+        1382
+      ],
+      "pass": true
+    },
+    {
+      "source_id": "I10",
+      "role": "page_text",
+      "path": "/workspace/rocket-planer/Valveless/C8_Fuel_Injector/02_injectors/evidence/pages/delavan_sna.md",
+      "sha256": "42e7143efc1c0800e8310ffd9565eb6cd5032c702a2cc5c8c862a7cf86fb8afc",
+      "pass": true
+    },
+    {
+      "source_id": "I10",
+      "role": "raw_tool_output",
+      "path": "/workspace/rocket-planer/Valveless/C8_Fuel_Injector/02_injectors/evidence/raw/delavan_sna.json",
+      "sha256": "855d5ff6f146fb393aecff5e1802e1a0453da9daecfed4b4335be261ae623a1f",
+      "pass": true
+    },
+    {
+      "source_id": "I10",
+      "role": "locator",
+      "needle": "# SNA",
+      "observed_lines": [
+        1
+      ],
+      "pass": true
+    },
+    {
+      "source_id": "I10",
+      "role": "locator",
+      "needle": "The Siphon Type",
+      "observed_lines": [
+        3
+      ],
+      "pass": true
+    },
+    {
+      "source_id": "I10",
+      "role": "locator",
+      "needle": "- The air compressor",
+      "observed_lines": [
+        7
+      ],
+      "pass": true
+    },
+    {
+      "source_id": "I11",
+      "role": "page_text",
+      "path": "/workspace/rocket-planer/Valveless/C8_Fuel_Injector/02_injectors/evidence/pages/bosch_ngi.md",
+      "sha256": "3adbd6937453d6b126cd6e07d82582f8e814ffeae145dc9f77f62d6bae36188d",
+      "pass": true
+    },
+    {
+      "source_id": "I11",
+      "role": "raw_tool_output",
+      "path": "/workspace/rocket-planer/Valveless/C8_Fuel_Injector/02_injectors/evidence/raw/bosch_ngi.json",
+      "sha256": "a9967123b4a8c03fd906f8d2b5e7bb80a0029d44abb20f25d2e9e2000fdb7ba9",
+      "pass": true
+    },
+    {
+      "source_id": "I11",
+      "role": "locator",
+      "needle": "### Technical data",
+      "observed_lines": [
+        79
+      ],
+      "pass": true
+    },
+    {
+      "source_id": "I11",
+      "role": "locator",
+      "needle": "#### Rail pressure",
+      "observed_lines": [
+        93
+      ],
+      "pass": true
+    },
+    {
+      "source_id": "I11",
+      "role": "locator",
+      "needle": "#### Gaseous fuels",
+      "observed_lines": [
+        97
+      ],
+      "pass": true
+    },
+    {
+      "source_id": "I12",
+      "role": "page_text",
+      "path": "/workspace/rocket-planer/Valveless/C8_Fuel_Injector/02_injectors/evidence/pages/amal.md",
+      "sha256": "4f5802765e2b8ac633edcc2c359dcd3f6254db121c96b9a339091a797de8cd8e",
+      "pass": true
+    },
+    {
+      "source_id": "I12",
+      "role": "raw_tool_output",
+      "path": "/workspace/rocket-planer/Valveless/C8_Fuel_Injector/02_injectors/evidence/raw/amal.json",
+      "sha256": "34fe1509ccccb28e997bed118355bb4f6fa784c594b9203fdbf601a6b47c5dac",
+      "pass": true
+    },
+    {
+      "source_id": "I12",
+      "role": "locator",
+      "needle": "### Burner Systems",
+      "observed_lines": [
+        19
+      ],
+      "pass": true
+    },
+    {
+      "source_id": "I12",
+      "role": "locator",
+      "needle": "### Propane and butane injectors",
+      "observed_lines": [
+        23
+      ],
+      "pass": true
+    },
+    {
+      "source_id": "I12",
+      "role": "locator",
+      "needle": "### Injector selection",
+      "observed_lines": [
+        35
+      ],
+      "pass": true
+    },
+    {
+      "source_id": "I13",
+      "role": "page_text",
+      "path": "/workspace/rocket-planer/Valveless/C8_Fuel_Injector/02_injectors/evidence/pages/danfoss_oil.md",
+      "sha256": "bcd68f86e35e44611bd50b1d671a423571527afe1b6120d28a6f203c41d0f934",
+      "pass": true
+    },
+    {
+      "source_id": "I13",
+      "role": "raw_tool_output",
+      "path": "/workspace/rocket-planer/Valveless/C8_Fuel_Injector/02_injectors/evidence/raw/danfoss_oil.json",
+      "sha256": "62cbe77d25c982e262c6d179df7fbc79ed308b853b1a94f7f8aa1a2e5f9aee27",
+      "pass": true
+    },
+    {
+      "source_id": "I13",
+      "role": "locator",
+      "needle": "# Oil nozzles",
+      "observed_lines": [
+        3,
+        31
+      ],
+      "pass": true
+    },
+    {
+      "source_id": "I13",
+      "role": "locator",
+      "needle": "We produce nozzles",
+      "observed_lines": [
+        35
+      ],
+      "pass": true
+    }
+  ],
+  "source_model_comparisons": [
+    {
+      "kind": "named_NIST_combustion_vs_simulated_HHV",
+      "fuel": "propane",
+      "source_fuel_phase": "gas",
+      "source_MJ_kg": 50.32701675450612,
+      "simulation_MJ_kg": 50.31717659959845,
+      "relative_difference": 0.00019552430368907636,
+      "source_reference": "Pittam and Pilcher, 1972",
+      "pass": true,
+      "interpretation": "Standard complete-combustion/liquid-water endpoint, HHV-style comparison; source table itself labels combustion enthalpy, not LHV/HHV. NIST standard near298.15K versus simulated300K; broad sanity check, not within stated source uncertainty."
+    },
+    {
+      "kind": "pure_Antoine_vs_HEOS_same_T",
+      "fuel": "propane",
+      "temperature_K": 253.15,
+      "source_Pa_abs": 251786.21372931916,
+      "HEOS_Pa_abs": 244518.28216623596,
+      "relative_difference": 0.028865486538895757,
+      "source_line_1based": 293,
+      "pass": true
+    },
+    {
+      "kind": "pure_Antoine_vs_HEOS_same_T",
+      "fuel": "propane",
+      "temperature_K": 273.15,
+      "source_Pa_abs": 488700.32684482355,
+      "HEOS_Pa_abs": 474457.54280601686,
+      "relative_difference": 0.029144208130086224,
+      "source_line_1based": 293,
+      "pass": true
+    },
+    {
+      "kind": "pure_Antoine_vs_HEOS_same_T",
+      "fuel": "propane",
+      "temperature_K": 293.15,
+      "source_Pa_abs": 859377.3317860166,
+      "HEOS_Pa_abs": 836460.9050465276,
+      "relative_difference": 0.026666315123605178,
+      "source_line_1based": 293,
+      "pass": true
+    },
+    {
+      "kind": "pure_Antoine_vs_HEOS_same_T",
+      "fuel": "propane",
+      "temperature_K": 313.15,
+      "source_Pa_abs": 1397539.83542384,
+      "HEOS_Pa_abs": 1369420.3848039038,
+      "relative_difference": 0.020120679144296605,
+      "source_line_1based": 293,
+      "pass": true
+    },
+    {
+      "kind": "named_NIST_combustion_vs_simulated_HHV",
+      "fuel": "n_butane",
+      "source_fuel_phase": "gas",
+      "source_MJ_kg": 49.50776123408956,
+      "simulation_MJ_kg": 49.497476512645946,
+      "relative_difference": 0.00020773957834574475,
+      "source_reference": "Pittam and Pilcher, 1972",
+      "pass": true,
+      "interpretation": "Standard complete-combustion/liquid-water endpoint, HHV-style comparison; source table itself labels combustion enthalpy, not LHV/HHV. NIST standard near298.15K versus simulated300K; broad sanity check, not within stated source uncertainty."
+    },
+    {
+      "kind": "pure_Antoine_vs_HEOS_same_T",
+      "fuel": "n_butane",
+      "temperature_K": 253.15,
+      "source_Pa_abs": 45515.758599747816,
+      "HEOS_Pa_abs": 45212.6861279469,
+      "relative_difference": 0.006658627278214646,
+      "source_line_1based": 251,
+      "pass": true
+    },
+    {
+      "kind": "pure_Antoine_vs_HEOS_same_T",
+      "fuel": "n_butane",
+      "temperature_K": 273.15,
+      "source_Pa_abs": 104492.93476277715,
+      "HEOS_Pa_abs": 103225.78946409265,
+      "relative_difference": 0.012126612211258214,
+      "source_line_1based": 250,
+      "pass": true
+    },
+    {
+      "kind": "pure_Antoine_vs_HEOS_same_T",
+      "fuel": "n_butane",
+      "temperature_K": 293.15,
+      "source_Pa_abs": 207519.62130174815,
+      "HEOS_Pa_abs": 207649.79009689015,
+      "relative_difference": 0.0006272601806300848,
+      "source_line_1based": 250,
+      "pass": true
+    },
+    {
+      "kind": "pure_Antoine_vs_HEOS_same_T",
+      "fuel": "n_butane",
+      "temperature_K": 313.15,
+      "source_Pa_abs": 377326.00240186736,
+      "HEOS_Pa_abs": 378485.1605636715,
+      "relative_difference": 0.0030720336113214675,
+      "source_line_1based": 250,
+      "pass": true
+    },
+    {
+      "kind": "named_NIST_combustion_vs_simulated_HHV",
+      "fuel": "ethanol",
+      "source_fuel_phase": "liquid",
+      "source_MJ_kg": 29.68629255628587,
+      "simulation_MJ_kg": 29.671032671877178,
+      "relative_difference": 0.0005140380658770205,
+      "source_reference": "Chao and Rossini, 1965",
+      "pass": true,
+      "interpretation": "Standard complete-combustion/liquid-water endpoint, HHV-style comparison; source table itself labels combustion enthalpy, not LHV/HHV. NIST standard near298.15K versus simulated300K; broad sanity check, not within stated source uncertainty."
+    },
+    {
+      "kind": "pure_Antoine_vs_HEOS_same_T",
+      "fuel": "ethanol",
+      "temperature_K": 273.15,
+      "source_Pa_abs": 1591.8088572362567,
+      "HEOS_Pa_abs": 1601.7200048741108,
+      "relative_difference": 0.006226342812956975,
+      "source_line_1based": 409,
+      "pass": true
+    },
+    {
+      "kind": "pure_Antoine_vs_HEOS_same_T",
+      "fuel": "ethanol",
+      "temperature_K": 293.15,
+      "source_Pa_abs": 5872.361147672355,
+      "HEOS_Pa_abs": 5875.937928272408,
+      "relative_difference": 0.000609087300679656,
+      "source_line_1based": 409,
+      "pass": true
+    },
+    {
+      "kind": "pure_Antoine_vs_HEOS_same_T",
+      "fuel": "ethanol",
+      "temperature_K": 313.15,
+      "source_Pa_abs": 17891.907674631104,
+      "HEOS_Pa_abs": 17879.924933998278,
+      "relative_difference": 0.0006697296258585395,
+      "source_line_1based": 409,
+      "pass": true
+    },
+    {
+      "kind": "named_NIST_combustion_vs_simulated_HHV",
+      "fuel": "n_dodecane",
+      "source_fuel_phase": "liquid",
+      "source_MJ_kg": 47.47121551203865,
+      "simulation_MJ_kg": 47.45707054695716,
+      "relative_difference": 0.0002979693047442389,
+      "source_reference": "Prosen and Rossini, 1945",
+      "pass": true,
+      "interpretation": "Standard complete-combustion/liquid-water endpoint, HHV-style comparison; source table itself labels combustion enthalpy, not LHV/HHV. NIST standard near298.15K versus simulated300K; broad sanity check, not within stated source uncertainty."
+    }
+  ],
+  "catalog_transcription_checks": [
+    {
+      "inlet_psig": 5,
+      "catalog_SLPM": 23.9,
+      "pass": true
+    },
+    {
+      "inlet_psig": 10,
+      "catalog_SLPM": 32.2,
+      "pass": true
+    },
+    {
+      "inlet_psig": 20,
+      "catalog_SLPM": 45.9,
+      "pass": true
+    },
+    {
+      "inlet_psig": 25,
+      "catalog_SLPM": 52.8,
+      "pass": true
+    },
+    {
+      "inlet_psig": 50,
+      "catalog_SLPM": 87.4,
+      "pass": true
+    },
+    {
+      "inlet_psig": 80,
+      "catalog_SLPM": 129.0,
+      "pass": true
+    },
+    {
+      "inlet_psig": 100,
+      "catalog_SLPM": 156.0,
+      "pass": true
+    }
+  ],
+  "source_scope_findings": [
+    "F07 SK Gas describes stated supplier butane-product ranges; it does not certify purchased propane purity or vapor composition.",
+    "F08 E1 partial extraction supports n/iso-butane mixture identity only, not a reconstructed grade table or latest legal specification.",
+    "F04 dodecane low-ambient Antoine extrapolation excluded; pure dodecane freezing/volatility does not define kerosene blend behavior.",
+    "F06 RegO text extraction does not verify PDF figure/page layout, and 100 lb US vessel draw tables do not qualify a Korean source or 600 s draw.",
+    "F09 McCalley uses another geometry and unmatched gaseous/liquid fuel-flow basis; not equal-chemical-power evidence for C7 fuel superiority.",
+    "B60 standard conversion 70 F / 14.7 psia is explicit; actual inlet temperature and atmospheric outlet remain conditional benchmark assumptions."
+  ],
+  "failure_count": 0,
+  "failures": [],
+  "pass": true
+}

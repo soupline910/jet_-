@@ -1,0 +1,138 @@
+{
+  "status": "source_evidence_only_not_manufacturing_release",
+  "checked_date": "2026-10-11",
+  "requirements": {
+    "total_mass_kg": 30,
+    "speed_m_per_s": 15,
+    "duration_s": 600,
+    "budget_KRW": 500000,
+    "surface": "level_wheeled_cart",
+    "impeller": "direct_fabrication_requested"
+  },
+  "FD3_64": {
+    "primary_source": "https://www.gtba.co.uk/engine_designs/schreckling.php",
+    "maximum_diameter_mm": 110,
+    "length_mm": 265,
+    "reported_thrust_range_N": [
+      4,
+      24
+    ],
+    "maximum_speed_rpm": 75000,
+    "reported_temperature_C": 630,
+    "engine_mass_kg": 0.87,
+    "original_compressor_material": "plywood_with_carbon_fibre_reinforcement",
+    "reference_compressor_table": {
+      "source": "https://ru.djvu.online/file/JzRjeRnlWGUel",
+      "source_type": "third_party_OCR_of_original_author_book",
+      "visual_verification": false,
+      "d2_mm": 66,
+      "d1_mm": 33,
+      "b1_mm": 13,
+      "b2_mm": 7.5,
+      "beta1_deg": 34,
+      "beta2_deg": 45,
+      "blade_arc_radius_R_mm": 42.3,
+      "rho_parameter_mm": 30.1,
+      "blade_count_z": 11,
+      "blade_thickness_s_mm": 0.88,
+      "not_sufficient_for_manufacture": true
+    },
+    "construction_reference": {
+      "author": "Kurt Schreckling",
+      "title": "Gas Turbine Engines for Model Aircraft",
+      "ISBN": "9781900371339",
+      "catalog": "https://rclibrary.co.uk/title_details.asp?ID=2515",
+      "catalog_download_result": "actual_HTTP_404_confirmed_via_independent_remote_URLRead"
+    }
+  },
+  "englar_notes": {
+    "source": "https://www.jmaireland.com/build%20your%20own%20turbine.pdf",
+    "physical_PDF_pages": 16,
+    "complete_dimensioned_drawing_package_verified": false,
+    "values": [
+      {
+        "item": "diffuser_mating_face_slope",
+        "value": 6,
+        "unit": "degree",
+        "physical_page": 2
+      },
+      {
+        "item": "shaft_dimensional_tolerance_prose",
+        "value": 0.005,
+        "unit": "mm",
+        "physical_page": 2
+      },
+      {
+        "item": "case_ID_variant",
+        "value": [
+          107.4,
+          108
+        ],
+        "unit": "mm",
+        "physical_page": 2
+      },
+      {
+        "item": "case_rear_opening_diameter",
+        "value": 68,
+        "unit": "mm",
+        "physical_page": 3
+      },
+      {
+        "item": "updated_vaporizer_length",
+        "value": 64,
+        "unit": "mm",
+        "physical_page": 12
+      },
+      {
+        "item": "compressor_shroud_clearance_target_prose",
+        "maximum": 0.1,
+        "unit": "mm",
+        "physical_page": 12
+      },
+      {
+        "item": "old_list_D608_geometry",
+        "value": [
+          8,
+          22,
+          7
+        ],
+        "unit": "mm",
+        "physical_page": 16
+      }
+    ],
+    "internal_conflicts": [
+      "shaft_4140_vs_class12_9_screw",
+      "turbine_Inconel713_vs_Inconel601",
+      "six_vs_twelve_vaporizer_sticks",
+      "compressor_part_number_variants"
+    ],
+    "current_prices_verified": false,
+    "600_second_endurance_verified": false,
+    "visual_inspection": {
+      "method": "Wolfram remote PDF PageImages",
+      "physical_pages_inspected": 16,
+      "full_component_drawing_package_present": false
+    },
+    "PDF_attachment_names": [],
+    "CAD_download_hyperlink_found": false,
+    "archived_original_HTML_CAD_download_href_found": false,
+    "archived_domain_DWG_DXF_ZIP_PDF_result_count": 0
+  },
+  "load_examples": [
+    {
+      "assumed_Crr": 0.01,
+      "assumed_CdA_m2": 0.1,
+      "rho_kg_per_m3": 1.225,
+      "holding_thrust_N": 16.72425
+    },
+    {
+      "assumed_Crr": 0.02,
+      "assumed_CdA_m2": 0.3,
+      "rho_kg_per_m3": 1.225,
+      "holding_thrust_N": 47.22975,
+      "end_of_10_s_uniform_ramp_N": 92.22975,
+      "end_of_30_s_uniform_ramp_N": 62.22975
+    }
+  ],
+  "retrieval_audit": "turbojet_visual_audit.md"
+}

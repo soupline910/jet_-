@@ -1,0 +1,307 @@
+{
+  "build_packages": {
+    "reportlab": "4.4.9",
+    "PyMuPDF": "1.26.6",
+    "fonttools": "4.61.1",
+    "Pillow": "12.3.0"
+  },
+  "resource_jobs": [
+    {
+      "job": "FEED_CAMPAIGN_R1",
+      "command": [
+        "/workspace/.venvs/rocket-c8/bin/python",
+        "/workspace/rocket-planer/Valveless/C8_Fuel_Injector/04_feed_dynamics/run_feed_screen.py",
+        "--phase",
+        "campaign",
+        "--output",
+        "results_r1"
+      ],
+      "utc_end": "2026-10-30T09:37:15.567428+00:00",
+      "elapsed_wall_s": 57.07567029299935,
+      "exit_code": 0,
+      "status": "RUN_COMPLETED",
+      "termination_reason": null,
+      "deadline_s": 1800.0,
+      "memory_limit_bytes": 17179869184,
+      "total_cgroup_cap_bytes": 12884901888.0,
+      "baseline_cgroup_bytes": 3175723008,
+      "peak_sampled_total_cgroup_bytes": 3495571456,
+      "disk_reserve_bytes": 2147483648,
+      "free_disk_start_bytes": 10947129344,
+      "free_disk_end_bytes": 10774700032,
+      "threads_per_library": 1,
+      "physical_test": false,
+      "command_file_sha256": {
+        "/workspace/rocket-planer/Valveless/C8_Fuel_Injector/04_feed_dynamics/run_feed_screen.py": "ce703c4f0ff0953710cacb42e515b4d7463d835c1065934bdca1276629969fa5"
+      },
+      "child_peak_RSS_KiB": 258288,
+      "child_user_cpu_s": 56.425191,
+      "child_system_cpu_s": 0.403063
+    },
+    {
+      "job": "FEED_PILOT_R0",
+      "command": [
+        "/workspace/.venvs/rocket-c8/bin/python",
+        "/workspace/rocket-planer/Valveless/C8_Fuel_Injector/04_feed_dynamics/run_feed_screen.py",
+        "--phase",
+        "pilot"
+      ],
+      "utc_end": "2026-10-30T09:32:42.153811+00:00",
+      "elapsed_wall_s": 0.751289199999519,
+      "exit_code": 1,
+      "status": "RUN_FAILED",
+      "termination_reason": null,
+      "deadline_s": 180.0,
+      "memory_limit_bytes": 17179869184,
+      "total_cgroup_cap_bytes": 12884901888.0,
+      "baseline_cgroup_bytes": 3105337344,
+      "peak_sampled_total_cgroup_bytes": 3170516992,
+      "disk_reserve_bytes": 2147483648,
+      "free_disk_start_bytes": 10950348800,
+      "free_disk_end_bytes": 10950320128,
+      "threads_per_library": 1,
+      "physical_test": false,
+      "command_file_sha256": {
+        "/workspace/rocket-planer/Valveless/C8_Fuel_Injector/04_feed_dynamics/run_feed_screen.py": "b26cbf6d8e4576c0b5c077f4837c6737ce5b76574c893c193de02885658d09ae"
+      },
+      "child_peak_RSS_KiB": 118768,
+      "child_user_cpu_s": 0.6737679999999999,
+      "child_system_cpu_s": 0.089554
+    },
+    {
+      "job": "FEED_PILOT_R1",
+      "command": [
+        "/workspace/.venvs/rocket-c8/bin/python",
+        "/workspace/rocket-planer/Valveless/C8_Fuel_Injector/04_feed_dynamics/run_feed_screen.py",
+        "--phase",
+        "pilot",
+        "--output",
+        "pilot_r1"
+      ],
+      "utc_end": "2026-10-30T09:34:36.025221+00:00",
+      "elapsed_wall_s": 0.7513531269996747,
+      "exit_code": 0,
+      "status": "RUN_COMPLETED",
+      "termination_reason": null,
+      "deadline_s": 180.0,
+      "memory_limit_bytes": 17179869184,
+      "total_cgroup_cap_bytes": 12884901888.0,
+      "baseline_cgroup_bytes": 3104595968,
+      "peak_sampled_total_cgroup_bytes": 3174584320,
+      "disk_reserve_bytes": 2147483648,
+      "free_disk_start_bytes": 10950144000,
+      "free_disk_end_bytes": 10950090752,
+      "threads_per_library": 1,
+      "physical_test": false,
+      "command_file_sha256": {
+        "/workspace/rocket-planer/Valveless/C8_Fuel_Injector/04_feed_dynamics/run_feed_screen.py": "ce703c4f0ff0953710cacb42e515b4d7463d835c1065934bdca1276629969fa5"
+      },
+      "child_peak_RSS_KiB": 118996,
+      "child_user_cpu_s": 0.633119,
+      "child_system_cpu_s": 0.056019
+    },
+    {
+      "job": "INDEPENDENT_FEED_R0",
+      "command": [
+        "/workspace/.venvs/rocket-c8/bin/python",
+        "/workspace/rocket-planer/Valveless/C8_Fuel_Injector/06_independent/review_feed.py",
+        "--results",
+        "/workspace/rocket-planer/Valveless/C8_Fuel_Injector/04_feed_dynamics/results_r1",
+        "--output",
+        "/workspace/rocket-planer/Valveless/C8_Fuel_Injector/06_independent/raw/feed_campaign_audit.json",
+        "--solve-selected"
+      ],
+      "utc_end": "2026-10-30T09:39:40.483885+00:00",
+      "elapsed_wall_s": 9.762643107000258,
+      "exit_code": 0,
+      "status": "RUN_COMPLETED",
+      "termination_reason": null,
+      "deadline_s": 180.0,
+      "memory_limit_bytes": 17179869184,
+      "total_cgroup_cap_bytes": 12884901888.0,
+      "baseline_cgroup_bytes": 3296997376,
+      "peak_sampled_total_cgroup_bytes": 3392602112,
+      "disk_reserve_bytes": 2147483648,
+      "free_disk_start_bytes": 10767462400,
+      "free_disk_end_bytes": 10767306752,
+      "threads_per_library": 1,
+      "physical_test": false,
+      "command_file_sha256": {
+        "/workspace/rocket-planer/Valveless/C8_Fuel_Injector/06_independent/review_feed.py": "f928524c197830df5b2660faad97ba3026fe9debef518ea002e2a47eed709182",
+        "/workspace/rocket-planer/Valveless/C8_Fuel_Injector/06_independent/raw/feed_campaign_audit.json": "99955ca6e6ca3737475304ca7eee8d01c446b11858d455894aa447cc5f52be22"
+      },
+      "child_peak_RSS_KiB": 110368,
+      "child_user_cpu_s": 9.612353,
+      "child_system_cpu_s": 0.12920299999999998
+    },
+    {
+      "job": "INDEPENDENT_THERMO_R0",
+      "command": [
+        "/workspace/.venvs/rocket-c8/bin/python",
+        "/workspace/rocket-planer/Valveless/C8_Fuel_Injector/06_independent/review_thermochemistry.py",
+        "--results",
+        "/workspace/rocket-planer/Valveless/C8_Fuel_Injector/03_thermochemistry/results/campaign_r1",
+        "--output",
+        "/workspace/rocket-planer/Valveless/C8_Fuel_Injector/06_independent/raw/thermo_campaign_audit.json",
+        "--solve-selected"
+      ],
+      "utc_end": "2026-10-30T09:39:02.939325+00:00",
+      "elapsed_wall_s": 0.7514297760008048,
+      "exit_code": 0,
+      "status": "RUN_COMPLETED",
+      "termination_reason": null,
+      "deadline_s": 180.0,
+      "memory_limit_bytes": 17179869184,
+      "total_cgroup_cap_bytes": 12884901888.0,
+      "baseline_cgroup_bytes": 3296567296,
+      "peak_sampled_total_cgroup_bytes": 3353391104,
+      "disk_reserve_bytes": 2147483648,
+      "free_disk_start_bytes": 10767728640,
+      "free_disk_end_bytes": 10767532032,
+      "threads_per_library": 1,
+      "physical_test": false,
+      "command_file_sha256": {
+        "/workspace/rocket-planer/Valveless/C8_Fuel_Injector/06_independent/review_thermochemistry.py": "94567a391c60cf69258141ca374348831543669f21cbfbab7761cc43635f45d7",
+        "/workspace/rocket-planer/Valveless/C8_Fuel_Injector/06_independent/raw/thermo_campaign_audit.json": "2c54ce0fed8d4e2671833afe31fb1be7ae0e264ca6aef99be8748889d4073a68"
+      },
+      "child_peak_RSS_KiB": 72656,
+      "child_user_cpu_s": 0.556227,
+      "child_system_cpu_s": 0.039834
+    },
+    {
+      "job": "THERMO_CAMPAIGN_R1",
+      "command": [
+        "/workspace/.venvs/rocket-c8/bin/python",
+        "/workspace/rocket-planer/Valveless/C8_Fuel_Injector/03_thermochemistry/run_thermochemistry.py",
+        "--mode",
+        "campaign",
+        "--output",
+        "/workspace/rocket-planer/Valveless/C8_Fuel_Injector/03_thermochemistry/results/campaign_r1"
+      ],
+      "utc_end": "2026-10-30T09:38:05.279009+00:00",
+      "elapsed_wall_s": 21.77843643899905,
+      "exit_code": 0,
+      "status": "RUN_COMPLETED",
+      "termination_reason": null,
+      "deadline_s": 1800.0,
+      "memory_limit_bytes": 17179869184,
+      "total_cgroup_cap_bytes": 12884901888.0,
+      "baseline_cgroup_bytes": 3286523904,
+      "peak_sampled_total_cgroup_bytes": 3427164160,
+      "disk_reserve_bytes": 2147483648,
+      "free_disk_start_bytes": 10774654976,
+      "free_disk_end_bytes": 10767732736,
+      "threads_per_library": 1,
+      "physical_test": false,
+      "command_file_sha256": {
+        "/workspace/rocket-planer/Valveless/C8_Fuel_Injector/03_thermochemistry/run_thermochemistry.py": "f2a055545af23d1a2cc10ff0d208f3536bbb4ec34f50e002028625e68aabd9df"
+      },
+      "child_peak_RSS_KiB": 169672,
+      "child_user_cpu_s": 21.686386,
+      "child_system_cpu_s": 0.087961
+    },
+    {
+      "job": "THERMO_PILOT_R0",
+      "status": "RUN_FAILED",
+      "solver_started": false,
+      "elapsed_wall_s": 0.1,
+      "error": "runner attempted absent /usr/bin/time; FileNotFoundError before child start",
+      "correction": "remove external time dependency, use Python resource.getrusage(RUSAGE_CHILDREN), preserve this attempt",
+      "utc": "2026-10-30T09:30:39.231266+00:00"
+    },
+    {
+      "job": "THERMO_PILOT_R1",
+      "command": [
+        "/workspace/.venvs/rocket-c8/bin/python",
+        "/workspace/rocket-planer/Valveless/C8_Fuel_Injector/03_thermochemistry/run_thermochemistry.py",
+        "--mode",
+        "pilot"
+      ],
+      "utc_end": "2026-10-30T09:30:42.763042+00:00",
+      "elapsed_wall_s": 3.504697684000348,
+      "exit_code": 1,
+      "status": "RUN_FAILED",
+      "termination_reason": null,
+      "deadline_s": 180.0,
+      "memory_limit_bytes": 17179869184,
+      "total_cgroup_cap_bytes": 12884901888.0,
+      "baseline_cgroup_bytes": 3109453824,
+      "peak_sampled_total_cgroup_bytes": 3215757312,
+      "disk_reserve_bytes": 2147483648,
+      "free_disk_start_bytes": 10953068544,
+      "free_disk_end_bytes": 10950598656,
+      "threads_per_library": 1,
+      "physical_test": false,
+      "command_file_sha256": {
+        "/workspace/rocket-planer/Valveless/C8_Fuel_Injector/03_thermochemistry/run_thermochemistry.py": "fe5527a44ab6b65321dfdbd5c2ce551b8c29fc98ad5b7c8ffc572faa4c6bf23d"
+      },
+      "child_peak_RSS_KiB": 137284,
+      "child_user_cpu_s": 3.318647,
+      "child_system_cpu_s": 0.051907999999999996
+    },
+    {
+      "job": "THERMO_PILOT_R2",
+      "command": [
+        "/workspace/.venvs/rocket-c8/bin/python",
+        "/workspace/rocket-planer/Valveless/C8_Fuel_Injector/03_thermochemistry/run_thermochemistry.py",
+        "--mode",
+        "pilot",
+        "--output",
+        "/workspace/rocket-planer/Valveless/C8_Fuel_Injector/03_thermochemistry/results/pilot_r1"
+      ],
+      "utc_end": "2026-10-30T09:35:07.279054+00:00",
+      "elapsed_wall_s": 7.00988108599995,
+      "exit_code": 0,
+      "status": "RUN_COMPLETED",
+      "termination_reason": null,
+      "deadline_s": 180.0,
+      "memory_limit_bytes": 17179869184,
+      "total_cgroup_cap_bytes": 12884901888.0,
+      "baseline_cgroup_bytes": 3104649216,
+      "peak_sampled_total_cgroup_bytes": 3228905472,
+      "disk_reserve_bytes": 2147483648,
+      "free_disk_start_bytes": 10950082560,
+      "free_disk_end_bytes": 10947235840,
+      "threads_per_library": 1,
+      "physical_test": false,
+      "command_file_sha256": {
+        "/workspace/rocket-planer/Valveless/C8_Fuel_Injector/03_thermochemistry/run_thermochemistry.py": "f2a055545af23d1a2cc10ff0d208f3536bbb4ec34f50e002028625e68aabd9df"
+      },
+      "child_peak_RSS_KiB": 154844,
+      "child_user_cpu_s": 6.792008,
+      "child_system_cpu_s": 0.066972
+    },
+    {
+      "job": "THERMO_SEED_DIAGNOSTIC_R0",
+      "command": [
+        "/workspace/.venvs/rocket-c8/bin/python",
+        "/workspace/rocket-planer/Valveless/C8_Fuel_Injector/03_thermochemistry/diagnose_expanded_seed.py",
+        "--output",
+        "/workspace/rocket-planer/Valveless/C8_Fuel_Injector/03_thermochemistry/results/expanded_seed_diagnostic.json"
+      ],
+      "utc_end": "2026-10-30T09:32:49.190707+00:00",
+      "elapsed_wall_s": 0.5009589639994374,
+      "exit_code": 0,
+      "status": "RUN_COMPLETED",
+      "termination_reason": null,
+      "deadline_s": 180.0,
+      "memory_limit_bytes": 17179869184,
+      "total_cgroup_cap_bytes": 12884901888.0,
+      "baseline_cgroup_bytes": 3106504704,
+      "peak_sampled_total_cgroup_bytes": 3129778176,
+      "disk_reserve_bytes": 2147483648,
+      "free_disk_start_bytes": 10950316032,
+      "free_disk_end_bytes": 10950283264,
+      "threads_per_library": 1,
+      "physical_test": false,
+      "command_file_sha256": {
+        "/workspace/rocket-planer/Valveless/C8_Fuel_Injector/03_thermochemistry/diagnose_expanded_seed.py": "9c2cb0f85890f7770966138cb09589e332b2662bcddbda1db591b66c7afd0c04",
+        "/workspace/rocket-planer/Valveless/C8_Fuel_Injector/03_thermochemistry/results/expanded_seed_diagnostic.json": "149a77fcd031079b920a9fce5516b42e39e3c189eeb37235d8c9e55302a9d1fc"
+      },
+      "child_peak_RSS_KiB": 45992,
+      "child_user_cpu_s": 0.42452799999999996,
+      "child_system_cpu_s": 0.016156999999999998
+    }
+  ],
+  "actual_accumulated_job_wall_s": 101.98635967599839
+}

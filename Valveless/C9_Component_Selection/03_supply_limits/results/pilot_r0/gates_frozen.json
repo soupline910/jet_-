@@ -1,0 +1,31 @@
+{
+  "revision": "C9-SUPPLY-GATES-R0",
+  "scope": "Numerical consistency of an assumed finite supply model; not physical cylinder or engine validation",
+  "finite_states_and_positive_heat_capacity": true,
+  "two_phase_volume_residual_relative_max": 1e-09,
+  "mass_balance_absolute_kg_max": 1e-10,
+  "dynamic_energy_closure_relative_max": 0.001,
+  "reference_shift_energy_closure_difference_J_max": 1e-05,
+  "saturation_interpolation_property_relative_max": 2e-05,
+  "saturation_thermodynamic_identity_relative_max": 1e-06,
+  "time_refinement_2s_vs_1s_common_states_T_max_K": 0.2,
+  "time_refinement_2s_vs_1s_common_states_p_relative_max": 0.01,
+  "time_refinement_2s_vs_1s_liquid_mass_over_initial_mass_max": 0.002,
+  "time_refinement_2s_vs_1s_pressure_crossing_time_max_s": 2.0,
+  "property_grid_0p1_vs_0p05_K_temperature_max_K": 0.05,
+  "property_grid_0p1_vs_0p05_K_pressure_relative_max": 0.002,
+  "capacity_bisection_bracket_width_g_s_max": 0.002,
+  "capacity_refinement_absolute_g_s_max": 0.01,
+  "capacity_refinement_relative_max": 0.02,
+  "capacity_relative_denominator_floor_g_s": 0.1,
+  "independent_reference_target_T_K": 0.2,
+  "independent_reference_target_pressure_relative": 0.01,
+  "independent_reference_target_liquid_mass_over_initial": 0.002,
+  "physical_candidate_pass_conditions": [
+    "Initial cylinder pressure >= linked minimum regulator inlet pressure",
+    "Prescribed withdrawal maintained within modeled mass, temperature and phase domain for full 600 s",
+    "Cylinder pressure >= linked minimum regulator inlet pressure throughout full 600 s"
+  ],
+  "physical_candidate_pass_interpretation": "Conditional on all assumed cylinder/thermal and provisional regulator-link inputs; no proof of actual hardware supply or C7 combustion",
+  "failure_policy": "Preserve failed physical scenarios and any numerical error with inputs. Diagnose before altering input/code. Do not relax numerical gates to pass."
+}

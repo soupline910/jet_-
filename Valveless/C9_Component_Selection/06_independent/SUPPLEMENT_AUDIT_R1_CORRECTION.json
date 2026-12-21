@@ -1,0 +1,10 @@
+{
+  "scope": "Independent audit serialization only; original failed run is preserved",
+  "failed_job": "../07_release/jobs/INDEPENDENT_SUPPLEMENTS_R0/receipt.json",
+  "failed_script": "history/audit_supplements_r0.py",
+  "diagnosis": "The simultaneous least-squares residuals are NumPy scalars. A Boolean formed from those values is numpy.bool_, which the standard JSON encoder does not serialize. Numerical work reached result serialization, but no completed audit receipt was produced; no PASS is claimed for R0.",
+  "fix": "Normalize numpy.generic to its scalar item through json.dumps(default=...) for artifact and console serialization.",
+  "equations_inputs_gates_or_predicates_changed": false,
+  "rerun_required": true,
+  "new_output": "raw/supplement_audit_r1.json"
+}

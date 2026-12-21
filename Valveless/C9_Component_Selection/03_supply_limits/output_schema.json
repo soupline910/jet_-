@@ -1,0 +1,16 @@
+{
+  "case_index.csv": "One input row per case; IDs join every output. V_m3, Cwall_J_K, liquid_volume_fraction, Tamb_K, q_kg_s, m0_kg, initial liquid/vapor masses, UA_W_K.",
+  "raw_dt1.npz": {
+    "time_s": "1D common sampling times",
+    "case_id": "1D IDs, same column order as case_index.csv",
+    "T_K,p_Pa,m_kg,ml_kg,mv_kg,U_J,Qin_J,Hout_J,hout_J_kg,Qdot_W,phase,phase_margin_kg": "2D [time,case]. Phase2=equilibrium two-phase, phase1=single gas. phase_margin=m−V*rho_sat_v(T) changes sign at liquid exhaustion. NaN after source-side pressure/domain stop. Last stored pressure crossing bracket is retained.",
+    "notes": "m=m0−qt exactly while valid. U includes wall sensible energy with Tref293.15K. Qin integral=∫UA(Ta−T)dt; Hout integral=∫q h_out dt. Absolute enthalpy reference is HEOS. Dynamic balance is U−U0−Qin+Hout=0."
+  },
+  "summary_dt1.csv": "One row per case including source pressure crossing times for every outlet setting, first liquid exhaustion event, last modeled time and conditional feasibility. Pressure demand after crossing is not delivered flow.",
+  "capacity_600s.csv": "Bisection brackets of maximum prescribed source withdrawal over600s at each V/fill/Ta/UA/minimum-pressure threshold. Exact choices are conditional on assumptions; not actual regulator flow capacity. q_upper_censored means no finite maximum found below the assumed5g/s search ceiling.",
+  "selected_traces/*.csv": "Human-readable raw subset for independent re-integration; final source-side crossing bracket retained.",
+  "thermal_requirements.csv": "Direct HEOS T_min at each cylinder pressure threshold, hfg and exact isothermal heat per kg out; required UA=(q*effective_latent)/(Ta−T_min) only if Ta>T_min.",
+  "checks.json": "Author numerical gates and actual max errors; physical scenario failures counted separately from numerical failures.",
+  "failure_and_changed_input.json": "A failed physical-demand case and one otherwise-identical reduced-flow case, preserved without changing gates.",
+  "run_manifest.json": "Mode, command, walltime, versions, input/code hashes and output byte count. Parent wrapper provides independent process resource receipt."
+}

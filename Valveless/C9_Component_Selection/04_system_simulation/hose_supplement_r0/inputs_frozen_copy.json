@@ -1,0 +1,62 @@
+{
+  "schema": "C9_named_hose_supplement_v1",
+  "status": "PREDECLARED_REQUIRES_ROOT_RUN_HASH_SNAPSHOT",
+  "purpose": "Compare exact GOK0450200 downstream hose geometry with original generic line after actualR0 coverage; original model/input/gates and failed envelope are preserved",
+  "primary_code_sha256": "7bcc9e8c749bff6f66d140b7d3b302210dd0eecdb3268b1fec5d6e0277633074",
+  "primary_input_sha256": "bd64beae37a7d5ec5be9fea05490eb1eec773f59c2537e62a825a226c79a5ade",
+  "selected_SKUs_for_secondary_partial_union": [
+    "B-28-SS",
+    "B-39-SS",
+    "B-55-SS"
+  ],
+  "comparison_only_not_added_to_purchase_kit": [
+    "B-47-SS"
+  ],
+  "hose": {
+    "manufacturer": "GOK",
+    "exact_part": "04 502 00",
+    "id_m": 0.0063,
+    "length_m": 1.5,
+    "nominal_PS_Pa": 1000000.0,
+    "location": "Downstream of pressure regulator only; not a high-pressure cylinder hose",
+    "source_handoff": "../02_supply_hardware/supply_bom_candidates.json",
+    "connection_status": "Actual end adapters and completed LPG assembly compatibility remain unresolved",
+    "roughness_m_assumed": 1.5e-06,
+    "roughness_status": "Generic smooth-line assumption, not measured internal hose roughness"
+  },
+  "K_lumped_assumed": [
+    0.0,
+    5.0,
+    15.0
+  ],
+  "K_role": "Unknown adapter/valve/local-loss sensitivity; not inferred from waterKv or an LPG valve curve",
+  "demand_g_s": [
+    0.25,
+    0.5,
+    1.0,
+    1.2
+  ],
+  "demand_role": "Arbitrary characterization points, not actual C7 demand",
+  "amplitudes_over_atm": [
+    0.0,
+    0.3
+  ],
+  "droop_fraction": [
+    0.0,
+    0.1
+  ],
+  "gas": "propane",
+  "Cd_transfer_multiplier": 1.0,
+  "regulator": "GOK M50-V01 542 16; original0.5–4bar assumedgauge,1.5bar inlet headroom",
+  "phase_points": 1600,
+  "baseline": "Original ID6mm/L1m/K5 at matching target,a,droop; no new baseline fitting",
+  "acceptance": {
+    "interior_root_relative_flow_residual_max": 1e-06,
+    "line_root_relative_residual_max": 1e-08,
+    "node_nozzle_mass_residual_max": 1e-10,
+    "pipe_Mach_max": 0.3,
+    "pressure_change_materiality_reporting_threshold_fraction": 0.005,
+    "interpretation": "Report all pressure changes even below materiality threshold; no hardware certification or actual engine optimum"
+  },
+  "iteration_policy": "One named-product geometry comparison afterR0. No further search without a new measured input, new exact product evidence or diagnosed failure. No catalogue expansion or Cavagna full-range sweep in this supplement."
+}

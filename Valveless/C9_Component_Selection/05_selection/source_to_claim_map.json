@@ -1,0 +1,147 @@
+{
+  "schema": "C9_selection_claim_evidence_map_v1",
+  "claims": [
+    {
+      "id": "S01",
+      "claim": "정확 Type B 5SKU의 구경·303 SS·양단 1/8 NPT와 각각14점의 공기곡선",
+      "evidence": [
+        "../01_injector_catalog/injector_catalog.json",
+        "../01_injector_catalog/air_curves.csv",
+        "../01_injector_catalog/SOURCE_LEDGER.json"
+      ],
+      "limits": "Generic catalogue curves, not supplied-item propane calibration or hot qualification."
+    },
+    {
+      "id": "S02",
+      "claim": "공기 표준70°F/14.7 psia와 실제 통과온도·출구 해석의 구별",
+      "evidence": [
+        "../01_injector_catalog/injector_catalog.json"
+      ],
+      "limits": "Actual upstream gas temperature not independently recorded on exact item page; engineering assumption retained."
+    },
+    {
+      "id": "S03",
+      "claim": "Type B 단품$25.95·5종$129.75의 통화/운송/교정 미확인 참고가",
+      "evidence": [
+        "../01_injector_catalog/injector_catalog.json",
+        "quote_register.json"
+      ],
+      "limits": "ISO currency code not explicit; USD only reference assumption. No landed KRW total."
+    },
+    {
+      "id": "S04",
+      "claim": "GOK0154216는 manometer 포함 M50-V, 명목0.5–4 bar/12 kg/h·기상 LPG·정확 연결/온도",
+      "evidence": [
+        "../02_supply_hardware/regulator_candidates.json",
+        "../02_supply_hardware/source_ledger.json"
+      ],
+      "limits": "Pressure basis interpreted as gauge for calculations only; no flat droop/capacity curve, Korean source fit or landed approval."
+    },
+    {
+      "id": "S05",
+      "claim": "GOK 압력 변환과150 kPa 상류 여유를 DK 등 다른 제품에 이전하지 않음",
+      "evidence": [
+        "../02_supply_hardware/pressure_handoff.json",
+        "../02_supply_hardware/regulator_candidates.json",
+        "../02_supply_hardware/GOK_PD_REFERENCE_ADDENDUM_KO.md",
+        "../02_supply_hardware/gok_pd_reference_addendum.json"
+      ],
+      "limits": "Same-reference arithmetic only. Manufacturer pd not resolved as nominal setpoint versus loaded outlet; conditional branches retained, no actual10%droop hardware failure claimed."
+    },
+    {
+      "id": "S06",
+      "claim": "DK305 출구0.01–0.1 MPa와39,100원 VAT 별도·3,000원 배송 표시",
+      "evidence": [
+        "../02_supply_hardware/regulator_candidates.json",
+        "quote_register.json"
+      ],
+      "limits": "g/abs and2000L/h reference incomplete; stock/actual destination/total not confirmed.0.3MPa gauge scale is not outlet range."
+    },
+    {
+      "id": "S07",
+      "claim": "정확 차단/호스 후보와8접속 gap, 과압 보호·필터·계량 추가 요구",
+      "evidence": [
+        "../02_supply_hardware/supply_bom_candidates.json",
+        "kit_bom.json"
+      ],
+      "limits": "Named exact components remain quote/design candidates; no invented adapters or completed train qualification."
+    },
+    {
+      "id": "S08",
+      "claim": "최소 SKU 세트와 조건부 압력/유량·반례, 실제 호스 기하 보충 192조건",
+      "evidence": [
+        "../04_system_simulation/REPORT_KO.md",
+        "selection_decision.json",
+        "../04_system_simulation/results_r0/robust_intervals_GOK.csv",
+        "../04_system_simulation/results_r0/verification.json",
+        "subset_coverage_check.json",
+        "nominal_root_rows.json",
+        "../04_system_simulation/hose_supplement_r0/named_hose_minimum_pressure.csv",
+        "../04_system_simulation/hose_supplement_r0/summary.json",
+        "named_hose_summary.json"
+      ],
+      "limits": "Original0.15–1.5g/s FAIL retained. Generic union is72sampled combinations per eligible SKU only, not a continuous-box proof or actual C7requirement. Named-hose192case supplement does not replace generic union or certify gas/assembly/dynamics."
+    },
+    {
+      "id": "S09",
+      "claim": "600초 기화·냉각과 공급률/저장질량을 분리",
+      "evidence": [
+        "../03_supply_limits/REPORT_KO.md",
+        "supply_summary.json",
+        "../03_supply_limits/derived/capacity_600s_nominal_label_not_exceeded.csv",
+        "coupled_supply_target_summary.json",
+        "../03_supply_limits/results/targeted_r0/outcomes_dt0p5.csv",
+        "../03_supply_limits/results/targeted_r0/inputs_frozen.json",
+        "../03_supply_limits/results/targeted_r0/checks.json"
+      ],
+      "limits": "Conditional cylinder/UA/composition inputs; no actual supplied cylinder validation."
+    },
+    {
+      "id": "S10",
+      "claim": "C7 부분 본체 계획380,996–1,007,490원은 실제 견적 아님;22기능·전체 비용·기존 공구 인정",
+      "evidence": [
+        "../../C7_Fabrication/04_manufacturing/procurement_cost_assumptions.csv",
+        "../../C7_Fabrication/04_manufacturing/full_system_cost_matrix.csv",
+        "requirements.json",
+        "quote_register.json",
+        "../../C7_Fabrication/01_parameters/master.json"
+      ],
+      "limits": "Mixed retail/plan arithmetic is not complete cash quote or a guaranteed budget lower bound."
+    },
+    {
+      "id": "S11",
+      "claim": "C7 P007/P008 냉간 밀봉 스텁 보존, 별도 열간 인터페이스",
+      "evidence": [
+        "../../C8_Fuel_Injector/05_selection/C7_RETROFIT_CHANGE_PLAN_KO.md",
+        "../../C7_Fabrication/01_parameters/master.json",
+        "requirements.json"
+      ],
+      "limits": "No new hot injector nozzle/thread/location or temperature qualification inferred."
+    },
+    {
+      "id": "S12",
+      "claim": "Bullfinch/AMAL 실제 LPG 대안의 가격·원래 버너 유량은 bare-jet 엔진 승인이 아님",
+      "evidence": [
+        "../01_injector_catalog/fuel_burner_alternatives.json",
+        "../01_injector_catalog/SOURCE_LEDGER.json"
+      ],
+      "limits": "Bore mm and standalone propane/backpressure/thermal interface data missing; cc label not converted to physical diameter."
+    },
+    {
+      "id": "S13",
+      "claim": "독립 수치·원시 장부 PASS와 원래 B20/전범위 피복 FAIL을 분리하여 유지",
+      "evidence": [
+        "../06_independent/REPORT_KO.md",
+        "../06_independent/verification.json",
+        "../06_independent/raw/catalog_source_audit_r1.json",
+        "../06_independent/raw/hardware_lineage_audit_r3.json",
+        "../06_independent/raw/tank_campaign_audit.json",
+        "../06_independent/raw/coupled_campaign_audit.json",
+        "../06_independent/raw/supplement_audit_r1.json",
+        "../06_independent/raw/targeted_supply_audit.json",
+        "../06_independent/raw/run_lineage_audit_r5.json"
+      ],
+      "limits": "Independent algorithms and bookkeeping share HEOS/source data; no actualC7optimum,600ssupply,physicalhotassembly or completebudget validation."
+    }
+  ]
+}

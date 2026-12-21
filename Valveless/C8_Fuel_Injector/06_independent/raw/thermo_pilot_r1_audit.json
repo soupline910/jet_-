@@ -1,0 +1,310 @@
+{
+  "schema": "C8_independent_thermo_audit_v1",
+  "observed_utc": "2026-10-30T09:35:32.798904+00:00",
+  "algorithm": "explicit NASA7; element atom counts; ideal-gas chemical-potential projection; optional independent elemental-potential least-squares HP",
+  "dependencies": "No primary Python modules imported. Shared NASA coefficients, raw model set and CoolProp bridge snapshots; NumPy/SciPy are shared numerical dependencies. This is not property-model-independent validation.",
+  "input_hashes": {
+    "03_thermochemistry/results/pilot_r1/inputs_frozen_copy.json": "3c63ce28d878a3e3ed4161e06b4aedeb81ad4c27769915698d19c66a81a503e2",
+    "03_thermochemistry/results/pilot_r1/gates_frozen_copy.json": "8dbfd0e9eff258db54e74d32f80322ea03710c84d9ff281c00acf0f110e897a1",
+    "03_thermochemistry/results/pilot_r1/models_metadata.json": "c8f3c8a49341f12550eb8b5e6729d574d61acc21c232b0e17980f277438f11dc",
+    "03_thermochemistry/results/pilot_r1/fuel_properties.json": "fe63a8a3e4b87fbfdebc5de8d5b0631cb97583116d3fc64d205ca7572aa7decc",
+    "03_thermochemistry/results/pilot_r1/equilibrium_states.jsonl": "466f19514fd97f6daf34e20e64c041389cc0a6cd22b0d0b74c6423f185a284e2",
+    "06_independent/gates.json": "0ab5ff54d9d84bc22f6c9b377fe911d2e4c6ab4bec1f3ecff064f8ad489fcb1d",
+    "06_independent/review_thermochemistry.py": "94567a391c60cf69258141ca374348831543669f21cbfbab7761cc43635f45d7",
+    "06_independent/independent_algorithms.py": "94179e2c36d859764f9effae2671beec81599be19ad92ceba08effe44f772ad6"
+  },
+  "state_count": 25,
+  "maxima": {
+    "mass_fraction_sum_error": {
+      "value": 4.440892098500626e-16,
+      "limit": 1e-10,
+      "state_id": "n_dodecane__phi1__Ta300__P100000__all_gas_ideal__base"
+    },
+    "reactant_mass_fraction_error": {
+      "value": 1.1102230246251565e-16,
+      "limit": 1e-10,
+      "state_id": "propane__phi1__Ta300__P100000__phase_correct__base"
+    },
+    "mole_mass_conversion_error": {
+      "value": 2.220446049250313e-16,
+      "limit": 1e-10,
+      "state_id": "propane__phi1__Ta300__P100000__phase_correct__base"
+    },
+    "atomic_inventory_kmol_kg_error": {
+      "value": 6.906097221870411e-12,
+      "limit": 1e-09,
+      "state_id": "propane__phi1__Ta300__P100000__phase_correct__expanded_species"
+    },
+    "NASA_enthalpy_vs_record_J_kg": {
+      "value": 1.0331859812140465e-09,
+      "limit": 1e-05,
+      "state_id": "n_dodecane__phi1__Ta300__P100000__phase_correct__expanded_species"
+    },
+    "NASA_cp_vs_record_relative": {
+      "value": 6.001620280043925e-16,
+      "limit": 1e-10,
+      "state_id": "methane__phi1__Ta300__P100000__phase_correct__tight_rtol_1e-11"
+    },
+    "inlet_enthalpy_vs_record_J_kg": {
+      "value": 1.1641532182693481e-10,
+      "limit": 1e-05,
+      "state_id": "ethanol__phi1__Ta300__P100000__phase_correct__base"
+    },
+    "HP_energy_scaled": {
+      "value": 2.6217508129775525e-09,
+      "limit": 1e-07,
+      "state_id": "methane__phi1__Ta300__P100000__phase_correct__tight_rtol_1e-11"
+    },
+    "ideal_density_relative": {
+      "value": 5.618039062865705e-16,
+      "limit": 1e-10,
+      "state_id": "methane__phi1__Ta300__P100000__phase_correct__expanded_species"
+    },
+    "stationarity_projection": {
+      "value": 9.16067932621445e-09,
+      "limit": 1e-05,
+      "state_id": "methane__phi1__Ta300__P100000__phase_correct__vcs_solver"
+    },
+    "phase_bridge_J_kg": {
+      "value": 0.0,
+      "limit": 1e-07,
+      "state_id": "propane"
+    },
+    "LHV_MJ_kg": {
+      "value": 7.105427357601002e-15,
+      "limit": 1e-10,
+      "state_id": "n_dodecane"
+    },
+    "HHV_MJ_kg": {
+      "value": 1.4210854715202004e-14,
+      "limit": 1e-10,
+      "state_id": "n_dodecane"
+    },
+    "stoichiometric_AFR": {
+      "value": 0.0,
+      "limit": 1e-10,
+      "state_id": "propane"
+    }
+  },
+  "fuel_reconstructions": [
+    {
+      "fuel_id": "propane",
+      "independent_LHV_MJ_kg": 46.33185276409546,
+      "independent_HHV_MJ_kg": 50.31717659959845,
+      "independent_AFR": 15.571426627661744,
+      "independent_phase_bridge_J_kg": 0.0
+    },
+    {
+      "fuel_id": "n_butane",
+      "independent_LHV_MJ_kg": 45.718038905672586,
+      "independent_HHV_MJ_kg": 49.49747651264594,
+      "independent_AFR": 15.357669121189183,
+      "independent_phase_bridge_J_kg": 0.0
+    },
+    {
+      "fuel_id": "ethanol",
+      "independent_LHV_MJ_kg": 26.809984702947286,
+      "independent_HHV_MJ_kg": 29.671032671877185,
+      "independent_AFR": 8.942931689422386,
+      "independent_phase_bridge_J_kg": -920178.3448421129
+    },
+    {
+      "fuel_id": "n_dodecane",
+      "independent_LHV_MJ_kg": 44.10402556740998,
+      "independent_HHV_MJ_kg": 47.457070546957176,
+      "independent_AFR": 14.91497499119408,
+      "independent_phase_bridge_J_kg": -360281.7945429327
+    },
+    {
+      "fuel_id": "methane",
+      "independent_LHV_MJ_kg": 50.02425791504171,
+      "independent_HHV_MJ_kg": 55.501438778165046,
+      "independent_AFR": 17.120319142305053,
+      "independent_phase_bridge_J_kg": 0.0
+    }
+  ],
+  "state_reconstructions": [
+    {
+      "state_id": "propane__phi1__Ta300__P100000__phase_correct__base",
+      "NASA_h_J_kg": -141304.34446574992,
+      "independent_inlet_h_J_kg": -141304.3446299713,
+      "atom_inventory_max_error_kmol_kg": 1.7178775763015963e-12,
+      "stationarity_projection": 1.0045653198176296e-10
+    },
+    {
+      "state_id": "propane__phi1__Ta300__P100000__all_gas_ideal__base",
+      "NASA_h_J_kg": -141304.34446574992,
+      "independent_inlet_h_J_kg": -141304.3446299713,
+      "atom_inventory_max_error_kmol_kg": 1.7178775763015963e-12,
+      "stationarity_projection": 1.0045653198176296e-10
+    },
+    {
+      "state_id": "n_butane__phi1__Ta300__P100000__phase_correct__base",
+      "NASA_h_J_kg": -130353.03342005976,
+      "independent_inlet_h_J_kg": -130353.03366978516,
+      "atom_inventory_max_error_kmol_kg": 1.7144688446713019e-12,
+      "stationarity_projection": 9.93054527498316e-11
+    },
+    {
+      "state_id": "n_butane__phi1__Ta300__P100000__all_gas_ideal__base",
+      "NASA_h_J_kg": -130353.03342005976,
+      "independent_inlet_h_J_kg": -130353.03366978516,
+      "atom_inventory_max_error_kmol_kg": 1.7144688446713019e-12,
+      "stationarity_projection": 9.93054527498316e-11
+    },
+    {
+      "state_id": "ethanol__phi1__Ta300__P100000__phase_correct__base",
+      "NASA_h_J_kg": -603518.9171819835,
+      "independent_inlet_h_J_kg": -603518.9173139114,
+      "atom_inventory_max_error_kmol_kg": 7.254214590135533e-13,
+      "stationarity_projection": 4.4217074446351035e-11
+    },
+    {
+      "state_id": "ethanol__phi1__Ta300__P100000__all_gas_ideal__base",
+      "NASA_h_J_kg": -510972.93861107924,
+      "independent_inlet_h_J_kg": -510972.93856389856,
+      "atom_inventory_max_error_kmol_kg": 1.3548832195064975e-12,
+      "stationarity_projection": 8.098766102193622e-11
+    },
+    {
+      "state_id": "n_dodecane__phi1__Ta300__P100000__phase_correct__base",
+      "NASA_h_J_kg": -128276.59055857031,
+      "independent_inlet_h_J_kg": -128276.59077271768,
+      "atom_inventory_max_error_kmol_kg": 1.3825104255849041e-12,
+      "stationarity_projection": 5.702815997210564e-11
+    },
+    {
+      "state_id": "n_dodecane__phi1__Ta300__P100000__all_gas_ideal__base",
+      "NASA_h_J_kg": -105638.67874230746,
+      "independent_inlet_h_J_kg": -105638.67932502266,
+      "atom_inventory_max_error_kmol_kg": 1.454255119104353e-12,
+      "stationarity_projection": 5.658762347593438e-11
+    },
+    {
+      "state_id": "methane__phi1__Ta300__P100000__phase_correct__base",
+      "NASA_h_J_kg": -254621.56814743378,
+      "independent_inlet_h_J_kg": -254621.57075690586,
+      "atom_inventory_max_error_kmol_kg": 9.400188960562161e-13,
+      "stationarity_projection": 4.767031214214512e-11
+    },
+    {
+      "state_id": "methane__phi1__Ta300__P100000__all_gas_ideal__base",
+      "NASA_h_J_kg": -254621.56814743378,
+      "independent_inlet_h_J_kg": -254621.57075690586,
+      "atom_inventory_max_error_kmol_kg": 9.400188960562161e-13,
+      "stationarity_projection": 4.767031214214512e-11
+    },
+    {
+      "state_id": "propane__phi1__Ta300__P100000__phase_correct__tight_rtol_1e-11",
+      "NASA_h_J_kg": -141304.34438894686,
+      "independent_inlet_h_J_kg": -141304.3446299713,
+      "atom_inventory_max_error_kmol_kg": 1.7178567596198846e-12,
+      "stationarity_projection": 3.694822225952521e-13
+    },
+    {
+      "state_id": "propane__phi1__Ta300__P100000__phase_correct__expanded_species",
+      "NASA_h_J_kg": -141304.3444388234,
+      "independent_inlet_h_J_kg": -141304.34462997134,
+      "atom_inventory_max_error_kmol_kg": 6.906097221870411e-12,
+      "stationarity_projection": 7.394618251055363e-11
+    },
+    {
+      "state_id": "propane__phi1__Ta300__P100000__phase_correct__vcs_solver",
+      "NASA_h_J_kg": -141304.3444101005,
+      "independent_inlet_h_J_kg": -141304.3446299713,
+      "atom_inventory_max_error_kmol_kg": 1.3877787807814457e-17,
+      "stationarity_projection": 5.478881348608411e-09
+    },
+    {
+      "state_id": "n_butane__phi1__Ta300__P100000__phase_correct__tight_rtol_1e-11",
+      "NASA_h_J_kg": -130353.03333357422,
+      "independent_inlet_h_J_kg": -130353.03366978516,
+      "atom_inventory_max_error_kmol_kg": 1.7144723141182538e-12,
+      "stationarity_projection": 4.192202140984591e-13
+    },
+    {
+      "state_id": "n_butane__phi1__Ta300__P100000__phase_correct__expanded_species",
+      "NASA_h_J_kg": -130353.03338867967,
+      "independent_inlet_h_J_kg": -130353.03366978516,
+      "atom_inventory_max_error_kmol_kg": 6.827084036986619e-12,
+      "stationarity_projection": 7.069189678077237e-11
+    },
+    {
+      "state_id": "n_butane__phi1__Ta300__P100000__phase_correct__vcs_solver",
+      "NASA_h_J_kg": -130353.03342907103,
+      "independent_inlet_h_J_kg": -130353.03366978516,
+      "atom_inventory_max_error_kmol_kg": 2.7755575615628914e-17,
+      "stationarity_projection": 8.043702592885893e-09
+    },
+    {
+      "state_id": "ethanol__phi1__Ta300__P100000__phase_correct__tight_rtol_1e-11",
+      "NASA_h_J_kg": -603518.9169792109,
+      "independent_inlet_h_J_kg": -603518.9173139114,
+      "atom_inventory_max_error_kmol_kg": 7.254249284605052e-13,
+      "stationarity_projection": 7.744915819785092e-13
+    },
+    {
+      "state_id": "ethanol__phi1__Ta300__P100000__phase_correct__expanded_species",
+      "NASA_h_J_kg": -603518.9171436063,
+      "independent_inlet_h_J_kg": -603518.9173139114,
+      "atom_inventory_max_error_kmol_kg": 4.413839085892768e-12,
+      "stationarity_projection": 9.79127889877418e-12
+    },
+    {
+      "state_id": "ethanol__phi1__Ta300__P100000__phase_correct__vcs_solver",
+      "NASA_h_J_kg": -603518.9173464663,
+      "independent_inlet_h_J_kg": -603518.9173139114,
+      "atom_inventory_max_error_kmol_kg": 2.7755575615628914e-17,
+      "stationarity_projection": 6.544198072333529e-09
+    },
+    {
+      "state_id": "n_dodecane__phi1__Ta300__P100000__phase_correct__tight_rtol_1e-11",
+      "NASA_h_J_kg": -128276.59049796953,
+      "independent_inlet_h_J_kg": -128276.59077271768,
+      "atom_inventory_max_error_kmol_kg": 1.382515629755332e-12,
+      "stationarity_projection": 1.7053025658242404e-13
+    },
+    {
+      "state_id": "n_dodecane__phi1__Ta300__P100000__phase_correct__expanded_species",
+      "NASA_h_J_kg": -128276.59055337118,
+      "independent_inlet_h_J_kg": -128276.59077271768,
+      "atom_inventory_max_error_kmol_kg": 6.5149465683367325e-12,
+      "stationarity_projection": 5.852740514455945e-11
+    },
+    {
+      "state_id": "n_dodecane__phi1__Ta300__P100000__phase_correct__vcs_solver",
+      "NASA_h_J_kg": -128276.59044820731,
+      "independent_inlet_h_J_kg": -128276.59077271768,
+      "atom_inventory_max_error_kmol_kg": 1.3877787807814457e-17,
+      "stationarity_projection": 4.595882785451977e-09
+    },
+    {
+      "state_id": "methane__phi1__Ta300__P100000__phase_correct__tight_rtol_1e-11",
+      "NASA_h_J_kg": -254621.56813515504,
+      "independent_inlet_h_J_kg": -254621.57075690586,
+      "atom_inventory_max_error_kmol_kg": 9.400067529918843e-13,
+      "stationarity_projection": 1.6697754290362354e-12
+    },
+    {
+      "state_id": "methane__phi1__Ta300__P100000__phase_correct__expanded_species",
+      "NASA_h_J_kg": -254621.56814153967,
+      "independent_inlet_h_J_kg": -254621.57075690586,
+      "atom_inventory_max_error_kmol_kg": 4.75159495083588e-12,
+      "stationarity_projection": 3.7985614653734956e-11
+    },
+    {
+      "state_id": "methane__phi1__Ta300__P100000__phase_correct__vcs_solver",
+      "NASA_h_J_kg": -254621.5683273148,
+      "independent_inlet_h_J_kg": -254621.57075690586,
+      "atom_inventory_max_error_kmol_kg": 2.7755575615628914e-17,
+      "stationarity_projection": 9.16067932621445e-09
+    }
+  ],
+  "separate_HP_reproductions": [],
+  "primary_run_complete": true,
+  "primary_completion_and_count_match": true,
+  "raw_checkpoint_numerical_pass": true,
+  "failure_count": 0,
+  "failures": [],
+  "pass": true
+}

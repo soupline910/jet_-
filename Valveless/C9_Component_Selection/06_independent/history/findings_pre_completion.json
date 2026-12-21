@@ -1,0 +1,13 @@
+{
+  "schema": "c9-independent-findings-v1",
+  "findings": [
+    {"id":"C9-I01","severity":"major","issue":"Independent per-SKU curve validation and explicit standard/inlet air conditions required","status":"pre_run_requirement","disposition":"await catalog and primary inputs"},
+    {"id":"C9-I02","severity":"critical","issue":"Actual C7 optimum is not identifiable from missing fuel demand/backpressure/thermal observations","status":"known_scope_limit","disposition":"require explicit conditional screening and a demand-dependent choice counterexample"},
+    {"id":"C9-I03","severity":"major","issue":"Regulator maximum capacity does not establish an output-pressure versus-flow curve","status":"pre_run_requirement","disposition":"audit original conditions and separate assumed losses from product guarantees"},
+    {"id":"C9-I04","severity":"major","issue":"600 s actual vapor delivery cannot be certified without actual cylinder V/UA/fill/composition","status":"known_scope_limit","disposition":"verify scenario tank mass and internal-energy balances; retain actual performance unresolved"},
+    {"id":"C9-I05","severity":"major","issue":"Generic precision restrictor role cannot be transferred to a hot injector, flame arrester, or safety shutoff","status":"pre_run_requirement","disposition":"audit exact SKU fuel, temperature, pressure, connection and installation evidence"},
+    {"id":"C9-I06","severity":"major","issue":"Rigid two-phase storage energy must use discharged vapor enthalpy without subtracting latent heat twice","status":"pre_run_requirement","disposition":"inspect equations and independently integrate raw mass/energy"},
+    {"id":"C9-I07","severity":"major","issue":"Pressure stations, gauge/absolute conversion, and choke/reverse donor must be consistent","status":"pre_run_requirement","disposition":"independent Mach-form scalar and coupled-pressure checks"},
+    {"id":"C9-I08","severity":"minor","issue":"Numerical gates and frozen input/source hashes must precede campaign interpretation","status":"pre_run_requirement","disposition":"preserve independent gates, primary freeze receipts, failure history and source hash audit"}
+  ]
+}

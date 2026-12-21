@@ -1,0 +1,66 @@
+{
+  "metrics": {
+    "mass_balance_absolute_kg_max": 8.881784197001252e-16,
+    "dynamic_energy_closure_relative_max": 0.0002693781239946313,
+    "dynamic_energy_closure_absolute_J_max": 117.59885509585729,
+    "reference_shift_energy_closure_difference_J_max": 3.4924596548080444e-09,
+    "two_phase_volume_residual_relative_max": 2.4432725013757845e-16,
+    "minimum_total_thermal_capacity_J_K": 3101.2804340359767,
+    "saturation_interpolation_property_relative_max": 6.104268372863109e-10,
+    "saturation_thermodynamic_identity_relative_max": 3.773493166894658e-15,
+    "direct_HEOS_test_temperatures_count": 105
+  },
+  "author_numerical_gates": {
+    "status": "PASS",
+    "items": [
+      {
+        "name": "mass_balance_absolute_kg_max",
+        "value": 8.881784197001252e-16,
+        "bound": 1e-10,
+        "pass": true
+      },
+      {
+        "name": "dynamic_energy_closure_relative_max",
+        "value": 0.0002693781239946313,
+        "bound": 0.001,
+        "pass": true
+      },
+      {
+        "name": "reference_shift_energy_closure_difference_J_max",
+        "value": 3.4924596548080444e-09,
+        "bound": 1e-05,
+        "pass": true
+      },
+      {
+        "name": "two_phase_volume_residual_relative_max",
+        "value": 2.4432725013757845e-16,
+        "bound": 1e-09,
+        "pass": true
+      },
+      {
+        "name": "saturation_interpolation_property_relative_max",
+        "value": 6.104268372863109e-10,
+        "bound": 2e-05,
+        "pass": true
+      },
+      {
+        "name": "saturation_thermodynamic_identity_relative_max",
+        "value": 3.773493166894658e-15,
+        "bound": 1e-06,
+        "pass": true
+      },
+      {
+        "name": "positive_minimum_total_thermal_capacity",
+        "value": -3101.2804340359767,
+        "bound": 0,
+        "pass": true
+      }
+    ],
+    "not_validated": [
+      "actual cylinder600s performance",
+      "actual regulator droop/flow",
+      "commercial LPG composition",
+      "engine demand/combustion/thrust"
+    ]
+  }
+}

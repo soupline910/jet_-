@@ -1,0 +1,120 @@
+{
+  "metrics": {
+    "mass_balance_absolute_kg_max": 8.881784197001252e-16,
+    "dynamic_energy_closure_relative_max": 7.197385483637798e-05,
+    "dynamic_energy_closure_absolute_J_max": 31.776439988578204,
+    "reference_shift_energy_closure_difference_J_max": 4.190951585769653e-09,
+    "two_phase_volume_residual_relative_max": 2.8912057932946783e-16,
+    "minimum_total_thermal_capacity_J_K": 3109.775054978562,
+    "saturation_interpolation_property_relative_max": 6.104268372863109e-10,
+    "saturation_thermodynamic_identity_relative_max": 3.773493166894658e-15,
+    "direct_HEOS_test_temperatures_count": 105
+  },
+  "author_numerical_gates": {
+    "status": "PASS",
+    "items": [
+      {
+        "name": "mass_balance_absolute_kg_max",
+        "value": 8.881784197001252e-16,
+        "bound": 1e-10,
+        "pass": true
+      },
+      {
+        "name": "dynamic_energy_closure_relative_max",
+        "value": 7.197385483637798e-05,
+        "bound": 0.001,
+        "pass": true
+      },
+      {
+        "name": "reference_shift_energy_closure_difference_J_max",
+        "value": 4.190951585769653e-09,
+        "bound": 1e-05,
+        "pass": true
+      },
+      {
+        "name": "two_phase_volume_residual_relative_max",
+        "value": 2.8912057932946783e-16,
+        "bound": 1e-09,
+        "pass": true
+      },
+      {
+        "name": "saturation_interpolation_property_relative_max",
+        "value": 6.104268372863109e-10,
+        "bound": 2e-05,
+        "pass": true
+      },
+      {
+        "name": "saturation_thermodynamic_identity_relative_max",
+        "value": 3.773493166894658e-15,
+        "bound": 1e-06,
+        "pass": true
+      },
+      {
+        "name": "positive_minimum_total_thermal_capacity",
+        "value": -3109.775054978562,
+        "bound": 0,
+        "pass": true
+      },
+      {
+        "name": "2s_vs_1s_T_max_K",
+        "value": 0.17495378515587845,
+        "bound": 0.2,
+        "pass": true
+      },
+      {
+        "name": "2s_vs_1s_p_relative_max",
+        "value": 0.0007975692463414708,
+        "bound": 0.01,
+        "pass": true
+      },
+      {
+        "name": "2s_vs_1s_liquid_mass_over_initial_max",
+        "value": 6.886850011230667e-10,
+        "bound": 0.002,
+        "pass": true
+      },
+      {
+        "name": "2s_vs_1s_pressure_crossing_time_max_s",
+        "value": 0.43450227919456097,
+        "bound": 2.0,
+        "pass": true
+      },
+      {
+        "name": "propertygrid_T_max_K",
+        "value": 1.7861077594716335e-07,
+        "bound": 0.05,
+        "pass": true
+      },
+      {
+        "name": "propertygrid_p_relative_max",
+        "value": 5.63426907172316e-09,
+        "bound": 0.002,
+        "pass": true
+      },
+      {
+        "name": "capacity_bisection_bracket_width_g_s",
+        "value": 0.001220703125000444,
+        "bound": 0.002,
+        "pass": true
+      },
+      {
+        "name": "capacity_dt2_vs_dt1_absolute_g_s",
+        "value": 0.001220703125,
+        "bound": 0.01,
+        "pass": true
+      },
+      {
+        "name": "capacity_dt2_vs_dt1_relative",
+        "value": 0.0009560229445506694,
+        "bound": 0.02,
+        "pass": true
+      }
+    ],
+    "not_validated": [
+      "actual cylinder600s performance",
+      "actual regulator droop/flow",
+      "commercial LPG composition",
+      "engine demand/combustion/thrust"
+    ]
+  }
+}

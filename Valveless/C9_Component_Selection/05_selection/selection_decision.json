@@ -1,0 +1,465 @@
+{
+  "schema": "C9_exact_conditional_component_selection_v1",
+  "created_utc": "2026-10-30T10:36:56.258151+00:00",
+  "state": "CONDITIONAL_MINIMAL_COLD_CHARACTERIZATION_CORE_SELECTED_NOT_COMPLETE_TRAIN",
+  "selection_rules": "DECISION_RULE_KO.md",
+  "weighted_score_used": false,
+  "engine_mass_is_selection_objective": false,
+  "selected_cold_kit": {
+    "regulator_id": "R_GOK_0154216",
+    "regulator_exact_SKU": "GOK M50-V 01 542 16 / 0154216, manometer included",
+    "orifice_SKUs": [
+      "B-28-SS",
+      "B-39-SS",
+      "B-55-SS"
+    ],
+    "orifices": [
+      {
+        "sku": "B-28-SS",
+        "quantity": 1,
+        "bore_mm": 0.7112,
+        "bore_m": 0.0007111999999999999,
+        "role": "cold catalogue restrictor, not a hot injector"
+      },
+      {
+        "sku": "B-39-SS",
+        "quantity": 1,
+        "bore_mm": 0.9906,
+        "bore_m": 0.0009906,
+        "role": "cold catalogue restrictor, not a hot injector"
+      },
+      {
+        "sku": "B-55-SS",
+        "quantity": 1,
+        "bore_mm": 1.397,
+        "bore_m": 0.001397,
+        "role": "cold catalogue restrictor, not a hot injector"
+      }
+    ],
+    "pressure_range": {
+      "original_display_bar": [
+        0.5,
+        4.0
+      ],
+      "Pa_g_assumed": [
+        50000.0,
+        400000.0
+      ],
+      "Pa_abs_at_101325Pa_assumed": [
+        151325.0,
+        501325.0
+      ],
+      "manufacturer_gauge_reference_confirmed": false,
+      "actual_operating_setpoint_selected": false
+    },
+    "minimum_cylinder_pressure_Pa_abs_assumed_at_range_endpoints": [
+      301325.0,
+      651325.0
+    ],
+    "purpose": "Smallest exact-SKU subset retaining the qualified investigated catalogue union in the declared deterministic diagnostic scenario box; not an engine-optimal kit",
+    "additional_exact_quote_candidates": [
+      "Bürkert 6027 PO19 / article322103,24VDC NC G3/8female",
+      "GOK04 502 00 /0450200 hose ID6.3mm L1.5m G3/8LH union nuts"
+    ],
+    "supply_and_interface_release": "HOLD:actual cylinder/threads/seats/seals/filter/protection/metrology/thermal joint incomplete",
+    "GOK_headroom_pd_definition_verified": false,
+    "GOK_headroom_rule_in_frozen_model": "nominal setpoint+150kPa; loaded-vs-nominal pd definition unresolved; equals loaded outlet when droop=0"
+  },
+  "air_catalogue_reference": {
+    "pressure_psig": 50.0,
+    "pressure_Pa_g": 344737.8646584,
+    "role": "Per-SKU one-point calibration/heldout comparison reference only, not actual engine or regulator operating setting",
+    "standard_T_K": 294.26111111111106,
+    "standard_p_Pa_abs": 101352.9322095696
+  },
+  "diagnostic_selection_envelope": {
+    "original_g_s": [
+      0.15,
+      1.5
+    ],
+    "is_actual_C7_requirement": false,
+    "original_full_range_result": "FAIL",
+    "minimum_SKU_count_for_original_range": null,
+    "qualified_investigated_union_g_s": [
+      [
+        0.16025454288602367,
+        1.36941437206955
+      ]
+    ],
+    "minimum_SKU_count_for_same_qualified_union": 3,
+    "unique_minimum_SKU_subset": [
+      "B-28-SS",
+      "B-39-SS",
+      "B-55-SS"
+    ],
+    "all5_or_all4_purchase_recommended": false,
+    "uncovered_original_intervals_g_s": [
+      [
+        0.15,
+        0.16025454288602367
+      ],
+      [
+        1.36941437206955,
+        1.5
+      ]
+    ],
+    "source": "../04_system_simulation/results_r0/kit_selection.json",
+    "subset_check": "subset_coverage_check.json",
+    "uncovered_original_interval_endpoints": "First interval includes0.15 but excludes qualified minimum; second excludes qualified maximum but includes1.5."
+  },
+  "selected_conditioned_intervals": [
+    {
+      "regulator": "M50-V",
+      "sku": "B-28-SS",
+      "bore_mm": 0.7111999999999999,
+      "all_scenarios_valid": true,
+      "robust_min_g_s": 0.16025454288602367,
+      "robust_max_g_s": 0.3690814768511911,
+      "valid_scenarios": 72,
+      "meaning": "Recalibration/tunable-setting interval; not fixed-setting delivery guarantee",
+      "capacity_status": "nominal upper ceiling only"
+    },
+    {
+      "regulator": "M50-V",
+      "sku": "B-39-SS",
+      "bore_mm": 0.9905999999999999,
+      "all_scenarios_valid": true,
+      "robust_min_g_s": 0.3094585805080226,
+      "robust_max_g_s": 0.7206873205265899,
+      "valid_scenarios": 72,
+      "meaning": "Recalibration/tunable-setting interval; not fixed-setting delivery guarantee",
+      "capacity_status": "nominal upper ceiling only"
+    },
+    {
+      "regulator": "M50-V",
+      "sku": "B-55-SS",
+      "bore_mm": 1.397,
+      "all_scenarios_valid": true,
+      "robust_min_g_s": 0.6327669562666596,
+      "robust_max_g_s": 1.36941437206955,
+      "valid_scenarios": 72,
+      "meaning": "Recalibration/tunable-setting interval; not fixed-setting delivery guarantee",
+      "capacity_status": "nominal upper ceiling only"
+    }
+  ],
+  "conditioned_interval_meaning": "For each admitted uncertainty scenario a pressure can be recalibrated inside the regulator range. It does not mean one pressure fixes the same flow in every case or actual regulator/gas qualification.",
+  "assumed_model_box": {
+    "line_scenarios": [
+      "ID8mm_L0.5m_K0",
+      "ID6mm_L1m_K5",
+      "ID4mm_L2m_K15"
+    ],
+    "gas_at_293p15K": [
+      "purepropane",
+      "80mol%propane20mol%n-butane"
+    ],
+    "Cd_transfer_multipliers": [
+      0.9,
+      1.1
+    ],
+    "regulator_droop_fractions": [
+      0.0,
+      0.2
+    ],
+    "backpressure_amplitudes_over_101325Pa": [
+      0.0,
+      0.1,
+      0.3
+    ],
+    "probabilities_assigned": false,
+    "guaranteed_actual_tolerances": false,
+    "scenario_count_per_eligible_SKU": 72,
+    "sampling_interpretation": "72 explicitly sampled combinations only; no proof over every continuous point inside bounds"
+  },
+  "excluded_and_redundant": {
+    "B-20-SS": "Excluded by predeclared interpolation-heldout5% gate;7.0472% error retained; no actual part defect claimed",
+    "B-47-SS": "Qualified catalogue model but redundant for same finite union; three chosen SKUs retain union without this item"
+  },
+  "lower_initial_outlay_candidate": {
+    "regulator_exact_SKU": "Daekwang DK-305",
+    "orifice_exact_SKU": "O’Keefe B-28-SS",
+    "bore_mm": 0.7112,
+    "regulator_Pa_g_assumed": [
+      10000.0,
+      100000.0
+    ],
+    "conditioned_flow_interval_g_s": [
+      0.10503875118969806,
+      0.15648136062424636
+    ],
+    "capacity_status": "UNRESOLVED_NO_STANDARD_OR_ACTUAL_VOLUME_BASIS_FOR2000L/h",
+    "loaded_pressure_basis_and_thermal_rating_confirmed": false,
+    "nominal_0p15_g_s_a0p3_setpoint_Pa_g": 60935.2788251636,
+    "restriction_displayed_item_subtotal": 25.95,
+    "regulator_KRW_including_VAT_and_base_shipping_arithmetic": 46010,
+    "total_landed_KRW": null,
+    "all_other_required_functions_still_apply": true,
+    "borrowed_or_free_equipment_assumed": false
+  },
+  "nominal_nonidentifiability_counterexamples": [
+    {
+      "name": "Lower diagnostic demand with assumed30%backpressure amplitude",
+      "actual_C7_condition": false,
+      "demand_g_s": 0.15,
+      "backpressure_a": 0.3,
+      "candidate_regulator": "DK-305",
+      "candidate_orifice": "B-28-SS",
+      "minimum_setpoint_Pa_g_assumed": 60935.2788251636,
+      "scope": "Nominal hydraulic root only; DK loaded mass capacity and supply qualification still open"
+    },
+    {
+      "name": "Higher diagnostic demand with ambient backpressure",
+      "actual_C7_condition": false,
+      "demand_g_s": 1.5,
+      "backpressure_a": 0.0,
+      "candidate_regulator": "GOK01 542 16",
+      "candidate_orifice": "B-55-SS",
+      "minimum_setpoint_Pa_g_assumed": 296006.3568396015,
+      "DK305_B55_nominal_max_g_s": 0.7379853499061868,
+      "GOK_B28_nominal_max_g_s": 0.4884478412291052,
+      "scope": "Nominal hydraulic root;1.5g/s remains above the conditioned all-scenario union and is not guaranteed600s"
+    }
+  ],
+  "coupled_1p2g_s_example": {
+    "conditions": "purepropane293.15K,a0,baseID6mmL1mK5,droop0,Cd multiplier1;12L source/fill.5,T20,UA5,full-wall4.8kJ/K",
+    "B47_setpoint_Pa_g": 341741.51351372496,
+    "B55_setpoint_Pa_g": 219191.72997916862,
+    "B47_600s_state": "FAIL_EXACT_TARGET_PRESSURE",
+    "B55_600s_state": "CONDITIONAL_SOURCE_HEADROOM_PASS_AT0_DROOP_ONLY",
+    "source_scenario_is_actual_product_qualification": false,
+    "previous_coarse_grid_state": {
+      "B47": "FAIL_BY_COARSE_GRID_UPPER_BOUND",
+      "B55": "GRID_UNRESOLVED"
+    },
+    "targeted_outcomes": "coupled_supply_target_summary.json",
+    "named_hose_outcomes": [
+      {
+        "group_id": "GOK0450200_ID6p3mm_L1p5m_K5assumed_a0_droop0",
+        "sku": "B-47-SS",
+        "bore_mm": 1.1937999999999998,
+        "dt_s": 0.5,
+        "q_g_s": 1.2,
+        "outlet_setpoint_bar_g_assumed": 3.417436528553547,
+        "required_cylinder_bar_abs": 5.930686528553547,
+        "first_pressure_crossing_s": 393.0946486312464,
+        "conditional_600s_source_pass": false,
+        "last_model_time_s": 600.0,
+        "P600_bar_abs": 4.880218795570471,
+        "P600_margin_bar": -1.050467732983076,
+        "T600_K": 274.0764070993564,
+        "m0_kg": 3.1088355204639924,
+        "retailer_nominal_fuel_label_kg": 5.0,
+        "initial_mass_within_nominal_label": true,
+        "m600_kg": 2.388835520463992,
+        "ml600_kg": 2.3077458317368342,
+        "mv600_kg": 0.08108968872715791,
+        "commanded_600s_withdrawal_kg": 0.72,
+        "Qin600_J": 28569.035157418995,
+        "Hout600_J": 421988.2859416861,
+        "deltaU600_J": -393419.25078458217,
+        "pressure_root_source_row_line_1based": 183.0
+      },
+      {
+        "group_id": "GOK0450200_ID6p3mm_L1p5m_K5assumed_a0_droop0",
+        "sku": "B-55-SS",
+        "bore_mm": 1.397,
+        "dt_s": 0.5,
+        "q_g_s": 1.2,
+        "outlet_setpoint_bar_g_assumed": 2.1919458964280465,
+        "required_cylinder_bar_abs": 4.705195896428046,
+        "first_pressure_crossing_s": null,
+        "conditional_600s_source_pass": true,
+        "last_model_time_s": 600.0,
+        "P600_bar_abs": 4.880218795570471,
+        "P600_margin_bar": 0.17502289914242458,
+        "T600_K": 274.0764070993564,
+        "m0_kg": 3.1088355204639924,
+        "retailer_nominal_fuel_label_kg": 5.0,
+        "initial_mass_within_nominal_label": true,
+        "m600_kg": 2.388835520463992,
+        "ml600_kg": 2.3077458317368342,
+        "mv600_kg": 0.08108968872715791,
+        "commanded_600s_withdrawal_kg": 0.72,
+        "Qin600_J": 28569.035157418995,
+        "Hout600_J": 421988.2859416861,
+        "deltaU600_J": -393419.25078458217,
+        "pressure_root_source_row_line_1based": 135.0
+      }
+    ],
+    "B55_droop10percent_source_check": {
+      "same_prescribed_source_q_g_s": 1.2,
+      "nozzle_and_hose_T_K_assumed": 293.15,
+      "regulator_droop_fraction": 0.1,
+      "setpoint_Pa_g_assumed": 243549.544045461,
+      "required_cylinder_Pa_abs": 494874.544045461,
+      "same_source_P600_Pa_abs": 488021.8795570471,
+      "margin_Pa": -6852.664488413895,
+      "method": "Compare two pre-existing raw outputs; equal prescribed q gives same source trajectory. No new solver, source/nozzle temperature coupling or actual droop validation.",
+      "headroom_interpretation": "CONSERVATIVE_NOMINAL_SETPOINT_HEADROOM_ASSUMPTION_FROM_FROZEN04",
+      "pd_definition_verified": false,
+      "actual_hardware_failure_proven": false,
+      "conditional_600s_source_pass_under_nominal_setpoint_pd": false,
+      "loaded_outlet_pd_alternative": {
+        "p1_loaded_Pa_g_assumed": 219194.5896409149,
+        "required_cylinder_Pa_abs": 470519.5896409149,
+        "same_source_P600_Pa_abs": 488021.8795570471,
+        "margin_Pa": 17502.28991613217,
+        "conditional_600s_source_pass": true,
+        "assumption": "If manufacturerpdmeans loaded outlet instead of nominal setpoint; same required loadedpressure as zero-droop root, within solver tolerance"
+      },
+      "resolved_10percent_droop_hardware_pass": null
+    },
+    "source_nozzle_temperature_thermally_coupled": false,
+    "B55_droop10percent_hardware_result": "UNRESOLVED_PD_REFERENCE_AMBIGUITY",
+    "unique_source_trajectory_count": 1,
+    "pressure_threshold_count": 4
+  },
+  "actual_engine": {
+    "fuel_demand_kg_s": null,
+    "tip_pressure_trace": null,
+    "supply_setpoint_Pa_g": null,
+    "actual_fuel_composition": null,
+    "hot_tip_temperature_K": null,
+    "fuel_injector_hot_SKU": null
+  },
+  "cost": {
+    "selected_restrictor_quantity": 3,
+    "selected_restrictor_subtotal_displayed_dollars": 77.85,
+    "all5_restrictor_subtotal_displayed_dollars": 129.75,
+    "restrictor_only_saving_against5_displayed_dollars": 51.9,
+    "dollar_ISO_currency_confirmed": false,
+    "USD_is_reference_assumption": true,
+    "GOK_foreign_retail_EUR_including_GermanVAT_ex_shipping": 69.9,
+    "full_system_total_KRW": null,
+    "budget_500000_met": null,
+    "existing_user_fabrication_equipment": [
+      "TIG/argonwelder",
+      "lathe",
+      "sheetcutter"
+    ],
+    "additional_free_or_borrowed_equipment_assumed": false
+  },
+  "author04_all_required_gates_pass": false,
+  "author04_gate_failure_retained": "S03:B-20-SS constant and interpolation holdout fail; selected models meet their interpolation gate",
+  "independent_review_status": "CONDITIONAL_NUMERICAL_AND_RAW_LEDGER_AUDITS_PASS_SCOPE_FAILURES_RETAINED",
+  "hot_operating_release": false,
+  "physical_assembly_release": false,
+  "mission_600s_validated": false,
+  "single_actual_engine_optimum_identified": false,
+  "C7_modified": false,
+  "C7_capped_stub_repurposed": false,
+  "purchase_executed": false,
+  "decision_reversal_data": [
+    "Actual C7mass-flow and pressure/temperature/mixing/thrust map",
+    "Actual fuel composition/cylinder600sp-T-q and inlet margin",
+    "Qualified regulator loaded curve and pressure basis",
+    "Fully matched valve/hose/fitting/seat/seal and overpressure chain",
+    "Qualified separate hot injector/mount/thermal joint",
+    "Delivered complete cash quotes and actual new-equipment need"
+  ],
+  "calculation_evidence": [
+    "../04_system_simulation/results_r0/robust_intervals_GOK.csv",
+    "../04_system_simulation/results_r0/robust_intervals_DK305.csv",
+    "../04_system_simulation/results_r0/kit_selection.json",
+    "../04_system_simulation/results_r0/minimum_pressure_nominal.csv",
+    "../04_system_simulation/results_r0/inputs_frozen_copy.json",
+    "../04_system_simulation/results_r0/catalog_models.json",
+    "../04_system_simulation/results_r0/verification.json",
+    "../03_supply_limits/derived/capacity_600s_nominal_label_not_exceeded.csv",
+    "../03_supply_limits/results/campaign_r0/summary_dt1.csv",
+    "subset_coverage_check.json",
+    "nominal_root_rows.json",
+    "../04_system_simulation/hose_supplement_r0/named_hose_minimum_pressure.csv",
+    "../04_system_simulation/hose_supplement_r0/summary.json",
+    "named_hose_summary.json",
+    "coupled_supply_target_summary.json",
+    "../03_supply_limits/results/targeted_r0/outcomes_dt0p5.csv",
+    "../03_supply_limits/results/targeted_r0/inputs_frozen.json",
+    "../03_supply_limits/results/targeted_r0/checks.json",
+    "../02_supply_hardware/gok_pd_reference_addendum.json",
+    "../06_independent/REPORT_KO.md",
+    "../06_independent/verification.json",
+    "../06_independent/raw/catalog_source_audit_r1.json",
+    "../06_independent/raw/hardware_lineage_audit_r3.json",
+    "../06_independent/raw/tank_campaign_audit.json",
+    "../06_independent/raw/coupled_campaign_audit.json",
+    "../06_independent/raw/supplement_audit_r1.json",
+    "../06_independent/raw/targeted_supply_audit.json",
+    "../06_independent/raw/run_lineage_audit_r5.json"
+  ],
+  "named_hose_supplement": {
+    "schema": "C9_selection_named_hose_summary_v1",
+    "source": "../04_system_simulation/hose_supplement_r0/named_hose_minimum_pressure.csv",
+    "source_sha256": "6883c74f84d2c67e955d888e7bb60ecb8044b0a1034d3b57c81b154ea0e02712",
+    "rows_total": 192,
+    "interior_roots": 90,
+    "independent_verification": false,
+    "scope": "NamedGOK0450200geometry only;K,roughness,droop,fuelCd and backpressure remain assumptions; not actual engine settings",
+    "rows": [
+      {
+        "sku": "B-28-SS",
+        "diagnostic_demand_g_s": 0.25,
+        "a": 0.3,
+        "K": 5.0,
+        "setpoint_droop0_Pa_g": 153157.17862270243,
+        "setpoint_droop10percent_Pa_g": 170174.64291632563,
+        "all12_interior": true,
+        "min_setpoint_over12_Pa_g": 153122.24826896947,
+        "max_setpoint_over12_Pa_g": 170252.24994366802
+      },
+      {
+        "sku": "B-39-SS",
+        "diagnostic_demand_g_s": 0.5,
+        "a": 0.3,
+        "K": 5.0,
+        "setpoint_droop0_Pa_g": 163833.92211886175,
+        "setpoint_droop10percent_Pa_g": 182037.69124313132,
+        "all12_interior": true,
+        "min_setpoint_over12_Pa_g": 163699.78214969375,
+        "max_setpoint_over12_Pa_g": 182335.55400272075
+      },
+      {
+        "sku": "B-55-SS",
+        "diagnostic_demand_g_s": 1.0,
+        "a": 0.3,
+        "K": 5.0,
+        "setpoint_droop0_Pa_g": 167946.1199893186,
+        "setpoint_droop10percent_Pa_g": 186606.80000788052,
+        "all12_interior": true,
+        "min_setpoint_over12_Pa_g": 167417.05955689866,
+        "max_setpoint_over12_Pa_g": 187779.03302821997
+      },
+      {
+        "sku": "B-55-SS",
+        "diagnostic_demand_g_s": 1.2,
+        "a": 0.3,
+        "K": 5.0,
+        "setpoint_droop0_Pa_g": 219194.5896422264,
+        "setpoint_droop10percent_Pa_g": 243549.54404708685,
+        "all12_interior": true,
+        "min_setpoint_over12_Pa_g": 218554.53722229425,
+        "max_setpoint_over12_Pa_g": 244967.632491845
+      }
+    ],
+    "generic_union_replaced": false
+  },
+  "independent_numerical_and_raw_ledger_audits_pass": true,
+  "independent_evidence": [
+    {
+      "path": "../06_independent/REPORT_KO.md",
+      "sha256": "174da1381bd539566eecf9a3536b81c711647689f696409631fb36e81eef02d1"
+    },
+    {
+      "path": "../06_independent/verification.json",
+      "sha256": "0010446ce48cc2235f4770236a5103ef9a15f1b4138151cadc2c44106667ffd0"
+    }
+  ],
+  "independent_limits": {
+    "original_B20_model_gates": "FAIL_RETAINED",
+    "original_diagnostic_full_coverage": "FAIL_RETAINED",
+    "actual_C7_optimum": "NOT_IDENTIFIED",
+    "actual_600s_supply": "MISSING_INPUT",
+    "actual_hot_or_complete_assembly_release": false,
+    "HEOS_shared_between_algorithms": true
+  }
+}

@@ -1,0 +1,233 @@
+{
+  "schema": "C8_selection_asset_verification_v1",
+  "created_utc": "2026-10-30T09:45:05.000974+00:00",
+  "all_pass": true,
+  "checks": [
+    {
+      "id": "source_C7-M_hash",
+      "pass": true,
+      "detail": "Valveless/C7_Fabrication/01_parameters/master.json"
+    },
+    {
+      "id": "source_C7-R_hash",
+      "pass": true,
+      "detail": "Valveless/C7_Fabrication/REPORT_KO.md"
+    },
+    {
+      "id": "source_C7-C_hash",
+      "pass": true,
+      "detail": "Valveless/C7_Fabrication/04_manufacturing/procurement_cost_summary.json"
+    },
+    {
+      "id": "source_C7-F_hash",
+      "pass": true,
+      "detail": "Valveless/C7_Fabrication/04_manufacturing/full_system_cost_matrix.csv"
+    },
+    {
+      "id": "source_C7-B_hash",
+      "pass": true,
+      "detail": "Valveless/C7_Fabrication/05_systems/system_bom.csv"
+    },
+    {
+      "id": "source_C7-I_hash",
+      "pass": true,
+      "detail": "Valveless/C7_Fabrication/05_systems/input_requirements.csv"
+    },
+    {
+      "id": "source_C7-S_hash",
+      "pass": true,
+      "detail": "Valveless/C7_Fabrication/05_systems/complete_system_components.json"
+    },
+    {
+      "id": "source_C7-L_hash",
+      "pass": true,
+      "detail": "Valveless/C7_Fabrication/05_systems/load_and_budget_contract.json"
+    },
+    {
+      "id": "C7_baseline_master.json",
+      "pass": true,
+      "detail": "Valveless/C7_Fabrication/01_parameters/master.json"
+    },
+    {
+      "id": "C7_baseline_REPORT_KO.md",
+      "pass": true,
+      "detail": "Valveless/C7_Fabrication/REPORT_KO.md"
+    },
+    {
+      "id": "C7_baseline_ARTIFACT_MANIFEST.json",
+      "pass": true,
+      "detail": "Valveless/C7_Fabrication/07_release/ARTIFACT_MANIFEST.json"
+    },
+    {
+      "id": "C7_baseline_C7_Valveless_R1_Review_Package.zip",
+      "pass": true,
+      "detail": "Valveless/C7_Fabrication/07_release/C7_Valveless_R1_Review_Package.zip"
+    },
+    {
+      "id": "procurement_scope_22_rows",
+      "pass": true,
+      "detail": 22
+    },
+    {
+      "id": "procurement_unknowns_preserved",
+      "pass": true,
+      "detail": [
+        "manufacturer",
+        "exact_SKU",
+        "actual_orifice_m",
+        "actual_supply_setpoint_Pa_abs",
+        "unit_price_KRW",
+        "price_evidence",
+        "ownership_or_rental_status"
+      ]
+    },
+    {
+      "id": "full_cost_not_zero",
+      "pass": true,
+      "detail": "unknown full-system affordability"
+    },
+    {
+      "id": "500k_partial_body_arithmetic",
+      "pass": true,
+      "detail": {
+        "target_KRW": 500000,
+        "hard_maximum_KRW": null,
+        "body_planning_incl_assumed10pctVAT_KRW": [
+          380996.00000000006,
+          1007490.0000000001
+        ],
+        "body_is_vendor_quote": false,
+        "planning_remainder_after_low_body_KRW": 119004,
+        "planning_overrun_at_high_body_KRW": 507490,
+        "full_system_cost_KRW": null,
+        "target_met": null,
+        "unpriced_is_zero": false
+      }
+    },
+    {
+      "id": "csv_json_row_identity",
+      "pass": true,
+      "detail": [
+        "P01",
+        "P02",
+        "P03",
+        "P04",
+        "P05",
+        "P06",
+        "P07",
+        "P08",
+        "P09",
+        "P10",
+        "P11",
+        "P12",
+        "P13",
+        "P14",
+        "P15",
+        "P16",
+        "P17",
+        "P18",
+        "P19",
+        "P20",
+        "P21",
+        "P22"
+      ]
+    },
+    {
+      "id": "csv_price_unknown_empty",
+      "pass": true,
+      "detail": "CSV empty means JSON null, not zero"
+    },
+    {
+      "id": "criteria_before_result_review_declared",
+      "pass": true,
+      "detail": "2026-10-30T09:23:20.118244+00:00"
+    },
+    {
+      "id": "architecture.svg_actual_xml",
+      "pass": true,
+      "detail": {
+        "text_nodes": 64
+      }
+    },
+    {
+      "id": "architecture_KO.svg_actual_xml",
+      "pass": true,
+      "detail": {
+        "text_nodes": 64
+      }
+    },
+    {
+      "id": "KO_font_declared",
+      "pass": true,
+      "detail": "Noto Sans CJK KR available in managed image"
+    },
+    {
+      "id": "KO_and_EN_rendered",
+      "pass": true,
+      "detail": "PNG renders were viewed by author"
+    },
+    {
+      "id": "decision_unknown_parts_and_operating_values",
+      "pass": true,
+      "detail": "Architecture choice does not invent missing operating inputs"
+    },
+    {
+      "id": "no_physical_engine_pass",
+      "pass": true,
+      "detail": "No C7 modification or engine-performance claim"
+    },
+    {
+      "id": "claim_map_actual_files_and_hashes",
+      "pass": true,
+      "detail": {
+        "claims": 12,
+        "file_references": 20
+      }
+    },
+    {
+      "id": "snapshot_actual_file_hashes",
+      "pass": true,
+      "detail": 21
+    },
+    {
+      "id": "review_status_consistent",
+      "pass": true,
+      "detail": "passed"
+    },
+    {
+      "id": "actual_independent_review_pass_and_hash",
+      "pass": true,
+      "detail": [
+        {
+          "path": "06_independent/raw/thermo_campaign_audit.json",
+          "sha256": "2c54ce0fed8d4e2671833afe31fb1be7ae0e264ca6aef99be8748889d4073a68",
+          "explicit_pass": true
+        },
+        {
+          "path": "06_independent/raw/feed_campaign_audit.json",
+          "sha256": "99955ca6e6ca3737475304ca7eee8d01c446b11858d455894aa447cc5f52be22",
+          "explicit_pass": true
+        },
+        {
+          "path": "06_independent/raw/phase_mixture_audit.json",
+          "sha256": "d9f2b665e2fa9996ac75ab3befd39e3c5fd99e3f7762e4c03d4cff97233a377d",
+          "explicit_pass": true
+        },
+        {
+          "path": "06_independent/raw/source_audit_campaign.json",
+          "sha256": "30197087138a9f93b6d0d731a992a6cf22364714619f07a1ccae6c6f995a547a",
+          "explicit_pass": true
+        }
+      ]
+    },
+    {
+      "id": "criteria_predate_actual_campaign_completions",
+      "pass": true,
+      "detail": {
+        "thermo": "2026-10-30T09:38:05.189319+00:00",
+        "feed": "2026-10-30T09:37:15.248455+00:00"
+      }
+    }
+  ],
+  "verification_scope": "Read-only lineage, explicit procurement unknowns, budget arithmetic and diagram asset completeness; no physical system or engine performance qualification"
+}

@@ -1,0 +1,16 @@
+Traceback (most recent call last):
+  File "/workspace/rocket-planer/Valveless/C8_Fuel_Injector/03_thermochemistry/run_thermochemistry.py", line 546, in <module>
+    raise SystemExit(main())
+                     ^^^^^^
+  File "/workspace/rocket-planer/Valveless/C8_Fuel_Injector/03_thermochemistry/run_thermochemistry.py", line 497, in main
+    row = solve_state(fuel, phi, ta, pressure, "phase_correct", refs, models, inp, gates, variant)
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/workspace/rocket-planer/Valveless/C8_Fuel_Injector/03_thermochemistry/run_thermochemistry.py", line 317, in solve_state
+    gas.equilibrate("TP", solver=solver, rtol=rtol, max_steps=eq["max_steps"], max_iter=eq["max_iter"])
+  File "cantera/thermo.pyx", line 449, in cantera.thermo.ThermoPhase.equilibrate
+cantera._utils.CanteraError: 
+*******************************************************************************
+CanteraError thrown by MultiPhaseEquil::equilibrate:
+no convergence in 2000 iterations. Error = 645.4317740193594
+*******************************************************************************
+

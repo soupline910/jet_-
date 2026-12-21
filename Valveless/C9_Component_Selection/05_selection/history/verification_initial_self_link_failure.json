@@ -1,0 +1,1043 @@
+{
+  "schema": "C9_selection_integrity_verification_v1",
+  "checked_utc": "2026-10-30T10:49:36.406485+00:00",
+  "scope": "Decision/BOM/source/price/link consistency only; not hardware, hot operation or dynamic performance validation",
+  "checks": [
+    {
+      "name": "Exact selected SKUs are nonempty, unique and in the manufacturer-derived catalogue",
+      "pass": true,
+      "evidence": [
+        "B-28-SS",
+        "B-39-SS",
+        "B-55-SS"
+      ]
+    },
+    {
+      "name": "Selected bore matches exact-SKU catalogue: B-28-SS",
+      "pass": true,
+      "evidence": {
+        "sku": "B-28-SS",
+        "quantity": 1,
+        "bore_mm": 0.7112,
+        "bore_m": 0.0007111999999999999,
+        "role": "cold catalogue restrictor, not a hot injector"
+      }
+    },
+    {
+      "name": "Selected bore matches exact-SKU catalogue: B-39-SS",
+      "pass": true,
+      "evidence": {
+        "sku": "B-39-SS",
+        "quantity": 1,
+        "bore_mm": 0.9906,
+        "bore_m": 0.0009906,
+        "role": "cold catalogue restrictor, not a hot injector"
+      }
+    },
+    {
+      "name": "Selected bore matches exact-SKU catalogue: B-55-SS",
+      "pass": true,
+      "evidence": {
+        "sku": "B-55-SS",
+        "quantity": 1,
+        "bore_mm": 1.397,
+        "bore_m": 0.001397,
+        "role": "cold catalogue restrictor, not a hot injector"
+      }
+    },
+    {
+      "name": "Actual engine demand remains unmeasured",
+      "pass": true,
+      "evidence": {
+        "fuel_demand_kg_s": null,
+        "tip_pressure_trace": null,
+        "supply_setpoint_Pa_g": null,
+        "actual_fuel_composition": null,
+        "hot_tip_temperature_K": null,
+        "fuel_injector_hot_SKU": null
+      }
+    },
+    {
+      "name": "Engine operating pressure and hot release are not fabricated",
+      "pass": true,
+      "evidence": {
+        "actual_engine": {
+          "fuel_demand_kg_s": null,
+          "tip_pressure_trace": null,
+          "supply_setpoint_Pa_g": null,
+          "actual_fuel_composition": null,
+          "hot_tip_temperature_K": null,
+          "fuel_injector_hot_SKU": null
+        },
+        "hot_operating_release": false
+      }
+    },
+    {
+      "name": "Characterization envelope explicitly differs from engine requirement",
+      "pass": true,
+      "evidence": {
+        "original_g_s": [
+          0.15,
+          1.5
+        ],
+        "is_actual_C7_requirement": false,
+        "original_full_range_result": "FAIL",
+        "minimum_SKU_count_for_original_range": null,
+        "qualified_investigated_union_g_s": [
+          [
+            0.16025454288602367,
+            1.36941437206955
+          ]
+        ],
+        "minimum_SKU_count_for_same_qualified_union": 3,
+        "unique_minimum_SKU_subset": [
+          "B-28-SS",
+          "B-39-SS",
+          "B-55-SS"
+        ],
+        "all5_or_all4_purchase_recommended": false,
+        "uncovered_original_intervals_g_s": [
+          [
+            0.15,
+            0.16025454288602367
+          ],
+          [
+            1.36941437206955,
+            1.5
+          ]
+        ],
+        "source": "../04_system_simulation/results_r0/kit_selection.json",
+        "subset_check": "subset_coverage_check.json",
+        "uncovered_original_interval_endpoints": "First interval includes0.15 but excludes qualified minimum; second excludes qualified maximum but includes1.5."
+      }
+    },
+    {
+      "name": "Missing full cost is not zero or budget approval",
+      "pass": true,
+      "evidence": {
+        "selected_restrictor_quantity": 3,
+        "selected_restrictor_subtotal_displayed_dollars": 77.85,
+        "all5_restrictor_subtotal_displayed_dollars": 129.75,
+        "restrictor_only_saving_against5_displayed_dollars": 51.9,
+        "dollar_ISO_currency_confirmed": false,
+        "USD_is_reference_assumption": true,
+        "GOK_foreign_retail_EUR_including_GermanVAT_ex_shipping": 69.9,
+        "full_system_total_KRW": null,
+        "budget_500000_met": null,
+        "existing_user_fabrication_equipment": [
+          "TIG/argonwelder",
+          "lathe",
+          "sheetcutter"
+        ],
+        "additional_free_or_borrowed_equipment_assumed": false
+      }
+    },
+    {
+      "name": "No physical preservation/mission overclaim",
+      "pass": true,
+      "evidence": {
+        "C7_modified": false,
+        "C7_capped_stub_repurposed": false,
+        "mission_600s_validated": false
+      }
+    },
+    {
+      "name": "Original full diagnostic failure is preserved",
+      "pass": true,
+      "evidence": [
+        0.15,
+        1.5
+      ]
+    },
+    {
+      "name": "Selected three SKUs uniquely retain the original qualified union",
+      "pass": true,
+      "evidence": [
+        [
+          "B-28-SS",
+          "B-39-SS",
+          "B-55-SS"
+        ]
+      ]
+    },
+    {
+      "name": "72 cases are explicitly sampled combinations",
+      "pass": true,
+      "evidence": "72 explicitly sampled combinations only; no proof over every continuous point inside bounds"
+    },
+    {
+      "name": "Exact pressure source example retains B47 fail and conditional B55 pass",
+      "pass": true,
+      "evidence": [
+        {
+          "group_id": "GOK0450200_ID6p3mm_L1p5m_K5assumed_a0_droop0",
+          "sku": "B-47-SS",
+          "bore_mm": 1.1937999999999998,
+          "dt_s": 0.5,
+          "q_g_s": 1.2,
+          "outlet_setpoint_bar_g_assumed": 3.417436528553547,
+          "required_cylinder_bar_abs": 5.930686528553547,
+          "first_pressure_crossing_s": 393.0946486312464,
+          "conditional_600s_source_pass": false,
+          "last_model_time_s": 600.0,
+          "P600_bar_abs": 4.880218795570471,
+          "P600_margin_bar": -1.050467732983076,
+          "T600_K": 274.0764070993564,
+          "m0_kg": 3.1088355204639924,
+          "retailer_nominal_fuel_label_kg": 5.0,
+          "initial_mass_within_nominal_label": true,
+          "m600_kg": 2.388835520463992,
+          "ml600_kg": 2.3077458317368342,
+          "mv600_kg": 0.08108968872715791,
+          "commanded_600s_withdrawal_kg": 0.72,
+          "Qin600_J": 28569.035157418995,
+          "Hout600_J": 421988.2859416861,
+          "deltaU600_J": -393419.25078458217,
+          "pressure_root_source_row_line_1based": 183.0
+        },
+        {
+          "group_id": "GOK0450200_ID6p3mm_L1p5m_K5assumed_a0_droop0",
+          "sku": "B-55-SS",
+          "bore_mm": 1.397,
+          "dt_s": 0.5,
+          "q_g_s": 1.2,
+          "outlet_setpoint_bar_g_assumed": 2.1919458964280465,
+          "required_cylinder_bar_abs": 4.705195896428046,
+          "first_pressure_crossing_s": null,
+          "conditional_600s_source_pass": true,
+          "last_model_time_s": 600.0,
+          "P600_bar_abs": 4.880218795570471,
+          "P600_margin_bar": 0.17502289914242458,
+          "T600_K": 274.0764070993564,
+          "m0_kg": 3.1088355204639924,
+          "retailer_nominal_fuel_label_kg": 5.0,
+          "initial_mass_within_nominal_label": true,
+          "m600_kg": 2.388835520463992,
+          "ml600_kg": 2.3077458317368342,
+          "mv600_kg": 0.08108968872715791,
+          "commanded_600s_withdrawal_kg": 0.72,
+          "Qin600_J": 28569.035157418995,
+          "Hout600_J": 421988.2859416861,
+          "deltaU600_J": -393419.25078458217,
+          "pressure_root_source_row_line_1based": 135.0
+        }
+      ]
+    },
+    {
+      "name": "Targeted source margin arithmetic: generic_ID6mm_L1m_K5_a0_droop0/B-47-SS",
+      "pass": true,
+      "evidence": -1.0504463395667791
+    },
+    {
+      "name": "Targeted source margin arithmetic: generic_ID6mm_L1m_K5_a0_droop0/B-55-SS",
+      "pass": true,
+      "evidence": 0.17505149577878473
+    },
+    {
+      "name": "Targeted source margin arithmetic: GOK0450200_ID6p3mm_L1p5m_K5assumed_a0_droop0/B-47-SS",
+      "pass": true,
+      "evidence": -1.050467732983076
+    },
+    {
+      "name": "Targeted source margin arithmetic: GOK0450200_ID6p3mm_L1p5m_K5assumed_a0_droop0/B-55-SS",
+      "pass": true,
+      "evidence": 0.17502289914242458
+    },
+    {
+      "name": "Droop headroom ambiguity is not an actual hardware failure claim",
+      "pass": true,
+      "evidence": {
+        "same_prescribed_source_q_g_s": 1.2,
+        "nozzle_and_hose_T_K_assumed": 293.15,
+        "regulator_droop_fraction": 0.1,
+        "setpoint_Pa_g_assumed": 243549.544045461,
+        "required_cylinder_Pa_abs": 494874.544045461,
+        "same_source_P600_Pa_abs": 488021.8795570471,
+        "margin_Pa": -6852.664488413895,
+        "method": "Compare two pre-existing raw outputs; equal prescribed q gives same source trajectory. No new solver, source/nozzle temperature coupling or actual droop validation.",
+        "headroom_interpretation": "CONSERVATIVE_NOMINAL_SETPOINT_HEADROOM_ASSUMPTION_FROM_FROZEN04",
+        "pd_definition_verified": false,
+        "actual_hardware_failure_proven": false,
+        "conditional_600s_source_pass_under_nominal_setpoint_pd": false,
+        "loaded_outlet_pd_alternative": {
+          "p1_loaded_Pa_g_assumed": 219194.5896409149,
+          "required_cylinder_Pa_abs": 470519.5896409149,
+          "same_source_P600_Pa_abs": 488021.8795570471,
+          "margin_Pa": 17502.28991613217,
+          "conditional_600s_source_pass": true,
+          "assumption": "If manufacturerpdmeans loaded outlet instead of nominal setpoint; same required loadedpressure as zero-droop root, within solver tolerance"
+        },
+        "resolved_10percent_droop_hardware_pass": null
+      }
+    },
+    {
+      "name": "Named hose supplement retains192 conditional samples without replacing generic union",
+      "pass": true,
+      "evidence": "NamedGOK0450200geometry only;K,roughness,droop,fuelCd and backpressure remain assumptions; not actual engine settings"
+    },
+    {
+      "name": "BOM selected orifice subset matches decision",
+      "pass": true,
+      "evidence": [
+        "B-28-SS",
+        "B-39-SS",
+        "B-55-SS"
+      ]
+    },
+    {
+      "name": "BOM source hash: 01_injector_catalog/injector_catalog.json",
+      "pass": true,
+      "evidence": "01_injector_catalog/injector_catalog.json"
+    },
+    {
+      "name": "BOM source hash: 02_supply_hardware/regulator_candidates.json",
+      "pass": true,
+      "evidence": "02_supply_hardware/regulator_candidates.json"
+    },
+    {
+      "name": "BOM source hash: 02_supply_hardware/supply_bom_candidates.json",
+      "pass": true,
+      "evidence": "02_supply_hardware/supply_bom_candidates.json"
+    },
+    {
+      "name": "All 22 completed-engine functional/cost requirements preserved",
+      "pass": true,
+      "evidence": 22
+    },
+    {
+      "name": "No hidden zero cost or unproven ownership in requirements",
+      "pass": true,
+      "evidence": 22
+    },
+    {
+      "name": "No quote, RFQ or purchase claimed",
+      "pass": true,
+      "evidence": "Local displayed-price and planning register only"
+    },
+    {
+      "name": "Selected restrictor subtotal is exact catalogue arithmetic",
+      "pass": true,
+      "evidence": "77.85"
+    },
+    {
+      "name": "Partial plan/retail arithmetic is consistent",
+      "pass": true,
+      "evidence": {
+        "name": "C7 lowest plan + DK305 displayed price/VAT/base shipping + 3kg seller cylinder/VAT",
+        "C7_lowest_planning_KRW": 380996,
+        "DK305_arithmetic_KRW": 46010,
+        "3kg_cylinder_product_VAT_arithmetic_KRW": 65230,
+        "partial_arithmetic_KRW": 492236,
+        "remaining_to_500000_KRW": 7764,
+        "is_full_quote_or_lower_bound": false,
+        "excludes": [
+          "restrictor(s)",
+          "actual fuel charge",
+          "cylinder delivery",
+          "shutoff/filter/hose/fittings/seals/protection",
+          "metering/DAQ/calibration",
+          "new hot injector/mount and ignition/power",
+          "cart/thrust/site/rework"
+        ],
+        "use": "Budget tension illustration only; C7 is a plan and retail delivery/stock are not confirmed."
+      }
+    },
+    {
+      "name": "No unresolved report markers: README_KO.md",
+      "pass": true,
+      "evidence": "README_KO.md"
+    },
+    {
+      "name": "Local markdown link: README_KO.md → REPORT_KO.md",
+      "pass": true,
+      "evidence": "REPORT_KO.md"
+    },
+    {
+      "name": "Local markdown link: README_KO.md → DECISION_RULE_KO.md",
+      "pass": true,
+      "evidence": "DECISION_RULE_KO.md"
+    },
+    {
+      "name": "Local markdown link: README_KO.md → selection_decision.json",
+      "pass": true,
+      "evidence": "selection_decision.json"
+    },
+    {
+      "name": "Local markdown link: README_KO.md → kit_bom.csv",
+      "pass": true,
+      "evidence": "kit_bom.csv"
+    },
+    {
+      "name": "Local markdown link: README_KO.md → kit_bom.json",
+      "pass": true,
+      "evidence": "kit_bom.json"
+    },
+    {
+      "name": "Local markdown link: README_KO.md → requirements.csv",
+      "pass": true,
+      "evidence": "requirements.csv"
+    },
+    {
+      "name": "Local markdown link: README_KO.md → requirements.json",
+      "pass": true,
+      "evidence": "requirements.json"
+    },
+    {
+      "name": "Local markdown link: README_KO.md → quote_register.json",
+      "pass": true,
+      "evidence": "quote_register.json"
+    },
+    {
+      "name": "Local markdown link: README_KO.md → QUOTE_REQUEST_DRAFT_KO.md",
+      "pass": true,
+      "evidence": "QUOTE_REQUEST_DRAFT_KO.md"
+    },
+    {
+      "name": "Local markdown link: README_KO.md → architecture_KO.svg",
+      "pass": true,
+      "evidence": "architecture_KO.svg"
+    },
+    {
+      "name": "Local markdown link: README_KO.md → architecture_KO.png",
+      "pass": true,
+      "evidence": "architecture_KO.png"
+    },
+    {
+      "name": "Local markdown link: README_KO.md → source_to_claim_map.json",
+      "pass": true,
+      "evidence": "source_to_claim_map.json"
+    },
+    {
+      "name": "Local markdown link: README_KO.md → evidence_snapshot.json",
+      "pass": true,
+      "evidence": "evidence_snapshot.json"
+    },
+    {
+      "name": "Local markdown link: README_KO.md → verification.json",
+      "pass": false,
+      "evidence": "verification.json"
+    },
+    {
+      "name": "No unresolved report markers: QUOTE_REQUEST_DRAFT_KO.md",
+      "pass": true,
+      "evidence": "QUOTE_REQUEST_DRAFT_KO.md"
+    },
+    {
+      "name": "Local markdown link: QUOTE_REQUEST_DRAFT_KO.md → selection_decision.json",
+      "pass": true,
+      "evidence": "selection_decision.json"
+    },
+    {
+      "name": "Local markdown link: QUOTE_REQUEST_DRAFT_KO.md → requirements.csv",
+      "pass": true,
+      "evidence": "requirements.csv"
+    },
+    {
+      "name": "Local markdown link: QUOTE_REQUEST_DRAFT_KO.md → kit_bom.csv",
+      "pass": true,
+      "evidence": "kit_bom.csv"
+    },
+    {
+      "name": "No unresolved report markers: REPORT_KO.md",
+      "pass": true,
+      "evidence": "REPORT_KO.md"
+    },
+    {
+      "name": "Local markdown link: REPORT_KO.md → DECISION_RULE_KO.md",
+      "pass": true,
+      "evidence": "DECISION_RULE_KO.md"
+    },
+    {
+      "name": "Local markdown link: REPORT_KO.md → selection_decision.json",
+      "pass": true,
+      "evidence": "selection_decision.json"
+    },
+    {
+      "name": "Local markdown link: REPORT_KO.md → kit_bom.csv",
+      "pass": true,
+      "evidence": "kit_bom.csv"
+    },
+    {
+      "name": "Local markdown link: REPORT_KO.md → requirements.csv",
+      "pass": true,
+      "evidence": "requirements.csv"
+    },
+    {
+      "name": "Local markdown link: REPORT_KO.md → quote_register.json",
+      "pass": true,
+      "evidence": "quote_register.json"
+    },
+    {
+      "name": "Local markdown link: REPORT_KO.md → ../02_supply_hardware/regulator_candidates.json",
+      "pass": true,
+      "evidence": "../02_supply_hardware/regulator_candidates.json"
+    },
+    {
+      "name": "Local markdown link: REPORT_KO.md → ../04_system_simulation/results_r0/kit_selection.json",
+      "pass": true,
+      "evidence": "../04_system_simulation/results_r0/kit_selection.json"
+    },
+    {
+      "name": "Local markdown link: REPORT_KO.md → subset_coverage_check.json",
+      "pass": true,
+      "evidence": "subset_coverage_check.json"
+    },
+    {
+      "name": "Local markdown link: REPORT_KO.md → ../04_system_simulation/results_r0/verification.json",
+      "pass": true,
+      "evidence": "../04_system_simulation/results_r0/verification.json"
+    },
+    {
+      "name": "Local markdown link: REPORT_KO.md → nominal_root_rows.json",
+      "pass": true,
+      "evidence": "nominal_root_rows.json"
+    },
+    {
+      "name": "Local markdown link: REPORT_KO.md → ../04_system_simulation/results_r0/minimum_pressure_nominal.csv",
+      "pass": true,
+      "evidence": "../04_system_simulation/results_r0/minimum_pressure_nominal.csv"
+    },
+    {
+      "name": "Local markdown link: REPORT_KO.md → ../02_supply_hardware/GOK_PD_REFERENCE_ADDENDUM_KO.md",
+      "pass": true,
+      "evidence": "../02_supply_hardware/GOK_PD_REFERENCE_ADDENDUM_KO.md"
+    },
+    {
+      "name": "Local markdown link: REPORT_KO.md → coupled_supply_target_summary.json",
+      "pass": true,
+      "evidence": "coupled_supply_target_summary.json"
+    },
+    {
+      "name": "Local markdown link: REPORT_KO.md → ../03_supply_limits/results/targeted_r0/outcomes_dt0p5.csv",
+      "pass": true,
+      "evidence": "../03_supply_limits/results/targeted_r0/outcomes_dt0p5.csv"
+    },
+    {
+      "name": "Local markdown link: REPORT_KO.md → ../03_supply_limits/results/targeted_r0/inputs_frozen.json",
+      "pass": true,
+      "evidence": "../03_supply_limits/results/targeted_r0/inputs_frozen.json"
+    },
+    {
+      "name": "Local markdown link: REPORT_KO.md → ../03_supply_limits/results/targeted_r0/checks.json",
+      "pass": true,
+      "evidence": "../03_supply_limits/results/targeted_r0/checks.json"
+    },
+    {
+      "name": "Local markdown link: REPORT_KO.md → named_hose_summary.json",
+      "pass": true,
+      "evidence": "named_hose_summary.json"
+    },
+    {
+      "name": "Local markdown link: REPORT_KO.md → ../04_system_simulation/hose_supplement_r0/named_hose_minimum_pressure.csv",
+      "pass": true,
+      "evidence": "../04_system_simulation/hose_supplement_r0/named_hose_minimum_pressure.csv"
+    },
+    {
+      "name": "Local markdown link: REPORT_KO.md → ../04_system_simulation/hose_supplement_r0/summary.json",
+      "pass": true,
+      "evidence": "../04_system_simulation/hose_supplement_r0/summary.json"
+    },
+    {
+      "name": "Local markdown link: REPORT_KO.md → ../02_supply_hardware/pressure_handoff.json",
+      "pass": true,
+      "evidence": "../02_supply_hardware/pressure_handoff.json"
+    },
+    {
+      "name": "Local markdown link: REPORT_KO.md → architecture_KO.svg",
+      "pass": true,
+      "evidence": "architecture_KO.svg"
+    },
+    {
+      "name": "Local markdown link: REPORT_KO.md → supply_summary.json",
+      "pass": true,
+      "evidence": "supply_summary.json"
+    },
+    {
+      "name": "Local markdown link: REPORT_KO.md → ../03_supply_limits/derived/capacity_600s_nominal_label_not_exceeded.csv",
+      "pass": true,
+      "evidence": "../03_supply_limits/derived/capacity_600s_nominal_label_not_exceeded.csv"
+    },
+    {
+      "name": "Local markdown link: REPORT_KO.md → ../03_supply_limits/results/campaign_r0/summary_dt1.csv",
+      "pass": true,
+      "evidence": "../03_supply_limits/results/campaign_r0/summary_dt1.csv"
+    },
+    {
+      "name": "Local markdown link: REPORT_KO.md → quote_register.json",
+      "pass": true,
+      "evidence": "quote_register.json"
+    },
+    {
+      "name": "Local markdown link: REPORT_KO.md → ../01_injector_catalog/fuel_burner_alternatives.json",
+      "pass": true,
+      "evidence": "../01_injector_catalog/fuel_burner_alternatives.json"
+    },
+    {
+      "name": "Local markdown link: REPORT_KO.md → ../01_injector_catalog/injector_catalog.json",
+      "pass": true,
+      "evidence": "../01_injector_catalog/injector_catalog.json"
+    },
+    {
+      "name": "Local markdown link: REPORT_KO.md → ../01_injector_catalog/air_curves.csv",
+      "pass": true,
+      "evidence": "../01_injector_catalog/air_curves.csv"
+    },
+    {
+      "name": "Local markdown link: REPORT_KO.md → ../01_injector_catalog/SOURCE_LEDGER.json",
+      "pass": true,
+      "evidence": "../01_injector_catalog/SOURCE_LEDGER.json"
+    },
+    {
+      "name": "Local markdown link: REPORT_KO.md → ../02_supply_hardware/REPORT_KO.md",
+      "pass": true,
+      "evidence": "../02_supply_hardware/REPORT_KO.md"
+    },
+    {
+      "name": "Local markdown link: REPORT_KO.md → ../03_supply_limits/REPORT_KO.md",
+      "pass": true,
+      "evidence": "../03_supply_limits/REPORT_KO.md"
+    },
+    {
+      "name": "Local markdown link: REPORT_KO.md → ../04_system_simulation/REPORT_KO.md",
+      "pass": true,
+      "evidence": "../04_system_simulation/REPORT_KO.md"
+    },
+    {
+      "name": "Local markdown link: REPORT_KO.md → source_to_claim_map.json",
+      "pass": true,
+      "evidence": "source_to_claim_map.json"
+    },
+    {
+      "name": "Local markdown link: REPORT_KO.md → evidence_snapshot.json",
+      "pass": true,
+      "evidence": "evidence_snapshot.json"
+    },
+    {
+      "name": "Local markdown link: REPORT_KO.md → ../06_independent/",
+      "pass": true,
+      "evidence": "../06_independent/"
+    },
+    {
+      "name": "No unresolved report markers: DECISION_RULE_KO.md",
+      "pass": true,
+      "evidence": "DECISION_RULE_KO.md"
+    },
+    {
+      "name": "Claim evidence exists: S01 → ../01_injector_catalog/injector_catalog.json",
+      "pass": true,
+      "evidence": "../01_injector_catalog/injector_catalog.json"
+    },
+    {
+      "name": "Claim evidence exists: S01 → ../01_injector_catalog/air_curves.csv",
+      "pass": true,
+      "evidence": "../01_injector_catalog/air_curves.csv"
+    },
+    {
+      "name": "Claim evidence exists: S01 → ../01_injector_catalog/SOURCE_LEDGER.json",
+      "pass": true,
+      "evidence": "../01_injector_catalog/SOURCE_LEDGER.json"
+    },
+    {
+      "name": "Claim evidence exists: S02 → ../01_injector_catalog/injector_catalog.json",
+      "pass": true,
+      "evidence": "../01_injector_catalog/injector_catalog.json"
+    },
+    {
+      "name": "Claim evidence exists: S03 → ../01_injector_catalog/injector_catalog.json",
+      "pass": true,
+      "evidence": "../01_injector_catalog/injector_catalog.json"
+    },
+    {
+      "name": "Claim evidence exists: S03 → quote_register.json",
+      "pass": true,
+      "evidence": "quote_register.json"
+    },
+    {
+      "name": "Claim evidence exists: S04 → ../02_supply_hardware/regulator_candidates.json",
+      "pass": true,
+      "evidence": "../02_supply_hardware/regulator_candidates.json"
+    },
+    {
+      "name": "Claim evidence exists: S04 → ../02_supply_hardware/source_ledger.json",
+      "pass": true,
+      "evidence": "../02_supply_hardware/source_ledger.json"
+    },
+    {
+      "name": "Claim evidence exists: S05 → ../02_supply_hardware/pressure_handoff.json",
+      "pass": true,
+      "evidence": "../02_supply_hardware/pressure_handoff.json"
+    },
+    {
+      "name": "Claim evidence exists: S05 → ../02_supply_hardware/regulator_candidates.json",
+      "pass": true,
+      "evidence": "../02_supply_hardware/regulator_candidates.json"
+    },
+    {
+      "name": "Claim evidence exists: S05 → ../02_supply_hardware/GOK_PD_REFERENCE_ADDENDUM_KO.md",
+      "pass": true,
+      "evidence": "../02_supply_hardware/GOK_PD_REFERENCE_ADDENDUM_KO.md"
+    },
+    {
+      "name": "Claim evidence exists: S05 → ../02_supply_hardware/gok_pd_reference_addendum.json",
+      "pass": true,
+      "evidence": "../02_supply_hardware/gok_pd_reference_addendum.json"
+    },
+    {
+      "name": "Claim evidence exists: S06 → ../02_supply_hardware/regulator_candidates.json",
+      "pass": true,
+      "evidence": "../02_supply_hardware/regulator_candidates.json"
+    },
+    {
+      "name": "Claim evidence exists: S06 → quote_register.json",
+      "pass": true,
+      "evidence": "quote_register.json"
+    },
+    {
+      "name": "Claim evidence exists: S07 → ../02_supply_hardware/supply_bom_candidates.json",
+      "pass": true,
+      "evidence": "../02_supply_hardware/supply_bom_candidates.json"
+    },
+    {
+      "name": "Claim evidence exists: S07 → kit_bom.json",
+      "pass": true,
+      "evidence": "kit_bom.json"
+    },
+    {
+      "name": "Claim evidence exists: S08 → ../04_system_simulation/REPORT_KO.md",
+      "pass": true,
+      "evidence": "../04_system_simulation/REPORT_KO.md"
+    },
+    {
+      "name": "Claim evidence exists: S08 → selection_decision.json",
+      "pass": true,
+      "evidence": "selection_decision.json"
+    },
+    {
+      "name": "Claim evidence exists: S08 → ../04_system_simulation/results_r0/robust_intervals_GOK.csv",
+      "pass": true,
+      "evidence": "../04_system_simulation/results_r0/robust_intervals_GOK.csv"
+    },
+    {
+      "name": "Claim evidence exists: S08 → ../04_system_simulation/results_r0/verification.json",
+      "pass": true,
+      "evidence": "../04_system_simulation/results_r0/verification.json"
+    },
+    {
+      "name": "Claim evidence exists: S08 → subset_coverage_check.json",
+      "pass": true,
+      "evidence": "subset_coverage_check.json"
+    },
+    {
+      "name": "Claim evidence exists: S08 → nominal_root_rows.json",
+      "pass": true,
+      "evidence": "nominal_root_rows.json"
+    },
+    {
+      "name": "Claim evidence exists: S08 → ../04_system_simulation/hose_supplement_r0/named_hose_minimum_pressure.csv",
+      "pass": true,
+      "evidence": "../04_system_simulation/hose_supplement_r0/named_hose_minimum_pressure.csv"
+    },
+    {
+      "name": "Claim evidence exists: S08 → ../04_system_simulation/hose_supplement_r0/summary.json",
+      "pass": true,
+      "evidence": "../04_system_simulation/hose_supplement_r0/summary.json"
+    },
+    {
+      "name": "Claim evidence exists: S08 → named_hose_summary.json",
+      "pass": true,
+      "evidence": "named_hose_summary.json"
+    },
+    {
+      "name": "Claim evidence exists: S09 → ../03_supply_limits/REPORT_KO.md",
+      "pass": true,
+      "evidence": "../03_supply_limits/REPORT_KO.md"
+    },
+    {
+      "name": "Claim evidence exists: S09 → supply_summary.json",
+      "pass": true,
+      "evidence": "supply_summary.json"
+    },
+    {
+      "name": "Claim evidence exists: S09 → ../03_supply_limits/derived/capacity_600s_nominal_label_not_exceeded.csv",
+      "pass": true,
+      "evidence": "../03_supply_limits/derived/capacity_600s_nominal_label_not_exceeded.csv"
+    },
+    {
+      "name": "Claim evidence exists: S09 → coupled_supply_target_summary.json",
+      "pass": true,
+      "evidence": "coupled_supply_target_summary.json"
+    },
+    {
+      "name": "Claim evidence exists: S09 → ../03_supply_limits/results/targeted_r0/outcomes_dt0p5.csv",
+      "pass": true,
+      "evidence": "../03_supply_limits/results/targeted_r0/outcomes_dt0p5.csv"
+    },
+    {
+      "name": "Claim evidence exists: S09 → ../03_supply_limits/results/targeted_r0/inputs_frozen.json",
+      "pass": true,
+      "evidence": "../03_supply_limits/results/targeted_r0/inputs_frozen.json"
+    },
+    {
+      "name": "Claim evidence exists: S09 → ../03_supply_limits/results/targeted_r0/checks.json",
+      "pass": true,
+      "evidence": "../03_supply_limits/results/targeted_r0/checks.json"
+    },
+    {
+      "name": "Claim evidence exists: S10 → ../../C7_Fabrication/04_manufacturing/procurement_cost_assumptions.csv",
+      "pass": true,
+      "evidence": "../../C7_Fabrication/04_manufacturing/procurement_cost_assumptions.csv"
+    },
+    {
+      "name": "Claim evidence exists: S10 → ../../C7_Fabrication/04_manufacturing/full_system_cost_matrix.csv",
+      "pass": true,
+      "evidence": "../../C7_Fabrication/04_manufacturing/full_system_cost_matrix.csv"
+    },
+    {
+      "name": "Claim evidence exists: S10 → requirements.json",
+      "pass": true,
+      "evidence": "requirements.json"
+    },
+    {
+      "name": "Claim evidence exists: S10 → quote_register.json",
+      "pass": true,
+      "evidence": "quote_register.json"
+    },
+    {
+      "name": "Claim evidence exists: S10 → ../../C7_Fabrication/01_parameters/master.json",
+      "pass": true,
+      "evidence": "../../C7_Fabrication/01_parameters/master.json"
+    },
+    {
+      "name": "Claim evidence exists: S11 → ../../C8_Fuel_Injector/05_selection/C7_RETROFIT_CHANGE_PLAN_KO.md",
+      "pass": true,
+      "evidence": "../../C8_Fuel_Injector/05_selection/C7_RETROFIT_CHANGE_PLAN_KO.md"
+    },
+    {
+      "name": "Claim evidence exists: S11 → ../../C7_Fabrication/01_parameters/master.json",
+      "pass": true,
+      "evidence": "../../C7_Fabrication/01_parameters/master.json"
+    },
+    {
+      "name": "Claim evidence exists: S11 → requirements.json",
+      "pass": true,
+      "evidence": "requirements.json"
+    },
+    {
+      "name": "Claim evidence exists: S12 → ../01_injector_catalog/fuel_burner_alternatives.json",
+      "pass": true,
+      "evidence": "../01_injector_catalog/fuel_burner_alternatives.json"
+    },
+    {
+      "name": "Claim evidence exists: S12 → ../01_injector_catalog/SOURCE_LEDGER.json",
+      "pass": true,
+      "evidence": "../01_injector_catalog/SOURCE_LEDGER.json"
+    },
+    {
+      "name": "SVG parses as XML",
+      "pass": true,
+      "evidence": "architecture_KO.svg"
+    },
+    {
+      "name": "Cited source snapshot hash: ../../C7_Fabrication/01_parameters/master.json",
+      "pass": true,
+      "evidence": "../../C7_Fabrication/01_parameters/master.json"
+    },
+    {
+      "name": "Cited source snapshot hash: ../../C7_Fabrication/04_manufacturing/full_system_cost_matrix.csv",
+      "pass": true,
+      "evidence": "../../C7_Fabrication/04_manufacturing/full_system_cost_matrix.csv"
+    },
+    {
+      "name": "Cited source snapshot hash: ../../C7_Fabrication/04_manufacturing/procurement_cost_assumptions.csv",
+      "pass": true,
+      "evidence": "../../C7_Fabrication/04_manufacturing/procurement_cost_assumptions.csv"
+    },
+    {
+      "name": "Cited source snapshot hash: ../../C8_Fuel_Injector/05_selection/C7_RETROFIT_CHANGE_PLAN_KO.md",
+      "pass": true,
+      "evidence": "../../C8_Fuel_Injector/05_selection/C7_RETROFIT_CHANGE_PLAN_KO.md"
+    },
+    {
+      "name": "Cited source snapshot hash: ../01_injector_catalog/SOURCE_LEDGER.json",
+      "pass": true,
+      "evidence": "../01_injector_catalog/SOURCE_LEDGER.json"
+    },
+    {
+      "name": "Cited source snapshot hash: ../01_injector_catalog/air_curves.csv",
+      "pass": true,
+      "evidence": "../01_injector_catalog/air_curves.csv"
+    },
+    {
+      "name": "Cited source snapshot hash: ../01_injector_catalog/fuel_burner_alternatives.json",
+      "pass": true,
+      "evidence": "../01_injector_catalog/fuel_burner_alternatives.json"
+    },
+    {
+      "name": "Cited source snapshot hash: ../01_injector_catalog/injector_catalog.json",
+      "pass": true,
+      "evidence": "../01_injector_catalog/injector_catalog.json"
+    },
+    {
+      "name": "Cited source snapshot hash: ../02_supply_hardware/GOK_PD_REFERENCE_ADDENDUM_KO.md",
+      "pass": true,
+      "evidence": "../02_supply_hardware/GOK_PD_REFERENCE_ADDENDUM_KO.md"
+    },
+    {
+      "name": "Cited source snapshot hash: ../02_supply_hardware/gok_pd_reference_addendum.json",
+      "pass": true,
+      "evidence": "../02_supply_hardware/gok_pd_reference_addendum.json"
+    },
+    {
+      "name": "Cited source snapshot hash: ../02_supply_hardware/pressure_handoff.json",
+      "pass": true,
+      "evidence": "../02_supply_hardware/pressure_handoff.json"
+    },
+    {
+      "name": "Cited source snapshot hash: ../02_supply_hardware/regulator_candidates.json",
+      "pass": true,
+      "evidence": "../02_supply_hardware/regulator_candidates.json"
+    },
+    {
+      "name": "Cited source snapshot hash: ../02_supply_hardware/source_ledger.json",
+      "pass": true,
+      "evidence": "../02_supply_hardware/source_ledger.json"
+    },
+    {
+      "name": "Cited source snapshot hash: ../02_supply_hardware/supply_bom_candidates.json",
+      "pass": true,
+      "evidence": "../02_supply_hardware/supply_bom_candidates.json"
+    },
+    {
+      "name": "Cited source snapshot hash: ../03_supply_limits/REPORT_KO.md",
+      "pass": true,
+      "evidence": "../03_supply_limits/REPORT_KO.md"
+    },
+    {
+      "name": "Cited source snapshot hash: ../03_supply_limits/derived/capacity_600s_nominal_label_not_exceeded.csv",
+      "pass": true,
+      "evidence": "../03_supply_limits/derived/capacity_600s_nominal_label_not_exceeded.csv"
+    },
+    {
+      "name": "Cited source snapshot hash: ../03_supply_limits/results/campaign_r0/summary_dt1.csv",
+      "pass": true,
+      "evidence": "../03_supply_limits/results/campaign_r0/summary_dt1.csv"
+    },
+    {
+      "name": "Cited source snapshot hash: ../03_supply_limits/results/targeted_r0/checks.json",
+      "pass": true,
+      "evidence": "../03_supply_limits/results/targeted_r0/checks.json"
+    },
+    {
+      "name": "Cited source snapshot hash: ../03_supply_limits/results/targeted_r0/inputs_frozen.json",
+      "pass": true,
+      "evidence": "../03_supply_limits/results/targeted_r0/inputs_frozen.json"
+    },
+    {
+      "name": "Cited source snapshot hash: ../03_supply_limits/results/targeted_r0/outcomes_dt0p5.csv",
+      "pass": true,
+      "evidence": "../03_supply_limits/results/targeted_r0/outcomes_dt0p5.csv"
+    },
+    {
+      "name": "Cited source snapshot hash: ../04_system_simulation/REPORT_KO.md",
+      "pass": true,
+      "evidence": "../04_system_simulation/REPORT_KO.md"
+    },
+    {
+      "name": "Cited source snapshot hash: ../04_system_simulation/hose_supplement_r0/named_hose_minimum_pressure.csv",
+      "pass": true,
+      "evidence": "../04_system_simulation/hose_supplement_r0/named_hose_minimum_pressure.csv"
+    },
+    {
+      "name": "Cited source snapshot hash: ../04_system_simulation/hose_supplement_r0/summary.json",
+      "pass": true,
+      "evidence": "../04_system_simulation/hose_supplement_r0/summary.json"
+    },
+    {
+      "name": "Cited source snapshot hash: ../04_system_simulation/results_r0/catalog_models.json",
+      "pass": true,
+      "evidence": "../04_system_simulation/results_r0/catalog_models.json"
+    },
+    {
+      "name": "Cited source snapshot hash: ../04_system_simulation/results_r0/inputs_frozen_copy.json",
+      "pass": true,
+      "evidence": "../04_system_simulation/results_r0/inputs_frozen_copy.json"
+    },
+    {
+      "name": "Cited source snapshot hash: ../04_system_simulation/results_r0/kit_selection.json",
+      "pass": true,
+      "evidence": "../04_system_simulation/results_r0/kit_selection.json"
+    },
+    {
+      "name": "Cited source snapshot hash: ../04_system_simulation/results_r0/minimum_pressure_nominal.csv",
+      "pass": true,
+      "evidence": "../04_system_simulation/results_r0/minimum_pressure_nominal.csv"
+    },
+    {
+      "name": "Cited source snapshot hash: ../04_system_simulation/results_r0/robust_intervals_DK305.csv",
+      "pass": true,
+      "evidence": "../04_system_simulation/results_r0/robust_intervals_DK305.csv"
+    },
+    {
+      "name": "Cited source snapshot hash: ../04_system_simulation/results_r0/robust_intervals_GOK.csv",
+      "pass": true,
+      "evidence": "../04_system_simulation/results_r0/robust_intervals_GOK.csv"
+    },
+    {
+      "name": "Cited source snapshot hash: ../04_system_simulation/results_r0/verification.json",
+      "pass": true,
+      "evidence": "../04_system_simulation/results_r0/verification.json"
+    },
+    {
+      "name": "Cited source snapshot hash: DECISION_RULE_KO.md",
+      "pass": true,
+      "evidence": "DECISION_RULE_KO.md"
+    },
+    {
+      "name": "Cited source snapshot hash: coupled_supply_target_summary.json",
+      "pass": true,
+      "evidence": "coupled_supply_target_summary.json"
+    },
+    {
+      "name": "Cited source snapshot hash: kit_bom.json",
+      "pass": true,
+      "evidence": "kit_bom.json"
+    },
+    {
+      "name": "Cited source snapshot hash: named_hose_summary.json",
+      "pass": true,
+      "evidence": "named_hose_summary.json"
+    },
+    {
+      "name": "Cited source snapshot hash: nominal_root_rows.json",
+      "pass": true,
+      "evidence": "nominal_root_rows.json"
+    },
+    {
+      "name": "Cited source snapshot hash: quote_register.json",
+      "pass": true,
+      "evidence": "quote_register.json"
+    },
+    {
+      "name": "Cited source snapshot hash: requirements.json",
+      "pass": true,
+      "evidence": "requirements.json"
+    },
+    {
+      "name": "Cited source snapshot hash: selection_decision.json",
+      "pass": true,
+      "evidence": "selection_decision.json"
+    },
+    {
+      "name": "Cited source snapshot hash: subset_coverage_check.json",
+      "pass": true,
+      "evidence": "subset_coverage_check.json"
+    },
+    {
+      "name": "Cited source snapshot hash: supply_summary.json",
+      "pass": true,
+      "evidence": "supply_summary.json"
+    }
+  ],
+  "check_count": 167,
+  "pass": false
+}

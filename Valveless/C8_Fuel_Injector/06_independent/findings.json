@@ -1,0 +1,92 @@
+{
+  "schema": "C8_independent_findings_v1",
+  "owner": "06_independent",
+  "numerical_campaign_verdict": "PASS_WITHIN_DECLARED_MODELS",
+  "model_applicability_verdict": "CONDITIONAL_SCREENING_ONLY",
+  "experimental_engine_verdict": "NOT_VERIFIED",
+  "findings": [
+    {
+      "id": "C8-IV-01",
+      "severity": "MEDIUM",
+      "topic": "Common air basis",
+      "finding": "Early feed proposal and thermo proposal used slightly different dry-air ratios. Independent pre-run review requested one exact basis.",
+      "evidence": ["PRE_RUN_REVIEW_KO.md", "../03_thermochemistry/results/campaign_r1/inputs_frozen_copy.json", "../04_feed_dynamics/results_r1/inputs_frozen.json"],
+      "disposition": "CLOSED_BEFORE_NUMERICAL_FREEZE",
+      "resolution": "Both executed models use O2:1,N2:3.76 mole. No result correction or relaxed gate."
+    },
+    {
+      "id": "C8-IV-02",
+      "severity": "HIGH",
+      "topic": "Liquid fuel phase/reference consistency",
+      "finding": "Gas NASA thermochemistry cannot be relabeled liquid ethanol/dodecane LHV or HP inlet enthalpy.",
+      "evidence": ["PRE_RUN_REVIEW_KO.md", "raw/thermo_campaign_audit.json", "raw/source_audit_campaign.json"],
+      "disposition": "CLOSED_FOR_DECLARED_REFERENCE_STATES",
+      "resolution": "Executed model adds only CoolProp native-liquid minus ideal-gas molar enthalpy difference to NASA ideal-gas enthalpy, with explicit J/mol to J/kmol and Cantera MW. Independent NASA7/stoichiometry reconstruction and source HHV sanity checks pass."
+    },
+    {
+      "id": "C8-IV-03",
+      "severity": "HIGH",
+      "topic": "Failed expanded-ethanol Gibbs initialization",
+      "finding": "Original pilot stopped after 17 saved states when expanded ethanol TP seed did not converge. It is an incomplete failed attempt, not a completed PASS.",
+      "evidence": ["raw/thermo_pilot_partial_audit.json", "../03_thermochemistry/SEED_POLICY_R1.json", "../03_thermochemistry/results/expanded_seed_diagnostic.json", "../00_basis/NUMERICAL_FIX_R1_FREEZE.json", "raw/thermo_campaign_audit.json"],
+      "disposition": "CLOSED_NUMERICAL_INITIALIZATION_REPAIR",
+      "resolution": "Root-approved expanded-set starting composition change retains species/grid/solver/tolerances/gates. Diagnostic failure and old code/input retained. Completed R1 pilot and 540-state campaign pass; seven independent element-potential HP solves match."
+    },
+    {
+      "id": "C8-IV-04",
+      "severity": "MEDIUM",
+      "topic": "Manufacturer benchmark boundary interpretation",
+      "finding": "B60 page explicitly defines standard conversion70F/14.7psia, but table text does not separately establish actual upstream temperature and outlet pressure. Supporting technical extraction also contains disputed14.7psig wording.",
+      "evidence": ["../02_injectors/evidence/pages/okeefe_b60.md", "../02_injectors/evidence/pages/okeefe_gas.md", "raw/source_audit_campaign.json", "raw/feed_campaign_audit.json"],
+      "disposition": "ACCEPTED_LIMITATION_CONDITIONAL_AGREEMENT_ONLY",
+      "resolution": "Fit only declared50psig point; six held-out points max2.60071% error. Atmospheric discharge/same reference temperature are conditional benchmark assumptions; no LPG-unit or hot-service certification."
+    },
+    {
+      "id": "C8-IV-05",
+      "severity": "HIGH",
+      "topic": "n-Butane300K/3bar gas model applicability",
+      "finding": "Frozen ideal-gas numerical map includes pure n-butane at300K/300000Pa, above stable vapor saturation pressure. Numerical convergence cannot make this a physical gas-supply candidate state.",
+      "evidence": ["../04_feed_dynamics/phase_validity_supplement.json", "raw/phase_mixture_audit.json"],
+      "disposition": "CONTAINED_BY_EXPLICIT_PHYSICAL_COMPARISON_MASK",
+      "resolution": "Raw mathematical map is preserved and excluded from stable-gas supply comparison. Independent NIST Antoine evaluation gives256990.576Pa at300K, consistent with HEOS257596.134Pa and the exclusion."
+    },
+    {
+      "id": "C8-IV-06",
+      "severity": "MEDIUM",
+      "topic": "Input/gate checkpoint lineage",
+      "finding": "Initial feed code recorded live input hash only at the end; exact start inputs were needed for reproducible checkpoints.",
+      "evidence": ["../04_feed_dynamics/results_r1/inputs_frozen.json", "../04_feed_dynamics/results_r1/gates_frozen.json", "../04_feed_dynamics/results_r1/run_manifest.json", "raw/feed_campaign_audit.json"],
+      "disposition": "CLOSED_BEFORE_CAMPAIGN",
+      "resolution": "Executed code retains exact starting input/gate copies and start/end code/hash guard. Independent audit verifies result-local copy hashes equal manifest values."
+    },
+    {
+      "id": "C8-IV-07",
+      "severity": "LOW",
+      "topic": "Injector source locator",
+      "finding": "I02 source-ledger heading needle had wrong Markdown heading level and an empty location array.",
+      "evidence": ["../02_injectors/SOURCE_LEDGER.json", "raw/source_audit_campaign.json"],
+      "disposition": "CLOSED_REGENERATED_AND_RECHECKED",
+      "resolution": "Author corrected exact heading and added nonempty-locator verification. Independent audit checks every stored locator against actual lines;67 injector hash/locator checks pass."
+    },
+    {
+      "id": "C8-IV-08",
+      "severity": "HIGH",
+      "classification": "SCOPE_HOLD",
+      "topic": "Finite-plenum composition/reversal domain",
+      "finding": "Finite storage integrates pure propane m,U only and rejects either-boundary reversal. Direct signed nozzle maps use dry-air reverse donor and have zero storage. These are separate model domains.",
+      "evidence": ["../04_feed_dynamics/MODEL_PLAN_KO.md", "raw/feed_campaign_audit.json"],
+      "disposition": "OPEN_FOR_ACTUAL_ENGINE_APPLICATION",
+      "resolution": "Accepted as scoped model verification: all saved states and three independent DOP853 trajectories remain unidirectional. Actual hot-gas ingestion, composition evolution, regulator/line acoustics and chamber coupling remain unmodeled."
+    },
+    {
+      "id": "C8-IV-09",
+      "severity": "HIGH",
+      "classification": "SCOPE_HOLD",
+      "topic": "Operating point, component release, mission and budget",
+      "finding": "Measured C7 air/fuel demand, chamber pressure, temperature, flow coefficients and full-system quotes are unavailable. Equilibrium or prescribed-wave models cannot release a hole/SKU/setpoint or prove self-sustained thrust/600s/500000KRW feasibility.",
+      "evidence": ["../00_basis/DESIGN_SCOPE_KO.md", "../05_selection/selection_inputs.json", "../05_selection/procurement_acceptance_matrix.json", "raw/checkpoint_lineage.json"],
+      "disposition": "OPEN_EXPERIMENTAL_AND_PROCUREMENT_HOLD",
+      "resolution": "Architecture recommendation may proceed conditionally. Exact operating/bore/SKU/mission/full-cost values remain unresolved; C7 capped cold stub is preserved and not interpreted as an injector."
+    }
+  ]
+}

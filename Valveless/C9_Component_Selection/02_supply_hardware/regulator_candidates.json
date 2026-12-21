@@ -1,0 +1,386 @@
+{
+  "schema_version": 1,
+  "scope": "quoteable bench design shortlist; no operating release",
+  "regulators": [
+    {
+      "id": "R_GOK_0154216",
+      "manufacturer": "GOK",
+      "model": "M50-V",
+      "order_number": "01 542 16 / 0154216",
+      "role": "broad_range_LPG_vapor_cold_bench_quote_candidate",
+      "fuel": "LPG gas phase; liquid phase excluded H03",
+      "outlet": {
+        "original_range": [
+          0.5,
+          4
+        ],
+        "original_unit": "bar",
+        "manufacturer_reference": "not_explicit_in_recovered_text",
+        "calculation_reference": "gauge_assumption_only",
+        "assumed_gauge_range_Pa": [
+          50000.0,
+          400000.0
+        ],
+        "absolute_conversion": "p_abs = measured local atmospheric pressure + p_g"
+      },
+      "inlet": {
+        "original": "pd +1.5 bar to16.0bar",
+        "minimum_headroom_Pa": 150000,
+        "maximum_nominal_bar": 16,
+        "maximum_permissible_PS_bar": 16,
+        "reference": "not_explicit; gauge assumption only for conversion"
+      },
+      "capacity": {
+        "nominal_kg_h": 12,
+        "test_inlet_pressure": null,
+        "test_outlet_pressure": null,
+        "test_temperature_K": null,
+        "curve_points": [],
+        "usable_as_flat_curve": false
+      },
+      "inlet_connection": {
+        "name": "Komb.A",
+        "designation": "G.5",
+        "thread": "W21.8 x1/14 LH",
+        "seal": "PA appears in general connector table; drawing and supplied SKU require confirmation"
+      },
+      "outlet_connection": {
+        "name": "G3/8 LH-KN",
+        "sex": "male",
+        "seat": "cone nozzle; exact drawing required",
+        "standard": "GOK manual H.6"
+      },
+      "ambient_temperature_C": [
+        -20,
+        50
+      ],
+      "droop_curve": null,
+      "lockup_pressure": null,
+      "includes_manometer": true,
+      "includes_EFV": false,
+      "approval": "EU/UKCA type examination GGV, per manufacturer; Korean installation/approval not established",
+      "price": {
+        "value": 69.9,
+        "currency": "EUR",
+        "VAT": "includes German19%",
+        "shipping_excluded": true,
+        "korean_landed_KRW": null,
+        "source": "H15"
+      },
+      "selection_condition": "Use 0.5–4bar only under labelled gauge interpretation until reference confirmed; preserve150kPa headroom. Do not infer nominal12kg/h regulation at every outlet or cylinder pressure.",
+      "sources": [
+        "H03",
+        "H04",
+        "H05",
+        "H15"
+      ]
+    },
+    {
+      "id": "R_DK305",
+      "manufacturer": "Daekwang (대광)",
+      "model": "DK305",
+      "order_number": "DK305 / retailerDK-305",
+      "role": "lower_cost_domestic_low_pressure_cold_bench_quote_candidate",
+      "fuel": "LPG/propane product per H06",
+      "outlet": {
+        "original_range": [
+          0.01,
+          0.1
+        ],
+        "original_unit": "MPa",
+        "manufacturer_reference": "not_explicit_in_recovered_text",
+        "calculation_reference": "gauge_assumption_only",
+        "assumed_gauge_range_Pa": [
+          10000.0,
+          100000.0
+        ],
+        "absolute_conversion": "p_abs = measured local atmospheric pressure + p_g"
+      },
+      "inlet": {
+        "original": null,
+        "minimum_headroom_Pa": null,
+        "maximum_nominal_bar": null,
+        "maximum_permissible_PS_bar": null
+      },
+      "capacity": {
+        "original_value": 2000,
+        "original_unit": "L/h",
+        "original_parenthetical_pressure_MPa": 0.05,
+        "pressure_location": null,
+        "standard_or_actual_volume": null,
+        "test_temperature_K": null,
+        "mass_kg_h": null,
+        "curve_points": [],
+        "usable_as_flat_curve": false
+      },
+      "inlet_connection": {
+        "thread": "L-W22.5-14山",
+        "sex": null,
+        "seat": null,
+        "seal": null
+      },
+      "outlet_connection": {
+        "thread": "L-M16x1.5",
+        "sex": null,
+        "seat": null,
+        "seal": null
+      },
+      "low_pressure_gauge_full_scale_MPa": 0.3,
+      "ambient_temperature_C": null,
+      "droop_curve": null,
+      "lockup_pressure": null,
+      "includes_manometer": true,
+      "approval": "Manufacturer labels Korean Gas Safety Corporation inspected product; exact current certificate not archived",
+      "price": {
+        "value": 39100,
+        "currency": "KRW",
+        "VAT": "excluded",
+        "VAT10pct_arithmetic": 3910,
+        "with_VAT_arithmetic": 43010,
+        "base_parcel_shipping_KRW": 3000,
+        "with_VAT_and_base_shipping_arithmetic": 46010,
+        "stock": "not confirmed",
+        "source": "H07"
+      },
+      "selection_condition": "0.3MPa gauge full scale is not adjustable outlet range. At1bar nominal maximum there is no demonstrated regulation reserve; use only qualified loaded pressure points.",
+      "sources": [
+        "H06",
+        "H07"
+      ]
+    },
+    {
+      "id": "R_SIEVERT_306311",
+      "manufacturer": "Sievert",
+      "model": "adjustable regulator with HFV",
+      "order_number": "306311",
+      "EAN": "7314523063118",
+      "role": "manufacturer_verified_1_to4bar_comparison_quote_candidate",
+      "fuel": "propane/LP Gas burners per manufacturer instructions",
+      "outlet": {
+        "original_range": [
+          1,
+          4
+        ],
+        "original_unit": "bar",
+        "manufacturer_reference": "not_explicit_in_recovered_text",
+        "calculation_reference": "gauge_assumption_only",
+        "assumed_gauge_range_Pa": [
+          100000.0,
+          400000.0
+        ],
+        "absolute_conversion": "p_abs = measured local atmospheric pressure + p_g"
+      },
+      "inlet": {
+        "original": null,
+        "minimum_headroom_Pa": null,
+        "maximum_nominal_bar": null,
+        "maximum_permissible_PS_bar": null
+      },
+      "capacity": {
+        "original_range_kg_h": [
+          5,
+          12
+        ],
+        "range_mapping_to_pressure": "not established",
+        "test_inlet_pressure": null,
+        "test_outlet_pressure": null,
+        "test_temperature_K": null,
+        "curve_points": [],
+        "usable_as_flat_curve": false
+      },
+      "inlet_connection": {
+        "name": "POL",
+        "thread": "full designation not given on exact current SKU page",
+        "seat": null,
+        "seal": null
+      },
+      "outlet_connection": {
+        "name": "BSP3/8 LH",
+        "sex": null,
+        "seat": null,
+        "seal": null
+      },
+      "material": "brass",
+      "ambient_temperature_C": null,
+      "droop_curve": null,
+      "lockup_pressure": null,
+      "includes_manometer": false,
+      "gauge_option": {
+        "order_number": "720730",
+        "thread": "G1/8",
+        "source": "H02"
+      },
+      "includes_HFV": true,
+      "approval": null,
+      "price": {
+        "value": null,
+        "currency": null,
+        "korean_landed_KRW": null
+      },
+      "selection_condition": "POL label alone does not establish mating to Korean L-W22.5 valve. HFV is not commanded shutoff, nonreturn valve or flame arrestor.309122 is fixed2bar and excluded from adjustable shortlist.",
+      "sources": [
+        "H01",
+        "H02"
+      ]
+    },
+    {
+      "id": "R_REGO_597FA",
+      "manufacturer": "RegO",
+      "model": "597FA",
+      "order_number": "597FA",
+      "role": "explicit_gauge_pressure_and_named_droop_point_comparison_quote_candidate",
+      "fuel": "propane gas; manufacturer allows liquid or vapor",
+      "outlet": {
+        "original_range": [
+          1,
+          15
+        ],
+        "original_unit": "PSIG",
+        "manufacturer_reference": "gauge_explicit",
+        "calculation_reference": "gauge_confirmed",
+        "gauge_range_Pa": [
+          6894.757293168,
+          103421.35939751999
+        ],
+        "absolute_conversion": "p_abs=p_atm+p_g"
+      },
+      "inlet": {
+        "original": null,
+        "minimum_headroom_Pa": null,
+        "maximum_nominal_bar": null,
+        "maximum_permissible_PS_bar": null
+      },
+      "capacity": {
+        "manufacturer_nominal_kg_h": 37,
+        "original_BTU_h": 1750000,
+        "setpoint_definition": {
+          "set_pressure_PSIG": 10,
+          "inlet_PSIG": 100,
+          "flow_BTU_h": 250000
+        },
+        "capacity_point": {
+          "inlet_PSIG": 30,
+          "outlet_actual_PSIG": 8,
+          "setpoint_PSIG": 10,
+          "flow_BTU_h": 1750000,
+          "droop_fraction_of_set_gauge": 0.2
+        },
+        "reference_temperature_K": null,
+        "heating_value_basis": null,
+        "curve_points": [],
+        "usable_as_flat_curve": false,
+        "note": "20PSI inlet margin is capacity test condition, not a minimum operating requirement.37kg/h is manufacturer approximate metric rating, not our LHV conversion."
+      },
+      "inlet_connection": {
+        "thread": "1/4 female NPT"
+      },
+      "outlet_connection": {
+        "thread": "1/4 NPT",
+        "sex": null,
+        "source_note": "Primary text gives NPT x NPT and1/4 size; outlet sex requires supplied drawing"
+      },
+      "gauge_port": "1/4 female NPT",
+      "ambient_temperature_C": null,
+      "droop_curve": null,
+      "lockup_pressure": null,
+      "includes_manometer": false,
+      "approval": null,
+      "price": {
+        "value": null,
+        "currency": null,
+        "korean_landed_KRW": null
+      },
+      "selection_condition": "Use exact1–15PSIG row despite family3–100PSIG summary. Inlet maximum/current installation manual and Korean pigtail remain unresolved; not released to cylinder service.",
+      "sources": [
+        "H08",
+        "H09",
+        "H10"
+      ]
+    },
+    {
+      "id": "R_CAVAGNA_50H290LPGF",
+      "manufacturer": "Cavagna Group",
+      "model": "S5000",
+      "order_number": "50H290LPGF; inlet/outlet configuration still to be specified",
+      "role": "lower_pressure_broad_range_nominal_control_quote_candidate",
+      "fuel": "LPG-Propane explicitly named",
+      "outlet": {
+        "original_range": [
+          0,
+          4
+        ],
+        "original_unit": "bar",
+        "manufacturer_reference": "not_explicit_in_recovered_text",
+        "calculation_reference": "gauge_assumption_only",
+        "assumed_gauge_range_Pa": [
+          0.0,
+          400000.0
+        ],
+        "absolute_conversion": "p_abs = measured local atmospheric pressure + p_g"
+      },
+      "inlet": {
+        "original": "p1 BAR25; model description25-4BAR",
+        "maximum_nominal_bar": 25,
+        "maximum_pressure_semantics": "catalogue p1; full operation manual/pressure reference required",
+        "minimum_headroom_Pa": null
+      },
+      "capacity": {
+        "original_value": 5,
+        "original_unit": "standard m3/h (ISO2503)",
+        "temperature_K": null,
+        "reference_pressure_Pa": null,
+        "test_inlet_pressure": null,
+        "test_outlet_pressure": null,
+        "mass_kg_h": null,
+        "curve_points": [],
+        "usable_as_flat_curve": false,
+        "note": "Third row aligns with LPG in two-page table; use named standard only, not LHV or density conversion"
+      },
+      "inlet_connection": {
+        "name": "to be specified",
+        "sex": null,
+        "seat": null,
+        "seal": null
+      },
+      "outlet_connection": {
+        "name": "to be specified",
+        "sex": null,
+        "seat": null,
+        "seal": null
+      },
+      "materials": {
+        "body": "forged brass",
+        "EV_spring": "Monel500",
+        "EV_seal": "PTFE TFM1700",
+        "EV_filter": "sintered CuNi",
+        "membrane": "Neoprene"
+      },
+      "ambient_temperature_C": null,
+      "droop_curve": null,
+      "lockup_pressure": null,
+      "includes_manometer": true,
+      "high_pressure_indicator": "not fitted in LPG row",
+      "approval": "ISO2503 compliant; gauges ISO5171 per catalogue",
+      "price": {
+        "value": null,
+        "currency": null,
+        "korean_landed_KRW": null
+      },
+      "additional_same_range_model": {
+        "model": "S6000",
+        "order_number": "60H290LPGF",
+        "catalogue_p1_bar": 25,
+        "catalogue_p2_bar": [
+          0,
+          4
+        ],
+        "standard_flow_m3_h": 5,
+        "connections": "to be specified"
+      },
+      "selection_condition": "0–4bar is nominal control span, not zero-pressure stable flow or guaranteed0.1bar regulation. Gauge remains explicit calculation assumption. GOK150kPa headroom does not transfer. Quote exact inlet/outlet variant and full capacity/droop/current price.",
+      "sources": [
+        "H16"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,65 @@
+{
+  "schema": "c9-independent-direct-heos-tank-v1",
+  "created_utc": "2026-10-30T10:47:05.085202+00:00",
+  "inputs": {
+    "06_independent/targeted_tank_audit_case.json": "7375126c87a6f4efba6ecfa4ff246532466ae09d3c68a3e45a2d7f6ae462a269",
+    "independent_tank.py": "779d477d5e726ca2a322c6030e1046b06fe63adbe2a87de1db49dc3c2a8cddfd",
+    "independent_math.py": "429c5f1c00c4b5d2ceb4bbcb8aacf6f87d7fd466eb1e76200766387b16b91c5b"
+  },
+  "properties_version": "7.2.0",
+  "independence": "No primary imports, derivatives, PCHIP or explicit T ODE; same HEOS EOS remains shared",
+  "cases": [
+    {
+      "case": {
+        "id": "targeted_q1p2_UA5",
+        "volume_m3": 0.012,
+        "wall_heat_capacity_J_K": 4800.0,
+        "UA_W_K": 5.0,
+        "initial_T_K": 293.15,
+        "fill_liquid_volume_fraction": 0.5,
+        "withdrawal_kg_s": 0.0012
+      },
+      "method": "direct HEOS T-equilibrium + implicit trapezoidal U,m balance",
+      "dt_s": 0.25,
+      "event": "duration_complete",
+      "end_time_s": 600.0,
+      "start": {
+        "T_K": 293.15,
+        "mass_kg": 3.108835520463943,
+        "U_J": 809611.6487787246,
+        "pressure_Pa": 836460.9050465276,
+        "liquid_kg": 3.000341472081401,
+        "vapor_kg": 0.10849404838254238,
+        "hout_J_kg": 595949.7213233501,
+        "qheat_W": 0.0,
+        "phase": "two_phase",
+        "volume_residual_m3": 0.0,
+        "time_s": 0.0,
+        "heat_cumulative_J": 0.0,
+        "outH_cumulative_J": 0.0
+      },
+      "end": {
+        "T_K": 274.07640710130613,
+        "mass_kg": 2.3888355204634895,
+        "U_J": 416192.39801301586,
+        "pressure_Pa": 488021.87948066264,
+        "liquid_kg": 2.307745831746003,
+        "vapor_kg": 0.08108968871748662,
+        "hout_J_kg": 575885.9733783283,
+        "qheat_W": 95.36796449346923,
+        "phase": "two_phase",
+        "volume_residual_m3": 0.0,
+        "time_s": 600.0,
+        "heat_cumulative_J": 28569.0351613108,
+        "outH_cumulative_J": 421988.2859203464
+      },
+      "mass_balance_kg": -4.5363712786183896e-13,
+      "energy_dynamic_scale_J": 421988.2859203464,
+      "energy_relative_closure": -1.5813612131932896e-11,
+      "max_step_equation_residual_J": 6.288248073360592e-07,
+      "trace_file": "06_independent/raw/tank_targeted_q1p2_UA5_dt0p25.csv",
+      "trace_sha256": "4ca9c335379130d897ed79d24745dc962bbea7dff222865d15a8cc6ce29b4243"
+    }
+  ],
+  "pass": true
+}

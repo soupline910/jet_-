@@ -1,0 +1,107 @@
+{
+  "schema": "c9-independent-exact-threshold-supply-audit-v1",
+  "created_utc": "2026-10-30T10:50:34.184752+00:00",
+  "inputs": {
+    "targeted_manifest": "ff772b4ff4b84830a8f153cfacd7ff554e8dd16f781a5586144e61e94a03588a",
+    "raw_dt0p5": "8fea2bce759fba20da184de09d5c780f985563c5c996e2501d4324b443657e6d",
+    "alternate_receipt": "c101e9bc94f3c77294becd5da1d3b6be86e1ac6e653bdad3cb7588c48e968063",
+    "audit_code": "8d101ad59bd77aaa5f058dcd46a12dd01e82168999798d431a604967c0349553"
+  },
+  "physical_trajectory_count": 1,
+  "stored_duplicate_group_columns": 2,
+  "duplicate_physical_state_arrays_identical": true,
+  "pressure_threshold_count": 4,
+  "raw_ledgers": [
+    {
+      "group_id": "generic_ID6mm_L1m_K5_a0_droop0",
+      "samples": 1201,
+      "mass_max_error_kg": 2.220446049250313e-16,
+      "energy_dynamic_relative_residual": -7.477547133986361e-13,
+      "pass": true
+    },
+    {
+      "group_id": "GOK0450200_ID6p3mm_L1p5m_K5assumed_a0_droop0",
+      "samples": 1201,
+      "mass_max_error_kg": 2.220446049250313e-16,
+      "energy_dynamic_relative_residual": -7.477547133986361e-13,
+      "pass": true
+    }
+  ],
+  "exact_root_source_checks": [
+    {
+      "group_id": "generic_ID6mm_L1m_K5_a0_droop0",
+      "sku": "B-47-SS",
+      "source_sha_matches": true,
+      "snapshot_matches_exact_csv_row": true,
+      "pass": true
+    },
+    {
+      "group_id": "generic_ID6mm_L1m_K5_a0_droop0",
+      "sku": "B-55-SS",
+      "source_sha_matches": true,
+      "snapshot_matches_exact_csv_row": true,
+      "pass": true
+    },
+    {
+      "group_id": "GOK0450200_ID6p3mm_L1p5m_K5assumed_a0_droop0",
+      "sku": "B-47-SS",
+      "source_sha_matches": true,
+      "snapshot_matches_exact_csv_row": true,
+      "pass": true
+    },
+    {
+      "group_id": "GOK0450200_ID6p3mm_L1p5m_K5assumed_a0_droop0",
+      "sku": "B-55-SS",
+      "source_sha_matches": true,
+      "snapshot_matches_exact_csv_row": true,
+      "pass": true
+    }
+  ],
+  "alternate_T_max_difference_K": 1.949729266925715e-09,
+  "alternate_pressure_max_relative_difference": 2.5758315229342853e-10,
+  "alternate_liquid_mass_max_difference_over_initial": 5.765037170076432e-12,
+  "threshold_checks": [
+    {
+      "group_id": "generic_ID6mm_L1m_K5_a0_droop0",
+      "sku": "B-47-SS",
+      "required_cylinder_Pa_abs": 593066.513513725,
+      "raw_recomputed_crossing_s": 393.09857723416644,
+      "alternate_crossing_s": 393.0985688572224,
+      "conditional_600s_source_pass": false,
+      "P600_margin_bar": -1.0504463395667791,
+      "pass": true
+    },
+    {
+      "group_id": "generic_ID6mm_L1m_K5_a0_droop0",
+      "sku": "B-55-SS",
+      "required_cylinder_Pa_abs": 470516.7299791686,
+      "raw_recomputed_crossing_s": null,
+      "alternate_crossing_s": null,
+      "conditional_600s_source_pass": true,
+      "P600_margin_bar": 0.17505149577878473,
+      "pass": true
+    },
+    {
+      "group_id": "GOK0450200_ID6p3mm_L1p5m_K5assumed_a0_droop0",
+      "sku": "B-47-SS",
+      "required_cylinder_Pa_abs": 593068.6528553547,
+      "raw_recomputed_crossing_s": 393.0946486312464,
+      "alternate_crossing_s": 393.0946405824655,
+      "conditional_600s_source_pass": false,
+      "P600_margin_bar": -1.050467732983076,
+      "pass": true
+    },
+    {
+      "group_id": "GOK0450200_ID6p3mm_L1p5m_K5assumed_a0_droop0",
+      "sku": "B-55-SS",
+      "required_cylinder_Pa_abs": 470519.58964280464,
+      "raw_recomputed_crossing_s": null,
+      "alternate_crossing_s": null,
+      "conditional_600s_source_pass": true,
+      "P600_margin_bar": 0.17502289914242458,
+      "pass": true
+    }
+  ],
+  "scope": "Equal prescribed1.2g/s at12L/fill.5/20C/UA5/Cwall4800 is one assumed thermal trajectory. After a threshold crossing,continued demand is an infeasible-delivery diagnostic. Line20C is assumed independently of cooling tank; no coupled line thermal model,actual regulator curve,actual cylinderUA or actualC7 demand is validated.",
+  "pass": true
+}

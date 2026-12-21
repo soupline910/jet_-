@@ -1,0 +1,21 @@
+{
+  "schema": "C9_code_lineage_delta_v1",
+  "R0_code_sha256": "5413c90a67695d96a696ddeef62e1bf3ab7d087bd15135a547bb662c26cde7cb",
+  "R1_code_sha256": "7bcc9e8c749bff6f66d140b7d3b302210dd0eecdb3268b1fec5d6e0277633074",
+  "R0_pilot_path": "pilot_r0",
+  "R0_pilot_validates_R1_bytes": false,
+  "R0_reconstruction": "Exact inverse of last known patch; reconstructed SHA256 equals recorded pilot code hash",
+  "R1_delta": [
+    "Nested400/800/1600 phase-quadrature checks for every operating case, in addition to pilot case",
+    "400-point minimum-pressure equality root checked at1600phase points; refine only when fine flow residual exceeds1e-6, preserve coarse pressure",
+    "Pressure-boundary stability criterion <=0.5% added to S09 evaluation"
+  ],
+  "unchanged": [
+    "Governing line and nozzle equations",
+    "Static-to-stagnation pressure and temperature corrections",
+    "Source air curves and fixed calibration/holdout partition",
+    "Frozen inputs and5%interpolation gate"
+  ],
+  "execution_requirement": "Run a new pilot with R1 exact hash before campaign. Do not present R0 pilot as a byte-identical R1 verification.",
+  "incident": "The author modified code after R0 pilot completed without first noticing completion, then incorrectly described it as unchanged. Root caught the mismatch; main code is preserved and R0 restored exactly in history."
+}

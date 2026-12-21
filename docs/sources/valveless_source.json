@@ -1,0 +1,365 @@
+{
+  "status": "UBI_appendix_pixels_verified_B2_B3_complete_bodypart_callouts_B4_port_incomplete",
+  "target": {
+    "total_mass_kg": 30,
+    "speed_m_s": 15,
+    "duration_s": 600,
+    "budget_KRW": 500000,
+    "compliance_demonstrated": false
+  },
+  "sources": [
+    {
+      "id": "calpoly_fweviii_2010",
+      "title": "Valveless Pulsejet Engine",
+      "authors": [
+        "Cory William Kerr",
+        "James Robert Reynolds"
+      ],
+      "date": "2010-06",
+      "official_url": "https://digitalcommons.calpoly.edu/aerosp/6/",
+      "pdf_url": "https://digitalcommons.calpoly.edu/cgi/viewcontent.cgi?article=1014&context=aerosp",
+      "native_cad_name": "FWEVIII_pulsejet.SLDPRT",
+      "native_cad_version": "SolidWorks 2010",
+      "drawing_pixels_seen": false,
+      "dimensions": {
+        "sheet_gauge": {
+          "value": 20,
+          "standard": null,
+          "provenance": "Table 1"
+        },
+        "sheet_stock_in": {
+          "value": [
+            18,
+            18
+          ],
+          "provenance": "Table 1"
+        },
+        "longitudinal_lap_tab_mm": {
+          "value": 5,
+          "provenance": "Section IV and Appendix"
+        },
+        "approx_smallest_cone_diameter_mm": {
+          "value": 19.05,
+          "precision": "approximate narrative only",
+          "finished_ID_or_OD": null,
+          "provenance": "Section IV"
+        },
+        "fuel_tube_OD_mm": {
+          "value": 6.35,
+          "conflict": "Table 1 lists 4 mm copper tubing",
+          "provenance": "Section V"
+        }
+      },
+      "material": "304 stainless steel",
+      "reported_thrust_N": {
+        "lower_statement": 17.7929,
+        "provenance": "Abstract: more than 4 lbf"
+      },
+      "qualified_600_s_run": false
+    },
+    {
+      "id": "ubi_santos_2024",
+      "title": "Design, Construction, and Testing of a Gasoline Valveless Pulsejet Engine",
+      "authors": [
+        "Ana Teresa Rodrigues de Almeida Santos"
+      ],
+      "date": "2024-01",
+      "pdf_url": "https://ubibliorum.ubi.pt/server/api/core/bitstreams/50e91576-4326-40c2-9f65-b00927c6e9b0/content",
+      "pdf_pages": 113,
+      "drawing_pixels_seen": true,
+      "dimensions": {
+        "bulk_sheet_thickness_mm": {
+          "value": 2,
+          "material": "EN 1.4835",
+          "printed_page": 32
+        },
+        "intake_stock_OD_mm": {
+          "value": 48.26,
+          "finished": false,
+          "printed_page": 33
+        },
+        "intake_stock_wall_mm": {
+          "value": 3.68,
+          "finished": false,
+          "printed_page": 33
+        },
+        "intake_bend_degrees": {
+          "value": 148,
+          "coordinate_convention_verified": false,
+          "printed_page": 33
+        },
+        "spark_plug_thread": {
+          "value": "M10x1",
+          "model": "NGK CMR6H",
+          "printed_page": 39
+        }
+      },
+      "intake_material": "EN 1.4845",
+      "performance": {
+        "propane_avg_N": 15.91,
+        "propane_peak_N": 18.86,
+        "propane_flow_g_s": 2.54,
+        "stable_propane_interval_s": [
+          170,
+          250
+        ],
+        "stable_gasoline_interval_s": [
+          244,
+          281
+        ],
+        "predicted_only_N": 53.46
+      },
+      "drawing_pages": [
+        {
+          "name": "B.1 Pulsejet",
+          "printed": 81,
+          "pdf_one_based": 105,
+          "screenshot_zero_based": 104
+        },
+        {
+          "name": "B.2 Admission Flare",
+          "printed": 82,
+          "pdf_one_based": 106,
+          "screenshot_zero_based": 105
+        },
+        {
+          "name": "B.3 Exhaust Flare",
+          "printed": 83,
+          "pdf_one_based": 107,
+          "screenshot_zero_based": 106
+        },
+        {
+          "name": "B.4 Combustion Chamber",
+          "printed": 84,
+          "pdf_one_based": 108,
+          "screenshot_zero_based": 107
+        }
+      ],
+      "qualified_600_s_run": false,
+      "pixel_acquisition_tool": "WolframLanguageEvaluator: URLRead BodyByteArray -> ImportByteArray PDF Pages 105-108 -> Rasterize",
+      "dimension_semantics": "B2/B3 end-diameter extension lines terminate at outermost projected end circles: finished outside diameters",
+      "observed_assembly_B1": {
+        "printed_page": 81,
+        "pdf_one_based": 105,
+        "units": "mm",
+        "overall_axial_length": 1158,
+        "length_to_exhaust_flare_start": 1095,
+        "exhaust_straight_length": 806,
+        "chamber_region_axial_length": 289,
+        "large_end_diameter": 121,
+        "exhaust_straight_diameter": 60.3,
+        "intake_straight_diameter": 46.4,
+        "intake_flare_mouth_diameter": 73,
+        "intake_straight_dimension": 187,
+        "intake_angled_piece_dimension": 110,
+        "intake_bend_degrees": 148,
+        "intake_exhaust_axes_offset": 80,
+        "axial_dimension_to_intake_region": 161,
+        "axial_dimension_161_reference": "cone large-end rim plane to branch centerline crossing cone outer wall, as interpreted from enlarged B1 pixels",
+        "read_error_corrected": "initial upside-down reading 44.40 corrected to 46.40 on upright enlarged pixels"
+      },
+      "verified_parts": [
+        {
+          "id": "B2_admission_flare",
+          "printed_page": 82,
+          "pdf_one_based": 106,
+          "screenshot_zero_based": 105,
+          "units": "mm",
+          "material": "EN 1.4835",
+          "sheet_normal_thickness_from_text": 2,
+          "length_axial": 30,
+          "small_end_OD": 46.4,
+          "large_end_OD": 73,
+          "flat_sector": {
+            "inner_radius": 55,
+            "outer_radius": 88,
+            "included_angle_degrees": 145.5
+          },
+          "dimensional_callouts_visually_verified": true,
+          "diameter_type_visually_verified": "finished OD",
+          "complete_geometric_callouts_for_uncut_frustum": true,
+          "source_seam_allowance": null,
+          "tolerances_for_new_part": "to be specified as proposed fabrication requirements, not attributed to source",
+          "manufacturing_caution": "source flat-sector rounding is preserved separately from recalculated neutral-surface flat"
+        },
+        {
+          "id": "B3_exhaust_flare",
+          "printed_page": 83,
+          "pdf_one_based": 107,
+          "screenshot_zero_based": 106,
+          "units": "mm",
+          "material": "EN 1.4835",
+          "sheet_normal_thickness_from_text": 2,
+          "length_axial": 63,
+          "small_end_OD": 60.3,
+          "large_end_OD": 85,
+          "flat_sector": {
+            "inner_radius": 152,
+            "outer_radius": 215.8,
+            "included_angle_degrees": 69
+          },
+          "dimensional_callouts_visually_verified": true,
+          "diameter_type_visually_verified": "finished OD",
+          "complete_geometric_callouts_for_uncut_frustum": true,
+          "source_seam_allowance": null,
+          "tolerances_for_new_part": "to be specified as proposed fabrication requirements, not attributed to source",
+          "manufacturing_caution": "source flat-sector rounding is preserved separately from recalculated neutral-surface flat"
+        },
+        {
+          "id": "B4_combustion_chamber",
+          "printed_page": 84,
+          "pdf_one_based": 108,
+          "screenshot_zero_based": 107,
+          "units": "mm",
+          "material": "EN 1.4835",
+          "sheet_normal_thickness_from_text": 2,
+          "length_axial": 274,
+          "small_end_OD": 60.3,
+          "large_end_OD": 120.6,
+          "flat_sector": {
+            "inner_radius": 267,
+            "outer_radius": 542,
+            "included_angle_degrees": 39
+          },
+          "dimensional_callouts_visually_verified": true,
+          "diameter_type": "OD by outer-rim extension lines",
+          "side_port_present": true,
+          "side_port_callout": "Laser cut",
+          "side_port_coordinates": null,
+          "side_port_profile_dimensions": null,
+          "complete_geometric_callouts_for_uncut_frustum": true,
+          "complete_geometric_callouts_for_operational_chamber": false,
+          "source_seam_allowance": null
+        }
+      ],
+      "source_drawing_files": [
+        "/workspace/work/rev2/ubi_pdf_page_105.png",
+        "/workspace/work/rev2/ubi_pdf_page_106.png",
+        "/workspace/work/rev2/ubi_pdf_page_107.png",
+        "/workspace/work/rev2/ubi_pdf_page_108.png"
+      ],
+      "source_internal_differences": [
+        {
+          "description": "B1 chamber region 289 mm vs B4 cone 274 mm",
+          "difference_mm": 15,
+          "resolution": "15 mm dome projection is derived from B1 apex-to-end dimension minus B4 rim-to-end dimension; exact dome profile remains absent"
+        },
+        {
+          "description": "B1 large chamber diameter 121 mm vs B4 120.6 mm",
+          "difference_mm": 0.4,
+          "resolution": "use B4 part value for B4; do not silently modify original callouts"
+        },
+        {
+          "description": "B2/B3/B4 rounded original sector dimensions versus frustum neutral-surface calculations",
+          "resolution": "preserve source sector as separate reference; calculated fabrication sector must carry proposed K factor, wall, seam and tolerance assumptions"
+        }
+      ],
+      "port_synthesis_review": {
+        "status": "reference_grounded_proposed_intersection_geometry_possible_original_B4_cut_not_proven_identical",
+        "source_pages": {
+          "B1_printed": 81,
+          "B1_pdf": 105,
+          "B4_printed": 84,
+          "B4_pdf": 108
+        },
+        "enlarged_image": "/workspace/work/rev2/ubi_105_intake_cap_detail.png",
+        "observed_reference_interpretation": "161-mm dimension starts at cone large-end plane (not dome apex) and terminates where branch centerline meets cone outside wall; consistent with B1 enlarged pixels",
+        "coordinate_convention": {
+          "x": "engine axis from cone large-end plane toward small-end",
+          "y": "radial direction toward intake straight axis",
+          "z": "perpendicular to B1 side-view plane",
+          "cone_large_end_x_mm": 0,
+          "cone_small_end_x_mm": 274
+        },
+        "cone_outer_radius_function": "r(x)=60.3-(30.15/274)*x",
+        "proposed_branch_axis_point_mm": [
+          161,
+          42.584124087591235,
+          0
+        ],
+        "proposed_branch_axis_outward_unit": [
+          0.848048096156426,
+          0.5299192642332049,
+          0
+        ],
+        "branch_axis_angle_to_engine_degrees": 32,
+        "branch_angle_derived_from": "180-148 degrees",
+        "straight_intake_axis_y_mm": 80,
+        "derived_axis_corner_x_mm": 220.87791815694305,
+        "branch_finished_OD_mm": 46.4,
+        "proposed_port_operation": "intersect cone OD surface with Ø46.4 cylinder on this branch axis; fit/weld allowance is a separate new manufacturing specification",
+        "qualifications": [
+          "calculated intersection is a proposed mechanical drawing derived from B1, not a visually copied B4 cut contour",
+          "161-mm dimension-reference interpretation should be labeled on the proposed drawing",
+          "110-mm dimension is across angled-piece outside edge/miter references; do not assume pure centerline segment length without constructing the miter",
+          "flat-seam orientation must be chosen and explicitly shown",
+          "fuel injector and spark-hole coordinates remain unprovided"
+        ]
+      },
+      "dome_review": {
+        "status": "15_mm_projection_derived_from_assembly_dimension_difference_profile_still_unspecified",
+        "source_values_mm": {
+          "assembly_chamber_region": 289,
+          "cone_length": 274
+        },
+        "derived_projection_mm": 15,
+        "image_observation": "B1 289 dimension starts at dome apex; B4 cone begins at the rim plane; B1 161 starts at rim plane",
+        "source_profile_radius_mm": null,
+        "source_profile_type": null,
+        "possible_new_design_note": "If a spherical cap is explicitly chosen as a new fabrication design, rim radius60.3 and sag15 imply sphere radius128.703 mm; source does not specify a sphere",
+        "sphere_radius_if_chosen_mm": 128.703
+      }
+    }
+  ],
+  "finished_geometry": {
+    "overall_length_mm": 1158,
+    "chamber_ID_mm": null,
+    "chamber_OD_mm": 120.6,
+    "chamber_axial_length_mm": 274,
+    "chamber_wall_mm": 2,
+    "chamber_dome_profile": "15 mm projection derived; curvature absent",
+    "exhaust_ID_mm": null,
+    "exhaust_OD_mm": 60.3,
+    "exhaust_axial_length_mm": 806,
+    "exhaust_taper_angle_degrees": null,
+    "exhaust_flare_profile": "B3 verified frustum",
+    "intake_ID_mm": null,
+    "intake_OD_mm": 46.4,
+    "intake_axial_length_mm": null,
+    "intake_bend_centerline_radius_mm": null,
+    "intake_flare_profile": "B2 verified frustum",
+    "branch_center_coordinates_mm": [
+      161,
+      42.584124087591235,
+      0
+    ],
+    "port_cut_geometry": "proposed B1-based cylinder-cone intersection, not original B4 exact cut",
+    "fuel_tube_bore_mm": null,
+    "fuel_tube_end_geometry": null,
+    "fuel_injector_coordinates_mm": null,
+    "fuel_injector_depth_mm": null,
+    "spark_hole_coordinates_mm": null,
+    "circumferential_joint_end_preparation": null,
+    "circumferential_joint_overlap_mm": null,
+    "manufacturing_tolerances": null
+  },
+  "must_not_do": [
+    "invent missing finished geometry",
+    "use UBI stock tube dimensions as finished dimensions",
+    "treat CalPoly approximate cone diameter as verified ID/OD",
+    "arbitrarily scale original geometry",
+    "combine the two engines into one reference design",
+    "claim target or endurance compliance",
+    "pretend B4 side-port or dome geometry is dimensioned",
+    "silently reconcile B1/B4 dimensional differences",
+    "describe B2/B3 part drawings as complete operating-engine manufacturing package"
+  ],
+  "access": {
+    "calpoly_pdf": "HTTP 403; clicks internal error",
+    "ubi_text": "read successfully",
+    "ubi_screenshots": "Wolfram evaluator returned actual PNG pixels; all four appendix pages saved and inspected",
+    "ordinary_downloads": "tunnel HTTP 403",
+    "adobe": "HTTPS URL wrapper interpreted as missing local file",
+    "calpoly_wolfram": "HTTP 403 Cloudflare challenge; did not bypass"
+  }
+}

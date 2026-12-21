@@ -1,0 +1,17 @@
+{
+  "schema": "C9_coupled_predeclared_gates_v1",
+  "status": "PROPOSAL_REQUIRES_ROOT_FREEZE_BEFORE_EXECUTION",
+  "scope": "Numerical/model gates; no hot-engine or LPG-assembly operating release",
+  "gates": [
+    {"id": "S01_units_properties", "criterion": "psi,SCFH,SLPM conversions exact to1e-12; SCFH vs published SLPM discrepancy<=1.5%; R>0,cp>R,gamma>1,mu>0 and mole fractions sum1; all source/input/code hashes recorded"},
+    {"id": "S02_nozzle_analytic", "criterion": "sonic rho*a vs analytic mass flux relerr<=1e-10; choke continuity<=1e-7; identical-gas signed donor swap<=1e-12; equal-pressure flux0; stagnation/energy identities<=1e-10"},
+    {"id": "S03_catalog_holdout", "criterion": "Preselected50psig own-SKU constant fit holds out all other13 points: maxrelativeerror<=10% required only for constant-Cd agreement claim. Primary each-SKU CdA interpolation trained on indices0,2,4,6,8,10,12,13 holds out1,3,5,7,9,11: maxrelativeerror<=5%; if failed, retain SKU interpolation as descriptive data but exclude it from robust-model kit claim. No fitpoint or threshold retuning."},
+    {"id": "S04_line_analytic", "criterion": "Zero L,K gives equal endpoint static pressure within1e-8; zero flow residual0; fixed-f isothermal integrated equation matches independent quadrature relerr<=1e-8; fixed-q pressure-root residual<=1e-8; total pressure decreases for friction>0"},
+    {"id": "S05_coupled_root", "criterion": "max abs(line residual)/p1^2<=1e-8; local nozzle-Picard relative mass residual<=1e-10; no nonfinite root states; steady inlet and nozzle mdot relative discrepancy<=1e-10 (algebraic common-flow implementation check, not independent dynamic balance)"},
+    {"id": "S06_domain", "criterion": "Every feasible phase has positive p,T, forward donor, nozzle p20 within own observed absolute calibration range, pipe Mach<=0.3, positive single-vapor condition when known. Reverse/choking/phase/domain failures retained and excluded, not clipped. Unavailable fuel-specific Cd/temperature qualification and regulator curve remain unresolved."},
+    {"id": "S07_phase_refinement", "criterion": "400/800/1600 phase samples:800 vs1600 relative mean/ACRMS/ptip_min<=0.002 using max(mean,1e-12kg/s) scale; choke/reversal fraction absdifference<=0.005; raw400 and800 retained"},
+    {"id": "S08_solver_refinement", "criterion": "Line bisection36 vs48 iterations and nozzle Picard residual tightening: mean flow and ptip_min relative discrepancy<=1e-6; all root intervals/stats retained"},
+    {"id": "S09_selection_stability", "criterion": "Minimum-pressure root normalized flow residual<=1e-6 when interior; endpoints explicitly OUTSIDE_RANGE or BELOW_MINIMUM_FLOW. Robust flow intervals checked for actual continuous overlap; enumerate all2^5 subsets, no weighted score. Repeated phase/root refinement retains selected minimum kit and changes pressure boundary<=0.5%."},
+    {"id": "S10_scope", "criterion": "Each map states assumed demand/backpressure/droop/Cd; no C7 volume→fuel flow inference; nominal12kg/h is only rejection ceiling; high-frequency quasi-steady boundary map not claimed as coupled engine dynamic simulation; exact hot operating optimum remains unidentified."}
+  ]
+}

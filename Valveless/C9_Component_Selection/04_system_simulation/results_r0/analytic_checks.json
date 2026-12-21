@@ -1,0 +1,45 @@
+{
+  "checks": {
+    "S01_units_properties": true,
+    "S02_nozzle_analytic": true,
+    "S04_line_analytic": true,
+    "S03_catalog_holdout": false
+  },
+  "details": {
+    "nozzle": {
+      "sonic_relative_errors": [
+        1.404093880192936e-16,
+        0.0
+      ],
+      "critical_continuity_errors": [
+        2.4925474561185004e-12,
+        2.5079061784189335e-12
+      ],
+      "energy_errors": [
+        4.537375064499322e-17,
+        4.537375064499322e-17,
+        7.562291774165536e-18,
+        5.7092787362102554e-18,
+        5.2684313750733456e-17,
+        5.2684313750733456e-17,
+        4.139481794700486e-17,
+        3.814082210081576e-17
+      ],
+      "reverse_air_surrogate_kg_s": -0.00025847249374867247
+    },
+    "line": {
+      "integral_relative_error": 1.5271110325651647e-16,
+      "fixed_f_pressure_error": 1.6007106751203538e-15,
+      "zero_line_pressure_error": 8.731149137020111e-16,
+      "formula_units": "Pa² = (kg/m²/s)²*(J/kg/K)*K",
+      "zero_flow_loss_exact": true
+    },
+    "constant_model_failures_preserved": [
+      "B-20-SS"
+    ],
+    "interpolation_model_failures": [
+      "B-20-SS"
+    ]
+  },
+  "SCFH_vs_SLPM_max_relative_error": 0.004350963834710922
+}

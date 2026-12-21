@@ -1,0 +1,59 @@
+{
+  "schema": "C8_fuel_injector_engineering_selection_v1",
+  "created_utc": "2026-10-30T09:44:37.426877+00:00",
+  "state": "ENGINEERING_ARCHITECTURE_SELECTED_PART_RELEASE_CONDITIONAL",
+  "fuel_choice": "composition-verified propane, vapour withdrawal",
+  "reference_calculation_fuel": "pure C3H8; actual domestic product composition not yet certified",
+  "injector_architecture": "replaceable continuous single gas jet; supplier-qualified pressure-containing train",
+  "source_architecture": "approved vapour-draw cylinder/source; LPG-vapour regulation; manual isolation; de-energized-closed shutoff; filter; rated line/fittings; calibrated consumption; applicable reverse-flow/flame provisions",
+  "rationale": "Fabrication-first engineering choice supported by actual thermodynamic/phase/feed screening and primary sources; no demonstrated engine-performance or cash-cost optimum",
+  "engine_mass_is_objective": false,
+  "weighted_score_used": false,
+  "criteria_file": "decision_criteria.json",
+  "evidence_snapshot": "selection_evidence_snapshot.json",
+  "author_numerical_gates_pass": true,
+  "independent_review_status": "passed",
+  "independent_evidence": [
+    {
+      "path": "06_independent/raw/thermo_campaign_audit.json",
+      "sha256": "2c54ce0fed8d4e2671833afe31fb1be7ae0e264ca6aef99be8748889d4073a68",
+      "explicit_pass": true
+    },
+    {
+      "path": "06_independent/raw/feed_campaign_audit.json",
+      "sha256": "99955ca6e6ca3737475304ca7eee8d01c446b11858d455894aa447cc5f52be22",
+      "explicit_pass": true
+    },
+    {
+      "path": "06_independent/raw/phase_mixture_audit.json",
+      "sha256": "d9f2b665e2fa9996ac75ab3befd39e3c5fd99e3f7762e4c03d4cff97233a377d",
+      "explicit_pass": true
+    },
+    {
+      "path": "06_independent/raw/source_audit_campaign.json",
+      "sha256": "30197087138a9f93b6d0d731a992a6cf22364714619f07a1ccae6c6f995a547a",
+      "explicit_pass": true
+    }
+  ],
+  "actual_product": null,
+  "exact_injector_SKU": null,
+  "orifice_m": null,
+  "Cd": null,
+  "actual_supply_setpoint_Pa_abs": null,
+  "actual_fuel_demand_kg_s": null,
+  "new_fuel_port_thread": null,
+  "new_fuel_port_location": null,
+  "full_system_cost_KRW": null,
+  "budget_target_met": null,
+  "C7_geometry_modified": false,
+  "C7_capped_stub_repurposed": false,
+  "self_sustained_hot_operation_validated": false,
+  "thrust_validated": false,
+  "mission_600s_validated": false,
+  "reversal_conditions": [
+    "No locally approved composition-verified propane source/regulator with draw capacity over the actual envelope",
+    "Measured C7 demand or pressure/temperature/backflow outside qualified continuous gas-jet system envelope",
+    "Matched liquid spray system demonstrated to meet mixing/starting/mission better at acceptable complete-system cost and fabrication burden",
+    "Verified local full-system quotes favour another candidate without creating unresolved performance/supply gates"
+  ]
+}

@@ -1,0 +1,48 @@
+{
+  "schema": "c9-independent-pre-output-gates-v1",
+  "status": "approved_by_root_before_primary_outputs; physical_missing_inputs_are_separate_from_numerical_FAILURE",
+  "authored_utc": "2026-10-30T10:13:39Z",
+  "independence": "No imports, calls, or copied primary calculation functions. Shared raw inputs and Cantera/CoolProp property environment are disclosed.",
+  "numerical": {
+    "per_sku_air_holdout_max_relative_error": 0.10,
+    "per_sku_min_fit_count": 1,
+    "per_sku_min_disjoint_holdout_count": 1,
+    "predeclared_alternative_empirical_sku_curve_holdout_max_relative_error": 0.05,
+    "predeclared_alternative_empirical_sku_curve_fit_indices": [0,2,4,6,8,10,12,13],
+    "predeclared_alternative_empirical_sku_curve_holdout_indices": [1,3,5,7,9,11],
+    "alternate_mach_nozzle_relative_error": 1e-7,
+    "coupled_line_normalized_root_residual": 1e-8,
+    "alternate_static_scalar_relative_difference": 0.001,
+    "refinement_mean_flow_min_tip_pressure_directional_stats_relative_difference": 0.005,
+    "tank_raw_mass_energy_dynamic_scale_relative_residual": 0.001,
+    "tank_alternate_temperature_absolute_K": 0.2,
+    "tank_alternate_pressure_relative": 0.01,
+    "tank_alternate_liquid_mass_fraction_initial_total_mass": 0.002,
+    "tank_refinement_pressure_crossing_time_absolute_s": 2.0
+  },
+  "logical": {
+    "exact_file_hash_match": true,
+    "pressure_station_and_gauge_absolute_consistent": true,
+    "sku_curve_independence_and_units": true,
+    "choking_continuity_equal_pressure_zero_reverse_donor": true,
+    "manufacturer_max_capacity_not_flat_curve": true,
+    "fuel_composition_phase_and_property_scope_preserved": true,
+    "rigid_vessel_vapor_enthalpy_no_double_latent_heat": true,
+    "actual_600s_claim_requires_actual_V_UA_fill_and_fuel": true,
+    "actual_C7_optimum_requires_measured_demand_backpressure_and_thermal_conditions": true,
+    "generic_restrictor_not_certified_hot_injector": true,
+    "unquoted_cost_not_zero": true
+  },
+  "failure_policy": "No post-output relaxation or arbitrary reclassification. Numerical failures remain failed for that formulation/run; revised inputs/code require preserved old output and a separately identified rerun. Missing actual-cylinder V/UA/fill is MISSING_INPUT/INSUFFICIENT for physical 600 s certification, not a numerical FAIL or a proved physical capacity failure. Applicability and experimental validation have separate verdicts.",
+  "pre_output_amendment": {
+    "utc": "2026-10-30T10:17:00Z",
+    "root_approval": "Root approved numerical limits and clarified actual-cylinder missing input classification. 04 proposed interpolation <=5% before campaign; explicitly added as a different model gate. Independent basic-air singlefit was already run and remains archived FAIL for B20 at 10.5729%; this amendment does not relax it.",
+    "tank_alternate_preselected_cases": [
+      {"volume_L":12,"fill_liquid_volume_fraction":0.5,"UA_W_K":15,"T0_C":20,"withdrawal_g_s":1},
+      {"volume_L":7.1,"fill_liquid_volume_fraction":0.2,"UA_W_K":30,"T0_C":20,"withdrawal_g_s":5},
+      {"volume_L":12,"fill_liquid_volume_fraction":0.8,"UA_W_K":0,"T0_C":-10,"withdrawal_g_s":0.2},
+      {"volume_L":7.1,"fill_liquid_volume_fraction":0.2,"UA_W_K":30,"T0_C":20,"withdrawal_g_s":2}
+    ],
+    "pre_execution_case_amendment_reason": "Primary tank schema stops initially-20C states at t0; replaced with-10C for a nonzero comparison interval and added lower-demand low-fill sample to examine phase transition. Original independent sample file and gate copy retained in history. No numerical threshold changed."
+  }
+}

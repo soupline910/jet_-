@@ -1,0 +1,43 @@
+{
+  "status": "UNRESOLVED",
+  "source_id": "H04",
+  "source_page": "evidence/pages/H04.md",
+  "source_page_sha256": "428f63214e0e45cef473adc8fa467f64a8a83755f0bd5bb07c187b923393a77d",
+  "unchanged_raw": "evidence/raw/gok_manual_full.json",
+  "raw_sha256": "09d25758a1a560868d9737074141d404e19452b70ec283a7e3c708b77953243c",
+  "reviewed_sections": [
+    "TECHNICAL DATA",
+    "GENERAL",
+    "ADJUSTABLE PRESSURE REGULATOR OPTION",
+    "OPTIONAL PRESSURE GAUGE",
+    "START-UP",
+    "TROUBLESHOOTING"
+  ],
+  "pd_definition_found": "outlet pressure fixed/adjustable only",
+  "nominal_setpoint_vs_actual_loaded_definition_found": false,
+  "minimum_headroom_Pa_sourced": 150000,
+  "gauge_vs_absolute_reference": "still not explicitly defined in recovered source",
+  "model_interpretations": [
+    {
+      "pd_reference": "nominal_adjusted_gauge_setpoint",
+      "formula": "p_atm+Pset+150000Pa",
+      "status": "model acceptance choice, not source-resolved hardware criterion"
+    },
+    {
+      "pd_reference": "actual_loaded_outlet",
+      "formula": "p_loaded_abs+150000Pa",
+      "status": "alternative unresolved interpretation"
+    }
+  ],
+  "example_from_parent_model": {
+    "Pset_bar_g": 2.435495,
+    "droop_fraction_assumed": 0.1,
+    "atmosphere_bar_abs": 1.01325,
+    "loaded_bar_g": 2.1919455,
+    "minimum_inlet_A_bar_abs": 4.948745,
+    "minimum_inlet_B_bar_abs": 4.7051955,
+    "threshold_difference_bar": 0.24354949999999986
+  },
+  "interpretation": "Between A and B thresholds, model classification depends on unresolved pd reference; no actual hardware failure established. Passing both also does not qualify actual capacity/dynamics.",
+  "physical_inputs_or_source_files_modified": false
+}

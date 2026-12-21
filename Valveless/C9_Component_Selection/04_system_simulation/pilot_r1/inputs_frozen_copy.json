@@ -1,0 +1,232 @@
+{
+  "schema": "C9_coupled_SKU_screen_v1",
+  "status": "PROPOSAL_REQUIRES_ROOT_FREEZE_BEFORE_EXECUTION",
+  "scope": "Conditional nonreacting supply/nozzle characterization; no inferred C7 demand, engine optimum, hot-hardware release or regulator dynamic validation",
+  "catalog_path": "../01_injector_catalog/air_curves.json",
+  "regulator_primary": {
+    "manufacturer": "GOK",
+    "model": "M50-V",
+    "exact_part": "01 542 16",
+    "setpoint_min_Pa_g": 50000.0,
+    "setpoint_max_Pa_g": 400000.0,
+    "pressure_reference_status": "Nominal source range0.5–4bar; gauge interpretation is an explicit engineering assumption, not manufacturer-confirmed reference",
+    "nominal_capacity_kg_h": 12.0,
+    "capacity_role": "Upper catalogue rejection screen only; no flat capacity or pressure-droop curve is inferred",
+    "inlet_headroom_Pa": 150000.0,
+    "inlet_max_Pa_g_assumed": 1600000.0,
+    "source_url": "https://www.gok.de/en/Mitteldruckregler-Typ-M50-V-verstellbar-0154216"
+  },
+  "regulator_secondary": {
+    "manufacturer": "Daekwang",
+    "model": "DK305",
+    "setpoint_min_Pa_g": 10000.0,
+    "setpoint_max_Pa_g": 100000.0,
+    "pressure_reference_status": "Source0.01–0.1MPa has no explicit g/abs; gauge interpretation assumed for this conditional comparison",
+    "nominal_capacity_kg_h": null,
+    "capacity_role": "Source2000L/h at0.05MPa omits standard/actual T,p and inlet conditions; no mass capacity conversion or delivery guarantee allowed",
+    "inlet_headroom_Pa": null,
+    "inlet_max_Pa_g_assumed": null
+  },
+  "p_atm_Pa_abs": 101325.0,
+  "psi_to_Pa": 6894.757293168,
+  "scfh_to_m3_s": 7.86579072e-06,
+  "catalog_air": {
+    "R_J_kg_K": 287.05,
+    "gamma": 1.4,
+    "upstream_T_role": "Exact-item standard temperature used as an engineering assumption for actual upstream temperature"
+  },
+  "gases": [
+    {
+      "id": "propane",
+      "mole_fractions": {
+        "Propane": 1.0
+      },
+      "T_K": 293.15
+    },
+    {
+      "id": "propane80_nbutane20",
+      "mole_fractions": {
+        "Propane": 0.8,
+        "n-Butane": 0.2
+      },
+      "T_K": 293.15
+    }
+  ],
+  "property_model": "CoolProp CP0MASS and molar mass; ideal-mixture cp and R, frozen at T; pure viscosities combined by Wilke; HEOS Z and dew pressure reported as domain diagnostics, not a real-gas nozzle solution",
+  "catalog_model": {
+    "primary": "Piecewise linear interpolation of each own-SKU effective CdA versus absolute upstream stagnation pressure; no extrapolation outside observed1..100psig",
+    "massflow_column": "air_scfh",
+    "constant_fit_psig": 50.0,
+    "constant_holdout": "All other13 source points, preselected before results",
+    "interpolation_fit_indices": [
+      0,
+      2,
+      4,
+      6,
+      8,
+      10,
+      12,
+      13
+    ],
+    "interpolation_holdout_indices": [
+      1,
+      3,
+      5,
+      7,
+      9,
+      11
+    ],
+    "interpolation_holdout_gate_max_relative_error": 0.05,
+    "final_interpolation": "All14 observed knots after predeclared holdout diagnostic; this is interpolation, not independent fuel validation",
+    "propane_Cd_transfer_multipliers": [
+      0.9,
+      1.0,
+      1.1
+    ],
+    "transfer_uncertainty_role": "Assumed sensitivity bounds, not a measured confidence interval or tolerance"
+  },
+  "line_base": {
+    "ID_m": 0.006,
+    "L_m": 1.0,
+    "K": 5.0,
+    "roughness_m": 1.5e-06
+  },
+  "line_sensitivity": {
+    "ID_m": [
+      0.004,
+      0.006,
+      0.008
+    ],
+    "L_m": [
+      0.5,
+      1.0,
+      2.0
+    ],
+    "K": [
+      0.0,
+      5.0,
+      15.0
+    ],
+    "mu_multipliers": [
+      0.8,
+      1.0,
+      1.2
+    ]
+  },
+  "line_model": "Steady ideal-gas isothermal constant-area momentum including acceleration: p1^2-p2^2=G^2 R T(f_D L/D+K+2ln(p1/p2)); f_D Churchill(Re,epsilon/D). K is a lumped low-Mach approximation. Inlet/outlet are static pressure taps. Nozzle p20,T20 are corrected from local static p2,T by local M and isentropic stagnation relations.",
+  "regulator_droop_fraction_of_set_gauge_pressure": [
+    0.0,
+    0.05,
+    0.1,
+    0.2
+  ],
+  "regulator_droop_model": "p1_abs=p_atm+(1-droop)*setpoint_g; independent pointwise bounds on unknown delivery. No rated-capacity slope, response time, lockup or guaranteed pressure is inferred",
+  "operating_map_setpoints_Pa_g": [
+    50000.0,
+    100000.0,
+    200000.0,
+    300000.0,
+    400000.0
+  ],
+  "pressure_grid_Pa_g": [
+    50000.0,
+    60000.0,
+    75000.0,
+    100000.0,
+    125000.0,
+    150000.0,
+    175000.0,
+    200000.0,
+    250000.0,
+    300000.0,
+    350000.0,
+    400000.0
+  ],
+  "backpressure": {
+    "mean_Pa_abs": 101325.0,
+    "amplitudes_over_atm": [
+      0.0,
+      0.1,
+      0.3,
+      0.6
+    ],
+    "formula": "p_b=p_atm*(1+a*sin(theta))",
+    "actual_trace_status": "Unmeasured; these deterministic scenarios are assumptions with no probability weights"
+  },
+  "phase_points": [
+    400,
+    800,
+    1600
+  ],
+  "quasi_steady_frequency_diagnostic_Hz": [
+    1.0,
+    10.0,
+    50.0,
+    100.0,
+    200.0
+  ],
+  "dynamic_validity": "Frequency-independent imposed-boundary quasi-steady snapshots only. omega*L/c and f*line-inventory-time are reported; high-frequency line acoustics/inertance, regulator response, and chamber feedback are not solved. Do not label these actual dynamic engine predictions.",
+  "demand_g_s": [
+    0.1,
+    0.15,
+    0.2,
+    0.25,
+    0.3,
+    0.4,
+    0.5,
+    0.6,
+    0.75,
+    0.8,
+    1.0,
+    1.2,
+    1.4,
+    1.5,
+    1.6,
+    1.8,
+    2.0,
+    2.5,
+    3.0,
+    4.0,
+    5.0
+  ],
+  "heat_normalization_LHV_J_kg": 46000000.0,
+  "heat_normalization_role": "Assumed reporting conversion only; it does not estimate engine heat or fuel need from geometry",
+  "kit_envelope": {
+    "demand_min_g_s": 0.15,
+    "demand_max_g_s": 1.5,
+    "backpressure_amplitudes_over_atm": [
+      0.0,
+      0.1,
+      0.3
+    ],
+    "criterion": "Minimum SKU count whose union of robust recalibratable flow intervals continuously covers the declared arbitrary characterization envelope; enumerate every subset. This is not a fixed setting guaranteed to deliver exact flow and is not an engine-optimal kit."
+  },
+  "robust_bounds": {
+    "line_scenarios": [
+      "best_ID8_L0.5_K0",
+      "base_ID6_L1_K5",
+      "worst_ID4_L2_K15"
+    ],
+    "gas_ids": [
+      "propane",
+      "propane80_nbutane20"
+    ],
+    "Cd_multipliers": [
+      0.9,
+      1.1
+    ],
+    "droop_fractions": [
+      0.0,
+      0.2
+    ],
+    "role": "Deterministic box sensitivity; no probabilities. Robust recalibratable interval lower endpoint=max flow at minimum allowable setting, upper endpoint=min flow at maximum setting across admitted scenarios."
+  },
+  "iteration_policy": "Pilot analytic/catalog/one coupled case; campaign including phase and root refinement; one numerical correction only for diagnosed failure with raw data retained; stop if gates pass and selected kit/pressure regions stable. New actual demand, pressure trace, fuel calibration or regulator droop data is required to identify an engine setting.",
+  "execution": {
+    "pilot_max_wall_s": 180.0,
+    "case_max_wall_s": 1800.0,
+    "disk_budget_bytes": 150000000,
+    "root_serial_execution_only": true,
+    "new_installations": false
+  }
+}
