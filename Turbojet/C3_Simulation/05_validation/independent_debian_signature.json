@@ -1,0 +1,19 @@
+{
+  "command": [
+    "gpg",
+    "--homedir",
+    "/workspace/work/turbojet_c3/05_validation/gpgcheck",
+    "--no-default-keyring",
+    "--keyring",
+    "/usr/share/keyrings/debian-archive-keyring.gpg",
+    "--verify",
+    "/workspace/work/turbojet_c3/03_structure/sources/debian_bookworm_Release.gpg",
+    "/workspace/work/turbojet_c3/03_structure/sources/debian_bookworm_Release"
+  ],
+  "returncode": 0,
+  "signed_Release_sha256": "abcf5882746e0f68171f41adbb4ac01b74b49d62d203379befb9265804311a4f",
+  "signature_sha256": "a8365eb9127ca7d85dee26a74318f28fe609d9d3a5af1008329a61b753492b80",
+  "public_keyring_sha256": "506b815cbb32d9b6066b4a2aa524071e071761e7e7f68c3ac74f3061ba852017",
+  "good_signatures_observed": 3,
+  "scope": "Signature integrity against the installed/public selected Debian archive keyring; no personal web-of-trust certification asserted"
+}

@@ -1,0 +1,161 @@
+{
+  "parameters_sha256": "4efaf0a9392704611e7d11cc54700beeff8bbe1e4c341bf5e0fe0059f56ce2da",
+  "base_envelope_before_explicit_cavity_and_metal_subtraction": {
+    "name": "Fluid_core_actual_metal_subtracted",
+    "role": "fluid_full360",
+    "vertices": 1536,
+    "polygons": 1536,
+    "triangles": 3072,
+    "boundary_edges": 0,
+    "nonmanifold_edges": 0,
+    "loose_vertices": 0,
+    "connected_components": 1,
+    "signed_volume_m3": 0.003975420777023641,
+    "bounds_m": {
+      "min": [
+        0.1340000033378601,
+        -0.08399999886751175,
+        -0.08399999886751175
+      ],
+      "max": [
+        0.40400001406669617,
+        0.08399999886751175,
+        0.08399999886751175
+      ],
+      "size": [
+        0.27000001072883606,
+        0.1679999977350235,
+        0.1679999977350235
+      ]
+    },
+    "positive_closed_solid": true
+  },
+  "after_metal_subtraction": {
+    "name": "Fluid_core_actual_metal_subtracted",
+    "role": "fluid_full360",
+    "vertices": 28452,
+    "polygons": 57796,
+    "triangles": 57796,
+    "boundary_edges": 0,
+    "nonmanifold_edges": 0,
+    "loose_vertices": 0,
+    "connected_components": 10,
+    "signed_volume_m3": 0.0038164058747346876,
+    "bounds_m": {
+      "min": [
+        0.1340000033378601,
+        -0.08399999886751175,
+        -0.08399999886751175
+      ],
+      "max": [
+        0.40400001406669617,
+        0.08399999886751175,
+        0.08399999886751175
+      ],
+      "size": [
+        0.27000001072883606,
+        0.1679999977350235,
+        0.1679999977350235
+      ]
+    },
+    "positive_closed_solid": true
+  },
+  "subtracted_metal_objects": [
+    "Packaging_case_segment_1",
+    "Packaging_case_segment_2",
+    "Packaging_case_segment_3",
+    "Packaging_case_segment_4",
+    "Packaging_case_segment_5",
+    "Packaging_case_segment_6",
+    "Common_shaft_conditional",
+    "Compressor_hub_and_solid_backplate",
+    "Inlet_and_impeller_shroud",
+    "Compressor_main_blade_01",
+    "Compressor_main_blade_02",
+    "Compressor_main_blade_03",
+    "Compressor_main_blade_04",
+    "Compressor_main_blade_05",
+    "Compressor_main_blade_06",
+    "Compressor_main_blade_07",
+    "Compressor_main_blade_08",
+    "Compressor_main_blade_09",
+    "Compressor_main_blade_10",
+    "Compressor_main_blade_11",
+    "Compressor_main_blade_12",
+    "Diffuser_return_front_outer_wall",
+    "Diffuser_return_back_inner_wall",
+    "Conditional_backface_stationary_rear_cover",
+    "Inner_plenum_pressure_wall",
+    "Outer_plenum_pressure_wall",
+    "Combustor_outer_liner_real_perforations",
+    "Combustor_inner_liner_real_perforations",
+    "Combustor_dome_real_perforations",
+    "Conditional_aft_plenum_inner_closure",
+    "Conditional_aft_plenum_outer_closure",
+    "Fuel_injector_position_hollow_stem_01",
+    "Fuel_injector_position_hollow_stem_02",
+    "Fuel_injector_position_hollow_stem_03",
+    "Fuel_injector_position_hollow_stem_04",
+    "Fuel_injector_position_hollow_stem_05",
+    "Fuel_injector_position_hollow_stem_06",
+    "Fuel_injector_position_hollow_stem_07",
+    "Fuel_injector_position_hollow_stem_08",
+    "Turbine_interface_outer_duct_BOUNDARY_ONLY",
+    "Turbine_interface_inner_duct_BOUNDARY_ONLY",
+    "Conditional_fixed_area_exhaust_wall",
+    "Conditional_exhaust_centerbody",
+    "Liquid_lumen_and_stem_exclusion",
+    "Liquid_lumen_and_stem_exclusion",
+    "Liquid_lumen_and_stem_exclusion",
+    "Liquid_lumen_and_stem_exclusion",
+    "Liquid_lumen_and_stem_exclusion",
+    "Liquid_lumen_and_stem_exclusion",
+    "Liquid_lumen_and_stem_exclusion",
+    "Liquid_lumen_and_stem_exclusion"
+  ],
+  "boolean_steps": [
+    {
+      "backend": "manifold3d3.5.1",
+      "input_sha256": "66457321e140ed487e7a4344aff8f4d5f4aca4f069df66b24b891bb89bd0f9e0",
+      "parameters_sha256": "4efaf0a9392704611e7d11cc54700beeff8bbe1e4c341bf5e0fe0059f56ce2da",
+      "input_metal_count": 51,
+      "envelope_volume_m3": 0.004107570804484956,
+      "union_metal_volume_m3": 0.0028893390534696674,
+      "fluid_volume_m3": 0.0038164058738512064,
+      "remaining_metal_intersection_volume_m3": 1.227570889609653e-11,
+      "boundary_shell_components": 10,
+      "positive_volume_components": 1,
+      "negative_cavity_shells": 8,
+      "numerically_negligible_shells": 1,
+      "intersection_relative_tolerance": 1e-08,
+      "component_volumes_m3": [
+        0.003818323688790586,
+        -2.397268704484471e-07,
+        -2.3972686312639774e-07,
+        -2.3972686312640055e-07,
+        -2.397268704484274e-07,
+        -2.3972687298851606e-07,
+        -2.3972686312640065e-07,
+        -2.397268631263979e-07,
+        -2.3972687298851183e-07,
+        -7.237830359838992e-25
+      ],
+      "status": "Error.NoError",
+      "triangles": 57796,
+      "finite_vertex_count": 28452,
+      "physical_scope": "Topology/solid separation only; no aerodynamic or combustion validation",
+      "original_shape_build_parameters_sha256": "6c29cfcbf52b03ddb4881b30b0d0ec9cc74b0cda4262ce26e58118ce5b95461d",
+      "metadata_refresh_only_geometry_unchanged": true
+    }
+  ],
+  "enclosing_walls_already_in_envelope": [
+    "Diffuser_return_front_outer_wall",
+    "Diffuser_return_back_inner_wall",
+    "Inner_plenum_pressure_wall",
+    "Outer_plenum_pressure_wall / packaging case"
+  ],
+  "scope": "Stationary radial compressor outlet\u2192diffuser/return/plenum\u2192actual dome/liner holes\u2192combustor exit; no rotating passages, chemistry, NGV or turbine domain",
+  "CFD_mesh_status": "Geometry only; full360 perforated domain is NOT claimed as the reduced-order or OpenFOAM mesh used by C",
+  "original_shape_build_parameters_sha256": "6c29cfcbf52b03ddb4881b30b0d0ec9cc74b0cda4262ce26e58118ce5b95461d",
+  "metadata_refresh_only_geometry_unchanged": true
+}

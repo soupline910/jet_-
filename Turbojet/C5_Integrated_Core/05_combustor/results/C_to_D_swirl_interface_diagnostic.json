@@ -1,0 +1,50 @@
+{
+  "shared_input_sha256": "4efaf0a9392704611e7d11cc54700beeff8bbe1e4c341bf5e0fe0059f56ce2da",
+  "source_path": "../02_system/results/results.json",
+  "source_sha256_at_read": "b6639fa275923b4bb88901ced7218afd1632950f82d46975d99e7249f7c5b88a",
+  "source_case_selector": "cases[summary.case_id=='C5A_0015'].raw_point",
+  "C_outlet": {
+    "Cr3_m_s": 6.332454328748083,
+    "Ctheta3_m_s": 144.4589583162849,
+    "p_Pa": 184079.19185954763,
+    "T_K": 393.3779078354107,
+    "rho_kg_m3": 1.6304700890090729,
+    "Mach": 0.36374296358271935
+  },
+  "C_plenum_effective_area_m2": 0.015535175672001529,
+  "D_assumed_slow_plenum": {
+    "admissible": true,
+    "Mach": 0.01355240240581796,
+    "p_Pa": 201669.90238546414,
+    "T_K": 403.7653205786838,
+    "rho_kg_m3": 1.7403242698056305,
+    "velocity_m_s": 5.458113380363008,
+    "capacity_kg_s": 6.850184429305786,
+    "area_m2": 0.01688606051304514,
+    "dynamic_total_minus_static_Pa": 25.924191942467587
+  },
+  "C_total_Pt_Pa": 201695.8265774066,
+  "C_total_Tt_K": 403.78014197255095,
+  "assumed_static_recovery_gap_Pa": 17590.71052591651,
+  "assumed_static_recovery_gap_fraction_of_Pt": 0.08721405308386769,
+  "assumed_static_temperature_rise_K": 10.387412743273103,
+  "assumed_static_enthalpy_rise_J_kg": 10439.349806989469,
+  "nominal_D_equivalent_liner_static_Pa": 198059.3299385268,
+  "C_feed_minus_nominal_liner_static_Pa": -13980.138078979158,
+  "fixed_nominal_liner_forward_port_flow_static_reservoir_proxy_kg_s": 0.0,
+  "requested_through_air_kg_s": 0.15719080810640568,
+  "C_static_feed_resolved_liner_static_Pa": 180212.24165391107,
+  "C_static_feed_resolved_hole_dp_Pa": 3866.95020563656,
+  "nominal_D_S5_static_Pa": 192088.43931148195,
+  "C_static_feed_required_axial_static_drop_to_nominal_S5_Pa": -11876.197657570883,
+  "C_static_feed_compatible_with_nominal_S5_static": false,
+  "momentum_recovery_interface_validated": false,
+  "actual_deswirler_in_CAD": false,
+  "interpretation": [
+    "D's small axial-Mach state assumes most retained tangential kinetic head has become static pressure at nearly unchanged total pressure; no demonstrated recovery device, loss or flow field connects these states.",
+    "The D component_compatible flag only tests its own equivalent-orifice and downstream-pressure bookkeeping. It is not an S3-to-S4 angular-momentum/static-recovery compatibility result.",
+    "Static-reservoir use of C's actual p/T is a limiting sensitivity. The zero forward result at the nominal liner pressure does not establish actual zero flow or reverse flow; real turning/crossflow may use kinetic head and changes Cd.",
+    "Re-solving the gas reservoir from C static feed at fixed flow exposes a negative axial pressure budget against nominal S5. No replacement matched operating point or measured pressure-recovery curve is claimed.",
+    "Need measured/resolved residual swirl, plenum static and total pressure profiles, effective area/blockage, hole crossflow Cd, deswirl/turning/mixing losses and liner pressure before using the nominal air distribution as a physical result."
+  ]
+}

@@ -1,0 +1,19 @@
+{
+  "declared_before_solver_run": true,
+  "scope": "Stationary cold connected axisymmetric impeller-exit swirl boundary -> radial diffuser -> return -> plenum -> equivalent cold restriction. Rotor and combustion are not resolved.",
+  "boundary_rule": "prescribe inlet total pressure/temperature, inlet nonuniform swirl direction or tangential velocity; outlet static pressure; massflow is response",
+  "mesh": {"planned_cells": [1000,2250,5000], "systematic_linear_refinement_target": 1.5, "mesh_check": "checkMesh Mesh OK, no negative cell volume; record max nonorthogonality and skewness"},
+  "acceptance": {
+    "mass_relative_imbalance_max": 0.005,
+    "last_20_percent_monitor_drift_max": 0.01,
+    "screening_last_two_grid_relative_change_max": 0.05,
+    "primitive_flux_agreement_max": 0.02,
+    "p_residual_desirable": 1e-5,
+    "U_and_turbulence_residual_desirable": 1e-5,
+    "finite_positive_p_T": true,
+    "report_backflow_and_effective_area": true
+  },
+  "GCI_conditions": "Same geometry/BC/turbulence/discretization, systematic r>1.3 in both resolved directions, iterative error negligible vs grid change; monotonic convergence or defensible generalized observed-order solution; report order and asymptotic ratio. Otherwise no formal GCI claim.",
+  "wall_rule": "noSlip adiabatic SST kOmega wall functions if feasible, report yPlus; laminar/slip fallback is a separate model and cannot validate real friction/recovery",
+  "failure_rule": "Preserve input and failed logs; failed grids excluded from numerical convergence claims."
+}

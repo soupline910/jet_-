@@ -1,0 +1,161 @@
+{
+  "status": "PASS",
+  "scope": "Reproducing calculations AND their observed gate decisions, including FAIL; not blanket verification or physical validation",
+  "shared_revision": "C5-R1.2",
+  "shared_sha256": "6c29cfcbf52b03ddb4881b30b0d0ec9cc74b0cda4262ce26e58118ce5b95461d",
+  "checks": {
+    "B_references_exact": true,
+    "B_bytes_variant_reference_points.csv": true,
+    "B_bytes_reduced_order_speed_flow_sweep.csv": true,
+    "B_bytes_eta_slip_sensitivity.csv": true,
+    "C_exact_nominal_reference_points": true,
+    "C_exact_scenario_envelope_summary": true,
+    "A_exact_cases": true,
+    "A_exact_attempts": true,
+    "A_exact_sensitivities": true,
+    "A_exact_sensitivity_cases": true,
+    "A_exact_geometry_only_equal_coefficients": true,
+    "D_exact_reference_state": true,
+    "D_exact_variants": true,
+    "D_exact_thermal_scenarios": true,
+    "D_exact_pattern_factor": true,
+    "D_exact_spray_and_flame": true,
+    "F_component_version": true,
+    "F_component_references": true,
+    "F_component_sweep": true,
+    "F_saved_input_arithmetic": true,
+    "F_model_version_checks": true,
+    "F_sensitivity_arithmetic": true,
+    "F_strict_coordinate_classification_reproduced": true,
+    "shared_input_unchanged": true,
+    "baseline_blend_unchanged": true
+  },
+  "observed_verification_gates": {
+    "independent_local_root_coordinates": {
+      "status": "FAIL",
+      "rtol": 1e-08,
+      "atol": 1e-09,
+      "failed_case_ids": [
+        "C5A_0003",
+        "C5A_0004",
+        "C5A_0009",
+        "C5A_0014",
+        "C5A_0017",
+        "C5A_0019",
+        "C5A_0020",
+        "C5A_0021",
+        "C5A_0022",
+        "C5A_0023",
+        "C5A_0025",
+        "C5A_0026",
+        "C5A_0027"
+      ],
+      "failed_count": 13,
+      "total": 27,
+      "scope": "Predeclared coordinate comparison; kept separate from saved-input arithmetic and equation residuals"
+    }
+  },
+  "commands": [
+    {
+      "label": "B_compressor",
+      "argv": [
+        "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python",
+        "/workspace/rocket-planer/Turbojet/C5_Integrated_Core/03_compressor/compressor_model.py",
+        "--config",
+        "/workspace/rocket-planer/Turbojet/C5_Integrated_Core/shared/parameters.json",
+        "--out",
+        "/workspace/work/c5/release_replay_strict/B"
+      ],
+      "cwd": "/workspace/rocket-planer/Turbojet/C5_Integrated_Core",
+      "returncode": 0,
+      "wall_seconds": 0.18439492899778998,
+      "log": "B_compressor.log",
+      "log_sha256": "9e238c175f911a9403a86dd5750bd5cb3e613f72b3c9f6d79cf990611dfada39"
+    },
+    {
+      "label": "C_loss_ledger",
+      "argv": [
+        "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python",
+        "/workspace/rocket-planer/Turbojet/C5_Integrated_Core/04_diffuser/compare_losses.py",
+        "--shared",
+        "/workspace/rocket-planer/Turbojet/C5_Integrated_Core/shared/parameters.json",
+        "--out",
+        "/workspace/work/c5/release_replay_strict/C"
+      ],
+      "cwd": "/workspace/rocket-planer/Turbojet/C5_Integrated_Core",
+      "returncode": 0,
+      "wall_seconds": 0.10395744700508658,
+      "log": "C_loss_ledger.log",
+      "log_sha256": "a2f564264d3c4d775a6509b8e8c3405decaf0c8851aeeea2f068881788b479db"
+    },
+    {
+      "label": "A_coupled_network",
+      "argv": [
+        "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python",
+        "/workspace/rocket-planer/Turbojet/C5_Integrated_Core/02_system/integrated_solver.py",
+        "--parameters",
+        "/workspace/rocket-planer/Turbojet/C5_Integrated_Core/shared/parameters.json",
+        "--out",
+        "/workspace/work/c5/release_replay_strict/A"
+      ],
+      "cwd": "/workspace/rocket-planer/Turbojet/C5_Integrated_Core",
+      "returncode": 0,
+      "wall_seconds": 24.959875681000995,
+      "log": "A_coupled_network.log",
+      "log_sha256": "409051c7b6531eae1a908065c7e71d09489f5bf0d6e8e74829aa7148f2db9173"
+    },
+    {
+      "label": "D_air_fuel_heat",
+      "argv": [
+        "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python",
+        "/workspace/rocket-planer/Turbojet/C5_Integrated_Core/05_combustor/combustor_model.py",
+        "--parameters",
+        "/workspace/rocket-planer/Turbojet/C5_Integrated_Core/shared/parameters.json",
+        "--state",
+        "/workspace/work/c5/release_replay_strict/fresh_common_state_for_D.json",
+        "--out",
+        "/workspace/work/c5/release_replay_strict/D"
+      ],
+      "cwd": "/workspace/rocket-planer/Turbojet/C5_Integrated_Core",
+      "returncode": 0,
+      "wall_seconds": 0.08930312900338322,
+      "log": "D_air_fuel_heat.log",
+      "log_sha256": "c27f60b506a38c13238e39766179dd664c88750ea58c14f84b92b04583aa2efb"
+    },
+    {
+      "label": "F_independent_components",
+      "argv": [
+        "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python",
+        "/workspace/rocket-planer/Turbojet/C5_Integrated_Core/07_verification/independent_components.py",
+        "--root",
+        "/workspace/rocket-planer/Turbojet/C5_Integrated_Core",
+        "--out",
+        "/workspace/work/c5/release_replay_strict/independent_components.json"
+      ],
+      "cwd": "/workspace/rocket-planer/Turbojet/C5_Integrated_Core",
+      "returncode": 0,
+      "wall_seconds": 0.4989061539963586,
+      "log": "F_independent_components.log",
+      "log_sha256": "32e4ec663d02131b3c6a4d347ac9c4136bfe2e10a3942e93cc3d1e6ebd231e96"
+    },
+    {
+      "label": "F_independent_system",
+      "argv": [
+        "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python",
+        "/workspace/rocket-planer/Turbojet/C5_Integrated_Core/07_verification/independent_system.py",
+        "--root",
+        "/workspace/rocket-planer/Turbojet/C5_Integrated_Core",
+        "--results",
+        "/workspace/work/c5/release_replay_strict/A/results.json",
+        "--out",
+        "/workspace/work/c5/release_replay_strict/independent_system.json"
+      ],
+      "cwd": "/workspace/rocket-planer/Turbojet/C5_Integrated_Core",
+      "returncode": 0,
+      "wall_seconds": 0.5645243289982318,
+      "log": "F_independent_system.log",
+      "log_sha256": "a178104b139344257d16a23f107b09b6f3e1916ad32420c683d976b0a1e6d786"
+    }
+  ],
+  "output_directory": "/workspace/work/c5/release_replay_strict"
+}

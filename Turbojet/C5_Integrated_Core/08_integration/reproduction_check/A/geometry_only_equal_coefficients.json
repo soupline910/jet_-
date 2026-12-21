@@ -1,0 +1,3376 @@
+{
+  "inputs": {
+    "N_rpm": 52000.0,
+    "mdot_air_kg_s": 0.2,
+    "compressor": {
+      "eta_tt_impeller_ref": 0.72,
+      "slip_factor": 0.84
+    },
+    "diffuser": {
+      "Darcy_f": 0.024,
+      "inlet_velocity_COV": 0.2,
+      "bend_K": 0.35,
+      "return_swirl_drag_K": 0.12,
+      "plenum_swirl_mix_fraction": 0.35,
+      "swirl_retention": 0.96,
+      "diffuser_separation_K": 0.04,
+      "fuel_drag_Cd": 1.1
+    }
+  },
+  "rows": [
+    {
+      "comparison": "geometry_only_equal_coefficients",
+      "variant": "baseline",
+      "status": "conditional_component_boundary_only",
+      "N_rpm": 52000.0,
+      "mdot_air_kg_s": 0.2,
+      "eta_actual_shared_target": 0.72,
+      "eta_ref_compensated_for_study": 0.7200204060810121,
+      "flow_ratio_q": 1.0101010101010102,
+      "study_intervention": "flow_penalty_compensated_actual_eta_equal_to_shared_target",
+      "slip_input": 0.84,
+      "eta_tt_impeller_actual": 0.72,
+      "PR_impeller": 2.287766474846193,
+      "PR_system": 1.953016475744155,
+      "eta_tt_system_derived": 0.568898401151395,
+      "Euler_head_J_kg": 107227.23866000041,
+      "compressor_power_W": 21445.447732000084,
+      "Pt2_Pa": 229489.8586831526,
+      "Tt2_K": 394.8437698109457,
+      "Pt3_Pa": 195910.50046072874,
+      "diffuser_loss_Pa": 33579.35822242384,
+      "diffuser_Cp": 0.32622472507808675,
+      "exit_radial_velocity_m_s": 43.46034113082676,
+      "exit_tangential_velocity_m_s": 281.30349011263917,
+      "actual_system_point": false
+    },
+    {
+      "comparison": "geometry_only_equal_coefficients",
+      "variant": "minimal_change",
+      "status": "conditional_component_boundary_only",
+      "N_rpm": 52000.0,
+      "mdot_air_kg_s": 0.2,
+      "eta_actual_shared_target": 0.72,
+      "eta_ref_compensated_for_study": 0.7200204060810121,
+      "flow_ratio_q": 1.0101010101010102,
+      "study_intervention": "flow_penalty_compensated_actual_eta_equal_to_shared_target",
+      "slip_input": 0.84,
+      "eta_tt_impeller_actual": 0.72,
+      "PR_impeller": 2.409313349134877,
+      "PR_system": 2.0262646872576373,
+      "eta_tt_system_derived": 0.5635817870893415,
+      "Euler_head_J_kg": 114814.11174414163,
+      "compressor_power_W": 22962.822348828326,
+      "Pt2_Pa": 241682.4383500805,
+      "Tt2_K": 402.3928972578523,
+      "Pt3_Pa": 203258.15674201632,
+      "diffuser_loss_Pa": 38424.2816080642,
+      "diffuser_Cp": 0.33151354117042814,
+      "exit_radial_velocity_m_s": 39.14430485743476,
+      "exit_tangential_velocity_m_s": 301.20714429865995,
+      "actual_system_point": false
+    },
+    {
+      "comparison": "geometry_only_equal_coefficients",
+      "variant": "performance_candidate",
+      "status": "conditional_component_boundary_only",
+      "N_rpm": 52000.0,
+      "mdot_air_kg_s": 0.2,
+      "eta_actual_shared_target": 0.72,
+      "eta_ref_compensated_for_study": 0.7391373367637433,
+      "flow_ratio_q": 0.6906673573340241,
+      "study_intervention": "flow_penalty_compensated_actual_eta_equal_to_shared_target",
+      "slip_input": 0.84,
+      "eta_tt_impeller_actual": 0.72,
+      "PR_impeller": 3.0019299107268775,
+      "PR_system": 2.306535008991935,
+      "eta_tt_system_derived": 0.5262794569503023,
+      "Euler_head_J_kg": 148325.05558870564,
+      "compressor_power_W": 29665.01111774113,
+      "Pt2_Pa": 301128.84272235684,
+      "Tt2_K": 435.73711998876183,
+      "Pt3_Pa": 231372.56318824674,
+      "diffuser_loss_Pa": 69756.27953411009,
+      "diffuser_Cp": 0.2918080439679986,
+      "exit_radial_velocity_m_s": 43.27280950538602,
+      "exit_tangential_velocity_m_s": 340.4807564613845,
+      "actual_system_point": false
+    }
+  ],
+  "raw": [
+    {
+      "variant": "baseline",
+      "upstream": {
+        "variant": {
+          "status": "geometry_only_unassessed; numerical rows are hypothetical surrogate comparisons",
+          "compressor": {
+            "pressure_scope": "impeller_only",
+            "cp_air_J_kgK": 1005.0,
+            "R_air_J_kgK": 287.0,
+            "reference_Pt_Pa": 101325.0,
+            "reference_Tt_K": 288.15,
+            "blockage_eye": 0.97,
+            "blockage_exit": 0.97,
+            "eta_penalty_quadratic": 0.2,
+            "flow_ratio_min": 0.6,
+            "flow_ratio_max": 1.5,
+            "speed_ratio_min": 0.5,
+            "speed_ratio_max": 1.15,
+            "mach_relative_eye_limit": 0.95,
+            "mach_exit_absolute_limit": 1.0,
+            "roughness_height_scenarios_m": [
+              1e-06,
+              5e-06,
+              2e-05
+            ],
+            "screen_material_density_kg_m3": 2700.0,
+            "screen_poisson_ratio": 0.33,
+            "screen_thermal_alpha_1_K": 2.3e-05,
+            "screen_rotor_deltaT_K": [
+              50.0,
+              100.0,
+              150.0
+            ],
+            "screen_material_note": "Hypothetical constant-property screening only, not a selected certified alloy or allowable. No maximum allowed RPM is provided.",
+            "assumption_status": "not_calibrated_reduced_order",
+            "blockage_eye_scope": "aerodynamic_only_multiply_explicit_geometric_metal_open_fraction_once",
+            "D2_m": 0.14,
+            "eye_tip_radius_m": 0.032,
+            "eye_hub_radius_m": 0.018,
+            "b2_m": 0.008,
+            "beta2_from_tangent_deg": 43.191205,
+            "blade_count_main": 12,
+            "blade_count_splitter": 0,
+            "splitter_start_fraction": null,
+            "thickness_le_m": 0.001104,
+            "thickness_te_m": 0.00322,
+            "tip_clearance_m": 0.0,
+            "slip_factor": 0.84,
+            "slip_bounds": [
+              0.6,
+              0.9
+            ],
+            "eta_tt_impeller_ref": 0.7200204060810121,
+            "eta_bounds": [
+              0.25,
+              0.7
+            ],
+            "N_ref_rpm": 52000.0,
+            "mdot_ref_kg_s": 0.2,
+            "blade_geometry_symbolic": true,
+            "status": "geometry_only_unassessed; numerical rows are hypothetical surrogate comparisons",
+            "tip_clearance_note": "Source visual blade front at x134 touches nominal shroud rear x134. Zero is not an approved running clearance.",
+            "beta1_metal_hub_deg": 40,
+            "beta1_metal_tip_deg": 25,
+            "inlet_beta_note": "40/25 degree surrogate projection angles only; source baseline has no aerodynamic LE definition",
+            "diagnostic_air_viscosity": {
+              "model": "Sutherland dilute-air diagnostic approximation",
+              "mu_ref_Pa_s": 1.716e-05,
+              "T_ref_K": 273.15,
+              "S_K": 110.4,
+              "temperature_argument": "S1 eye absolute static temperature after axial kinetic subtraction",
+              "scope": "Reynolds diagnostic only; no contribution to head/pressure/flow/shaft-power matching",
+              "source_status": "Declared engineering constitutive approximation, not HECC measured properties; exact primary coefficient source not fetched in this session"
+            }
+          },
+          "diffuser": {
+            "kind": "vaneless",
+            "r2_m": 0.07,
+            "b2_m": 0.008,
+            "r3_m": 0.078,
+            "return_Ri_m": 0.078,
+            "return_Ro_m": 0.084,
+            "return_x_start_m": 0.15,
+            "return_x_end_m": 0.22,
+            "return_Ri_end_m": 0.041,
+            "plenum_x_end_m": 0.228,
+            "plenum_Ri_m": 0.041,
+            "plenum_Ro_m": 0.084,
+            "fuel_projected_blockage_fraction": 0.16,
+            "fluid_stations_xr_m": [
+              [
+                [
+                  0.142,
+                  0.07
+                ],
+                [
+                  0.134,
+                  0.07
+                ]
+              ],
+              [
+                [
+                  0.145,
+                  0.078
+                ],
+                [
+                  0.134,
+                  0.078
+                ]
+              ],
+              [
+                [
+                  0.15,
+                  0.078
+                ],
+                [
+                  0.15,
+                  0.084
+                ]
+              ],
+              [
+                [
+                  0.22,
+                  0.041
+                ],
+                [
+                  0.22,
+                  0.084
+                ]
+              ],
+              [
+                [
+                  0.228,
+                  0.041
+                ],
+                [
+                  0.228,
+                  0.084
+                ]
+              ]
+            ],
+            "geometry_note": "Piecewise linked surrogate of C3 walls. Local 6mm throat; inner return tapers 78->41mm, not uniform 6mm. Fuel blockage is unresolved ROM assumption.",
+            "station_pair_order": "inner_wall,outer_wall",
+            "inner_wall_xr_m": [
+              [
+                0.142,
+                0.07
+              ],
+              [
+                0.145,
+                0.078
+              ],
+              [
+                0.15,
+                0.078
+              ],
+              [
+                0.22,
+                0.041
+              ],
+              [
+                0.228,
+                0.041
+              ]
+            ],
+            "outer_wall_xr_m": [
+              [
+                0.134,
+                0.07
+              ],
+              [
+                0.134,
+                0.078
+              ],
+              [
+                0.15,
+                0.084
+              ],
+              [
+                0.22,
+                0.084
+              ],
+              [
+                0.228,
+                0.084
+              ]
+            ],
+            "fluid_polygon_xr_m": [
+              [
+                0.142,
+                0.07
+              ],
+              [
+                0.145,
+                0.078
+              ],
+              [
+                0.15,
+                0.078
+              ],
+              [
+                0.22,
+                0.041
+              ],
+              [
+                0.228,
+                0.041
+              ],
+              [
+                0.228,
+                0.084
+              ],
+              [
+                0.22,
+                0.084
+              ],
+              [
+                0.15,
+                0.084
+              ],
+              [
+                0.134,
+                0.078
+              ],
+              [
+                0.134,
+                0.07
+              ]
+            ],
+            "wall_thickness_m": 0.003,
+            "inlet_edge_indices": [
+              9,
+              0
+            ],
+            "outlet_edge_indices": [
+              4,
+              5
+            ],
+            "Darcy_f": 0.024,
+            "Darcy_f_range": [
+              0.018,
+              0.04
+            ],
+            "inlet_velocity_COV": 0.2,
+            "inlet_velocity_COV_range": [
+              0.1,
+              0.35
+            ],
+            "vaneless_wall_swirl_retention": 0.96,
+            "vaned_exit_swirl_retention": 0.35,
+            "baseline_bend_K": 0.65,
+            "minimum_bend_K": 0.35,
+            "performance_bend_K": 0.22,
+            "K_note": "Uncalibrated screening assumptions, local dynamic pressure for each element; uncertainty must be swept.",
+            "bend_K": 0.35,
+            "return_swirl_drag_K": 0.12,
+            "plenum_swirl_mix_fraction": 0.35,
+            "swirl_retention": 0.96,
+            "diffuser_separation_K": 0.04,
+            "fuel_drag_Cd": 1.1
+          },
+          "combustor": {
+            "air_fraction_targets": {
+              "primary": 0.28,
+              "mixing": 0.17,
+              "dilution": 0.32,
+              "cooling": 0.21,
+              "seal_overboard": 0.02
+            },
+            "Cd_nominal": 0.65,
+            "Cd_uncertainty": [
+              0.55,
+              0.75
+            ],
+            "total_pressure_loss_fraction_ref": 0.06,
+            "total_pressure_loss_fraction_sensitivity": [
+              0.04,
+              0.06,
+              0.08
+            ],
+            "eta_combustion": 0.97,
+            "seal_overboard_fraction": 0.02,
+            "turbine_bypass_fraction": 0,
+            "heat_loss_fraction_of_released_heat_ref": 0.02,
+            "fuel": {
+              "name": "kerosene-type example only",
+              "LHV_J_kg": 43000000,
+              "density_kg_m3": 800,
+              "stoichiometric_fuel_air_ratio": 0.0684,
+              "actual_injector_spray_curve_available": false
+            },
+            "geometry": {
+              "x_dome_start_m": 0.228,
+              "x_dome_end_m": 0.232,
+              "x_liner_end_m": 0.39,
+              "inner_liner_inner_radius_m": 0.041,
+              "inner_liner_outer_radius_m": 0.045,
+              "outer_liner_inner_radius_m": 0.07,
+              "outer_liner_outer_radius_m": 0.074,
+              "case_inner_radius_m": 0.087,
+              "plenum_inlet_inner_radius_m": 0.041,
+              "plenum_inlet_outer_radius_m": 0.084,
+              "hole_rows": [
+                {
+                  "name": "baseline_primary_dome",
+                  "surface": "dome",
+                  "x_m": 0.23,
+                  "center_radius_m": 0.058,
+                  "diameter_m": 0.014,
+                  "count": 8,
+                  "phase_deg": 15,
+                  "Cd": 0.65,
+                  "zone": "primary",
+                  "blockage_diameter_m": 0.0032,
+                  "geometric_open_area_m2": 0.00116716450266168,
+                  "full_360": true,
+                  "status": "nominal reconstruction of baseline half model"
+                },
+                {
+                  "name": "baseline_primary_outer",
+                  "surface": "outer",
+                  "x_m": 0.28,
+                  "center_radius_m": null,
+                  "diameter_m": 0.007,
+                  "count": 8,
+                  "phase_deg": 15,
+                  "Cd": 0.65,
+                  "zone": "mixing",
+                  "blockage_diameter_m": 0.0,
+                  "geometric_open_area_m2": 0.0003078760800517998,
+                  "full_360": true,
+                  "status": "nominal reconstruction of baseline half model"
+                },
+                {
+                  "name": "baseline_primary_inner",
+                  "surface": "inner",
+                  "x_m": 0.285,
+                  "center_radius_m": null,
+                  "diameter_m": 0.006,
+                  "count": 8,
+                  "phase_deg": 15,
+                  "Cd": 0.65,
+                  "zone": "mixing",
+                  "blockage_diameter_m": 0.0,
+                  "geometric_open_area_m2": 0.0002261946710584651,
+                  "full_360": true,
+                  "status": "nominal reconstruction of baseline half model"
+                },
+                {
+                  "name": "baseline_dilution_outer",
+                  "surface": "outer",
+                  "x_m": 0.35,
+                  "center_radius_m": null,
+                  "diameter_m": 0.01,
+                  "count": 8,
+                  "phase_deg": 15,
+                  "Cd": 0.65,
+                  "zone": "dilution",
+                  "blockage_diameter_m": 0.0,
+                  "geometric_open_area_m2": 0.0006283185307179586,
+                  "full_360": true,
+                  "status": "nominal reconstruction of baseline half model"
+                },
+                {
+                  "name": "baseline_dilution_inner",
+                  "surface": "inner",
+                  "x_m": 0.35,
+                  "center_radius_m": null,
+                  "diameter_m": 0.008,
+                  "count": 8,
+                  "phase_deg": 15,
+                  "Cd": 0.65,
+                  "zone": "dilution",
+                  "blockage_diameter_m": 0.0,
+                  "geometric_open_area_m2": 0.0004021238596594935,
+                  "full_360": true,
+                  "status": "nominal reconstruction of baseline half model"
+                }
+              ],
+              "injectors": {
+                "radius_m": 0.058,
+                "count": 8,
+                "tip_x_m": 0.244,
+                "outer_diameter_m": 0.0032,
+                "status": "fuel stem/position placeholder; actual atomizer external envelope and spray curve unknown"
+              },
+              "swirler": {
+                "status": "not aero-designed; dome passages are NOT a validated swirler; flameholding is an unresolved mandatory gate"
+              },
+              "status": "review candidate parameters only; neither fabrication release nor demonstrated operability"
+            },
+            "design_reference": {
+              "mdot_air_kg_s": 0.2,
+              "Pt4_Pa": 220000,
+              "Tt4_K": 400,
+              "hole_static_delta_p_Pa": 5000,
+              "density_kg_m3": 1.916376306620209,
+              "total_pressure_loss_fraction_ref": 0.06,
+              "sizing_status": "provisional common reference for sizing, NOT forced operating state"
+            },
+            "mdot_ref_kg_s": 0.2,
+            "Pt_ref_Pa": 220000.0,
+            "Tt_ref_K": 400.0,
+            "status": "C3 nominal360 reconstruction from halfcutaway; uncalibrated pressure/Cd proxy, no measured baseline performance"
+          },
+          "nozzle": {
+            "exit_diameter_m": 0.102,
+            "status": "retained_C3_geometric_exit_NOT_matched_operating_point",
+            "exit_area_m2": 0.00817128249198705
+          }
+        },
+        "compressor": {
+          "status": "conditional_model_solution",
+          "valid": true,
+          "pressure_scope": "impeller_only",
+          "model_type": "uncalibrated_adiabatic_Euler_velocity_triangle",
+          "geometry_status": "geometry_only_unassessed; numerical rows are hypothetical surrogate comparisons",
+          "reasons": [],
+          "warnings": [
+            "unmeasured sigma and eta, zero prewhirl, uniform exit, constant properties, no 3D losses or map calibration",
+            "steady solution is not a stall/surge boundary or stability margin",
+            "tip gap is geometric cold assumption, not verified hot clearance",
+            "baseline symbolic blade family has no aerodynamic or material definition; this is a hypothetical surrogate comparison"
+          ],
+          "inputs": {
+            "mdot_air_kg_s": 0.2,
+            "N_rpm": 52000.0,
+            "Pt1_Pa": 100311.75,
+            "Tt1_K": 288.15
+          },
+          "Pt1_Pa": 100311.75,
+          "Tt1_K": 288.15,
+          "Cr2_m_s": 43.46034113082676,
+          "Ctheta2_m_s": 281.30349011263917,
+          "dh_J_kg_air": 107227.23866000041,
+          "Tt2_K": 394.8437698109457,
+          "Pt2_Pa": 229489.8586831526,
+          "Ts2_K": 354.5350858304683,
+          "Ps2_Pa": 157398.57020248208,
+          "rho2_kg_m3": 1.5468908319513721,
+          "mass_capacity_kg_s": 0.19999999999999998,
+          "PR_impeller": 2.287766474846193,
+          "eta_tt_impeller": 0.72,
+          "power_W": 21445.447732000084,
+          "torque_N_m": 3.938248861576949,
+          "U2_m_s": 381.1799086355616,
+          "Cax1_m_s": 95.7330149362416,
+          "Ps1_Pa": 94862.56328540297,
+          "Ts1_K": 283.59039296080465,
+          "rho1_kg_m3": 1.165524600254463,
+          "Mach_axial_eye": 0.28363134349169494,
+          "Mach_relative_eye_tip": 0.5890487483123653,
+          "Mach_tip_speed_over_inlet_sound": 1.1293342184026107,
+          "Mach_absolute_exit": 0.7542337653440818,
+          "Mach_relative_exit": 0.28861974324673784,
+          "alpha2_from_radial_deg": 81.21745339912613,
+          "beta1_zero_incidence_hub_deg": 44.32440908072551,
+          "beta1_zero_incidence_tip_deg": 28.783900398146898,
+          "incidence_hub_deg_triangle_minus_metal": 4.324409080725508,
+          "incidence_tip_deg_triangle_minus_metal": 3.783900398146897,
+          "A_eye_geometric_m2": 0.0021991148575128553,
+          "A_eye_effective_assumed_m2": 0.0017924490294107369,
+          "A_eye_minimum_for_declared_Mrel_limit_m2": 0.000876842168559479,
+          "eye_sonic_capacity_kg_s": 0.42809366291875023,
+          "eye_strip_metal_projection_m2": 0.0018478855973306566,
+          "eye_strip_metal_open_fraction": 0.8402860773814105,
+          "eye_strip_relative_normal_throat_m2": 0.0009701199249283872,
+          "eye_minimum_strip_pitch_normal_open_m": 0.004961174360248316,
+          "A2_geometric_m2": 0.003518583772020569,
+          "A2_metal_open_m2": 0.0030669413082353323,
+          "A2_effective_m2": 0.0029749330689882725,
+          "exit_single_passage_normal_throat_m2": 0.00017492688229092237,
+          "tip_clearance_over_b2": 0.0,
+          "flow_ratio_q": 1.0101010101010102,
+          "corrected_speed_ratio": 1.0,
+          "model_mdot_range_kg_s": [
+            0.1188,
+            0.29700000000000004
+          ],
+          "phi_exit_Cr_over_U": 0.11401529867194106,
+          "head_coefficient_dh_over_U2": 0.7379808949521203,
+          "Re_inlet_rho_U2_D2_over_mu": 3519576.254259924,
+          "mu_inlet_Pa_s": 1.7672138347327307e-05,
+          "diagnostic_air_viscosity_model": {
+            "model": "Sutherland dilute-air diagnostic approximation",
+            "mu_ref_Pa_s": 1.716e-05,
+            "T_ref_K": 273.15,
+            "S_K": 110.4,
+            "temperature_argument": "S1 eye absolute static temperature after axial kinetic subtraction",
+            "scope": "Reynolds diagnostic only; no contribution to head/pressure/flow/shaft-power matching",
+            "source_status": "Declared engineering constitutive approximation, not HECC measured properties; exact primary coefficient source not fetched in this session"
+          },
+          "roughness_scenarios": [
+            {
+              "k_m": 1e-06,
+              "k_over_D2": 7.142857142857142e-06,
+              "k_over_b2": 0.000125
+            },
+            {
+              "k_m": 5e-06,
+              "k_over_D2": 3.571428571428572e-05,
+              "k_over_b2": 0.000625
+            },
+            {
+              "k_m": 2e-05,
+              "k_over_D2": 0.00014285714285714287,
+              "k_over_b2": 0.0025
+            }
+          ],
+          "rotor_screen": {
+            "status": "not_a_strength_clearance_or_speed_release",
+            "hypothetical_density_kg_m3": 2700.0,
+            "characteristic_rho_U2_MPa": 392.3049314180208,
+            "solid_uniform_disk_center_stress_MPa": 163.29692770275116,
+            "formula": "sigma_r(0)=sigma_theta(0)=(3+nu)/8*rho*omega^2*R^2; thin uniform solid disk, no bore/blades/thermal stress",
+            "free_expansion_scenarios": [
+              {
+                "rotor_deltaT_K": 50.0,
+                "free_radial_growth_m": 8.050000000000002e-05
+              },
+              {
+                "rotor_deltaT_K": 100.0,
+                "free_radial_growth_m": 0.00016100000000000004
+              },
+              {
+                "rotor_deltaT_K": 150.0,
+                "free_radial_growth_m": 0.00024150000000000004
+              }
+            ],
+            "allowed_N_rpm": null,
+            "remaining": [
+              "certified material and temperature-dependent allowables",
+              "actual disk/bore/fillet/attachment geometry",
+              "blade centrifugal/bending loads",
+              "thermal fields and constrained growth",
+              "3D stress and fatigue/modal response",
+              "balance/runout and containment review"
+            ]
+          },
+          "mechanical_permission": "HOLD_NO_ALLOWED_RPM_OR_TEMPERATURE",
+          "definition": "Ctheta2=sigma*(U2-Cr2*cot(beta2)); dh=U2*Ctheta2; Pt2/Pt1=(1+eta*dh/(cp*Tt1))^(gamma/(gamma-1)); continuity solved with absolute static state"
+        },
+        "diffuser": {
+          "scope": "S2_impeller_exit_to_S3_plenum",
+          "pressure_scope": "impeller_only_required_upstream",
+          "Pt3_Pa": 195910.50046072874,
+          "Tt3_K": 394.8437698109457,
+          "p3_Pa": 180916.53096761386,
+          "T3_K": 385.9671638759422,
+          "loss_Pa": 33579.35822242384,
+          "loss_fraction_Pt2": 0.1463217521467278,
+          "Cp": 0.32622472507808675,
+          "omega_qtotal": 0.4657894029932245,
+          "inlet": {
+            "Cr2_m_s": 43.46034113082676,
+            "Ctheta2_m_s": 281.30349011263917,
+            "speed_m_s": 284.640922568698,
+            "angle_from_tangent_deg": 8.782546600873872,
+            "dynamic_pressure_Pa": 62664.89936591272,
+            "total_minus_static_Pa": 72091.28848067051,
+            "p_Pa": 157398.57020248208,
+            "T_K": 354.5350858304683,
+            "rho_kg_m3": 1.5468908319513721,
+            "Mach": 0.7542337653440818
+          },
+          "outlet": {
+            "Cr3_m_s": 8.633290846310384,
+            "Ctheta3_m_s": 133.29457685337366,
+            "p_Pa": 180916.53096761386,
+            "T_K": 385.9671638759422,
+            "rho_kg_m3": 1.633224914032015,
+            "Mach": 0.3392224312277647
+          },
+          "radial_exit": {
+            "Cr_m_s": 30.62930207559561,
+            "Ctheta_m_s": 242.353776097043
+          },
+          "areas": {
+            "impeller_effective_m2": 0.0029749330689882725,
+            "radial_exit_effective_m2": 0.003920707631680062,
+            "return_throat_gross_m2": 0.003053628059289281,
+            "plenum_gross_m2": 0.01688606051304514,
+            "plenum_effective_m2": 0.014184290830957916
+          },
+          "components": [
+            {
+              "name": "radial_wall_friction",
+              "delta_Pt_Pa": 4251.47153897732,
+              "local_q_Pa": 62664.89936591272,
+              "K_local": 0.06784454426635457
+            },
+            {
+              "name": "inlet_nonuniform_mixing",
+              "delta_Pt_Pa": 2506.5959746365093,
+              "local_q_Pa": 62664.89936591272,
+              "K_local": 0.04000000000000001
+            },
+            {
+              "name": "radial_separation_allowance",
+              "delta_Pt_Pa": 2506.595974636509,
+              "local_q_Pa": 62664.89936591272,
+              "K_local": 0.04
+            },
+            {
+              "name": "return_meridional_turn",
+              "delta_Pt_Pa": 450.7516531214913,
+              "local_q_Pa": 1287.8618660614038,
+              "K_local": 0.35
+            },
+            {
+              "name": "return_secondary_swirl_allowance",
+              "delta_Pt_Pa": 5869.204862078039,
+              "local_q_Pa": 48910.04051731699,
+              "K_local": 0.12
+            },
+            {
+              "name": "return_to_plenum_meridional_expansion",
+              "delta_Pt_Pa": 864.1909571346963,
+              "local_q_Pa": 1287.8618660614038,
+              "K_local": 0.6710276776636017
+            },
+            {
+              "name": "fuel_manifold_branches_obstruction",
+              "delta_Pt_Pa": 12.033080778329191,
+              "local_q_Pa": 42.115782724152155,
+              "K_local": 0.2857142857142858
+            },
+            {
+              "name": "plenum_swirl_mixing",
+              "delta_Pt_Pa": 17118.514181060946,
+              "local_q_Pa": 48910.04051731699,
+              "K_local": 0.35
+            }
+          ],
+          "validity": [
+            "Screening ROM: all friction/separation/mixing/obstruction coefficients require cold-flow calibration"
+          ],
+          "vane_incidence_deg": null,
+          "assumptions": {
+            "kind": "vaneless",
+            "r2_m": 0.07,
+            "b2_m": 0.008,
+            "r3_m": 0.078,
+            "return_Ri_m": 0.078,
+            "return_Ro_m": 0.084,
+            "return_x_start_m": 0.15,
+            "return_x_end_m": 0.22,
+            "return_Ri_end_m": 0.041,
+            "plenum_x_end_m": 0.228,
+            "plenum_Ri_m": 0.041,
+            "plenum_Ro_m": 0.084,
+            "fuel_projected_blockage_fraction": 0.16,
+            "fluid_stations_xr_m": [
+              [
+                [
+                  0.142,
+                  0.07
+                ],
+                [
+                  0.134,
+                  0.07
+                ]
+              ],
+              [
+                [
+                  0.145,
+                  0.078
+                ],
+                [
+                  0.134,
+                  0.078
+                ]
+              ],
+              [
+                [
+                  0.15,
+                  0.078
+                ],
+                [
+                  0.15,
+                  0.084
+                ]
+              ],
+              [
+                [
+                  0.22,
+                  0.041
+                ],
+                [
+                  0.22,
+                  0.084
+                ]
+              ],
+              [
+                [
+                  0.228,
+                  0.041
+                ],
+                [
+                  0.228,
+                  0.084
+                ]
+              ]
+            ],
+            "geometry_note": "Piecewise linked surrogate of C3 walls. Local 6mm throat; inner return tapers 78->41mm, not uniform 6mm. Fuel blockage is unresolved ROM assumption.",
+            "station_pair_order": "inner_wall,outer_wall",
+            "inner_wall_xr_m": [
+              [
+                0.142,
+                0.07
+              ],
+              [
+                0.145,
+                0.078
+              ],
+              [
+                0.15,
+                0.078
+              ],
+              [
+                0.22,
+                0.041
+              ],
+              [
+                0.228,
+                0.041
+              ]
+            ],
+            "outer_wall_xr_m": [
+              [
+                0.134,
+                0.07
+              ],
+              [
+                0.134,
+                0.078
+              ],
+              [
+                0.15,
+                0.084
+              ],
+              [
+                0.22,
+                0.084
+              ],
+              [
+                0.228,
+                0.084
+              ]
+            ],
+            "fluid_polygon_xr_m": [
+              [
+                0.142,
+                0.07
+              ],
+              [
+                0.145,
+                0.078
+              ],
+              [
+                0.15,
+                0.078
+              ],
+              [
+                0.22,
+                0.041
+              ],
+              [
+                0.228,
+                0.041
+              ],
+              [
+                0.228,
+                0.084
+              ],
+              [
+                0.22,
+                0.084
+              ],
+              [
+                0.15,
+                0.084
+              ],
+              [
+                0.134,
+                0.078
+              ],
+              [
+                0.134,
+                0.07
+              ]
+            ],
+            "wall_thickness_m": 0.003,
+            "inlet_edge_indices": [
+              9,
+              0
+            ],
+            "outlet_edge_indices": [
+              4,
+              5
+            ],
+            "Darcy_f": 0.024,
+            "Darcy_f_range": [
+              0.018,
+              0.04
+            ],
+            "inlet_velocity_COV": 0.2,
+            "inlet_velocity_COV_range": [
+              0.1,
+              0.35
+            ],
+            "vaneless_wall_swirl_retention": 0.96,
+            "vaned_exit_swirl_retention": 0.35,
+            "baseline_bend_K": 0.65,
+            "minimum_bend_K": 0.35,
+            "performance_bend_K": 0.22,
+            "K_note": "Uncalibrated screening assumptions, local dynamic pressure for each element; uncertainty must be swept.",
+            "bend_K": 0.35,
+            "return_swirl_drag_K": 0.12,
+            "plenum_swirl_mix_fraction": 0.35,
+            "swirl_retention": 0.96,
+            "diffuser_separation_K": 0.04,
+            "fuel_drag_Cd": 1.1
+          }
+        },
+        "mdot": 0.2,
+        "speed": 52000.0,
+        "pa": 101325.0,
+        "ta": 288.15,
+        "vel": 0.0,
+        "tt0": 288.15,
+        "pt0": 101325.0,
+        "pt1": 100311.75,
+        "pt3": 195910.50046072874,
+        "tt3": 394.8437698109457,
+        "pt4": 195910.50046072874,
+        "tt4": 394.8437698109457,
+        "dh": 107227.23866000041,
+        "compressor_power_W": 21445.447732000084,
+        "eta_system": 0.568898401151395
+      },
+      "derived_study_overrides": {
+        "N_rpm": 52000.0,
+        "mdot_air_kg_s": 0.2,
+        "compressor": {
+          "eta_tt_impeller_ref": 0.7200204060810121,
+          "slip_factor": 0.84
+        },
+        "diffuser": {
+          "Darcy_f": 0.024,
+          "inlet_velocity_COV": 0.2,
+          "bend_K": 0.35,
+          "return_swirl_drag_K": 0.12,
+          "plenum_swirl_mix_fraction": 0.35,
+          "swirl_retention": 0.96,
+          "diffuser_separation_K": 0.04,
+          "fuel_drag_Cd": 1.1
+        }
+      }
+    },
+    {
+      "variant": "minimal_change",
+      "upstream": {
+        "variant": {
+          "status": "conditional_candidate; material, geometry-flow coupling and measured map held open",
+          "compressor": {
+            "pressure_scope": "impeller_only",
+            "cp_air_J_kgK": 1005.0,
+            "R_air_J_kgK": 287.0,
+            "reference_Pt_Pa": 101325.0,
+            "reference_Tt_K": 288.15,
+            "blockage_eye": 0.97,
+            "blockage_exit": 0.97,
+            "eta_penalty_quadratic": 0.2,
+            "flow_ratio_min": 0.6,
+            "flow_ratio_max": 1.5,
+            "speed_ratio_min": 0.5,
+            "speed_ratio_max": 1.15,
+            "mach_relative_eye_limit": 0.95,
+            "mach_exit_absolute_limit": 1.0,
+            "roughness_height_scenarios_m": [
+              1e-06,
+              5e-06,
+              2e-05
+            ],
+            "screen_material_density_kg_m3": 2700.0,
+            "screen_poisson_ratio": 0.33,
+            "screen_thermal_alpha_1_K": 2.3e-05,
+            "screen_rotor_deltaT_K": [
+              50.0,
+              100.0,
+              150.0
+            ],
+            "screen_material_note": "Hypothetical constant-property screening only, not a selected certified alloy or allowable. No maximum allowed RPM is provided.",
+            "assumption_status": "not_calibrated_reduced_order",
+            "blockage_eye_scope": "aerodynamic_only_multiply_explicit_geometric_metal_open_fraction_once",
+            "D2_m": 0.14,
+            "eye_tip_radius_m": 0.032,
+            "eye_hub_radius_m": 0.018,
+            "b2_m": 0.008,
+            "beta2_from_tangent_deg": 60.0,
+            "blade_count_main": 12,
+            "blade_count_splitter": 0,
+            "splitter_start_fraction": null,
+            "thickness_le_m": 0.0008,
+            "thickness_te_m": 0.001,
+            "tip_clearance_m": 0.0003,
+            "slip_factor": 0.84,
+            "slip_bounds": [
+              0.76,
+              0.9
+            ],
+            "eta_tt_impeller_ref": 0.7200204060810121,
+            "eta_bounds": [
+              0.55,
+              0.8
+            ],
+            "N_ref_rpm": 52000.0,
+            "mdot_ref_kg_s": 0.2,
+            "blade_geometry_symbolic": false,
+            "status": "conditional_candidate; material, geometry-flow coupling and measured map held open",
+            "beta1_metal_hub_deg": 40,
+            "beta1_metal_tip_deg": 25,
+            "diagnostic_air_viscosity": {
+              "model": "Sutherland dilute-air diagnostic approximation",
+              "mu_ref_Pa_s": 1.716e-05,
+              "T_ref_K": 273.15,
+              "S_K": 110.4,
+              "temperature_argument": "S1 eye absolute static temperature after axial kinetic subtraction",
+              "scope": "Reynolds diagnostic only; no contribution to head/pressure/flow/shaft-power matching",
+              "source_status": "Declared engineering constitutive approximation, not HECC measured properties; exact primary coefficient source not fetched in this session"
+            }
+          },
+          "diffuser": {
+            "kind": "vaneless",
+            "r2_m": 0.07,
+            "b2_m": 0.008,
+            "r3_m": 0.078,
+            "return_Ri_m": 0.074,
+            "return_Ro_m": 0.084,
+            "return_x_start_m": 0.154,
+            "return_x_end_m": 0.22,
+            "return_Ri_end_m": 0.041,
+            "plenum_x_end_m": 0.242,
+            "plenum_Ri_m": 0.041,
+            "plenum_Ro_m": 0.084,
+            "fuel_projected_blockage_fraction": 0.08,
+            "casing_OD_m": 0.18,
+            "geometry_note": "Feasible radialr3/r2=1.114; outer bend radius84mm is not radial diffuser exit. OD180/3mmwall; return10mm; plenum22mm. Root decision retains manufacturable envelope.",
+            "fluid_stations_xr_m": [
+              [
+                [
+                  0.142,
+                  0.07
+                ],
+                [
+                  0.134,
+                  0.07
+                ]
+              ],
+              [
+                [
+                  0.142,
+                  0.078
+                ],
+                [
+                  0.134,
+                  0.078
+                ]
+              ],
+              [
+                [
+                  0.15,
+                  0.074
+                ],
+                [
+                  0.146,
+                  0.084
+                ]
+              ],
+              [
+                [
+                  0.166,
+                  0.074
+                ],
+                [
+                  0.166,
+                  0.084
+                ]
+              ],
+              [
+                [
+                  0.22,
+                  0.041
+                ],
+                [
+                  0.22,
+                  0.084
+                ]
+              ],
+              [
+                [
+                  0.242,
+                  0.041
+                ],
+                [
+                  0.242,
+                  0.084
+                ]
+              ]
+            ],
+            "station_pair_order": "inner_wall,outer_wall",
+            "inner_wall_xr_m": [
+              [
+                0.142,
+                0.07
+              ],
+              [
+                0.145,
+                0.071
+              ],
+              [
+                0.148,
+                0.074
+              ],
+              [
+                0.154,
+                0.074
+              ],
+              [
+                0.22,
+                0.041
+              ],
+              [
+                0.242,
+                0.041
+              ]
+            ],
+            "outer_wall_xr_m": [
+              [
+                0.134,
+                0.07
+              ],
+              [
+                0.134,
+                0.078
+              ],
+              [
+                0.14,
+                0.084
+              ],
+              [
+                0.242,
+                0.084
+              ]
+            ],
+            "fluid_polygon_xr_m": [
+              [
+                0.134,
+                0.07
+              ],
+              [
+                0.134,
+                0.078
+              ],
+              [
+                0.14,
+                0.084
+              ],
+              [
+                0.242,
+                0.084
+              ],
+              [
+                0.242,
+                0.041
+              ],
+              [
+                0.22,
+                0.041
+              ],
+              [
+                0.154,
+                0.074
+              ],
+              [
+                0.148,
+                0.074
+              ],
+              [
+                0.145,
+                0.071
+              ],
+              [
+                0.142,
+                0.07
+              ]
+            ],
+            "wall_thickness_m": 0.003,
+            "inlet_edge_indices": [
+              11,
+              0
+            ],
+            "outlet_edge_indices": [
+              5,
+              6
+            ],
+            "Darcy_f": 0.024,
+            "Darcy_f_range": [
+              0.018,
+              0.04
+            ],
+            "inlet_velocity_COV": 0.2,
+            "inlet_velocity_COV_range": [
+              0.1,
+              0.35
+            ],
+            "vaneless_wall_swirl_retention": 0.96,
+            "vaned_exit_swirl_retention": 0.35,
+            "baseline_bend_K": 0.65,
+            "minimum_bend_K": 0.35,
+            "performance_bend_K": 0.22,
+            "K_note": "Uncalibrated screening assumptions, local dynamic pressure for each element; uncertainty must be swept.",
+            "bend_K": 0.35,
+            "return_swirl_drag_K": 0.12,
+            "plenum_swirl_mix_fraction": 0.35,
+            "swirl_retention": 0.96,
+            "diffuser_separation_K": 0.04,
+            "fuel_drag_Cd": 1.1
+          },
+          "combustor": {
+            "air_fraction_targets": {
+              "primary": 0.28,
+              "mixing": 0.17,
+              "dilution": 0.32,
+              "cooling": 0.21,
+              "seal_overboard": 0.02
+            },
+            "Cd_nominal": 0.65,
+            "Cd_uncertainty": [
+              0.55,
+              0.75
+            ],
+            "total_pressure_loss_fraction_ref": 0.06,
+            "total_pressure_loss_fraction_sensitivity": [
+              0.04,
+              0.06,
+              0.08
+            ],
+            "eta_combustion": 0.97,
+            "seal_overboard_fraction": 0.02,
+            "turbine_bypass_fraction": 0,
+            "heat_loss_fraction_of_released_heat_ref": 0.02,
+            "fuel": {
+              "name": "kerosene-type example only",
+              "LHV_J_kg": 43000000,
+              "density_kg_m3": 800,
+              "stoichiometric_fuel_air_ratio": 0.0684,
+              "actual_injector_spray_curve_available": false
+            },
+            "geometry": {
+              "x_dome_start_m": 0.24200000000000002,
+              "x_dome_end_m": 0.24600000000000002,
+              "x_liner_end_m": 0.404,
+              "inner_liner_inner_radius_m": 0.044,
+              "inner_liner_outer_radius_m": 0.045,
+              "outer_liner_inner_radius_m": 0.07,
+              "outer_liner_outer_radius_m": 0.071,
+              "case_inner_radius_m": 0.087,
+              "plenum_inlet_inner_radius_m": 0.041,
+              "plenum_inlet_outer_radius_m": 0.084,
+              "hole_rows": [
+                {
+                  "name": "primary_dome",
+                  "surface": "dome",
+                  "x_m": 0.24400000000000002,
+                  "center_radius_m": 0.058,
+                  "diameter_m": 0.010454184954641298,
+                  "count": 8,
+                  "phase_deg": 15,
+                  "Cd": 0.65,
+                  "zone": "primary",
+                  "target_fraction_of_S4": 0.28,
+                  "blockage_diameter_m": 0.0032,
+                  "geometric_open_area_m2": 0.0006223493982757261,
+                  "full_360": true
+                },
+                {
+                  "name": "mixing_outer",
+                  "surface": "outer",
+                  "x_m": 0.306,
+                  "center_radius_m": null,
+                  "diameter_m": 0.006006870552220225,
+                  "count": 8,
+                  "phase_deg": 15,
+                  "Cd": 0.65,
+                  "zone": "mixing",
+                  "target_fraction_of_S4": 0.10200000000000001,
+                  "blockage_diameter_m": 0,
+                  "geometric_open_area_m2": 0.00022671299508615736,
+                  "full_360": true
+                },
+                {
+                  "name": "mixing_inner",
+                  "surface": "inner",
+                  "x_m": 0.31,
+                  "center_radius_m": null,
+                  "diameter_m": 0.004904589267963256,
+                  "count": 8,
+                  "phase_deg": 15,
+                  "Cd": 0.65,
+                  "zone": "mixing",
+                  "target_fraction_of_S4": 0.068,
+                  "blockage_diameter_m": 0,
+                  "geometric_open_area_m2": 0.0001511419967241049,
+                  "full_360": true
+                },
+                {
+                  "name": "dilution_outer",
+                  "surface": "outer",
+                  "x_m": 0.366,
+                  "center_radius_m": null,
+                  "diameter_m": 0.008241358406719756,
+                  "count": 8,
+                  "phase_deg": 15,
+                  "Cd": 0.65,
+                  "zone": "dilution",
+                  "target_fraction_of_S4": 0.192,
+                  "blockage_diameter_m": 0,
+                  "geometric_open_area_m2": 0.000426753873103355,
+                  "full_360": true
+                },
+                {
+                  "name": "dilution_inner",
+                  "surface": "inner",
+                  "x_m": 0.37,
+                  "center_radius_m": null,
+                  "diameter_m": 0.006729040961286652,
+                  "count": 8,
+                  "phase_deg": 37.5,
+                  "Cd": 0.65,
+                  "zone": "dilution",
+                  "target_fraction_of_S4": 0.128,
+                  "blockage_diameter_m": 0,
+                  "geometric_open_area_m2": 0.00028450258206890334,
+                  "full_360": true
+                },
+                {
+                  "name": "cooling_outer_1",
+                  "surface": "outer",
+                  "x_m": 0.264,
+                  "center_radius_m": null,
+                  "diameter_m": 0.0019272712224721559,
+                  "count": 24,
+                  "phase_deg": 7.5,
+                  "Cd": 0.65,
+                  "zone": "cooling",
+                  "target_fraction_of_S4": 0.0315,
+                  "blockage_diameter_m": 0,
+                  "geometric_open_area_m2": 7.001430730601918e-05,
+                  "full_360": true
+                },
+                {
+                  "name": "cooling_outer_2",
+                  "surface": "outer",
+                  "x_m": 0.28600000000000003,
+                  "center_radius_m": null,
+                  "diameter_m": 0.0019272712224721559,
+                  "count": 24,
+                  "phase_deg": 15,
+                  "Cd": 0.65,
+                  "zone": "cooling",
+                  "target_fraction_of_S4": 0.0315,
+                  "blockage_diameter_m": 0,
+                  "geometric_open_area_m2": 7.001430730601918e-05,
+                  "full_360": true
+                },
+                {
+                  "name": "cooling_outer_3",
+                  "surface": "outer",
+                  "x_m": 0.328,
+                  "center_radius_m": null,
+                  "diameter_m": 0.0019272712224721559,
+                  "count": 24,
+                  "phase_deg": 7.5,
+                  "Cd": 0.65,
+                  "zone": "cooling",
+                  "target_fraction_of_S4": 0.0315,
+                  "blockage_diameter_m": 0,
+                  "geometric_open_area_m2": 7.001430730601918e-05,
+                  "full_360": true
+                },
+                {
+                  "name": "cooling_outer_4",
+                  "surface": "outer",
+                  "x_m": 0.34800000000000003,
+                  "center_radius_m": null,
+                  "diameter_m": 0.0019272712224721559,
+                  "count": 24,
+                  "phase_deg": 15,
+                  "Cd": 0.65,
+                  "zone": "cooling",
+                  "target_fraction_of_S4": 0.0315,
+                  "blockage_diameter_m": 0,
+                  "geometric_open_area_m2": 7.001430730601918e-05,
+                  "full_360": true
+                },
+                {
+                  "name": "cooling_inner_1",
+                  "surface": "inner",
+                  "x_m": 0.264,
+                  "center_radius_m": null,
+                  "diameter_m": 0.0015736103636689142,
+                  "count": 24,
+                  "phase_deg": 7.5,
+                  "Cd": 0.65,
+                  "zone": "cooling",
+                  "target_fraction_of_S4": 0.021,
+                  "blockage_diameter_m": 0,
+                  "geometric_open_area_m2": 4.667620487067946e-05,
+                  "full_360": true
+                },
+                {
+                  "name": "cooling_inner_2",
+                  "surface": "inner",
+                  "x_m": 0.28600000000000003,
+                  "center_radius_m": null,
+                  "diameter_m": 0.0015736103636689142,
+                  "count": 24,
+                  "phase_deg": 15,
+                  "Cd": 0.65,
+                  "zone": "cooling",
+                  "target_fraction_of_S4": 0.021,
+                  "blockage_diameter_m": 0,
+                  "geometric_open_area_m2": 4.667620487067946e-05,
+                  "full_360": true
+                },
+                {
+                  "name": "cooling_inner_3",
+                  "surface": "inner",
+                  "x_m": 0.328,
+                  "center_radius_m": null,
+                  "diameter_m": 0.0015736103636689142,
+                  "count": 24,
+                  "phase_deg": 7.5,
+                  "Cd": 0.65,
+                  "zone": "cooling",
+                  "target_fraction_of_S4": 0.021,
+                  "blockage_diameter_m": 0,
+                  "geometric_open_area_m2": 4.667620487067946e-05,
+                  "full_360": true
+                },
+                {
+                  "name": "cooling_inner_4",
+                  "surface": "inner",
+                  "x_m": 0.34800000000000003,
+                  "center_radius_m": null,
+                  "diameter_m": 0.0015736103636689142,
+                  "count": 24,
+                  "phase_deg": 15,
+                  "Cd": 0.65,
+                  "zone": "cooling",
+                  "target_fraction_of_S4": 0.021,
+                  "blockage_diameter_m": 0,
+                  "geometric_open_area_m2": 4.667620487067946e-05,
+                  "full_360": true
+                }
+              ],
+              "injectors": {
+                "radius_m": 0.058,
+                "count": 8,
+                "tip_x_m": 0.258,
+                "outer_diameter_m": 0.0032,
+                "status": "fuel stem/position placeholder; actual atomizer external envelope and spray curve unknown"
+              },
+              "swirler": {
+                "status": "not aero-designed; dome passages are NOT a validated swirler; flameholding is an unresolved mandatory gate"
+              },
+              "status": "review candidate parameters only; neither fabrication release nor demonstrated operability"
+            },
+            "design_reference": {
+              "mdot_air_kg_s": 0.2,
+              "Pt4_Pa": 220000,
+              "Tt4_K": 400,
+              "hole_static_delta_p_Pa": 5000,
+              "density_kg_m3": 1.916376306620209,
+              "total_pressure_loss_fraction_ref": 0.06,
+              "sizing_status": "provisional common reference for sizing, NOT forced operating state"
+            },
+            "mdot_ref_kg_s": 0.2,
+            "Pt_ref_Pa": 220000.0,
+            "Tt_ref_K": 400.0,
+            "status": "conditional sized holes; static common pressure solved, Cd unmeasured; no proven flameholding or cooling"
+          },
+          "nozzle": {
+            "exit_diameter_m": 0.05,
+            "status": "conditional_analysis_candidate_NOT_fabrication_release",
+            "exit_area_m2": 0.001963495408493621
+          }
+        },
+        "compressor": {
+          "status": "conditional_model_solution",
+          "valid": true,
+          "pressure_scope": "impeller_only",
+          "model_type": "uncalibrated_adiabatic_Euler_velocity_triangle",
+          "geometry_status": "conditional_candidate; material, geometry-flow coupling and measured map held open",
+          "reasons": [],
+          "warnings": [
+            "unmeasured sigma and eta, zero prewhirl, uniform exit, constant properties, no 3D losses or map calibration",
+            "steady solution is not a stall/surge boundary or stability margin",
+            "tip gap is geometric cold assumption, not verified hot clearance"
+          ],
+          "inputs": {
+            "mdot_air_kg_s": 0.2,
+            "N_rpm": 52000.0,
+            "Pt1_Pa": 100311.75,
+            "Tt1_K": 288.15
+          },
+          "Pt1_Pa": 100311.75,
+          "Tt1_K": 288.15,
+          "Cr2_m_s": 39.14430485743476,
+          "Ctheta2_m_s": 301.20714429865995,
+          "dh_J_kg_air": 114814.11174414163,
+          "Tt2_K": 402.3928972578523,
+          "Pt2_Pa": 241682.4383500805,
+          "Ts2_K": 356.4933846313222,
+          "Ps2_Pa": 158145.75881849416,
+          "rho2_kg_m3": 1.5456963362762046,
+          "mass_capacity_kg_s": 0.19999999999999998,
+          "PR_impeller": 2.409313349134877,
+          "eta_tt_impeller": 0.72,
+          "power_W": 22962.822348828326,
+          "torque_N_m": 4.21690002018124,
+          "U2_m_s": 381.1799086355616,
+          "Cax1_m_s": 90.5902454037701,
+          "Ps1_Pa": 95422.15156551458,
+          "Ts1_K": 284.06711812820134,
+          "rho1_kg_m3": 1.1704324193894242,
+          "Mach_axial_eye": 0.2681693851944476,
+          "Mach_relative_eye_tip": 0.5813769956347066,
+          "Mach_tip_speed_over_inlet_sound": 1.128386188729986,
+          "Mach_absolute_exit": 0.8026284894951553,
+          "Mach_relative_exit": 0.2352838537482959,
+          "alpha2_from_radial_deg": 82.59544930128887,
+          "beta1_zero_incidence_hub_deg": 42.744837794623855,
+          "beta1_zero_incidence_tip_deg": 27.46882415455505,
+          "incidence_hub_deg_triangle_minus_metal": 2.7448377946238582,
+          "incidence_tip_deg_triangle_minus_metal": 2.4688241545550493,
+          "A_eye_geometric_m2": 0.0021991148575128553,
+          "A_eye_effective_assumed_m2": 0.0018862628738333155,
+          "A_eye_minimum_for_declared_Mrel_limit_m2": 0.000876842168559479,
+          "eye_sonic_capacity_kg_s": 0.45049938360167213,
+          "eye_strip_metal_projection_m2": 0.0019446009008590882,
+          "eye_strip_metal_open_fraction": 0.8842652734647902,
+          "eye_strip_relative_normal_throat_m2": 0.0010211919249283861,
+          "eye_minimum_strip_pitch_normal_open_m": 0.005265174360248316,
+          "A2_geometric_m2": 0.003518583772020569,
+          "A2_metal_open_m2": 0.00340773252033616,
+          "A2_effective_m2": 0.0033055005447260753,
+          "exit_single_passage_normal_throat_m2": 0.0002459319109927905,
+          "tip_clearance_over_b2": 0.0375,
+          "flow_ratio_q": 1.0101010101010102,
+          "corrected_speed_ratio": 1.0,
+          "model_mdot_range_kg_s": [
+            0.1188,
+            0.29700000000000004
+          ],
+          "phi_exit_Cr_over_U": 0.10269246613115655,
+          "head_coefficient_dh_over_U2": 0.7901968007097615,
+          "Re_inlet_rho_U2_D2_over_mu": 3529768.928794076,
+          "mu_inlet_Pa_s": 1.7695307096919118e-05,
+          "diagnostic_air_viscosity_model": {
+            "model": "Sutherland dilute-air diagnostic approximation",
+            "mu_ref_Pa_s": 1.716e-05,
+            "T_ref_K": 273.15,
+            "S_K": 110.4,
+            "temperature_argument": "S1 eye absolute static temperature after axial kinetic subtraction",
+            "scope": "Reynolds diagnostic only; no contribution to head/pressure/flow/shaft-power matching",
+            "source_status": "Declared engineering constitutive approximation, not HECC measured properties; exact primary coefficient source not fetched in this session"
+          },
+          "roughness_scenarios": [
+            {
+              "k_m": 1e-06,
+              "k_over_D2": 7.142857142857142e-06,
+              "k_over_b2": 0.000125
+            },
+            {
+              "k_m": 5e-06,
+              "k_over_D2": 3.571428571428572e-05,
+              "k_over_b2": 0.000625
+            },
+            {
+              "k_m": 2e-05,
+              "k_over_D2": 0.00014285714285714287,
+              "k_over_b2": 0.0025
+            }
+          ],
+          "rotor_screen": {
+            "status": "not_a_strength_clearance_or_speed_release",
+            "hypothetical_density_kg_m3": 2700.0,
+            "characteristic_rho_U2_MPa": 392.3049314180208,
+            "solid_uniform_disk_center_stress_MPa": 163.29692770275116,
+            "formula": "sigma_r(0)=sigma_theta(0)=(3+nu)/8*rho*omega^2*R^2; thin uniform solid disk, no bore/blades/thermal stress",
+            "free_expansion_scenarios": [
+              {
+                "rotor_deltaT_K": 50.0,
+                "free_radial_growth_m": 8.050000000000002e-05
+              },
+              {
+                "rotor_deltaT_K": 100.0,
+                "free_radial_growth_m": 0.00016100000000000004
+              },
+              {
+                "rotor_deltaT_K": 150.0,
+                "free_radial_growth_m": 0.00024150000000000004
+              }
+            ],
+            "allowed_N_rpm": null,
+            "remaining": [
+              "certified material and temperature-dependent allowables",
+              "actual disk/bore/fillet/attachment geometry",
+              "blade centrifugal/bending loads",
+              "thermal fields and constrained growth",
+              "3D stress and fatigue/modal response",
+              "balance/runout and containment review"
+            ]
+          },
+          "mechanical_permission": "HOLD_NO_ALLOWED_RPM_OR_TEMPERATURE",
+          "definition": "Ctheta2=sigma*(U2-Cr2*cot(beta2)); dh=U2*Ctheta2; Pt2/Pt1=(1+eta*dh/(cp*Tt1))^(gamma/(gamma-1)); continuity solved with absolute static state"
+        },
+        "diffuser": {
+          "scope": "S2_impeller_exit_to_S3_plenum",
+          "pressure_scope": "impeller_only_required_upstream",
+          "Pt3_Pa": 203258.15674201632,
+          "Tt3_K": 402.3928972578523,
+          "p3_Pa": 185839.29926762957,
+          "T3_K": 392.2279818638852,
+          "loss_Pa": 38424.2816080642,
+          "loss_fraction_Pt2": 0.15898665153487931,
+          "Cp": 0.33151354117042814,
+          "omega_qtotal": 0.45996898396632413,
+          "inlet": {
+            "Cr2_m_s": 39.14430485743476,
+            "Ctheta2_m_s": 301.20714429865995,
+            "speed_m_s": 303.74005395950917,
+            "angle_from_tangent_deg": 7.404550698711137,
+            "dynamic_pressure_Pa": 71301.44204620946,
+            "total_minus_static_Pa": 83536.67953158636,
+            "p_Pa": 158145.75881849416,
+            "T_K": 356.4933846313222,
+            "rho_kg_m3": 1.5456963362762046,
+            "Mach": 0.8026284894951553
+          },
+          "outlet": {
+            "Cr3_m_s": 7.79824253038306,
+            "Ctheta3_m_s": 142.7258468369035,
+            "p_Pa": 185839.29926762957,
+            "T_K": 392.2279818638852,
+            "rho_kg_m3": 1.650886017236495,
+            "Mach": 0.3600964741264489
+          },
+          "radial_exit": {
+            "Cr_m_s": 30.391813751796597,
+            "Ctheta_m_s": 259.5015397034609
+          },
+          "areas": {
+            "impeller_effective_m2": 0.0033055005447260753,
+            "radial_exit_effective_m2": 0.003920707631680062,
+            "return_throat_gross_m2": 0.004963716392671878,
+            "plenum_gross_m2": 0.01688606051304514,
+            "plenum_effective_m2": 0.015535175672001529
+          },
+          "components": [
+            {
+              "name": "radial_wall_friction",
+              "delta_Pt_Pa": 5743.401905650817,
+              "local_q_Pa": 71301.44204620946,
+              "K_local": 0.08055099224961816
+            },
+            {
+              "name": "inlet_nonuniform_mixing",
+              "delta_Pt_Pa": 2852.0576818483787,
+              "local_q_Pa": 71301.44204620946,
+              "K_local": 0.04000000000000001
+            },
+            {
+              "name": "radial_separation_allowance",
+              "delta_Pt_Pa": 2852.0576818483783,
+              "local_q_Pa": 71301.44204620946,
+              "K_local": 0.04
+            },
+            {
+              "name": "return_meridional_turn",
+              "delta_Pt_Pa": 169.268132281183,
+              "local_q_Pa": 483.6232350890943,
+              "K_local": 0.35
+            },
+            {
+              "name": "return_secondary_swirl_allowance",
+              "delta_Pt_Pa": 6781.722998309426,
+              "local_q_Pa": 56514.35831924521,
+              "K_local": 0.12
+            },
+            {
+              "name": "return_to_plenum_meridional_expansion",
+              "delta_Pt_Pa": 241.08699352589315,
+              "local_q_Pa": 483.6232350890943,
+              "K_local": 0.4985016765819357
+            },
+            {
+              "name": "fuel_manifold_branches_obstruction",
+              "delta_Pt_Pa": 4.66080286430058,
+              "local_q_Pa": 41.789232461271325,
+              "K_local": 0.11153119092627593
+            },
+            {
+              "name": "plenum_swirl_mixing",
+              "delta_Pt_Pa": 19780.025411735824,
+              "local_q_Pa": 56514.35831924521,
+              "K_local": 0.35
+            }
+          ],
+          "validity": [
+            "Inlet absolute Mach near/above .8: shocks/compressibility may invalidate low-order K assumptions",
+            "Screening ROM: all friction/separation/mixing/obstruction coefficients require cold-flow calibration"
+          ],
+          "vane_incidence_deg": null,
+          "assumptions": {
+            "kind": "vaneless",
+            "r2_m": 0.07,
+            "b2_m": 0.008,
+            "r3_m": 0.078,
+            "return_Ri_m": 0.074,
+            "return_Ro_m": 0.084,
+            "return_x_start_m": 0.154,
+            "return_x_end_m": 0.22,
+            "return_Ri_end_m": 0.041,
+            "plenum_x_end_m": 0.242,
+            "plenum_Ri_m": 0.041,
+            "plenum_Ro_m": 0.084,
+            "fuel_projected_blockage_fraction": 0.08,
+            "casing_OD_m": 0.18,
+            "geometry_note": "Feasible radialr3/r2=1.114; outer bend radius84mm is not radial diffuser exit. OD180/3mmwall; return10mm; plenum22mm. Root decision retains manufacturable envelope.",
+            "fluid_stations_xr_m": [
+              [
+                [
+                  0.142,
+                  0.07
+                ],
+                [
+                  0.134,
+                  0.07
+                ]
+              ],
+              [
+                [
+                  0.142,
+                  0.078
+                ],
+                [
+                  0.134,
+                  0.078
+                ]
+              ],
+              [
+                [
+                  0.15,
+                  0.074
+                ],
+                [
+                  0.146,
+                  0.084
+                ]
+              ],
+              [
+                [
+                  0.166,
+                  0.074
+                ],
+                [
+                  0.166,
+                  0.084
+                ]
+              ],
+              [
+                [
+                  0.22,
+                  0.041
+                ],
+                [
+                  0.22,
+                  0.084
+                ]
+              ],
+              [
+                [
+                  0.242,
+                  0.041
+                ],
+                [
+                  0.242,
+                  0.084
+                ]
+              ]
+            ],
+            "station_pair_order": "inner_wall,outer_wall",
+            "inner_wall_xr_m": [
+              [
+                0.142,
+                0.07
+              ],
+              [
+                0.145,
+                0.071
+              ],
+              [
+                0.148,
+                0.074
+              ],
+              [
+                0.154,
+                0.074
+              ],
+              [
+                0.22,
+                0.041
+              ],
+              [
+                0.242,
+                0.041
+              ]
+            ],
+            "outer_wall_xr_m": [
+              [
+                0.134,
+                0.07
+              ],
+              [
+                0.134,
+                0.078
+              ],
+              [
+                0.14,
+                0.084
+              ],
+              [
+                0.242,
+                0.084
+              ]
+            ],
+            "fluid_polygon_xr_m": [
+              [
+                0.134,
+                0.07
+              ],
+              [
+                0.134,
+                0.078
+              ],
+              [
+                0.14,
+                0.084
+              ],
+              [
+                0.242,
+                0.084
+              ],
+              [
+                0.242,
+                0.041
+              ],
+              [
+                0.22,
+                0.041
+              ],
+              [
+                0.154,
+                0.074
+              ],
+              [
+                0.148,
+                0.074
+              ],
+              [
+                0.145,
+                0.071
+              ],
+              [
+                0.142,
+                0.07
+              ]
+            ],
+            "wall_thickness_m": 0.003,
+            "inlet_edge_indices": [
+              11,
+              0
+            ],
+            "outlet_edge_indices": [
+              5,
+              6
+            ],
+            "Darcy_f": 0.024,
+            "Darcy_f_range": [
+              0.018,
+              0.04
+            ],
+            "inlet_velocity_COV": 0.2,
+            "inlet_velocity_COV_range": [
+              0.1,
+              0.35
+            ],
+            "vaneless_wall_swirl_retention": 0.96,
+            "vaned_exit_swirl_retention": 0.35,
+            "baseline_bend_K": 0.65,
+            "minimum_bend_K": 0.35,
+            "performance_bend_K": 0.22,
+            "K_note": "Uncalibrated screening assumptions, local dynamic pressure for each element; uncertainty must be swept.",
+            "bend_K": 0.35,
+            "return_swirl_drag_K": 0.12,
+            "plenum_swirl_mix_fraction": 0.35,
+            "swirl_retention": 0.96,
+            "diffuser_separation_K": 0.04,
+            "fuel_drag_Cd": 1.1
+          }
+        },
+        "mdot": 0.2,
+        "speed": 52000.0,
+        "pa": 101325.0,
+        "ta": 288.15,
+        "vel": 0.0,
+        "tt0": 288.15,
+        "pt0": 101325.0,
+        "pt1": 100311.75,
+        "pt3": 203258.15674201632,
+        "tt3": 402.3928972578523,
+        "pt4": 203258.15674201632,
+        "tt4": 402.3928972578523,
+        "dh": 114814.11174414163,
+        "compressor_power_W": 22962.822348828326,
+        "eta_system": 0.5635817870893415
+      },
+      "derived_study_overrides": {
+        "N_rpm": 52000.0,
+        "mdot_air_kg_s": 0.2,
+        "compressor": {
+          "eta_tt_impeller_ref": 0.7200204060810121,
+          "slip_factor": 0.84
+        },
+        "diffuser": {
+          "Darcy_f": 0.024,
+          "inlet_velocity_COV": 0.2,
+          "bend_K": 0.35,
+          "return_swirl_drag_K": 0.12,
+          "plenum_swirl_mix_fraction": 0.35,
+          "swirl_retention": 0.96,
+          "diffuser_separation_K": 0.04,
+          "fuel_drag_Cd": 1.1
+        }
+      }
+    },
+    {
+      "variant": "performance_candidate",
+      "upstream": {
+        "variant": {
+          "status": "conditional_candidate; increased package and machining burden, not demonstrated higher performance",
+          "compressor": {
+            "pressure_scope": "impeller_only",
+            "cp_air_J_kgK": 1005.0,
+            "R_air_J_kgK": 287.0,
+            "reference_Pt_Pa": 101325.0,
+            "reference_Tt_K": 288.15,
+            "blockage_eye": 0.97,
+            "blockage_exit": 0.97,
+            "eta_penalty_quadratic": 0.2,
+            "flow_ratio_min": 0.6,
+            "flow_ratio_max": 1.5,
+            "speed_ratio_min": 0.5,
+            "speed_ratio_max": 1.15,
+            "mach_relative_eye_limit": 0.95,
+            "mach_exit_absolute_limit": 1.0,
+            "roughness_height_scenarios_m": [
+              1e-06,
+              5e-06,
+              2e-05
+            ],
+            "screen_material_density_kg_m3": 2700.0,
+            "screen_poisson_ratio": 0.33,
+            "screen_thermal_alpha_1_K": 2.3e-05,
+            "screen_rotor_deltaT_K": [
+              50.0,
+              100.0,
+              150.0
+            ],
+            "screen_material_note": "Hypothetical constant-property screening only, not a selected certified alloy or allowable. No maximum allowed RPM is provided.",
+            "assumption_status": "not_calibrated_reduced_order",
+            "blockage_eye_scope": "aerodynamic_only_multiply_explicit_geometric_metal_open_fraction_once",
+            "D2_m": 0.16,
+            "eye_tip_radius_m": 0.042,
+            "eye_hub_radius_m": 0.02,
+            "b2_m": 0.006,
+            "beta2_from_tangent_deg": 55.0,
+            "blade_count_main": 12,
+            "blade_count_splitter": 12,
+            "splitter_start_fraction": 0.5,
+            "thickness_le_m": 0.0008,
+            "thickness_te_m": 0.001,
+            "tip_clearance_m": 0.0003,
+            "slip_factor": 0.84,
+            "slip_bounds": [
+              0.78,
+              0.93
+            ],
+            "eta_tt_impeller_ref": 0.7391373367637433,
+            "eta_bounds": [
+              0.6,
+              0.82
+            ],
+            "N_ref_rpm": 48000.0,
+            "mdot_ref_kg_s": 0.27,
+            "blade_geometry_symbolic": false,
+            "status": "conditional_candidate; increased package and machining burden, not demonstrated higher performance",
+            "beta1_metal_hub_deg": 29,
+            "beta1_metal_tip_deg": 15,
+            "diagnostic_air_viscosity": {
+              "model": "Sutherland dilute-air diagnostic approximation",
+              "mu_ref_Pa_s": 1.716e-05,
+              "T_ref_K": 273.15,
+              "S_K": 110.4,
+              "temperature_argument": "S1 eye absolute static temperature after axial kinetic subtraction",
+              "scope": "Reynolds diagnostic only; no contribution to head/pressure/flow/shaft-power matching",
+              "source_status": "Declared engineering constitutive approximation, not HECC measured properties; exact primary coefficient source not fetched in this session"
+            }
+          },
+          "diffuser": {
+            "kind": "vaneless",
+            "r2_m": 0.08,
+            "b2_m": 0.006,
+            "r3_m": 0.112,
+            "return_Ri_m": 0.11,
+            "return_Ro_m": 0.124,
+            "return_x_start_m": 0.164,
+            "return_x_end_m": 0.235,
+            "return_Ri_end_m": 0.041,
+            "plenum_x_end_m": 0.265,
+            "plenum_Ri_m": 0.041,
+            "plenum_Ro_m": 0.124,
+            "fuel_projected_blockage_fraction": 0.05,
+            "casing_OD_m": 0.254,
+            "geometry_note": "Root selected performance-priority OD254: true radialr3/r2=1.40;12mm bend allowance;14mm axial return;3mmcasewall; plenumend265/dome265..269/liner269..427mm. Exact wall profiles must match shared CAD.",
+            "fluid_stations_xr_m": [
+              [
+                [
+                  0.142,
+                  0.08
+                ],
+                [
+                  0.136,
+                  0.08
+                ]
+              ],
+              [
+                [
+                  0.142,
+                  0.112
+                ],
+                [
+                  0.136,
+                  0.112
+                ]
+              ],
+              [
+                [
+                  0.14230448186995484,
+                  0.11353073372946036
+                ],
+                [
+                  0.13691344560986454,
+                  0.11659220118838108
+                ]
+              ],
+              [
+                [
+                  0.1431715728752538,
+                  0.1148284271247462
+                ],
+                [
+                  0.13951471862576142,
+                  0.12048528137423857
+                ]
+              ],
+              [
+                [
+                  0.14446926627053963,
+                  0.11569551813004515
+                ],
+                [
+                  0.14340779881161891,
+                  0.12308655439013544
+                ]
+              ],
+              [
+                [
+                  0.146,
+                  0.116
+                ],
+                [
+                  0.148,
+                  0.124
+                ]
+              ],
+              [
+                [
+                  0.166,
+                  0.11
+                ],
+                [
+                  0.166,
+                  0.124
+                ]
+              ],
+              [
+                [
+                  0.235,
+                  0.041
+                ],
+                [
+                  0.235,
+                  0.124
+                ]
+              ],
+              [
+                [
+                  0.265,
+                  0.041
+                ],
+                [
+                  0.265,
+                  0.124
+                ]
+              ]
+            ],
+            "station_pair_order": "inner_wall,outer_wall",
+            "inner_wall_xr_m": [
+              [
+                0.142,
+                0.08
+              ],
+              [
+                0.142,
+                0.112
+              ],
+              [
+                0.14203422055450474,
+                0.11252210476888021
+              ],
+              [
+                0.1421362966948437,
+                0.11303527618041008
+              ],
+              [
+                0.14230448186995484,
+                0.11353073372946036
+              ],
+              [
+                0.14253589838486225,
+                0.114
+              ],
+              [
+                0.14282658663883505,
+                0.11443504571603488
+              ],
+              [
+                0.1431715728752538,
+                0.1148284271247462
+              ],
+              [
+                0.1435649542839651,
+                0.11517341336116495
+              ],
+              [
+                0.144,
+                0.11546410161513776
+              ],
+              [
+                0.14446926627053963,
+                0.11569551813004515
+              ],
+              [
+                0.1449647238195899,
+                0.11586370330515627
+              ],
+              [
+                0.14547789523111979,
+                0.11596577944549524
+              ],
+              [
+                0.146,
+                0.116
+              ],
+              [
+                0.166,
+                0.11
+              ],
+              [
+                0.235,
+                0.041
+              ],
+              [
+                0.265,
+                0.041
+              ]
+            ],
+            "outer_wall_xr_m": [
+              [
+                0.136,
+                0.08
+              ],
+              [
+                0.136,
+                0.112
+              ],
+              [
+                0.13610266166351426,
+                0.11356631430664062
+              ],
+              [
+                0.13640889008453116,
+                0.11510582854123025
+              ],
+              [
+                0.13691344560986454,
+                0.11659220118838108
+              ],
+              [
+                0.13760769515458673,
+                0.11800000000000001
+              ],
+              [
+                0.13847975991650519,
+                0.11930513714810465
+              ],
+              [
+                0.13951471862576142,
+                0.12048528137423857
+              ],
+              [
+                0.14069486285189534,
+                0.12152024008349482
+              ],
+              [
+                0.142,
+                0.12239230484541326
+              ],
+              [
+                0.14340779881161891,
+                0.12308655439013544
+              ],
+              [
+                0.14489417145876973,
+                0.12359110991546882
+              ],
+              [
+                0.14643368569335938,
+                0.12389733833648572
+              ],
+              [
+                0.148,
+                0.124
+              ],
+              [
+                0.265,
+                0.124
+              ]
+            ],
+            "fluid_polygon_xr_m": [
+              [
+                0.136,
+                0.08
+              ],
+              [
+                0.136,
+                0.112
+              ],
+              [
+                0.13610266166351426,
+                0.11356631430664062
+              ],
+              [
+                0.13640889008453116,
+                0.11510582854123025
+              ],
+              [
+                0.13691344560986454,
+                0.11659220118838108
+              ],
+              [
+                0.13760769515458673,
+                0.11800000000000001
+              ],
+              [
+                0.13847975991650519,
+                0.11930513714810465
+              ],
+              [
+                0.13951471862576142,
+                0.12048528137423857
+              ],
+              [
+                0.14069486285189534,
+                0.12152024008349482
+              ],
+              [
+                0.142,
+                0.12239230484541326
+              ],
+              [
+                0.14340779881161891,
+                0.12308655439013544
+              ],
+              [
+                0.14489417145876973,
+                0.12359110991546882
+              ],
+              [
+                0.14643368569335938,
+                0.12389733833648572
+              ],
+              [
+                0.148,
+                0.124
+              ],
+              [
+                0.265,
+                0.124
+              ],
+              [
+                0.265,
+                0.041
+              ],
+              [
+                0.235,
+                0.041
+              ],
+              [
+                0.166,
+                0.11
+              ],
+              [
+                0.146,
+                0.116
+              ],
+              [
+                0.14547789523111979,
+                0.11596577944549524
+              ],
+              [
+                0.1449647238195899,
+                0.11586370330515627
+              ],
+              [
+                0.14446926627053963,
+                0.11569551813004515
+              ],
+              [
+                0.144,
+                0.11546410161513776
+              ],
+              [
+                0.1435649542839651,
+                0.11517341336116495
+              ],
+              [
+                0.1431715728752538,
+                0.1148284271247462
+              ],
+              [
+                0.14282658663883505,
+                0.11443504571603488
+              ],
+              [
+                0.14253589838486225,
+                0.114
+              ],
+              [
+                0.14230448186995484,
+                0.11353073372946036
+              ],
+              [
+                0.1421362966948437,
+                0.11303527618041008
+              ],
+              [
+                0.14203422055450474,
+                0.11252210476888021
+              ],
+              [
+                0.142,
+                0.112
+              ],
+              [
+                0.142,
+                0.08
+              ]
+            ],
+            "wall_thickness_m": 0.003,
+            "inlet_edge_indices": [
+              17,
+              0
+            ],
+            "outlet_edge_indices": [
+              8,
+              9
+            ],
+            "Darcy_f": 0.024,
+            "Darcy_f_range": [
+              0.018,
+              0.04
+            ],
+            "inlet_velocity_COV": 0.2,
+            "inlet_velocity_COV_range": [
+              0.1,
+              0.35
+            ],
+            "vaneless_wall_swirl_retention": 0.96,
+            "vaned_exit_swirl_retention": 0.35,
+            "baseline_bend_K": 0.65,
+            "minimum_bend_K": 0.35,
+            "performance_bend_K": 0.22,
+            "K_note": "Uncalibrated screening assumptions, local dynamic pressure for each element; uncertainty must be swept.",
+            "bend_K": 0.35,
+            "return_swirl_drag_K": 0.12,
+            "plenum_swirl_mix_fraction": 0.35,
+            "swirl_retention": 0.96,
+            "diffuser_separation_K": 0.04,
+            "fuel_drag_Cd": 1.1
+          },
+          "combustor": {
+            "air_fraction_targets": {
+              "primary": 0.28,
+              "mixing": 0.17,
+              "dilution": 0.32,
+              "cooling": 0.21,
+              "seal_overboard": 0.02
+            },
+            "Cd_nominal": 0.65,
+            "Cd_uncertainty": [
+              0.55,
+              0.75
+            ],
+            "total_pressure_loss_fraction_ref": 0.06,
+            "total_pressure_loss_fraction_sensitivity": [
+              0.04,
+              0.06,
+              0.08
+            ],
+            "eta_combustion": 0.97,
+            "seal_overboard_fraction": 0.02,
+            "turbine_bypass_fraction": 0,
+            "heat_loss_fraction_of_released_heat_ref": 0.02,
+            "fuel": {
+              "name": "kerosene-type example only",
+              "LHV_J_kg": 43000000,
+              "density_kg_m3": 800,
+              "stoichiometric_fuel_air_ratio": 0.0684,
+              "actual_injector_spray_curve_available": false
+            },
+            "geometry": {
+              "x_dome_start_m": 0.265,
+              "x_dome_end_m": 0.269,
+              "x_liner_end_m": 0.427,
+              "inner_liner_inner_radius_m": 0.044,
+              "inner_liner_outer_radius_m": 0.045,
+              "outer_liner_inner_radius_m": 0.07,
+              "outer_liner_outer_radius_m": 0.071,
+              "case_inner_radius_m": 0.124,
+              "plenum_inlet_inner_radius_m": 0.041,
+              "plenum_inlet_outer_radius_m": 0.124,
+              "hole_rows": [
+                {
+                  "name": "primary_dome",
+                  "surface": "dome",
+                  "x_m": 0.267,
+                  "center_radius_m": 0.058,
+                  "diameter_m": 0.01199822808330028,
+                  "count": 8,
+                  "phase_deg": 15,
+                  "Cd": 0.65,
+                  "zone": "primary",
+                  "target_fraction_of_S4": 0.28,
+                  "blockage_diameter_m": 0.0032,
+                  "geometric_open_area_m2": 0.0008401716876722303,
+                  "full_360": true
+                },
+                {
+                  "name": "mixing_outer",
+                  "surface": "outer",
+                  "x_m": 0.32899999999999996,
+                  "center_radius_m": null,
+                  "diameter_m": 0.006979352883471805,
+                  "count": 8,
+                  "phase_deg": 15,
+                  "Cd": 0.65,
+                  "zone": "mixing",
+                  "target_fraction_of_S4": 0.10200000000000001,
+                  "blockage_diameter_m": 0,
+                  "geometric_open_area_m2": 0.00030606254336631246,
+                  "full_360": true
+                },
+                {
+                  "name": "mixing_inner",
+                  "surface": "inner",
+                  "x_m": 0.33299999999999996,
+                  "center_radius_m": null,
+                  "diameter_m": 0.005698617766442795,
+                  "count": 8,
+                  "phase_deg": 15,
+                  "Cd": 0.65,
+                  "zone": "mixing",
+                  "target_fraction_of_S4": 0.068,
+                  "blockage_diameter_m": 0,
+                  "geometric_open_area_m2": 0.00020404169557754163,
+                  "full_360": true
+                },
+                {
+                  "name": "dilution_outer",
+                  "surface": "outer",
+                  "x_m": 0.38899999999999996,
+                  "center_radius_m": null,
+                  "diameter_m": 0.009575593157805632,
+                  "count": 8,
+                  "phase_deg": 15,
+                  "Cd": 0.65,
+                  "zone": "dilution",
+                  "target_fraction_of_S4": 0.192,
+                  "blockage_diameter_m": 0,
+                  "geometric_open_area_m2": 0.0005761177286895293,
+                  "full_360": true
+                },
+                {
+                  "name": "dilution_inner",
+                  "surface": "inner",
+                  "x_m": 0.39299999999999996,
+                  "center_radius_m": null,
+                  "diameter_m": 0.007818439073703226,
+                  "count": 8,
+                  "phase_deg": 37.5,
+                  "Cd": 0.65,
+                  "zone": "dilution",
+                  "target_fraction_of_S4": 0.128,
+                  "blockage_diameter_m": 0,
+                  "geometric_open_area_m2": 0.0003840784857930195,
+                  "full_360": true
+                },
+                {
+                  "name": "cooling_outer_1",
+                  "surface": "outer",
+                  "x_m": 0.287,
+                  "center_radius_m": null,
+                  "diameter_m": 0.0022392868044778407,
+                  "count": 24,
+                  "phase_deg": 7.5,
+                  "Cd": 0.65,
+                  "zone": "cooling",
+                  "target_fraction_of_S4": 0.0315,
+                  "blockage_diameter_m": 0,
+                  "geometric_open_area_m2": 9.451931486312591e-05,
+                  "full_360": true
+                },
+                {
+                  "name": "cooling_outer_2",
+                  "surface": "outer",
+                  "x_m": 0.309,
+                  "center_radius_m": null,
+                  "diameter_m": 0.0022392868044778407,
+                  "count": 24,
+                  "phase_deg": 15,
+                  "Cd": 0.65,
+                  "zone": "cooling",
+                  "target_fraction_of_S4": 0.0315,
+                  "blockage_diameter_m": 0,
+                  "geometric_open_area_m2": 9.451931486312591e-05,
+                  "full_360": true
+                },
+                {
+                  "name": "cooling_outer_3",
+                  "surface": "outer",
+                  "x_m": 0.351,
+                  "center_radius_m": null,
+                  "diameter_m": 0.0022392868044778407,
+                  "count": 24,
+                  "phase_deg": 7.5,
+                  "Cd": 0.65,
+                  "zone": "cooling",
+                  "target_fraction_of_S4": 0.0315,
+                  "blockage_diameter_m": 0,
+                  "geometric_open_area_m2": 9.451931486312591e-05,
+                  "full_360": true
+                },
+                {
+                  "name": "cooling_outer_4",
+                  "surface": "outer",
+                  "x_m": 0.371,
+                  "center_radius_m": null,
+                  "diameter_m": 0.0022392868044778407,
+                  "count": 24,
+                  "phase_deg": 15,
+                  "Cd": 0.65,
+                  "zone": "cooling",
+                  "target_fraction_of_S4": 0.0315,
+                  "blockage_diameter_m": 0,
+                  "geometric_open_area_m2": 9.451931486312591e-05,
+                  "full_360": true
+                },
+                {
+                  "name": "cooling_inner_1",
+                  "surface": "inner",
+                  "x_m": 0.287,
+                  "center_radius_m": null,
+                  "diameter_m": 0.0018283700195727305,
+                  "count": 24,
+                  "phase_deg": 7.5,
+                  "Cd": 0.65,
+                  "zone": "cooling",
+                  "target_fraction_of_S4": 0.021,
+                  "blockage_diameter_m": 0,
+                  "geometric_open_area_m2": 6.301287657541727e-05,
+                  "full_360": true
+                },
+                {
+                  "name": "cooling_inner_2",
+                  "surface": "inner",
+                  "x_m": 0.309,
+                  "center_radius_m": null,
+                  "diameter_m": 0.0018283700195727305,
+                  "count": 24,
+                  "phase_deg": 15,
+                  "Cd": 0.65,
+                  "zone": "cooling",
+                  "target_fraction_of_S4": 0.021,
+                  "blockage_diameter_m": 0,
+                  "geometric_open_area_m2": 6.301287657541727e-05,
+                  "full_360": true
+                },
+                {
+                  "name": "cooling_inner_3",
+                  "surface": "inner",
+                  "x_m": 0.351,
+                  "center_radius_m": null,
+                  "diameter_m": 0.0018283700195727305,
+                  "count": 24,
+                  "phase_deg": 7.5,
+                  "Cd": 0.65,
+                  "zone": "cooling",
+                  "target_fraction_of_S4": 0.021,
+                  "blockage_diameter_m": 0,
+                  "geometric_open_area_m2": 6.301287657541727e-05,
+                  "full_360": true
+                },
+                {
+                  "name": "cooling_inner_4",
+                  "surface": "inner",
+                  "x_m": 0.371,
+                  "center_radius_m": null,
+                  "diameter_m": 0.0018283700195727305,
+                  "count": 24,
+                  "phase_deg": 15,
+                  "Cd": 0.65,
+                  "zone": "cooling",
+                  "target_fraction_of_S4": 0.021,
+                  "blockage_diameter_m": 0,
+                  "geometric_open_area_m2": 6.301287657541727e-05,
+                  "full_360": true
+                }
+              ],
+              "injectors": {
+                "radius_m": 0.058,
+                "count": 8,
+                "tip_x_m": 0.28099999999999997,
+                "outer_diameter_m": 0.0032,
+                "status": "fuel stem/position placeholder; actual atomizer external envelope and spray curve unknown"
+              },
+              "swirler": {
+                "status": "not aero-designed; dome passages are NOT a validated swirler; flameholding is an unresolved mandatory gate"
+              },
+              "status": "review candidate parameters only; neither fabrication release nor demonstrated operability"
+            },
+            "design_reference": {
+              "mdot_air_kg_s": 0.27,
+              "Pt4_Pa": 220000,
+              "Tt4_K": 400,
+              "hole_static_delta_p_Pa": 5000,
+              "density_kg_m3": 1.916376306620209,
+              "total_pressure_loss_fraction_ref": 0.06,
+              "sizing_status": "provisional common reference for sizing, NOT forced operating state"
+            },
+            "mdot_ref_kg_s": 0.27,
+            "Pt_ref_Pa": 220000.0,
+            "Tt_ref_K": 400.0,
+            "status": "conditional sized holes; static common pressure solved, Cd unmeasured; no proven flameholding or cooling"
+          },
+          "nozzle": {
+            "exit_diameter_m": 0.04,
+            "status": "conditional_analysis_candidate_NOT_fabrication_release",
+            "exit_area_m2": 0.0012566370614359172
+          }
+        },
+        "compressor": {
+          "status": "conditional_model_solution",
+          "valid": true,
+          "pressure_scope": "impeller_only",
+          "model_type": "uncalibrated_adiabatic_Euler_velocity_triangle",
+          "geometry_status": "conditional_candidate; increased package and machining burden, not demonstrated higher performance",
+          "reasons": [],
+          "warnings": [
+            "unmeasured sigma and eta, zero prewhirl, uniform exit, constant properties, no 3D losses or map calibration",
+            "steady solution is not a stall/surge boundary or stability margin",
+            "tip gap is geometric cold assumption, not verified hot clearance",
+            "zero-prewhirl inlet triangle differs from nominal LE metal angle by more than 5 deg; incidence is unresolved, not a diagnosed stall"
+          ],
+          "inputs": {
+            "mdot_air_kg_s": 0.2,
+            "N_rpm": 52000.0,
+            "Pt1_Pa": 100311.75,
+            "Tt1_K": 288.15
+          },
+          "Pt1_Pa": 100311.75,
+          "Tt1_K": 288.15,
+          "Cr2_m_s": 43.27280950538602,
+          "Ctheta2_m_s": 340.4807564613845,
+          "dh_J_kg_air": 148325.05558870564,
+          "Tt2_K": 435.73711998876183,
+          "Pt2_Pa": 301128.84272235684,
+          "Ts2_K": 377.1303132409976,
+          "Ps2_Pa": 181583.82296306704,
+          "rho2_kg_m3": 1.677659485446245,
+          "mass_capacity_kg_s": 0.19999999999999998,
+          "PR_impeller": 3.0019299107268775,
+          "eta_tt_impeller": 0.72,
+          "power_W": 29665.01111774113,
+          "torque_N_m": 5.447692103382153,
+          "U2_m_s": 435.63418129778466,
+          "Cax1_m_s": 46.35135959005075,
+          "Ps1_Pa": 99014.77930093103,
+          "Ts1_K": 287.08112013141977,
+          "rho1_kg_m3": 1.2017482405522295,
+          "Mach_axial_eye": 0.13648923648121009,
+          "Mach_relative_eye_tip": 0.687160029013339,
+          "Mach_tip_speed_over_inlet_sound": 1.2827968222795032,
+          "Mach_absolute_exit": 0.8817888037337501,
+          "Mach_relative_exit": 0.26855746966565314,
+          "alpha2_from_radial_deg": 82.75692439089111,
+          "beta1_zero_incidence_hub_deg": 23.054551496031753,
+          "beta1_zero_incidence_tip_deg": 11.456740880145315,
+          "incidence_hub_deg_triangle_minus_metal": -5.945448503968252,
+          "incidence_tip_deg_triangle_minus_metal": -3.5432591198546843,
+          "A_eye_geometric_m2": 0.004285132379496478,
+          "A_eye_effective_assumed_m2": 0.00359049249428294,
+          "A_eye_minimum_for_declared_Mrel_limit_m2": 0.0009566274707054093,
+          "eye_sonic_capacity_kg_s": 0.8575234544131894,
+          "eye_strip_metal_projection_m2": 0.003701538653899938,
+          "eye_strip_metal_open_fraction": 0.8638096390233071,
+          "eye_strip_relative_normal_throat_m2": 0.0013327219725416612,
+          "eye_minimum_strip_pitch_normal_open_m": 0.004285264738106388,
+          "A2_geometric_m2": 0.0030159289474462015,
+          "A2_metal_open_m2": 0.002840137406664552,
+          "A2_effective_m2": 0.0027549332844646153,
+          "exit_single_passage_normal_throat_m2": 9.69376817804543e-05,
+          "tip_clearance_over_b2": 0.049999999999999996,
+          "flow_ratio_q": 0.6906673573340241,
+          "corrected_speed_ratio": 1.0833333333333333,
+          "model_mdot_range_kg_s": [
+            0.17374499999999998,
+            0.4343625
+          ],
+          "phi_exit_Cr_over_U": 0.09933290674407894,
+          "head_coefficient_dh_over_U2": 0.7815749339206316,
+          "Re_inlet_rho_U2_D2_over_mu": 4694912.68530184,
+          "mu_inlet_Pa_s": 1.784135794603357e-05,
+          "diagnostic_air_viscosity_model": {
+            "model": "Sutherland dilute-air diagnostic approximation",
+            "mu_ref_Pa_s": 1.716e-05,
+            "T_ref_K": 273.15,
+            "S_K": 110.4,
+            "temperature_argument": "S1 eye absolute static temperature after axial kinetic subtraction",
+            "scope": "Reynolds diagnostic only; no contribution to head/pressure/flow/shaft-power matching",
+            "source_status": "Declared engineering constitutive approximation, not HECC measured properties; exact primary coefficient source not fetched in this session"
+          },
+          "roughness_scenarios": [
+            {
+              "k_m": 1e-06,
+              "k_over_D2": 6.2499999999999995e-06,
+              "k_over_b2": 0.00016666666666666666
+            },
+            {
+              "k_m": 5e-06,
+              "k_over_D2": 3.125e-05,
+              "k_over_b2": 0.0008333333333333334
+            },
+            {
+              "k_m": 2e-05,
+              "k_over_D2": 0.000125,
+              "k_over_b2": 0.0033333333333333335
+            }
+          ],
+          "rotor_screen": {
+            "status": "not_a_strength_clearance_or_speed_release",
+            "hypothetical_density_kg_m3": 2700.0,
+            "characteristic_rho_U2_MPa": 512.398277770476,
+            "solid_uniform_disk_center_stress_MPa": 213.28578312196066,
+            "formula": "sigma_r(0)=sigma_theta(0)=(3+nu)/8*rho*omega^2*R^2; thin uniform solid disk, no bore/blades/thermal stress",
+            "free_expansion_scenarios": [
+              {
+                "rotor_deltaT_K": 50.0,
+                "free_radial_growth_m": 9.2e-05
+              },
+              {
+                "rotor_deltaT_K": 100.0,
+                "free_radial_growth_m": 0.000184
+              },
+              {
+                "rotor_deltaT_K": 150.0,
+                "free_radial_growth_m": 0.000276
+              }
+            ],
+            "allowed_N_rpm": null,
+            "remaining": [
+              "certified material and temperature-dependent allowables",
+              "actual disk/bore/fillet/attachment geometry",
+              "blade centrifugal/bending loads",
+              "thermal fields and constrained growth",
+              "3D stress and fatigue/modal response",
+              "balance/runout and containment review"
+            ]
+          },
+          "mechanical_permission": "HOLD_NO_ALLOWED_RPM_OR_TEMPERATURE",
+          "definition": "Ctheta2=sigma*(U2-Cr2*cot(beta2)); dh=U2*Ctheta2; Pt2/Pt1=(1+eta*dh/(cp*Tt1))^(gamma/(gamma-1)); continuity solved with absolute static state"
+        },
+        "diffuser": {
+          "scope": "S2_impeller_exit_to_S3_plenum",
+          "pressure_scope": "impeller_only_required_upstream",
+          "Pt3_Pa": 231372.56318824674,
+          "Tt3_K": 435.73711998876183,
+          "p3_Pa": 216468.02134514114,
+          "T3_K": 427.5297609436065,
+          "loss_Pa": 69756.27953411009,
+          "loss_fraction_Pt2": 0.23164927976834795,
+          "Cp": 0.2918080439679986,
+          "omega_qtotal": 0.5835147267077125,
+          "inlet": {
+            "Cr2_m_s": 43.27280950538602,
+            "Ctheta2_m_s": 340.4807564613845,
+            "speed_m_s": 343.2195821380331,
+            "angle_from_tangent_deg": 7.243075609108886,
+            "dynamic_pressure_Pa": 98813.87657836212,
+            "total_minus_static_Pa": 119545.0197592898,
+            "p_Pa": 181583.82296306704,
+            "T_K": 377.1303132409976,
+            "rho_kg_m3": 1.677659485446245,
+            "Mach": 0.8817888037337501
+          },
+          "outlet": {
+            "Cr3_m_s": 2.773632914051724,
+            "Ctheta3_m_s": 128.40988529400786,
+            "p_Pa": 216468.02134514114,
+            "T_K": 427.5297609436065,
+            "rho_kg_m3": 1.7641905797332957,
+            "Mach": 0.3099237169917377
+          },
+          "radial_exit": {
+            "Cr_m_s": 23.13980915433276,
+            "Ctheta_m_s": 233.47251871637792
+          },
+          "areas": {
+            "impeller_effective_m2": 0.0027549332844646153,
+            "radial_exit_effective_m2": 0.004222300526424682,
+            "return_throat_gross_m2": 0.01029185753316016,
+            "plenum_gross_m2": 0.043024111390912216,
+            "plenum_effective_m2": 0.0408729058213666
+          },
+          "components": [
+            {
+              "name": "radial_wall_friction",
+              "delta_Pt_Pa": 35543.48221472676,
+              "local_q_Pa": 98813.87657836212,
+              "K_local": 0.35970132379676256
+            },
+            {
+              "name": "inlet_nonuniform_mixing",
+              "delta_Pt_Pa": 3952.5550631344854,
+              "local_q_Pa": 98813.87657836212,
+              "K_local": 0.04000000000000001
+            },
+            {
+              "name": "radial_separation_allowance",
+              "delta_Pt_Pa": 3952.555063134485,
+              "local_q_Pa": 98813.87657836212,
+              "K_local": 0.04
+            },
+            {
+              "name": "return_meridional_turn",
+              "delta_Pt_Pa": 32.284155240983125,
+              "local_q_Pa": 92.24044354566608,
+              "K_local": 0.35
+            },
+            {
+              "name": "return_secondary_swirl_allowance",
+              "delta_Pt_Pa": 6694.896523248046,
+              "local_q_Pa": 55790.80436040038,
+              "K_local": 0.12
+            },
+            {
+              "name": "return_to_plenum_meridional_expansion",
+              "delta_Pt_Pa": 53.38870485287354,
+              "local_q_Pa": 92.24044354566608,
+              "K_local": 0.5787993075558233
+            },
+            {
+              "name": "fuel_manifold_branches_obstruction",
+              "delta_Pt_Pa": 0.3362836323199492,
+              "local_q_Pa": 5.27819092467398,
+              "K_local": 0.06371191135734078
+            },
+            {
+              "name": "plenum_swirl_mixing",
+              "delta_Pt_Pa": 19526.781526140134,
+              "local_q_Pa": 55790.80436040038,
+              "K_local": 0.35
+            }
+          ],
+          "validity": [
+            "Inlet absolute Mach near/above .8: shocks/compressibility may invalidate low-order K assumptions",
+            "Screening ROM: all friction/separation/mixing/obstruction coefficients require cold-flow calibration"
+          ],
+          "vane_incidence_deg": null,
+          "assumptions": {
+            "kind": "vaneless",
+            "r2_m": 0.08,
+            "b2_m": 0.006,
+            "r3_m": 0.112,
+            "return_Ri_m": 0.11,
+            "return_Ro_m": 0.124,
+            "return_x_start_m": 0.164,
+            "return_x_end_m": 0.235,
+            "return_Ri_end_m": 0.041,
+            "plenum_x_end_m": 0.265,
+            "plenum_Ri_m": 0.041,
+            "plenum_Ro_m": 0.124,
+            "fuel_projected_blockage_fraction": 0.05,
+            "casing_OD_m": 0.254,
+            "geometry_note": "Root selected performance-priority OD254: true radialr3/r2=1.40;12mm bend allowance;14mm axial return;3mmcasewall; plenumend265/dome265..269/liner269..427mm. Exact wall profiles must match shared CAD.",
+            "fluid_stations_xr_m": [
+              [
+                [
+                  0.142,
+                  0.08
+                ],
+                [
+                  0.136,
+                  0.08
+                ]
+              ],
+              [
+                [
+                  0.142,
+                  0.112
+                ],
+                [
+                  0.136,
+                  0.112
+                ]
+              ],
+              [
+                [
+                  0.14230448186995484,
+                  0.11353073372946036
+                ],
+                [
+                  0.13691344560986454,
+                  0.11659220118838108
+                ]
+              ],
+              [
+                [
+                  0.1431715728752538,
+                  0.1148284271247462
+                ],
+                [
+                  0.13951471862576142,
+                  0.12048528137423857
+                ]
+              ],
+              [
+                [
+                  0.14446926627053963,
+                  0.11569551813004515
+                ],
+                [
+                  0.14340779881161891,
+                  0.12308655439013544
+                ]
+              ],
+              [
+                [
+                  0.146,
+                  0.116
+                ],
+                [
+                  0.148,
+                  0.124
+                ]
+              ],
+              [
+                [
+                  0.166,
+                  0.11
+                ],
+                [
+                  0.166,
+                  0.124
+                ]
+              ],
+              [
+                [
+                  0.235,
+                  0.041
+                ],
+                [
+                  0.235,
+                  0.124
+                ]
+              ],
+              [
+                [
+                  0.265,
+                  0.041
+                ],
+                [
+                  0.265,
+                  0.124
+                ]
+              ]
+            ],
+            "station_pair_order": "inner_wall,outer_wall",
+            "inner_wall_xr_m": [
+              [
+                0.142,
+                0.08
+              ],
+              [
+                0.142,
+                0.112
+              ],
+              [
+                0.14203422055450474,
+                0.11252210476888021
+              ],
+              [
+                0.1421362966948437,
+                0.11303527618041008
+              ],
+              [
+                0.14230448186995484,
+                0.11353073372946036
+              ],
+              [
+                0.14253589838486225,
+                0.114
+              ],
+              [
+                0.14282658663883505,
+                0.11443504571603488
+              ],
+              [
+                0.1431715728752538,
+                0.1148284271247462
+              ],
+              [
+                0.1435649542839651,
+                0.11517341336116495
+              ],
+              [
+                0.144,
+                0.11546410161513776
+              ],
+              [
+                0.14446926627053963,
+                0.11569551813004515
+              ],
+              [
+                0.1449647238195899,
+                0.11586370330515627
+              ],
+              [
+                0.14547789523111979,
+                0.11596577944549524
+              ],
+              [
+                0.146,
+                0.116
+              ],
+              [
+                0.166,
+                0.11
+              ],
+              [
+                0.235,
+                0.041
+              ],
+              [
+                0.265,
+                0.041
+              ]
+            ],
+            "outer_wall_xr_m": [
+              [
+                0.136,
+                0.08
+              ],
+              [
+                0.136,
+                0.112
+              ],
+              [
+                0.13610266166351426,
+                0.11356631430664062
+              ],
+              [
+                0.13640889008453116,
+                0.11510582854123025
+              ],
+              [
+                0.13691344560986454,
+                0.11659220118838108
+              ],
+              [
+                0.13760769515458673,
+                0.11800000000000001
+              ],
+              [
+                0.13847975991650519,
+                0.11930513714810465
+              ],
+              [
+                0.13951471862576142,
+                0.12048528137423857
+              ],
+              [
+                0.14069486285189534,
+                0.12152024008349482
+              ],
+              [
+                0.142,
+                0.12239230484541326
+              ],
+              [
+                0.14340779881161891,
+                0.12308655439013544
+              ],
+              [
+                0.14489417145876973,
+                0.12359110991546882
+              ],
+              [
+                0.14643368569335938,
+                0.12389733833648572
+              ],
+              [
+                0.148,
+                0.124
+              ],
+              [
+                0.265,
+                0.124
+              ]
+            ],
+            "fluid_polygon_xr_m": [
+              [
+                0.136,
+                0.08
+              ],
+              [
+                0.136,
+                0.112
+              ],
+              [
+                0.13610266166351426,
+                0.11356631430664062
+              ],
+              [
+                0.13640889008453116,
+                0.11510582854123025
+              ],
+              [
+                0.13691344560986454,
+                0.11659220118838108
+              ],
+              [
+                0.13760769515458673,
+                0.11800000000000001
+              ],
+              [
+                0.13847975991650519,
+                0.11930513714810465
+              ],
+              [
+                0.13951471862576142,
+                0.12048528137423857
+              ],
+              [
+                0.14069486285189534,
+                0.12152024008349482
+              ],
+              [
+                0.142,
+                0.12239230484541326
+              ],
+              [
+                0.14340779881161891,
+                0.12308655439013544
+              ],
+              [
+                0.14489417145876973,
+                0.12359110991546882
+              ],
+              [
+                0.14643368569335938,
+                0.12389733833648572
+              ],
+              [
+                0.148,
+                0.124
+              ],
+              [
+                0.265,
+                0.124
+              ],
+              [
+                0.265,
+                0.041
+              ],
+              [
+                0.235,
+                0.041
+              ],
+              [
+                0.166,
+                0.11
+              ],
+              [
+                0.146,
+                0.116
+              ],
+              [
+                0.14547789523111979,
+                0.11596577944549524
+              ],
+              [
+                0.1449647238195899,
+                0.11586370330515627
+              ],
+              [
+                0.14446926627053963,
+                0.11569551813004515
+              ],
+              [
+                0.144,
+                0.11546410161513776
+              ],
+              [
+                0.1435649542839651,
+                0.11517341336116495
+              ],
+              [
+                0.1431715728752538,
+                0.1148284271247462
+              ],
+              [
+                0.14282658663883505,
+                0.11443504571603488
+              ],
+              [
+                0.14253589838486225,
+                0.114
+              ],
+              [
+                0.14230448186995484,
+                0.11353073372946036
+              ],
+              [
+                0.1421362966948437,
+                0.11303527618041008
+              ],
+              [
+                0.14203422055450474,
+                0.11252210476888021
+              ],
+              [
+                0.142,
+                0.112
+              ],
+              [
+                0.142,
+                0.08
+              ]
+            ],
+            "wall_thickness_m": 0.003,
+            "inlet_edge_indices": [
+              17,
+              0
+            ],
+            "outlet_edge_indices": [
+              8,
+              9
+            ],
+            "Darcy_f": 0.024,
+            "Darcy_f_range": [
+              0.018,
+              0.04
+            ],
+            "inlet_velocity_COV": 0.2,
+            "inlet_velocity_COV_range": [
+              0.1,
+              0.35
+            ],
+            "vaneless_wall_swirl_retention": 0.96,
+            "vaned_exit_swirl_retention": 0.35,
+            "baseline_bend_K": 0.65,
+            "minimum_bend_K": 0.35,
+            "performance_bend_K": 0.22,
+            "K_note": "Uncalibrated screening assumptions, local dynamic pressure for each element; uncertainty must be swept.",
+            "bend_K": 0.35,
+            "return_swirl_drag_K": 0.12,
+            "plenum_swirl_mix_fraction": 0.35,
+            "swirl_retention": 0.96,
+            "diffuser_separation_K": 0.04,
+            "fuel_drag_Cd": 1.1
+          }
+        },
+        "mdot": 0.2,
+        "speed": 52000.0,
+        "pa": 101325.0,
+        "ta": 288.15,
+        "vel": 0.0,
+        "tt0": 288.15,
+        "pt0": 101325.0,
+        "pt1": 100311.75,
+        "pt3": 231372.56318824674,
+        "tt3": 435.73711998876183,
+        "pt4": 231372.56318824674,
+        "tt4": 435.73711998876183,
+        "dh": 148325.05558870564,
+        "compressor_power_W": 29665.01111774113,
+        "eta_system": 0.5262794569503023
+      },
+      "derived_study_overrides": {
+        "N_rpm": 52000.0,
+        "mdot_air_kg_s": 0.2,
+        "compressor": {
+          "eta_tt_impeller_ref": 0.7391373367637433,
+          "slip_factor": 0.84
+        },
+        "diffuser": {
+          "Darcy_f": 0.024,
+          "inlet_velocity_COV": 0.2,
+          "bend_K": 0.35,
+          "return_swirl_drag_K": 0.12,
+          "plenum_swirl_mix_fraction": 0.35,
+          "swirl_retention": 0.96,
+          "diffuser_separation_K": 0.04,
+          "fuel_drag_Cd": 1.1
+        }
+      }
+    }
+  ],
+  "scope": "Same imposed compressor-flow boundary, N and declared model coefficients. No independent downstream pressure is imposed; this is not a coupled operating point."
+}

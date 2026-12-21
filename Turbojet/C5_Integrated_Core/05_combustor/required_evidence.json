@@ -1,0 +1,68 @@
+{
+  "schema": "c5.combustor.required-evidence.v1",
+  "release_status": "HOLD_UNRESOLVED_INLET_MOMENTUM_RECOVERY_AND_UNVALIDATED_COMBUSTION_THERMAL_FUEL_HARDWARE",
+  "scope": "Concrete unresolved evidence for this candidate; no fabrication or operating permission is issued",
+  "inlet_momentum_static_recovery_interface": {
+    "status": "INSUFFICIENT",
+    "representative_case": "C5A_0015",
+    "C_outlet_residual_Ctheta_m_s": 144.4589583162849,
+    "C_outlet_static_pressure_Pa": 184079.19185954763,
+    "D_assumed_slow_reservoir_static_pressure_Pa": 201669.90238546414,
+    "unproven_static_recovery_gap_Pa": 17590.71052591651,
+    "actual_deswirler_in_CAD": false,
+    "D_component_compatible_meaning": "D internal equivalent-orifice and outlet-pressure bookkeeping only; NOT an S3-to-S4 momentum or static-pressure-recovery compatibility pass",
+    "required": ["actual residual swirl and radial/circumferential total/static pressure", "effective flow area and blockage", "demonstrated deswirl/turning/static recovery and mixing loss", "crossflow-dependent port Cd", "liner pressure field"],
+    "limiting_C_static_feed_sensitivity_status": "Separate diagnostic only, not a replacement operating point or a prediction of actual zero/reverse flow"
+  },
+  "actual_fuel": {
+    "selected_and_analyzed": false,
+    "required": ["fuel identity/composition", "density versus temperature", "viscosity versus temperature", "surface tension", "distillation/volatility", "approved seals and lubrication additives"]
+  },
+  "injector": {
+    "actual_hardware_selected": false,
+    "geometric_stems_are_atomizers": false,
+    "actual_flow_pressure_curve": null,
+    "SMD_Dv90_distribution": null,
+    "spray_angle_and_pattern_at_required_backpressure": null,
+    "min_atomizing_delta_p": null,
+    "max_tip_temperature_and_coking_limit": null,
+    "nominal_A_reference_hot_per_injector_flow_kg_s_approx": [0.000294, 0.000404],
+    "nominal_range_scope": "A conditional fixed-TIT cases only; ignition/idle/transients and actual operating envelope unknown",
+    "required_test": "Each actual nozzle with selected fuel over temperature, actual backpressure, required minimum/maximum flow and transients; measure individual flow, spatial spray distribution, SMD/Dv90, dribble and thermal response"
+  },
+  "air_distribution": {
+    "measured_Cd": null,
+    "measured_inner_outer_annulus_static_pressure": null,
+    "measured_zone_flows": null,
+    "measured_overboard_leak": null,
+    "seal_leak_fraction_0_02_status": "Declared S4 pre-fuel overboard mass debit, not calibrated from rotor-backface cavity or seal geometry",
+    "rotor_backface_cavity_seal_CdA_measured": null,
+    "rotor_backface_cavity_seal_leakage_measured": null,
+    "equivalent_leak_CdA_output_status": "Inverse arithmetic for the declared 2% at assumed pressure; not actual seal CdA or leakage calibration",
+    "actual_3mm_inner_annulus_resolved_in_cold_field": false,
+    "required_test": "Calibrated S4 mass/total state plus plenum, inner/outer annulus and liner static pressures, individual row flow, full-annular distortion and actual sealing leakage"
+  },
+  "flame": {
+    "actual_swirler_stabilizer_design": null,
+    "recirculation_size_velocity_temperature_residence": null,
+    "measured_evaporation_rate_constant": null,
+    "chemical_time": null,
+    "lightoff_lean_blowout_flashback_and_acoustics_limits": null,
+    "required_test": "Select actual stabilizer/injector, include its added blockage/loss, then establish reacting ignition, flame propagation, stability, turndown, dynamic pressure, exit fields and efficiency at the actual system states"
+  },
+  "thermal": {
+    "selected_material_and_allowables": null,
+    "measured_metal_temperatures_and_transients": null,
+    "measured_local_flame_radiation": null,
+    "measured_film_effectiveness": null,
+    "verified_life": null,
+    "required_test": "Dome and inner/outer liner/fuel-stem metal temperatures, spatial gradients, hot clearance and start/shutdown transients; validate material, joints and life against predeclared allowables"
+  },
+  "exit_field": {
+    "PF_definition": "(Tt5,max-Tt5,massmean)/(Tt5,massmean-Tt4,massmean)",
+    "PF_measured": null,
+    "PF_from_resolved_field": null,
+    "turbine_specific_allowable_PF": null,
+    "required": ["radial/circumferential Tt and Pt", "mass averaging definition", "maximum local gas temperature", "velocity/flow angle", "NGV/turbine allowable profile"]
+  }
+}

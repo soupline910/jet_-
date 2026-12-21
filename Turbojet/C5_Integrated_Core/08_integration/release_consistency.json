@@ -1,0 +1,67 @@
+{
+  "status": "PASS",
+  "scope": "Release consistency and navigation only; scientific FAIL/INSUFFICIENT are preserved below",
+  "shared_sha256": "4efaf0a9392704611e7d11cc54700beeff8bbe1e4c341bf5e0fe0059f56ce2da",
+  "checks": {
+    "shared_digest_file": true,
+    "version:02_system/results/results.json": true,
+    "version:03_compressor/results/results.json": true,
+    "version:04_diffuser/results/loss_comparison.json": true,
+    "version:05_combustor/results/results.json": true,
+    "version:06_geometry/FINAL_GEOMETRY_VERIFICATION.json": true,
+    "version:07_verification/system_replay.json": true,
+    "version:07_verification/gate_results.json": true,
+    "version:08_integration/version.json": true,
+    "version:08_integration/reproduction_check/reproduction_summary.json": true,
+    "version:08_integration/viewer_check/result.json": true,
+    "nine_CFD_inputs_current": true,
+    "primary_component_code_hashes_current": true,
+    "preexisting_content_unchanged": true,
+    "saved_PDF_QA": true,
+    "saved_viewer_QA": true,
+    "component_manifest:03_compressor/run_manifest.json": true,
+    "component_manifest:04_diffuser/artifact_manifest.json": true,
+    "component_manifest:05_combustor/artifact_manifest.json": true,
+    "component_manifest:07_verification/verification_manifest.json": true,
+    "component_manifest:06_geometry/ARTIFACTS.sha256": true,
+    "authored_navigation_links_exist": true
+  },
+  "component_manifest_checks": {
+    "03_compressor/run_manifest.json": {
+      "files": 36,
+      "mismatches": []
+    },
+    "04_diffuser/artifact_manifest.json": {
+      "files": 1327,
+      "mismatches": []
+    },
+    "05_combustor/artifact_manifest.json": {
+      "files": 55,
+      "mismatches": []
+    },
+    "07_verification/verification_manifest.json": {
+      "files": 89,
+      "mismatches": []
+    },
+    "06_geometry/ARTIFACTS.sha256": {
+      "files": 135,
+      "mismatches": []
+    }
+  },
+  "broken_links": [],
+  "scientific_gates": {
+    "baseline_version": "PASS",
+    "CFD_physical_BC_single_source": "PASS",
+    "conditional_network_numerics": "PASS",
+    "independent_local_root_coordinates": "FAIL",
+    "S3_S4_momentum_static_feed": "INSUFFICIENT",
+    "nominal_self_sustaining": "FAIL",
+    "full360_geometry": "PASS",
+    "component_CFD": "FAIL",
+    "CFD_grid_accuracy": "INSUFFICIENT",
+    "measured_maps": "INSUFFICIENT",
+    "reacting_thermal_life": "INSUFFICIENT",
+    "rotor_release": "INSUFFICIENT",
+    "historical_mission": "INSUFFICIENT"
+  }
+}

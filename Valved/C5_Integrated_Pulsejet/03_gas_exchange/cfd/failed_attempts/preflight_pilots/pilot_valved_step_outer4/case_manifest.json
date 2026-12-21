@@ -1,0 +1,54 @@
+{
+  "engine": "valved",
+  "case_physical": {
+    "stations_m": [
+      [
+        0,
+        0.041
+      ],
+      [
+        0.11,
+        0.041
+      ],
+      [
+        0.11,
+        0.051
+      ],
+      [
+        0.37,
+        0.051
+      ],
+      [
+        0.435,
+        0.0295
+      ],
+      [
+        1.1,
+        0.0295
+      ]
+    ],
+    "chamber_center_m": 0.24,
+    "annular_inlet_step": true
+  },
+  "environment": {
+    "pressure_Pa": 101325,
+    "temperature_K": 293.15,
+    "gamma": 1.4,
+    "R_J_kgK": 287.05,
+    "mu_Pas": 1.8e-05,
+    "Pr": 0.71
+  },
+  "pulse": {
+    "amplitude_Pa": 100,
+    "sigma_m": 0.05
+  },
+  "dx_target_m": 0.01,
+  "nr": 8,
+  "dt_s": 2e-06,
+  "end_s": 0.001,
+  "wedge_degrees": 5,
+  "full_circle_factor": 72.09146648398465,
+  "wall": "slip adiabatic",
+  "boundary": "ambient static p; pressureInletOutletVelocity; ambient inflow static T",
+  "model": "stationary laminar perfect gas; no heat addition/reeds/U curvature/radiation"
+}

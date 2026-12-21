@@ -1,0 +1,32 @@
+{
+  "schema": "C6_geometry_gates_v1",
+  "declared_before_C6_coordinate_results": true,
+  "length_unit": "m",
+  "coordinate_export_absolute_m": 1e-07,
+  "bbox_absolute_m": 1e-07,
+  "area_relative": 1e-05,
+  "signed_volume_relative": 1e-05,
+  "triangle_area_degenerate_m2": 1e-20,
+  "coordinate_membership_quantum_m": 1e-09,
+  "minimum_feature_contracts": [
+    {
+      "name": "Valved reed thickness",
+      "nominal_m": 0.000152,
+      "feature_error_max_m": 1.52e-06,
+      "basis": "1% of stored nominal thickness; export coordinate gate is stricter at 0.1um"
+    },
+    {
+      "name": "Turbojet nominal cold assembly gap",
+      "nominal_m": 0.0003,
+      "feature_error_max_m": 3e-06,
+      "basis": "1% of stored gap; this is representation preservation, not a released physical clearance"
+    }
+  ],
+  "bidirectional_surface_distance_method": "When all oriented triangles have a one-to-one cyclic corner correspondence, maximum matched corner displacement bounds both complete triangle-surface Hausdorff directions. Otherwise NOT_ASSESSED; vertex-only proximity is not promoted to full-surface distance.",
+  "topology": "Exact-coordinate readback weld only for incidence metrics; no saved vertex change/healing/union",
+  "engineering_geometry_PASS": "Not issued from manifoldness/export agreement alone. Self intersection, overlap, complement, openings and source role are distinct prerequisites.",
+  "section_patch_plane_tolerance_m": 1e-07,
+  "closed_volume_floor_m3": 1e-18,
+  "self_intersection": "Optional Blender BVH reports candidate contacts only; true intersection/volume penetration remains NOT_ASSESSED until classified",
+  "global_healing_permitted": false
+}

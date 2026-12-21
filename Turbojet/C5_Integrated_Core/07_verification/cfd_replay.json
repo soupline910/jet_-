@@ -1,0 +1,2269 @@
+{
+  "executed_UTC": "2026-10-21T12:17:01.128345+00:00",
+  "method": "Independent ASCII primitives/conserved phi + mesh polygon/owner/neighbour geometry; no primary postprocessor imports",
+  "cases": [
+    {
+      "case": "/workspace/rocket-planer/Turbojet/C5_Integrated_Core/04_diffuser/cfd/cases/baseline/100x10",
+      "metadata_sha256": "a3fc0cd58429940dda3fe7b2646de034d9d97c2d73af3f784ca230079030ca5e",
+      "shared_sha256_claim": "4efaf0a9392704611e7d11cc54700beeff8bbe1e4c341bf5e0fe0059f56ce2da",
+      "scope": "stationary axisymmetric physical S2->S3 subregion, no resolved rotor/combustion/vane/fuelpipe; D restriction connected by reduced-order network only",
+      "solver_logs_sha256": {
+        "log.rhoPimpleFoam": "2e40ee805296fd04f273098c5baf7c12215e26c03cfded96cdf604181e127a92"
+      },
+      "solver_ended": false,
+      "solver_failed": true,
+      "raw_times": [
+        "2.00239235022e-06",
+        "3.99975356388e-06",
+        "6.00214591411e-06",
+        "7.99950712777e-06",
+        "1.0001899478e-05"
+      ],
+      "snapshots": [
+        {
+          "case": "/workspace/rocket-planer/Turbojet/C5_Integrated_Core/04_diffuser/cfd/cases/baseline/100x10",
+          "time": "6.00214591411e-06",
+          "cp_J_kgK": 1005.0,
+          "R_J_kgK": 287.0,
+          "boundary": {
+            "inlet": {
+              "face_count": 10,
+              "area_mesh_m2": 4.8853713849119886e-05,
+              "average_definition": "signed conserved-phi-weighted local absolute totals; backflow separately reported",
+              "reverse_flow_face_count": 0,
+              "reverse_flux_fraction_of_absolute_flux": 0.0,
+              "signed_mass_mesh_kg_s": -0.003181404176144,
+              "signed_mass_round360_kg_s": -0.22935209253649397,
+              "signed_primitive_mass_mesh_kg_s": -0.0031813783965900394,
+              "primitive_minus_flux_relative": -8.103199886977386e-06,
+              "convective_total_enthalpy_mesh_W": -1286.9530772847254,
+              "T_massweighted_K": 358.105737919372,
+              "Tt_abs_massweighted_K": 402.51104693290677,
+              "Pt_abs_massweighted_Pa": 241590.23632757535,
+              "Pt_absolute_fluxweighted_Pa": 241590.23632757535,
+              "Tt_absolute_fluxweighted_K": 402.51104693290677,
+              "EOS_observed_R_massweighted_J_kgK": 287.00025710323683,
+              "speed_massweighted_m_s": 296.0501619929518,
+              "Ux_massweighted_m_s": -0.0,
+              "Mach_abs_massweighted": 0.7826814531718953
+            },
+            "outlet": {
+              "face_count": 10,
+              "area_mesh_m2": 0.00023423105863422297,
+              "average_definition": "signed conserved-phi-weighted local absolute totals; backflow separately reported",
+              "reverse_flow_face_count": 8,
+              "reverse_flux_fraction_of_absolute_flux": 0.9062145517375604,
+              "signed_mass_mesh_kg_s": -0.03904941856443,
+              "signed_mass_round360_kg_s": -2.815129849656693,
+              "signed_primitive_mass_mesh_kg_s": -0.03904405917606415,
+              "primitive_minus_flux_relative": -0.000137246303860028,
+              "convective_total_enthalpy_mesh_W": -15380.881841817472,
+              "T_massweighted_K": 377.9221711225831,
+              "Tt_abs_massweighted_K": 391.92286605645194,
+              "Pt_abs_massweighted_Pa": 204633.64049840116,
+              "Pt_absolute_fluxweighted_Pa": 209344.7812014213,
+              "Tt_absolute_fluxweighted_K": 398.43709189237074,
+              "EOS_observed_R_massweighted_J_kgK": 287.0002571029114,
+              "speed_massweighted_m_s": 164.65472296844035,
+              "Ux_massweighted_m_s": -198.7170880955305,
+              "Mach_abs_massweighted": 0.42300751908886697
+            }
+          },
+          "relative_mass_imbalance": -13.274271485919652,
+          "relative_convective_total_enthalpy_imbalance": -12.951392877717645,
+          "source_sha256": {
+            "constant/polyMesh/boundary": "84824f7241ad497a91065c0361a6e07a39ff481e4adfe0ddb162535e2de1a95e",
+            "constant/polyMesh/points": "a2c3cc63217e66052f5701ca77d6e41baf375c75c0ce7e78ba9e84249aa82d52",
+            "constant/polyMesh/faces": "f6ff923b62167f50b093b3b36650a987e8b3fbcfb6649dc9e18125738dd27f18",
+            "constant/polyMesh/owner": "d21a08467832f11a4f7efa3525414144ed387a6d45576416e17ea326d1d90d3d",
+            "6.00214591411e-06/phi": "d660901dddf9c873358c7019c8ed49219cc38cd9f64c285df72c33fabc247d41",
+            "6.00214591411e-06/p": "52e17f8843cfd046b879c12a9da3bd1df06f1968c334bde6164d5fc146173e4a",
+            "6.00214591411e-06/T": "72be9e08be26887592a8b4f614f7132ccb9eac05e0ed5538513496ff995ccb91",
+            "6.00214591411e-06/U": "b07e27c1458930e68da859ff84b9864fe5b386f9c88fa335f03475f6c0497ac9",
+            "6.00214591411e-06/rho": "cae99a14c006c9ab760332187cad41c36fd40680ed0d9b211a8b15a2f04fa97d"
+          },
+          "round360_scale": 72.09146648398465,
+          "screening": {
+            "mass_balance": "SNAPSHOT_DIAGNOSTIC_ONLY_FOR_TRANSIENT",
+            "convective_enthalpy_balance": "SNAPSHOT_DIAGNOSTIC_ONLY_FOR_TRANSIENT",
+            "primitive_flux_consistency": "PASS",
+            "torque_or_rotating_core": "INSUFFICIENT: stationary S2-to-S3 region has no rotor/shaft wall torque",
+            "physical_or_bench_validation": "INSUFFICIENT"
+          },
+          "storage": {
+            "gas_mass_mesh_kg": 1.9868930052019062e-05,
+            "meanflow_total_internal_plus_kinetic_energy_mesh_J": 5.978680928466045
+          }
+        },
+        {
+          "case": "/workspace/rocket-planer/Turbojet/C5_Integrated_Core/04_diffuser/cfd/cases/baseline/100x10",
+          "time": "7.99950712777e-06",
+          "cp_J_kgK": 1005.0,
+          "R_J_kgK": 287.0,
+          "boundary": {
+            "inlet": {
+              "face_count": 10,
+              "area_mesh_m2": 4.8853713849119886e-05,
+              "average_definition": "signed conserved-phi-weighted local absolute totals; backflow separately reported",
+              "reverse_flow_face_count": 0,
+              "reverse_flux_fraction_of_absolute_flux": 0.0,
+              "signed_mass_mesh_kg_s": -0.003268323705251,
+              "signed_mass_round360_kg_s": -0.23561824885591498,
+              "signed_primitive_mass_mesh_kg_s": -0.003268107758009849,
+              "primitive_minus_flux_relative": -6.607278244930015e-05,
+              "convective_total_enthalpy_mesh_W": -1322.114127378655,
+              "T_massweighted_K": 360.334759836856,
+              "Tt_abs_massweighted_K": 402.51106187532923,
+              "Pt_abs_massweighted_Pa": 241240.67324806127,
+              "Pt_absolute_fluxweighted_Pa": 241240.67324806127,
+              "Tt_absolute_fluxweighted_K": 402.51106187532923,
+              "EOS_observed_R_massweighted_J_kgK": 287.00025710341936,
+              "speed_massweighted_m_s": 288.888954570183,
+              "Ux_massweighted_m_s": -0.0,
+              "Mach_abs_massweighted": 0.7610303004622893
+            },
+            "outlet": {
+              "face_count": 10,
+              "area_mesh_m2": 0.00023423105863422297,
+              "average_definition": "signed conserved-phi-weighted local absolute totals; backflow separately reported",
+              "reverse_flow_face_count": 8,
+              "reverse_flux_fraction_of_absolute_flux": 0.8997494432661869,
+              "signed_mass_mesh_kg_s": -0.04276475916091,
+              "signed_mass_round360_kg_s": -3.0829742017444186,
+              "signed_primitive_mass_mesh_kg_s": -0.04277206880345978,
+              "primitive_minus_flux_relative": 0.00017092677927355027,
+              "convective_total_enthalpy_mesh_W": -16877.779310790713,
+              "T_massweighted_K": 375.7729706824395,
+              "Tt_abs_massweighted_K": 392.7020890332518,
+              "Pt_abs_massweighted_Pa": 210424.2026924612,
+              "Pt_absolute_fluxweighted_Pa": 215195.2520023432,
+              "Tt_absolute_fluxweighted_K": 403.3792914444014,
+              "EOS_observed_R_massweighted_J_kgK": 287.00025710289617,
+              "speed_massweighted_m_s": 180.81034824766886,
+              "Ux_massweighted_m_s": -221.36542269384222,
+              "Mach_abs_massweighted": 0.46612664014119193
+            }
+          },
+          "relative_mass_imbalance": -14.084615545333738,
+          "relative_convective_total_enthalpy_imbalance": -13.765750672564215,
+          "source_sha256": {
+            "constant/polyMesh/boundary": "84824f7241ad497a91065c0361a6e07a39ff481e4adfe0ddb162535e2de1a95e",
+            "constant/polyMesh/points": "a2c3cc63217e66052f5701ca77d6e41baf375c75c0ce7e78ba9e84249aa82d52",
+            "constant/polyMesh/faces": "f6ff923b62167f50b093b3b36650a987e8b3fbcfb6649dc9e18125738dd27f18",
+            "constant/polyMesh/owner": "d21a08467832f11a4f7efa3525414144ed387a6d45576416e17ea326d1d90d3d",
+            "7.99950712777e-06/phi": "d30eacece6c840eaa76db5bc6a58f7a2e350c1744ad44b3e413deefc3e87a36d",
+            "7.99950712777e-06/p": "9d7e6c276d5c63426186607ad5a5bc2053c263d62b8b7ab870485484ea4ff629",
+            "7.99950712777e-06/T": "703774819ba721d88630b1f03bd4efea4dc31b3b360d663ad606e50819188864",
+            "7.99950712777e-06/U": "7de3e264978834788bc8c81ca0a989e040dabf9192bb7174cfe5366ccaf4a677",
+            "7.99950712777e-06/rho": "2e82db54f3294f2761f2c4f2b50b8ba16c813e9307489b48898579939a644a84"
+          },
+          "round360_scale": 72.09146648398465,
+          "screening": {
+            "mass_balance": "SNAPSHOT_DIAGNOSTIC_ONLY_FOR_TRANSIENT",
+            "convective_enthalpy_balance": "SNAPSHOT_DIAGNOSTIC_ONLY_FOR_TRANSIENT",
+            "primitive_flux_consistency": "PASS",
+            "torque_or_rotating_core": "INSUFFICIENT: stationary S2-to-S3 region has no rotor/shaft wall torque",
+            "physical_or_bench_validation": "INSUFFICIENT"
+          },
+          "storage": {
+            "gas_mass_mesh_kg": 1.9957226325393904e-05,
+            "meanflow_total_internal_plus_kinetic_energy_mesh_J": 5.997218450873356
+          }
+        },
+        {
+          "case": "/workspace/rocket-planer/Turbojet/C5_Integrated_Core/04_diffuser/cfd/cases/baseline/100x10",
+          "time": "1.0001899478e-05",
+          "cp_J_kgK": 1005.0,
+          "R_J_kgK": 287.0,
+          "boundary": {
+            "inlet": {
+              "face_count": 10,
+              "area_mesh_m2": 4.8853713849119886e-05,
+              "average_definition": "signed conserved-phi-weighted local absolute totals; backflow separately reported",
+              "reverse_flow_face_count": 0,
+              "reverse_flux_fraction_of_absolute_flux": 0.0,
+              "signed_mass_mesh_kg_s": -0.0033354689448655,
+              "signed_mass_round360_kg_s": -0.24045884764714281,
+              "signed_primitive_mass_mesh_kg_s": -0.0033350439659130455,
+              "primitive_minus_flux_relative": -0.00012741205494015695,
+              "convective_total_enthalpy_mesh_W": -1349.2760717058572,
+              "T_massweighted_K": 362.89552581589265,
+              "Tt_abs_massweighted_K": 402.5110944280884,
+              "Pt_abs_massweighted_Pa": 240787.4744594637,
+              "Pt_absolute_fluxweighted_Pa": 240787.4744594637,
+              "Tt_absolute_fluxweighted_K": 402.5110944280884,
+              "EOS_observed_R_massweighted_J_kgK": 287.000257103726,
+              "speed_massweighted_m_s": 280.82251538261033,
+              "Ux_massweighted_m_s": -0.0,
+              "Mach_abs_massweighted": 0.7364678325172831
+            },
+            "outlet": {
+              "face_count": 10,
+              "area_mesh_m2": 0.00023423105863422297,
+              "average_definition": "signed conserved-phi-weighted local absolute totals; backflow separately reported",
+              "reverse_flow_face_count": 8,
+              "reverse_flux_fraction_of_absolute_flux": 0.8989393806530778,
+              "signed_mass_mesh_kg_s": -0.046834405207320004,
+              "signed_mass_round360_kg_s": -3.3763609533008663,
+              "signed_primitive_mass_mesh_kg_s": -0.04684158331518008,
+              "primitive_minus_flux_relative": 0.00015326569918627797,
+              "convective_total_enthalpy_mesh_W": -18548.492741298127,
+              "T_massweighted_K": 373.21434958883344,
+              "Tt_abs_massweighted_K": 394.07379257160045,
+              "Pt_abs_massweighted_Pa": 218446.59664827975,
+              "Pt_absolute_fluxweighted_Pa": 222695.33436773895,
+              "Tt_absolute_fluxweighted_K": 409.4946964413736,
+              "EOS_observed_R_massweighted_J_kgK": 287.00025710288156,
+              "speed_massweighted_m_s": 200.08341436970758,
+              "Ux_massweighted_m_s": -244.67502225463912,
+              "Mach_abs_massweighted": 0.5176838801036435
+            }
+          },
+          "relative_mass_imbalance": -15.041325517185578,
+          "relative_convective_total_enthalpy_imbalance": -14.746995985667864,
+          "source_sha256": {
+            "constant/polyMesh/boundary": "84824f7241ad497a91065c0361a6e07a39ff481e4adfe0ddb162535e2de1a95e",
+            "constant/polyMesh/points": "a2c3cc63217e66052f5701ca77d6e41baf375c75c0ce7e78ba9e84249aa82d52",
+            "constant/polyMesh/faces": "f6ff923b62167f50b093b3b36650a987e8b3fbcfb6649dc9e18125738dd27f18",
+            "constant/polyMesh/owner": "d21a08467832f11a4f7efa3525414144ed387a6d45576416e17ea326d1d90d3d",
+            "1.0001899478e-05/phi": "fb78e50bb45b41eaaac8680d1c32354df326127257a85e57c401094b165cd345",
+            "1.0001899478e-05/p": "e07be2a2ab7917d0741f1468fffc82d68fc906ec7da93748796d0c2c322c6ec6",
+            "1.0001899478e-05/T": "3a3d5dd17262b51fca6ad6b3d48ad71cdf1a4d930a71ea1e9132dcf624aa04ee",
+            "1.0001899478e-05/U": "20e800369e185ffd53be59f0d59f0fdfec6ec56c05fec0b6b2370d87d2e3d330",
+            "1.0001899478e-05/rho": "8a204da331ba6f9f2445b664b15909454acb0023011fe38249f3317278312a7c"
+          },
+          "round360_scale": 72.09146648398465,
+          "screening": {
+            "mass_balance": "SNAPSHOT_DIAGNOSTIC_ONLY_FOR_TRANSIENT",
+            "convective_enthalpy_balance": "SNAPSHOT_DIAGNOSTIC_ONLY_FOR_TRANSIENT",
+            "primitive_flux_consistency": "PASS",
+            "torque_or_rotating_core": "INSUFFICIENT: stationary S2-to-S3 region has no rotor/shaft wall torque",
+            "physical_or_bench_validation": "INSUFFICIENT"
+          },
+          "storage": {
+            "gas_mass_mesh_kg": 2.005355463570802e-05,
+            "meanflow_total_internal_plus_kinetic_energy_mesh_J": 6.026691718892125
+          }
+        }
+      ],
+      "mesh": {
+        "cells": 1000,
+        "min_cell_volume_m3": 2.8828618289000485e-10,
+        "sum_mesh_volume_m3": 1.3076702382299603e-05,
+        "round360_volume_m3": 0.0009427186515145941
+      },
+      "finite_write_interval_diagnostic": {
+        "dt_s": 2.00239235023e-06,
+        "dM_dt_kg_s": 0.04810661122584269,
+        "endpoint_trapezoid_net_mass_flux_kg_s": -0.04810147850917325,
+        "approx_mass_residual_kg_s": 5.132716669443982e-06,
+        "dE_dt_W": 14719.02747500203,
+        "endpoint_trapezoid_net_convective_enthalpy_W": -19048.831125586676,
+        "approx_energy_residual_W": -4329.803650584645,
+        "limit": "Only stored endpoints; not exact stepwise temporal balance. Does not include decomposed turbulent/viscous/conductive wall fluxes. Not a steady energy or temporal convergence certificate."
+      },
+      "last_two_write_outlet_mass_relative_change": -0.0868943681123965,
+      "numerical_status": "FAIL",
+      "reason": "Failed solver fields are diagnostic only",
+      "GCI_status": "INSUFFICIENT: no automatic GCI from short/transient/failed snapshots"
+    },
+    {
+      "case": "/workspace/rocket-planer/Turbojet/C5_Integrated_Core/04_diffuser/cfd/cases/baseline/150x15",
+      "metadata_sha256": "7ab50291dfd7a572d8866cf292bebb7ff0e100f1275de0ec6d255fd4b713dcd0",
+      "shared_sha256_claim": "4efaf0a9392704611e7d11cc54700beeff8bbe1e4c341bf5e0fe0059f56ce2da",
+      "scope": "stationary axisymmetric physical S2->S3 subregion, no resolved rotor/combustion/vane/fuelpipe; D restriction connected by reduced-order network only",
+      "solver_logs_sha256": {
+        "log.rhoPimpleFoam": "1d649c62591199fc07eeb60f9102bf02e61c53dadc4c849916a43c6b3a886e3b"
+      },
+      "solver_ended": false,
+      "solver_failed": true,
+      "raw_times": [
+        "1.99952219754e-06",
+        "3.99904439508e-06"
+      ],
+      "snapshots": [
+        {
+          "case": "/workspace/rocket-planer/Turbojet/C5_Integrated_Core/04_diffuser/cfd/cases/baseline/150x15",
+          "time": "1.99952219754e-06",
+          "cp_J_kgK": 1005.0,
+          "R_J_kgK": 287.0,
+          "boundary": {
+            "inlet": {
+              "face_count": 15,
+              "area_mesh_m2": 4.8853713849119886e-05,
+              "average_definition": "signed conserved-phi-weighted local absolute totals; backflow separately reported",
+              "reverse_flow_face_count": 0,
+              "reverse_flux_fraction_of_absolute_flux": 0.0,
+              "signed_mass_mesh_kg_s": -0.002992052956748,
+              "signed_mass_round360_kg_s": -0.2157014854497056,
+              "signed_primitive_mass_mesh_kg_s": -0.002992058556193573,
+              "primitive_minus_flux_relative": 1.871439327505442e-06,
+              "convective_total_enthalpy_mesh_W": -1210.3560384323196,
+              "T_massweighted_K": 355.66172737864355,
+              "Tt_abs_massweighted_K": 402.51104643157413,
+              "Pt_abs_massweighted_Pa": 241949.58573610784,
+              "Pt_absolute_fluxweighted_Pa": 241949.58573610784,
+              "Tt_absolute_fluxweighted_K": 402.51104643157413,
+              "EOS_observed_R_massweighted_J_kgK": 287.0002571035141,
+              "speed_massweighted_m_s": 303.96777874376096,
+              "Ux_massweighted_m_s": -0.0,
+              "Mach_abs_massweighted": 0.8065540872462132
+            },
+            "outlet": {
+              "face_count": 15,
+              "area_mesh_m2": 0.00023423105863418003,
+              "average_definition": "signed conserved-phi-weighted local absolute totals; backflow separately reported",
+              "reverse_flow_face_count": 12,
+              "reverse_flux_fraction_of_absolute_flux": 0.91657807950591,
+              "signed_mass_mesh_kg_s": -0.027412477363446,
+              "signed_mass_round360_kg_s": -1.976205693089855,
+              "signed_primitive_mass_mesh_kg_s": -0.027388895036203877,
+              "primitive_minus_flux_relative": -0.0008602771259765829,
+              "convective_total_enthalpy_mesh_W": -10636.234980825688,
+              "T_massweighted_K": 379.7014097149405,
+              "Tt_abs_massweighted_K": 386.0766850278891,
+              "Pt_abs_massweighted_Pa": 190689.3933074332,
+              "Pt_absolute_fluxweighted_Pa": 196397.10726106478,
+              "Tt_absolute_fluxweighted_K": 389.74394214201817,
+              "EOS_observed_R_massweighted_J_kgK": 287.0002571029917,
+              "speed_massweighted_m_s": 114.18313372975132,
+              "Ux_massweighted_m_s": -139.84168446761052,
+              "Mach_abs_massweighted": 0.2924465396470183
+            }
+          },
+          "relative_mass_imbalance": -10.161762094358131,
+          "relative_convective_total_enthalpy_imbalance": -9.787691095094612,
+          "source_sha256": {
+            "constant/polyMesh/boundary": "fb6216342c0930f93a33c62056c627698a31d891a62196b5675224ed882ede82",
+            "constant/polyMesh/points": "38a6dbc32f90c887a563551b0eae61415cfaa2658cf059b39dd336a1c9a8f92e",
+            "constant/polyMesh/faces": "8cd32f1aa88c0fe01bfe4f4b7b031806789c1e010ff5168c239a03ca9d531cb0",
+            "constant/polyMesh/owner": "869a05fb588f15b9b6e739900a83db460725079e36c664ef318490e702b3976e",
+            "1.99952219754e-06/phi": "682cb9df978ac37d90ff7531389df6cd7e6213f7b6a7e31d388778423afa92ec",
+            "1.99952219754e-06/p": "d9ad78666d4107a0454a94e9d2bdaf920abf94b245a1b59fe480c3b058038eb5",
+            "1.99952219754e-06/T": "d8414d0cc4c1e1e4384df5bff803758e42981522d6cb617e3306ba29982ecc04",
+            "1.99952219754e-06/U": "a0158d33c6e5405b1cff7b22db2b2d6e0cfce7d9a56dd882298e93b80b63cf1c",
+            "1.99952219754e-06/rho": "c5c61b7aa18e17113f6587b64087cf59ce18e99a6ba6a4b8384c609326ef6d5a"
+          },
+          "round360_scale": 72.09146648398465,
+          "screening": {
+            "mass_balance": "SNAPSHOT_DIAGNOSTIC_ONLY_FOR_TRANSIENT",
+            "convective_enthalpy_balance": "SNAPSHOT_DIAGNOSTIC_ONLY_FOR_TRANSIENT",
+            "primitive_flux_consistency": "PASS",
+            "torque_or_rotating_core": "INSUFFICIENT: stationary S2-to-S3 region has no rotor/shaft wall torque",
+            "physical_or_bench_validation": "INSUFFICIENT"
+          },
+          "storage": {
+            "gas_mass_mesh_kg": 1.974029020157407e-05,
+            "meanflow_total_internal_plus_kinetic_energy_mesh_J": 5.965830773011308
+          }
+        },
+        {
+          "case": "/workspace/rocket-planer/Turbojet/C5_Integrated_Core/04_diffuser/cfd/cases/baseline/150x15",
+          "time": "3.99904439508e-06",
+          "cp_J_kgK": 1005.0,
+          "R_J_kgK": 287.0,
+          "boundary": {
+            "inlet": {
+              "face_count": 15,
+              "area_mesh_m2": 4.8853713849119886e-05,
+              "average_definition": "signed conserved-phi-weighted local absolute totals; backflow separately reported",
+              "reverse_flow_face_count": 0,
+              "reverse_flux_fraction_of_absolute_flux": 0.0,
+              "signed_mass_mesh_kg_s": -0.003130973371653,
+              "signed_mass_round360_kg_s": -0.22571646188477065,
+              "signed_primitive_mass_mesh_kg_s": -0.003130967731630999,
+              "primitive_minus_flux_relative": -1.8013637714808794e-06,
+              "convective_total_enthalpy_mesh_W": -1266.5526117542618,
+              "T_massweighted_K": 356.6694329634521,
+              "Tt_abs_massweighted_K": 402.5110422175242,
+              "Pt_abs_massweighted_Pa": 241799.76134927952,
+              "Pt_absolute_fluxweighted_Pa": 241799.76134927952,
+              "Tt_absolute_fluxweighted_K": 402.5110422175242,
+              "EOS_observed_R_massweighted_J_kgK": 287.00025710324826,
+              "speed_massweighted_m_s": 300.7192386404723,
+              "Ux_massweighted_m_s": -0.0,
+              "Mach_abs_massweighted": 0.7967388975474481
+            },
+            "outlet": {
+              "face_count": 15,
+              "area_mesh_m2": 0.00023423105863418003,
+              "average_definition": "signed conserved-phi-weighted local absolute totals; backflow separately reported",
+              "reverse_flow_face_count": 12,
+              "reverse_flux_fraction_of_absolute_flux": 0.9074670158843376,
+              "signed_mass_mesh_kg_s": -0.039121270561842,
+              "signed_mass_round360_kg_s": -2.820309765519928,
+              "signed_primitive_mass_mesh_kg_s": -0.03911772248137059,
+              "primitive_minus_flux_relative": -9.06944079386296e-05,
+              "convective_total_enthalpy_mesh_W": -15416.739805264975,
+              "T_massweighted_K": 377.9680838025431,
+              "Tt_abs_massweighted_K": 392.1150664823028,
+              "Pt_abs_massweighted_Pa": 204898.50483084575,
+              "Pt_absolute_fluxweighted_Pa": 209414.51384088758,
+              "Tt_absolute_fluxweighted_K": 398.44243991030163,
+              "EOS_observed_R_massweighted_J_kgK": 287.0002571029007,
+              "speed_massweighted_m_s": 165.57054835007256,
+              "Ux_massweighted_m_s": -199.07956868516368,
+              "Mach_abs_massweighted": 0.4253116755820115
+            }
+          },
+          "relative_mass_imbalance": -13.494922798141811,
+          "relative_convective_total_enthalpy_imbalance": -13.172206398841766,
+          "source_sha256": {
+            "constant/polyMesh/boundary": "fb6216342c0930f93a33c62056c627698a31d891a62196b5675224ed882ede82",
+            "constant/polyMesh/points": "38a6dbc32f90c887a563551b0eae61415cfaa2658cf059b39dd336a1c9a8f92e",
+            "constant/polyMesh/faces": "8cd32f1aa88c0fe01bfe4f4b7b031806789c1e010ff5168c239a03ca9d531cb0",
+            "constant/polyMesh/owner": "869a05fb588f15b9b6e739900a83db460725079e36c664ef318490e702b3976e",
+            "3.99904439508e-06/phi": "3da51d11170f5ca4e60c481db1dd2abfe2603d9a3642f15e389f33758e292ba1",
+            "3.99904439508e-06/p": "0c6c1e9a8941da460dec28ade64260b58da1eac011d146280d16f245dcf49cf0",
+            "3.99904439508e-06/T": "0ac7ac38a5773d954c492d1361c41384c009b23ca10f52e9619ab8aa4ac00547",
+            "3.99904439508e-06/U": "992c68f78924c7c736abe8dc7567bf6ab1b65b9ea46502b4f9db5dfbf2ab02e8",
+            "3.99904439508e-06/rho": "77509eabfd5775bb69fb2672f6b706b03d7204209b4832eaee4e1a518ee94dc4"
+          },
+          "round360_scale": 72.09146648398465,
+          "screening": {
+            "mass_balance": "SNAPSHOT_DIAGNOSTIC_ONLY_FOR_TRANSIENT",
+            "convective_enthalpy_balance": "SNAPSHOT_DIAGNOSTIC_ONLY_FOR_TRANSIENT",
+            "primitive_flux_consistency": "PASS",
+            "torque_or_rotating_core": "INSUFFICIENT: stationary S2-to-S3 region has no rotor/shaft wall torque",
+            "physical_or_bench_validation": "INSUFFICIENT"
+          },
+          "storage": {
+            "gas_mass_mesh_kg": 1.9814999474005285e-05,
+            "meanflow_total_internal_plus_kinetic_energy_mesh_J": 5.972144312885534
+          }
+        }
+      ],
+      "mesh": {
+        "cells": 2250,
+        "min_cell_volume_m3": 8.21819541491304e-11,
+        "sum_mesh_volume_m3": 1.3076702382299617e-05,
+        "round360_volume_m3": 0.000942718651514595
+      },
+      "finite_write_interval_diagnostic": {
+        "dt_s": 1.99952219754e-06,
+        "dM_dt_kg_s": 0.03736356241662655,
+        "endpoint_trapezoid_net_mass_flux_kg_s": -0.036328387126844504,
+        "approx_mass_residual_kg_s": 0.0010351752897820449,
+        "dE_dt_W": 3157.524273545596,
+        "endpoint_trapezoid_net_convective_enthalpy_W": -14264.941718138623,
+        "approx_energy_residual_W": -11107.417444593028,
+        "limit": "Only stored endpoints; not exact stepwise temporal balance. Does not include decomposed turbulent/viscous/conductive wall fluxes. Not a steady energy or temporal convergence certificate."
+      },
+      "last_two_write_outlet_mass_relative_change": -0.2992948089425422,
+      "numerical_status": "FAIL",
+      "reason": "Failed solver fields are diagnostic only",
+      "GCI_status": "INSUFFICIENT: no automatic GCI from short/transient/failed snapshots"
+    },
+    {
+      "case": "/workspace/rocket-planer/Turbojet/C5_Integrated_Core/04_diffuser/cfd/cases/baseline/225x22",
+      "metadata_sha256": "61b4db6d3a6fa2857effcfa80a4b1b3e2c20cca9334af1abbca59bb39da35741",
+      "shared_sha256_claim": "4efaf0a9392704611e7d11cc54700beeff8bbe1e4c341bf5e0fe0059f56ce2da",
+      "scope": "stationary axisymmetric physical S2->S3 subregion, no resolved rotor/combustion/vane/fuelpipe; D restriction connected by reduced-order network only",
+      "solver_logs_sha256": {
+        "log.rhoPimpleFoam": "efc15ffaeaf6df3fa4026b861d2c1010caf47c04b4347e143b9809d052641ef3"
+      },
+      "solver_ended": false,
+      "solver_failed": true,
+      "raw_times": [
+        "1.99950438549e-06"
+      ],
+      "snapshots": [
+        {
+          "case": "/workspace/rocket-planer/Turbojet/C5_Integrated_Core/04_diffuser/cfd/cases/baseline/225x22",
+          "time": "1.99950438549e-06",
+          "cp_J_kgK": 1005.0,
+          "R_J_kgK": 287.0,
+          "boundary": {
+            "inlet": {
+              "face_count": 22,
+              "area_mesh_m2": 4.885371384911983e-05,
+              "average_definition": "signed conserved-phi-weighted local absolute totals; backflow separately reported",
+              "reverse_flow_face_count": 0,
+              "reverse_flux_fraction_of_absolute_flux": 0.0,
+              "signed_mass_mesh_kg_s": -0.003040740057334,
+              "signed_mass_round360_kg_s": -0.21921140992980362,
+              "signed_primitive_mass_mesh_kg_s": -0.00304073126302476,
+              "primitive_minus_flux_relative": -2.8921608141718735e-06,
+              "convective_total_enthalpy_mesh_W": -1230.0511129109266,
+              "T_massweighted_K": 355.53219515122925,
+              "Tt_abs_massweighted_K": 402.5110442047641,
+              "Pt_abs_massweighted_Pa": 241962.6091347884,
+              "Pt_absolute_fluxweighted_Pa": 241962.6091347884,
+              "Tt_absolute_fluxweighted_K": 402.5110442047641,
+              "EOS_observed_R_massweighted_J_kgK": 287.00025710331147,
+              "speed_massweighted_m_s": 304.40276199766765,
+              "Ux_massweighted_m_s": -0.0,
+              "Mach_abs_massweighted": 0.8078483655794454
+            },
+            "outlet": {
+              "face_count": 22,
+              "area_mesh_m2": 0.00023423105863423928,
+              "average_definition": "signed conserved-phi-weighted local absolute totals; backflow separately reported",
+              "reverse_flow_face_count": 18,
+              "reverse_flux_fraction_of_absolute_flux": 0.9146629274838068,
+              "signed_mass_mesh_kg_s": -0.0348235888806447,
+              "signed_mass_round360_kg_s": -2.5104835906410576,
+              "signed_primitive_mass_mesh_kg_s": -0.034814844034602416,
+              "primitive_minus_flux_relative": -0.00025111846088743395,
+              "convective_total_enthalpy_mesh_W": -13655.669255820903,
+              "T_massweighted_K": 379.0356883299502,
+              "Tt_abs_massweighted_K": 390.1875435463536,
+              "Pt_abs_massweighted_Pa": 199289.9257202735,
+              "Pt_absolute_fluxweighted_Pa": 203890.16866749097,
+              "Tt_absolute_fluxweighted_K": 394.52252634978595,
+              "EOS_observed_R_massweighted_J_kgK": 287.00025710300173,
+              "speed_massweighted_m_s": 147.59480933580915,
+              "Ux_massweighted_m_s": -175.86727362322384,
+              "Mach_abs_massweighted": 0.37846944490621265
+            }
+          },
+          "relative_mass_imbalance": -12.452339964625795,
+          "relative_convective_total_enthalpy_imbalance": -12.10170879281971,
+          "source_sha256": {
+            "constant/polyMesh/boundary": "e9f98a40173d6d83505aa336e3d41a4268fc30cf028efa99e101d5cca26b8649",
+            "constant/polyMesh/points": "afd4405657158711b64ce35950548398ad1eb9269207c050b792d351f27aface",
+            "constant/polyMesh/faces": "3981f71e4fab802f94333937ef5b49d09178117adf996e140fb9348272b25da4",
+            "constant/polyMesh/owner": "b6a38959219558813fe2d944b09f8ab9a8e1d8ed8c9a3bef6ac29084b64e8b67",
+            "1.99950438549e-06/phi": "2eeae18e37309303ca567e40eb1c71fad182ed6a0021fd1ddfcab322384f8056",
+            "1.99950438549e-06/p": "c73281c6a18114d88328046e5f06ea69ba6b8a2a43282d9bcafcbda1bb417b4c",
+            "1.99950438549e-06/T": "d5fb94d54773a1447efb09d8df04a2ef088de735ae5d0890f70e905b81ee3471",
+            "1.99950438549e-06/U": "14ee0b93cee28dfb55996ea38d7b8805a85e925adeaf9b191107a86ef70862f3",
+            "1.99950438549e-06/rho": "f4c51ce3f1592e91882795d8d4cb91c859b519630bb64af93e6ebcee2055b2ed"
+          },
+          "round360_scale": 72.09146648398465,
+          "screening": {
+            "mass_balance": "SNAPSHOT_DIAGNOSTIC_ONLY_FOR_TRANSIENT",
+            "convective_enthalpy_balance": "SNAPSHOT_DIAGNOSTIC_ONLY_FOR_TRANSIENT",
+            "primitive_flux_consistency": "PASS",
+            "torque_or_rotating_core": "INSUFFICIENT: stationary S2-to-S3 region has no rotor/shaft wall torque",
+            "physical_or_bench_validation": "INSUFFICIENT"
+          },
+          "storage": {
+            "gas_mass_mesh_kg": 1.975252971919949e-05,
+            "meanflow_total_internal_plus_kinetic_energy_mesh_J": 5.967055623218906
+          }
+        }
+      ],
+      "mesh": {
+        "cells": 4950,
+        "min_cell_volume_m3": 2.5957775004182944e-11,
+        "sum_mesh_volume_m3": 1.3076702382297306e-05,
+        "round360_volume_m3": 0.0009427186515144284
+      },
+      "numerical_status": "FAIL",
+      "reason": "Failed solver fields are diagnostic only",
+      "GCI_status": "INSUFFICIENT: no automatic GCI from short/transient/failed snapshots"
+    },
+    {
+      "case": "/workspace/rocket-planer/Turbojet/C5_Integrated_Core/04_diffuser/cfd/cases/minimal_change/100x10",
+      "metadata_sha256": "16fa3fae57ad67871fa79504acffe908885a494943470e2aebe340b1e3a308fd",
+      "shared_sha256_claim": "4efaf0a9392704611e7d11cc54700beeff8bbe1e4c341bf5e0fe0059f56ce2da",
+      "scope": "stationary axisymmetric physical S2->S3 subregion, no resolved rotor/combustion/vane/fuelpipe; D restriction connected by reduced-order network only",
+      "solver_logs_sha256": {
+        "log.rhoPimpleFoam": "4d2ad663f1b243c6b4e5824d35c905120d6e0dca268ab3ef4701833e63feda42"
+      },
+      "solver_ended": false,
+      "solver_failed": true,
+      "raw_times": [
+        "1.99303887123e-06",
+        "3.98607774246e-06",
+        "5.97911661369e-06",
+        "7.97215548492e-06",
+        "1.00274768209e-05",
+        "1.20205156921e-05",
+        "1.40135545633e-05",
+        "1.60065934346e-05",
+        "1.79996323058e-05",
+        "1.9992671177e-05",
+        "2.19857100483e-05",
+        "2.39787489195e-05"
+      ],
+      "snapshots": [
+        {
+          "case": "/workspace/rocket-planer/Turbojet/C5_Integrated_Core/04_diffuser/cfd/cases/minimal_change/100x10",
+          "time": "1.9992671177e-05",
+          "cp_J_kgK": 1005.0,
+          "R_J_kgK": 287.0,
+          "boundary": {
+            "inlet": {
+              "face_count": 10,
+              "area_mesh_m2": 4.8853713849119886e-05,
+              "average_definition": "signed conserved-phi-weighted local absolute totals; backflow separately reported",
+              "reverse_flow_face_count": 0,
+              "reverse_flux_fraction_of_absolute_flux": 0.0,
+              "signed_mass_mesh_kg_s": -0.003835863887685282,
+              "signed_mass_round360_kg_s": -0.27653305289619057,
+              "signed_primitive_mass_mesh_kg_s": -0.0038121801005147546,
+              "primitive_minus_flux_relative": -0.006174303328791875,
+              "convective_total_enthalpy_mesh_W": -1551.7027314992927,
+              "T_massweighted_K": 362.74050648732464,
+              "Tt_abs_massweighted_K": 402.51240988218024,
+              "Pt_abs_massweighted_Pa": 240414.64170190238,
+              "Pt_absolute_fluxweighted_Pa": 240414.64170190238,
+              "Tt_absolute_fluxweighted_K": 402.51240988218024,
+              "EOS_observed_R_massweighted_J_kgK": 287.000257103604,
+              "speed_massweighted_m_s": 282.3373182372942,
+              "Ux_massweighted_m_s": -0.0,
+              "Mach_abs_massweighted": 0.7399011974251453
+            },
+            "outlet": {
+              "face_count": 10,
+              "area_mesh_m2": 0.00023423105863422297,
+              "average_definition": "signed conserved-phi-weighted local absolute totals; backflow separately reported",
+              "reverse_flow_face_count": 8,
+              "reverse_flux_fraction_of_absolute_flux": 0.7895015755763186,
+              "signed_mass_mesh_kg_s": -0.01398705961851,
+              "signed_mass_round360_kg_s": -1.0083476396973088,
+              "signed_primitive_mass_mesh_kg_s": -0.01203168342774904,
+              "primitive_minus_flux_relative": -0.1397989458894764,
+              "convective_total_enthalpy_mesh_W": -4476.23187294566,
+              "T_massweighted_K": 334.6593677908919,
+              "Tt_abs_massweighted_K": 318.4344804492201,
+              "Pt_abs_massweighted_Pa": 157795.73433995308,
+              "Pt_absolute_fluxweighted_Pa": 198430.49130712287,
+              "Tt_absolute_fluxweighted_K": 418.98001057968776,
+              "EOS_observed_R_massweighted_J_kgK": 287.000257102853,
+              "speed_massweighted_m_s": -31.106726923004388,
+              "Ux_massweighted_m_s": -114.89334921322846,
+              "Mach_abs_massweighted": -0.03977991940470477
+            }
+          },
+          "relative_mass_imbalance": -4.646391015962343,
+          "relative_convective_total_enthalpy_imbalance": -3.8847225580511915,
+          "source_sha256": {
+            "constant/polyMesh/boundary": "84824f7241ad497a91065c0361a6e07a39ff481e4adfe0ddb162535e2de1a95e",
+            "constant/polyMesh/points": "9e87c0a741b1e58b92938af1804508236aeae57be410ea7817e0f70e4fd2e582",
+            "constant/polyMesh/faces": "b0c4d54d3c75ad08ed78b08033aa7eca87176a82f14a83a9b112dcd1969eb2f0",
+            "constant/polyMesh/owner": "e1c280ffa8541a730e998bb9d8e1a859bcaf643e31f4c2f76210729f33c2ba63",
+            "1.9992671177e-05/phi": "916225f2aa949b2c0ac03ea3bb2334e6ad88d7b38a18b89617a856b4a1067b4f",
+            "1.9992671177e-05/p": "852800307d667ccf1ac2cd981f65e5fac2043920b460be6845fc5594f107b1d9",
+            "1.9992671177e-05/T": "7be0a0985abb05d9f274c2ac54c0138403185f3760e1dd3b4e4ac9490300978a",
+            "1.9992671177e-05/U": "0abad4e4cb96182bcdac79d43795ac9a10d6774f89b70a412aeb5f3567339f04",
+            "1.9992671177e-05/rho": "6a5b703ea7e24ec76611e6eb120b0004c56ba3bf66bc97e0a544e34a8101439e"
+          },
+          "round360_scale": 72.09146648398465,
+          "screening": {
+            "mass_balance": "SNAPSHOT_DIAGNOSTIC_ONLY_FOR_TRANSIENT",
+            "convective_enthalpy_balance": "SNAPSHOT_DIAGNOSTIC_ONLY_FOR_TRANSIENT",
+            "primitive_flux_consistency": "FAIL",
+            "torque_or_rotating_core": "INSUFFICIENT: stationary S2-to-S3 region has no rotor/shaft wall torque",
+            "physical_or_bench_validation": "INSUFFICIENT"
+          },
+          "storage": {
+            "gas_mass_mesh_kg": 2.6520261218230728e-05,
+            "meanflow_total_internal_plus_kinetic_energy_mesh_J": 8.093826364522346
+          }
+        },
+        {
+          "case": "/workspace/rocket-planer/Turbojet/C5_Integrated_Core/04_diffuser/cfd/cases/minimal_change/100x10",
+          "time": "2.19857100483e-05",
+          "cp_J_kgK": 1005.0,
+          "R_J_kgK": 287.0,
+          "boundary": {
+            "inlet": {
+              "face_count": 10,
+              "area_mesh_m2": 4.8853713849119886e-05,
+              "average_definition": "signed conserved-phi-weighted local absolute totals; backflow separately reported",
+              "reverse_flow_face_count": 0,
+              "reverse_flux_fraction_of_absolute_flux": 0.0,
+              "signed_mass_mesh_kg_s": -0.004398413687312333,
+              "signed_mass_round360_kg_s": -0.3170880929215764,
+              "signed_primitive_mass_mesh_kg_s": -0.004417396994566438,
+              "primitive_minus_flux_relative": 0.004315944020651052,
+              "convective_total_enthalpy_mesh_W": -1779.2914990523882,
+              "T_massweighted_K": 361.09903059495105,
+              "Tt_abs_massweighted_K": 402.5176866938869,
+              "Pt_abs_massweighted_Pa": 241734.7394064713,
+              "Pt_absolute_fluxweighted_Pa": 241734.7394064713,
+              "Tt_absolute_fluxweighted_K": 402.5176866938869,
+              "EOS_observed_R_massweighted_J_kgK": 287.0002571037474,
+              "speed_massweighted_m_s": 288.32879958649653,
+              "Ux_massweighted_m_s": -0.0,
+              "Mach_abs_massweighted": 0.7571843482449933
+            },
+            "outlet": {
+              "face_count": 10,
+              "area_mesh_m2": 0.00023423105863422297,
+              "average_definition": "signed conserved-phi-weighted local absolute totals; backflow separately reported",
+              "reverse_flow_face_count": 4,
+              "reverse_flux_fraction_of_absolute_flux": 0.23681985665259303,
+              "signed_mass_mesh_kg_s": 0.005237680348707099,
+              "signed_mass_round360_kg_s": 0.3775920573126429,
+              "signed_primitive_mass_mesh_kg_s": 0.006904271235517483,
+              "primitive_minus_flux_relative": 0.3181925539273842,
+              "convective_total_enthalpy_mesh_W": 3360.570497699214,
+              "T_massweighted_K": 593.1664697501292,
+              "Tt_abs_massweighted_K": 638.4221676141751,
+              "Pt_abs_massweighted_Pa": 243680.9867352838,
+              "Pt_absolute_fluxweighted_Pa": 213646.5185811564,
+              "Tt_absolute_fluxweighted_K": 516.0999102336626,
+              "EOS_observed_R_massweighted_J_kgK": 287.0002571040843,
+              "speed_massweighted_m_s": 304.9749754273897,
+              "Ux_massweighted_m_s": 98.33794078528828,
+              "Mach_abs_massweighted": 0.6708338006599356
+            }
+          },
+          "relative_mass_imbalance": 0.1908112153742417,
+          "relative_convective_total_enthalpy_imbalance": 0.8887127260985511,
+          "source_sha256": {
+            "constant/polyMesh/boundary": "84824f7241ad497a91065c0361a6e07a39ff481e4adfe0ddb162535e2de1a95e",
+            "constant/polyMesh/points": "9e87c0a741b1e58b92938af1804508236aeae57be410ea7817e0f70e4fd2e582",
+            "constant/polyMesh/faces": "b0c4d54d3c75ad08ed78b08033aa7eca87176a82f14a83a9b112dcd1969eb2f0",
+            "constant/polyMesh/owner": "e1c280ffa8541a730e998bb9d8e1a859bcaf643e31f4c2f76210729f33c2ba63",
+            "2.19857100483e-05/phi": "a9b10967703feb8d30ac86bbd1c6a102754d8a3709961b11f65164e635958d7d",
+            "2.19857100483e-05/p": "c6d0a8988dac7985a8c17deb8ff06914203385ff4d450ba5a7ed7ea261fa6440",
+            "2.19857100483e-05/T": "b6539ddb9a592d1e74774e0b9980e2eee20144fce879e3a85fadc39cd8a5a06b",
+            "2.19857100483e-05/U": "8b9bedcd2f1c5e5694c0e2ced5b1eabc2bab3950412cd6730b1b4fa5c4f5249d",
+            "2.19857100483e-05/rho": "61accfa2ffb846e8286218cec35b7d7989d15e17c25966cda9169037a1256e90"
+          },
+          "round360_scale": 72.09146648398465,
+          "screening": {
+            "mass_balance": "SNAPSHOT_DIAGNOSTIC_ONLY_FOR_TRANSIENT",
+            "convective_enthalpy_balance": "SNAPSHOT_DIAGNOSTIC_ONLY_FOR_TRANSIENT",
+            "primitive_flux_consistency": "FAIL",
+            "torque_or_rotating_core": "INSUFFICIENT: stationary S2-to-S3 region has no rotor/shaft wall torque",
+            "physical_or_bench_validation": "INSUFFICIENT"
+          },
+          "storage": {
+            "gas_mass_mesh_kg": 2.6536051362432666e-05,
+            "meanflow_total_internal_plus_kinetic_energy_mesh_J": 8.201185719085956
+          }
+        },
+        {
+          "case": "/workspace/rocket-planer/Turbojet/C5_Integrated_Core/04_diffuser/cfd/cases/minimal_change/100x10",
+          "time": "2.39787489195e-05",
+          "cp_J_kgK": 1005.0,
+          "R_J_kgK": 287.0,
+          "boundary": {
+            "inlet": {
+              "face_count": 10,
+              "area_mesh_m2": 4.8853713849119886e-05,
+              "average_definition": "signed conserved-phi-weighted local absolute totals; backflow separately reported",
+              "reverse_flow_face_count": 0,
+              "reverse_flux_fraction_of_absolute_flux": 0.0,
+              "signed_mass_mesh_kg_s": -0.00488832632684015,
+              "signed_mass_round360_kg_s": -0.3524066135541764,
+              "signed_primitive_mass_mesh_kg_s": -0.004816184157547052,
+              "primitive_minus_flux_relative": -0.014758051011649842,
+              "convective_total_enthalpy_mesh_W": -1977.4037972482104,
+              "T_massweighted_K": 353.91430789108284,
+              "Tt_abs_massweighted_K": 402.50299097421424,
+              "Pt_abs_massweighted_Pa": 241390.28403973076,
+              "Pt_absolute_fluxweighted_Pa": 241390.28403973076,
+              "Tt_absolute_fluxweighted_K": 402.50299097421424,
+              "EOS_observed_R_massweighted_J_kgK": 287.0002571033649,
+              "speed_massweighted_m_s": 310.77589336428844,
+              "Ux_massweighted_m_s": -0.0,
+              "Mach_abs_massweighted": 0.8257726590576608
+            },
+            "outlet": {
+              "face_count": 10,
+              "area_mesh_m2": 0.00023423105863422297,
+              "average_definition": "signed conserved-phi-weighted local absolute totals; backflow separately reported",
+              "reverse_flow_face_count": 1,
+              "reverse_flux_fraction_of_absolute_flux": 0.019098629623189152,
+              "signed_mass_mesh_kg_s": 0.018024441861656,
+              "signed_mass_round360_kg_s": 1.2994084463621032,
+              "signed_primitive_mass_mesh_kg_s": 0.019167031276016565,
+              "primitive_minus_flux_relative": 0.06339111208715065,
+              "convective_total_enthalpy_mesh_W": 12300.52269259556,
+              "T_massweighted_K": 658.1346999675724,
+              "Tt_abs_massweighted_K": 679.0405026810438,
+              "Pt_abs_massweighted_Pa": 204131.35052302206,
+              "Pt_absolute_fluxweighted_Pa": 203211.63343953594,
+              "Tt_absolute_fluxweighted_K": 667.6192014142285,
+              "EOS_observed_R_massweighted_J_kgK": 287.0002571033494,
+              "speed_massweighted_m_s": 191.01320631138745,
+              "Ux_massweighted_m_s": 128.1866461344272,
+              "Mach_abs_massweighted": 0.3812544020460244
+            }
+          },
+          "relative_mass_imbalance": 2.6872419426440235,
+          "relative_convective_total_enthalpy_imbalance": 5.220541656546417,
+          "source_sha256": {
+            "constant/polyMesh/boundary": "84824f7241ad497a91065c0361a6e07a39ff481e4adfe0ddb162535e2de1a95e",
+            "constant/polyMesh/points": "9e87c0a741b1e58b92938af1804508236aeae57be410ea7817e0f70e4fd2e582",
+            "constant/polyMesh/faces": "b0c4d54d3c75ad08ed78b08033aa7eca87176a82f14a83a9b112dcd1969eb2f0",
+            "constant/polyMesh/owner": "e1c280ffa8541a730e998bb9d8e1a859bcaf643e31f4c2f76210729f33c2ba63",
+            "2.39787489195e-05/phi": "9bd94df5a512c1c4f7c051ad2f699a4b9ad15fc2a2fa3d5c2521be6f32c05840",
+            "2.39787489195e-05/p": "746011d7a92e3174c0f62b75b6c6f9683d50aacd096a8fa3c25a07445a3dbf05",
+            "2.39787489195e-05/T": "ea0714cdf813556e3e4a6b7051e27134edd5abb045790ae4f6fa95b8a03c5101",
+            "2.39787489195e-05/U": "f953ddc9480467bcf7b7d13f3f4ea58fc1bd56bbf594f4598478ef21ab18ad3a",
+            "2.39787489195e-05/rho": "57cf34fb1ccc79e6a17c808f395fbc9475e7fcf26ae47f6ecf699f7be1d340ec"
+          },
+          "round360_scale": 72.09146648398465,
+          "screening": {
+            "mass_balance": "SNAPSHOT_DIAGNOSTIC_ONLY_FOR_TRANSIENT",
+            "convective_enthalpy_balance": "SNAPSHOT_DIAGNOSTIC_ONLY_FOR_TRANSIENT",
+            "primitive_flux_consistency": "FAIL",
+            "torque_or_rotating_core": "INSUFFICIENT: stationary S2-to-S3 region has no rotor/shaft wall torque",
+            "physical_or_bench_validation": "INSUFFICIENT"
+          },
+          "storage": {
+            "gas_mass_mesh_kg": 2.6520407840004207e-05,
+            "meanflow_total_internal_plus_kinetic_energy_mesh_J": 8.37137915624188
+          }
+        }
+      ],
+      "mesh": {
+        "cells": 1000,
+        "min_cell_volume_m3": 2.110341945666535e-09,
+        "sum_mesh_volume_m3": 1.7220841742292453e-05,
+        "round360_volume_m3": 0.0012414757352904801
+      },
+      "finite_write_interval_diagnostic": {
+        "dt_s": 1.9930388712e-06,
+        "dM_dt_kg_s": -0.007849080444196483,
+        "endpoint_trapezoid_net_mass_flux_kg_s": 0.006987691098105308,
+        "approx_mass_residual_kg_s": -0.0008613893460911754,
+        "dE_dt_W": 85393.93767741747,
+        "endpoint_trapezoid_net_convective_enthalpy_W": 5952.198946997087,
+        "approx_energy_residual_W": 91346.13662441456,
+        "limit": "Only stored endpoints; not exact stepwise temporal balance. Does not include decomposed turbulent/viscous/conductive wall fluxes. Not a steady energy or temporal convergence certificate."
+      },
+      "last_two_write_outlet_mass_relative_change": 0.7094123419239187,
+      "numerical_status": "FAIL",
+      "reason": "Failed solver fields are diagnostic only",
+      "GCI_status": "INSUFFICIENT: no automatic GCI from short/transient/failed snapshots"
+    },
+    {
+      "case": "/workspace/rocket-planer/Turbojet/C5_Integrated_Core/04_diffuser/cfd/cases/minimal_change/150x15",
+      "metadata_sha256": "dad7ea657611c4e2ebbf86d1023f74d8819557405c7714ea392a58260b657f91",
+      "shared_sha256_claim": "4efaf0a9392704611e7d11cc54700beeff8bbe1e4c341bf5e0fe0059f56ce2da",
+      "scope": "stationary axisymmetric physical S2->S3 subregion, no resolved rotor/combustion/vane/fuelpipe; D restriction connected by reduced-order network only",
+      "solver_logs_sha256": {
+        "log.rhoPimpleFoam": "5ad6d1bd6a52c8e55fd5bb67b1cd72a326d09791d933c812fb4295ecf41a41ec"
+      },
+      "solver_ended": false,
+      "solver_failed": true,
+      "raw_times": [
+        "2.00823470697e-06",
+        "4.01646941393e-06",
+        "5.98681290001e-06",
+        "7.99504760698e-06",
+        "1.00032823139e-05",
+        "1.20115170209e-05",
+        "1.3981860507e-05",
+        "1.5990095214e-05"
+      ],
+      "snapshots": [
+        {
+          "case": "/workspace/rocket-planer/Turbojet/C5_Integrated_Core/04_diffuser/cfd/cases/minimal_change/150x15",
+          "time": "1.20115170209e-05",
+          "cp_J_kgK": 1005.0,
+          "R_J_kgK": 287.0,
+          "boundary": {
+            "inlet": {
+              "face_count": 15,
+              "area_mesh_m2": 4.8853713849119886e-05,
+              "average_definition": "signed conserved-phi-weighted local absolute totals; backflow separately reported",
+              "reverse_flow_face_count": 0,
+              "reverse_flux_fraction_of_absolute_flux": 0.0,
+              "signed_mass_mesh_kg_s": -0.00372791049003984,
+              "signed_mass_round360_kg_s": -0.2687505341480019,
+              "signed_primitive_mass_mesh_kg_s": -0.003705369591591323,
+              "primitive_minus_flux_relative": -0.0060465235173273735,
+              "convective_total_enthalpy_mesh_W": -1508.0365036075657,
+              "T_massweighted_K": 362.9317787862314,
+              "Tt_abs_massweighted_K": 402.51337537327856,
+              "Pt_abs_massweighted_Pa": 244160.19852309403,
+              "Pt_absolute_fluxweighted_Pa": 244160.19852309403,
+              "Tt_absolute_fluxweighted_K": 402.51337537327856,
+              "EOS_observed_R_massweighted_J_kgK": 287.0002571029849,
+              "speed_massweighted_m_s": 281.2319061597621,
+              "Ux_massweighted_m_s": -0.0,
+              "Mach_abs_massweighted": 0.7371238700708586
+            },
+            "outlet": {
+              "face_count": 15,
+              "area_mesh_m2": 0.00023423105863418003,
+              "average_definition": "signed conserved-phi-weighted local absolute totals; backflow separately reported",
+              "reverse_flow_face_count": 12,
+              "reverse_flux_fraction_of_absolute_flux": 0.8793235414066284,
+              "signed_mass_mesh_kg_s": -0.035175679691257,
+              "signed_mass_round360_kg_s": -2.535866333513633,
+              "signed_primitive_mass_mesh_kg_s": -0.033435015706894826,
+              "primitive_minus_flux_relative": -0.04948487135544444,
+              "convective_total_enthalpy_mesh_W": -13005.213809463885,
+              "T_massweighted_K": 361.4529580018764,
+              "Tt_abs_massweighted_K": 367.8823370800221,
+              "Pt_abs_massweighted_Pa": 193616.80846776388,
+              "Pt_absolute_fluxweighted_Pa": 207924.96339036903,
+              "Tt_absolute_fluxweighted_K": 411.21487180559285,
+              "EOS_observed_R_massweighted_J_kgK": 287.0002571029102,
+              "speed_massweighted_m_s": 128.60746510609664,
+              "Ux_massweighted_m_s": -193.31120942397308,
+              "Mach_abs_massweighted": 0.34540805758490534
+            }
+          },
+          "relative_mass_imbalance": -10.435762952259372,
+          "relative_convective_total_enthalpy_imbalance": -9.623938331965082,
+          "source_sha256": {
+            "constant/polyMesh/boundary": "fb6216342c0930f93a33c62056c627698a31d891a62196b5675224ed882ede82",
+            "constant/polyMesh/points": "fde6e69ec74c649563bf69ba19788d6b16a8b82334e8b4f91e0197c160de78a6",
+            "constant/polyMesh/faces": "f6fddd173576005db0dfeb4b966111976986e8209d38473977c56beaa8f1d1d2",
+            "constant/polyMesh/owner": "30a6424cf47d69724144f4c7f4111b82e834053946aea88bfe506cb50aeebe0f",
+            "1.20115170209e-05/phi": "62f8aa2140651d3edaf92d36071af1c1a8e1c971df334bf228597fa15140b505",
+            "1.20115170209e-05/p": "3c88ea7da8675e0a0c1209ee712d695da1fbfe4432c31e63ccceaa22149c278d",
+            "1.20115170209e-05/T": "67627d9976319c1a31b39eb57273448ad5f3dc772e8ac79472e58dc8cc5931b4",
+            "1.20115170209e-05/U": "87111394bb917dfb69d77e1193da9f9286346874db4be5b176e752c5c3dc0de5",
+            "1.20115170209e-05/rho": "d235ae21540105d8ecc814c6d39a24d136698878cc7e4838be8a60c3b91d3684"
+          },
+          "round360_scale": 72.09146648398465,
+          "screening": {
+            "mass_balance": "SNAPSHOT_DIAGNOSTIC_ONLY_FOR_TRANSIENT",
+            "convective_enthalpy_balance": "SNAPSHOT_DIAGNOSTIC_ONLY_FOR_TRANSIENT",
+            "primitive_flux_consistency": "FAIL",
+            "torque_or_rotating_core": "INSUFFICIENT: stationary S2-to-S3 region has no rotor/shaft wall torque",
+            "physical_or_bench_validation": "INSUFFICIENT"
+          },
+          "storage": {
+            "gas_mass_mesh_kg": 2.6221480293082295e-05,
+            "meanflow_total_internal_plus_kinetic_energy_mesh_J": 7.898585601129569
+          }
+        },
+        {
+          "case": "/workspace/rocket-planer/Turbojet/C5_Integrated_Core/04_diffuser/cfd/cases/minimal_change/150x15",
+          "time": "1.3981860507e-05",
+          "cp_J_kgK": 1005.0,
+          "R_J_kgK": 287.0,
+          "boundary": {
+            "inlet": {
+              "face_count": 15,
+              "area_mesh_m2": 4.8853713849119886e-05,
+              "average_definition": "signed conserved-phi-weighted local absolute totals; backflow separately reported",
+              "reverse_flow_face_count": 0,
+              "reverse_flux_fraction_of_absolute_flux": 0.0,
+              "signed_mass_mesh_kg_s": -0.004244506006119796,
+              "signed_mass_round360_kg_s": -0.3059926624812568,
+              "signed_primitive_mass_mesh_kg_s": -0.004139294574051437,
+              "primitive_minus_flux_relative": -0.024787674211477873,
+              "convective_total_enthalpy_mesh_W": -1716.97680578029,
+              "T_massweighted_K": 361.70648037877515,
+              "Tt_abs_massweighted_K": 402.50493936254446,
+              "Pt_abs_massweighted_Pa": 241169.43169897315,
+              "Pt_absolute_fluxweighted_Pa": 241169.43169897315,
+              "Tt_absolute_fluxweighted_K": 402.50493936254446,
+              "EOS_observed_R_massweighted_J_kgK": 287.00025710361894,
+              "speed_massweighted_m_s": 285.8604188669489,
+              "Ux_massweighted_m_s": -0.0,
+              "Mach_abs_massweighted": 0.7502794335834301
+            },
+            "outlet": {
+              "face_count": 15,
+              "area_mesh_m2": 0.00023423105863418003,
+              "average_definition": "signed conserved-phi-weighted local absolute totals; backflow separately reported",
+              "reverse_flow_face_count": 12,
+              "reverse_flux_fraction_of_absolute_flux": 0.6206769749090987,
+              "signed_mass_mesh_kg_s": -0.0030498740394276002,
+              "signed_mass_round360_kg_s": -0.2198698920937697,
+              "signed_primitive_mass_mesh_kg_s": -0.0011054400269841307,
+              "primitive_minus_flux_relative": -0.6375456780531175,
+              "convective_total_enthalpy_mesh_W": -324.37687810668626,
+              "T_massweighted_K": 186.37185700595882,
+              "Tt_abs_massweighted_K": 105.82832557022542,
+              "Pt_abs_massweighted_Pa": 66473.63466079677,
+              "Pt_absolute_fluxweighted_Pa": 208445.43600667786,
+              "Tt_absolute_fluxweighted_K": 447.83046597482524,
+              "EOS_observed_R_massweighted_J_kgK": 287.0002571019701,
+              "speed_massweighted_m_s": -430.5246015846985,
+              "Ux_massweighted_m_s": -192.2467377482977,
+              "Mach_abs_massweighted": -0.9307417622040386
+            }
+          },
+          "relative_mass_imbalance": -1.7185462890216774,
+          "relative_convective_total_enthalpy_imbalance": -1.1889232731709916,
+          "source_sha256": {
+            "constant/polyMesh/boundary": "fb6216342c0930f93a33c62056c627698a31d891a62196b5675224ed882ede82",
+            "constant/polyMesh/points": "fde6e69ec74c649563bf69ba19788d6b16a8b82334e8b4f91e0197c160de78a6",
+            "constant/polyMesh/faces": "f6fddd173576005db0dfeb4b966111976986e8209d38473977c56beaa8f1d1d2",
+            "constant/polyMesh/owner": "30a6424cf47d69724144f4c7f4111b82e834053946aea88bfe506cb50aeebe0f",
+            "1.3981860507e-05/phi": "f8fa95c5ef8773e50adcbc90e84519c4672e80754dfd2ba8618a019947d3b55e",
+            "1.3981860507e-05/p": "0f47ecc0663da161d23d7d9ae0d34d7533cdc4951dfdb7ee62c295222f0ce038",
+            "1.3981860507e-05/T": "2936869ec8e743c7a86fb267b079315155f727d9f8a4b23c811d42cbc33f88b0",
+            "1.3981860507e-05/U": "77eed19eb564acf971b06533e938221e298343488608af5f2716cb1440685bac",
+            "1.3981860507e-05/rho": "6e8cb3a83eb59ad4eda5d4dc48ae8aee980d7fbc48eb0d6199afe2a9197f290c"
+          },
+          "round360_scale": 72.09146648398465,
+          "screening": {
+            "mass_balance": "SNAPSHOT_DIAGNOSTIC_ONLY_FOR_TRANSIENT",
+            "convective_enthalpy_balance": "SNAPSHOT_DIAGNOSTIC_ONLY_FOR_TRANSIENT",
+            "primitive_flux_consistency": "FAIL",
+            "torque_or_rotating_core": "INSUFFICIENT: stationary S2-to-S3 region has no rotor/shaft wall torque",
+            "physical_or_bench_validation": "INSUFFICIENT"
+          },
+          "storage": {
+            "gas_mass_mesh_kg": 2.6266271912937796e-05,
+            "meanflow_total_internal_plus_kinetic_energy_mesh_J": 7.960896651618741
+          }
+        },
+        {
+          "case": "/workspace/rocket-planer/Turbojet/C5_Integrated_Core/04_diffuser/cfd/cases/minimal_change/150x15",
+          "time": "1.5990095214e-05",
+          "cp_J_kgK": 1005.0,
+          "R_J_kgK": 287.0,
+          "boundary": {
+            "inlet": {
+              "face_count": 15,
+              "area_mesh_m2": 4.8853713849119886e-05,
+              "average_definition": "signed conserved-phi-weighted local absolute totals; backflow separately reported",
+              "reverse_flow_face_count": 0,
+              "reverse_flux_fraction_of_absolute_flux": 0.0,
+              "signed_mass_mesh_kg_s": -0.00363726178132796,
+              "signed_mass_round360_kg_s": -0.2622155358020829,
+              "signed_primitive_mass_mesh_kg_s": -0.0035396542497878724,
+              "primitive_minus_flux_relative": -0.02683544309105268,
+              "convective_total_enthalpy_mesh_W": -1471.3663640047494,
+              "T_massweighted_K": 361.5073215646212,
+              "Tt_abs_massweighted_K": 402.51326996967964,
+              "Pt_abs_massweighted_Pa": 245097.19681558467,
+              "Pt_absolute_fluxweighted_Pa": 245097.19681558467,
+              "Tt_absolute_fluxweighted_K": 402.51326996967964,
+              "EOS_observed_R_massweighted_J_kgK": 287.0002571029975,
+              "speed_massweighted_m_s": 286.2174549147464,
+              "Ux_massweighted_m_s": -0.0,
+              "Mach_abs_massweighted": 0.7516778887681895
+            },
+            "outlet": {
+              "face_count": 15,
+              "area_mesh_m2": 0.00023423105863418003,
+              "average_definition": "signed conserved-phi-weighted local absolute totals; backflow separately reported",
+              "reverse_flow_face_count": 2,
+              "reverse_flux_fraction_of_absolute_flux": 0.020584816585628784,
+              "signed_mass_mesh_kg_s": 0.019292690055337,
+              "signed_mass_round360_kg_s": 1.3908383185102313,
+              "signed_primitive_mass_mesh_kg_s": 0.020413166164318427,
+              "primitive_minus_flux_relative": 0.0580777541010391,
+              "convective_total_enthalpy_mesh_W": 13962.980517432017,
+              "T_massweighted_K": 696.7716815382371,
+              "Tt_abs_massweighted_K": 720.1438945433774,
+              "Pt_abs_massweighted_Pa": 205210.95341125823,
+              "Pt_absolute_fluxweighted_Pa": 204175.41669121356,
+              "Tt_absolute_fluxweighted_K": 706.1417352273963,
+              "EOS_observed_R_massweighted_J_kgK": 287.00025710341146,
+              "speed_massweighted_m_s": 205.38735650989182,
+              "Ux_massweighted_m_s": 148.30897112300462,
+              "Mach_abs_massweighted": 0.39842223787252795
+            }
+          },
+          "relative_mass_imbalance": 4.3041796865919455,
+          "relative_convective_total_enthalpy_imbalance": 8.489805434608227,
+          "source_sha256": {
+            "constant/polyMesh/boundary": "fb6216342c0930f93a33c62056c627698a31d891a62196b5675224ed882ede82",
+            "constant/polyMesh/points": "fde6e69ec74c649563bf69ba19788d6b16a8b82334e8b4f91e0197c160de78a6",
+            "constant/polyMesh/faces": "f6fddd173576005db0dfeb4b966111976986e8209d38473977c56beaa8f1d1d2",
+            "constant/polyMesh/owner": "30a6424cf47d69724144f4c7f4111b82e834053946aea88bfe506cb50aeebe0f",
+            "1.5990095214e-05/phi": "76f7702eb81d99180f759844d01a1c8c424f4994adb0eae2372b3aef604c7b44",
+            "1.5990095214e-05/p": "fdbd7345e175fcba8bc84a080fbdbd5ee4a080d16707a792ebd0810a114a7e9c",
+            "1.5990095214e-05/T": "7a6617fed4ef92511c41cf1726ed648948e06a834db43dcf6ddb2ab44bedc32b",
+            "1.5990095214e-05/U": "0b20fe51fd50961bfd2478d4ddfdd250c3bcf958edbe02610ab003b49b70e247",
+            "1.5990095214e-05/rho": "15a5f415ab0191d976a656d677f26fb539d8840f3486459d76c3963f28e0af52"
+          },
+          "round360_scale": 72.09146648398465,
+          "screening": {
+            "mass_balance": "SNAPSHOT_DIAGNOSTIC_ONLY_FOR_TRANSIENT",
+            "convective_enthalpy_balance": "SNAPSHOT_DIAGNOSTIC_ONLY_FOR_TRANSIENT",
+            "primitive_flux_consistency": "FAIL",
+            "torque_or_rotating_core": "INSUFFICIENT: stationary S2-to-S3 region has no rotor/shaft wall torque",
+            "physical_or_bench_validation": "INSUFFICIENT"
+          },
+          "storage": {
+            "gas_mass_mesh_kg": 2.6253948046686244e-05,
+            "meanflow_total_internal_plus_kinetic_energy_mesh_J": 8.09309856553803
+          }
+        }
+      ],
+      "mesh": {
+        "cells": 2250,
+        "min_cell_volume_m3": 8.056743809932126e-10,
+        "sum_mesh_volume_m3": 1.722084174229099e-05,
+        "round360_volume_m3": 0.0012414757352903745
+      },
+      "finite_write_interval_diagnostic": {
+        "dt_s": 2.0082347069999986e-06,
+        "dM_dt_kg_s": -0.006136666301301844,
+        "endpoint_trapezoid_net_mass_flux_kg_s": 0.004180524114230822,
+        "approx_mass_residual_kg_s": -0.001956142187071022,
+        "dE_dt_W": 65829.91194130827,
+        "endpoint_trapezoid_net_convective_enthalpy_W": 5225.130234770146,
+        "approx_energy_residual_W": 71055.04217607841,
+        "limit": "Only stored endpoints; not exact stepwise temporal balance. Does not include decomposed turbulent/viscous/conductive wall fluxes. Not a steady energy or temporal convergence certificate."
+      },
+      "last_two_write_outlet_mass_relative_change": 1.1580844366793683,
+      "numerical_status": "FAIL",
+      "reason": "Failed solver fields are diagnostic only",
+      "GCI_status": "INSUFFICIENT: no automatic GCI from short/transient/failed snapshots"
+    },
+    {
+      "case": "/workspace/rocket-planer/Turbojet/C5_Integrated_Core/04_diffuser/cfd/cases/minimal_change/225x22",
+      "metadata_sha256": "798756cb0e14c5e66e3514939d12e8791f083b88c6e4b7e09ec95dc74fc8c91f",
+      "shared_sha256_claim": "4efaf0a9392704611e7d11cc54700beeff8bbe1e4c341bf5e0fe0059f56ce2da",
+      "scope": "stationary axisymmetric physical S2->S3 subregion, no resolved rotor/combustion/vane/fuelpipe; D restriction connected by reduced-order network only",
+      "solver_logs_sha256": {
+        "log.rhoPimpleFoam": "de2522fe20bf76610b74023ab938b7bef33f0fb1878b989d288dd491875c2afc"
+      },
+      "solver_ended": false,
+      "solver_failed": true,
+      "raw_times": [
+        "1.99380377639e-06",
+        "4.01134331203e-06",
+        "6.00514708842e-06",
+        "7.99895086481e-06",
+        "9.99275464121e-06"
+      ],
+      "snapshots": [
+        {
+          "case": "/workspace/rocket-planer/Turbojet/C5_Integrated_Core/04_diffuser/cfd/cases/minimal_change/225x22",
+          "time": "6.00514708842e-06",
+          "cp_J_kgK": 1005.0,
+          "R_J_kgK": 287.0,
+          "boundary": {
+            "inlet": {
+              "face_count": 22,
+              "area_mesh_m2": 4.885371384911983e-05,
+              "average_definition": "signed conserved-phi-weighted local absolute totals; backflow separately reported",
+              "reverse_flow_face_count": 0,
+              "reverse_flux_fraction_of_absolute_flux": 0.0,
+              "signed_mass_mesh_kg_s": -0.0032461004769028,
+              "signed_mass_round360_kg_s": -0.23401614373428478,
+              "signed_primitive_mass_mesh_kg_s": -0.0032200230989684582,
+              "primitive_minus_flux_relative": -0.0080334475534235,
+              "convective_total_enthalpy_mesh_W": -1313.1242003203904,
+              "T_massweighted_K": 359.07223712821377,
+              "Tt_abs_massweighted_K": 402.5110292785971,
+              "Pt_abs_massweighted_Pa": 241400.63328320917,
+              "Pt_absolute_fluxweighted_Pa": 241400.63328320917,
+              "Tt_absolute_fluxweighted_K": 402.5110292785971,
+              "EOS_observed_R_massweighted_J_kgK": 287.0002571033868,
+              "speed_massweighted_m_s": 293.1170137867114,
+              "Ux_massweighted_m_s": -0.0,
+              "Mach_abs_massweighted": 0.7736079192319951
+            },
+            "outlet": {
+              "face_count": 22,
+              "area_mesh_m2": 0.00023423105863423928,
+              "average_definition": "signed conserved-phi-weighted local absolute totals; backflow separately reported",
+              "reverse_flow_face_count": 18,
+              "reverse_flux_fraction_of_absolute_flux": 0.9021634349432891,
+              "signed_mass_mesh_kg_s": -0.049457475553553,
+              "signed_mass_round360_kg_s": -3.5654619412514563,
+              "signed_primitive_mass_mesh_kg_s": -0.04934790753700817,
+              "primitive_minus_flux_relative": -0.0022153984876601696,
+              "convective_total_enthalpy_mesh_W": -19589.96500873099,
+              "T_massweighted_K": 370.3984803956907,
+              "Tt_abs_massweighted_K": 394.1265153160331,
+              "Pt_abs_massweighted_Pa": 224735.74388182155,
+              "Pt_absolute_fluxweighted_Pa": 228673.6248645604,
+              "Tt_absolute_fluxweighted_K": 415.06314863882807,
+              "EOS_observed_R_massweighted_J_kgK": 287.00025710298706,
+              "speed_massweighted_m_s": 213.1594635897588,
+              "Ux_massweighted_m_s": -259.6593777577503,
+              "Mach_abs_massweighted": 0.5537046189039754
+            }
+          },
+          "relative_mass_imbalance": -16.235965708843935,
+          "relative_convective_total_enthalpy_imbalance": -15.91859262356997,
+          "source_sha256": {
+            "constant/polyMesh/boundary": "e9f98a40173d6d83505aa336e3d41a4268fc30cf028efa99e101d5cca26b8649",
+            "constant/polyMesh/points": "184095e6f99b672b5866774b66d8d75b1aa6ae5c08bdfca928afd113532339a9",
+            "constant/polyMesh/faces": "2dffeda79367391d627bf3614d534dc9b4b776a3770382fffb61f457907602a0",
+            "constant/polyMesh/owner": "9a9f89cd87cd961bcc5b5a437d9015468cff5e6433c9d65798db267616f16923",
+            "6.00514708842e-06/phi": "16866639d5f521bfcb0612effbcffa8929f953332a75e9027f04ffbd6aa39269",
+            "6.00514708842e-06/p": "644ac15b893f05bf4cb95bf539b717bdda746e58ad9cecbdaff20507695249fd",
+            "6.00514708842e-06/T": "d207166bea932b58382ffc03498a4296e1bfc9a9b907448bc194a4f12de429ed",
+            "6.00514708842e-06/U": "acc79479e1818d4afdb031863aed57665058108ffa977c87e8ef7d8f08085933",
+            "6.00514708842e-06/rho": "449fdfce6fab82621fee611731ac4b0fbd0de50293f779a8876ea1e93972f0b2"
+          },
+          "round360_scale": 72.09146648398465,
+          "screening": {
+            "mass_balance": "SNAPSHOT_DIAGNOSTIC_ONLY_FOR_TRANSIENT",
+            "convective_enthalpy_balance": "SNAPSHOT_DIAGNOSTIC_ONLY_FOR_TRANSIENT",
+            "primitive_flux_consistency": "PASS",
+            "torque_or_rotating_core": "INSUFFICIENT: stationary S2-to-S3 region has no rotor/shaft wall torque",
+            "physical_or_bench_validation": "INSUFFICIENT"
+          },
+          "storage": {
+            "gas_mass_mesh_kg": 2.595851314314428e-05,
+            "meanflow_total_internal_plus_kinetic_energy_mesh_J": 7.820472789061482
+          }
+        },
+        {
+          "case": "/workspace/rocket-planer/Turbojet/C5_Integrated_Core/04_diffuser/cfd/cases/minimal_change/225x22",
+          "time": "7.99895086481e-06",
+          "cp_J_kgK": 1005.0,
+          "R_J_kgK": 287.0,
+          "boundary": {
+            "inlet": {
+              "face_count": 22,
+              "area_mesh_m2": 4.885371384911983e-05,
+              "average_definition": "signed conserved-phi-weighted local absolute totals; backflow separately reported",
+              "reverse_flow_face_count": 0,
+              "reverse_flux_fraction_of_absolute_flux": 0.0,
+              "signed_mass_mesh_kg_s": -0.00334100248544132,
+              "signed_mass_round360_kg_s": -0.24085776870210232,
+              "signed_primitive_mass_mesh_kg_s": -0.003334495483910561,
+              "primitive_minus_flux_relative": -0.0019476194822103388,
+              "convective_total_enthalpy_mesh_W": -1351.515693370841,
+              "T_massweighted_K": 362.34534234228994,
+              "Tt_abs_massweighted_K": 402.51144396252016,
+              "Pt_abs_massweighted_Pa": 240757.16196239463,
+              "Pt_absolute_fluxweighted_Pa": 240757.16196239463,
+              "Tt_absolute_fluxweighted_K": 402.51144396252016,
+              "EOS_observed_R_massweighted_J_kgK": 287.000257103629,
+              "speed_massweighted_m_s": 282.8646808699869,
+              "Ux_massweighted_m_s": -0.0,
+              "Mach_abs_massweighted": 0.7423240758474047
+            },
+            "outlet": {
+              "face_count": 22,
+              "area_mesh_m2": 0.00023423105863423928,
+              "average_definition": "signed conserved-phi-weighted local absolute totals; backflow separately reported",
+              "reverse_flow_face_count": 18,
+              "reverse_flux_fraction_of_absolute_flux": 0.8811455036254614,
+              "signed_mass_mesh_kg_s": -0.035637428602028,
+              "signed_mass_round360_kg_s": -2.5691544896384975,
+              "signed_primitive_mass_mesh_kg_s": -0.033937506474741974,
+              "primitive_minus_flux_relative": -0.04770047093659535,
+              "convective_total_enthalpy_mesh_W": -13206.102833904037,
+              "T_massweighted_K": 361.77130599236705,
+              "Tt_abs_massweighted_K": 368.7247185114665,
+              "Pt_abs_massweighted_Pa": 194509.85192588958,
+              "Pt_absolute_fluxweighted_Pa": 208332.47083670922,
+              "Tt_absolute_fluxweighted_K": 411.24062347126534,
+              "EOS_observed_R_massweighted_J_kgK": 287.0002571029752,
+              "speed_massweighted_m_s": 131.46778965972234,
+              "Ux_massweighted_m_s": -195.1663519431181,
+              "Mach_abs_massweighted": 0.3524228767663514
+            }
+          },
+          "relative_mass_imbalance": -11.66668724651385,
+          "relative_convective_total_enthalpy_imbalance": -10.77132777568157,
+          "source_sha256": {
+            "constant/polyMesh/boundary": "e9f98a40173d6d83505aa336e3d41a4268fc30cf028efa99e101d5cca26b8649",
+            "constant/polyMesh/points": "184095e6f99b672b5866774b66d8d75b1aa6ae5c08bdfca928afd113532339a9",
+            "constant/polyMesh/faces": "2dffeda79367391d627bf3614d534dc9b4b776a3770382fffb61f457907602a0",
+            "constant/polyMesh/owner": "9a9f89cd87cd961bcc5b5a437d9015468cff5e6433c9d65798db267616f16923",
+            "7.99895086481e-06/phi": "7c2254d5a1da9dd22e8e11acad01dbd932e3dacd699d063c9bc3fb04b8afd09c",
+            "7.99895086481e-06/p": "891c451a4f88510a452556f9a0b15367ed043a6fb92f0a4ac869908e5d1765a3",
+            "7.99895086481e-06/T": "f1ff8883025b9421a52804235b7cba378c2282c30bf67a95705462e723d8e19c",
+            "7.99895086481e-06/U": "f067c3e24604736a98083fd92bca218a649d7e9f24208c86d06b9b1ce90de495",
+            "7.99895086481e-06/rho": "0e1cbb6367decffe6456368a11ab97483af6c57db7ce99032d2b3e6e5b502b03"
+          },
+          "round360_scale": 72.09146648398465,
+          "screening": {
+            "mass_balance": "SNAPSHOT_DIAGNOSTIC_ONLY_FOR_TRANSIENT",
+            "convective_enthalpy_balance": "SNAPSHOT_DIAGNOSTIC_ONLY_FOR_TRANSIENT",
+            "primitive_flux_consistency": "FAIL",
+            "torque_or_rotating_core": "INSUFFICIENT: stationary S2-to-S3 region has no rotor/shaft wall torque",
+            "physical_or_bench_validation": "INSUFFICIENT"
+          },
+          "storage": {
+            "gas_mass_mesh_kg": 2.6058618328057813e-05,
+            "meanflow_total_internal_plus_kinetic_energy_mesh_J": 7.849367539054155
+          }
+        },
+        {
+          "case": "/workspace/rocket-planer/Turbojet/C5_Integrated_Core/04_diffuser/cfd/cases/minimal_change/225x22",
+          "time": "9.99275464121e-06",
+          "cp_J_kgK": 1005.0,
+          "R_J_kgK": 287.0,
+          "boundary": {
+            "inlet": {
+              "face_count": 22,
+              "area_mesh_m2": 4.885371384911983e-05,
+              "average_definition": "signed conserved-phi-weighted local absolute totals; backflow separately reported",
+              "reverse_flow_face_count": 0,
+              "reverse_flux_fraction_of_absolute_flux": 0.0,
+              "signed_mass_mesh_kg_s": -0.003062496639057331,
+              "signed_mass_round360_kg_s": -0.22077987381191722,
+              "signed_primitive_mass_mesh_kg_s": -0.0030398854249226634,
+              "primitive_minus_flux_relative": -0.007383261697758936,
+              "convective_total_enthalpy_mesh_W": -1238.8516360165117,
+              "T_massweighted_K": 362.4140128891592,
+              "Tt_abs_massweighted_K": 402.5108727697216,
+              "Pt_abs_massweighted_Pa": 241669.90684932264,
+              "Pt_absolute_fluxweighted_Pa": 241669.90684932264,
+              "Tt_absolute_fluxweighted_K": 402.5108727697216,
+              "EOS_observed_R_massweighted_J_kgK": 287.00025710361064,
+              "speed_massweighted_m_s": 282.8619915825971,
+              "Ux_massweighted_m_s": -0.0,
+              "Mach_abs_massweighted": 0.7420430725608161
+            },
+            "outlet": {
+              "face_count": 22,
+              "area_mesh_m2": 0.00023423105863423928,
+              "average_definition": "signed conserved-phi-weighted local absolute totals; backflow separately reported",
+              "reverse_flow_face_count": 5,
+              "reverse_flux_fraction_of_absolute_flux": 0.1031147156218388,
+              "signed_mass_mesh_kg_s": 0.0114048730004286,
+              "signed_mass_round360_kg_s": 0.8221940196644998,
+              "signed_primitive_mass_mesh_kg_s": 0.012914706625000657,
+              "primitive_minus_flux_relative": 0.1323849572472502,
+              "convective_total_enthalpy_mesh_W": 7199.2904620535855,
+              "T_massweighted_K": 604.3166528908429,
+              "Tt_abs_massweighted_K": 628.1063450949016,
+              "Pt_abs_massweighted_Pa": 211769.34404652804,
+              "Pt_absolute_fluxweighted_Pa": 205289.19318720495,
+              "Tt_absolute_fluxweighted_K": 576.9826585765702,
+              "EOS_observed_R_massweighted_J_kgK": 287.00025710346785,
+              "speed_massweighted_m_s": 197.35146004561824,
+              "Ux_massweighted_m_s": 105.16050808026482,
+              "Mach_abs_massweighted": 0.419684725986094
+            }
+          },
+          "relative_mass_imbalance": 2.7240442503601052,
+          "relative_convective_total_enthalpy_imbalance": 4.811261213814656,
+          "source_sha256": {
+            "constant/polyMesh/boundary": "e9f98a40173d6d83505aa336e3d41a4268fc30cf028efa99e101d5cca26b8649",
+            "constant/polyMesh/points": "184095e6f99b672b5866774b66d8d75b1aa6ae5c08bdfca928afd113532339a9",
+            "constant/polyMesh/faces": "2dffeda79367391d627bf3614d534dc9b4b776a3770382fffb61f457907602a0",
+            "constant/polyMesh/owner": "9a9f89cd87cd961bcc5b5a437d9015468cff5e6433c9d65798db267616f16923",
+            "9.99275464121e-06/phi": "5ee6843268648a7f3882e083fddb856a961710b896ed82a4fe88667f9a34372a",
+            "9.99275464121e-06/p": "1a27efc38677d85cbbb911af00ff18ff7411a89a7a1d70fa42c6a3c3fa87605d",
+            "9.99275464121e-06/T": "9eee8524443b5c0cde242e7b739315a9c904b5e40b6234358f0264ebd70db20c",
+            "9.99275464121e-06/U": "17c8564ed2d289f0b141f61cbec96557ad00ad876e915b7c23b39074d0de8504",
+            "9.99275464121e-06/rho": "7588a3cf4b9932dd14877b5cbbe387f86f2dd50189e75dba145cf4b1807caa78"
+          },
+          "round360_scale": 72.09146648398465,
+          "screening": {
+            "mass_balance": "SNAPSHOT_DIAGNOSTIC_ONLY_FOR_TRANSIENT",
+            "convective_enthalpy_balance": "SNAPSHOT_DIAGNOSTIC_ONLY_FOR_TRANSIENT",
+            "primitive_flux_consistency": "FAIL",
+            "torque_or_rotating_core": "INSUFFICIENT: stationary S2-to-S3 region has no rotor/shaft wall torque",
+            "physical_or_bench_validation": "INSUFFICIENT"
+          },
+          "storage": {
+            "gas_mass_mesh_kg": 2.6086145377326622e-05,
+            "meanflow_total_internal_plus_kinetic_energy_mesh_J": 7.907653268497808
+          }
+        }
+      ],
+      "mesh": {
+        "cells": 4950,
+        "min_cell_volume_m3": 3.2711556482328475e-10,
+        "sum_mesh_volume_m3": 1.7220841742290617e-05,
+        "round360_volume_m3": 0.0012414757352903478
+      },
+      "finite_write_interval_diagnostic": {
+        "dt_s": 1.9938037764000007e-06,
+        "dM_dt_kg_s": 0.013806298089429993,
+        "endpoint_trapezoid_net_mass_flux_kg_s": -0.015318027363049028,
+        "approx_mass_residual_kg_s": -0.0015117292736190353,
+        "dE_dt_W": 29233.43316607268,
+        "endpoint_trapezoid_net_convective_enthalpy_W": -4298.589850618901,
+        "approx_energy_residual_W": 24934.843315453778,
+        "limit": "Only stored endpoints; not exact stepwise temporal balance. Does not include decomposed turbulent/viscous/conductive wall fluxes. Not a steady energy or temporal convergence certificate."
+      },
+      "last_two_write_outlet_mass_relative_change": 4.1247545326185335,
+      "numerical_status": "FAIL",
+      "reason": "Failed solver fields are diagnostic only",
+      "GCI_status": "INSUFFICIENT: no automatic GCI from short/transient/failed snapshots"
+    },
+    {
+      "case": "/workspace/rocket-planer/Turbojet/C5_Integrated_Core/04_diffuser/cfd/cases/performance_candidate/100x10",
+      "metadata_sha256": "e00621ff29aa91c4ab7e2cacacb418810043ad30608860cc08d3e6c289ca4ffa",
+      "shared_sha256_claim": "4efaf0a9392704611e7d11cc54700beeff8bbe1e4c341bf5e0fe0059f56ce2da",
+      "scope": "stationary axisymmetric physical S2->S3 subregion, no resolved rotor/combustion/vane/fuelpipe; D restriction connected by reduced-order network only",
+      "solver_logs_sha256": {
+        "log.rhoPimpleFoam": "be0f9faafc4542442ebd5def24ba2ce34113cd56438a1896aa62d78b069cba85"
+      },
+      "solver_ended": false,
+      "solver_failed": true,
+      "raw_times": [
+        "1.98006982542e-06",
+        "4.00964139647e-06",
+        "5.98971122189e-06",
+        "8.01928279295e-06",
+        "9.99935261837e-06",
+        "1.19794224438e-05",
+        "1.40089940148e-05",
+        "1.59890638403e-05",
+        "1.80186354113e-05",
+        "1.99987052367e-05",
+        "2.19787750622e-05",
+        "2.40083466332e-05",
+        "2.59884164586e-05",
+        "2.80179880297e-05",
+        "2.99980578551e-05",
+        "3.19781276805e-05"
+      ],
+      "snapshots": [
+        {
+          "case": "/workspace/rocket-planer/Turbojet/C5_Integrated_Core/04_diffuser/cfd/cases/performance_candidate/100x10",
+          "time": "2.80179880297e-05",
+          "cp_J_kgK": 1005.0,
+          "R_J_kgK": 287.0,
+          "boundary": {
+            "inlet": {
+              "face_count": 10,
+              "area_mesh_m2": 4.187461187075983e-05,
+              "average_definition": "signed conserved-phi-weighted local absolute totals; backflow separately reported",
+              "reverse_flow_face_count": 2,
+              "reverse_flux_fraction_of_absolute_flux": 0.09418049061588782,
+              "signed_mass_mesh_kg_s": -0.0007343952576792701,
+              "signed_mass_round360_kg_s": -0.05294363110498237,
+              "signed_primitive_mass_mesh_kg_s": -0.0007618771477995158,
+              "primitive_minus_flux_relative": 0.03742111599016851,
+              "convective_total_enthalpy_mesh_W": -294.6853917868509,
+              "T_massweighted_K": 361.4212887720308,
+              "Tt_abs_massweighted_K": 399.2663245632723,
+              "Pt_abs_massweighted_Pa": 233177.40559380854,
+              "Pt_absolute_fluxweighted_Pa": 246567.45206866597,
+              "Tt_absolute_fluxweighted_K": 405.1416936300514,
+              "EOS_observed_R_massweighted_J_kgK": 287.0002571045467,
+              "speed_massweighted_m_s": 273.1871047109246,
+              "Ux_massweighted_m_s": 5.112982822630751e-05,
+              "Mach_abs_massweighted": 0.7180602964118716
+            },
+            "outlet": {
+              "face_count": 10,
+              "area_mesh_m2": 0.0005967989484627782,
+              "average_definition": "signed conserved-phi-weighted local absolute totals; backflow separately reported",
+              "reverse_flow_face_count": 7,
+              "reverse_flux_fraction_of_absolute_flux": 0.7150503280590869,
+              "signed_mass_mesh_kg_s": -0.05458685860879,
+              "signed_mass_round360_kg_s": -3.935246687861593,
+              "signed_primitive_mass_mesh_kg_s": -0.054678016841195116,
+              "primitive_minus_flux_relative": 0.001669966631683728,
+              "convective_total_enthalpy_mesh_W": -17884.894903671724,
+              "T_massweighted_K": 319.7273638105208,
+              "Tt_abs_massweighted_K": 326.0109810417063,
+              "Pt_abs_massweighted_Pa": 198709.40854219525,
+              "Pt_absolute_fluxweighted_Pa": 218999.87451785928,
+              "Tt_absolute_fluxweighted_K": 429.5619133105346,
+              "EOS_observed_R_massweighted_J_kgK": 287.0002571032062,
+              "speed_massweighted_m_s": 127.51431467994021,
+              "Ux_massweighted_m_s": -392.7423216431636,
+              "Mach_abs_massweighted": 0.3727542859695951
+            }
+          },
+          "relative_mass_imbalance": -75.32899115019822,
+          "relative_convective_total_enthalpy_imbalance": -61.69148794660327,
+          "source_sha256": {
+            "constant/polyMesh/boundary": "84824f7241ad497a91065c0361a6e07a39ff481e4adfe0ddb162535e2de1a95e",
+            "constant/polyMesh/points": "54240ec397949c581fcb9097a9b7ddc619e477849ca16e4205c1d573404683ac",
+            "constant/polyMesh/faces": "aa5f3830a1dfc3eacf9129bc014e70f84b848054a7022dbc3e5f590cb03b7157",
+            "constant/polyMesh/owner": "2e822e543e482133a0317d9ec3ea41cde819cedd47093f972c1da42b40f37e0a",
+            "2.80179880297e-05/phi": "c59b799e4db0270c5f04254a3ecf7817bf83ee30443d225bb3ad83d769a26001",
+            "2.80179880297e-05/p": "3dd8a1a920c6c3c8b251a40ec23cd80d8ef4399ca33689fef198f0649837fbf9",
+            "2.80179880297e-05/T": "5234ef407332cee216cf74cf5b0a7c8bb11428437527092e874dac7ca3dc08d2",
+            "2.80179880297e-05/U": "0735dd05606bd6a34a8432940976a887cf7b73a933fddb23913e032be3b1531e",
+            "2.80179880297e-05/rho": "8a08148de9477f0efc357576623bdf3571ebfc8e3c910a7a4453182b45ebf027"
+          },
+          "round360_scale": 72.09146648398465,
+          "screening": {
+            "mass_balance": "SNAPSHOT_DIAGNOSTIC_ONLY_FOR_TRANSIENT",
+            "convective_enthalpy_balance": "SNAPSHOT_DIAGNOSTIC_ONLY_FOR_TRANSIENT",
+            "primitive_flux_consistency": "PASS",
+            "torque_or_rotating_core": "INSUFFICIENT: stationary S2-to-S3 region has no rotor/shaft wall torque",
+            "physical_or_bench_validation": "INSUFFICIENT"
+          },
+          "storage": {
+            "gas_mass_mesh_kg": 8.356748982734642e-05,
+            "meanflow_total_internal_plus_kinetic_energy_mesh_J": 25.189299499818077
+          }
+        },
+        {
+          "case": "/workspace/rocket-planer/Turbojet/C5_Integrated_Core/04_diffuser/cfd/cases/performance_candidate/100x10",
+          "time": "2.99980578551e-05",
+          "cp_J_kgK": 1005.0,
+          "R_J_kgK": 287.0,
+          "boundary": {
+            "inlet": {
+              "face_count": 10,
+              "area_mesh_m2": 4.187461187075983e-05,
+              "average_definition": "signed conserved-phi-weighted local absolute totals; backflow separately reported",
+              "reverse_flow_face_count": 4,
+              "reverse_flux_fraction_of_absolute_flux": 0.4993350625685849,
+              "signed_mass_mesh_kg_s": -1.2267670437999886e-06,
+              "signed_mass_round360_kg_s": -8.84394352217638e-05,
+              "signed_primitive_mass_mesh_kg_s": -1.4930718676341489e-05,
+              "primitive_minus_flux_relative": 11.170785604162175,
+              "convective_total_enthalpy_mesh_W": 15.785996936715085,
+              "T_massweighted_K": -19829.120301067607,
+              "Tt_abs_massweighted_K": -12803.946534027862,
+              "Pt_abs_massweighted_Pa": -21172049.570911568,
+              "Pt_absolute_fluxweighted_Pa": 296044.1951604039,
+              "Tt_absolute_fluxweighted_K": 420.07455925609145,
+              "EOS_observed_R_massweighted_J_kgK": 287.00025711371137,
+              "speed_massweighted_m_s": 27845.74958879769,
+              "Ux_massweighted_m_s": 0.16787143594503265,
+              "Mach_abs_massweighted": 92.28731602806259
+            },
+            "outlet": {
+              "face_count": 10,
+              "area_mesh_m2": 0.0005967989484627782,
+              "average_definition": "signed conserved-phi-weighted local absolute totals; backflow separately reported",
+              "reverse_flow_face_count": 7,
+              "reverse_flux_fraction_of_absolute_flux": 0.7151577009274067,
+              "signed_mass_mesh_kg_s": -0.0559718245439,
+              "signed_mass_round360_kg_s": -4.035090913154036,
+              "signed_primitive_mass_mesh_kg_s": -0.056054213374316354,
+              "primitive_minus_flux_relative": 0.0014719697113274588,
+              "convective_total_enthalpy_mesh_W": -17827.448643535696,
+              "T_massweighted_K": 310.6625705436855,
+              "Tt_abs_massweighted_K": 316.92293423947314,
+              "Pt_abs_massweighted_Pa": 200541.6456887252,
+              "Pt_absolute_fluxweighted_Pa": 221481.2551350373,
+              "Tt_absolute_fluxweighted_K": 435.1657265472482,
+              "EOS_observed_R_massweighted_J_kgK": 287.00025710214095,
+              "speed_massweighted_m_s": 129.63802971748962,
+              "Ux_massweighted_m_s": -406.3109566812518,
+              "Mach_abs_massweighted": 0.38616895374629406
+            }
+          },
+          "relative_mass_imbalance": -45626.471296101765,
+          "relative_convective_total_enthalpy_imbalance": -1128.320417012916,
+          "source_sha256": {
+            "constant/polyMesh/boundary": "84824f7241ad497a91065c0361a6e07a39ff481e4adfe0ddb162535e2de1a95e",
+            "constant/polyMesh/points": "54240ec397949c581fcb9097a9b7ddc619e477849ca16e4205c1d573404683ac",
+            "constant/polyMesh/faces": "aa5f3830a1dfc3eacf9129bc014e70f84b848054a7022dbc3e5f590cb03b7157",
+            "constant/polyMesh/owner": "2e822e543e482133a0317d9ec3ea41cde819cedd47093f972c1da42b40f37e0a",
+            "2.99980578551e-05/phi": "7dc43b19a8e1fbbcdbac2269f29d83751a3f9da6da91696b00d89141f743be68",
+            "2.99980578551e-05/p": "678923066d67d44ce076cd162f78d9b9c7ff30c04f4f02227fc7ec53350c8117",
+            "2.99980578551e-05/T": "adbee5b643044330a9ceb9a34193eeb2322b7989a2792a1ee0a68cc9b279c6a6",
+            "2.99980578551e-05/U": "4f210c5ec73906d5e184da6cdf3252a68b91d58176d830da8b11a2a5738ae5d5",
+            "2.99980578551e-05/rho": "e3c6d22bf8558dbfa2c5a9cbab4f56c13455e1cf4970ef78da2f48d517645783"
+          },
+          "round360_scale": 72.09146648398465,
+          "screening": {
+            "mass_balance": "SNAPSHOT_DIAGNOSTIC_ONLY_FOR_TRANSIENT",
+            "convective_enthalpy_balance": "SNAPSHOT_DIAGNOSTIC_ONLY_FOR_TRANSIENT",
+            "primitive_flux_consistency": "PASS",
+            "torque_or_rotating_core": "INSUFFICIENT: stationary S2-to-S3 region has no rotor/shaft wall torque",
+            "physical_or_bench_validation": "INSUFFICIENT"
+          },
+          "storage": {
+            "gas_mass_mesh_kg": 8.367758078170888e-05,
+            "meanflow_total_internal_plus_kinetic_energy_mesh_J": 25.38974234419632
+          }
+        },
+        {
+          "case": "/workspace/rocket-planer/Turbojet/C5_Integrated_Core/04_diffuser/cfd/cases/performance_candidate/100x10",
+          "time": "3.19781276805e-05",
+          "cp_J_kgK": 1005.0,
+          "R_J_kgK": 287.0,
+          "boundary": {
+            "inlet": {
+              "face_count": 10,
+              "area_mesh_m2": 4.187461187075983e-05,
+              "average_definition": "signed conserved-phi-weighted local absolute totals; backflow separately reported",
+              "reverse_flow_face_count": 4,
+              "reverse_flux_fraction_of_absolute_flux": 0.7596916399965337,
+              "signed_mass_mesh_kg_s": 0.00047589084018528004,
+              "signed_mass_round360_kg_s": 0.03430766855525241,
+              "signed_primitive_mass_mesh_kg_s": 0.00042628241033265164,
+              "primitive_minus_flux_relative": -0.10424329628474083,
+              "convective_total_enthalpy_mesh_W": 208.13833769439825,
+              "T_massweighted_K": 424.66875503538256,
+              "Tt_abs_massweighted_K": 435.1897664092119,
+              "Pt_abs_massweighted_Pa": 305685.93652465363,
+              "Pt_absolute_fluxweighted_Pa": 275214.3627603741,
+              "Tt_absolute_fluxweighted_K": 419.4839237830612,
+              "EOS_observed_R_massweighted_J_kgK": 287.0002571033058,
+              "speed_massweighted_m_s": 140.65004754634816,
+              "Ux_massweighted_m_s": 1.2613214763052095e-05,
+              "Mach_abs_massweighted": 0.3262707770783806
+            },
+            "outlet": {
+              "face_count": 10,
+              "area_mesh_m2": 0.0005967989484627782,
+              "average_definition": "signed conserved-phi-weighted local absolute totals; backflow separately reported",
+              "reverse_flow_face_count": 7,
+              "reverse_flux_fraction_of_absolute_flux": 0.7161769011496232,
+              "signed_mass_mesh_kg_s": -0.057389982118380006,
+              "signed_mass_round360_kg_s": -4.1373279724036705,
+              "signed_primitive_mass_mesh_kg_s": -0.05745287020182234,
+              "primitive_minus_flux_relative": 0.0010958024575196124,
+              "convective_total_enthalpy_mesh_W": -17755.25351114292,
+              "T_massweighted_K": 301.57824892265506,
+              "Tt_abs_massweighted_K": 307.83977036476585,
+              "Pt_abs_massweighted_Pa": 202614.24560438172,
+              "Pt_absolute_fluxweighted_Pa": 224011.6464494812,
+              "Tt_absolute_fluxweighted_K": 440.97839304760447,
+              "EOS_observed_R_massweighted_J_kgK": 287.0002571028906,
+              "speed_massweighted_m_s": 131.85326946210782,
+              "Ux_massweighted_m_s": -417.5741247691838,
+              "Mach_abs_massweighted": 0.40000111311151154
+            }
+          },
+          "relative_mass_imbalance": -119.59484501957672,
+          "relative_convective_total_enthalpy_imbalance": -84.30506060451148,
+          "source_sha256": {
+            "constant/polyMesh/boundary": "84824f7241ad497a91065c0361a6e07a39ff481e4adfe0ddb162535e2de1a95e",
+            "constant/polyMesh/points": "54240ec397949c581fcb9097a9b7ddc619e477849ca16e4205c1d573404683ac",
+            "constant/polyMesh/faces": "aa5f3830a1dfc3eacf9129bc014e70f84b848054a7022dbc3e5f590cb03b7157",
+            "constant/polyMesh/owner": "2e822e543e482133a0317d9ec3ea41cde819cedd47093f972c1da42b40f37e0a",
+            "3.19781276805e-05/phi": "f36aa9af62fbc56b9bcfdcf2064695d4a52a895f5d443658a6cc6e12b59e5aea",
+            "3.19781276805e-05/p": "09f9a954d60217bd11537eb86c4b02390f5d8398bbfef48babc6e96e6667f9b3",
+            "3.19781276805e-05/T": "449e2e3a662f3b665fb544e3818186bc0f9aaef46fba3af3bc79886964e9ec28",
+            "3.19781276805e-05/U": "a504006f6d17106d6189f84cd4b44213669d333662033ab44439cc74e4b8dbd5",
+            "3.19781276805e-05/rho": "0830056794c720a34315900056ab4a5cef9f3660bbd46be91e0441f06904f57b"
+          },
+          "round360_scale": 72.09146648398465,
+          "screening": {
+            "mass_balance": "SNAPSHOT_DIAGNOSTIC_ONLY_FOR_TRANSIENT",
+            "convective_enthalpy_balance": "SNAPSHOT_DIAGNOSTIC_ONLY_FOR_TRANSIENT",
+            "primitive_flux_consistency": "PASS",
+            "torque_or_rotating_core": "INSUFFICIENT: stationary S2-to-S3 region has no rotor/shaft wall torque",
+            "physical_or_bench_validation": "INSUFFICIENT"
+          },
+          "storage": {
+            "gas_mass_mesh_kg": 8.378938284679953e-05,
+            "meanflow_total_internal_plus_kinetic_energy_mesh_J": 25.614896979906682
+          }
+        }
+      ],
+      "mesh": {
+        "cells": 1000,
+        "min_cell_volume_m3": 1.6840056806630052e-09,
+        "sum_mesh_volume_m3": 5.046057214366276e-05,
+        "round360_volume_m3": 0.003637776645457553
+      },
+      "finite_write_interval_diagnostic": {
+        "dt_s": 1.9800698254000003e-06,
+        "dM_dt_kg_s": 0.05646369822744402,
+        "endpoint_trapezoid_net_mass_flux_kg_s": -0.056443571294569256,
+        "approx_mass_residual_kg_s": 2.01269328747658e-05,
+        "dE_dt_W": 113710.45244067413,
+        "endpoint_trapezoid_net_convective_enthalpy_W": -17679.38891002375,
+        "approx_energy_residual_W": 96031.06353065037,
+        "limit": "Only stored endpoints; not exact stepwise temporal balance. Does not include decomposed turbulent/viscous/conductive wall fluxes. Not a steady energy or temporal convergence certificate."
+      },
+      "last_two_write_outlet_mass_relative_change": -0.024710890683930394,
+      "numerical_status": "FAIL",
+      "reason": "Failed solver fields are diagnostic only",
+      "GCI_status": "INSUFFICIENT: no automatic GCI from short/transient/failed snapshots"
+    },
+    {
+      "case": "/workspace/rocket-planer/Turbojet/C5_Integrated_Core/04_diffuser/cfd/cases/performance_candidate/150x15",
+      "metadata_sha256": "d6d635d62bd79d36d49a69dff4afcd4d250afa95620972d6d134133894e5fba2",
+      "shared_sha256_claim": "4efaf0a9392704611e7d11cc54700beeff8bbe1e4c341bf5e0fe0059f56ce2da",
+      "scope": "stationary axisymmetric physical S2->S3 subregion, no resolved rotor/combustion/vane/fuelpipe; D restriction connected by reduced-order network only",
+      "solver_logs_sha256": {
+        "log.rhoPimpleFoam": "af13b7175ec0a89a689cfd66323cce06d0366d0e2a21ca461e39335cb35c755e"
+      },
+      "solver_ended": false,
+      "solver_failed": true,
+      "raw_times": [
+        "1.99001116932e-06",
+        "4.01160981751e-06",
+        "6.00162098683e-06",
+        "7.99163215614e-06",
+        "1.00132308043e-05",
+        "1.20032419737e-05",
+        "1.3993253143e-05",
+        "1.60148517912e-05",
+        "1.80048629605e-05",
+        "1.99948741298e-05"
+      ],
+      "snapshots": [
+        {
+          "case": "/workspace/rocket-planer/Turbojet/C5_Integrated_Core/04_diffuser/cfd/cases/performance_candidate/150x15",
+          "time": "1.60148517912e-05",
+          "cp_J_kgK": 1005.0,
+          "R_J_kgK": 287.0,
+          "boundary": {
+            "inlet": {
+              "face_count": 15,
+              "area_mesh_m2": 4.187461187075961e-05,
+              "average_definition": "signed conserved-phi-weighted local absolute totals; backflow separately reported",
+              "reverse_flow_face_count": 0,
+              "reverse_flux_fraction_of_absolute_flux": 0.0,
+              "signed_mass_mesh_kg_s": -0.00433202855389099,
+              "signed_mass_round360_kg_s": -0.3123022913004968,
+              "signed_primitive_mass_mesh_kg_s": -0.004342751092161056,
+              "primitive_minus_flux_relative": 0.0024751771916264875,
+              "convective_total_enthalpy_mesh_W": -1752.4113747473632,
+              "T_massweighted_K": 359.3969320927753,
+              "Tt_abs_massweighted_K": 402.5118690942634,
+              "Pt_abs_massweighted_Pa": 242671.28158725484,
+              "Pt_absolute_fluxweighted_Pa": 242671.28158725484,
+              "Tt_absolute_fluxweighted_K": 402.5118690942634,
+              "EOS_observed_R_massweighted_J_kgK": 287.00025710346245,
+              "speed_massweighted_m_s": 294.28926383523554,
+              "Ux_massweighted_m_s": 8.4282096688713e-18,
+              "Mach_abs_massweighted": 0.7745851117114992
+            },
+            "outlet": {
+              "face_count": 15,
+              "area_mesh_m2": 0.0005967989484626863,
+              "average_definition": "signed conserved-phi-weighted local absolute totals; backflow separately reported",
+              "reverse_flow_face_count": 11,
+              "reverse_flux_fraction_of_absolute_flux": 0.722405258464906,
+              "signed_mass_mesh_kg_s": -0.0525398345057432,
+              "signed_mass_round360_kg_s": -3.7876737183448856,
+              "signed_primitive_mass_mesh_kg_s": -0.05261825377617335,
+              "primitive_minus_flux_relative": 0.0014925678995350022,
+              "convective_total_enthalpy_mesh_W": -18255.00670404164,
+              "T_massweighted_K": 338.3941694831373,
+              "Tt_abs_massweighted_K": 345.7221733955074,
+              "Pt_abs_massweighted_Pa": 197374.26429328392,
+              "Pt_absolute_fluxweighted_Pa": 214303.78076203365,
+              "Tt_absolute_fluxweighted_K": 418.98643950258094,
+              "EOS_observed_R_massweighted_J_kgK": 287.00025710256904,
+              "speed_massweighted_m_s": 129.40015440495563,
+              "Ux_massweighted_m_s": -357.71827572773697,
+              "Mach_abs_massweighted": 0.36182032729846947
+            }
+          },
+          "relative_mass_imbalance": -13.12822903915358,
+          "relative_convective_total_enthalpy_imbalance": -11.417078413836123,
+          "source_sha256": {
+            "constant/polyMesh/boundary": "fb6216342c0930f93a33c62056c627698a31d891a62196b5675224ed882ede82",
+            "constant/polyMesh/points": "914879198b55109aef200e2a02d80ab3cf2fbc7b0b22dc3471865756f3978931",
+            "constant/polyMesh/faces": "3c30efc949970e2f3353cea60513e8e477c29f6923bb05ff0619b089b6bc048e",
+            "constant/polyMesh/owner": "80a53e0375187c2ebc4f60d65fe8ba446df669ba362f55e27ac246ea8d0e3cd7",
+            "1.60148517912e-05/phi": "8de47b977605d1e5d5c12d6a0066cc6599749f94581bdcee55f74f2878bd0998",
+            "1.60148517912e-05/p": "6219fecd0e070269f494661a506deb77ac1a0b5a31b2ca5fdbb9065251f07ab8",
+            "1.60148517912e-05/T": "c0bdb26acd0190c9cdd4154fe450eb9c936e6ad26f2e84b440176b40e3ce1327",
+            "1.60148517912e-05/U": "73b214f4454e7b9ff52cc4b11013d348cfdf5b237396705a9d35b49f7293bfc3",
+            "1.60148517912e-05/rho": "83dcb8577630f7982bc23235549892e1b400f656e03282cdc8bd5609059fb58c"
+          },
+          "round360_scale": 72.09146648398465,
+          "screening": {
+            "mass_balance": "SNAPSHOT_DIAGNOSTIC_ONLY_FOR_TRANSIENT",
+            "convective_enthalpy_balance": "SNAPSHOT_DIAGNOSTIC_ONLY_FOR_TRANSIENT",
+            "primitive_flux_consistency": "PASS",
+            "torque_or_rotating_core": "INSUFFICIENT: stationary S2-to-S3 region has no rotor/shaft wall torque",
+            "physical_or_bench_validation": "INSUFFICIENT"
+          },
+          "storage": {
+            "gas_mass_mesh_kg": 8.302409384492473e-05,
+            "meanflow_total_internal_plus_kinetic_energy_mesh_J": 24.897446162902124
+          }
+        },
+        {
+          "case": "/workspace/rocket-planer/Turbojet/C5_Integrated_Core/04_diffuser/cfd/cases/performance_candidate/150x15",
+          "time": "1.80048629605e-05",
+          "cp_J_kgK": 1005.0,
+          "R_J_kgK": 287.0,
+          "boundary": {
+            "inlet": {
+              "face_count": 15,
+              "area_mesh_m2": 4.187461187075961e-05,
+              "average_definition": "signed conserved-phi-weighted local absolute totals; backflow separately reported",
+              "reverse_flow_face_count": 0,
+              "reverse_flux_fraction_of_absolute_flux": 0.0,
+              "signed_mass_mesh_kg_s": -0.00431407725785486,
+              "signed_mass_round360_kg_s": -0.31100815604396403,
+              "signed_primitive_mass_mesh_kg_s": -0.004330875141272268,
+              "primitive_minus_flux_relative": 0.003893737272975928,
+              "convective_total_enthalpy_mesh_W": -1745.1475096437846,
+              "T_massweighted_K": 358.9205122566959,
+              "Tt_abs_massweighted_K": 402.5113784328939,
+              "Pt_abs_massweighted_Pa": 242744.55416394482,
+              "Pt_absolute_fluxweighted_Pa": 242744.55416394482,
+              "Tt_absolute_fluxweighted_K": 402.5113784328939,
+              "EOS_observed_R_massweighted_J_kgK": 287.0002571036051,
+              "speed_massweighted_m_s": 295.934808315214,
+              "Ux_massweighted_m_s": -6.963898200442005e-16,
+              "Mach_abs_massweighted": 0.7794138151189287
+            },
+            "outlet": {
+              "face_count": 15,
+              "area_mesh_m2": 0.0005967989484626863,
+              "average_definition": "signed conserved-phi-weighted local absolute totals; backflow separately reported",
+              "reverse_flow_face_count": 11,
+              "reverse_flux_fraction_of_absolute_flux": 0.7195621976785699,
+              "signed_mass_mesh_kg_s": -0.0543967176648827,
+              "signed_mass_round360_kg_s": -3.921539148376667,
+              "signed_primitive_mass_mesh_kg_s": -0.054483774637709016,
+              "primitive_minus_flux_relative": 0.001600408564403466,
+              "convective_total_enthalpy_mesh_W": -18216.185598876993,
+              "T_massweighted_K": 325.98195368491196,
+              "Tt_abs_massweighted_K": 333.2105058524387,
+              "Pt_abs_massweighted_Pa": 199342.90354350297,
+              "Pt_absolute_fluxweighted_Pa": 217761.43336531677,
+              "Tt_absolute_fluxweighted_K": 426.4957748500633,
+              "EOS_observed_R_massweighted_J_kgK": 287.00025710277407,
+              "speed_massweighted_m_s": 131.96999101823508,
+              "Ux_massweighted_m_s": -382.9705294101671,
+              "Mach_abs_massweighted": 0.37883467049805003
+            }
+          },
+          "relative_mass_imbalance": -13.609119960900058,
+          "relative_convective_total_enthalpy_imbalance": -11.438192472678278,
+          "source_sha256": {
+            "constant/polyMesh/boundary": "fb6216342c0930f93a33c62056c627698a31d891a62196b5675224ed882ede82",
+            "constant/polyMesh/points": "914879198b55109aef200e2a02d80ab3cf2fbc7b0b22dc3471865756f3978931",
+            "constant/polyMesh/faces": "3c30efc949970e2f3353cea60513e8e477c29f6923bb05ff0619b089b6bc048e",
+            "constant/polyMesh/owner": "80a53e0375187c2ebc4f60d65fe8ba446df669ba362f55e27ac246ea8d0e3cd7",
+            "1.80048629605e-05/phi": "4b072fd75a0921b622840617a24f703c4534dd9f692e24198bde0575e86422bf",
+            "1.80048629605e-05/p": "c882e8bf85dad57e94dfe6c1e6bdc393bb898bbeaa83353ed93dbcc84e520132",
+            "1.80048629605e-05/T": "489a343e199ae5c9ed536ece676c558446237fb26982f2a1202f5d378110ecd7",
+            "1.80048629605e-05/U": "60da152a31b61c689883c28bb9545eaed854c28b0a251289dbd47eb6a086f516",
+            "1.80048629605e-05/rho": "9d490c595baf23ce9d551a699bdec3488489676019e729073065067b43cfebaa"
+          },
+          "round360_scale": 72.09146648398465,
+          "screening": {
+            "mass_balance": "SNAPSHOT_DIAGNOSTIC_ONLY_FOR_TRANSIENT",
+            "convective_enthalpy_balance": "SNAPSHOT_DIAGNOSTIC_ONLY_FOR_TRANSIENT",
+            "primitive_flux_consistency": "PASS",
+            "torque_or_rotating_core": "INSUFFICIENT: stationary S2-to-S3 region has no rotor/shaft wall torque",
+            "physical_or_bench_validation": "INSUFFICIENT"
+          },
+          "storage": {
+            "gas_mass_mesh_kg": 8.313900693070931e-05,
+            "meanflow_total_internal_plus_kinetic_energy_mesh_J": 24.918048607717836
+          }
+        },
+        {
+          "case": "/workspace/rocket-planer/Turbojet/C5_Integrated_Core/04_diffuser/cfd/cases/performance_candidate/150x15",
+          "time": "1.99948741298e-05",
+          "cp_J_kgK": 1005.0,
+          "R_J_kgK": 287.0,
+          "boundary": {
+            "inlet": {
+              "face_count": 15,
+              "area_mesh_m2": 4.187461187075961e-05,
+              "average_definition": "signed conserved-phi-weighted local absolute totals; backflow separately reported",
+              "reverse_flow_face_count": 0,
+              "reverse_flux_fraction_of_absolute_flux": 0.0,
+              "signed_mass_mesh_kg_s": -0.004131915342622034,
+              "signed_mass_round360_kg_s": -0.2978758364372983,
+              "signed_primitive_mass_mesh_kg_s": -0.004154897906400732,
+              "primitive_minus_flux_relative": 0.0055622058713606926,
+              "convective_total_enthalpy_mesh_W": -1671.4562498622133,
+              "T_massweighted_K": 359.1425434600815,
+              "Tt_abs_massweighted_K": 402.5107992825389,
+              "Pt_abs_massweighted_Pa": 241564.61696284715,
+              "Pt_absolute_fluxweighted_Pa": 241564.61696284715,
+              "Tt_absolute_fluxweighted_K": 402.5107992825389,
+              "EOS_observed_R_massweighted_J_kgK": 287.0002571034304,
+              "speed_massweighted_m_s": 295.20351577088394,
+              "Ux_massweighted_m_s": -9.509332776736037e-16,
+              "Mach_abs_massweighted": 0.7772246138020152
+            },
+            "outlet": {
+              "face_count": 15,
+              "area_mesh_m2": 0.0005967989484626863,
+              "average_definition": "signed conserved-phi-weighted local absolute totals; backflow separately reported",
+              "reverse_flow_face_count": 11,
+              "reverse_flux_fraction_of_absolute_flux": 0.7196681658024703,
+              "signed_mass_mesh_kg_s": -0.0566023495033138,
+              "signed_mass_round360_kg_s": -4.0805463821329315,
+              "signed_primitive_mass_mesh_kg_s": -0.05667959715704668,
+              "primitive_minus_flux_relative": 0.0013647428845398046,
+              "convective_total_enthalpy_mesh_W": -18223.23516742294,
+              "T_massweighted_K": 313.01818431654414,
+              "Tt_abs_massweighted_K": 320.3501703552411,
+              "Pt_abs_massweighted_Pa": 202164.6960565758,
+              "Pt_absolute_fluxweighted_Pa": 221516.55142249202,
+              "Tt_absolute_fluxweighted_K": 434.72392192165927,
+              "EOS_observed_R_massweighted_J_kgK": 287.00025710278703,
+              "speed_massweighted_m_s": 135.56661325400046,
+              "Ux_massweighted_m_s": -403.6194832177178,
+              "Mach_abs_massweighted": 0.39936475508608693
+            }
+          },
+          "relative_mass_imbalance": -14.698816362339853,
+          "relative_convective_total_enthalpy_imbalance": -11.902609726653136,
+          "source_sha256": {
+            "constant/polyMesh/boundary": "fb6216342c0930f93a33c62056c627698a31d891a62196b5675224ed882ede82",
+            "constant/polyMesh/points": "914879198b55109aef200e2a02d80ab3cf2fbc7b0b22dc3471865756f3978931",
+            "constant/polyMesh/faces": "3c30efc949970e2f3353cea60513e8e477c29f6923bb05ff0619b089b6bc048e",
+            "constant/polyMesh/owner": "80a53e0375187c2ebc4f60d65fe8ba446df669ba362f55e27ac246ea8d0e3cd7",
+            "1.99948741298e-05/phi": "b60b9cd525c18d141e1fdd4d7c539611543503b8087709995dec3e3ce6c2e0c9",
+            "1.99948741298e-05/p": "f3d3c9965cf24aac21b74ed263ec46046058ebf9247c4948def569f94538df6d",
+            "1.99948741298e-05/T": "ccba1e468fc8bb74b0875d2e8b1a4f4397cbc432ba5b611dc6afe151f6a72718",
+            "1.99948741298e-05/U": "407dc665b2d1547d8cb7cfc07af32e172434ee94d202f6175a389d68fcb3b753",
+            "1.99948741298e-05/rho": "28ecd4c6742e863a947bfb5c553b1e730465f891fda7db0aff8b48574f6d9fc8"
+          },
+          "round360_scale": 72.09146648398465,
+          "screening": {
+            "mass_balance": "SNAPSHOT_DIAGNOSTIC_ONLY_FOR_TRANSIENT",
+            "convective_enthalpy_balance": "SNAPSHOT_DIAGNOSTIC_ONLY_FOR_TRANSIENT",
+            "primitive_flux_consistency": "PASS",
+            "torque_or_rotating_core": "INSUFFICIENT: stationary S2-to-S3 region has no rotor/shaft wall torque",
+            "physical_or_bench_validation": "INSUFFICIENT"
+          },
+          "storage": {
+            "gas_mass_mesh_kg": 8.325784394386227e-05,
+            "meanflow_total_internal_plus_kinetic_energy_mesh_J": 24.939097438894922
+          }
+        }
+      ],
+      "mesh": {
+        "cells": 2250,
+        "min_cell_volume_m3": 7.254364715965298e-10,
+        "sum_mesh_volume_m3": 5.046057214367651e-05,
+        "round360_volume_m3": 0.0036377766454585444
+      },
+      "finite_write_interval_diagnostic": {
+        "dt_s": 1.9900111692999985e-06,
+        "dM_dt_kg_s": 0.059716756863613,
+        "endpoint_trapezoid_net_mass_flux_kg_s": -0.0597225298843367,
+        "approx_mass_residual_kg_s": -5.773020723694178e-06,
+        "dE_dt_W": 10577.242732004743,
+        "endpoint_trapezoid_net_convective_enthalpy_W": -19928.012262902965,
+        "approx_energy_residual_W": -9350.769530898222,
+        "limit": "Only stored endpoints; not exact stepwise temporal balance. Does not include decomposed turbulent/viscous/conductive wall fluxes. Not a steady energy or temporal convergence certificate."
+      },
+      "last_two_write_outlet_mass_relative_change": -0.03896714284452037,
+      "numerical_status": "FAIL",
+      "reason": "Failed solver fields are diagnostic only",
+      "GCI_status": "INSUFFICIENT: no automatic GCI from short/transient/failed snapshots"
+    },
+    {
+      "case": "/workspace/rocket-planer/Turbojet/C5_Integrated_Core/04_diffuser/cfd/cases/performance_candidate/225x22",
+      "metadata_sha256": "6ff26f4f5d82c0799f4a27efcff7dd940c60589fda4516400042688f5c542d60",
+      "shared_sha256_claim": "4efaf0a9392704611e7d11cc54700beeff8bbe1e4c341bf5e0fe0059f56ce2da",
+      "scope": "stationary axisymmetric physical S2->S3 subregion, no resolved rotor/combustion/vane/fuelpipe; D restriction connected by reduced-order network only",
+      "solver_logs_sha256": {
+        "log.rhoPimpleFoam": "ae56e7abc9e41107fb42b7d3f747d1bb3561179fe732cdc699070665a707ff6f"
+      },
+      "solver_ended": false,
+      "solver_failed": true,
+      "raw_times": [
+        "2.00132457162e-06",
+        "4.00264914325e-06",
+        "6.00397371487e-06",
+        "8.0052982865e-06",
+        "1.00066228581e-05",
+        "1.20079474297e-05",
+        "1.40092720014e-05"
+      ],
+      "snapshots": [
+        {
+          "case": "/workspace/rocket-planer/Turbojet/C5_Integrated_Core/04_diffuser/cfd/cases/performance_candidate/225x22",
+          "time": "1.00066228581e-05",
+          "cp_J_kgK": 1005.0,
+          "R_J_kgK": 287.0,
+          "boundary": {
+            "inlet": {
+              "face_count": 22,
+              "area_mesh_m2": 4.1874611870759665e-05,
+              "average_definition": "signed conserved-phi-weighted local absolute totals; backflow separately reported",
+              "reverse_flow_face_count": 0,
+              "reverse_flux_fraction_of_absolute_flux": 0.0,
+              "signed_mass_mesh_kg_s": -0.00343601369698855,
+              "signed_mass_round360_kg_s": -0.24770726627496223,
+              "signed_primitive_mass_mesh_kg_s": -0.003438863653006793,
+              "primitive_minus_flux_relative": 0.0008294367454764195,
+              "convective_total_enthalpy_mesh_W": -1389.951675651521,
+              "T_massweighted_K": 363.3053735719858,
+              "Tt_abs_massweighted_K": 402.5119266543488,
+              "Pt_abs_massweighted_Pa": 240412.38625586857,
+              "Pt_absolute_fluxweighted_Pa": 240412.38625586857,
+              "Tt_absolute_fluxweighted_K": 402.5119266543488,
+              "EOS_observed_R_massweighted_J_kgK": 287.00025710351923,
+              "speed_massweighted_m_s": 280.3560082585324,
+              "Ux_massweighted_m_s": -2.8924381259566694e-15,
+              "Mach_abs_massweighted": 0.7341118383411217
+            },
+            "outlet": {
+              "face_count": 22,
+              "area_mesh_m2": 0.000596798948462316,
+              "average_definition": "signed conserved-phi-weighted local absolute totals; backflow separately reported",
+              "reverse_flow_face_count": 15,
+              "reverse_flux_fraction_of_absolute_flux": 0.7184032097358377,
+              "signed_mass_mesh_kg_s": -0.055790439091954996,
+              "signed_mass_round360_kg_s": -4.02201456992446,
+              "signed_primitive_mass_mesh_kg_s": -0.05591111541754268,
+              "primitive_minus_flux_relative": 0.0021630287832792305,
+              "convective_total_enthalpy_mesh_W": -18264.176859220504,
+              "T_massweighted_K": 318.5998529459006,
+              "Tt_abs_massweighted_K": 325.74237814705947,
+              "Pt_abs_massweighted_Pa": 200672.47600390264,
+              "Pt_absolute_fluxweighted_Pa": 219944.1538874754,
+              "Tt_absolute_fluxweighted_K": 431.0334797881628,
+              "EOS_observed_R_massweighted_J_kgK": 287.0002571027403,
+              "speed_massweighted_m_s": 132.8745834382412,
+              "Ux_massweighted_m_s": -396.0521992383873,
+              "Mach_abs_massweighted": 0.38758417008334295
+            }
+          },
+          "relative_mass_imbalance": -17.23696644191256,
+          "relative_convective_total_enthalpy_imbalance": -14.140152409010492,
+          "source_sha256": {
+            "constant/polyMesh/boundary": "e9f98a40173d6d83505aa336e3d41a4268fc30cf028efa99e101d5cca26b8649",
+            "constant/polyMesh/points": "c58d765e90b7a65a2968e61d533509102d49ee03064dab866d59a005527f7376",
+            "constant/polyMesh/faces": "0aad6f1b13121053f717a40bea46b2bbb51b9f33046cbb13227cd42a3aa09bcf",
+            "constant/polyMesh/owner": "e3d62130b1ab1217f90a253e09e276bae5a0f4ce999c6b796426dceaba9e5739",
+            "1.00066228581e-05/phi": "5e5398cbb95800a2243795d3567b0550790a6728435039ac512f4380128c590a",
+            "1.00066228581e-05/p": "7ee0729102058c565dd695168fbaf504e948bb4e60b12e7c8f08cda14993f5ac",
+            "1.00066228581e-05/T": "1412974fb786e027edf6cea6147c55c1b06378df16bcbfca3b92ee9d1c7add1a",
+            "1.00066228581e-05/U": "e00f3ded47601c618bcfe7bd2629d9f89a679f8ee1209ebffdc80ed37ab10c2d",
+            "1.00066228581e-05/rho": "7e442a6ae6b4e96ffd784de0524be0cb02fdebeab3e74222f371d232024dd192"
+          },
+          "round360_scale": 72.09146648398465,
+          "screening": {
+            "mass_balance": "SNAPSHOT_DIAGNOSTIC_ONLY_FOR_TRANSIENT",
+            "convective_enthalpy_balance": "SNAPSHOT_DIAGNOSTIC_ONLY_FOR_TRANSIENT",
+            "primitive_flux_consistency": "PASS",
+            "torque_or_rotating_core": "INSUFFICIENT: stationary S2-to-S3 region has no rotor/shaft wall torque",
+            "physical_or_bench_validation": "INSUFFICIENT"
+          },
+          "storage": {
+            "gas_mass_mesh_kg": 8.280455543504301e-05,
+            "meanflow_total_internal_plus_kinetic_energy_mesh_J": 24.776671265724833
+          }
+        },
+        {
+          "case": "/workspace/rocket-planer/Turbojet/C5_Integrated_Core/04_diffuser/cfd/cases/performance_candidate/225x22",
+          "time": "1.20079474297e-05",
+          "cp_J_kgK": 1005.0,
+          "R_J_kgK": 287.0,
+          "boundary": {
+            "inlet": {
+              "face_count": 22,
+              "area_mesh_m2": 4.1874611870759665e-05,
+              "average_definition": "signed conserved-phi-weighted local absolute totals; backflow separately reported",
+              "reverse_flow_face_count": 0,
+              "reverse_flux_fraction_of_absolute_flux": 0.0,
+              "signed_mass_mesh_kg_s": -0.004080800626823,
+              "signed_mass_round360_kg_s": -0.2941909016164338,
+              "signed_primitive_mass_mesh_kg_s": -0.004088563504133186,
+              "primitive_minus_flux_relative": 0.0019022927165714965,
+              "convective_total_enthalpy_mesh_W": -1650.7846861193862,
+              "T_massweighted_K": 361.1095880366526,
+              "Tt_abs_massweighted_K": 402.512148274993,
+              "Pt_abs_massweighted_Pa": 241652.74599049808,
+              "Pt_absolute_fluxweighted_Pa": 241652.74599049808,
+              "Tt_absolute_fluxweighted_K": 402.512148274993,
+              "EOS_observed_R_massweighted_J_kgK": 287.00025710351565,
+              "speed_massweighted_m_s": 288.2475010474913,
+              "Ux_massweighted_m_s": -1.0887992785476726e-12,
+              "Mach_abs_massweighted": 0.7569791815245208
+            },
+            "outlet": {
+              "face_count": 22,
+              "area_mesh_m2": 0.000596798948462316,
+              "average_definition": "signed conserved-phi-weighted local absolute totals; backflow separately reported",
+              "reverse_flow_face_count": 15,
+              "reverse_flux_fraction_of_absolute_flux": 0.7232780811477361,
+              "signed_mass_mesh_kg_s": -0.060300375036479004,
+              "signed_mass_round360_kg_s": -4.347142465914031,
+              "signed_primitive_mass_mesh_kg_s": -0.060316467011425276,
+              "primitive_minus_flux_relative": 0.0002668635963962718,
+              "convective_total_enthalpy_mesh_W": -18326.82231773192,
+              "T_massweighted_K": 294.7480902372343,
+              "Tt_abs_massweighted_K": 302.41344413221225,
+              "Pt_abs_massweighted_Pa": 207425.97594871948,
+              "Pt_absolute_fluxweighted_Pa": 227309.65417843577,
+              "Tt_absolute_fluxweighted_K": 447.25301349629797,
+              "EOS_observed_R_massweighted_J_kgK": 287.00025710292545,
+              "speed_massweighted_m_s": 140.44168649738813,
+              "Ux_massweighted_m_s": -423.52188300409495,
+              "Mach_abs_massweighted": 0.4284591719287252
+            }
+          },
+          "relative_mass_imbalance": -15.776604041894663,
+          "relative_convective_total_enthalpy_imbalance": -12.101885346909809,
+          "source_sha256": {
+            "constant/polyMesh/boundary": "e9f98a40173d6d83505aa336e3d41a4268fc30cf028efa99e101d5cca26b8649",
+            "constant/polyMesh/points": "c58d765e90b7a65a2968e61d533509102d49ee03064dab866d59a005527f7376",
+            "constant/polyMesh/faces": "0aad6f1b13121053f717a40bea46b2bbb51b9f33046cbb13227cd42a3aa09bcf",
+            "constant/polyMesh/owner": "e3d62130b1ab1217f90a253e09e276bae5a0f4ce999c6b796426dceaba9e5739",
+            "1.20079474297e-05/phi": "8cd7d9b20e75aafd9c9e13a7a27506d8dc76737105f37a59953089eaaa011dbf",
+            "1.20079474297e-05/p": "b8fde54fc07b7c56ce5f37cc0c275007e6172aef303f25fc5b3957f456a3d657",
+            "1.20079474297e-05/T": "83337ceea45e596fb2b7a8b70dca4041b53aa55fa2214c6c3d0f1d453ed9ad5b",
+            "1.20079474297e-05/U": "83604e717ce1a3e8d49566e995eaa03eac0e71ec6d24c452349cea5811a149d7",
+            "1.20079474297e-05/rho": "8aa60818998b6a0cb23b3cb75b0bcde4835cbdf2f9c912ee851f26be4d57e60d"
+          },
+          "round360_scale": 72.09146648398465,
+          "screening": {
+            "mass_balance": "SNAPSHOT_DIAGNOSTIC_ONLY_FOR_TRANSIENT",
+            "convective_enthalpy_balance": "SNAPSHOT_DIAGNOSTIC_ONLY_FOR_TRANSIENT",
+            "primitive_flux_consistency": "PASS",
+            "torque_or_rotating_core": "INSUFFICIENT: stationary S2-to-S3 region has no rotor/shaft wall torque",
+            "physical_or_bench_validation": "INSUFFICIENT"
+          },
+          "storage": {
+            "gas_mass_mesh_kg": 8.292836461064336e-05,
+            "meanflow_total_internal_plus_kinetic_energy_mesh_J": 24.85472282701636
+          }
+        },
+        {
+          "case": "/workspace/rocket-planer/Turbojet/C5_Integrated_Core/04_diffuser/cfd/cases/performance_candidate/225x22",
+          "time": "1.40092720014e-05",
+          "cp_J_kgK": 1005.0,
+          "R_J_kgK": 287.0,
+          "boundary": {
+            "inlet": {
+              "face_count": 22,
+              "area_mesh_m2": 4.1874611870759665e-05,
+              "average_definition": "signed conserved-phi-weighted local absolute totals; backflow separately reported",
+              "reverse_flow_face_count": 0,
+              "reverse_flux_fraction_of_absolute_flux": 0.0,
+              "signed_mass_mesh_kg_s": -0.00455858937613236,
+              "signed_mass_round360_kg_s": -0.3286353932236945,
+              "signed_primitive_mass_mesh_kg_s": -0.004573914306221565,
+              "primitive_minus_flux_relative": 0.00336177023739892,
+              "convective_total_enthalpy_mesh_W": -1844.0618983777026,
+              "T_massweighted_K": 359.0236703654739,
+              "Tt_abs_massweighted_K": 402.5121171648746,
+              "Pt_abs_massweighted_Pa": 242293.7442448881,
+              "Pt_absolute_fluxweighted_Pa": 242293.7442448881,
+              "Tt_absolute_fluxweighted_K": 402.5121171648746,
+              "EOS_observed_R_massweighted_J_kgK": 287.0002571035398,
+              "speed_massweighted_m_s": 295.53059363454,
+              "Ux_massweighted_m_s": -1.7300915823042355e-12,
+              "Mach_abs_massweighted": 0.7782792904505355
+            },
+            "outlet": {
+              "face_count": 22,
+              "area_mesh_m2": 0.000596798948462316,
+              "average_definition": "signed conserved-phi-weighted local absolute totals; backflow separately reported",
+              "reverse_flow_face_count": 15,
+              "reverse_flux_fraction_of_absolute_flux": 0.7313535829393244,
+              "signed_mass_mesh_kg_s": -0.063050518443983,
+              "signed_mass_round360_kg_s": -4.545404337202257,
+              "signed_primitive_mass_mesh_kg_s": -0.06270858856982861,
+              "primitive_minus_flux_relative": -0.005423109636412904,
+              "convective_total_enthalpy_mesh_W": -17911.5412656347,
+              "T_massweighted_K": 274.2590668574913,
+              "Tt_abs_massweighted_K": 282.66903365542976,
+              "Pt_abs_massweighted_Pa": 215957.16653249724,
+              "Pt_absolute_fluxweighted_Pa": 234588.62914650512,
+              "Tt_absolute_fluxweighted_K": 462.8137755996143,
+              "EOS_observed_R_massweighted_J_kgK": 287.00025710229517,
+              "speed_massweighted_m_s": 144.50149342900872,
+              "Ux_massweighted_m_s": -431.5061395080193,
+              "Mach_abs_massweighted": 0.45778095689815573
+            }
+          },
+          "relative_mass_imbalance": -14.831146708255813,
+          "relative_convective_total_enthalpy_imbalance": -10.7130911285528,
+          "source_sha256": {
+            "constant/polyMesh/boundary": "e9f98a40173d6d83505aa336e3d41a4268fc30cf028efa99e101d5cca26b8649",
+            "constant/polyMesh/points": "c58d765e90b7a65a2968e61d533509102d49ee03064dab866d59a005527f7376",
+            "constant/polyMesh/faces": "0aad6f1b13121053f717a40bea46b2bbb51b9f33046cbb13227cd42a3aa09bcf",
+            "constant/polyMesh/owner": "e3d62130b1ab1217f90a253e09e276bae5a0f4ce999c6b796426dceaba9e5739",
+            "1.40092720014e-05/phi": "24ea181b7be5e895f07586674124de933e2a0f2b5a30bcea2373b58ff4bb7deb",
+            "1.40092720014e-05/p": "c3d562b07788ac9de6175af94f39f87056d63a3bac41e5a4bf8e22fdab53e145",
+            "1.40092720014e-05/T": "e4272cec8ced6495accbd011c7dedded77c3ed00d66b0375ebceb66a46ee0324",
+            "1.40092720014e-05/U": "bac9a9457e8dd0bc831b04cc126868bbe49bb494ff74eb38ad0a5487644503f1",
+            "1.40092720014e-05/rho": "fee9411c71254044369f41ccd0db0d1844e2c03ac95bc56587a5c4e4af03a4f6"
+          },
+          "round360_scale": 72.09146648398465,
+          "screening": {
+            "mass_balance": "SNAPSHOT_DIAGNOSTIC_ONLY_FOR_TRANSIENT",
+            "convective_enthalpy_balance": "SNAPSHOT_DIAGNOSTIC_ONLY_FOR_TRANSIENT",
+            "primitive_flux_consistency": "PASS",
+            "torque_or_rotating_core": "INSUFFICIENT: stationary S2-to-S3 region has no rotor/shaft wall torque",
+            "physical_or_bench_validation": "INSUFFICIENT"
+          },
+          "storage": {
+            "gas_mass_mesh_kg": 8.306114948930681e-05,
+            "meanflow_total_internal_plus_kinetic_energy_mesh_J": 24.942338056829026
+          }
+        }
+      ],
+      "mesh": {
+        "cells": 4950,
+        "min_cell_volume_m3": 3.635047413270149e-10,
+        "sum_mesh_volume_m3": 5.046057214367578e-05,
+        "round360_volume_m3": 0.0036377766454584915
+      },
+      "finite_write_interval_diagnostic": {
+        "dt_s": 2.0013245717e-06,
+        "dM_dt_kg_s": 0.06634849766055598,
+        "endpoint_trapezoid_net_mass_flux_kg_s": -0.06599514174170869,
+        "approx_mass_residual_kg_s": 0.00035335591884728956,
+        "dE_dt_W": 43778.62094514863,
+        "endpoint_trapezoid_net_convective_enthalpy_W": -19866.605083931856,
+        "approx_energy_residual_W": 23912.015861216772,
+        "limit": "Only stored endpoints; not exact stepwise temporal balance. Does not include decomposed turbulent/viscous/conductive wall fluxes. Not a steady energy or temporal convergence certificate."
+      },
+      "last_two_write_outlet_mass_relative_change": -0.043618093480822906,
+      "numerical_status": "FAIL",
+      "reason": "Failed solver fields are diagnostic only",
+      "GCI_status": "INSUFFICIENT: no automatic GCI from short/transient/failed snapshots"
+    }
+  ],
+  "limits": [
+    "Axisymmetric wedge represented as smooth round360 by 2pi/sin(angle), not actual 360 CFD.",
+    "Short transient/failed fields do not validate steady recovery, full-core matching, combustion, torque or lifetime.",
+    "An independently reproduced number is not an independently sufficient physical model."
+  ],
+  "GCI_status": "INSUFFICIENT unless all declared grid/iteration/stationarity/model-consistency requirements are separately demonstrated",
+  "primary_comparison": {
+    "source_sha256": "ba6fff652fa24480a0fe52a2dedb4830c914a44755e5bb2c2a2c8c69a13ccb68",
+    "cases": [
+      {
+        "case": "/workspace/rocket-planer/Turbojet/C5_Integrated_Core/04_diffuser/cfd/cases/baseline/100x10",
+        "time_difference_s": 0.0,
+        "outlet_mass_flow_minus_primary_kg_s": 0.0,
+        "outlet_absolute_fluxweighted_Pt_minus_primary_Pa": -5.820766091346741e-11,
+        "outlet_convective_enthalpy_minus_primary_W": 0.0,
+        "stored_mass_relative_difference": 1.3322676295501878e-15,
+        "stored_energy_relative_difference_EOS_vs_target_R": 1.1102230246251565e-15
+      },
+      {
+        "case": "/workspace/rocket-planer/Turbojet/C5_Integrated_Core/04_diffuser/cfd/cases/baseline/150x15",
+        "time_difference_s": 0.0,
+        "outlet_mass_flow_minus_primary_kg_s": -4.440892098500626e-16,
+        "outlet_absolute_fluxweighted_Pt_minus_primary_Pa": 0.0,
+        "outlet_convective_enthalpy_minus_primary_W": 4.656612873077393e-10,
+        "stored_mass_relative_difference": 7.993605777301127e-15,
+        "stored_energy_relative_difference_EOS_vs_target_R": 8.43769498715119e-15
+      },
+      {
+        "case": "/workspace/rocket-planer/Turbojet/C5_Integrated_Core/04_diffuser/cfd/cases/baseline/225x22",
+        "time_difference_s": 0.0,
+        "outlet_mass_flow_minus_primary_kg_s": -4.440892098500626e-16,
+        "outlet_absolute_fluxweighted_Pt_minus_primary_Pa": 2.9103830456733704e-11,
+        "outlet_convective_enthalpy_minus_primary_W": 0.0,
+        "stored_mass_relative_difference": -1.2212453270876722e-14,
+        "stored_energy_relative_difference_EOS_vs_target_R": -1.1879386363489175e-14
+      },
+      {
+        "case": "/workspace/rocket-planer/Turbojet/C5_Integrated_Core/04_diffuser/cfd/cases/minimal_change/100x10",
+        "time_difference_s": 0.0,
+        "outlet_mass_flow_minus_primary_kg_s": 0.0,
+        "outlet_absolute_fluxweighted_Pt_minus_primary_Pa": 2.9103830456733704e-11,
+        "outlet_convective_enthalpy_minus_primary_W": 1.1641532182693481e-10,
+        "stored_mass_relative_difference": 8.659739592076221e-15,
+        "stored_energy_relative_difference_EOS_vs_target_R": 9.547918011776346e-15
+      },
+      {
+        "case": "/workspace/rocket-planer/Turbojet/C5_Integrated_Core/04_diffuser/cfd/cases/minimal_change/150x15",
+        "time_difference_s": 0.0,
+        "outlet_mass_flow_minus_primary_kg_s": 2.220446049250313e-16,
+        "outlet_absolute_fluxweighted_Pt_minus_primary_Pa": 0.0,
+        "outlet_convective_enthalpy_minus_primary_W": 0.0,
+        "stored_mass_relative_difference": 1.5543122344752192e-15,
+        "stored_energy_relative_difference_EOS_vs_target_R": 2.4424906541753444e-15
+      },
+      {
+        "case": "/workspace/rocket-planer/Turbojet/C5_Integrated_Core/04_diffuser/cfd/cases/minimal_change/225x22",
+        "time_difference_s": 0.0,
+        "outlet_mass_flow_minus_primary_kg_s": 0.0,
+        "outlet_absolute_fluxweighted_Pt_minus_primary_Pa": 2.9103830456733704e-11,
+        "outlet_convective_enthalpy_minus_primary_W": 0.0,
+        "stored_mass_relative_difference": 1.3100631690576847e-14,
+        "stored_energy_relative_difference_EOS_vs_target_R": 1.4654943925052066e-14
+      },
+      {
+        "case": "/workspace/rocket-planer/Turbojet/C5_Integrated_Core/04_diffuser/cfd/cases/performance_candidate/100x10",
+        "time_difference_s": 0.0,
+        "outlet_mass_flow_minus_primary_kg_s": 0.0,
+        "outlet_absolute_fluxweighted_Pt_minus_primary_Pa": -2.9103830456733704e-11,
+        "outlet_convective_enthalpy_minus_primary_W": 4.656612873077393e-10,
+        "stored_mass_relative_difference": -7.438494264988549e-15,
+        "stored_energy_relative_difference_EOS_vs_target_R": -3.774758283725532e-15
+      },
+      {
+        "case": "/workspace/rocket-planer/Turbojet/C5_Integrated_Core/04_diffuser/cfd/cases/performance_candidate/150x15",
+        "time_difference_s": 0.0,
+        "outlet_mass_flow_minus_primary_kg_s": 8.881784197001252e-16,
+        "outlet_absolute_fluxweighted_Pt_minus_primary_Pa": -2.9103830456733704e-11,
+        "outlet_convective_enthalpy_minus_primary_W": 2.3283064365386963e-10,
+        "stored_mass_relative_difference": 1.3322676295501878e-15,
+        "stored_energy_relative_difference_EOS_vs_target_R": -1.2212453270876722e-15
+      },
+      {
+        "case": "/workspace/rocket-planer/Turbojet/C5_Integrated_Core/04_diffuser/cfd/cases/performance_candidate/225x22",
+        "time_difference_s": 0.0,
+        "outlet_mass_flow_minus_primary_kg_s": -8.881784197001252e-16,
+        "outlet_absolute_fluxweighted_Pt_minus_primary_Pa": 2.9103830456733704e-11,
+        "outlet_convective_enthalpy_minus_primary_W": 4.656612873077393e-10,
+        "stored_mass_relative_difference": -2.3425705819590803e-14,
+        "stored_energy_relative_difference_EOS_vs_target_R": -2.4424906541753444e-14
+      }
+    ],
+    "energy_definition_note": "F uses rho*(cp*T+K)-p from actual saved EOS. The current primary uses the same definition. The earlier R1.1 target-R form differed by approximately 3e-7; neither definition turns failed transient fields into a converged energy result."
+  }
+}

@@ -1,0 +1,68 @@
+{
+  "declared_before_final_runs": true,
+  "declared_utc": "2026-10-22T23:52:39.344597+00:00",
+  "scope": "passive cold pressure-release fixed-open straightened axisymmetric surrogate; no hot engine validation",
+  "mesh": {
+    "checkMesh_OK": true,
+    "max_nonorthogonality_deg": 65,
+    "max_skewness": 4,
+    "min_positive_volume": true,
+    "systematic_refinement_ratio": 1.5
+  },
+  "solver": {
+    "exitcode": 0,
+    "must_reach_physical_end_s": 0.02,
+    "all_fields_finite": true,
+    "max_final_linear_residual": 1e-08,
+    "max_abs_cumulative_continuity": 1e-07,
+    "max_acoustic_courant_c_dt_over_min_axial_radial_cell": 0.6
+  },
+  "physical": {
+    "p_Pa_min": 100000,
+    "p_Pa_max": 102650,
+    "T_K_min": 290,
+    "T_K_max": 296,
+    "max_Mach": 0.01,
+    "no_time_periodic_or_limit_cycle_claim": true,
+    "EOS_R_max_relative_error": 1e-08
+  },
+  "conservation": {
+    "mass_storage_plus_integrated_signed_boundary_flux_relative_to_gross_boundary_throughput": 0.005,
+    "energy_storage_plus_convection_conduction_viscous_work_relative_to_gross_total_enthalpy_flux": 0.01,
+    "gauge_energy_error_relative_initial_linear_acoustic_energy_diagnostic_limit": 0.05,
+    "mass_and_energy_storage_required": true,
+    "record_sampling_quadrature_sensitivity": true,
+    "energy_diagnostic_note": "Gauge E-h_ambient*M removes rest enthalpy transport; only complete reconstructed mouth conduction/normal viscous-work ledger may be compared. Uniform initial reference cancellation must be reported."
+  },
+  "qoi": {
+    "chamber_volume_mean_pressure_history": "Pa absolute and gauge; chamber range from frozen stations",
+    "signed_full_circle_mass_flux_history": "kg/s outward positive for each mouth; gross outward and inward facewise flux separate",
+    "chamber_pressure_RMS_20ms": "Pa gauge",
+    "first_inlet_outward_peak_time": "s sampled50us; sampling uncertainty\u00b125us",
+    "initial_linear_acoustic_energy": "integral[p_prime^2/(2gamma p_ambient)+rho_ambient*U^2/2]dV",
+    "no_thrust_inference": true
+  },
+  "time_sensitivity": {
+    "medium_grid_dt_s": [
+      2e-06,
+      1e-06
+    ],
+    "relative_L2_chamber_gauge_pressure_history_limit": 0.01,
+    "relative_gross_boundary_throughput_limit": 0.01
+  },
+  "grid_sensitivity": {
+    "medium_fine_relative_L2_chamber_gauge_pressure_history_limit": 0.05,
+    "medium_fine_relative_gross_boundary_throughput_limit": 0.05,
+    "GCI_only_if": "all3samephysics completed, conservation/solver gates pass, same dt time error shown small, same systematic r1.5 refinement, scalar monotonic differences,apparentorder0.5to3,asymptoticratio0.85to1.15; otherwise reportdifferencesonly",
+    "GCI_safety_factor": 1.25
+  },
+  "preliminary_failure": {
+    "path": "failed_attempts/pilot_functionObjects",
+    "failure": "installedv1912 functionObjects/probes/writeCellCentres sha1 IOstream error beforefirsttimestep; no physics result",
+    "mitigation": "disable functionObjects, independent ASCII mesh/field postprocessing without solverbinary modification"
+  },
+  "numerical_method_frozen_before_final_runs": {
+    "PIMPLE_outer_correctors": 4,
+    "plan": "run_plan_predeclared.json"
+  }
+}

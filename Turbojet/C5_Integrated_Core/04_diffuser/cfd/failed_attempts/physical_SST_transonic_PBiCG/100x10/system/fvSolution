@@ -1,0 +1,9 @@
+FoamFile
+{ version 2.0; format ascii; class dictionary; object fvSolution; }
+solvers
+{
+ p { solver PBiCGStab; preconditioner DILU; tolerance 1e-8; relTol 0.01; }
+ "(U|h|k|omega)" { solver smoothSolver; smoother symGaussSeidel; tolerance 1e-9; relTol 0.02; }
+}
+SIMPLE { nNonOrthogonalCorrectors 2; consistent no; transonic yes; pMinFactor .5; pMaxFactor 2; }
+relaxationFactors { fields { p .08; rho .08; } equations { U .15; h .2; k .2; omega .2; } }

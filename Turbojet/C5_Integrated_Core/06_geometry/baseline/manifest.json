@@ -1,0 +1,2356 @@
+{
+  "schema_version": 1,
+  "source": {
+    "path": "/workspace/rocket-planer/Turbojet/C3_Simulation/01_geometry/corrected_variant/C3_local_fuel_clearance.blend",
+    "sha256_before": "bdf6aa250309b77f3f68e3e2fbf6dc84f057f31976bced4c83e860defb4cb900",
+    "blender_version": "4.3.2",
+    "scene_units": {
+      "system": "METRIC",
+      "scale_length": 0.0010000000474974513,
+      "length_unit": "MILLIMETERS"
+    },
+    "scene_custom_properties": {
+      "scope": "CONCEPT ONLY / NOT FOR FABRICATION",
+      "dimensions_status": "Designer-selected packaging assumptions; not a validated 100 N design",
+      "performance_status": "No thrust, operating RPM, acoustic tuning or fabrication validation",
+      "flow_revision": "C1: open radial diffuser, perforated dome/liners, connected hollow fuel manifold",
+      "flow_verification_scope": "Static mesh clearances only; no CFD, pressure, combustion, atomization or performance validation",
+      "c3_local_repair_scope": "C3 local fuel clearance repair ONLY; not whole-engine verification"
+    },
+    "saved_or_modified_on_disk": false,
+    "sha256_after": "bdf6aa250309b77f3f68e3e2fbf6dc84f057f31976bced4c83e860defb4cb900",
+    "hash_unchanged": true
+  },
+  "file": "C3_local_fuel_clearance.glb",
+  "conversion": {
+    "method": "Temporary scene, unchanged mesh data/materials, root scale 0.001, scene units 1 metre, selected-object GLB export",
+    "source_axes": "Blender Z up, engine axis +X; numeric coordinates are millimetres",
+    "target_axes": "glTF Y up, engine axis +X; world coordinates are metres",
+    "formula": "[X,Y,Z]_gltf_m = [x,z,-y]_blender_mm * 0.001",
+    "root_node": "C3_mm_to_m",
+    "source_geometry_winding_and_cutaway_openings_preserved": true,
+    "viewer_double_side_recommended": true,
+    "symbolic_blades_with_inward_winding_preserved": 24
+  },
+  "counts": {
+    "physical_meshes": 49,
+    "flow_annotation_meshes": 12,
+    "exported_mesh_objects": 61,
+    "excluded_comparison_meshes": 4,
+    "excluded_cameras": 1,
+    "excluded_lights": 2
+  },
+  "physical_bbox": {
+    "blender_mm": {
+      "min": [
+        0.0,
+        -90.0,
+        0.0
+      ],
+      "max": [
+        650.0,
+        90.0,
+        198.0
+      ],
+      "size": [
+        650.0,
+        180.0,
+        198.0
+      ]
+    },
+    "gltf_y_up_m": {
+      "min": [
+        0.0,
+        0.0,
+        -0.09
+      ],
+      "max": [
+        0.65,
+        0.198,
+        0.09
+      ],
+      "size": [
+        0.65,
+        0.198,
+        0.18
+      ]
+    }
+  },
+  "repair_point": {
+    "blender_mm": [
+      214.0,
+      0.0,
+      175.0
+    ],
+    "gltf_y_up_m": [
+      0.214,
+      0.17500000000000002,
+      0.0
+    ],
+    "corrected_object": "Radial_diffuser_return_path_outer",
+    "fuel_object": "Fuel_connected_manifold_branches_and_inlet"
+  },
+  "groups": {
+    "01_CUTAWAY_OUTER_SHELL": {
+      "role": "physical",
+      "count": 8,
+      "objects": [
+        "Annular_combustor_outer_shell_cutaway",
+        "Compressor_outer_shell_cutaway",
+        "Diffuser_outer_shell_cutaway",
+        "Exhaust_outer_shell_cutaway",
+        "Front_full_envelope_rim",
+        "Inlet_outer_shell_cutaway",
+        "Rear_full_envelope_rim",
+        "Turbine_outer_shell_cutaway"
+      ]
+    },
+    "02_AIR_INLET_DIFFUSER": {
+      "role": "physical",
+      "count": 7,
+      "objects": [
+        "Blue_inlet_lip",
+        "Central_axial_intake_eye",
+        "Radial_diffuser_back_shroud",
+        "Radial_diffuser_front_shroud",
+        "Radial_diffuser_return_path_inner",
+        "Radial_diffuser_return_path_outer",
+        "Turbine_tip_review_ring_D120"
+      ]
+    },
+    "03_COMMON_SHAFT_AND_SYMBOLIC_ROTORS": {
+      "role": "physical",
+      "count": 28,
+      "objects": [
+        "Centrifugal_impeller_backplate_D140",
+        "Centrifugal_impeller_central_eye_hub",
+        "Centrifugal_radial_swept_symbolic_blade_01",
+        "Centrifugal_radial_swept_symbolic_blade_02",
+        "Centrifugal_radial_swept_symbolic_blade_03",
+        "Centrifugal_radial_swept_symbolic_blade_04",
+        "Centrifugal_radial_swept_symbolic_blade_05",
+        "Centrifugal_radial_swept_symbolic_blade_06",
+        "Centrifugal_radial_swept_symbolic_blade_07",
+        "Centrifugal_radial_swept_symbolic_blade_08",
+        "Centrifugal_radial_swept_symbolic_blade_09",
+        "Centrifugal_radial_swept_symbolic_blade_10",
+        "Centrifugal_radial_swept_symbolic_blade_11",
+        "Centrifugal_radial_swept_symbolic_blade_12",
+        "Common_shaft_LINKS_COMPRESSOR_TO_TURBINE",
+        "Turbine_hub_COUPLED_TO_COMMON_SHAFT",
+        "Turbine_symbolic_non-aerodynamic_01",
+        "Turbine_symbolic_non-aerodynamic_02",
+        "Turbine_symbolic_non-aerodynamic_03",
+        "Turbine_symbolic_non-aerodynamic_04",
+        "Turbine_symbolic_non-aerodynamic_05",
+        "Turbine_symbolic_non-aerodynamic_06",
+        "Turbine_symbolic_non-aerodynamic_07",
+        "Turbine_symbolic_non-aerodynamic_08",
+        "Turbine_symbolic_non-aerodynamic_09",
+        "Turbine_symbolic_non-aerodynamic_10",
+        "Turbine_symbolic_non-aerodynamic_11",
+        "Turbine_symbolic_non-aerodynamic_12"
+      ]
+    },
+    "04_ANNULAR_COMBUSTOR": {
+      "role": "physical",
+      "count": 3,
+      "objects": [
+        "Annular_combustor_inner_liner_cutaway",
+        "Annular_combustor_outer_liner_cutaway",
+        "Annular_combustor_perforated_dome"
+      ]
+    },
+    "05_EXHAUST": {
+      "role": "physical",
+      "count": 2,
+      "objects": [
+        "Exhaust_central_cone",
+        "Exhaust_duct_illustrative"
+      ]
+    },
+    "06_FUEL_MANIFOLD_AND_INJECTOR_POSITIONS": {
+      "role": "physical",
+      "count": 1,
+      "objects": [
+        "Fuel_connected_manifold_branches_and_inlet"
+      ]
+    },
+    "07_FLOW_ARROWS_VIEW_ONLY": {
+      "role": "flow_annotation",
+      "count": 12,
+      "objects": [
+        "AIR_1_direction",
+        "AIR_1_line",
+        "AIR_2_direction",
+        "AIR_2_line",
+        "AIR_3_direction",
+        "AIR_3_line",
+        "AIR_4_direction",
+        "AIR_4_line",
+        "AIR_5_direction",
+        "AIR_5_line",
+        "HOT_GAS_direction",
+        "HOT_GAS_line"
+      ]
+    }
+  },
+  "materials": [
+    "air",
+    "combustion",
+    "fuel",
+    "rotor",
+    "shell"
+  ],
+  "material_parameters": {
+    "air": {
+      "base_color": [
+        0.02500000037252903,
+        0.4399999976158142,
+        0.7300000190734863,
+        1.0
+      ],
+      "metallic": 0.11999999731779099,
+      "roughness": 0.4000000059604645,
+      "double_sided": true,
+      "custom_properties": {}
+    },
+    "combustion": {
+      "base_color": [
+        0.8700000047683716,
+        0.1599999964237213,
+        0.10000000149011612,
+        1.0
+      ],
+      "metallic": 0.11999999731779099,
+      "roughness": 0.4000000059604645,
+      "double_sided": true,
+      "custom_properties": {}
+    },
+    "fuel": {
+      "base_color": [
+        0.019999999552965164,
+        0.6200000047683716,
+        0.30000001192092896,
+        1.0
+      ],
+      "metallic": 0.11999999731779099,
+      "roughness": 0.4000000059604645,
+      "double_sided": true,
+      "custom_properties": {}
+    },
+    "rotor": {
+      "base_color": [
+        0.949999988079071,
+        0.6499999761581421,
+        0.05000000074505806,
+        1.0
+      ],
+      "metallic": 0.11999999731779099,
+      "roughness": 0.4000000059604645,
+      "double_sided": true,
+      "custom_properties": {}
+    },
+    "shell": {
+      "base_color": [
+        0.3799999952316284,
+        0.4399999976158142,
+        0.5,
+        1.0
+      ],
+      "metallic": 0.25,
+      "roughness": 0.4000000059604645,
+      "double_sided": true,
+      "custom_properties": {}
+    }
+  },
+  "excluded_comparison_objects": [
+    "Common_comparison_end_12",
+    "Common_comparison_end_1488",
+    "Common_comparison_rail_-1",
+    "Common_comparison_rail_1"
+  ],
+  "objects": [
+    {
+      "name": "AIR_1_direction",
+      "source_mesh": "Cone",
+      "group": "07_FLOW_ARROWS_VIEW_ONLY",
+      "role": "flow_annotation",
+      "source_vertices": 25,
+      "source_polygons": 25,
+      "source_triangles": 46,
+      "materials": [
+        "air"
+      ],
+      "custom_properties": {
+        "scope": "CONCEPT ONLY / NOT FOR FABRICATION",
+        "flow_annotation": true,
+        "excluded_from_engine_envelope": true
+      },
+      "bounds_gltf_m": {
+        "min": [
+          0.1351999969482422,
+          0.11051332092285157,
+          -0.07703557586669922
+        ],
+        "max": [
+          0.14080000305175783,
+          0.11583924102783204,
+          -0.0704639892578125
+        ],
+        "size": [
+          0.005600006103515631,
+          0.005325920104980467,
+          0.006571586608886723
+        ]
+      }
+    },
+    {
+      "name": "AIR_1_line",
+      "source_mesh": "Cylinder.079",
+      "group": "07_FLOW_ARROWS_VIEW_ONLY",
+      "role": "flow_annotation",
+      "source_vertices": 64,
+      "source_polygons": 34,
+      "source_triangles": 124,
+      "materials": [
+        "air"
+      ],
+      "custom_properties": {
+        "scope": "CONCEPT ONLY / NOT FOR FABRICATION",
+        "flow_annotation": true,
+        "excluded_from_engine_envelope": true
+      },
+      "bounds_gltf_m": {
+        "min": [
+          0.1371999969482422,
+          0.11117936706542969,
+          -0.07442961883544923
+        ],
+        "max": [
+          0.13880000305175783,
+          0.1148641815185547,
+          -0.06727779388427735
+        ],
+        "size": [
+          0.0016000061035156277,
+          0.0036848144531250043,
+          0.0071518249511718784
+        ]
+      }
+    },
+    {
+      "name": "AIR_2_direction",
+      "source_mesh": "Cone.001",
+      "group": "07_FLOW_ARROWS_VIEW_ONLY",
+      "role": "flow_annotation",
+      "source_vertices": 25,
+      "source_polygons": 25,
+      "source_triangles": 46,
+      "materials": [
+        "air"
+      ],
+      "custom_properties": {
+        "scope": "CONCEPT ONLY / NOT FOR FABRICATION",
+        "flow_annotation": true,
+        "excluded_from_engine_envelope": true
+      },
+      "bounds_gltf_m": {
+        "min": [
+          0.18351686096191408,
+          0.10988363647460937,
+          -0.07252275085449218
+        ],
+        "max": [
+          0.19,
+          0.11546942138671876,
+          -0.06705962371826173
+        ],
+        "size": [
+          0.006483139038085922,
+          0.0055857849121093844,
+          0.005463127136230456
+        ]
+      }
+    },
+    {
+      "name": "AIR_2_line",
+      "source_mesh": "Cylinder.080",
+      "group": "07_FLOW_ARROWS_VIEW_ONLY",
+      "role": "flow_annotation",
+      "source_vertices": 64,
+      "source_polygons": 34,
+      "source_triangles": 124,
+      "materials": [
+        "air"
+      ],
+      "custom_properties": {
+        "scope": "CONCEPT ONLY / NOT FOR FABRICATION",
+        "flow_annotation": true,
+        "excluded_from_engine_envelope": true
+      },
+      "bounds_gltf_m": {
+        "min": [
+          0.15181631469726564,
+          0.11166490173339844,
+          -0.07781601715087891
+        ],
+        "max": [
+          0.18726443481445312,
+          0.11582835388183595,
+          -0.06835318756103516
+        ],
+        "size": [
+          0.03544812011718748,
+          0.00416345214843751,
+          0.00946282958984375
+        ]
+      }
+    },
+    {
+      "name": "AIR_3_direction",
+      "source_mesh": "Cone.002",
+      "group": "07_FLOW_ARROWS_VIEW_ONLY",
+      "role": "flow_annotation",
+      "source_vertices": 25,
+      "source_polygons": 25,
+      "source_triangles": 46,
+      "materials": [
+        "air"
+      ],
+      "custom_properties": {
+        "scope": "CONCEPT ONLY / NOT FOR FABRICATION",
+        "flow_annotation": true,
+        "excluded_from_engine_envelope": true
+      },
+      "bounds_gltf_m": {
+        "min": [
+          0.2429246826171875,
+          0.10610162353515626,
+          -0.06097191619873047
+        ],
+        "max": [
+          0.249,
+          0.111701416015625,
+          -0.055373870849609375
+        ],
+        "size": [
+          0.006075317382812501,
+          0.0055997924804687405,
+          0.005598045349121096
+        ]
+      }
+    },
+    {
+      "name": "AIR_3_line",
+      "source_mesh": "Cylinder.081",
+      "group": "07_FLOW_ARROWS_VIEW_ONLY",
+      "role": "flow_annotation",
+      "source_vertices": 64,
+      "source_polygons": 34,
+      "source_triangles": 124,
+      "materials": [
+        "air"
+      ],
+      "custom_properties": {
+        "scope": "CONCEPT ONLY / NOT FOR FABRICATION",
+        "flow_annotation": true,
+        "excluded_from_engine_envelope": true
+      },
+      "bounds_gltf_m": {
+        "min": [
+          0.21297785949707032,
+          0.10807579803466798,
+          -0.05976522064208985
+        ],
+        "max": [
+          0.24602330017089843,
+          0.10995902252197266,
+          -0.05729395294189453
+        ],
+        "size": [
+          0.033045440673828114,
+          0.0018832244873046855,
+          0.0024712677001953176
+        ]
+      }
+    },
+    {
+      "name": "AIR_4_direction",
+      "source_mesh": "Cone.003",
+      "group": "07_FLOW_ARROWS_VIEW_ONLY",
+      "role": "flow_annotation",
+      "source_vertices": 25,
+      "source_polygons": 25,
+      "source_triangles": 46,
+      "materials": [
+        "air"
+      ],
+      "custom_properties": {
+        "scope": "CONCEPT ONLY / NOT FOR FABRICATION",
+        "flow_annotation": true,
+        "excluded_from_engine_envelope": true
+      },
+      "bounds_gltf_m": {
+        "min": [
+          0.2772000122070313,
+          0.10489510345458984,
+          -0.06640764617919923
+        ],
+        "max": [
+          0.2827999877929688,
+          0.11030429077148438,
+          -0.059887401580810545
+        ],
+        "size": [
+          0.0055999755859375,
+          0.005409187316894534,
+          0.00652024459838868
+        ]
+      }
+    },
+    {
+      "name": "AIR_4_line",
+      "source_mesh": "Cylinder.082",
+      "group": "07_FLOW_ARROWS_VIEW_ONLY",
+      "role": "flow_annotation",
+      "source_vertices": 64,
+      "source_polygons": 34,
+      "source_triangles": 124,
+      "materials": [
+        "air"
+      ],
+      "custom_properties": {
+        "scope": "CONCEPT ONLY / NOT FOR FABRICATION",
+        "flow_annotation": true,
+        "excluded_from_engine_envelope": true
+      },
+      "bounds_gltf_m": {
+        "min": [
+          0.2792000122070313,
+          0.10605049896240235,
+          -0.07844705200195312
+        ],
+        "max": [
+          0.2807999877929688,
+          0.1117370834350586,
+          -0.06257812881469726
+        ],
+        "size": [
+          0.0015999755859374964,
+          0.005686584472656256,
+          0.015868923187255857
+        ]
+      }
+    },
+    {
+      "name": "AIR_5_direction",
+      "source_mesh": "Cone.004",
+      "group": "07_FLOW_ARROWS_VIEW_ONLY",
+      "role": "flow_annotation",
+      "source_vertices": 25,
+      "source_polygons": 25,
+      "source_triangles": 46,
+      "materials": [
+        "air"
+      ],
+      "custom_properties": {
+        "scope": "CONCEPT ONLY / NOT FOR FABRICATION",
+        "flow_annotation": true,
+        "excluded_from_engine_envelope": true
+      },
+      "bounds_gltf_m": {
+        "min": [
+          0.3472000122070313,
+          0.10489510345458984,
+          -0.06640764617919923
+        ],
+        "max": [
+          0.3527999877929688,
+          0.11030429077148438,
+          -0.059887401580810545
+        ],
+        "size": [
+          0.0055999755859375,
+          0.005409187316894534,
+          0.00652024459838868
+        ]
+      }
+    },
+    {
+      "name": "AIR_5_line",
+      "source_mesh": "Cylinder.083",
+      "group": "07_FLOW_ARROWS_VIEW_ONLY",
+      "role": "flow_annotation",
+      "source_vertices": 64,
+      "source_polygons": 34,
+      "source_triangles": 124,
+      "materials": [
+        "air"
+      ],
+      "custom_properties": {
+        "scope": "CONCEPT ONLY / NOT FOR FABRICATION",
+        "flow_annotation": true,
+        "excluded_from_engine_envelope": true
+      },
+      "bounds_gltf_m": {
+        "min": [
+          0.34920001220703123,
+          0.10605049896240235,
+          -0.07844705200195312
+        ],
+        "max": [
+          0.3507999877929688,
+          0.1117370834350586,
+          -0.06257812881469726
+        ],
+        "size": [
+          0.001599975585937552,
+          0.005686584472656256,
+          0.015868923187255857
+        ]
+      }
+    },
+    {
+      "name": "Annular_combustor_inner_liner_cutaway",
+      "source_mesh": "Annular_combustor_inner_liner_cutaway_mesh",
+      "group": "04_ANNULAR_COMBUSTOR",
+      "role": "physical",
+      "source_vertices": 832,
+      "source_polygons": 531,
+      "source_triangles": 1692,
+      "materials": [
+        "combustion"
+      ],
+      "custom_properties": {
+        "scope": "CONCEPT ONLY / NOT FOR FABRICATION",
+        "outer_diameter_mm": 90,
+        "axial_length_mm": 158,
+        "holes_are_real_mesh_openings": true,
+        "hole_sizes_status": "Illustrative layout only; not combustion or fabrication sizing"
+      },
+      "bounds_gltf_m": {
+        "min": [
+          0.232,
+          0.045,
+          -0.045
+        ],
+        "max": [
+          0.39,
+          0.135,
+          -2.5105260345647043e-18
+        ],
+        "size": [
+          0.158,
+          0.09000000000000001,
+          0.045
+        ]
+      }
+    },
+    {
+      "name": "Annular_combustor_outer_liner_cutaway",
+      "source_mesh": "Annular_combustor_outer_liner_cutaway_mesh",
+      "group": "04_ANNULAR_COMBUSTOR",
+      "role": "physical",
+      "source_vertices": 802,
+      "source_polygons": 514,
+      "source_triangles": 1632,
+      "materials": [
+        "combustion"
+      ],
+      "custom_properties": {
+        "scope": "CONCEPT ONLY / NOT FOR FABRICATION",
+        "outer_diameter_mm": 148,
+        "axial_length_mm": 158,
+        "holes_are_real_mesh_openings": true,
+        "hole_sizes_status": "Illustrative layout only; not combustion or fabrication sizing"
+      },
+      "bounds_gltf_m": {
+        "min": [
+          0.232,
+          0.016,
+          -0.074
+        ],
+        "max": [
+          0.39,
+          0.164,
+          -4.286263692880512e-18
+        ],
+        "size": [
+          0.158,
+          0.14800000000000002,
+          0.074
+        ]
+      }
+    },
+    {
+      "name": "Annular_combustor_outer_shell_cutaway",
+      "source_mesh": "Annular_combustor_outer_shell_cutaway_mesh",
+      "group": "01_CUTAWAY_OUTER_SHELL",
+      "role": "physical",
+      "source_vertices": 244,
+      "source_polygons": 242,
+      "source_triangles": 484,
+      "materials": [
+        "shell"
+      ],
+      "custom_properties": {
+        "scope": "CONCEPT ONLY / NOT FOR FABRICATION",
+        "outer_diameter_mm": 180,
+        "axial_length_mm": 170
+      },
+      "bounds_gltf_m": {
+        "min": [
+          0.22,
+          0.0,
+          -0.09
+        ],
+        "max": [
+          0.39,
+          0.18,
+          -5.327213398463896e-18
+        ],
+        "size": [
+          0.17,
+          0.18,
+          0.09
+        ]
+      }
+    },
+    {
+      "name": "Annular_combustor_perforated_dome",
+      "source_mesh": "Annular_combustor_perforated_dome_mesh",
+      "group": "04_ANNULAR_COMBUSTOR",
+      "role": "physical",
+      "source_vertices": 580,
+      "source_polygons": 402,
+      "source_triangles": 1172,
+      "materials": [
+        "combustion"
+      ],
+      "custom_properties": {
+        "scope": "CONCEPT ONLY / NOT FOR FABRICATION",
+        "outer_diameter_mm": 148,
+        "axial_length_mm": 4,
+        "primary_air_ports_are_real_mesh_openings": true,
+        "swirler_status": "Air passages around injector placeholders; swirl vane aero design not supplied"
+      },
+      "bounds_gltf_m": {
+        "min": [
+          0.228,
+          0.016,
+          -0.074
+        ],
+        "max": [
+          0.232,
+          0.164,
+          -2.5105260345647043e-18
+        ],
+        "size": [
+          0.0040000000000000036,
+          0.14800000000000002,
+          0.074
+        ]
+      }
+    },
+    {
+      "name": "Blue_inlet_lip",
+      "source_mesh": "Blue_inlet_lip_mesh",
+      "group": "02_AIR_INLET_DIFFUSER",
+      "role": "physical",
+      "source_vertices": 244,
+      "source_polygons": 242,
+      "source_triangles": 484,
+      "materials": [
+        "air"
+      ],
+      "custom_properties": {
+        "scope": "CONCEPT ONLY / NOT FOR FABRICATION",
+        "outer_diameter_mm": 170,
+        "axial_length_mm": 69
+      },
+      "bounds_gltf_m": {
+        "min": [
+          0.006,
+          0.005,
+          -0.085
+        ],
+        "max": [
+          0.075,
+          0.17500000000000002,
+          -4.408728563427486e-18
+        ],
+        "size": [
+          0.06899999999999999,
+          0.17,
+          0.085
+        ]
+      }
+    },
+    {
+      "name": "Central_axial_intake_eye",
+      "source_mesh": "Central_axial_intake_eye_mesh",
+      "group": "02_AIR_INLET_DIFFUSER",
+      "role": "physical",
+      "source_vertices": 244,
+      "source_polygons": 242,
+      "source_triangles": 484,
+      "materials": [
+        "air"
+      ],
+      "custom_properties": {
+        "scope": "CONCEPT ONLY / NOT FOR FABRICATION",
+        "outer_diameter_mm": 70,
+        "axial_length_mm": 25
+      },
+      "bounds_gltf_m": {
+        "min": [
+          0.075,
+          0.055,
+          -0.035
+        ],
+        "max": [
+          0.1,
+          0.125,
+          -1.9594349641362686e-18
+        ],
+        "size": [
+          0.02500000000000001,
+          0.07,
+          0.035
+        ]
+      }
+    },
+    {
+      "name": "Centrifugal_impeller_backplate_D140",
+      "source_mesh": "Cylinder.002",
+      "group": "03_COMMON_SHAFT_AND_SYMBOLIC_ROTORS",
+      "role": "physical",
+      "source_vertices": 128,
+      "source_polygons": 66,
+      "source_triangles": 252,
+      "materials": [
+        "rotor"
+      ],
+      "custom_properties": {
+        "scope": "CONCEPT ONLY / NOT FOR FABRICATION"
+      },
+      "bounds_gltf_m": {
+        "min": [
+          0.14200000000000002,
+          0.02,
+          -0.07
+        ],
+        "max": [
+          0.15,
+          0.16,
+          0.07
+        ],
+        "size": [
+          0.00799999999999998,
+          0.14,
+          0.14
+        ]
+      }
+    },
+    {
+      "name": "Centrifugal_impeller_central_eye_hub",
+      "source_mesh": "Cylinder.003",
+      "group": "03_COMMON_SHAFT_AND_SYMBOLIC_ROTORS",
+      "role": "physical",
+      "source_vertices": 128,
+      "source_polygons": 66,
+      "source_triangles": 252,
+      "materials": [
+        "rotor"
+      ],
+      "custom_properties": {
+        "scope": "CONCEPT ONLY / NOT FOR FABRICATION"
+      },
+      "bounds_gltf_m": {
+        "min": [
+          0.08,
+          0.07200000000000001,
+          -0.018000000000000002
+        ],
+        "max": [
+          0.14200000000000002,
+          0.108,
+          0.018000000000000002
+        ],
+        "size": [
+          0.06200000000000001,
+          0.03599999999999999,
+          0.036000000000000004
+        ]
+      }
+    },
+    {
+      "name": "Centrifugal_radial_swept_symbolic_blade_01",
+      "source_mesh": "Centrifugal_radial_swept_symbolic_blade_01_mesh",
+      "group": "03_COMMON_SHAFT_AND_SYMBOLIC_ROTORS",
+      "role": "physical",
+      "source_vertices": 60,
+      "source_polygons": 58,
+      "source_triangles": 116,
+      "materials": [
+        "rotor"
+      ],
+      "custom_properties": {
+        "scope": "CONCEPT ONLY / NOT FOR FABRICATION"
+      },
+      "bounds_gltf_m": {
+        "min": [
+          0.094,
+          0.043685401916503906,
+          -0.05456189346313477
+        ],
+        "max": [
+          0.14200000000000002,
+          0.09055194854736329,
+          -0.02399365234375
+        ],
+        "size": [
+          0.048000000000000015,
+          0.04686654663085938,
+          0.030568241119384765
+        ]
+      }
+    },
+    {
+      "name": "Centrifugal_radial_swept_symbolic_blade_02",
+      "source_mesh": "Centrifugal_radial_swept_symbolic_blade_02_mesh",
+      "group": "03_COMMON_SHAFT_AND_SYMBOLIC_ROTORS",
+      "role": "physical",
+      "source_vertices": 60,
+      "source_polygons": 58,
+      "source_triangles": 116,
+      "materials": [
+        "rotor"
+      ],
+      "custom_properties": {
+        "scope": "CONCEPT ONLY / NOT FOR FABRICATION"
+      },
+      "bounds_gltf_m": {
+        "min": [
+          0.094,
+          0.07613423156738282,
+          -0.06917799377441407
+        ],
+        "max": [
+          0.14200000000000002,
+          0.10320381164550782,
+          -0.020503137588500978
+        ],
+        "size": [
+          0.048000000000000015,
+          0.027069580078125002,
+          0.04867485618591309
+        ]
+      }
+    },
+    {
+      "name": "Centrifugal_radial_swept_symbolic_blade_03",
+      "source_mesh": "Centrifugal_radial_swept_symbolic_blade_03_mesh",
+      "group": "03_COMMON_SHAFT_AND_SYMBOLIC_ROTORS",
+      "role": "physical",
+      "source_vertices": 60,
+      "source_polygons": 58,
+      "source_triangles": 116,
+      "materials": [
+        "rotor"
+      ],
+      "custom_properties": {
+        "scope": "CONCEPT ONLY / NOT FOR FABRICATION"
+      },
+      "bounds_gltf_m": {
+        "min": [
+          0.094,
+          0.11050313568115235,
+          -0.06635346221923828
+        ],
+        "max": [
+          0.14200000000000002,
+          0.12123451232910157,
+          -0.011518822669982911
+        ],
+        "size": [
+          0.048000000000000015,
+          0.010731376647949223,
+          0.05483463954925537
+        ]
+      }
+    },
+    {
+      "name": "Centrifugal_radial_swept_symbolic_blade_04",
+      "source_mesh": "Centrifugal_radial_swept_symbolic_blade_04_mesh",
+      "group": "03_COMMON_SHAFT_AND_SYMBOLIC_ROTORS",
+      "role": "physical",
+      "source_vertices": 60,
+      "source_polygons": 58,
+      "source_triangles": 116,
+      "materials": [
+        "rotor"
+      ],
+      "custom_properties": {
+        "scope": "CONCEPT ONLY / NOT FOR FABRICATION"
+      },
+      "bounds_gltf_m": {
+        "min": [
+          0.094,
+          0.11399365234375,
+          -0.0463145980834961
+        ],
+        "max": [
+          0.14200000000000002,
+          0.1445618896484375,
+          0.0005519513487815857
+        ],
+        "size": [
+          0.048000000000000015,
+          0.030568237304687496,
+          0.046866549432277686
+        ]
+      }
+    },
+    {
+      "name": "Centrifugal_radial_swept_symbolic_blade_05",
+      "source_mesh": "Centrifugal_radial_swept_symbolic_blade_05_mesh",
+      "group": "03_COMMON_SHAFT_AND_SYMBOLIC_ROTORS",
+      "role": "physical",
+      "source_vertices": 60,
+      "source_polygons": 58,
+      "source_triangles": 116,
+      "materials": [
+        "rotor"
+      ],
+      "custom_properties": {
+        "scope": "CONCEPT ONLY / NOT FOR FABRICATION"
+      },
+      "bounds_gltf_m": {
+        "min": [
+          0.094,
+          0.11050313568115235,
+          -0.013865772247314454
+        ],
+        "max": [
+          0.14200000000000002,
+          0.15917799377441408,
+          0.01320381259918213
+        ],
+        "size": [
+          0.048000000000000015,
+          0.04867485809326173,
+          0.027069584846496582
+        ]
+      }
+    },
+    {
+      "name": "Centrifugal_radial_swept_symbolic_blade_06",
+      "source_mesh": "Centrifugal_radial_swept_symbolic_blade_06_mesh",
+      "group": "03_COMMON_SHAFT_AND_SYMBOLIC_ROTORS",
+      "role": "physical",
+      "source_vertices": 60,
+      "source_polygons": 58,
+      "source_triangles": 116,
+      "materials": [
+        "rotor"
+      ],
+      "custom_properties": {
+        "scope": "CONCEPT ONLY / NOT FOR FABRICATION"
+      },
+      "bounds_gltf_m": {
+        "min": [
+          0.094,
+          0.10151882171630859,
+          0.020503137588500978
+        ],
+        "max": [
+          0.14200000000000002,
+          0.15635346984863283,
+          0.03123451042175293
+        ],
+        "size": [
+          0.048000000000000015,
+          0.054834648132324235,
+          0.010731372833251953
+        ]
+      }
+    },
+    {
+      "name": "Centrifugal_radial_swept_symbolic_blade_07",
+      "source_mesh": "Centrifugal_radial_swept_symbolic_blade_07_mesh",
+      "group": "03_COMMON_SHAFT_AND_SYMBOLIC_ROTORS",
+      "role": "physical",
+      "source_vertices": 60,
+      "source_polygons": 58,
+      "source_triangles": 116,
+      "materials": [
+        "rotor"
+      ],
+      "custom_properties": {
+        "scope": "CONCEPT ONLY / NOT FOR FABRICATION"
+      },
+      "bounds_gltf_m": {
+        "min": [
+          0.094,
+          0.08944805145263672,
+          0.02399365234375
+        ],
+        "max": [
+          0.14200000000000002,
+          0.13631460571289064,
+          0.05456189346313477
+        ],
+        "size": [
+          0.048000000000000015,
+          0.04686655426025392,
+          0.030568241119384765
+        ]
+      }
+    },
+    {
+      "name": "Centrifugal_radial_swept_symbolic_blade_08",
+      "source_mesh": "Centrifugal_radial_swept_symbolic_blade_08_mesh",
+      "group": "03_COMMON_SHAFT_AND_SYMBOLIC_ROTORS",
+      "role": "physical",
+      "source_vertices": 60,
+      "source_polygons": 58,
+      "source_triangles": 116,
+      "materials": [
+        "rotor"
+      ],
+      "custom_properties": {
+        "scope": "CONCEPT ONLY / NOT FOR FABRICATION"
+      },
+      "bounds_gltf_m": {
+        "min": [
+          0.094,
+          0.07679618835449219,
+          0.020503137588500978
+        ],
+        "max": [
+          0.14200000000000002,
+          0.10386576843261719,
+          0.06917799377441407
+        ],
+        "size": [
+          0.048000000000000015,
+          0.027069580078125002,
+          0.04867485618591309
+        ]
+      }
+    },
+    {
+      "name": "Centrifugal_radial_swept_symbolic_blade_09",
+      "source_mesh": "Centrifugal_radial_swept_symbolic_blade_09_mesh",
+      "group": "03_COMMON_SHAFT_AND_SYMBOLIC_ROTORS",
+      "role": "physical",
+      "source_vertices": 60,
+      "source_polygons": 58,
+      "source_triangles": 116,
+      "materials": [
+        "rotor"
+      ],
+      "custom_properties": {
+        "scope": "CONCEPT ONLY / NOT FOR FABRICATION"
+      },
+      "bounds_gltf_m": {
+        "min": [
+          0.094,
+          0.058765491485595706,
+          0.011518822669982911
+        ],
+        "max": [
+          0.14200000000000002,
+          0.06949686431884766,
+          0.06635346221923828
+        ],
+        "size": [
+          0.048000000000000015,
+          0.010731372833251956,
+          0.05483463954925537
+        ]
+      }
+    },
+    {
+      "name": "Centrifugal_radial_swept_symbolic_blade_10",
+      "source_mesh": "Centrifugal_radial_swept_symbolic_blade_10_mesh",
+      "group": "03_COMMON_SHAFT_AND_SYMBOLIC_ROTORS",
+      "role": "physical",
+      "source_vertices": 60,
+      "source_polygons": 58,
+      "source_triangles": 116,
+      "materials": [
+        "rotor"
+      ],
+      "custom_properties": {
+        "scope": "CONCEPT ONLY / NOT FOR FABRICATION"
+      },
+      "bounds_gltf_m": {
+        "min": [
+          0.094,
+          0.03543810653686524,
+          -0.0005519513487815857
+        ],
+        "max": [
+          0.14200000000000002,
+          0.06600634765625,
+          0.0463145980834961
+        ],
+        "size": [
+          0.048000000000000015,
+          0.03056824111938477,
+          0.046866549432277686
+        ]
+      }
+    },
+    {
+      "name": "Centrifugal_radial_swept_symbolic_blade_11",
+      "source_mesh": "Centrifugal_radial_swept_symbolic_blade_11_mesh",
+      "group": "03_COMMON_SHAFT_AND_SYMBOLIC_ROTORS",
+      "role": "physical",
+      "source_vertices": 60,
+      "source_polygons": 58,
+      "source_triangles": 116,
+      "materials": [
+        "rotor"
+      ],
+      "custom_properties": {
+        "scope": "CONCEPT ONLY / NOT FOR FABRICATION"
+      },
+      "bounds_gltf_m": {
+        "min": [
+          0.094,
+          0.020822004318237306,
+          -0.01320381259918213
+        ],
+        "max": [
+          0.14200000000000002,
+          0.06949686431884766,
+          0.013865772247314454
+        ],
+        "size": [
+          0.048000000000000015,
+          0.04867486000061036,
+          0.027069584846496582
+        ]
+      }
+    },
+    {
+      "name": "Centrifugal_radial_swept_symbolic_blade_12",
+      "source_mesh": "Centrifugal_radial_swept_symbolic_blade_12_mesh",
+      "group": "03_COMMON_SHAFT_AND_SYMBOLIC_ROTORS",
+      "role": "physical",
+      "source_vertices": 60,
+      "source_polygons": 58,
+      "source_triangles": 116,
+      "materials": [
+        "rotor"
+      ],
+      "custom_properties": {
+        "scope": "CONCEPT ONLY / NOT FOR FABRICATION"
+      },
+      "bounds_gltf_m": {
+        "min": [
+          0.094,
+          0.023646533966064455,
+          -0.03123451042175293
+        ],
+        "max": [
+          0.14200000000000002,
+          0.0784811782836914,
+          -0.020503137588500978
+        ],
+        "size": [
+          0.048000000000000015,
+          0.05483464431762695,
+          0.010731372833251953
+        ]
+      }
+    },
+    {
+      "name": "Common_shaft_LINKS_COMPRESSOR_TO_TURBINE",
+      "source_mesh": "Cylinder.001",
+      "group": "03_COMMON_SHAFT_AND_SYMBOLIC_ROTORS",
+      "role": "physical",
+      "source_vertices": 128,
+      "source_polygons": 66,
+      "source_triangles": 252,
+      "materials": [
+        "rotor"
+      ],
+      "custom_properties": {
+        "scope": "CONCEPT ONLY / NOT FOR FABRICATION"
+      },
+      "bounds_gltf_m": {
+        "min": [
+          0.08,
+          0.08199999237060547,
+          -0.008
+        ],
+        "max": [
+          0.485,
+          0.09800000762939454,
+          0.008
+        ],
+        "size": [
+          0.40499999999999997,
+          0.016000015258789066,
+          0.016
+        ]
+      }
+    },
+    {
+      "name": "Compressor_outer_shell_cutaway",
+      "source_mesh": "Compressor_outer_shell_cutaway_mesh",
+      "group": "01_CUTAWAY_OUTER_SHELL",
+      "role": "physical",
+      "source_vertices": 244,
+      "source_polygons": 242,
+      "source_triangles": 484,
+      "materials": [
+        "shell"
+      ],
+      "custom_properties": {
+        "scope": "CONCEPT ONLY / NOT FOR FABRICATION",
+        "outer_diameter_mm": 180,
+        "axial_length_mm": 80
+      },
+      "bounds_gltf_m": {
+        "min": [
+          0.08,
+          0.0,
+          -0.09
+        ],
+        "max": [
+          0.16,
+          0.18,
+          -5.327213398463896e-18
+        ],
+        "size": [
+          0.08,
+          0.18,
+          0.09
+        ]
+      }
+    },
+    {
+      "name": "Diffuser_outer_shell_cutaway",
+      "source_mesh": "Diffuser_outer_shell_cutaway_mesh",
+      "group": "01_CUTAWAY_OUTER_SHELL",
+      "role": "physical",
+      "source_vertices": 278,
+      "source_polygons": 259,
+      "source_triangles": 552,
+      "materials": [
+        "shell"
+      ],
+      "custom_properties": {
+        "scope": "CONCEPT ONLY / NOT FOR FABRICATION",
+        "outer_diameter_mm": 180,
+        "axial_length_mm": 60
+      },
+      "bounds_gltf_m": {
+        "min": [
+          0.16,
+          0.0,
+          -0.09
+        ],
+        "max": [
+          0.22,
+          0.18,
+          -5.327213398463896e-18
+        ],
+        "size": [
+          0.06,
+          0.18,
+          0.09
+        ]
+      }
+    },
+    {
+      "name": "Exhaust_central_cone",
+      "source_mesh": "Exhaust_central_cone_mesh",
+      "group": "05_EXHAUST",
+      "role": "physical",
+      "source_vertices": 244,
+      "source_polygons": 242,
+      "source_triangles": 484,
+      "materials": [
+        "shell"
+      ],
+      "custom_properties": {
+        "scope": "CONCEPT ONLY / NOT FOR FABRICATION",
+        "outer_diameter_mm": 50,
+        "axial_length_mm": 90
+      },
+      "bounds_gltf_m": {
+        "min": [
+          0.46,
+          0.065,
+          -0.025
+        ],
+        "max": [
+          0.55,
+          0.115,
+          -3.0616169991140215e-19
+        ],
+        "size": [
+          0.09000000000000002,
+          0.05,
+          0.025
+        ]
+      }
+    },
+    {
+      "name": "Exhaust_duct_illustrative",
+      "source_mesh": "Exhaust_duct_illustrative_mesh",
+      "group": "05_EXHAUST",
+      "role": "physical",
+      "source_vertices": 244,
+      "source_polygons": 242,
+      "source_triangles": 484,
+      "materials": [
+        "shell"
+      ],
+      "custom_properties": {
+        "scope": "CONCEPT ONLY / NOT FOR FABRICATION",
+        "outer_diameter_mm": 156,
+        "axial_length_mm": 190
+      },
+      "bounds_gltf_m": {
+        "min": [
+          0.46,
+          0.012,
+          -0.078
+        ],
+        "max": [
+          0.65,
+          0.168,
+          -3.12284932850839e-18
+        ],
+        "size": [
+          0.19,
+          0.156,
+          0.078
+        ]
+      }
+    },
+    {
+      "name": "Exhaust_outer_shell_cutaway",
+      "source_mesh": "Exhaust_outer_shell_cutaway_mesh",
+      "group": "01_CUTAWAY_OUTER_SHELL",
+      "role": "physical",
+      "source_vertices": 244,
+      "source_polygons": 242,
+      "source_triangles": 484,
+      "materials": [
+        "shell"
+      ],
+      "custom_properties": {
+        "scope": "CONCEPT ONLY / NOT FOR FABRICATION",
+        "outer_diameter_mm": 180,
+        "axial_length_mm": 190
+      },
+      "bounds_gltf_m": {
+        "min": [
+          0.46,
+          0.0,
+          -0.09
+        ],
+        "max": [
+          0.65,
+          0.18,
+          -5.327213398463896e-18
+        ],
+        "size": [
+          0.19,
+          0.18,
+          0.09
+        ]
+      }
+    },
+    {
+      "name": "Front_full_envelope_rim",
+      "source_mesh": "Front_full_envelope_rim_mesh",
+      "group": "01_CUTAWAY_OUTER_SHELL",
+      "role": "physical",
+      "source_vertices": 484,
+      "source_polygons": 480,
+      "source_triangles": 960,
+      "materials": [
+        "shell"
+      ],
+      "custom_properties": {
+        "scope": "CONCEPT ONLY / NOT FOR FABRICATION",
+        "outer_diameter_mm": 180,
+        "axial_length_mm": 6
+      },
+      "bounds_gltf_m": {
+        "min": [
+          0.0,
+          0.0,
+          -0.09
+        ],
+        "max": [
+          0.006,
+          0.18,
+          0.09
+        ],
+        "size": [
+          0.006,
+          0.18,
+          0.18
+        ]
+      }
+    },
+    {
+      "name": "Fuel_connected_manifold_branches_and_inlet",
+      "source_mesh": "Torus",
+      "group": "06_FUEL_MANIFOLD_AND_INJECTOR_POSITIONS",
+      "role": "physical",
+      "source_vertices": 5576,
+      "source_polygons": 4284,
+      "source_triangles": 11188,
+      "materials": [
+        "fuel"
+      ],
+      "custom_properties": {
+        "scope": "CONCEPT ONLY / NOT FOR FABRICATION",
+        "fuel_route": "External inlet -> hollow annular manifold -> eight branches -> injector placeholders",
+        "injector_status": "Positions/directions only; actual atomization, flow, pressure and orifice design NOT specified",
+        "fuel_status": "Liquid-fuel supply architecture only; pump, regulator and control components not selected"
+      },
+      "bounds_gltf_m": {
+        "min": [
+          0.21099998474121096,
+          0.008,
+          -0.082
+        ],
+        "max": [
+          0.2445,
+          0.198,
+          0.082
+        ],
+        "size": [
+          0.03350001525878904,
+          0.19,
+          0.164
+        ]
+      }
+    },
+    {
+      "name": "HOT_GAS_direction",
+      "source_mesh": "Cone.005",
+      "group": "07_FLOW_ARROWS_VIEW_ONLY",
+      "role": "flow_annotation",
+      "source_vertices": 25,
+      "source_polygons": 25,
+      "source_triangles": 46,
+      "materials": [
+        "combustion"
+      ],
+      "custom_properties": {
+        "scope": "CONCEPT ONLY / NOT FOR FABRICATION",
+        "flow_annotation": true,
+        "excluded_from_engine_envelope": true
+      },
+      "bounds_gltf_m": {
+        "min": [
+          0.372,
+          0.10221150207519532,
+          -0.05882369613647461
+        ],
+        "max": [
+          0.378,
+          0.10781150817871094,
+          -0.05322369766235352
+        ],
+        "size": [
+          0.006000000000000005,
+          0.005600006103515617,
+          0.0055999984741210915
+        ]
+      }
+    },
+    {
+      "name": "HOT_GAS_line",
+      "source_mesh": "Cylinder.084",
+      "group": "07_FLOW_ARROWS_VIEW_ONLY",
+      "role": "flow_annotation",
+      "source_vertices": 64,
+      "source_polygons": 34,
+      "source_triangles": 124,
+      "materials": [
+        "combustion"
+      ],
+      "custom_properties": {
+        "scope": "CONCEPT ONLY / NOT FOR FABRICATION",
+        "flow_annotation": true,
+        "excluded_from_engine_envelope": true
+      },
+      "bounds_gltf_m": {
+        "min": [
+          0.28500000000000003,
+          0.10421150207519532,
+          -0.056823699951171876
+        ],
+        "max": [
+          0.375,
+          0.10581150817871093,
+          -0.05522369384765625
+        ],
+        "size": [
+          0.08999999999999997,
+          0.0016000061035156138,
+          0.0016000061035156277
+        ]
+      }
+    },
+    {
+      "name": "Inlet_outer_shell_cutaway",
+      "source_mesh": "Inlet_outer_shell_cutaway_mesh",
+      "group": "01_CUTAWAY_OUTER_SHELL",
+      "role": "physical",
+      "source_vertices": 244,
+      "source_polygons": 242,
+      "source_triangles": 484,
+      "materials": [
+        "shell"
+      ],
+      "custom_properties": {
+        "scope": "CONCEPT ONLY / NOT FOR FABRICATION",
+        "outer_diameter_mm": 180,
+        "axial_length_mm": 80
+      },
+      "bounds_gltf_m": {
+        "min": [
+          0.0,
+          0.0,
+          -0.09
+        ],
+        "max": [
+          0.08,
+          0.18,
+          -5.327213398463896e-18
+        ],
+        "size": [
+          0.08,
+          0.18,
+          0.09
+        ]
+      }
+    },
+    {
+      "name": "Radial_diffuser_back_shroud",
+      "source_mesh": "Radial_diffuser_back_shroud_mesh",
+      "group": "02_AIR_INLET_DIFFUSER",
+      "role": "physical",
+      "source_vertices": 244,
+      "source_polygons": 242,
+      "source_triangles": 484,
+      "materials": [
+        "air"
+      ],
+      "custom_properties": {
+        "scope": "CONCEPT ONLY / NOT FOR FABRICATION",
+        "outer_diameter_mm": 156,
+        "axial_length_mm": 5
+      },
+      "bounds_gltf_m": {
+        "min": [
+          0.145,
+          0.012,
+          -0.078
+        ],
+        "max": [
+          0.15,
+          0.168,
+          -4.347496128153999e-18
+        ],
+        "size": [
+          0.0050000000000000044,
+          0.156,
+          0.078
+        ]
+      }
+    },
+    {
+      "name": "Radial_diffuser_front_shroud",
+      "source_mesh": "Radial_diffuser_front_shroud_mesh",
+      "group": "02_AIR_INLET_DIFFUSER",
+      "role": "physical",
+      "source_vertices": 244,
+      "source_polygons": 242,
+      "source_triangles": 484,
+      "materials": [
+        "air"
+      ],
+      "custom_properties": {
+        "scope": "CONCEPT ONLY / NOT FOR FABRICATION",
+        "outer_diameter_mm": 168,
+        "axial_length_mm": 4
+      },
+      "bounds_gltf_m": {
+        "min": [
+          0.13,
+          0.006,
+          -0.084
+        ],
+        "max": [
+          0.134,
+          0.17400000000000002,
+          -4.286263692880512e-18
+        ],
+        "size": [
+          0.0040000000000000036,
+          0.168,
+          0.084
+        ]
+      }
+    },
+    {
+      "name": "Radial_diffuser_return_path_inner",
+      "source_mesh": "Radial_diffuser_return_path_inner_mesh",
+      "group": "02_AIR_INLET_DIFFUSER",
+      "role": "physical",
+      "source_vertices": 244,
+      "source_polygons": 242,
+      "source_triangles": 484,
+      "materials": [
+        "air"
+      ],
+      "custom_properties": {
+        "scope": "CONCEPT ONLY / NOT FOR FABRICATION",
+        "outer_diameter_mm": 156,
+        "axial_length_mm": 70
+      },
+      "bounds_gltf_m": {
+        "min": [
+          0.15,
+          0.012,
+          -0.078
+        ],
+        "max": [
+          0.22,
+          0.168,
+          -2.3268289405024803e-18
+        ],
+        "size": [
+          0.07,
+          0.156,
+          0.078
+        ]
+      }
+    },
+    {
+      "name": "Radial_diffuser_return_path_outer",
+      "source_mesh": "Radial_diffuser_return_path_outer_mesh",
+      "group": "02_AIR_INLET_DIFFUSER",
+      "role": "physical",
+      "source_vertices": 278,
+      "source_polygons": 259,
+      "source_triangles": 552,
+      "materials": [
+        "air"
+      ],
+      "custom_properties": {
+        "scope": "CONCEPT ONLY / NOT FOR FABRICATION",
+        "outer_diameter_mm": 174,
+        "axial_length_mm": 86
+      },
+      "bounds_gltf_m": {
+        "min": [
+          0.134,
+          0.003,
+          -0.08700000000000001
+        ],
+        "max": [
+          0.22,
+          0.177,
+          -5.143516516159909e-18
+        ],
+        "size": [
+          0.086,
+          0.174,
+          0.08700000000000001
+        ]
+      }
+    },
+    {
+      "name": "Rear_full_envelope_rim",
+      "source_mesh": "Rear_full_envelope_rim_mesh",
+      "group": "01_CUTAWAY_OUTER_SHELL",
+      "role": "physical",
+      "source_vertices": 484,
+      "source_polygons": 480,
+      "source_triangles": 960,
+      "materials": [
+        "shell"
+      ],
+      "custom_properties": {
+        "scope": "CONCEPT ONLY / NOT FOR FABRICATION",
+        "outer_diameter_mm": 180,
+        "axial_length_mm": 6
+      },
+      "bounds_gltf_m": {
+        "min": [
+          0.644,
+          0.0,
+          -0.09
+        ],
+        "max": [
+          0.65,
+          0.18,
+          0.09
+        ],
+        "size": [
+          0.006000000000000005,
+          0.18,
+          0.18
+        ]
+      }
+    },
+    {
+      "name": "Turbine_hub_COUPLED_TO_COMMON_SHAFT",
+      "source_mesh": "Cylinder.078",
+      "group": "03_COMMON_SHAFT_AND_SYMBOLIC_ROTORS",
+      "role": "physical",
+      "source_vertices": 128,
+      "source_polygons": 66,
+      "source_triangles": 252,
+      "materials": [
+        "rotor"
+      ],
+      "custom_properties": {
+        "scope": "CONCEPT ONLY / NOT FOR FABRICATION"
+      },
+      "bounds_gltf_m": {
+        "min": [
+          0.39,
+          0.069,
+          -0.021
+        ],
+        "max": [
+          0.46,
+          0.111,
+          0.021
+        ],
+        "size": [
+          0.07,
+          0.041999999999999996,
+          0.042
+        ]
+      }
+    },
+    {
+      "name": "Turbine_outer_shell_cutaway",
+      "source_mesh": "Turbine_outer_shell_cutaway_mesh",
+      "group": "01_CUTAWAY_OUTER_SHELL",
+      "role": "physical",
+      "source_vertices": 244,
+      "source_polygons": 242,
+      "source_triangles": 484,
+      "materials": [
+        "shell"
+      ],
+      "custom_properties": {
+        "scope": "CONCEPT ONLY / NOT FOR FABRICATION",
+        "outer_diameter_mm": 180,
+        "axial_length_mm": 70
+      },
+      "bounds_gltf_m": {
+        "min": [
+          0.39,
+          0.0,
+          -0.09
+        ],
+        "max": [
+          0.46,
+          0.18,
+          -5.327213398463896e-18
+        ],
+        "size": [
+          0.07,
+          0.18,
+          0.09
+        ]
+      }
+    },
+    {
+      "name": "Turbine_symbolic_non-aerodynamic_01",
+      "source_mesh": "Turbine_symbolic_non-aerodynamic_01_mesh",
+      "group": "03_COMMON_SHAFT_AND_SYMBOLIC_ROTORS",
+      "role": "physical",
+      "source_vertices": 8,
+      "source_polygons": 6,
+      "source_triangles": 12,
+      "materials": [
+        "rotor"
+      ],
+      "custom_properties": {
+        "scope": "CONCEPT ONLY / NOT FOR FABRICATION"
+      },
+      "bounds_gltf_m": {
+        "min": [
+          0.41000000000000003,
+          0.08460728454589844,
+          -0.059987998962402346
+        ],
+        "max": [
+          0.438,
+          0.09539271545410156,
+          -0.020848981857299807
+        ],
+        "size": [
+          0.02799999999999997,
+          0.010785430908203122,
+          0.039139017105102536
+        ]
+      }
+    },
+    {
+      "name": "Turbine_symbolic_non-aerodynamic_02",
+      "source_mesh": "Turbine_symbolic_non-aerodynamic_02_mesh",
+      "group": "03_COMMON_SHAFT_AND_SYMBOLIC_ROTORS",
+      "role": "physical",
+      "source_vertices": 8,
+      "source_polygons": 6,
+      "source_triangles": 12,
+      "materials": [
+        "rotor"
+      ],
+      "custom_properties": {
+        "scope": "CONCEPT ONLY / NOT FOR FABRICATION"
+      },
+      "bounds_gltf_m": {
+        "min": [
+          0.41000000000000003,
+          0.0982473373413086,
+          -0.05444757843017578
+        ],
+        "max": [
+          0.438,
+          0.12454880523681641,
+          -0.016798768997192383
+        ],
+        "size": [
+          0.02799999999999997,
+          0.026301467895507816,
+          0.0376488094329834
+        ]
+      }
+    },
+    {
+      "name": "Turbine_symbolic_non-aerodynamic_03",
+      "source_mesh": "Turbine_symbolic_non-aerodynamic_03_mesh",
+      "group": "03_COMMON_SHAFT_AND_SYMBOLIC_ROTORS",
+      "role": "physical",
+      "source_vertices": 8,
+      "source_polygons": 6,
+      "source_triangles": 12,
+      "materials": [
+        "rotor"
+      ],
+      "custom_properties": {
+        "scope": "CONCEPT ONLY / NOT FOR FABRICATION"
+      },
+      "bounds_gltf_m": {
+        "min": [
+          0.41000000000000003,
+          0.10679876708984375,
+          -0.034548809051513675
+        ],
+        "max": [
+          0.438,
+          0.1444475860595703,
+          -0.008247340202331543
+        ],
+        "size": [
+          0.02799999999999997,
+          0.037648818969726563,
+          0.026301468849182132
+        ]
+      }
+    },
+    {
+      "name": "Turbine_symbolic_non-aerodynamic_04",
+      "source_mesh": "Turbine_symbolic_non-aerodynamic_04_mesh",
+      "group": "03_COMMON_SHAFT_AND_SYMBOLIC_ROTORS",
+      "role": "physical",
+      "source_vertices": 8,
+      "source_polygons": 6,
+      "source_triangles": 12,
+      "materials": [
+        "rotor"
+      ],
+      "custom_properties": {
+        "scope": "CONCEPT ONLY / NOT FOR FABRICATION"
+      },
+      "bounds_gltf_m": {
+        "min": [
+          0.41000000000000003,
+          0.11084898376464844,
+          -0.0053927130699157715
+        ],
+        "max": [
+          0.438,
+          0.14998800659179687,
+          0.0053927130699157715
+        ],
+        "size": [
+          0.02799999999999997,
+          0.03913902282714843,
+          0.010785426139831543
+        ]
+      }
+    },
+    {
+      "name": "Turbine_symbolic_non-aerodynamic_05",
+      "source_mesh": "Turbine_symbolic_non-aerodynamic_05_mesh",
+      "group": "03_COMMON_SHAFT_AND_SYMBOLIC_ROTORS",
+      "role": "physical",
+      "source_vertices": 8,
+      "source_polygons": 6,
+      "source_triangles": 12,
+      "materials": [
+        "rotor"
+      ],
+      "custom_properties": {
+        "scope": "CONCEPT ONLY / NOT FOR FABRICATION"
+      },
+      "bounds_gltf_m": {
+        "min": [
+          0.41000000000000003,
+          0.10679876708984375,
+          0.008247340202331543
+        ],
+        "max": [
+          0.438,
+          0.1444475860595703,
+          0.034548809051513675
+        ],
+        "size": [
+          0.02799999999999997,
+          0.037648818969726563,
+          0.026301468849182132
+        ]
+      }
+    },
+    {
+      "name": "Turbine_symbolic_non-aerodynamic_06",
+      "source_mesh": "Turbine_symbolic_non-aerodynamic_06_mesh",
+      "group": "03_COMMON_SHAFT_AND_SYMBOLIC_ROTORS",
+      "role": "physical",
+      "source_vertices": 8,
+      "source_polygons": 6,
+      "source_triangles": 12,
+      "materials": [
+        "rotor"
+      ],
+      "custom_properties": {
+        "scope": "CONCEPT ONLY / NOT FOR FABRICATION"
+      },
+      "bounds_gltf_m": {
+        "min": [
+          0.41000000000000003,
+          0.0982473373413086,
+          0.016798768997192383
+        ],
+        "max": [
+          0.438,
+          0.12454880523681641,
+          0.05444757843017578
+        ],
+        "size": [
+          0.02799999999999997,
+          0.026301467895507816,
+          0.0376488094329834
+        ]
+      }
+    },
+    {
+      "name": "Turbine_symbolic_non-aerodynamic_07",
+      "source_mesh": "Turbine_symbolic_non-aerodynamic_07_mesh",
+      "group": "03_COMMON_SHAFT_AND_SYMBOLIC_ROTORS",
+      "role": "physical",
+      "source_vertices": 8,
+      "source_polygons": 6,
+      "source_triangles": 12,
+      "materials": [
+        "rotor"
+      ],
+      "custom_properties": {
+        "scope": "CONCEPT ONLY / NOT FOR FABRICATION"
+      },
+      "bounds_gltf_m": {
+        "min": [
+          0.41000000000000003,
+          0.08460728454589844,
+          0.020848981857299807
+        ],
+        "max": [
+          0.438,
+          0.09539271545410156,
+          0.059987998962402346
+        ],
+        "size": [
+          0.02799999999999997,
+          0.010785430908203122,
+          0.039139017105102536
+        ]
+      }
+    },
+    {
+      "name": "Turbine_symbolic_non-aerodynamic_08",
+      "source_mesh": "Turbine_symbolic_non-aerodynamic_08_mesh",
+      "group": "03_COMMON_SHAFT_AND_SYMBOLIC_ROTORS",
+      "role": "physical",
+      "source_vertices": 8,
+      "source_polygons": 6,
+      "source_triangles": 12,
+      "materials": [
+        "rotor"
+      ],
+      "custom_properties": {
+        "scope": "CONCEPT ONLY / NOT FOR FABRICATION"
+      },
+      "bounds_gltf_m": {
+        "min": [
+          0.41000000000000003,
+          0.05545119094848633,
+          0.016798768997192383
+        ],
+        "max": [
+          0.438,
+          0.08175266265869141,
+          0.05444757843017578
+        ],
+        "size": [
+          0.02799999999999997,
+          0.026301471710205082,
+          0.0376488094329834
+        ]
+      }
+    },
+    {
+      "name": "Turbine_symbolic_non-aerodynamic_09",
+      "source_mesh": "Turbine_symbolic_non-aerodynamic_09_mesh",
+      "group": "03_COMMON_SHAFT_AND_SYMBOLIC_ROTORS",
+      "role": "physical",
+      "source_vertices": 8,
+      "source_polygons": 6,
+      "source_triangles": 12,
+      "materials": [
+        "rotor"
+      ],
+      "custom_properties": {
+        "scope": "CONCEPT ONLY / NOT FOR FABRICATION"
+      },
+      "bounds_gltf_m": {
+        "min": [
+          0.41000000000000003,
+          0.035552421569824216,
+          0.008247340202331543
+        ],
+        "max": [
+          0.438,
+          0.07320123291015625,
+          0.034548809051513675
+        ],
+        "size": [
+          0.02799999999999997,
+          0.03764881134033203,
+          0.026301468849182132
+        ]
+      }
+    },
+    {
+      "name": "Turbine_symbolic_non-aerodynamic_10",
+      "source_mesh": "Turbine_symbolic_non-aerodynamic_10_mesh",
+      "group": "03_COMMON_SHAFT_AND_SYMBOLIC_ROTORS",
+      "role": "physical",
+      "source_vertices": 8,
+      "source_polygons": 6,
+      "source_triangles": 12,
+      "materials": [
+        "rotor"
+      ],
+      "custom_properties": {
+        "scope": "CONCEPT ONLY / NOT FOR FABRICATION"
+      },
+      "bounds_gltf_m": {
+        "min": [
+          0.41000000000000003,
+          0.030011999130249024,
+          -0.0053927130699157715
+        ],
+        "max": [
+          0.438,
+          0.06915101623535157,
+          0.0053927130699157715
+        ],
+        "size": [
+          0.02799999999999997,
+          0.03913901710510254,
+          0.010785426139831543
+        ]
+      }
+    },
+    {
+      "name": "Turbine_symbolic_non-aerodynamic_11",
+      "source_mesh": "Turbine_symbolic_non-aerodynamic_11_mesh",
+      "group": "03_COMMON_SHAFT_AND_SYMBOLIC_ROTORS",
+      "role": "physical",
+      "source_vertices": 8,
+      "source_polygons": 6,
+      "source_triangles": 12,
+      "materials": [
+        "rotor"
+      ],
+      "custom_properties": {
+        "scope": "CONCEPT ONLY / NOT FOR FABRICATION"
+      },
+      "bounds_gltf_m": {
+        "min": [
+          0.41000000000000003,
+          0.035552421569824216,
+          -0.034548809051513675
+        ],
+        "max": [
+          0.438,
+          0.07320123291015625,
+          -0.008247340202331543
+        ],
+        "size": [
+          0.02799999999999997,
+          0.03764881134033203,
+          0.026301468849182132
+        ]
+      }
+    },
+    {
+      "name": "Turbine_symbolic_non-aerodynamic_12",
+      "source_mesh": "Turbine_symbolic_non-aerodynamic_12_mesh",
+      "group": "03_COMMON_SHAFT_AND_SYMBOLIC_ROTORS",
+      "role": "physical",
+      "source_vertices": 8,
+      "source_polygons": 6,
+      "source_triangles": 12,
+      "materials": [
+        "rotor"
+      ],
+      "custom_properties": {
+        "scope": "CONCEPT ONLY / NOT FOR FABRICATION"
+      },
+      "bounds_gltf_m": {
+        "min": [
+          0.41000000000000003,
+          0.05545119094848633,
+          -0.05444757843017578
+        ],
+        "max": [
+          0.438,
+          0.08175266265869141,
+          -0.016798768997192383
+        ],
+        "size": [
+          0.02799999999999997,
+          0.026301471710205082,
+          0.0376488094329834
+        ]
+      }
+    },
+    {
+      "name": "Turbine_tip_review_ring_D120",
+      "source_mesh": "Turbine_tip_review_ring_D120_mesh",
+      "group": "02_AIR_INLET_DIFFUSER",
+      "role": "physical",
+      "source_vertices": 244,
+      "source_polygons": 242,
+      "source_triangles": 484,
+      "materials": [
+        "air"
+      ],
+      "custom_properties": {
+        "scope": "CONCEPT ONLY / NOT FOR FABRICATION",
+        "outer_diameter_mm": 120,
+        "axial_length_mm": 6
+      },
+      "bounds_gltf_m": {
+        "min": [
+          0.44,
+          0.03,
+          -0.06
+        ],
+        "max": [
+          0.446,
+          0.15,
+          -3.5514757401480886e-18
+        ],
+        "size": [
+          0.006000000000000005,
+          0.12,
+          0.05999999999999999
+        ]
+      }
+    }
+  ],
+  "glb_sha256": "2d63ea7a2dd61f6ac8e313305024f332ca07f9f0b21c7e2d3428caa7e3fce299",
+  "validation": {
+    "passed": true,
+    "glb_version": 2,
+    "glb_bytes": 1551268,
+    "scene_nodes": 69,
+    "mesh_nodes": 61,
+    "mesh_definitions": 61,
+    "physical_meshes": 49,
+    "flow_annotation_meshes": 12,
+    "materials": 5,
+    "triangles": 28564,
+    "physical_bbox_gltf_m": {
+      "min": [
+        0.0,
+        0.0,
+        -0.09000000427477062
+      ],
+      "max": [
+        0.6500000308733433,
+        0.19800002431832914,
+        0.09000000427477062
+      ],
+      "size": [
+        0.6500000308733433,
+        0.19800002431832914,
+        0.18000000854954123
+      ]
+    },
+    "flow_bbox_gltf_m": {
+      "min": [
+        0.1352000059280191,
+        0.10221151002942283,
+        -0.07844705352256127
+      ],
+      "max": [
+        0.3780000179540366,
+        0.11583924586002517,
+        -0.053223695660390286
+      ],
+      "size": [
+        0.2428000120260175,
+        0.013627735830602339,
+        0.02522335786217099
+      ]
+    },
+    "excluded_camera_lights_comparison_meshes": true,
+    "source_custom_properties_and_material_assignments_preserved": true,
+    "source_material_pbr_parameters_preserved": true,
+    "parameters_sha256": "4efaf0a9392704611e7d11cc54700beeff8bbe1e4c341bf5e0fe0059f56ce2da",
+    "parameter_role": "Current comparison-reference metadata only; unchanged C3 original source geometry",
+    "glb_sha256": "2d63ea7a2dd61f6ac8e313305024f332ca07f9f0b21c7e2d3428caa7e3fce299"
+  },
+  "parameters_sha256": "4efaf0a9392704611e7d11cc54700beeff8bbe1e4c341bf5e0fe0059f56ce2da",
+  "reference_parameter_revision": "C5-R1.3",
+  "C5_parameter_role": "Current comparison-reference metadata only; unchanged C3 original source geometry"
+}

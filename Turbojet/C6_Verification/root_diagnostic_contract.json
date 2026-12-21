@@ -1,0 +1,15 @@
+{
+  "frozen_before_new_root_diagnostic": true,
+  "scope": "Diagnostic use of original separately implemented C5 F equations; not a newly independent checker and not a new physical case",
+  "coordinate_scale": {"mdot_kg_s":0.1,"Pt6_core_Pa":100000.0},
+  "residual_scale_kg_s":0.1,
+  "local_seeds_relative": [[1.0,1.0],[0.997,1.003],[1.003,0.997],[0.99,1.01],[1.01,0.99]],
+  "root_xtol":1e-11,
+  "root_residual_max_for_diagnostic_convergence":1e-9,
+  "scaled_root_cluster_radius":1e-7,
+  "central_difference_steps_scaled": [0.0001,0.00001,0.000001],
+  "high_condition_number_diagnostic_flag":100000000.0,
+  "historical_coordinate_gate": {"rtol":1e-8,"atol":1e-9,"rule":"max"},
+  "precision_tests": ["Python JSON binary64 float roundtrip", "hypothetical14significant-digit loss relative to original coordinate gate"],
+  "limits": ["Local seeds cannot establish global uniqueness or exclude tangential roots outside probed neighborhoods", "Finite-difference Jacobian and original F model share assumptions", "No historical FAIL is replaced by convergence of a different numerical solve"]
+}

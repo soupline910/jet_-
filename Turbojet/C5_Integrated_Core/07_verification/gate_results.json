@@ -1,0 +1,178 @@
+{
+  "schema": "c5.independent_verification.gates.v1",
+  "generated_UTC": "2026-10-21T12:18:47.393404+00:00",
+  "shared_sha256": "4efaf0a9392704611e7d11cc54700beeff8bbe1e4c341bf5e0fe0059f56ce2da",
+  "overall_working_engine_or_release": "INSUFFICIENT",
+  "status_rule": "Each status applies only to its named scope. FAIL and INSUFFICIENT remain visible; no aggregate all-pass claim.",
+  "gates": [
+    {
+      "id": "version_and_source_preservation",
+      "status": "PASS",
+      "scope_KO": "현재 공통 입력/주 코드/부품 코드/저장 형상 해시 일치 및 C3 원본 보존",
+      "evidence": [
+        "system_replay.json",
+        "geometry_snapshot_summary.json",
+        "baseline_replay.json"
+      ]
+    },
+    {
+      "id": "revision_numeric_and_saved_vertex_invariance",
+      "status": "PASS",
+      "scope_KO": "R1.2 보존 입력/독립 수치/CFD저장장/저장 정점·개수·폐쇄·체적의 불변성. 이전 face연결 byte는 별도 미보존",
+      "evidence": [
+        "R1_2_to_R1_3_independent_invariance.json"
+      ]
+    },
+    {
+      "id": "NASA_exact_locator_and_applicability",
+      "status": "PASS",
+      "scope_KO": "독립 확보한 원문 텍스트의 정확한 위치/평균법/기계 차이/접근 한계를 명시한 범위",
+      "evidence": [
+        "SOURCE_AUDIT_KO.md",
+        "sources/NASA_primary_page_locators.json"
+      ]
+    },
+    {
+      "id": "component_saved_numeric_arithmetic",
+      "status": "PASS",
+      "scope_KO": "793행 중 수치가 저장된 618행 및 3개 참조점. 175행 부재/물리맵 검증은 제외",
+      "evidence": [
+        "component_replay.json"
+      ]
+    },
+    {
+      "id": "system_saved_input_arithmetic",
+      "status": "PASS",
+      "scope_KO": "동일 저장 입력의 독립 방정식, 엔탈피/전체 에너지 장부, 동일 실제 N 및 모델 P/omega",
+      "evidence": [
+        "system_replay.json"
+      ]
+    },
+    {
+      "id": "reported_local_root_convergence",
+      "status": "PASS",
+      "scope_KO": "보고된 27개 근에서 약간 이동한 초기값으로 독립 방정식을 다시 풀어 국소 수렴. 전역 부재 증명 제외",
+      "evidence": [
+        "system_replay.json"
+      ]
+    },
+    {
+      "id": "local_root_coordinate_predeclared_agreement",
+      "status": "FAIL",
+      "scope_KO": "사전 rtol1e-8/atol1e-9 기준 13/27 불일치. 허용치를 완화해 통과시키지 않음",
+      "evidence": [
+        "ACCEPTANCE_KO.md",
+        "system_replay.json"
+      ]
+    },
+    {
+      "id": "matched_sensitivity_arithmetic",
+      "status": "PASS",
+      "scope_KO": "37개 저장 근의 독립 재계산; 26개 미매칭 시나리오의 부재는 독립 증명하지 않음",
+      "evidence": [
+        "system_replay.json"
+      ]
+    },
+    {
+      "id": "equal_condition_component_study",
+      "status": "PASS",
+      "scope_KO": "같은 N/유량/입구/실제 효율/slip인 조건부 성분 비교의 산술. 실제 매칭 운전점 제외",
+      "evidence": [
+        "system_replay.json"
+      ]
+    },
+    {
+      "id": "CFD_frozen_BC_and_wall_profile_contract",
+      "status": "PASS",
+      "scope_KO": "실제0-field/시간법/난류/벽정점과 동결 mean/선회/정압·2D프로파일 대응",
+      "evidence": [
+        "cfd_contract_audit.json"
+      ]
+    },
+    {
+      "id": "CFD_pressure_profile_single_source",
+      "status": "PASS",
+      "scope_KO": "실제 p0±1%/k340/omega10000/Pr.71을 canonical shared값 및 SI차원과 대조한 범위. 물리 입력 실측은 아님",
+      "evidence": [
+        "cfd_contract_audit.json"
+      ]
+    },
+    {
+      "id": "CFD_raw_postprocessing_replay",
+      "status": "PASS",
+      "scope_KO": "실패 장의 원시 보존 flux/총상태/대류 엔탈피/저장 질량 및 에너지 후처리 일치",
+      "evidence": [
+        "cfd_replay.json"
+      ]
+    },
+    {
+      "id": "CFD_solver_numerical_acceptance",
+      "status": "FAIL",
+      "scope_KO": "9개 실제 시도의 fatal/미수렴. 정상 압력회복·순위 산출 금지",
+      "evidence": [
+        "cfd_replay.json"
+      ]
+    },
+    {
+      "id": "CFD_grid_GCI",
+      "status": "INSUFFICIENT",
+      "scope_KO": "3개 체계 격자에 수렴해/관측차수/점근영역/시간 수렴이 없음",
+      "evidence": [
+        "cfd_replay.json",
+        "NASA_GCI_example_replay.json"
+      ]
+    },
+    {
+      "id": "saved_full360_geometry_contract",
+      "status": "PASS",
+      "scope_KO": "저장 역할/단위/부품/치수/232공기포트/폐쇄 edge 및 GLB 좌표 일치와 냉간 rotor-static 검사 한정",
+      "evidence": [
+        "geometry_snapshot_summary.json",
+        "minimal_geometry_contract.json",
+        "performance_geometry_contract.json"
+      ]
+    },
+    {
+      "id": "C_to_D_momentum_static_feed",
+      "status": "INSUFFICIENT",
+      "scope_KO": "Pt/Tt/mdot 연결에는 잔류 선회/분포/정압회복/벽 토크의 물리적 연결이 빠짐. D 내부 compatibility로 대신할 수 없음",
+      "evidence": [
+        "momentum_transfer_audit.json"
+      ]
+    },
+    {
+      "id": "nominal_self_sustaining_point",
+      "status": "FAIL",
+      "scope_KO": "주 계산의 명목 선언 영역에서 외부축0 근 미확보. F는 전역 부재나 실제 엔진 불가능을 증명하지 않음",
+      "evidence": [
+        "../02_system/results/results.json",
+        "system_replay.json"
+      ]
+    },
+    {
+      "id": "full_component_model_sufficiency",
+      "status": "INSUFFICIENT",
+      "scope_KO": "실측 압축기/터빈 맵, C→D 운동량, 실제 분무/화염/열/씰/풍손/지지/열간 간극 미확보",
+      "evidence": [
+        "momentum_transfer_audit.json",
+        "geometry_snapshot_summary.json"
+      ]
+    },
+    {
+      "id": "bench_validation",
+      "status": "INSUFFICIENT",
+      "scope_KO": "새 후보 실물 계측·성능·열간/내구 시험 없음",
+      "evidence": [
+        "report_KO.md"
+      ]
+    },
+    {
+      "id": "historical_mission_and_budget",
+      "status": "INSUFFICIENT",
+      "scope_KO": "30kg/15m/s/600s/50만원은 과거 가정이며 현재 재확정된 합격 입력이 아님",
+      "evidence": [
+        "ACCEPTANCE_KO.md"
+      ]
+    }
+  ]
+}

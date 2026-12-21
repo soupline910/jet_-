@@ -1,0 +1,18 @@
+{
+  "canonical_config_path": "system.properties.diagnostic_air_viscosity",
+  "definition_from_frozen_shared": {
+    "model": "Sutherland dilute-air diagnostic approximation",
+    "mu_ref_Pa_s": 1.716e-05,
+    "T_ref_K": 273.15,
+    "S_K": 110.4,
+    "temperature_argument": "S1 eye absolute static temperature after axial kinetic subtraction",
+    "scope": "Reynolds diagnostic only; no contribution to head/pressure/flow/shaft-power matching",
+    "source_status": "Declared engineering constitutive approximation, not HECC measured properties; exact primary coefficient source not fetched in this session"
+  },
+  "equation": "mu(T)=mu_ref*(T/T_ref)^(3/2)*(T_ref+S)/(T+S)",
+  "code_location": "compressor_model.py:265 (mu1)",
+  "config_sha256": "4efaf0a9392704611e7d11cc54700beeff8bbe1e4c341bf5e0fe0059f56ce2da",
+  "matching_contribution": "none; viscosity and absolute Reynolds number are diagnostics only",
+  "separate_CFD_model": "Component C uses an independently declared constant-viscosity approximation; do not interchange with this temperature-dependent law.",
+  "similarity_limit": "Reference Re ratios assume equal inlet density and viscosity, not transferred HECC properties."
+}

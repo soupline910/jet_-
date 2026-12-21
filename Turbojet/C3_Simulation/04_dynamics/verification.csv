@@ -1,0 +1,31 @@
+check,observed_abs_error,tolerance,unit,status,scope
+constant_F_over_m_speed,1.4210854715202004e-14,1e-09,m/s,NUMERICAL_VERIFIED,"No resistance, constant mass: v=v0+Ft/m"
+constant_F_over_m_distance,2.2737367544323206e-13,1e-07,m,NUMERICAL_VERIFIED,"No resistance, constant mass: x=x0+v0*t+Ft^2/(2m)"
+linear_drag_speed,8.733103129543451e-11,1e-07,m/s,NUMERICAL_VERIFIED,"m dv/dt=45-3v; terminal=15 m/s, tau=10 s"
+linear_drag_distance,8.730012268642895e-10,1e-06,m,NUMERICAL_VERIFIED,Independent exponential closed-form position
+quadratic_drag_speed,9.14557318765219e-11,1e-07,m/s,NUMERICAL_VERIFIED,m dv/dt=(47.22975-5.886)-0.18375v^2; terminal=15 m/s
+quadratic_drag_distance,4.993125912733376e-10,1e-06,m,NUMERICAL_VERIFIED,Independent log(cosh) closed-form position
+variable_mass_speed,1.616484723854228e-13,1e-08,m/s,NUMERICAL_VERIFIED,Installed-net-force boundary: v=(F/q)ln(m0/(m0-qt)); no added rocket term
+variable_mass_distance,4.758149430017511e-10,1e-06,m,NUMERICAL_VERIFIED,Independent integral of variable-mass logarithmic velocity
+wheel_equivalent_inertia_speed,1.7763568394002505e-15,1e-09,m/s,NUMERICAL_VERIFIED,11 N / (30+3) kg for 30 s; wheel mass adds inertia only
+target_event_time,2.3883117705736367e-11,1e-07,s,NUMERICAL_VERIFIED,"62.22975 N is a separate conditional force cap, not an engine throttle point"
+target_event_distance,4.319247182138497e-10,1e-06,m,NUMERICAL_VERIFIED,Independent distance integral to 15 m/s
+allocated_600s_fuel,1.9791460137419392e-14,1e-10,kg,NUMERICAL_VERIFIED,The rounded conditional A flow is applied only during this 600-second hold snapshot
+ideal_600s_hold_speed,0.0,1e-09,m/s,NUMERICAL_VERIFIED,An ideal assumed force source supplies the time-varying demand
+ideal_600s_hold_distance,0.0,1e-07,m,NUMERICAL_VERIFIED,"15 m/s times 600 s, with speed already 15 m/s at this scenario's t=0"
+variable_mass_energy_term,1.9895196601282805e-12,1e-08,J,NUMERICAL_VERIFIED,Includes 0.5*m_dot*v^2 in d[0.5(m+Mrot)v^2]/dt
+free_energy_balance,5.002220859751105e-12,1e-05,J,NUMERICAL_VERIFIED,Delta kinetic = Wthrust-Wrolling-Wdrag-Wgrade+integral(0.5*m_dot*v^2)
+free_momentum_balance,3.410605131648481e-13,1e-06,N*s,NUMERICAL_VERIFIED,Delta[(m+Mrot)v] = impulse(net force)+integral(m_dot*v)
+linear_energy_balance,1.2343207345111296e-08,1e-05,J,NUMERICAL_VERIFIED,Delta kinetic = Wthrust-Wrolling-Wdrag-Wgrade+integral(0.5*m_dot*v^2)
+linear_momentum_balance,2.0463630789890885e-12,1e-06,N*s,NUMERICAL_VERIFIED,Delta[(m+Mrot)v] = impulse(net force)+integral(m_dot*v)
+quadratic_energy_balance,6.820243925176328e-09,1e-05,J,NUMERICAL_VERIFIED,Delta kinetic = Wthrust-Wrolling-Wdrag-Wgrade+integral(0.5*m_dot*v^2)
+quadratic_momentum_balance,1.4779288903810084e-11,1e-06,N*s,NUMERICAL_VERIFIED,Delta[(m+Mrot)v] = impulse(net force)+integral(m_dot*v)
+variable_mass_energy_balance,9.094947017729282e-12,1e-05,J,NUMERICAL_VERIFIED,Delta kinetic = Wthrust-Wrolling-Wdrag-Wgrade+integral(0.5*m_dot*v^2)
+variable_mass_momentum_balance,3.410605131648481e-13,1e-06,N*s,NUMERICAL_VERIFIED,Delta[(m+Mrot)v] = impulse(net force)+integral(m_dot*v)
+wheel_energy_balance,1.1368683772161603e-12,1e-05,J,NUMERICAL_VERIFIED,Delta kinetic = Wthrust-Wrolling-Wdrag-Wgrade+integral(0.5*m_dot*v^2)
+wheel_momentum_balance,1.9895196601282805e-13,1e-06,N*s,NUMERICAL_VERIFIED,Delta[(m+Mrot)v] = impulse(net force)+integral(m_dot*v)
+hold_energy_balance,1.751629952195799e-10,1e-05,J,NUMERICAL_VERIFIED,Delta kinetic = Wthrust-Wrolling-Wdrag-Wgrade+integral(0.5*m_dot*v^2)
+hold_momentum_balance,1.1322498494337196e-11,1e-06,N*s,NUMERICAL_VERIFIED,Delta[(m+Mrot)v] = impulse(net force)+integral(m_dot*v)
+rtol_refinement_speed_error_ratio,1.6007493660227804e-06,0.01,ratio,NUMERICAL_VERIFIED,Final refinement reduces max velocity error by at least 100 times
+max_step_refinement_speed_error_ratio,4.855195006138922e-08,0.01,ratio,NUMERICAL_VERIFIED,Final refinement reduces max velocity error by at least 100 times
+RK45_vs_DOP853_speed,9.14539555196825e-11,1e-07,m/s,NUMERICAL_VERIFIED,Cross-method comparison of two actual SciPy integrators

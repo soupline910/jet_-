@@ -1,0 +1,1274 @@
+{
+  "schema": "C6_fresh_evaluated_world_surface_v1",
+  "pid": 35513,
+  "source_blend": "/workspace/rocket-planer/Turbojet/C5_Integrated_Core/06_geometry/candidate/minimal_change/minimal_change_fluid_full_annulus.blend",
+  "source_sha256_before": "22984aa95d06e932f2b1b9a2f2e253a7b599b98bac2027b1307f2605988de4d9",
+  "source_sha256_after": "22984aa95d06e932f2b1b9a2f2e253a7b599b98bac2027b1307f2605988de4d9",
+  "fresh_open_mainfile": true,
+  "blender_version": "4.3.2",
+  "blender_binary": "/usr/bin/blender",
+  "blender_build_hash": "Unknown",
+  "script_sha256": "2ddc9cda7459639e39b51fa407687665344c170c1ce8016f4fb7d75c07829304",
+  "scene_name": "Scene",
+  "scene_properties": {
+    "variant": "minimal_change",
+    "parameters_sha256": "4efaf0a9392704611e7d11cc54700beeff8bbe1e4c341bf5e0fe0059f56ce2da",
+    "parameter_revision": "C5-R1.3",
+    "model_role": "fluid_full360",
+    "scope": "CONDITIONAL R&D CANDIDATE / NOT FOR FABRICATION / NO VALIDATED ENGINE PERFORMANCE",
+    "units": "Mesh numerical coordinates SI metres; dimensions in millimetres = coordinates*1000",
+    "turbine_status": "NGV/turbine represented only by conditional interface duct; no aerodynamic blade row or map",
+    "allowed_part_joins": "Shaft/hub/blade roots; shroud/diffuser housing joins; liner/aft closure joins. Assembly interference-free manufacturing fit NOT claimed.",
+    "parameters_sha256_original_shape_build": "6c29cfcbf52b03ddb4881b30b0d0ec9cc74b0cda4262ce26e58118ce5b95461d",
+    "geometry_variants_sha256": "51f7981ee1171cc11eca71309c1e80f819f313a10ef3d60226bdb35b1a9d1d95",
+    "metadata_only_R1_2_to_R1_3": true
+  },
+  "scene_units": {
+    "system": "METRIC",
+    "scale_length": 1.0,
+    "length_unit": "MILLIMETERS"
+  },
+  "source_numeric_coordinate_to_m": 1.0,
+  "coordinate_contract": "World evaluated coordinates multiplied only by explicit source-unit-m; scene display unit does not rescale numeric vertices",
+  "visibility_policy": "All scene objects and collections enabled only in memory after recording original flags; no visibility-based role inference",
+  "collection_visibility_before": [
+    {
+      "name": "01_case",
+      "hide_viewport": false,
+      "hide_render": false
+    },
+    {
+      "name": "02_compressor",
+      "hide_viewport": false,
+      "hide_render": false
+    },
+    {
+      "name": "03_diffuser",
+      "hide_viewport": false,
+      "hide_render": false
+    },
+    {
+      "name": "04_combustor",
+      "hide_viewport": false,
+      "hide_render": false
+    },
+    {
+      "name": "05_fuel_positions",
+      "hide_viewport": false,
+      "hide_render": false
+    },
+    {
+      "name": "06_hot_interface",
+      "hide_viewport": false,
+      "hide_render": false
+    },
+    {
+      "name": "07_exhaust",
+      "hide_viewport": false,
+      "hide_render": false
+    },
+    {
+      "name": "08_ACTUAL_STATIONARY_CORE_FLUID_FULL_ANNULUS",
+      "hide_viewport": false,
+      "hide_render": false
+    }
+  ],
+  "mesh_objects": [
+    {
+      "object_name": "Fluid_core_actual_metal_subtracted",
+      "evaluated_name": "Fluid_core_actual_metal_subtracted",
+      "is_instance": false,
+      "persistent_id": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "object_type": "MESH",
+      "object_properties": {
+        "model_role": "fluid_full360",
+        "geometry_units": "m",
+        "domain_scope": "Stationary radial compressor outlet→diffuser/return/plenum→actual dome/liner holes→combustor exit; no rotating passages, chemistry, NGV or turbine domain",
+        "construction": "Full-annulus frozen meridional envelope plus combustor enclosure minus robust union of every candidate solid and separate liquid-fuel lumen; manifold3d3.5.1",
+        "wall_roles": "Actual enclosing metal plus declared computational caps: radial inlet at r2, gas outlet annulus at liner end, and UNRESOLVED shaft-seal port of explicitly included backface cavity. This port is not a metal seal.",
+        "backface_cavity_included": true,
+        "shaft_seal_port_physical_wall": false,
+        "shaft_seal_interface_json": "{\"type\": \"unresolved shaft-seal/backface-cavity interface, computational cap only\", \"surface\": \"cylindrical R=0.012 m\", \"radius_m\": 0.012, \"x0_m\": 0.15, \"x1_m\": 0.1503, \"area_m2\": 2.261946710584651e-05, \"physical_wall\": false}",
+        "cavity_loss_scope": "Added cavity losses/leakage not represented by C component CFD or validated by A assumed2% overboard leak",
+        "parameters_sha256": "4efaf0a9392704611e7d11cc54700beeff8bbe1e4c341bf5e0fe0059f56ce2da",
+        "conditional_dimensions": true,
+        "parameter_revision": "C5-R1.3",
+        "geometry_variants_sha256": "51f7981ee1171cc11eca71309c1e80f819f313a10ef3d60226bdb35b1a9d1d95"
+      },
+      "visibility_before": {
+        "hide_viewport": false,
+        "hide_render": false,
+        "hide_get": false
+      },
+      "collection_membership": [
+        "08_ACTUAL_STATIONARY_CORE_FLUID_FULL_ANNULUS"
+      ],
+      "matrix_world": [
+        [
+          1.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          1.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          1.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "world_transform_determinant": 1.0,
+      "modifiers": [],
+      "materials": [
+        "fluid"
+      ],
+      "polygon_material_indices": [
+        0
+      ],
+      "vertices": 28452,
+      "triangles": 57796,
+      "vertices_file": "000.vertices.f64",
+      "triangles_file": "000.triangles.u32",
+      "vertices_sha256": "f387d6f6d04d06a3d06025a9692c5c37ad9537f03873e1f99c7c33d423969136",
+      "triangles_sha256": "b6e9cc79c84bff83d73b74c0dea48c64a510bd2d2990693f0147ed1bd2859ac6",
+      "self_intersection_candidate_check": {
+        "execution": "COMPLETED",
+        "numerical": "NOT_ASSESSED",
+        "nonadjacent_BVH_overlap_pairs": 154,
+        "first_100_pairs": [
+          [
+            787,
+            3852
+          ],
+          [
+            1479,
+            48315
+          ],
+          [
+            1483,
+            7357
+          ],
+          [
+            1816,
+            7384
+          ],
+          [
+            1817,
+            7384
+          ],
+          [
+            1926,
+            4572
+          ],
+          [
+            2015,
+            5017
+          ],
+          [
+            7314,
+            48071
+          ],
+          [
+            7321,
+            48071
+          ],
+          [
+            7347,
+            48315
+          ],
+          [
+            7357,
+            48390
+          ],
+          [
+            7380,
+            49598
+          ],
+          [
+            7384,
+            49598
+          ],
+          [
+            7967,
+            11144
+          ],
+          [
+            12366,
+            50157
+          ],
+          [
+            12369,
+            50478
+          ],
+          [
+            12370,
+            50478
+          ],
+          [
+            13729,
+            50567
+          ],
+          [
+            13918,
+            50473
+          ],
+          [
+            13924,
+            50478
+          ],
+          [
+            13926,
+            50478
+          ],
+          [
+            16502,
+            50692
+          ],
+          [
+            16503,
+            50692
+          ],
+          [
+            16504,
+            50692
+          ],
+          [
+            16561,
+            50752
+          ],
+          [
+            16693,
+            50747
+          ],
+          [
+            16867,
+            50684
+          ],
+          [
+            16886,
+            50692
+          ],
+          [
+            16937,
+            50747
+          ],
+          [
+            16945,
+            50748
+          ],
+          [
+            17195,
+            50877
+          ],
+          [
+            17197,
+            50877
+          ],
+          [
+            17289,
+            50877
+          ],
+          [
+            17291,
+            50877
+          ],
+          [
+            17388,
+            17825
+          ],
+          [
+            17951,
+            51072
+          ],
+          [
+            19019,
+            19331
+          ],
+          [
+            19020,
+            19331
+          ],
+          [
+            20333,
+            51221
+          ],
+          [
+            20334,
+            51220
+          ],
+          [
+            20334,
+            51221
+          ],
+          [
+            20785,
+            51220
+          ],
+          [
+            20785,
+            51221
+          ],
+          [
+            21178,
+            51439
+          ],
+          [
+            21691,
+            51652
+          ],
+          [
+            21846,
+            51525
+          ],
+          [
+            21846,
+            51526
+          ],
+          [
+            21879,
+            51525
+          ],
+          [
+            21879,
+            51526
+          ],
+          [
+            23102,
+            23600
+          ],
+          [
+            23478,
+            51977
+          ],
+          [
+            23647,
+            51977
+          ],
+          [
+            24090,
+            52218
+          ],
+          [
+            24091,
+            52221
+          ],
+          [
+            24091,
+            52224
+          ],
+          [
+            24315,
+            51748
+          ],
+          [
+            24462,
+            51792
+          ],
+          [
+            24464,
+            51796
+          ],
+          [
+            24464,
+            51798
+          ],
+          [
+            24468,
+            51796
+          ],
+          [
+            24468,
+            51798
+          ],
+          [
+            24839,
+            51789
+          ],
+          [
+            24840,
+            51789
+          ],
+          [
+            24840,
+            51790
+          ],
+          [
+            24840,
+            51792
+          ],
+          [
+            24843,
+            51796
+          ],
+          [
+            24844,
+            51796
+          ],
+          [
+            24844,
+            51798
+          ],
+          [
+            24909,
+            51860
+          ],
+          [
+            25054,
+            25523
+          ],
+          [
+            25054,
+            25534
+          ],
+          [
+            25169,
+            51981
+          ],
+          [
+            25320,
+            51977
+          ],
+          [
+            25448,
+            52081
+          ],
+          [
+            25835,
+            52230
+          ],
+          [
+            25929,
+            52221
+          ],
+          [
+            31967,
+            47957
+          ],
+          [
+            32231,
+            47905
+          ],
+          [
+            32296,
+            48019
+          ],
+          [
+            32343,
+            48143
+          ],
+          [
+            32464,
+            47841
+          ],
+          [
+            32464,
+            47842
+          ],
+          [
+            32669,
+            47841
+          ],
+          [
+            35348,
+            48303
+          ],
+          [
+            35442,
+            48258
+          ],
+          [
+            35759,
+            48484
+          ],
+          [
+            35947,
+            48420
+          ],
+          [
+            35947,
+            48421
+          ],
+          [
+            36093,
+            48642
+          ],
+          [
+            36130,
+            48676
+          ],
+          [
+            36130,
+            48677
+          ],
+          [
+            36304,
+            48420
+          ],
+          [
+            36304,
+            48421
+          ],
+          [
+            36310,
+            48420
+          ],
+          [
+            36402,
+            48562
+          ],
+          [
+            36608,
+            48677
+          ],
+          [
+            36657,
+            48745
+          ],
+          [
+            36658,
+            48745
+          ],
+          [
+            36658,
+            48747
+          ],
+          [
+            36808,
+            48833
+          ]
+        ],
+        "scope": "BVH candidates only; coplanar contact, crossing and penetration not classified",
+        "all_pairs": [
+          [
+            787,
+            3852
+          ],
+          [
+            1479,
+            48315
+          ],
+          [
+            1483,
+            7357
+          ],
+          [
+            1816,
+            7384
+          ],
+          [
+            1817,
+            7384
+          ],
+          [
+            1926,
+            4572
+          ],
+          [
+            2015,
+            5017
+          ],
+          [
+            7314,
+            48071
+          ],
+          [
+            7321,
+            48071
+          ],
+          [
+            7347,
+            48315
+          ],
+          [
+            7357,
+            48390
+          ],
+          [
+            7380,
+            49598
+          ],
+          [
+            7384,
+            49598
+          ],
+          [
+            7967,
+            11144
+          ],
+          [
+            12366,
+            50157
+          ],
+          [
+            12369,
+            50478
+          ],
+          [
+            12370,
+            50478
+          ],
+          [
+            13729,
+            50567
+          ],
+          [
+            13918,
+            50473
+          ],
+          [
+            13924,
+            50478
+          ],
+          [
+            13926,
+            50478
+          ],
+          [
+            16502,
+            50692
+          ],
+          [
+            16503,
+            50692
+          ],
+          [
+            16504,
+            50692
+          ],
+          [
+            16561,
+            50752
+          ],
+          [
+            16693,
+            50747
+          ],
+          [
+            16867,
+            50684
+          ],
+          [
+            16886,
+            50692
+          ],
+          [
+            16937,
+            50747
+          ],
+          [
+            16945,
+            50748
+          ],
+          [
+            17195,
+            50877
+          ],
+          [
+            17197,
+            50877
+          ],
+          [
+            17289,
+            50877
+          ],
+          [
+            17291,
+            50877
+          ],
+          [
+            17388,
+            17825
+          ],
+          [
+            17951,
+            51072
+          ],
+          [
+            19019,
+            19331
+          ],
+          [
+            19020,
+            19331
+          ],
+          [
+            20333,
+            51221
+          ],
+          [
+            20334,
+            51220
+          ],
+          [
+            20334,
+            51221
+          ],
+          [
+            20785,
+            51220
+          ],
+          [
+            20785,
+            51221
+          ],
+          [
+            21178,
+            51439
+          ],
+          [
+            21691,
+            51652
+          ],
+          [
+            21846,
+            51525
+          ],
+          [
+            21846,
+            51526
+          ],
+          [
+            21879,
+            51525
+          ],
+          [
+            21879,
+            51526
+          ],
+          [
+            23102,
+            23600
+          ],
+          [
+            23478,
+            51977
+          ],
+          [
+            23647,
+            51977
+          ],
+          [
+            24090,
+            52218
+          ],
+          [
+            24091,
+            52221
+          ],
+          [
+            24091,
+            52224
+          ],
+          [
+            24315,
+            51748
+          ],
+          [
+            24462,
+            51792
+          ],
+          [
+            24464,
+            51796
+          ],
+          [
+            24464,
+            51798
+          ],
+          [
+            24468,
+            51796
+          ],
+          [
+            24468,
+            51798
+          ],
+          [
+            24839,
+            51789
+          ],
+          [
+            24840,
+            51789
+          ],
+          [
+            24840,
+            51790
+          ],
+          [
+            24840,
+            51792
+          ],
+          [
+            24843,
+            51796
+          ],
+          [
+            24844,
+            51796
+          ],
+          [
+            24844,
+            51798
+          ],
+          [
+            24909,
+            51860
+          ],
+          [
+            25054,
+            25523
+          ],
+          [
+            25054,
+            25534
+          ],
+          [
+            25169,
+            51981
+          ],
+          [
+            25320,
+            51977
+          ],
+          [
+            25448,
+            52081
+          ],
+          [
+            25835,
+            52230
+          ],
+          [
+            25929,
+            52221
+          ],
+          [
+            31967,
+            47957
+          ],
+          [
+            32231,
+            47905
+          ],
+          [
+            32296,
+            48019
+          ],
+          [
+            32343,
+            48143
+          ],
+          [
+            32464,
+            47841
+          ],
+          [
+            32464,
+            47842
+          ],
+          [
+            32669,
+            47841
+          ],
+          [
+            35348,
+            48303
+          ],
+          [
+            35442,
+            48258
+          ],
+          [
+            35759,
+            48484
+          ],
+          [
+            35947,
+            48420
+          ],
+          [
+            35947,
+            48421
+          ],
+          [
+            36093,
+            48642
+          ],
+          [
+            36130,
+            48676
+          ],
+          [
+            36130,
+            48677
+          ],
+          [
+            36304,
+            48420
+          ],
+          [
+            36304,
+            48421
+          ],
+          [
+            36310,
+            48420
+          ],
+          [
+            36402,
+            48562
+          ],
+          [
+            36608,
+            48677
+          ],
+          [
+            36657,
+            48745
+          ],
+          [
+            36658,
+            48745
+          ],
+          [
+            36658,
+            48747
+          ],
+          [
+            36808,
+            48833
+          ],
+          [
+            36809,
+            48833
+          ],
+          [
+            36809,
+            48834
+          ],
+          [
+            36877,
+            48745
+          ],
+          [
+            36878,
+            48745
+          ],
+          [
+            36983,
+            48833
+          ],
+          [
+            39474,
+            48928
+          ],
+          [
+            39475,
+            48928
+          ],
+          [
+            39605,
+            48928
+          ],
+          [
+            39606,
+            48928
+          ],
+          [
+            40081,
+            49134
+          ],
+          [
+            40081,
+            49139
+          ],
+          [
+            40082,
+            49134
+          ],
+          [
+            40173,
+            49263
+          ],
+          [
+            40200,
+            49333
+          ],
+          [
+            40201,
+            49333
+          ],
+          [
+            40414,
+            49134
+          ],
+          [
+            40415,
+            49134
+          ],
+          [
+            40666,
+            49333
+          ],
+          [
+            43833,
+            49756
+          ],
+          [
+            43920,
+            49853
+          ],
+          [
+            44211,
+            49756
+          ],
+          [
+            44792,
+            49906
+          ],
+          [
+            45141,
+            50020
+          ],
+          [
+            45141,
+            50022
+          ],
+          [
+            47963,
+            47970
+          ],
+          [
+            49059,
+            49062
+          ],
+          [
+            49384,
+            49391
+          ],
+          [
+            49387,
+            49393
+          ],
+          [
+            49389,
+            49393
+          ],
+          [
+            49690,
+            49695
+          ],
+          [
+            50007,
+            50010
+          ],
+          [
+            50008,
+            50010
+          ],
+          [
+            50016,
+            50026
+          ],
+          [
+            50021,
+            50026
+          ],
+          [
+            50022,
+            50026
+          ],
+          [
+            50023,
+            50026
+          ],
+          [
+            50108,
+            50115
+          ],
+          [
+            50681,
+            50686
+          ],
+          [
+            50803,
+            50809
+          ],
+          [
+            50959,
+            50962
+          ],
+          [
+            51071,
+            51074
+          ],
+          [
+            51729,
+            51735
+          ],
+          [
+            51741,
+            51754
+          ],
+          [
+            51960,
+            51961
+          ],
+          [
+            52070,
+            52072
+          ],
+          [
+            52071,
+            52072
+          ],
+          [
+            52223,
+            52235
+          ],
+          [
+            52224,
+            52235
+          ],
+          [
+            52225,
+            52235
+          ],
+          [
+            53462,
+            56792
+          ],
+          [
+            53463,
+            56792
+          ],
+          [
+            54405,
+            54421
+          ],
+          [
+            54421,
+            57426
+          ],
+          [
+            54784,
+            57676
+          ]
+        ]
+      }
+    },
+    {
+      "object_name": "Fluid_hot_centerbody_shaft_clearance_cavity",
+      "evaluated_name": "Fluid_hot_centerbody_shaft_clearance_cavity",
+      "is_instance": false,
+      "persistent_id": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "object_type": "MESH",
+      "object_properties": {
+        "domain_scope": "Separate actual blind-bore minus rotating-shaft air cavity, outside C stationary core CFD",
+        "model_role": "fluid_full360",
+        "support_seal_status": "UNRESOLVED; upstream annular interface computational cap only, not a physical seal",
+        "derived_dimensions_json": "{\"bore_radius_m\": 0.0083, \"bore_x0_m\": 0.47400000000000003, \"bore_x1_m\": 0.4853, \"gap_source\": \"geometry.variants.minimal_change.compressor.tip_clearance_m reused ONLY as unvalidated conditional assembly placeholder\"}",
+        "parameters_sha256": "4efaf0a9392704611e7d11cc54700beeff8bbe1e4c341bf5e0fe0059f56ce2da",
+        "conditional_dimensions": true,
+        "parameter_revision": "C5-R1.3",
+        "geometry_variants_sha256": "51f7981ee1171cc11eca71309c1e80f819f313a10ef3d60226bdb35b1a9d1d95"
+      },
+      "visibility_before": {
+        "hide_viewport": false,
+        "hide_render": false,
+        "hide_get": false
+      },
+      "collection_membership": [
+        "08_ACTUAL_STATIONARY_CORE_FLUID_FULL_ANNULUS"
+      ],
+      "matrix_world": [
+        [
+          1.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          1.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          1.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "world_transform_determinant": 1.0,
+      "modifiers": [],
+      "materials": [
+        "fluid"
+      ],
+      "polygon_material_indices": [
+        0
+      ],
+      "vertices": 514,
+      "triangles": 1024,
+      "vertices_file": "001.vertices.f64",
+      "triangles_file": "001.triangles.u32",
+      "vertices_sha256": "b6afda0cf83960975f3949133a10302122b3e8f8b83424d140d25bb3143a52c5",
+      "triangles_sha256": "9b40de28b974c76d3478dc0f08890a0bc52055696997812c7b9d4b78a0fda88a",
+      "self_intersection_candidate_check": {
+        "execution": "COMPLETED",
+        "numerical": "NOT_ASSESSED",
+        "nonadjacent_BVH_overlap_pairs": 0,
+        "first_100_pairs": [],
+        "scope": "BVH candidates only; coplanar contact, crossing and penetration not classified",
+        "all_pairs": []
+      }
+    }
+  ],
+  "elapsed_s": 0.5632874049988459,
+  "source_file_preserved": true,
+  "not_assessed": [
+    "solid-solid penetration volume",
+    "fluid-metal complement partition",
+    "manufacturing tolerance",
+    "mesh cell quality",
+    "FE Jacobians"
+  ]
+}

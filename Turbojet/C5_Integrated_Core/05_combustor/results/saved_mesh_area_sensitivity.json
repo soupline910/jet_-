@@ -1,0 +1,62 @@
+{
+  "shared_parameters_sha256": "4efaf0a9392704611e7d11cc54700beeff8bbe1e4c341bf5e0fe0059f56ce2da",
+  "common_state": {
+    "case_id": "C5A_0015",
+    "variant": "minimal_change",
+    "mode": "hot_conditional",
+    "N_rpm": 52000.0,
+    "mdot_air_kg_s": 0.1603987837820466,
+    "Pt4_Pa": 201695.8265774066,
+    "Tt4_K": 403.78014197255095,
+    "Tt5_K": 1100.0,
+    "component_compatible": true,
+    "status": "conditional_matched_minimal_change_state_used_as_common_boundary_for_separate_component_comparison_NOT_all_variants_operating_point",
+    "shared_input_sha256": "4efaf0a9392704611e7d11cc54700beeff8bbe1e4c341bf5e0fe0059f56ce2da"
+  },
+  "E_evidence": [
+    {
+      "variant": "minimal_change",
+      "hole_checks_path": "06_geometry/candidate/minimal_change/actual_hole_checks.json",
+      "hole_checks_sha256": "8926176eee8ff42b46b2c13624634b979fe1187d65210bb537e74a4d7c8eb618",
+      "physical_blend_sha256": "3c03b24a81e0c194603318b1f0d9ba45fd9f30846348005a32beb65a4babf107"
+    },
+    {
+      "variant": "performance_candidate",
+      "hole_checks_path": "06_geometry/candidate/performance_candidate/actual_hole_checks.json",
+      "hole_checks_sha256": "127e978af9e5c4ed4aa279f56f4b914461c4ae0175916d74705c8aebde5eb9ac",
+      "physical_blend_sha256": "5806b4b3e79b3b455e3a20b7b759b7dcacf81a38e29099b539be839ecf64b983"
+    }
+  ],
+  "results": [
+    {
+      "variant": "minimal_change",
+      "saved_holes_checked": 232,
+      "nominal_circle_net_area_m2": 0.0021782228939650414,
+      "actual_saved_triangle_throat_net_area_m2": 0.0021642520236841824,
+      "area_relative_difference": -0.006413884602703646,
+      "hole_polygon_segments": 32,
+      "regular_inscribed_polygon_area_ratio": 0.9935868511442058,
+      "nominal_hole_static_dp_Pa": 3610.5724469373527,
+      "actual_area_hole_static_dp_Pa": 3658.283070903766,
+      "hole_dp_relative_difference": 0.013214143925261546,
+      "actual_area_pressure_compatible_necessary_only": true,
+      "maximum_air_fraction_absolute_change": 5.621760800766928e-07,
+      "scope": "Saved triangle area sensitivity only; same uncalibrated Cd and common-reservoir assumptions, not additional CFD or physical validation"
+    },
+    {
+      "variant": "performance_candidate",
+      "saved_holes_checked": 232,
+      "nominal_circle_net_area_m2": 0.0029406009068528058,
+      "actual_saved_triangle_throat_net_area_m2": 0.0029217401996993013,
+      "area_relative_difference": -0.006413895578128659,
+      "hole_polygon_segments": 32,
+      "regular_inscribed_polygon_area_ratio": 0.9935868511442058,
+      "nominal_hole_static_dp_Pa": 1963.4323511201947,
+      "actual_area_hole_static_dp_Pa": 1989.1377940154343,
+      "hole_dp_relative_difference": 0.013092095014413996,
+      "actual_area_pressure_compatible_necessary_only": true,
+      "maximum_air_fraction_absolute_change": 3.107168633775803e-07,
+      "scope": "Saved triangle area sensitivity only; same uncalibrated Cd and common-reservoir assumptions, not additional CFD or physical validation"
+    }
+  ]
+}

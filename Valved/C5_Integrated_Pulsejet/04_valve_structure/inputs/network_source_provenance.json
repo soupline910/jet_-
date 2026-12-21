@@ -1,0 +1,29 @@
+{
+  "producer_final_status": "COMPLETED",
+  "producer_solver_sha256": "808d74fd842cff84fc1b2864bc8ebe6e13c25cfc9cbbb8fc35a63ab4d9fef7e4",
+  "producer_run_manifest_sha256": "6b460863bf50e2e257cdacc1cccc04a6518db2a5559a55b1b9c561f23f096359",
+  "frozen_C_trace_sha256": "f107122184aee1bb092c62fa7829fc567c62ccb8481f95f2b2f539476548f602",
+  "final_A_trace_sha256": "f107122184aee1bb092c62fa7829fc567c62ccb8481f95f2b2f539476548f602",
+  "trace_bitwise_equal": true,
+  "frozen_C_interface_json_sha256": "42cc9addb2cef3743258c06c0859b29614aee7bccb493dc17f35ecb4a34af777",
+  "final_A_interface_json_sha256": "8a55e8a32f5668d6c9e5c985656f307e1c5276ac0dc7edc944ebe96fb7377cba",
+  "all_consumed_interface_fields_equal": true,
+  "compared_fields": [
+    "candidate",
+    "boundary",
+    "parameters_sha256",
+    "engine_kind",
+    "planes",
+    "pressure_basis",
+    "temperature_basis",
+    "two_way_reed_coupling"
+  ],
+  "metadata_keys_added_in_A": [
+    "baseline_closed_seat_origin",
+    "closed_boundary"
+  ],
+  "metadata_keys_removed_in_A": [
+    "chamber_front_closed_boundary_gap"
+  ],
+  "note": "C froze metadata before A completed a closed-boundary correction. Fixed-open pressure CSV and all consumed physical interface fields remain identical. Only irrelevant null closed-boundary metadata keys changed. C preserves exact consumed metadata bytes so its executed manifest remains reproducible."
+}

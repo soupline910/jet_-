@@ -1,0 +1,8 @@
+measurement_id,measurement_ko,bom_ids,load_measurement_fields,cost_status,loan_status,scope_limit
+LM01,출발·유지종료·정지 질량/CG 확인,B063;B064;B065;B075,mass_kg;configuration_id;evidence_path,unquoted,unconfirmed,실제 부품/조립체와 지지점·위치 측정; 측정저울/CG치구와 교정은 미선정이며 30kg는 실측값 아님
+LM02,기상·상대풍·공기밀도,B059;B061;B063;B064;B073;B075,headwind_mps;crosswind_mps;air_temperature_C;ambient_pressure_Pa;relative_humidity_pct;air_density_kg_m3,unquoted,unconfirmed,풍속/풍향·온도·기압·습도 기기는 기존 계측묶음의 추가 하위명세로 구체화; 엔진 센서가 그대로 호환된다고 가정하지 않음
+LM03,도로 경사·노면·진행방향,B063;B064;B065;B073;B075,road_grade_rise_over_run;grade_uncertainty;travel_direction;configuration_id,unquoted,unconfirmed,경사계/측량·기준·기록/교정 필요; 평지 가정을 경사실측0으로 바꾸지 않음
+LM04,바퀴 관성·반지름·압력·온도,B059;B061;B063;B064;B065;B067;B071;B075,rotational_equiv_mass_kg;tyre_pressure_Pa;wheel_bearing_temperature_C;mass_kg,unquoted,unconfirmed,실제 바퀴별 관성/반지름·질량 측정치구와 교정 필요; Mrot는 가속항 보정이며 탑재질량에 추가하지 않음
+LM05,냉간 견인/코스트다운 저항,B062;B063;B064;B067;B071;B073;B075,method;engine_airflow_state;ground_speed_mps;longitudinal_accel_mps2;force_N;tow_angle_deg;force_expanded_uncertainty_N,unquoted,unconfirmed,견인연결/힘범위/대역·수직성분·차량후류·브레이크상태·질량/기상/경사·반복 및 불확도 근거 필요; 수행 없음
+LM06,ram/가동-비가동 흡배기 경계 보정,B034;B046;B059;B062;B063;B071;B073;B075,engine_airflow_state;boundary_correction_N;boundary_correction_uncertainty_N;force_N;configuration_id;coverage_basis,unquoted,unconfirmed,같은 설치·자유류의 힘/흡배기 상태·경계보정/불확도 필요; 필요 시설·추가 프로브·지그·연료/오일·재교정은 해당 비용묶음의 실견적에 포함; ram을 중복 차감하지 않음
+LM07,속도·가속/감속·거리·시간 및 제동,B063;B064;B067;B068;B073;B075,time_s;ground_speed_mps;longitudinal_accel_mps2;velocity_expanded_uncertainty_mps;accel_expanded_uncertainty_mps2,unquoted,unconfirmed,15m/s600초 및 가속/정지 시간열·바퀴회전/잔류추력·경사·제어지연·제동/조향 응답 연결; 실제 측정/합격 없음

@@ -1,0 +1,8 @@
+{
+  "status": "FAIL",
+  "test": "First browser run screen-coordinate part-picking probe",
+  "reason": "Three.js sets data-engine on its canvas. The generic engine-control selector also attached a click handler to that canvas. A real part pointer-up was followed by an unintended engine refresh, clearing selection.",
+  "resolution": "Restrict engine controls to button[data-engine], and probe real projected mesh centers. Mobile comparison labels moved to a separate top row.",
+  "physics_implication": "None; all 25 saved states loaded with matching size/count before this UI probe stopped",
+  "build_html_sha256": "57d91cdeb86e70260f85f06e80e2338922fbeaddce6cb65fcced1f377e0e5a51"
+}

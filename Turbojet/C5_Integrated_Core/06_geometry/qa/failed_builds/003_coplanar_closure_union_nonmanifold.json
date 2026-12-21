@@ -1,0 +1,324 @@
+{
+  "parameters_sha256": "be55feeb61d48569630aba0949213fde2a3a988cbeae9740181860c24b7fae14",
+  "before_metal_subtraction": {
+    "name": "Fluid_core_actual_metal_subtracted",
+    "role": "fluid_full360",
+    "vertices": 1536,
+    "polygons": 1536,
+    "triangles": 3072,
+    "boundary_edges": 0,
+    "nonmanifold_edges": 0,
+    "loose_vertices": 0,
+    "connected_components": 1,
+    "signed_volume_m3": 0.003975420777023641,
+    "bounds_m": {
+      "min": [
+        0.1340000033378601,
+        -0.08399999886751175,
+        -0.08399999886751175
+      ],
+      "max": [
+        0.40400001406669617,
+        0.08399999886751175,
+        0.08399999886751175
+      ],
+      "size": [
+        0.27000001072883606,
+        0.1679999977350235,
+        0.1679999977350235
+      ]
+    },
+    "positive_closed_solid": true
+  },
+  "after_metal_subtraction": {
+    "name": "Fluid_core_actual_metal_subtracted",
+    "role": "fluid_full360",
+    "vertices": 22258,
+    "polygons": 13508,
+    "triangles": 46469,
+    "boundary_edges": 383,
+    "nonmanifold_edges": 2025,
+    "loose_vertices": 0,
+    "connected_components": 9,
+    "signed_volume_m3": 0.0046171061219532974,
+    "bounds_m": {
+      "min": [
+        0.1340000033378601,
+        -0.08399999886751175,
+        -0.08399999886751175
+      ],
+      "max": [
+        0.40400001406669617,
+        0.08399999886751175,
+        0.08399999886751175
+      ],
+      "size": [
+        0.27000001072883606,
+        0.1679999977350235,
+        0.1679999977350235
+      ]
+    },
+    "positive_closed_solid": false
+  },
+  "subtracted_metal_objects": [
+    "Combustor_outer_liner_real_perforations",
+    "Combustor_inner_liner_real_perforations",
+    "Combustor_dome_real_perforations",
+    "Conditional_aft_plenum_inner_closure",
+    "Conditional_aft_plenum_outer_closure",
+    "Fuel_injector_position_hollow_stem_01 AND separate liquid lumen",
+    "Fuel_injector_position_hollow_stem_02 AND separate liquid lumen",
+    "Fuel_injector_position_hollow_stem_03 AND separate liquid lumen",
+    "Fuel_injector_position_hollow_stem_04 AND separate liquid lumen",
+    "Fuel_injector_position_hollow_stem_05 AND separate liquid lumen",
+    "Fuel_injector_position_hollow_stem_06 AND separate liquid lumen",
+    "Fuel_injector_position_hollow_stem_07 AND separate liquid lumen",
+    "Fuel_injector_position_hollow_stem_08 AND separate liquid lumen"
+  ],
+  "boolean_steps": [
+    {
+      "operation": "union_interior_metal",
+      "metal": "Combustor_outer_liner_real_perforations",
+      "audit": {
+        "name": "Core_metal_Combustor_outer_liner_real_perforations",
+        "role": "physical_full360",
+        "vertices": 8088,
+        "polygons": 4256,
+        "triangles": 16624,
+        "boundary_edges": 0,
+        "nonmanifold_edges": 0,
+        "loose_vertices": 0,
+        "connected_components": 1,
+        "signed_volume_m3": 6.903273746536526e-05,
+        "bounds_m": {
+          "min": [
+            0.2460000067949295,
+            -0.07100000232458115,
+            -0.07100000232458115
+          ],
+          "max": [
+            0.40400001406669617,
+            0.07100000232458115,
+            0.07100000232458115
+          ],
+          "size": [
+            0.15800000727176666,
+            0.1420000046491623,
+            0.1420000046491623
+          ]
+        },
+        "positive_closed_solid": true
+      }
+    },
+    {
+      "operation": "union_interior_metal",
+      "metal": "Combustor_inner_liner_real_perforations",
+      "audit": {
+        "name": "Core_metal_Combustor_outer_liner_real_perforations",
+        "role": "physical_full360",
+        "vertices": 16281,
+        "polygons": 8412,
+        "triangles": 33458,
+        "boundary_edges": 0,
+        "nonmanifold_edges": 0,
+        "loose_vertices": 0,
+        "connected_components": 2,
+        "signed_volume_m3": 0.00011257357955919525,
+        "bounds_m": {
+          "min": [
+            0.2460000067949295,
+            -0.07100000232458115,
+            -0.07100000232458115
+          ],
+          "max": [
+            0.40400001406669617,
+            0.07100000232458115,
+            0.07100000232458115
+          ],
+          "size": [
+            0.15800000727176666,
+            0.1420000046491623,
+            0.1420000046491623
+          ]
+        },
+        "positive_closed_solid": true
+      }
+    },
+    {
+      "operation": "union_interior_metal",
+      "metal": "Combustor_dome_real_perforations",
+      "audit": {
+        "name": "Core_metal_Combustor_outer_liner_real_perforations",
+        "role": "physical_full360",
+        "vertices": 17423,
+        "polygons": 8974,
+        "triangles": 35774,
+        "boundary_edges": 0,
+        "nonmanifold_edges": 0,
+        "loose_vertices": 0,
+        "connected_components": 1,
+        "signed_volume_m3": 0.0001488474247612743,
+        "bounds_m": {
+          "min": [
+            0.24199999868869781,
+            -0.07100000232458115,
+            -0.07100000232458115
+          ],
+          "max": [
+            0.40400001406669617,
+            0.07100000232458115,
+            0.07100000232458115
+          ],
+          "size": [
+            0.16200001537799835,
+            0.1420000046491623,
+            0.1420000046491623
+          ]
+        },
+        "positive_closed_solid": true
+      }
+    },
+    {
+      "operation": "union_interior_metal",
+      "metal": "Conditional_aft_plenum_inner_closure",
+      "audit": {
+        "name": "Core_metal_Combustor_outer_liner_real_perforations",
+        "role": "physical_full360",
+        "vertices": 18519,
+        "polygons": 9976,
+        "triangles": 37965,
+        "boundary_edges": 3,
+        "nonmanifold_edges": 3,
+        "loose_vertices": 0,
+        "connected_components": 1,
+        "signed_volume_m3": 0.00015044899934344848,
+        "bounds_m": {
+          "min": [
+            0.24199999868869781,
+            -0.07100000232458115,
+            -0.07100000232458115
+          ],
+          "max": [
+            0.40400001406669617,
+            0.07100000232458115,
+            0.07100000232458115
+          ],
+          "size": [
+            0.16200001537799835,
+            0.1420000046491623,
+            0.1420000046491623
+          ]
+        },
+        "positive_closed_solid": false
+      }
+    },
+    {
+      "operation": "union_interior_metal",
+      "metal": "Conditional_aft_plenum_outer_closure",
+      "audit": {
+        "name": "Core_metal_Combustor_outer_liner_real_perforations",
+        "role": "physical_full360",
+        "vertices": 19685,
+        "polygons": 11530,
+        "triangles": 41163,
+        "boundary_edges": 7,
+        "nonmanifold_edges": 1576,
+        "loose_vertices": 0,
+        "connected_components": 1,
+        "signed_volume_m3": 0.000208041224376163,
+        "bounds_m": {
+          "min": [
+            0.24199999868869781,
+            -0.08399999886751175,
+            -0.08399999886751175
+          ],
+          "max": [
+            0.40400001406669617,
+            0.08399999886751175,
+            0.08399999886751175
+          ],
+          "size": [
+            0.16200001537799835,
+            0.1679999977350235,
+            0.1679999977350235
+          ]
+        },
+        "positive_closed_solid": false
+      }
+    },
+    {
+      "operation": "subtract_combustor_metal_assembly",
+      "audit": {
+        "name": "Fluid_core_actual_metal_subtracted",
+        "role": "fluid_full360",
+        "vertices": 22306,
+        "polygons": 13627,
+        "triangles": 46836,
+        "boundary_edges": 427,
+        "nonmanifold_edges": 2259,
+        "loose_vertices": 0,
+        "connected_components": 1,
+        "signed_volume_m3": 0.00461902393676607,
+        "bounds_m": {
+          "min": [
+            0.1340000033378601,
+            -0.08399999886751175,
+            -0.08399999886751175
+          ],
+          "max": [
+            0.40400001406669617,
+            0.08399999886751175,
+            0.08399999886751175
+          ],
+          "size": [
+            0.27000001072883606,
+            0.1679999977350235,
+            0.1679999977350235
+          ]
+        },
+        "positive_closed_solid": false
+      }
+    },
+    {
+      "operation": "exclude_fuel_stems_and_liquid_lumens",
+      "audit": {
+        "name": "Fluid_core_actual_metal_subtracted",
+        "role": "fluid_full360",
+        "vertices": 22258,
+        "polygons": 13508,
+        "triangles": 46469,
+        "boundary_edges": 383,
+        "nonmanifold_edges": 2025,
+        "loose_vertices": 0,
+        "connected_components": 9,
+        "signed_volume_m3": 0.0046171061219532974,
+        "bounds_m": {
+          "min": [
+            0.1340000033378601,
+            -0.08399999886751175,
+            -0.08399999886751175
+          ],
+          "max": [
+            0.40400001406669617,
+            0.08399999886751175,
+            0.08399999886751175
+          ],
+          "size": [
+            0.27000001072883606,
+            0.1679999977350235,
+            0.1679999977350235
+          ]
+        },
+        "positive_closed_solid": false
+      }
+    }
+  ],
+  "enclosing_walls_already_in_envelope": [
+    "Diffuser_return_front_outer_wall",
+    "Diffuser_return_back_inner_wall",
+    "Inner_plenum_pressure_wall",
+    "Outer_plenum_pressure_wall / packaging case"
+  ],
+  "scope": "Stationary radial compressor outlet\u2192diffuser/return/plenum\u2192actual dome/liner holes\u2192combustor exit; no rotating passages, chemistry, NGV or turbine domain",
+  "CFD_mesh_status": "Geometry only; full360 perforated domain is NOT claimed as the reduced-order or OpenFOAM mesh used by C"
+}

@@ -1,0 +1,80 @@
+{
+  "schema": "C6_independent_geometry_math_verification_v1",
+  "execution": "COMPLETED",
+  "numerical": "PASS",
+  "model_applicability": "APPLICABLE",
+  "experimental_validation": "NOT_APPLICABLE",
+  "predeclared_analytic_error_max": 1e-12,
+  "case": "unit cube, parent+child translations, quaternion rotation, nonuniform negative scale, glTF->Blender inverse axis transform",
+  "expected": {
+    "bbox_min_m": [
+      0,
+      -7,
+      5
+    ],
+    "bbox_max_m": [
+      3,
+      -3,
+      7
+    ],
+    "surface_area_m2": 52.0,
+    "signed_volume_m3": -24.0
+  },
+  "actual": {
+    "vertices_raw": 8,
+    "vertices_exact_coordinate_welded": 8,
+    "triangles": 12,
+    "bbox_m": {
+      "min": [
+        -1.3322676295501878e-15,
+        -7.0,
+        4.999999999999999
+      ],
+      "max": [
+        3.0,
+        -3.0,
+        7.0
+      ],
+      "size": [
+        3.0000000000000013,
+        4.0,
+        2.000000000000001
+      ]
+    },
+    "surface_area_m2": 52.000000000000014,
+    "signed_volume_m3": -24.00000000000002,
+    "area_centroid_m": [
+      1.4999999999999993,
+      -5.0,
+      6.000000000000001
+    ],
+    "oriented_area_sum_m2": [
+      0.0,
+      4.440892098500626e-16,
+      0.0
+    ],
+    "connected_vertex_components": 1,
+    "component_signed_volumes_m3": [
+      -24.00000000000002
+    ],
+    "boundary_edges": 0,
+    "nonmanifold_edges": 0,
+    "nonmanifold_nonzero_coordinate_edges": 0,
+    "collapsed_zero_length_edge_occurrences": 0,
+    "inconsistent_edge_orientation": 0,
+    "degenerate_faces_area_le_1e_20_m2": 0,
+    "duplicate_faces": 0,
+    "oriented_triangle_membership_sha256_at_1nm": "4186edea0ae7bde020f4c926f05a717b662880f8367f0eda91f5517ca17c1ad4",
+    "outward_normals_status": "NOT_ASSESSED: signed positive volume and edge orientation do not establish every local outward normal",
+    "self_intersection": "NOT_ASSESSED",
+    "solid_overlap": "NOT_ASSESSED"
+  },
+  "errors": {
+    "bbox_m": 1.3322676295501878e-15,
+    "area_m2": 1.4210854715202004e-14,
+    "volume_m3": 2.1316282072803006e-14
+  },
+  "glb_sha256": "9cead742846d128f0dd68cd86edc17c115c92a9e6e31493818f8a5c52ed48a77",
+  "parser_sha256": "2e6000c146ea161671bdd130530d9105f16189443945e4edaa37a2e5a01513cf",
+  "scope": "Parser/integration arithmetic verification only; does not verify original engine geometry or a mesher"
+}

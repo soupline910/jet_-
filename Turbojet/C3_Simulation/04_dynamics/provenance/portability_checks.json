@@ -1,0 +1,114 @@
+{
+  "scope": "Portable source discovery/Git-optional execution only; physical model unchanged",
+  "cases": [
+    {
+      "name": "ancestor_nongit",
+      "source_root": "/workspace/work/turbojet_c3/04_dynamics/.venv/relocated_archive_hntbyqut/arbitrary_project_name",
+      "working_directory": "/workspace/work/turbojet_c3/04_dynamics/.venv/relocated_archive_hntbyqut/unrelated_working_directory",
+      "discovery_method": "ancestor_of_script",
+      "HEAD": null,
+      "git_metadata_available": false,
+      "numerical_checks": 30,
+      "all_numerically_verified": true,
+      "source_hashes_unchanged": true,
+      "arrival_time_s": 11.938541795847923,
+      "arrival_distance_m": 108.03437708377335,
+      "original_requirements_status": "NOT_ESTABLISHED"
+    },
+    {
+      "name": "turbojet_repo_nongit",
+      "source_root": "/workspace/work/turbojet_c3/04_dynamics/.venv/relocated_archive_hntbyqut/arbitrary_project_name",
+      "working_directory": "/workspace/work/turbojet_c3/04_dynamics/.venv/relocated_archive_hntbyqut/unrelated_working_directory",
+      "discovery_method": "TURBOJET_REPO",
+      "HEAD": null,
+      "git_metadata_available": false,
+      "numerical_checks": 30,
+      "all_numerically_verified": true,
+      "source_hashes_unchanged": true,
+      "arrival_time_s": 11.938541795847923,
+      "arrival_distance_m": 108.03437708377335,
+      "original_requirements_status": "NOT_ESTABLISHED"
+    },
+    {
+      "name": "repo_alias_nongit",
+      "source_root": "/workspace/work/turbojet_c3/04_dynamics/.venv/relocated_archive_hntbyqut/arbitrary_project_name",
+      "working_directory": "/workspace/work/turbojet_c3/04_dynamics/.venv/relocated_archive_hntbyqut/unrelated_working_directory",
+      "discovery_method": "REPO",
+      "HEAD": null,
+      "git_metadata_available": false,
+      "numerical_checks": 30,
+      "all_numerically_verified": true,
+      "source_hashes_unchanged": true,
+      "arrival_time_s": 11.938541795847923,
+      "arrival_distance_m": 108.03437708377335,
+      "original_requirements_status": "NOT_ESTABLISHED"
+    }
+  ],
+  "commands": [
+    {
+      "argv": [
+        "/workspace/work/turbojet_c3/04_dynamics/.venv/bin/python",
+        "-m",
+        "venv",
+        "--system-site-packages",
+        "/workspace/work/turbojet_c3/04_dynamics/.venv/relocated_archive_hntbyqut/arbitrary_project_name/Turbojet/C3_Engineering/04_dynamics/.venv"
+      ],
+      "cwd": "/workspace/work/turbojet_c3/04_dynamics/.venv/relocated_archive_hntbyqut/unrelated_working_directory",
+      "exit_code": 0,
+      "elapsed_s": 1.5486733220000133,
+      "log_stem": "logs/portability_venv_create"
+    },
+    {
+      "argv": [
+        "/workspace/work/turbojet_c3/04_dynamics/.venv/relocated_archive_hntbyqut/arbitrary_project_name/Turbojet/C3_Engineering/04_dynamics/.venv/bin/python",
+        "-m",
+        "pip",
+        "--isolated",
+        "install",
+        "--no-index",
+        "--no-deps",
+        "--ignore-installed",
+        "/workspace/work/turbojet_c3/04_dynamics/wheels/scipy-1.17.0-cp312-cp312-manylinux_2_27_x86_64.manylinux_2_28_x86_64.whl"
+      ],
+      "cwd": "/workspace/work/turbojet_c3/04_dynamics/.venv/relocated_archive_hntbyqut/unrelated_working_directory",
+      "exit_code": 0,
+      "elapsed_s": 3.16611728099997,
+      "log_stem": "logs/portability_local_wheel_install"
+    },
+    {
+      "argv": [
+        "/workspace/work/turbojet_c3/04_dynamics/.venv/relocated_archive_hntbyqut/arbitrary_project_name/Turbojet/C3_Engineering/04_dynamics/.venv/bin/python",
+        "/workspace/work/turbojet_c3/04_dynamics/.venv/relocated_archive_hntbyqut/arbitrary_project_name/Turbojet/C3_Engineering/04_dynamics/run.py"
+      ],
+      "cwd": "/workspace/work/turbojet_c3/04_dynamics/.venv/relocated_archive_hntbyqut/unrelated_working_directory",
+      "exit_code": 0,
+      "elapsed_s": 2.198196156999984,
+      "log_stem": "logs/portability_ancestor_nongit"
+    },
+    {
+      "argv": [
+        "/workspace/work/turbojet_c3/04_dynamics/.venv/relocated_archive_hntbyqut/arbitrary_project_name/Turbojet/C3_Engineering/04_dynamics/.venv/bin/python",
+        "/workspace/work/turbojet_c3/04_dynamics/.venv/relocated_archive_hntbyqut/arbitrary_project_name/Turbojet/C3_Engineering/04_dynamics/run.py"
+      ],
+      "cwd": "/workspace/work/turbojet_c3/04_dynamics/.venv/relocated_archive_hntbyqut/unrelated_working_directory",
+      "exit_code": 0,
+      "elapsed_s": 2.2110873600001923,
+      "log_stem": "logs/portability_turbojet_repo_nongit"
+    },
+    {
+      "argv": [
+        "/workspace/work/turbojet_c3/04_dynamics/.venv/relocated_archive_hntbyqut/arbitrary_project_name/Turbojet/C3_Engineering/04_dynamics/.venv/bin/python",
+        "/workspace/work/turbojet_c3/04_dynamics/.venv/relocated_archive_hntbyqut/arbitrary_project_name/Turbojet/C3_Engineering/04_dynamics/run.py"
+      ],
+      "cwd": "/workspace/work/turbojet_c3/04_dynamics/.venv/relocated_archive_hntbyqut/unrelated_working_directory",
+      "exit_code": 0,
+      "elapsed_s": 2.2101463849999163,
+      "log_stem": "logs/portability_repo_alias_nongit"
+    }
+  ],
+  "model_py_sha256_before_and_after": "54e3c85038e463ed98fe3ef8f1c76944b86f6ac6e4846f6b694ff8bca309bedf",
+  "model_py_unchanged": true,
+  "README_KO_preserved": true,
+  "temporary_copies_removed_after_execution": true,
+  "wheel_sha256": "9eeb9b5f5997f75507814ed9d298ab23f62cf79f5a3ef90031b1ee2506abdb5b"
+}

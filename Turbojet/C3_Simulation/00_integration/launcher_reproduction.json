@@ -1,0 +1,137 @@
+{
+  "scope": "Numerical simulator reproduction only; no hardware operation or performance certification",
+  "status": "PASS_NUMERICAL_REPRODUCTION_ONLY",
+  "original_blend_sha256": "20171bf2b3982580f6c5fe375a4c48379092454b7496aa902ffa1aa78c0937fc",
+  "original_blend_unmodified": true,
+  "records": [
+    {
+      "name": "original_known_obstruction",
+      "command": [
+        "/usr/bin/blender",
+        "--background",
+        "--threads",
+        "2",
+        "--python-exit-code",
+        "1",
+        "--python",
+        "/workspace/rocket-planer/Turbojet/C3_Simulation/01_geometry/test_fuel_lumen_clearance.py",
+        "--",
+        "--blend",
+        "/workspace/rocket-planer/Turbojet/03_turbojet_concept.blend",
+        "--out",
+        "/workspace/rocket-planer/Turbojet/C3_Simulation/00_integration/launcher_logs/original_known_obstruction.json"
+      ],
+      "returncode": 1,
+      "expected": 1,
+      "elapsed_s": 1.0355500699999993,
+      "log": "00_integration/launcher_logs/original_known_obstruction.log"
+    },
+    {
+      "name": "corrected_local_clearance",
+      "command": [
+        "/usr/bin/blender",
+        "--background",
+        "--threads",
+        "2",
+        "--python-exit-code",
+        "1",
+        "--python",
+        "/workspace/rocket-planer/Turbojet/C3_Simulation/01_geometry/test_fuel_lumen_clearance.py",
+        "--",
+        "--blend",
+        "/workspace/rocket-planer/Turbojet/C3_Simulation/01_geometry/corrected_variant/C3_local_fuel_clearance.blend",
+        "--out",
+        "/workspace/rocket-planer/Turbojet/C3_Simulation/00_integration/launcher_logs/corrected_local_clearance.json"
+      ],
+      "returncode": 0,
+      "expected": 0,
+      "elapsed_s": 1.0428590770000028,
+      "log": "00_integration/launcher_logs/corrected_local_clearance.log"
+    },
+    {
+      "name": "CFD_6_cases",
+      "command": [
+        "bash",
+        "run_cases.sh"
+      ],
+      "returncode": 0,
+      "expected": 0,
+      "elapsed_s": 17.256889309999906,
+      "log": "00_integration/launcher_logs/CFD_6_cases.log"
+    },
+    {
+      "name": "CFD_postprocess",
+      "command": [
+        "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python",
+        "analyze_results.py"
+      ],
+      "returncode": 0,
+      "expected": 0,
+      "elapsed_s": 0.46182933800014325,
+      "log": "00_integration/launcher_logs/CFD_postprocess.log"
+    },
+    {
+      "name": "CFD_figures",
+      "command": [
+        "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python",
+        "make_figures.py"
+      ],
+      "returncode": 0,
+      "expected": 0,
+      "elapsed_s": 1.4642596649998723,
+      "log": "00_integration/launcher_logs/CFD_figures.log"
+    },
+    {
+      "name": "FEA_16_cases",
+      "command": [
+        "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python",
+        "scripts/rotor_fea.py",
+        "--stage",
+        "all"
+      ],
+      "returncode": 0,
+      "expected": 0,
+      "elapsed_s": 21.853953247999925,
+      "log": "00_integration/launcher_logs/FEA_16_cases.log"
+    },
+    {
+      "name": "FEA_checks_figures",
+      "command": [
+        "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python",
+        "scripts/verify_and_plot.py"
+      ],
+      "returncode": 0,
+      "expected": 0,
+      "elapsed_s": 3.883282836000035,
+      "log": "00_integration/launcher_logs/FEA_checks_figures.log"
+    },
+    {
+      "name": "SciPy_30_numerical_checks",
+      "command": [
+        "/workspace/rocket-planer/Turbojet/C3_Simulation/04_dynamics/.venv/bin/python",
+        "run.py"
+      ],
+      "returncode": 0,
+      "expected": 0,
+      "elapsed_s": 2.104531740000084,
+      "log": "00_integration/launcher_logs/SciPy_30_numerical_checks.log"
+    },
+    {
+      "name": "restore_signed_package_index",
+      "url": "https://deb.debian.org/debian/dists/bookworm/main/binary-amd64/by-hash/SHA256/9e0b5aabb2465b3d2e7a7fe27f9913846277833f7a2826e7767acccff5b588c5",
+      "sha256": "9e0b5aabb2465b3d2e7a7fe27f9913846277833f7a2826e7767acccff5b588c5",
+      "status": "VERIFIED"
+    },
+    {
+      "name": "independent_output_audit",
+      "command": [
+        "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python",
+        "reproduce_validation.py"
+      ],
+      "returncode": 0,
+      "expected": 0,
+      "elapsed_s": 1.9834051559998898,
+      "log": "00_integration/launcher_logs/independent_output_audit.log"
+    }
+  ]
+}

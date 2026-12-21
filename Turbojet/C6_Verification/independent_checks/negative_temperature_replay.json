@@ -1,0 +1,2507 @@
+{
+  "schema": "C6-independent-turbo-native-failure-v1",
+  "utc": "2026-10-23T16:26:09.412314+00:00",
+  "four_statuses": {
+    "execution": "COMPLETED",
+    "numerical": "FAIL",
+    "model_applicability": "CONDITIONAL",
+    "experimental_validation": "NOT_AVAILABLE"
+  },
+  "source_input_manifest_checks": [
+    {
+      "path": "Turbojet/C5_Integrated_Core/04_diffuser/cfd/cases/baseline/100x10/0/T",
+      "source_reference": "original_raw_manifest",
+      "reference_sha256": "d760ae01e4702af82c7baaf142aabfb7f154353ef7265cf356b5617ef8915a0a",
+      "original_manifest_match": true,
+      "identity_match": true
+    },
+    {
+      "path": "Turbojet/C5_Integrated_Core/04_diffuser/cfd/cases/baseline/100x10/0/U",
+      "source_reference": "original_raw_manifest",
+      "reference_sha256": "20728c295ae451f6fc14e944e8835babba2ca42676c63861a0ae825fa782dc5b",
+      "original_manifest_match": true,
+      "identity_match": true
+    },
+    {
+      "path": "Turbojet/C5_Integrated_Core/04_diffuser/cfd/cases/baseline/100x10/0/alphat",
+      "source_reference": "original_raw_manifest",
+      "reference_sha256": "f8319baa1ecbbd828ce845b4ed00bfa254807e79d65d0ebe8cfbc4bf3a454711",
+      "original_manifest_match": true,
+      "identity_match": true
+    },
+    {
+      "path": "Turbojet/C5_Integrated_Core/04_diffuser/cfd/cases/baseline/100x10/0/k",
+      "source_reference": "original_raw_manifest",
+      "reference_sha256": "23fac998d7dba496f229ce7b8cf26ce138d525c0f703f0c5a374f6b933923d4d",
+      "original_manifest_match": true,
+      "identity_match": true
+    },
+    {
+      "path": "Turbojet/C5_Integrated_Core/04_diffuser/cfd/cases/baseline/100x10/0/nut",
+      "source_reference": "original_raw_manifest",
+      "reference_sha256": "046f2e804885be80a1b7c6e28b165fe4a17bbc71b175ab0c7c53a55b43fa73ca",
+      "original_manifest_match": true,
+      "identity_match": true
+    },
+    {
+      "path": "Turbojet/C5_Integrated_Core/04_diffuser/cfd/cases/baseline/100x10/0/omega",
+      "source_reference": "original_raw_manifest",
+      "reference_sha256": "71ceabcf88cb5f3dd5ce354f2a841085c6f062c23a138142bd5cbb19b013e64c",
+      "original_manifest_match": true,
+      "identity_match": true
+    },
+    {
+      "path": "Turbojet/C5_Integrated_Core/04_diffuser/cfd/cases/baseline/100x10/0/p",
+      "source_reference": "original_raw_manifest",
+      "reference_sha256": "5d9432571379567dd24bba2369b1dae868fd42803a767ce4500b616c05e2313b",
+      "original_manifest_match": true,
+      "identity_match": true
+    },
+    {
+      "path": "Turbojet/C5_Integrated_Core/04_diffuser/cfd/cases/baseline/100x10/case_metadata.json",
+      "source_reference": "baseline_git_tracked_bytes",
+      "reference_sha256": "a3fc0cd58429940dda3fe7b2646de034d9d97c2d73af3f784ca230079030ca5e",
+      "original_manifest_match": "NOT_LISTED_TRACKED_FILE",
+      "identity_match": true
+    },
+    {
+      "path": "Turbojet/C5_Integrated_Core/04_diffuser/cfd/cases/baseline/100x10/constant/polyMesh/boundary",
+      "source_reference": "baseline_git_tracked_bytes",
+      "reference_sha256": "84824f7241ad497a91065c0361a6e07a39ff481e4adfe0ddb162535e2de1a95e",
+      "original_manifest_match": "NOT_LISTED_TRACKED_FILE",
+      "identity_match": true
+    },
+    {
+      "path": "Turbojet/C5_Integrated_Core/04_diffuser/cfd/cases/baseline/100x10/constant/polyMesh/faces",
+      "source_reference": "baseline_git_tracked_bytes",
+      "reference_sha256": "f6ff923b62167f50b093b3b36650a987e8b3fbcfb6649dc9e18125738dd27f18",
+      "original_manifest_match": "NOT_LISTED_TRACKED_FILE",
+      "identity_match": true
+    },
+    {
+      "path": "Turbojet/C5_Integrated_Core/04_diffuser/cfd/cases/baseline/100x10/constant/polyMesh/neighbour",
+      "source_reference": "baseline_git_tracked_bytes",
+      "reference_sha256": "9ab3740b449e2f16db733d9424fa474c8e91d1ff2ec5a09d93906f06738c9127",
+      "original_manifest_match": "NOT_LISTED_TRACKED_FILE",
+      "identity_match": true
+    },
+    {
+      "path": "Turbojet/C5_Integrated_Core/04_diffuser/cfd/cases/baseline/100x10/constant/polyMesh/owner",
+      "source_reference": "baseline_git_tracked_bytes",
+      "reference_sha256": "d21a08467832f11a4f7efa3525414144ed387a6d45576416e17ea326d1d90d3d",
+      "original_manifest_match": "NOT_LISTED_TRACKED_FILE",
+      "identity_match": true
+    },
+    {
+      "path": "Turbojet/C5_Integrated_Core/04_diffuser/cfd/cases/baseline/100x10/constant/polyMesh/points",
+      "source_reference": "baseline_git_tracked_bytes",
+      "reference_sha256": "a2c3cc63217e66052f5701ca77d6e41baf375c75c0ce7e78ba9e84249aa82d52",
+      "original_manifest_match": "NOT_LISTED_TRACKED_FILE",
+      "identity_match": true
+    },
+    {
+      "path": "Turbojet/C5_Integrated_Core/04_diffuser/cfd/cases/baseline/100x10/constant/polyMesh/sets/nonOrthoFaces",
+      "source_reference": "baseline_git_tracked_bytes",
+      "reference_sha256": "07ce3083e27c463039dd7b5c7df81f1592756e114fd043f9fda7a5b4534b6690",
+      "original_manifest_match": "NOT_LISTED_TRACKED_FILE",
+      "identity_match": true
+    },
+    {
+      "path": "Turbojet/C5_Integrated_Core/04_diffuser/cfd/cases/baseline/100x10/constant/thermophysicalProperties",
+      "source_reference": "baseline_git_tracked_bytes",
+      "reference_sha256": "c4429d367b2fa589449fe6b9e7f822cfe5c0306aea72a84a1663392804b9629a",
+      "original_manifest_match": "NOT_LISTED_TRACKED_FILE",
+      "identity_match": true
+    },
+    {
+      "path": "Turbojet/C5_Integrated_Core/04_diffuser/cfd/cases/baseline/100x10/constant/turbulenceProperties",
+      "source_reference": "baseline_git_tracked_bytes",
+      "reference_sha256": "ed78c71ac1d8623db6881ba3d24b90ac1af8c1213b5f3038fd439eb87d9d87ee",
+      "original_manifest_match": "NOT_LISTED_TRACKED_FILE",
+      "identity_match": true
+    },
+    {
+      "path": "Turbojet/C5_Integrated_Core/04_diffuser/cfd/cases/baseline/100x10/system/blockMeshDict",
+      "source_reference": "baseline_git_tracked_bytes",
+      "reference_sha256": "dfc9a9e3a877259b1bb993214a65832d60df617c1160c4118e1d33144aa5c276",
+      "original_manifest_match": "NOT_LISTED_TRACKED_FILE",
+      "identity_match": true
+    },
+    {
+      "path": "Turbojet/C5_Integrated_Core/04_diffuser/cfd/cases/baseline/100x10/system/controlDict",
+      "source_reference": "baseline_git_tracked_bytes",
+      "reference_sha256": "3717ac2996063c7d71c2bd7aaa509a994d21830dad5b01bc5912c4185017e824",
+      "original_manifest_match": "NOT_LISTED_TRACKED_FILE",
+      "identity_match": true
+    },
+    {
+      "path": "Turbojet/C5_Integrated_Core/04_diffuser/cfd/cases/baseline/100x10/system/fvSchemes",
+      "source_reference": "baseline_git_tracked_bytes",
+      "reference_sha256": "794faf4574f8e094bd4e6da5fa82fbe390040e3e1c4eb19bab7438011342e406",
+      "original_manifest_match": "NOT_LISTED_TRACKED_FILE",
+      "identity_match": true
+    },
+    {
+      "path": "Turbojet/C5_Integrated_Core/04_diffuser/cfd/cases/baseline/100x10/system/fvSolution",
+      "source_reference": "baseline_git_tracked_bytes",
+      "reference_sha256": "55082a97608eeccf2b7cc7d5713e4ff32737617b8a51bc4d67dad9c58f0afad0",
+      "original_manifest_match": "NOT_LISTED_TRACKED_FILE",
+      "identity_match": true
+    }
+  ],
+  "cases": [
+    {
+      "case_id": "C6_T_NEGT_EXACT",
+      "four_statuses": {
+        "execution": "FAILED",
+        "numerical": "FAIL",
+        "model_applicability": "CONDITIONAL",
+        "experimental_validation": "NOT_AVAILABLE"
+      },
+      "source_identity_status": "PASS",
+      "input_checks": [
+        {
+          "path": "0/T",
+          "same_bytes": true,
+          "expected_single_change_or_identity": true
+        },
+        {
+          "path": "0/U",
+          "same_bytes": true,
+          "expected_single_change_or_identity": true
+        },
+        {
+          "path": "0/alphat",
+          "same_bytes": true,
+          "expected_single_change_or_identity": true
+        },
+        {
+          "path": "0/k",
+          "same_bytes": true,
+          "expected_single_change_or_identity": true
+        },
+        {
+          "path": "0/nut",
+          "same_bytes": true,
+          "expected_single_change_or_identity": true
+        },
+        {
+          "path": "0/omega",
+          "same_bytes": true,
+          "expected_single_change_or_identity": true
+        },
+        {
+          "path": "0/p",
+          "same_bytes": true,
+          "expected_single_change_or_identity": true
+        },
+        {
+          "path": "case_metadata.json",
+          "same_bytes": true,
+          "expected_single_change_or_identity": true
+        },
+        {
+          "path": "constant/polyMesh/boundary",
+          "same_bytes": true,
+          "expected_single_change_or_identity": true
+        },
+        {
+          "path": "constant/polyMesh/faces",
+          "same_bytes": true,
+          "expected_single_change_or_identity": true
+        },
+        {
+          "path": "constant/polyMesh/neighbour",
+          "same_bytes": true,
+          "expected_single_change_or_identity": true
+        },
+        {
+          "path": "constant/polyMesh/owner",
+          "same_bytes": true,
+          "expected_single_change_or_identity": true
+        },
+        {
+          "path": "constant/polyMesh/points",
+          "same_bytes": true,
+          "expected_single_change_or_identity": true
+        },
+        {
+          "path": "constant/polyMesh/sets/nonOrthoFaces",
+          "same_bytes": true,
+          "expected_single_change_or_identity": true
+        },
+        {
+          "path": "constant/thermophysicalProperties",
+          "same_bytes": true,
+          "expected_single_change_or_identity": true
+        },
+        {
+          "path": "constant/turbulenceProperties",
+          "same_bytes": true,
+          "expected_single_change_or_identity": true
+        },
+        {
+          "path": "system/blockMeshDict",
+          "same_bytes": true,
+          "expected_single_change_or_identity": true
+        },
+        {
+          "path": "system/controlDict",
+          "same_bytes": true,
+          "expected_single_change_or_identity": true
+        },
+        {
+          "path": "system/fvSchemes",
+          "same_bytes": true,
+          "expected_single_change_or_identity": true
+        },
+        {
+          "path": "system/fvSolution",
+          "same_bytes": true,
+          "expected_single_change_or_identity": true
+        }
+      ],
+      "effective_deltaT_s": 5.031136558345e-09,
+      "effective_nOuterCorrectors": 2,
+      "minimum_cell_volume_m3": 2.8828618288710403e-10,
+      "nCells": 1000,
+      "previous_saved_fields_physical": true,
+      "missing_initial_saved_fields": [
+        "rho"
+      ],
+      "saved_states": [
+        {
+          "time_s": 0.0,
+          "folder": "0",
+          "fields": {
+            "p": {
+              "internal_minimum": 101773.8059128,
+              "internal_maximum": 199988.3901475,
+              "internal_finite": true,
+              "internal_positive_if_scalar": true,
+              "explicit_boundary_finite": true,
+              "explicit_boundary_positive_if_scalar": true,
+              "patch_values_not_saved": [
+                "innerWall",
+                "outerWall",
+                "wedgeLow",
+                "wedgeHigh"
+              ]
+            },
+            "T": {
+              "internal_minimum": 314.3240063471,
+              "internal_maximum": 381.2022876555,
+              "internal_finite": true,
+              "internal_positive_if_scalar": true,
+              "explicit_boundary_finite": true,
+              "explicit_boundary_positive_if_scalar": true,
+              "patch_values_not_saved": [
+                "innerWall",
+                "outerWall",
+                "wedgeLow",
+                "wedgeHigh"
+              ]
+            },
+            "U": {
+              "internal_minimum": -12.32135298552,
+              "internal_maximum": 420.9281681166,
+              "internal_finite": true,
+              "internal_positive_if_scalar": true,
+              "explicit_boundary_finite": true,
+              "explicit_boundary_positive_if_scalar": true,
+              "patch_values_not_saved": [
+                "innerWall",
+                "outerWall",
+                "wedgeLow",
+                "wedgeHigh"
+              ]
+            }
+          }
+        },
+        {
+          "time_s": 2.00239235022e-06,
+          "folder": "2.00239235022e-06",
+          "fields": {
+            "p": {
+              "internal_minimum": 101922.289928,
+              "internal_maximum": 199868.369847,
+              "internal_finite": true,
+              "internal_positive_if_scalar": true,
+              "explicit_boundary_finite": true,
+              "explicit_boundary_positive_if_scalar": true,
+              "patch_values_not_saved": [
+                "innerWall",
+                "outerWall",
+                "wedgeLow",
+                "wedgeHigh"
+              ]
+            },
+            "T": {
+              "internal_minimum": 303.833413943,
+              "internal_maximum": 432.251547972,
+              "internal_finite": true,
+              "internal_positive_if_scalar": true,
+              "explicit_boundary_finite": true,
+              "explicit_boundary_positive_if_scalar": true,
+              "patch_values_not_saved": [
+                "innerWall",
+                "outerWall",
+                "wedgeLow",
+                "wedgeHigh"
+              ]
+            },
+            "rho": {
+              "internal_minimum": 1.13038913332,
+              "internal_maximum": 1.87756835633,
+              "internal_finite": true,
+              "internal_positive_if_scalar": true,
+              "explicit_boundary_finite": true,
+              "explicit_boundary_positive_if_scalar": true,
+              "patch_values_not_saved": [
+                "wedgeLow",
+                "wedgeHigh"
+              ]
+            },
+            "U": {
+              "internal_minimum": -111.895387247,
+              "internal_maximum": 420.121872524,
+              "internal_finite": true,
+              "internal_positive_if_scalar": true,
+              "explicit_boundary_finite": true,
+              "explicit_boundary_positive_if_scalar": true,
+              "patch_values_not_saved": [
+                "innerWall",
+                "outerWall",
+                "wedgeLow",
+                "wedgeHigh"
+              ]
+            }
+          }
+        },
+        {
+          "time_s": 3.99975356388e-06,
+          "folder": "3.99975356388e-06",
+          "fields": {
+            "p": {
+              "internal_minimum": 102132.248591,
+              "internal_maximum": 199608.273115,
+              "internal_finite": true,
+              "internal_positive_if_scalar": true,
+              "explicit_boundary_finite": true,
+              "explicit_boundary_positive_if_scalar": true,
+              "patch_values_not_saved": [
+                "innerWall",
+                "outerWall",
+                "wedgeLow",
+                "wedgeHigh"
+              ]
+            },
+            "T": {
+              "internal_minimum": 280.232411624,
+              "internal_maximum": 511.203408944,
+              "internal_finite": true,
+              "internal_positive_if_scalar": true,
+              "explicit_boundary_finite": true,
+              "explicit_boundary_positive_if_scalar": true,
+              "patch_values_not_saved": [
+                "innerWall",
+                "outerWall",
+                "wedgeLow",
+                "wedgeHigh"
+              ]
+            },
+            "rho": {
+              "internal_minimum": 1.1323101373,
+              "internal_maximum": 2.06554919094,
+              "internal_finite": true,
+              "internal_positive_if_scalar": true,
+              "explicit_boundary_finite": true,
+              "explicit_boundary_positive_if_scalar": true,
+              "patch_values_not_saved": [
+                "wedgeLow",
+                "wedgeHigh"
+              ]
+            },
+            "U": {
+              "internal_minimum": -174.233763732,
+              "internal_maximum": 419.145867848,
+              "internal_finite": true,
+              "internal_positive_if_scalar": true,
+              "explicit_boundary_finite": true,
+              "explicit_boundary_positive_if_scalar": true,
+              "patch_values_not_saved": [
+                "innerWall",
+                "outerWall",
+                "wedgeLow",
+                "wedgeHigh"
+              ]
+            }
+          }
+        },
+        {
+          "time_s": 6.00214591411e-06,
+          "folder": "6.00214591411e-06",
+          "fields": {
+            "p": {
+              "internal_minimum": 102282.320699,
+              "internal_maximum": 199156.825639,
+              "internal_finite": true,
+              "internal_positive_if_scalar": true,
+              "explicit_boundary_finite": true,
+              "explicit_boundary_positive_if_scalar": true,
+              "patch_values_not_saved": [
+                "innerWall",
+                "outerWall",
+                "wedgeLow",
+                "wedgeHigh"
+              ]
+            },
+            "T": {
+              "internal_minimum": 253.348594195,
+              "internal_maximum": 602.536162179,
+              "internal_finite": true,
+              "internal_positive_if_scalar": true,
+              "explicit_boundary_finite": true,
+              "explicit_boundary_positive_if_scalar": true,
+              "patch_values_not_saved": [
+                "innerWall",
+                "outerWall",
+                "wedgeLow",
+                "wedgeHigh"
+              ]
+            },
+            "rho": {
+              "internal_minimum": 0.996117843258,
+              "internal_maximum": 2.35174122183,
+              "internal_finite": true,
+              "internal_positive_if_scalar": true,
+              "explicit_boundary_finite": true,
+              "explicit_boundary_positive_if_scalar": true,
+              "patch_values_not_saved": [
+                "wedgeLow",
+                "wedgeHigh"
+              ]
+            },
+            "U": {
+              "internal_minimum": -203.510800775,
+              "internal_maximum": 445.518693078,
+              "internal_finite": true,
+              "internal_positive_if_scalar": true,
+              "explicit_boundary_finite": true,
+              "explicit_boundary_positive_if_scalar": true,
+              "patch_values_not_saved": [
+                "innerWall",
+                "outerWall",
+                "wedgeLow",
+                "wedgeHigh"
+              ]
+            }
+          }
+        },
+        {
+          "time_s": 7.99950712777e-06,
+          "folder": "7.99950712777e-06",
+          "fields": {
+            "p": {
+              "internal_minimum": 102452.124208,
+              "internal_maximum": 201003.241741,
+              "internal_finite": true,
+              "internal_positive_if_scalar": true,
+              "explicit_boundary_finite": true,
+              "explicit_boundary_positive_if_scalar": true,
+              "patch_values_not_saved": [
+                "innerWall",
+                "outerWall",
+                "wedgeLow",
+                "wedgeHigh"
+              ]
+            },
+            "T": {
+              "internal_minimum": 233.6277157,
+              "internal_maximum": 731.122931192,
+              "internal_finite": true,
+              "internal_positive_if_scalar": true,
+              "explicit_boundary_finite": true,
+              "explicit_boundary_positive_if_scalar": true,
+              "patch_values_not_saved": [
+                "innerWall",
+                "outerWall",
+                "wedgeLow",
+                "wedgeHigh"
+              ]
+            },
+            "rho": {
+              "internal_minimum": 0.816363386592,
+              "internal_maximum": 2.74045249473,
+              "internal_finite": true,
+              "internal_positive_if_scalar": true,
+              "explicit_boundary_finite": true,
+              "explicit_boundary_positive_if_scalar": true,
+              "patch_values_not_saved": [
+                "wedgeLow",
+                "wedgeHigh"
+              ]
+            },
+            "U": {
+              "internal_minimum": -222.686499541,
+              "internal_maximum": 514.504123109,
+              "internal_finite": true,
+              "internal_positive_if_scalar": true,
+              "explicit_boundary_finite": true,
+              "explicit_boundary_positive_if_scalar": true,
+              "patch_values_not_saved": [
+                "innerWall",
+                "outerWall",
+                "wedgeLow",
+                "wedgeHigh"
+              ]
+            }
+          }
+        },
+        {
+          "time_s": 1.0001899478e-05,
+          "folder": "1.0001899478e-05",
+          "fields": {
+            "p": {
+              "internal_minimum": 102669.791106,
+              "internal_maximum": 221945.078543,
+              "internal_finite": true,
+              "internal_positive_if_scalar": true,
+              "explicit_boundary_finite": true,
+              "explicit_boundary_positive_if_scalar": true,
+              "patch_values_not_saved": [
+                "innerWall",
+                "outerWall",
+                "wedgeLow",
+                "wedgeHigh"
+              ]
+            },
+            "T": {
+              "internal_minimum": 223.44726496,
+              "internal_maximum": 891.089977866,
+              "internal_finite": true,
+              "internal_positive_if_scalar": true,
+              "explicit_boundary_finite": true,
+              "explicit_boundary_positive_if_scalar": true,
+              "patch_values_not_saved": [
+                "innerWall",
+                "outerWall",
+                "wedgeLow",
+                "wedgeHigh"
+              ]
+            },
+            "rho": {
+              "internal_minimum": 0.625351351952,
+              "internal_maximum": 3.09635418186,
+              "internal_finite": true,
+              "internal_positive_if_scalar": true,
+              "explicit_boundary_finite": true,
+              "explicit_boundary_positive_if_scalar": true,
+              "patch_values_not_saved": [
+                "wedgeLow",
+                "wedgeHigh"
+              ]
+            },
+            "U": {
+              "internal_minimum": -247.505397631,
+              "internal_maximum": 674.996821215,
+              "internal_finite": true,
+              "internal_positive_if_scalar": true,
+              "explicit_boundary_finite": true,
+              "explicit_boundary_positive_if_scalar": true,
+              "patch_values_not_saved": [
+                "innerWall",
+                "outerWall",
+                "wedgeLow",
+                "wedgeHigh"
+              ]
+            }
+          }
+        }
+      ],
+      "planned_endTime_s": 0.0002,
+      "last_log_time_s": 1.17627972734e-05,
+      "last_saved_time_s": 1.0001899478e-05,
+      "negative_iteration_T0_K": [
+        -2.66103345209
+      ],
+      "completed_step_log_markers": 2337,
+      "native_returncode": -6,
+      "raw_log_matches_recorded_sha256": true,
+      "execution_record": "Shared/C6_Verification/resource_pilot/jobs/C6_T_NEGT_EXACT_RUN1.json",
+      "log": "Shared/C6_Verification/resource_pilot/jobs/C6_T_NEGT_EXACT_RUN1.log",
+      "failure_inference": "Negative thermo-iteration initial guess occurs in an unsaved aborting step. Prior saved physical fields do not establish that step full-state field or unique root cause."
+    },
+    {
+      "case_id": "C6_T_NEGT_DT_HALF",
+      "four_statuses": {
+        "execution": "FAILED",
+        "numerical": "FAIL",
+        "model_applicability": "CONDITIONAL",
+        "experimental_validation": "NOT_AVAILABLE"
+      },
+      "source_identity_status": "PASS",
+      "input_checks": [
+        {
+          "path": "0/T",
+          "same_bytes": true,
+          "expected_single_change_or_identity": true
+        },
+        {
+          "path": "0/U",
+          "same_bytes": true,
+          "expected_single_change_or_identity": true
+        },
+        {
+          "path": "0/alphat",
+          "same_bytes": true,
+          "expected_single_change_or_identity": true
+        },
+        {
+          "path": "0/k",
+          "same_bytes": true,
+          "expected_single_change_or_identity": true
+        },
+        {
+          "path": "0/nut",
+          "same_bytes": true,
+          "expected_single_change_or_identity": true
+        },
+        {
+          "path": "0/omega",
+          "same_bytes": true,
+          "expected_single_change_or_identity": true
+        },
+        {
+          "path": "0/p",
+          "same_bytes": true,
+          "expected_single_change_or_identity": true
+        },
+        {
+          "path": "case_metadata.json",
+          "same_bytes": true,
+          "expected_single_change_or_identity": true
+        },
+        {
+          "path": "constant/polyMesh/boundary",
+          "same_bytes": true,
+          "expected_single_change_or_identity": true
+        },
+        {
+          "path": "constant/polyMesh/faces",
+          "same_bytes": true,
+          "expected_single_change_or_identity": true
+        },
+        {
+          "path": "constant/polyMesh/neighbour",
+          "same_bytes": true,
+          "expected_single_change_or_identity": true
+        },
+        {
+          "path": "constant/polyMesh/owner",
+          "same_bytes": true,
+          "expected_single_change_or_identity": true
+        },
+        {
+          "path": "constant/polyMesh/points",
+          "same_bytes": true,
+          "expected_single_change_or_identity": true
+        },
+        {
+          "path": "constant/polyMesh/sets/nonOrthoFaces",
+          "same_bytes": true,
+          "expected_single_change_or_identity": true
+        },
+        {
+          "path": "constant/thermophysicalProperties",
+          "same_bytes": true,
+          "expected_single_change_or_identity": true
+        },
+        {
+          "path": "constant/turbulenceProperties",
+          "same_bytes": true,
+          "expected_single_change_or_identity": true
+        },
+        {
+          "path": "system/blockMeshDict",
+          "same_bytes": true,
+          "expected_single_change_or_identity": true
+        },
+        {
+          "path": "system/controlDict",
+          "same_bytes": false,
+          "expected_single_change_or_identity": true
+        },
+        {
+          "path": "system/fvSchemes",
+          "same_bytes": true,
+          "expected_single_change_or_identity": true
+        },
+        {
+          "path": "system/fvSolution",
+          "same_bytes": true,
+          "expected_single_change_or_identity": true
+        }
+      ],
+      "effective_deltaT_s": 2.5155682791725e-09,
+      "effective_nOuterCorrectors": 2,
+      "minimum_cell_volume_m3": 2.8828618288710403e-10,
+      "nCells": 1000,
+      "previous_saved_fields_physical": true,
+      "missing_initial_saved_fields": [
+        "rho"
+      ],
+      "saved_states": [
+        {
+          "time_s": 0.0,
+          "folder": "0",
+          "fields": {
+            "p": {
+              "internal_minimum": 101773.8059128,
+              "internal_maximum": 199988.3901475,
+              "internal_finite": true,
+              "internal_positive_if_scalar": true,
+              "explicit_boundary_finite": true,
+              "explicit_boundary_positive_if_scalar": true,
+              "patch_values_not_saved": [
+                "innerWall",
+                "outerWall",
+                "wedgeLow",
+                "wedgeHigh"
+              ]
+            },
+            "T": {
+              "internal_minimum": 314.3240063471,
+              "internal_maximum": 381.2022876555,
+              "internal_finite": true,
+              "internal_positive_if_scalar": true,
+              "explicit_boundary_finite": true,
+              "explicit_boundary_positive_if_scalar": true,
+              "patch_values_not_saved": [
+                "innerWall",
+                "outerWall",
+                "wedgeLow",
+                "wedgeHigh"
+              ]
+            },
+            "U": {
+              "internal_minimum": -12.32135298552,
+              "internal_maximum": 420.9281681166,
+              "internal_finite": true,
+              "internal_positive_if_scalar": true,
+              "explicit_boundary_finite": true,
+              "explicit_boundary_positive_if_scalar": true,
+              "patch_values_not_saved": [
+                "innerWall",
+                "outerWall",
+                "wedgeLow",
+                "wedgeHigh"
+              ]
+            }
+          }
+        },
+        {
+          "time_s": 1.99987678194e-06,
+          "folder": "1.99987678194e-06",
+          "fields": {
+            "p": {
+              "internal_minimum": 101911.435655,
+              "internal_maximum": 199916.022055,
+              "internal_finite": true,
+              "internal_positive_if_scalar": true,
+              "explicit_boundary_finite": true,
+              "explicit_boundary_positive_if_scalar": true,
+              "patch_values_not_saved": [
+                "innerWall",
+                "outerWall",
+                "wedgeLow",
+                "wedgeHigh"
+              ]
+            },
+            "T": {
+              "internal_minimum": 303.789535637,
+              "internal_maximum": 432.845044439,
+              "internal_finite": true,
+              "internal_positive_if_scalar": true,
+              "explicit_boundary_finite": true,
+              "explicit_boundary_positive_if_scalar": true,
+              "patch_values_not_saved": [
+                "innerWall",
+                "outerWall",
+                "wedgeLow",
+                "wedgeHigh"
+              ]
+            },
+            "rho": {
+              "internal_minimum": 1.13017865657,
+              "internal_maximum": 1.8786861317,
+              "internal_finite": true,
+              "internal_positive_if_scalar": true,
+              "explicit_boundary_finite": true,
+              "explicit_boundary_positive_if_scalar": true,
+              "patch_values_not_saved": [
+                "wedgeLow",
+                "wedgeHigh"
+              ]
+            },
+            "U": {
+              "internal_minimum": -111.899771536,
+              "internal_maximum": 420.11459644,
+              "internal_finite": true,
+              "internal_positive_if_scalar": true,
+              "explicit_boundary_finite": true,
+              "explicit_boundary_positive_if_scalar": true,
+              "patch_values_not_saved": [
+                "innerWall",
+                "outerWall",
+                "wedgeLow",
+                "wedgeHigh"
+              ]
+            }
+          }
+        },
+        {
+          "time_s": 3.99975356388e-06,
+          "folder": "3.99975356388e-06",
+          "fields": {
+            "p": {
+              "internal_minimum": 102136.59349,
+              "internal_maximum": 199679.957996,
+              "internal_finite": true,
+              "internal_positive_if_scalar": true,
+              "explicit_boundary_finite": true,
+              "explicit_boundary_positive_if_scalar": true,
+              "patch_values_not_saved": [
+                "innerWall",
+                "outerWall",
+                "wedgeLow",
+                "wedgeHigh"
+              ]
+            },
+            "T": {
+              "internal_minimum": 280.159773154,
+              "internal_maximum": 512.505461481,
+              "internal_finite": true,
+              "internal_positive_if_scalar": true,
+              "explicit_boundary_finite": true,
+              "explicit_boundary_positive_if_scalar": true,
+              "patch_values_not_saved": [
+                "innerWall",
+                "outerWall",
+                "wedgeLow",
+                "wedgeHigh"
+              ]
+            },
+            "rho": {
+              "internal_minimum": 1.07286855373,
+              "internal_maximum": 2.08718305112,
+              "internal_finite": true,
+              "internal_positive_if_scalar": true,
+              "explicit_boundary_finite": true,
+              "explicit_boundary_positive_if_scalar": true,
+              "patch_values_not_saved": [
+                "wedgeLow",
+                "wedgeHigh"
+              ]
+            },
+            "U": {
+              "internal_minimum": -174.425417544,
+              "internal_maximum": 419.143102485,
+              "internal_finite": true,
+              "internal_positive_if_scalar": true,
+              "explicit_boundary_finite": true,
+              "explicit_boundary_positive_if_scalar": true,
+              "patch_values_not_saved": [
+                "innerWall",
+                "outerWall",
+                "wedgeLow",
+                "wedgeHigh"
+              ]
+            }
+          }
+        },
+        {
+          "time_s": 5.99963034583e-06,
+          "folder": "5.99963034583e-06",
+          "fields": {
+            "p": {
+              "internal_minimum": 102281.714557,
+              "internal_maximum": 199158.231026,
+              "internal_finite": true,
+              "internal_positive_if_scalar": true,
+              "explicit_boundary_finite": true,
+              "explicit_boundary_positive_if_scalar": true,
+              "patch_values_not_saved": [
+                "innerWall",
+                "outerWall",
+                "wedgeLow",
+                "wedgeHigh"
+              ]
+            },
+            "T": {
+              "internal_minimum": 253.329018618,
+              "internal_maximum": 602.960231423,
+              "internal_finite": true,
+              "internal_positive_if_scalar": true,
+              "explicit_boundary_finite": true,
+              "explicit_boundary_positive_if_scalar": true,
+              "patch_values_not_saved": [
+                "innerWall",
+                "outerWall",
+                "wedgeLow",
+                "wedgeHigh"
+              ]
+            },
+            "rho": {
+              "internal_minimum": 0.994542390699,
+              "internal_maximum": 2.39174026596,
+              "internal_finite": true,
+              "internal_positive_if_scalar": true,
+              "explicit_boundary_finite": true,
+              "explicit_boundary_positive_if_scalar": true,
+              "patch_values_not_saved": [
+                "wedgeLow",
+                "wedgeHigh"
+              ]
+            },
+            "U": {
+              "internal_minimum": -203.667638875,
+              "internal_maximum": 451.324003186,
+              "internal_finite": true,
+              "internal_positive_if_scalar": true,
+              "explicit_boundary_finite": true,
+              "explicit_boundary_positive_if_scalar": true,
+              "patch_values_not_saved": [
+                "innerWall",
+                "outerWall",
+                "wedgeLow",
+                "wedgeHigh"
+              ]
+            }
+          }
+        },
+        {
+          "time_s": 7.99950712777e-06,
+          "folder": "7.99950712777e-06",
+          "fields": {
+            "p": {
+              "internal_minimum": 102450.198778,
+              "internal_maximum": 204844.082875,
+              "internal_finite": true,
+              "internal_positive_if_scalar": true,
+              "explicit_boundary_finite": true,
+              "explicit_boundary_positive_if_scalar": true,
+              "patch_values_not_saved": [
+                "innerWall",
+                "outerWall",
+                "wedgeLow",
+                "wedgeHigh"
+              ]
+            },
+            "T": {
+              "internal_minimum": 233.529433739,
+              "internal_maximum": 731.033285136,
+              "internal_finite": true,
+              "internal_positive_if_scalar": true,
+              "explicit_boundary_finite": true,
+              "explicit_boundary_positive_if_scalar": true,
+              "patch_values_not_saved": [
+                "innerWall",
+                "outerWall",
+                "wedgeLow",
+                "wedgeHigh"
+              ]
+            },
+            "rho": {
+              "internal_minimum": 0.817309702331,
+              "internal_maximum": 2.78489587543,
+              "internal_finite": true,
+              "internal_positive_if_scalar": true,
+              "explicit_boundary_finite": true,
+              "explicit_boundary_positive_if_scalar": true,
+              "patch_values_not_saved": [
+                "wedgeLow",
+                "wedgeHigh"
+              ]
+            },
+            "U": {
+              "internal_minimum": -223.030370533,
+              "internal_maximum": 522.082668099,
+              "internal_finite": true,
+              "internal_positive_if_scalar": true,
+              "explicit_boundary_finite": true,
+              "explicit_boundary_positive_if_scalar": true,
+              "patch_values_not_saved": [
+                "innerWall",
+                "outerWall",
+                "wedgeLow",
+                "wedgeHigh"
+              ]
+            }
+          }
+        },
+        {
+          "time_s": 9.99938390971e-06,
+          "folder": "9.99938390971e-06",
+          "fields": {
+            "p": {
+              "internal_minimum": 102667.665134,
+              "internal_maximum": 221607.589358,
+              "internal_finite": true,
+              "internal_positive_if_scalar": true,
+              "explicit_boundary_finite": true,
+              "explicit_boundary_positive_if_scalar": true,
+              "patch_values_not_saved": [
+                "innerWall",
+                "outerWall",
+                "wedgeLow",
+                "wedgeHigh"
+              ]
+            },
+            "T": {
+              "internal_minimum": 231.437599632,
+              "internal_maximum": 893.385568439,
+              "internal_finite": true,
+              "internal_positive_if_scalar": true,
+              "explicit_boundary_finite": true,
+              "explicit_boundary_positive_if_scalar": true,
+              "patch_values_not_saved": [
+                "innerWall",
+                "outerWall",
+                "wedgeLow",
+                "wedgeHigh"
+              ]
+            },
+            "rho": {
+              "internal_minimum": 0.623343020427,
+              "internal_maximum": 3.09530730882,
+              "internal_finite": true,
+              "internal_positive_if_scalar": true,
+              "explicit_boundary_finite": true,
+              "explicit_boundary_positive_if_scalar": true,
+              "patch_values_not_saved": [
+                "wedgeLow",
+                "wedgeHigh"
+              ]
+            },
+            "U": {
+              "internal_minimum": -248.005818124,
+              "internal_maximum": 677.769758716,
+              "internal_finite": true,
+              "internal_positive_if_scalar": true,
+              "explicit_boundary_finite": true,
+              "explicit_boundary_positive_if_scalar": true,
+              "patch_values_not_saved": [
+                "innerWall",
+                "outerWall",
+                "wedgeLow",
+                "wedgeHigh"
+              ]
+            }
+          }
+        },
+        {
+          "time_s": 1.19992606917e-05,
+          "folder": "1.19992606917e-05",
+          "fields": {
+            "p": {
+              "internal_minimum": 102950.93363,
+              "internal_maximum": 248495.270421,
+              "internal_finite": true,
+              "internal_positive_if_scalar": true,
+              "explicit_boundary_finite": true,
+              "explicit_boundary_positive_if_scalar": true,
+              "patch_values_not_saved": [
+                "innerWall",
+                "outerWall",
+                "wedgeLow",
+                "wedgeHigh"
+              ]
+            },
+            "T": {
+              "internal_minimum": 199.911306335,
+              "internal_maximum": 990.537135836,
+              "internal_finite": true,
+              "internal_positive_if_scalar": true,
+              "explicit_boundary_finite": true,
+              "explicit_boundary_positive_if_scalar": true,
+              "patch_values_not_saved": [
+                "innerWall",
+                "outerWall",
+                "wedgeLow",
+                "wedgeHigh"
+              ]
+            },
+            "rho": {
+              "internal_minimum": 0.52313846549,
+              "internal_maximum": 3.53942361269,
+              "internal_finite": true,
+              "internal_positive_if_scalar": true,
+              "explicit_boundary_finite": true,
+              "explicit_boundary_positive_if_scalar": true,
+              "patch_values_not_saved": [
+                "wedgeLow",
+                "wedgeHigh"
+              ]
+            },
+            "U": {
+              "internal_minimum": -274.690453214,
+              "internal_maximum": 849.596198085,
+              "internal_finite": true,
+              "internal_positive_if_scalar": true,
+              "explicit_boundary_finite": true,
+              "explicit_boundary_positive_if_scalar": true,
+              "patch_values_not_saved": [
+                "innerWall",
+                "outerWall",
+                "wedgeLow",
+                "wedgeHigh"
+              ]
+            }
+          }
+        },
+        {
+          "time_s": 1.39991374736e-05,
+          "folder": "1.39991374736e-05",
+          "fields": {
+            "p": {
+              "internal_minimum": 73264.0485131,
+              "internal_maximum": 347210.20379,
+              "internal_finite": true,
+              "internal_positive_if_scalar": true,
+              "explicit_boundary_finite": true,
+              "explicit_boundary_positive_if_scalar": true,
+              "patch_values_not_saved": [
+                "innerWall",
+                "outerWall",
+                "wedgeLow",
+                "wedgeHigh"
+              ]
+            },
+            "T": {
+              "internal_minimum": 192.280097825,
+              "internal_maximum": 1019.08557763,
+              "internal_finite": true,
+              "internal_positive_if_scalar": true,
+              "explicit_boundary_finite": true,
+              "explicit_boundary_positive_if_scalar": true,
+              "patch_values_not_saved": [
+                "innerWall",
+                "outerWall",
+                "wedgeLow",
+                "wedgeHigh"
+              ]
+            },
+            "rho": {
+              "internal_minimum": 0.526660479591,
+              "internal_maximum": 4.27578623932,
+              "internal_finite": true,
+              "internal_positive_if_scalar": true,
+              "explicit_boundary_finite": true,
+              "explicit_boundary_positive_if_scalar": true,
+              "patch_values_not_saved": [
+                "wedgeLow",
+                "wedgeHigh"
+              ]
+            },
+            "U": {
+              "internal_minimum": -293.893839598,
+              "internal_maximum": 862.399413222,
+              "internal_finite": true,
+              "internal_positive_if_scalar": true,
+              "explicit_boundary_finite": true,
+              "explicit_boundary_positive_if_scalar": true,
+              "patch_values_not_saved": [
+                "innerWall",
+                "outerWall",
+                "wedgeLow",
+                "wedgeHigh"
+              ]
+            }
+          }
+        }
+      ],
+      "planned_endTime_s": 0.0002,
+      "last_log_time_s": 1.41878050945e-05,
+      "last_saved_time_s": 1.39991374736e-05,
+      "negative_iteration_T0_K": [
+        -50.3632404341
+      ],
+      "completed_step_log_markers": 5639,
+      "native_returncode": -6,
+      "raw_log_matches_recorded_sha256": true,
+      "execution_record": "Shared/C6_Verification/resource_pilot/jobs/C6_T_NEGT_DT_HALF.json",
+      "log": "Shared/C6_Verification/resource_pilot/jobs/C6_T_NEGT_DT_HALF.log",
+      "failure_inference": "Negative thermo-iteration initial guess occurs in an unsaved aborting step. Prior saved physical fields do not establish that step full-state field or unique root cause."
+    },
+    {
+      "case_id": "C6_T_NEGT_OUTER4",
+      "four_statuses": {
+        "execution": "FAILED",
+        "numerical": "FAIL",
+        "model_applicability": "CONDITIONAL",
+        "experimental_validation": "NOT_AVAILABLE"
+      },
+      "source_identity_status": "PASS",
+      "input_checks": [
+        {
+          "path": "0/T",
+          "same_bytes": true,
+          "expected_single_change_or_identity": true
+        },
+        {
+          "path": "0/U",
+          "same_bytes": true,
+          "expected_single_change_or_identity": true
+        },
+        {
+          "path": "0/alphat",
+          "same_bytes": true,
+          "expected_single_change_or_identity": true
+        },
+        {
+          "path": "0/k",
+          "same_bytes": true,
+          "expected_single_change_or_identity": true
+        },
+        {
+          "path": "0/nut",
+          "same_bytes": true,
+          "expected_single_change_or_identity": true
+        },
+        {
+          "path": "0/omega",
+          "same_bytes": true,
+          "expected_single_change_or_identity": true
+        },
+        {
+          "path": "0/p",
+          "same_bytes": true,
+          "expected_single_change_or_identity": true
+        },
+        {
+          "path": "case_metadata.json",
+          "same_bytes": true,
+          "expected_single_change_or_identity": true
+        },
+        {
+          "path": "constant/polyMesh/boundary",
+          "same_bytes": true,
+          "expected_single_change_or_identity": true
+        },
+        {
+          "path": "constant/polyMesh/faces",
+          "same_bytes": true,
+          "expected_single_change_or_identity": true
+        },
+        {
+          "path": "constant/polyMesh/neighbour",
+          "same_bytes": true,
+          "expected_single_change_or_identity": true
+        },
+        {
+          "path": "constant/polyMesh/owner",
+          "same_bytes": true,
+          "expected_single_change_or_identity": true
+        },
+        {
+          "path": "constant/polyMesh/points",
+          "same_bytes": true,
+          "expected_single_change_or_identity": true
+        },
+        {
+          "path": "constant/polyMesh/sets/nonOrthoFaces",
+          "same_bytes": true,
+          "expected_single_change_or_identity": true
+        },
+        {
+          "path": "constant/thermophysicalProperties",
+          "same_bytes": true,
+          "expected_single_change_or_identity": true
+        },
+        {
+          "path": "constant/turbulenceProperties",
+          "same_bytes": true,
+          "expected_single_change_or_identity": true
+        },
+        {
+          "path": "system/blockMeshDict",
+          "same_bytes": true,
+          "expected_single_change_or_identity": true
+        },
+        {
+          "path": "system/controlDict",
+          "same_bytes": true,
+          "expected_single_change_or_identity": true
+        },
+        {
+          "path": "system/fvSchemes",
+          "same_bytes": true,
+          "expected_single_change_or_identity": true
+        },
+        {
+          "path": "system/fvSolution",
+          "same_bytes": false,
+          "expected_single_change_or_identity": true
+        }
+      ],
+      "effective_deltaT_s": 5.031136558345e-09,
+      "effective_nOuterCorrectors": 4,
+      "minimum_cell_volume_m3": 2.8828618288710403e-10,
+      "nCells": 1000,
+      "previous_saved_fields_physical": true,
+      "missing_initial_saved_fields": [
+        "rho"
+      ],
+      "saved_states": [
+        {
+          "time_s": 0.0,
+          "folder": "0",
+          "fields": {
+            "p": {
+              "internal_minimum": 101773.8059128,
+              "internal_maximum": 199988.3901475,
+              "internal_finite": true,
+              "internal_positive_if_scalar": true,
+              "explicit_boundary_finite": true,
+              "explicit_boundary_positive_if_scalar": true,
+              "patch_values_not_saved": [
+                "innerWall",
+                "outerWall",
+                "wedgeLow",
+                "wedgeHigh"
+              ]
+            },
+            "T": {
+              "internal_minimum": 314.3240063471,
+              "internal_maximum": 381.2022876555,
+              "internal_finite": true,
+              "internal_positive_if_scalar": true,
+              "explicit_boundary_finite": true,
+              "explicit_boundary_positive_if_scalar": true,
+              "patch_values_not_saved": [
+                "innerWall",
+                "outerWall",
+                "wedgeLow",
+                "wedgeHigh"
+              ]
+            },
+            "U": {
+              "internal_minimum": -12.32135298552,
+              "internal_maximum": 420.9281681166,
+              "internal_finite": true,
+              "internal_positive_if_scalar": true,
+              "explicit_boundary_finite": true,
+              "explicit_boundary_positive_if_scalar": true,
+              "patch_values_not_saved": [
+                "innerWall",
+                "outerWall",
+                "wedgeLow",
+                "wedgeHigh"
+              ]
+            }
+          }
+        },
+        {
+          "time_s": 2.00239235022e-06,
+          "folder": "2.00239235022e-06",
+          "fields": {
+            "p": {
+              "internal_minimum": 101923.229955,
+              "internal_maximum": 199822.488756,
+              "internal_finite": true,
+              "internal_positive_if_scalar": true,
+              "explicit_boundary_finite": true,
+              "explicit_boundary_positive_if_scalar": true,
+              "patch_values_not_saved": [
+                "innerWall",
+                "outerWall",
+                "wedgeLow",
+                "wedgeHigh"
+              ]
+            },
+            "T": {
+              "internal_minimum": 303.409884378,
+              "internal_maximum": 441.492811507,
+              "internal_finite": true,
+              "internal_positive_if_scalar": true,
+              "explicit_boundary_finite": true,
+              "explicit_boundary_positive_if_scalar": true,
+              "patch_values_not_saved": [
+                "innerWall",
+                "outerWall",
+                "wedgeLow",
+                "wedgeHigh"
+              ]
+            },
+            "rho": {
+              "internal_minimum": 1.13038636079,
+              "internal_maximum": 1.87948967915,
+              "internal_finite": true,
+              "internal_positive_if_scalar": true,
+              "explicit_boundary_finite": true,
+              "explicit_boundary_positive_if_scalar": true,
+              "patch_values_not_saved": [
+                "wedgeLow",
+                "wedgeHigh"
+              ]
+            },
+            "U": {
+              "internal_minimum": -111.85205114,
+              "internal_maximum": 420.120857941,
+              "internal_finite": true,
+              "internal_positive_if_scalar": true,
+              "explicit_boundary_finite": true,
+              "explicit_boundary_positive_if_scalar": true,
+              "patch_values_not_saved": [
+                "innerWall",
+                "outerWall",
+                "wedgeLow",
+                "wedgeHigh"
+              ]
+            }
+          }
+        },
+        {
+          "time_s": 3.99975356388e-06,
+          "folder": "3.99975356388e-06",
+          "fields": {
+            "p": {
+              "internal_minimum": 102124.71225,
+              "internal_maximum": 200214.132413,
+              "internal_finite": true,
+              "internal_positive_if_scalar": true,
+              "explicit_boundary_finite": true,
+              "explicit_boundary_positive_if_scalar": true,
+              "patch_values_not_saved": [
+                "innerWall",
+                "outerWall",
+                "wedgeLow",
+                "wedgeHigh"
+              ]
+            },
+            "T": {
+              "internal_minimum": 279.073373908,
+              "internal_maximum": 538.384812464,
+              "internal_finite": true,
+              "internal_positive_if_scalar": true,
+              "explicit_boundary_finite": true,
+              "explicit_boundary_positive_if_scalar": true,
+              "patch_values_not_saved": [
+                "innerWall",
+                "outerWall",
+                "wedgeLow",
+                "wedgeHigh"
+              ]
+            },
+            "rho": {
+              "internal_minimum": 1.08315262416,
+              "internal_maximum": 2.06506689616,
+              "internal_finite": true,
+              "internal_positive_if_scalar": true,
+              "explicit_boundary_finite": true,
+              "explicit_boundary_positive_if_scalar": true,
+              "patch_values_not_saved": [
+                "wedgeLow",
+                "wedgeHigh"
+              ]
+            },
+            "U": {
+              "internal_minimum": -174.278962579,
+              "internal_maximum": 419.144923578,
+              "internal_finite": true,
+              "internal_positive_if_scalar": true,
+              "explicit_boundary_finite": true,
+              "explicit_boundary_positive_if_scalar": true,
+              "patch_values_not_saved": [
+                "innerWall",
+                "outerWall",
+                "wedgeLow",
+                "wedgeHigh"
+              ]
+            }
+          }
+        },
+        {
+          "time_s": 6.00214591411e-06,
+          "folder": "6.00214591411e-06",
+          "fields": {
+            "p": {
+              "internal_minimum": 102269.77999,
+              "internal_maximum": 199582.59106,
+              "internal_finite": true,
+              "internal_positive_if_scalar": true,
+              "explicit_boundary_finite": true,
+              "explicit_boundary_positive_if_scalar": true,
+              "patch_values_not_saved": [
+                "innerWall",
+                "outerWall",
+                "wedgeLow",
+                "wedgeHigh"
+              ]
+            },
+            "T": {
+              "internal_minimum": 251.510875635,
+              "internal_maximum": 659.234748909,
+              "internal_finite": true,
+              "internal_positive_if_scalar": true,
+              "explicit_boundary_finite": true,
+              "explicit_boundary_positive_if_scalar": true,
+              "patch_values_not_saved": [
+                "innerWall",
+                "outerWall",
+                "wedgeLow",
+                "wedgeHigh"
+              ]
+            },
+            "rho": {
+              "internal_minimum": 0.925131449236,
+              "internal_maximum": 2.35279743058,
+              "internal_finite": true,
+              "internal_positive_if_scalar": true,
+              "explicit_boundary_finite": true,
+              "explicit_boundary_positive_if_scalar": true,
+              "patch_values_not_saved": [
+                "wedgeLow",
+                "wedgeHigh"
+              ]
+            },
+            "U": {
+              "internal_minimum": -203.865763319,
+              "internal_maximum": 480.592258218,
+              "internal_finite": true,
+              "internal_positive_if_scalar": true,
+              "explicit_boundary_finite": true,
+              "explicit_boundary_positive_if_scalar": true,
+              "patch_values_not_saved": [
+                "innerWall",
+                "outerWall",
+                "wedgeLow",
+                "wedgeHigh"
+              ]
+            }
+          }
+        },
+        {
+          "time_s": 7.99950712777e-06,
+          "folder": "7.99950712777e-06",
+          "fields": {
+            "p": {
+              "internal_minimum": 102431.412234,
+              "internal_maximum": 210267.652303,
+              "internal_finite": true,
+              "internal_positive_if_scalar": true,
+              "explicit_boundary_finite": true,
+              "explicit_boundary_positive_if_scalar": true,
+              "patch_values_not_saved": [
+                "innerWall",
+                "outerWall",
+                "wedgeLow",
+                "wedgeHigh"
+              ]
+            },
+            "T": {
+              "internal_minimum": 231.978853601,
+              "internal_maximum": 846.496971419,
+              "internal_finite": true,
+              "internal_positive_if_scalar": true,
+              "explicit_boundary_finite": true,
+              "explicit_boundary_positive_if_scalar": true,
+              "patch_values_not_saved": [
+                "innerWall",
+                "outerWall",
+                "wedgeLow",
+                "wedgeHigh"
+              ]
+            },
+            "rho": {
+              "internal_minimum": 0.732269121027,
+              "internal_maximum": 2.77257138366,
+              "internal_finite": true,
+              "internal_positive_if_scalar": true,
+              "explicit_boundary_finite": true,
+              "explicit_boundary_positive_if_scalar": true,
+              "patch_values_not_saved": [
+                "wedgeLow",
+                "wedgeHigh"
+              ]
+            },
+            "U": {
+              "internal_minimum": -223.41444057,
+              "internal_maximum": 596.659067757,
+              "internal_finite": true,
+              "internal_positive_if_scalar": true,
+              "explicit_boundary_finite": true,
+              "explicit_boundary_positive_if_scalar": true,
+              "patch_values_not_saved": [
+                "innerWall",
+                "outerWall",
+                "wedgeLow",
+                "wedgeHigh"
+              ]
+            }
+          }
+        },
+        {
+          "time_s": 1.0001899478e-05,
+          "folder": "1.0001899478e-05",
+          "fields": {
+            "p": {
+              "internal_minimum": 102632.704734,
+              "internal_maximum": 249841.42732,
+              "internal_finite": true,
+              "internal_positive_if_scalar": true,
+              "explicit_boundary_finite": true,
+              "explicit_boundary_positive_if_scalar": true,
+              "patch_values_not_saved": [
+                "innerWall",
+                "outerWall",
+                "wedgeLow",
+                "wedgeHigh"
+              ]
+            },
+            "T": {
+              "internal_minimum": 219.540232093,
+              "internal_maximum": 1077.45900424,
+              "internal_finite": true,
+              "internal_positive_if_scalar": true,
+              "explicit_boundary_finite": true,
+              "explicit_boundary_positive_if_scalar": true,
+              "patch_values_not_saved": [
+                "innerWall",
+                "outerWall",
+                "wedgeLow",
+                "wedgeHigh"
+              ]
+            },
+            "rho": {
+              "internal_minimum": 0.531627915273,
+              "internal_maximum": 3.3001100257,
+              "internal_finite": true,
+              "internal_positive_if_scalar": true,
+              "explicit_boundary_finite": true,
+              "explicit_boundary_positive_if_scalar": true,
+              "patch_values_not_saved": [
+                "wedgeLow",
+                "wedgeHigh"
+              ]
+            },
+            "U": {
+              "internal_minimum": -248.240960752,
+              "internal_maximum": 832.030591546,
+              "internal_finite": true,
+              "internal_positive_if_scalar": true,
+              "explicit_boundary_finite": true,
+              "explicit_boundary_positive_if_scalar": true,
+              "patch_values_not_saved": [
+                "innerWall",
+                "outerWall",
+                "wedgeLow",
+                "wedgeHigh"
+              ]
+            }
+          }
+        }
+      ],
+      "planned_endTime_s": 0.0002,
+      "last_log_time_s": 1.05653867725e-05,
+      "last_saved_time_s": 1.0001899478e-05,
+      "negative_iteration_T0_K": [
+        -27.9285373668
+      ],
+      "completed_step_log_markers": 2099,
+      "native_returncode": -6,
+      "raw_log_matches_recorded_sha256": true,
+      "execution_record": "Shared/C6_Verification/resource_pilot/jobs/C6_T_NEGT_OUTER4.json",
+      "log": "Shared/C6_Verification/resource_pilot/jobs/C6_T_NEGT_OUTER4.log",
+      "failure_inference": "Negative thermo-iteration initial guess occurs in an unsaved aborting step. Prior saved physical fields do not establish that step full-state field or unique root cause."
+    }
+  ],
+  "all_scoped_identity_and_log_checks_pass": true,
+  "provenance": [
+    {
+      "path": "Shared/C6_Verification/resource_pilot/jobs/C6_T_NEGT_DT_HALF.json",
+      "sha256": "0435c9d04d8f9a65a06c21e0a1808c44ebaa957205aed3896af1f968d22a6b0b",
+      "bytes": 48785
+    },
+    {
+      "path": "Shared/C6_Verification/resource_pilot/jobs/C6_T_NEGT_DT_HALF.log",
+      "sha256": "69a0e38d99ff51089dda29bfc0ff2647b84eb8d5ac4980a5b61d64a3629de569",
+      "bytes": 18062632
+    },
+    {
+      "path": "Shared/C6_Verification/resource_pilot/jobs/C6_T_NEGT_EXACT_RUN1.json",
+      "sha256": "b7ac65620fb78a4b0c2f88d4b698e2eaa0f87a356b2fdab3d4f68135d6da3a07",
+      "bytes": 24444
+    },
+    {
+      "path": "Shared/C6_Verification/resource_pilot/jobs/C6_T_NEGT_EXACT_RUN1.log",
+      "sha256": "612a1d84705c7306a3902b4beedf4a6cbbefa0f7a220a683af22b71e34bb325f",
+      "bytes": 7485386
+    },
+    {
+      "path": "Shared/C6_Verification/resource_pilot/jobs/C6_T_NEGT_OUTER4.json",
+      "sha256": "34d922e9398fb69eeb364b71526ac50cfc3e73a9372a93fafae8973a3862f3c8",
+      "bytes": 35888
+    },
+    {
+      "path": "Shared/C6_Verification/resource_pilot/jobs/C6_T_NEGT_OUTER4.log",
+      "sha256": "b9e729784e460f57523c1b760d309f120c9368671e100470dbc74061d2d30afc",
+      "bytes": 12484489
+    },
+    {
+      "path": "Shared/ReviewData/Turbojet/manifest.json",
+      "sha256": "30a687ce88ebab8badad460a58582b0e89494d009739102f7de9397f929dd58e",
+      "bytes": 249812
+    },
+    {
+      "path": "Turbojet/C5_Integrated_Core/04_diffuser/cfd/cases/baseline/100x10/0/T",
+      "sha256": "d760ae01e4702af82c7baaf142aabfb7f154353ef7265cf356b5617ef8915a0a",
+      "bytes": 15361
+    },
+    {
+      "path": "Turbojet/C5_Integrated_Core/04_diffuser/cfd/cases/baseline/100x10/0/U",
+      "sha256": "20728c295ae451f6fc14e944e8835babba2ca42676c63861a0ae825fa782dc5b",
+      "bytes": 47155
+    },
+    {
+      "path": "Turbojet/C5_Integrated_Core/04_diffuser/cfd/cases/baseline/100x10/0/alphat",
+      "sha256": "f8319baa1ecbbd828ce845b4ed00bfa254807e79d65d0ebe8cfbc4bf3a454711",
+      "bytes": 436
+    },
+    {
+      "path": "Turbojet/C5_Integrated_Core/04_diffuser/cfd/cases/baseline/100x10/0/k",
+      "sha256": "23fac998d7dba496f229ce7b8cf26ce138d525c0f703f0c5a374f6b933923d4d",
+      "bytes": 15376
+    },
+    {
+      "path": "Turbojet/C5_Integrated_Core/04_diffuser/cfd/cases/baseline/100x10/0/nut",
+      "sha256": "046f2e804885be80a1b7c6e28b165fe4a17bbc71b175ab0c7c53a55b43fa73ca",
+      "bytes": 400
+    },
+    {
+      "path": "Turbojet/C5_Integrated_Core/04_diffuser/cfd/cases/baseline/100x10/0/omega",
+      "sha256": "71ceabcf88cb5f3dd5ce354f2a841085c6f062c23a138142bd5cbb19b013e64c",
+      "bytes": 15368
+    },
+    {
+      "path": "Turbojet/C5_Integrated_Core/04_diffuser/cfd/cases/baseline/100x10/0/p",
+      "sha256": "5d9432571379567dd24bba2369b1dae868fd42803a767ce4500b616c05e2313b",
+      "bytes": 15516
+    },
+    {
+      "path": "Turbojet/C5_Integrated_Core/04_diffuser/cfd/cases/baseline/100x10/case_metadata.json",
+      "sha256": "a3fc0cd58429940dda3fe7b2646de034d9d97c2d73af3f784ca230079030ca5e",
+      "bytes": 2817
+    },
+    {
+      "path": "Turbojet/C5_Integrated_Core/04_diffuser/cfd/cases/baseline/100x10/constant/polyMesh/boundary",
+      "sha256": "84824f7241ad497a91065c0361a6e07a39ff481e4adfe0ddb162535e2de1a95e",
+      "bytes": 1702
+    },
+    {
+      "path": "Turbojet/C5_Integrated_Core/04_diffuser/cfd/cases/baseline/100x10/constant/polyMesh/faces",
+      "sha256": "f6ff923b62167f50b093b3b36650a987e8b3fbcfb6649dc9e18125738dd27f18",
+      "bytes": 87169
+    },
+    {
+      "path": "Turbojet/C5_Integrated_Core/04_diffuser/cfd/cases/baseline/100x10/constant/polyMesh/neighbour",
+      "sha256": "9ab3740b449e2f16db733d9424fa474c8e91d1ff2ec5a09d93906f06738c9127",
+      "bytes": 8339
+    },
+    {
+      "path": "Turbojet/C5_Integrated_Core/04_diffuser/cfd/cases/baseline/100x10/constant/polyMesh/owner",
+      "sha256": "d21a08467832f11a4f7efa3525414144ed387a6d45576416e17ea326d1d90d3d",
+      "bytes": 16917
+    },
+    {
+      "path": "Turbojet/C5_Integrated_Core/04_diffuser/cfd/cases/baseline/100x10/constant/polyMesh/points",
+      "sha256": "a2c3cc63217e66052f5701ca77d6e41baf375c75c0ce7e78ba9e84249aa82d52",
+      "bytes": 109089
+    },
+    {
+      "path": "Turbojet/C5_Integrated_Core/04_diffuser/cfd/cases/baseline/100x10/constant/polyMesh/sets/nonOrthoFaces",
+      "sha256": "07ce3083e27c463039dd7b5c7df81f1592756e114fd043f9fda7a5b4534b6690",
+      "bytes": 986
+    },
+    {
+      "path": "Turbojet/C5_Integrated_Core/04_diffuser/cfd/cases/baseline/100x10/constant/thermophysicalProperties",
+      "sha256": "c4429d367b2fa589449fe6b9e7f822cfe5c0306aea72a84a1663392804b9629a",
+      "bytes": 369
+    },
+    {
+      "path": "Turbojet/C5_Integrated_Core/04_diffuser/cfd/cases/baseline/100x10/constant/turbulenceProperties",
+      "sha256": "ed78c71ac1d8623db6881ba3d24b90ac1af8c1213b5f3038fd439eb87d9d87ee",
+      "bytes": 166
+    },
+    {
+      "path": "Turbojet/C5_Integrated_Core/04_diffuser/cfd/cases/baseline/100x10/system/blockMeshDict",
+      "sha256": "dfc9a9e3a877259b1bb993214a65832d60df617c1160c4118e1d33144aa5c276",
+      "bytes": 1683
+    },
+    {
+      "path": "Turbojet/C5_Integrated_Core/04_diffuser/cfd/cases/baseline/100x10/system/controlDict",
+      "sha256": "3717ac2996063c7d71c2bd7aaa509a994d21830dad5b01bc5912c4185017e824",
+      "bytes": 386
+    },
+    {
+      "path": "Turbojet/C5_Integrated_Core/04_diffuser/cfd/cases/baseline/100x10/system/fvSchemes",
+      "sha256": "794faf4574f8e094bd4e6da5fa82fbe390040e3e1c4eb19bab7438011342e406",
+      "bytes": 587
+    },
+    {
+      "path": "Turbojet/C5_Integrated_Core/04_diffuser/cfd/cases/baseline/100x10/system/fvSolution",
+      "sha256": "55082a97608eeccf2b7cc7d5713e4ff32737617b8a51bc4d67dad9c58f0afad0",
+      "bytes": 559
+    },
+    {
+      "path": "Turbojet/C6_Verification/cases/C6_T_NEGT_DT_HALF/0/T",
+      "sha256": "d760ae01e4702af82c7baaf142aabfb7f154353ef7265cf356b5617ef8915a0a",
+      "bytes": 15361
+    },
+    {
+      "path": "Turbojet/C6_Verification/cases/C6_T_NEGT_DT_HALF/0/U",
+      "sha256": "20728c295ae451f6fc14e944e8835babba2ca42676c63861a0ae825fa782dc5b",
+      "bytes": 47155
+    },
+    {
+      "path": "Turbojet/C6_Verification/cases/C6_T_NEGT_DT_HALF/0/alphat",
+      "sha256": "f8319baa1ecbbd828ce845b4ed00bfa254807e79d65d0ebe8cfbc4bf3a454711",
+      "bytes": 436
+    },
+    {
+      "path": "Turbojet/C6_Verification/cases/C6_T_NEGT_DT_HALF/0/k",
+      "sha256": "23fac998d7dba496f229ce7b8cf26ce138d525c0f703f0c5a374f6b933923d4d",
+      "bytes": 15376
+    },
+    {
+      "path": "Turbojet/C6_Verification/cases/C6_T_NEGT_DT_HALF/0/nut",
+      "sha256": "046f2e804885be80a1b7c6e28b165fe4a17bbc71b175ab0c7c53a55b43fa73ca",
+      "bytes": 400
+    },
+    {
+      "path": "Turbojet/C6_Verification/cases/C6_T_NEGT_DT_HALF/0/omega",
+      "sha256": "71ceabcf88cb5f3dd5ce354f2a841085c6f062c23a138142bd5cbb19b013e64c",
+      "bytes": 15368
+    },
+    {
+      "path": "Turbojet/C6_Verification/cases/C6_T_NEGT_DT_HALF/0/p",
+      "sha256": "5d9432571379567dd24bba2369b1dae868fd42803a767ce4500b616c05e2313b",
+      "bytes": 15516
+    },
+    {
+      "path": "Turbojet/C6_Verification/cases/C6_T_NEGT_DT_HALF/1.19992606917e-05/T",
+      "sha256": "32c721022a0f50c2980719e5b6aaca3f9687b7c00c67e5ef82a6624270a8104b",
+      "bytes": 15650
+    },
+    {
+      "path": "Turbojet/C6_Verification/cases/C6_T_NEGT_DT_HALF/1.19992606917e-05/U",
+      "sha256": "8e4d89ca939481f43511e6579e68805e3329a8153459fabee1a6af2c1f5f63ae",
+      "bytes": 46460
+    },
+    {
+      "path": "Turbojet/C6_Verification/cases/C6_T_NEGT_DT_HALF/1.19992606917e-05/p",
+      "sha256": "b5a9fa681abe4d2872d0658205a2e1d41b67116df9119331a47fe51d399f670e",
+      "bytes": 15745
+    },
+    {
+      "path": "Turbojet/C6_Verification/cases/C6_T_NEGT_DT_HALF/1.19992606917e-05/rho",
+      "sha256": "b8228693b8704e6611ba89362141925decefa0ed349537a7643bad28c7468c40",
+      "bytes": 18563
+    },
+    {
+      "path": "Turbojet/C6_Verification/cases/C6_T_NEGT_DT_HALF/1.39991374736e-05/T",
+      "sha256": "90ea37022ed9cdf21cb56be9b42e01794e23a6c7cfff375f678e2d60874c7d40",
+      "bytes": 15658
+    },
+    {
+      "path": "Turbojet/C6_Verification/cases/C6_T_NEGT_DT_HALF/1.39991374736e-05/U",
+      "sha256": "7ec33c33e263bf5f4ef2b51d460d6b4f588028a418fefbbcb40721962415d793",
+      "bytes": 46474
+    },
+    {
+      "path": "Turbojet/C6_Verification/cases/C6_T_NEGT_DT_HALF/1.39991374736e-05/p",
+      "sha256": "934ff3592df09bdc84401ea6458206d4332f49fdf3e6dcd9de5e32d69df21db2",
+      "bytes": 15711
+    },
+    {
+      "path": "Turbojet/C6_Verification/cases/C6_T_NEGT_DT_HALF/1.39991374736e-05/rho",
+      "sha256": "00748a72af1dadf7db922f61c6225309f453cf9208abdb78423d5f3435715516",
+      "bytes": 18563
+    },
+    {
+      "path": "Turbojet/C6_Verification/cases/C6_T_NEGT_DT_HALF/1.99987678194e-06/T",
+      "sha256": "bc2e61b5d522738c788f45ebc5c64e9780dd86fbe51462632aa4556618170770",
+      "bytes": 15643
+    },
+    {
+      "path": "Turbojet/C6_Verification/cases/C6_T_NEGT_DT_HALF/1.99987678194e-06/U",
+      "sha256": "a9220accecebfac8283a96620358e6676ae0c77a4a668f75e287c5c1e0e2c89b",
+      "bytes": 46525
+    },
+    {
+      "path": "Turbojet/C6_Verification/cases/C6_T_NEGT_DT_HALF/1.99987678194e-06/p",
+      "sha256": "5c81a22ae54e57ad4be873229ec3158babae5766cc3480f8aa23825ba60ae9f0",
+      "bytes": 15726
+    },
+    {
+      "path": "Turbojet/C6_Verification/cases/C6_T_NEGT_DT_HALF/1.99987678194e-06/rho",
+      "sha256": "e866d2a48cb447629084689ea32969ce2d875ff192a5ba391f597ceaa0d02626",
+      "bytes": 18506
+    },
+    {
+      "path": "Turbojet/C6_Verification/cases/C6_T_NEGT_DT_HALF/3.99975356388e-06/T",
+      "sha256": "818dcdf4fc4c45baa548e3f34cd25bfdfc54cd906f67169c1b9a63e60ab0832c",
+      "bytes": 15675
+    },
+    {
+      "path": "Turbojet/C6_Verification/cases/C6_T_NEGT_DT_HALF/3.99975356388e-06/U",
+      "sha256": "a3df1c6fc246519a51aacc7859441b64a5f222388fd670d98ef041242ff5ed66",
+      "bytes": 46417
+    },
+    {
+      "path": "Turbojet/C6_Verification/cases/C6_T_NEGT_DT_HALF/3.99975356388e-06/p",
+      "sha256": "ad785fdbc7fde91e42c06efd34f20539e8e6c73ccfec34f722cff580995e00b3",
+      "bytes": 15745
+    },
+    {
+      "path": "Turbojet/C6_Verification/cases/C6_T_NEGT_DT_HALF/3.99975356388e-06/rho",
+      "sha256": "45f9ce9e8c530693a67b3ae4450c7e782211d317e55ce5fd6a51f1dece517053",
+      "bytes": 18488
+    },
+    {
+      "path": "Turbojet/C6_Verification/cases/C6_T_NEGT_DT_HALF/5.99963034583e-06/T",
+      "sha256": "e91a934b4782f888a97f55e244921b7d44a21fee58e8077ccbe3d05fdc9fae15",
+      "bytes": 15649
+    },
+    {
+      "path": "Turbojet/C6_Verification/cases/C6_T_NEGT_DT_HALF/5.99963034583e-06/U",
+      "sha256": "23abfb351d94dd1a20303c1ef81327ef1edb6e42b3480fe15471ae053fb6ca6f",
+      "bytes": 46430
+    },
+    {
+      "path": "Turbojet/C6_Verification/cases/C6_T_NEGT_DT_HALF/5.99963034583e-06/p",
+      "sha256": "c71d6fb13cfb5d0243521aca64934dacbf19774e33e30f0996ffabf1e5993ac9",
+      "bytes": 15705
+    },
+    {
+      "path": "Turbojet/C6_Verification/cases/C6_T_NEGT_DT_HALF/5.99963034583e-06/rho",
+      "sha256": "dad3f79a4839ab398477ba4e3e26a3f482935b1ddafb837b6c27d7e42c824661",
+      "bytes": 18511
+    },
+    {
+      "path": "Turbojet/C6_Verification/cases/C6_T_NEGT_DT_HALF/7.99950712777e-06/T",
+      "sha256": "294cf135ccea2dbd991bb17c18e11f718acf52dce4d33f55088f4eefdc7887a7",
+      "bytes": 15660
+    },
+    {
+      "path": "Turbojet/C6_Verification/cases/C6_T_NEGT_DT_HALF/7.99950712777e-06/U",
+      "sha256": "e65cabb9ef44045b32325167fc58f52467d75a68601fd452444f5e36c40a84f9",
+      "bytes": 46420
+    },
+    {
+      "path": "Turbojet/C6_Verification/cases/C6_T_NEGT_DT_HALF/7.99950712777e-06/p",
+      "sha256": "f65c0c6a08609a90e2e0833f1e62950caeb38c0658d189b086ca008b73f5955c",
+      "bytes": 15754
+    },
+    {
+      "path": "Turbojet/C6_Verification/cases/C6_T_NEGT_DT_HALF/7.99950712777e-06/rho",
+      "sha256": "9704e044370516f3e2a70c2df33155e18fdbcd852738a308f178372bb8b929b3",
+      "bytes": 18516
+    },
+    {
+      "path": "Turbojet/C6_Verification/cases/C6_T_NEGT_DT_HALF/9.99938390971e-06/T",
+      "sha256": "edd4d98a52f4cf4efabf6a4d271baa658ecef8e16e4def9cc46869cdb35dc650",
+      "bytes": 15648
+    },
+    {
+      "path": "Turbojet/C6_Verification/cases/C6_T_NEGT_DT_HALF/9.99938390971e-06/U",
+      "sha256": "6c5d7720f9512f925bdf202f335b8a1d67b91f61995eef65299d718df0cfa40e",
+      "bytes": 46454
+    },
+    {
+      "path": "Turbojet/C6_Verification/cases/C6_T_NEGT_DT_HALF/9.99938390971e-06/p",
+      "sha256": "c24d7dace9e3587a7bc8d937b96ed57c5ae69110e1a3c513be4cf5c75cca615a",
+      "bytes": 15738
+    },
+    {
+      "path": "Turbojet/C6_Verification/cases/C6_T_NEGT_DT_HALF/9.99938390971e-06/rho",
+      "sha256": "f52a860e41e7eb0b2596331b017d06251442374a6051d3f0c40736708a5f4bc9",
+      "bytes": 18535
+    },
+    {
+      "path": "Turbojet/C6_Verification/cases/C6_T_NEGT_DT_HALF/case_metadata.json",
+      "sha256": "a3fc0cd58429940dda3fe7b2646de034d9d97c2d73af3f784ca230079030ca5e",
+      "bytes": 2817
+    },
+    {
+      "path": "Turbojet/C6_Verification/cases/C6_T_NEGT_DT_HALF/constant/polyMesh/boundary",
+      "sha256": "84824f7241ad497a91065c0361a6e07a39ff481e4adfe0ddb162535e2de1a95e",
+      "bytes": 1702
+    },
+    {
+      "path": "Turbojet/C6_Verification/cases/C6_T_NEGT_DT_HALF/constant/polyMesh/faces",
+      "sha256": "f6ff923b62167f50b093b3b36650a987e8b3fbcfb6649dc9e18125738dd27f18",
+      "bytes": 87169
+    },
+    {
+      "path": "Turbojet/C6_Verification/cases/C6_T_NEGT_DT_HALF/constant/polyMesh/neighbour",
+      "sha256": "9ab3740b449e2f16db733d9424fa474c8e91d1ff2ec5a09d93906f06738c9127",
+      "bytes": 8339
+    },
+    {
+      "path": "Turbojet/C6_Verification/cases/C6_T_NEGT_DT_HALF/constant/polyMesh/owner",
+      "sha256": "d21a08467832f11a4f7efa3525414144ed387a6d45576416e17ea326d1d90d3d",
+      "bytes": 16917
+    },
+    {
+      "path": "Turbojet/C6_Verification/cases/C6_T_NEGT_DT_HALF/constant/polyMesh/points",
+      "sha256": "a2c3cc63217e66052f5701ca77d6e41baf375c75c0ce7e78ba9e84249aa82d52",
+      "bytes": 109089
+    },
+    {
+      "path": "Turbojet/C6_Verification/cases/C6_T_NEGT_DT_HALF/constant/polyMesh/sets/nonOrthoFaces",
+      "sha256": "07ce3083e27c463039dd7b5c7df81f1592756e114fd043f9fda7a5b4534b6690",
+      "bytes": 986
+    },
+    {
+      "path": "Turbojet/C6_Verification/cases/C6_T_NEGT_DT_HALF/constant/thermophysicalProperties",
+      "sha256": "c4429d367b2fa589449fe6b9e7f822cfe5c0306aea72a84a1663392804b9629a",
+      "bytes": 369
+    },
+    {
+      "path": "Turbojet/C6_Verification/cases/C6_T_NEGT_DT_HALF/constant/turbulenceProperties",
+      "sha256": "ed78c71ac1d8623db6881ba3d24b90ac1af8c1213b5f3038fd439eb87d9d87ee",
+      "bytes": 166
+    },
+    {
+      "path": "Turbojet/C6_Verification/cases/C6_T_NEGT_DT_HALF/system/blockMeshDict",
+      "sha256": "dfc9a9e3a877259b1bb993214a65832d60df617c1160c4118e1d33144aa5c276",
+      "bytes": 1683
+    },
+    {
+      "path": "Turbojet/C6_Verification/cases/C6_T_NEGT_DT_HALF/system/controlDict",
+      "sha256": "60fbaf9ad67869d717e55bd37b4a1d67cc81e0b4c2b37e6afe9f9b5a706e4ee0",
+      "bytes": 387
+    },
+    {
+      "path": "Turbojet/C6_Verification/cases/C6_T_NEGT_DT_HALF/system/fvSchemes",
+      "sha256": "794faf4574f8e094bd4e6da5fa82fbe390040e3e1c4eb19bab7438011342e406",
+      "bytes": 587
+    },
+    {
+      "path": "Turbojet/C6_Verification/cases/C6_T_NEGT_DT_HALF/system/fvSolution",
+      "sha256": "55082a97608eeccf2b7cc7d5713e4ff32737617b8a51bc4d67dad9c58f0afad0",
+      "bytes": 559
+    },
+    {
+      "path": "Turbojet/C6_Verification/cases/C6_T_NEGT_EXACT/0/T",
+      "sha256": "d760ae01e4702af82c7baaf142aabfb7f154353ef7265cf356b5617ef8915a0a",
+      "bytes": 15361
+    },
+    {
+      "path": "Turbojet/C6_Verification/cases/C6_T_NEGT_EXACT/0/U",
+      "sha256": "20728c295ae451f6fc14e944e8835babba2ca42676c63861a0ae825fa782dc5b",
+      "bytes": 47155
+    },
+    {
+      "path": "Turbojet/C6_Verification/cases/C6_T_NEGT_EXACT/0/alphat",
+      "sha256": "f8319baa1ecbbd828ce845b4ed00bfa254807e79d65d0ebe8cfbc4bf3a454711",
+      "bytes": 436
+    },
+    {
+      "path": "Turbojet/C6_Verification/cases/C6_T_NEGT_EXACT/0/k",
+      "sha256": "23fac998d7dba496f229ce7b8cf26ce138d525c0f703f0c5a374f6b933923d4d",
+      "bytes": 15376
+    },
+    {
+      "path": "Turbojet/C6_Verification/cases/C6_T_NEGT_EXACT/0/nut",
+      "sha256": "046f2e804885be80a1b7c6e28b165fe4a17bbc71b175ab0c7c53a55b43fa73ca",
+      "bytes": 400
+    },
+    {
+      "path": "Turbojet/C6_Verification/cases/C6_T_NEGT_EXACT/0/omega",
+      "sha256": "71ceabcf88cb5f3dd5ce354f2a841085c6f062c23a138142bd5cbb19b013e64c",
+      "bytes": 15368
+    },
+    {
+      "path": "Turbojet/C6_Verification/cases/C6_T_NEGT_EXACT/0/p",
+      "sha256": "5d9432571379567dd24bba2369b1dae868fd42803a767ce4500b616c05e2313b",
+      "bytes": 15516
+    },
+    {
+      "path": "Turbojet/C6_Verification/cases/C6_T_NEGT_EXACT/1.0001899478e-05/T",
+      "sha256": "3a3d5dd17262b51fca6ad6b3d48ad71cdf1a4d930a71ea1e9132dcf624aa04ee",
+      "bytes": 15654
+    },
+    {
+      "path": "Turbojet/C6_Verification/cases/C6_T_NEGT_EXACT/1.0001899478e-05/U",
+      "sha256": "20e800369e185ffd53be59f0d59f0fdfec6ec56c05fec0b6b2370d87d2e3d330",
+      "bytes": 46437
+    },
+    {
+      "path": "Turbojet/C6_Verification/cases/C6_T_NEGT_EXACT/1.0001899478e-05/p",
+      "sha256": "e07be2a2ab7917d0741f1468fffc82d68fc906ec7da93748796d0c2c322c6ec6",
+      "bytes": 15724
+    },
+    {
+      "path": "Turbojet/C6_Verification/cases/C6_T_NEGT_EXACT/1.0001899478e-05/rho",
+      "sha256": "8a204da331ba6f9f2445b664b15909454acb0023011fe38249f3317278312a7c",
+      "bytes": 18510
+    },
+    {
+      "path": "Turbojet/C6_Verification/cases/C6_T_NEGT_EXACT/2.00239235022e-06/T",
+      "sha256": "59f5187438c5f6902f60f89d56aadb530122c9f69f11e2d831b90058a8a3965c",
+      "bytes": 15663
+    },
+    {
+      "path": "Turbojet/C6_Verification/cases/C6_T_NEGT_EXACT/2.00239235022e-06/U",
+      "sha256": "d0c7c67c6da4a5d096c0b9b08e663bb384bb8287e4fb5021c2f656f93646700b",
+      "bytes": 46530
+    },
+    {
+      "path": "Turbojet/C6_Verification/cases/C6_T_NEGT_EXACT/2.00239235022e-06/p",
+      "sha256": "38834fc026e3d71e571e54d86be32be10c92014567e363440a320e508b5965cf",
+      "bytes": 15756
+    },
+    {
+      "path": "Turbojet/C6_Verification/cases/C6_T_NEGT_EXACT/2.00239235022e-06/rho",
+      "sha256": "60c246c32994694a43f395f8a85710d6a2e1820811314e112dfaabde326589a9",
+      "bytes": 18521
+    },
+    {
+      "path": "Turbojet/C6_Verification/cases/C6_T_NEGT_EXACT/3.99975356388e-06/T",
+      "sha256": "ab0e30144922d2c928c587fef84a19cfde6f8b21685309b57e1dc7ddf7449635",
+      "bytes": 15650
+    },
+    {
+      "path": "Turbojet/C6_Verification/cases/C6_T_NEGT_EXACT/3.99975356388e-06/U",
+      "sha256": "8396ce8a6550bfa34461838488e3370bbcf1b8fa9d3d9dd4260a870acd0c232e",
+      "bytes": 46434
+    },
+    {
+      "path": "Turbojet/C6_Verification/cases/C6_T_NEGT_EXACT/3.99975356388e-06/p",
+      "sha256": "4ee7231140ef3aec16866d1bad83a56b55f95a90add1a65e16f1b25b50ad4fee",
+      "bytes": 15728
+    },
+    {
+      "path": "Turbojet/C6_Verification/cases/C6_T_NEGT_EXACT/3.99975356388e-06/rho",
+      "sha256": "5e2ac46faeba3a1a925af2aa15ba65ea3c5fbeb29ed44f5589189471f6698f72",
+      "bytes": 18483
+    },
+    {
+      "path": "Turbojet/C6_Verification/cases/C6_T_NEGT_EXACT/6.00214591411e-06/T",
+      "sha256": "72be9e08be26887592a8b4f614f7132ccb9eac05e0ed5538513496ff995ccb91",
+      "bytes": 15631
+    },
+    {
+      "path": "Turbojet/C6_Verification/cases/C6_T_NEGT_EXACT/6.00214591411e-06/U",
+      "sha256": "b07e27c1458930e68da859ff84b9864fe5b386f9c88fa335f03475f6c0497ac9",
+      "bytes": 46438
+    },
+    {
+      "path": "Turbojet/C6_Verification/cases/C6_T_NEGT_EXACT/6.00214591411e-06/p",
+      "sha256": "52e17f8843cfd046b879c12a9da3bd1df06f1968c334bde6164d5fc146173e4a",
+      "bytes": 15728
+    },
+    {
+      "path": "Turbojet/C6_Verification/cases/C6_T_NEGT_EXACT/6.00214591411e-06/rho",
+      "sha256": "cae99a14c006c9ab760332187cad41c36fd40680ed0d9b211a8b15a2f04fa97d",
+      "bytes": 18490
+    },
+    {
+      "path": "Turbojet/C6_Verification/cases/C6_T_NEGT_EXACT/7.99950712777e-06/T",
+      "sha256": "703774819ba721d88630b1f03bd4efea4dc31b3b360d663ad606e50819188864",
+      "bytes": 15648
+    },
+    {
+      "path": "Turbojet/C6_Verification/cases/C6_T_NEGT_EXACT/7.99950712777e-06/U",
+      "sha256": "7de3e264978834788bc8c81ca0a989e040dabf9192bb7174cfe5366ccaf4a677",
+      "bytes": 46455
+    },
+    {
+      "path": "Turbojet/C6_Verification/cases/C6_T_NEGT_EXACT/7.99950712777e-06/p",
+      "sha256": "9d7e6c276d5c63426186607ad5a5bc2053c263d62b8b7ab870485484ea4ff629",
+      "bytes": 15748
+    },
+    {
+      "path": "Turbojet/C6_Verification/cases/C6_T_NEGT_EXACT/7.99950712777e-06/rho",
+      "sha256": "2e82db54f3294f2761f2c4f2b50b8ba16c813e9307489b48898579939a644a84",
+      "bytes": 18518
+    },
+    {
+      "path": "Turbojet/C6_Verification/cases/C6_T_NEGT_EXACT/case_metadata.json",
+      "sha256": "a3fc0cd58429940dda3fe7b2646de034d9d97c2d73af3f784ca230079030ca5e",
+      "bytes": 2817
+    },
+    {
+      "path": "Turbojet/C6_Verification/cases/C6_T_NEGT_EXACT/constant/polyMesh/boundary",
+      "sha256": "84824f7241ad497a91065c0361a6e07a39ff481e4adfe0ddb162535e2de1a95e",
+      "bytes": 1702
+    },
+    {
+      "path": "Turbojet/C6_Verification/cases/C6_T_NEGT_EXACT/constant/polyMesh/faces",
+      "sha256": "f6ff923b62167f50b093b3b36650a987e8b3fbcfb6649dc9e18125738dd27f18",
+      "bytes": 87169
+    },
+    {
+      "path": "Turbojet/C6_Verification/cases/C6_T_NEGT_EXACT/constant/polyMesh/neighbour",
+      "sha256": "9ab3740b449e2f16db733d9424fa474c8e91d1ff2ec5a09d93906f06738c9127",
+      "bytes": 8339
+    },
+    {
+      "path": "Turbojet/C6_Verification/cases/C6_T_NEGT_EXACT/constant/polyMesh/owner",
+      "sha256": "d21a08467832f11a4f7efa3525414144ed387a6d45576416e17ea326d1d90d3d",
+      "bytes": 16917
+    },
+    {
+      "path": "Turbojet/C6_Verification/cases/C6_T_NEGT_EXACT/constant/polyMesh/points",
+      "sha256": "a2c3cc63217e66052f5701ca77d6e41baf375c75c0ce7e78ba9e84249aa82d52",
+      "bytes": 109089
+    },
+    {
+      "path": "Turbojet/C6_Verification/cases/C6_T_NEGT_EXACT/constant/polyMesh/sets/nonOrthoFaces",
+      "sha256": "07ce3083e27c463039dd7b5c7df81f1592756e114fd043f9fda7a5b4534b6690",
+      "bytes": 986
+    },
+    {
+      "path": "Turbojet/C6_Verification/cases/C6_T_NEGT_EXACT/constant/thermophysicalProperties",
+      "sha256": "c4429d367b2fa589449fe6b9e7f822cfe5c0306aea72a84a1663392804b9629a",
+      "bytes": 369
+    },
+    {
+      "path": "Turbojet/C6_Verification/cases/C6_T_NEGT_EXACT/constant/turbulenceProperties",
+      "sha256": "ed78c71ac1d8623db6881ba3d24b90ac1af8c1213b5f3038fd439eb87d9d87ee",
+      "bytes": 166
+    },
+    {
+      "path": "Turbojet/C6_Verification/cases/C6_T_NEGT_EXACT/system/blockMeshDict",
+      "sha256": "dfc9a9e3a877259b1bb993214a65832d60df617c1160c4118e1d33144aa5c276",
+      "bytes": 1683
+    },
+    {
+      "path": "Turbojet/C6_Verification/cases/C6_T_NEGT_EXACT/system/controlDict",
+      "sha256": "3717ac2996063c7d71c2bd7aaa509a994d21830dad5b01bc5912c4185017e824",
+      "bytes": 386
+    },
+    {
+      "path": "Turbojet/C6_Verification/cases/C6_T_NEGT_EXACT/system/fvSchemes",
+      "sha256": "794faf4574f8e094bd4e6da5fa82fbe390040e3e1c4eb19bab7438011342e406",
+      "bytes": 587
+    },
+    {
+      "path": "Turbojet/C6_Verification/cases/C6_T_NEGT_EXACT/system/fvSolution",
+      "sha256": "55082a97608eeccf2b7cc7d5713e4ff32737617b8a51bc4d67dad9c58f0afad0",
+      "bytes": 559
+    },
+    {
+      "path": "Turbojet/C6_Verification/cases/C6_T_NEGT_OUTER4/0/T",
+      "sha256": "d760ae01e4702af82c7baaf142aabfb7f154353ef7265cf356b5617ef8915a0a",
+      "bytes": 15361
+    },
+    {
+      "path": "Turbojet/C6_Verification/cases/C6_T_NEGT_OUTER4/0/U",
+      "sha256": "20728c295ae451f6fc14e944e8835babba2ca42676c63861a0ae825fa782dc5b",
+      "bytes": 47155
+    },
+    {
+      "path": "Turbojet/C6_Verification/cases/C6_T_NEGT_OUTER4/0/alphat",
+      "sha256": "f8319baa1ecbbd828ce845b4ed00bfa254807e79d65d0ebe8cfbc4bf3a454711",
+      "bytes": 436
+    },
+    {
+      "path": "Turbojet/C6_Verification/cases/C6_T_NEGT_OUTER4/0/k",
+      "sha256": "23fac998d7dba496f229ce7b8cf26ce138d525c0f703f0c5a374f6b933923d4d",
+      "bytes": 15376
+    },
+    {
+      "path": "Turbojet/C6_Verification/cases/C6_T_NEGT_OUTER4/0/nut",
+      "sha256": "046f2e804885be80a1b7c6e28b165fe4a17bbc71b175ab0c7c53a55b43fa73ca",
+      "bytes": 400
+    },
+    {
+      "path": "Turbojet/C6_Verification/cases/C6_T_NEGT_OUTER4/0/omega",
+      "sha256": "71ceabcf88cb5f3dd5ce354f2a841085c6f062c23a138142bd5cbb19b013e64c",
+      "bytes": 15368
+    },
+    {
+      "path": "Turbojet/C6_Verification/cases/C6_T_NEGT_OUTER4/0/p",
+      "sha256": "5d9432571379567dd24bba2369b1dae868fd42803a767ce4500b616c05e2313b",
+      "bytes": 15516
+    },
+    {
+      "path": "Turbojet/C6_Verification/cases/C6_T_NEGT_OUTER4/1.0001899478e-05/T",
+      "sha256": "8075448e5966af27367a720d3d9a4fb38af8dfdb4b8063155d038d07f71f6502",
+      "bytes": 15651
+    },
+    {
+      "path": "Turbojet/C6_Verification/cases/C6_T_NEGT_OUTER4/1.0001899478e-05/U",
+      "sha256": "dd23ed59577ff0c2f9dc46f1d19dfadd2706cf357a9da83c486d1bc2def44b29",
+      "bytes": 46478
+    },
+    {
+      "path": "Turbojet/C6_Verification/cases/C6_T_NEGT_OUTER4/1.0001899478e-05/p",
+      "sha256": "52c53d3c897a3ed196ecb5a818acb4fa6581177af3de576beaf1020f87a4615b",
+      "bytes": 15734
+    },
+    {
+      "path": "Turbojet/C6_Verification/cases/C6_T_NEGT_OUTER4/1.0001899478e-05/rho",
+      "sha256": "4c832d26230003ddefa44d864e7e12e2721127ab787946e157b6a9545519ead2",
+      "bytes": 18524
+    },
+    {
+      "path": "Turbojet/C6_Verification/cases/C6_T_NEGT_OUTER4/2.00239235022e-06/T",
+      "sha256": "67542f351493a7a495f511388d021222516306995c50b691568c1507ea89b2c2",
+      "bytes": 15663
+    },
+    {
+      "path": "Turbojet/C6_Verification/cases/C6_T_NEGT_OUTER4/2.00239235022e-06/U",
+      "sha256": "723e60d13c3af47b4d89863869b542bfec28e85cf1d2edcb868866e14f089910",
+      "bytes": 46537
+    },
+    {
+      "path": "Turbojet/C6_Verification/cases/C6_T_NEGT_OUTER4/2.00239235022e-06/p",
+      "sha256": "a8d26f6186196bdff79ff60dd0514c85d0f771f48aa67cd9a3e236bdfc95e8d9",
+      "bytes": 15738
+    },
+    {
+      "path": "Turbojet/C6_Verification/cases/C6_T_NEGT_OUTER4/2.00239235022e-06/rho",
+      "sha256": "0eecabfb45efeb5724d3df513061d4e5b18618a3ea17e7adc694ca8a4e9843cc",
+      "bytes": 18473
+    },
+    {
+      "path": "Turbojet/C6_Verification/cases/C6_T_NEGT_OUTER4/3.99975356388e-06/T",
+      "sha256": "ff6976b976877de172f3d8505125103ff1bad66857a229cb9819379cd06987f6",
+      "bytes": 15669
+    },
+    {
+      "path": "Turbojet/C6_Verification/cases/C6_T_NEGT_OUTER4/3.99975356388e-06/U",
+      "sha256": "3220dbd833682926b182dd19569a80476ed3143a3fcb1bc3e4d2560f602da416",
+      "bytes": 46427
+    },
+    {
+      "path": "Turbojet/C6_Verification/cases/C6_T_NEGT_OUTER4/3.99975356388e-06/p",
+      "sha256": "cf4093ef70a2e2741881ba68a1a15a0715a5449eeca38797b47f0873f4eb0ea3",
+      "bytes": 15733
+    },
+    {
+      "path": "Turbojet/C6_Verification/cases/C6_T_NEGT_OUTER4/3.99975356388e-06/rho",
+      "sha256": "6195af9adb02f368d31a30b2e4cd50bf62d80194b9c183795ae6877c5b90a6fe",
+      "bytes": 18503
+    },
+    {
+      "path": "Turbojet/C6_Verification/cases/C6_T_NEGT_OUTER4/6.00214591411e-06/T",
+      "sha256": "35c3cd046d0f27e95f3791678b3172970a25102c123f59fd75fdc4e1f33a3338",
+      "bytes": 15641
+    },
+    {
+      "path": "Turbojet/C6_Verification/cases/C6_T_NEGT_OUTER4/6.00214591411e-06/U",
+      "sha256": "f0cdc435c4016473210c2989c0a72cf10cd1197b36615da325e7c0578304dddf",
+      "bytes": 46439
+    },
+    {
+      "path": "Turbojet/C6_Verification/cases/C6_T_NEGT_OUTER4/6.00214591411e-06/p",
+      "sha256": "b66edad69c8cb0ce9bcf1066460e0fe9e098bfcacf680537994e371ad06f8d78",
+      "bytes": 15728
+    },
+    {
+      "path": "Turbojet/C6_Verification/cases/C6_T_NEGT_OUTER4/6.00214591411e-06/rho",
+      "sha256": "5ce26e7a85aa9b88f09c9256e0f375599bab05b504b31a36a76d5d7cdaf4d37c",
+      "bytes": 18511
+    },
+    {
+      "path": "Turbojet/C6_Verification/cases/C6_T_NEGT_OUTER4/7.99950712777e-06/T",
+      "sha256": "b2f3b58e064baed9c1548a0051f97b8ef6a7b680891fbdf88cf21fc9657cca36",
+      "bytes": 15646
+    },
+    {
+      "path": "Turbojet/C6_Verification/cases/C6_T_NEGT_OUTER4/7.99950712777e-06/U",
+      "sha256": "292eb150e7e5363b0a9bccc9af38a6161457d74c38038736af956d84a696f345",
+      "bytes": 46438
+    },
+    {
+      "path": "Turbojet/C6_Verification/cases/C6_T_NEGT_OUTER4/7.99950712777e-06/p",
+      "sha256": "8ad86a9d20c9fc4d90533401a112f6ae1a09d5e9f583b6a37db7060382eff434",
+      "bytes": 15711
+    },
+    {
+      "path": "Turbojet/C6_Verification/cases/C6_T_NEGT_OUTER4/7.99950712777e-06/rho",
+      "sha256": "b1ba9239ceaf25c8ef688406ba3cc9079337e5b415cef1893b5a60b4b708ef60",
+      "bytes": 18525
+    },
+    {
+      "path": "Turbojet/C6_Verification/cases/C6_T_NEGT_OUTER4/case_metadata.json",
+      "sha256": "a3fc0cd58429940dda3fe7b2646de034d9d97c2d73af3f784ca230079030ca5e",
+      "bytes": 2817
+    },
+    {
+      "path": "Turbojet/C6_Verification/cases/C6_T_NEGT_OUTER4/constant/polyMesh/boundary",
+      "sha256": "84824f7241ad497a91065c0361a6e07a39ff481e4adfe0ddb162535e2de1a95e",
+      "bytes": 1702
+    },
+    {
+      "path": "Turbojet/C6_Verification/cases/C6_T_NEGT_OUTER4/constant/polyMesh/faces",
+      "sha256": "f6ff923b62167f50b093b3b36650a987e8b3fbcfb6649dc9e18125738dd27f18",
+      "bytes": 87169
+    },
+    {
+      "path": "Turbojet/C6_Verification/cases/C6_T_NEGT_OUTER4/constant/polyMesh/neighbour",
+      "sha256": "9ab3740b449e2f16db733d9424fa474c8e91d1ff2ec5a09d93906f06738c9127",
+      "bytes": 8339
+    },
+    {
+      "path": "Turbojet/C6_Verification/cases/C6_T_NEGT_OUTER4/constant/polyMesh/owner",
+      "sha256": "d21a08467832f11a4f7efa3525414144ed387a6d45576416e17ea326d1d90d3d",
+      "bytes": 16917
+    },
+    {
+      "path": "Turbojet/C6_Verification/cases/C6_T_NEGT_OUTER4/constant/polyMesh/points",
+      "sha256": "a2c3cc63217e66052f5701ca77d6e41baf375c75c0ce7e78ba9e84249aa82d52",
+      "bytes": 109089
+    },
+    {
+      "path": "Turbojet/C6_Verification/cases/C6_T_NEGT_OUTER4/constant/polyMesh/sets/nonOrthoFaces",
+      "sha256": "07ce3083e27c463039dd7b5c7df81f1592756e114fd043f9fda7a5b4534b6690",
+      "bytes": 986
+    },
+    {
+      "path": "Turbojet/C6_Verification/cases/C6_T_NEGT_OUTER4/constant/thermophysicalProperties",
+      "sha256": "c4429d367b2fa589449fe6b9e7f822cfe5c0306aea72a84a1663392804b9629a",
+      "bytes": 369
+    },
+    {
+      "path": "Turbojet/C6_Verification/cases/C6_T_NEGT_OUTER4/constant/turbulenceProperties",
+      "sha256": "ed78c71ac1d8623db6881ba3d24b90ac1af8c1213b5f3038fd439eb87d9d87ee",
+      "bytes": 166
+    },
+    {
+      "path": "Turbojet/C6_Verification/cases/C6_T_NEGT_OUTER4/system/blockMeshDict",
+      "sha256": "dfc9a9e3a877259b1bb993214a65832d60df617c1160c4118e1d33144aa5c276",
+      "bytes": 1683
+    },
+    {
+      "path": "Turbojet/C6_Verification/cases/C6_T_NEGT_OUTER4/system/controlDict",
+      "sha256": "3717ac2996063c7d71c2bd7aaa509a994d21830dad5b01bc5912c4185017e824",
+      "bytes": 386
+    },
+    {
+      "path": "Turbojet/C6_Verification/cases/C6_T_NEGT_OUTER4/system/fvSchemes",
+      "sha256": "794faf4574f8e094bd4e6da5fa82fbe390040e3e1c4eb19bab7438011342e406",
+      "bytes": 587
+    },
+    {
+      "path": "Turbojet/C6_Verification/cases/C6_T_NEGT_OUTER4/system/fvSolution",
+      "sha256": "df889650ec98d1890048759d835935572cfd274793dac0c6798ca01c9315d53a",
+      "bytes": 559
+    }
+  ],
+  "contract_sha256": "5b430f56e0315dde14d49d48d8c6caa08a2e50c5ef1376f32683ef7b32c36411",
+  "code_sha256": "8221715d0337c700c336381668bcecd58327c40bd772049e32b63d32e2c6dc75",
+  "independent_parser_sha256": "dcce53c370f23f6e551fe0afcf7476d7a41462731eace740a710b1fbf105a654",
+  "provenance_correction": "Initial v1 diagnostic treated13 tracked files absent from raw manifest as FAIL. Their actual bytes and all21 C6 inputs matched source; current checker verifies those13 against baseline git bytes. Prior diagnostic and exact checker source preserved separately. No physical acceptance threshold changed.",
+  "limits": [
+    "Three selected baseline100x10 stationary cold-wedge executions only; no actual rotor or full-engine validation.",
+    "Failure reproduction arithmetic/identity PASS does not make native numerical solution PASS.",
+    "Positive previous saved outputs and negative unsaved thermo iteration are distinct; spatial first-invalid field and unique cause are not available."
+  ]
+}

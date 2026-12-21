@@ -1,0 +1,10 @@
+{
+  "purpose": "Transparent numerical implementation history; final production run is results/run.log with matching input_manifest.json",
+  "failed_attempts": [
+    {"observed_error": "RuntimeError: contact iteration overflow", "conditions": "restitution0.2 sensitivity under stepwise constant pressure;16 collision iterations", "cause": "Rigid restitution under a continuing contact-directed force permits accumulating impacts (Zeno tail)", "correction": "Explicit low-velocity capture and remaining kinetic-energy loss; event cap64"},
+    {"observed_error": "ValueError: f(a) and f(b) must have different signs", "conditions": "tiny rebound from upper stop, capture velocity1e-10m/s", "cause": "Tiny impact displacement cannot be represented at a3mm stop with subtraction of equilibrium coordinates", "correction": "Stable analytical displacement increment using expm1; numerical capture threshold1e-6m/s, postimpact velocity and full lost energy explicitly recorded"}
+  ],
+  "postprocessing_correction": {"issue": "Nearly cancelling network signed enthalpy made a residual divided by NET enthalpy ill-conditioned", "correction": "Keep predeclared1e-12 gate and normalize by total incoming+outgoing enthalpy, same gross-flux basis as mass ledger; report tiny unresolved net transport separately"},
+  "provenance_limit": "Earlier partial output files were regenerated during debugging; exact failed-code hashes and complete failed logs were not archived. The stated messages were observed in tool output. Final code, inputs, full successful logs and all successful raw trajectories are preserved.",
+  "physical_limit": "Numerical capture is not measured restitution, compliant contact stress or hot fatigue validation"
+}

@@ -1,0 +1,179 @@
+{
+  "generated_utc": "2026-10-21T12:16:24.553454+00:00",
+  "resources_observed": {
+    "logical_CPUs": 5,
+    "RAM_GiB_approx": 17.6,
+    "initial_free_disk_GB_approx": 30.4
+  },
+  "software_confirmed": {
+    "python": "3.12.14",
+    "numpy": "2.3.5",
+    "scipy": "1.17.0",
+    "matplotlib": "3.10.8",
+    "Blender": "4.3.2",
+    "OpenFOAM": "1912 patch200626 label32 scalar64"
+  },
+  "scope_predeclared": "IMPLEMENTATION_PLAN_KO.md: serial1k-5kcells per CFD case; no automatic whole-rotor/reacting CFD",
+  "numerical_fresh_replay_wall_seconds": 31.63444269199681,
+  "numerical_fresh_replay_commands": [
+    {
+      "label": "B_compressor",
+      "argv": [
+        "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python",
+        "/workspace/rocket-planer/Turbojet/C5_Integrated_Core/03_compressor/compressor_model.py",
+        "--config",
+        "/workspace/rocket-planer/Turbojet/C5_Integrated_Core/shared/parameters.json",
+        "--out",
+        "/workspace/work/c5/release_replay_r13/B"
+      ],
+      "cwd": "/workspace/rocket-planer/Turbojet/C5_Integrated_Core",
+      "returncode": 0,
+      "wall_seconds": 0.48280605299805757,
+      "log": "B_compressor.log",
+      "log_sha256": "db6c772f40ee69a5ccae288961137427323d09f11c1aa015f9ac4d7e2c9052a4"
+    },
+    {
+      "label": "C_loss_ledger",
+      "argv": [
+        "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python",
+        "/workspace/rocket-planer/Turbojet/C5_Integrated_Core/04_diffuser/compare_losses.py",
+        "--shared",
+        "/workspace/rocket-planer/Turbojet/C5_Integrated_Core/shared/parameters.json",
+        "--out",
+        "/workspace/work/c5/release_replay_r13/C"
+      ],
+      "cwd": "/workspace/rocket-planer/Turbojet/C5_Integrated_Core",
+      "returncode": 0,
+      "wall_seconds": 0.2823191979987314,
+      "log": "C_loss_ledger.log",
+      "log_sha256": "a2f564264d3c4d775a6509b8e8c3405decaf0c8851aeeea2f068881788b479db"
+    },
+    {
+      "label": "A_coupled_network",
+      "argv": [
+        "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python",
+        "/workspace/rocket-planer/Turbojet/C5_Integrated_Core/02_system/integrated_solver.py",
+        "--parameters",
+        "/workspace/rocket-planer/Turbojet/C5_Integrated_Core/shared/parameters.json",
+        "--out",
+        "/workspace/work/c5/release_replay_r13/A"
+      ],
+      "cwd": "/workspace/rocket-planer/Turbojet/C5_Integrated_Core",
+      "returncode": 0,
+      "wall_seconds": 29.643046430996037,
+      "log": "A_coupled_network.log",
+      "log_sha256": "bd3004e4fdcae6fe46e420cc797bd39cda8e86566adab5528fc97d4682545949"
+    },
+    {
+      "label": "D_air_fuel_heat",
+      "argv": [
+        "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python",
+        "/workspace/rocket-planer/Turbojet/C5_Integrated_Core/05_combustor/combustor_model.py",
+        "--parameters",
+        "/workspace/rocket-planer/Turbojet/C5_Integrated_Core/shared/parameters.json",
+        "--state",
+        "/workspace/work/c5/release_replay_r13/fresh_common_state_for_D.json",
+        "--out",
+        "/workspace/work/c5/release_replay_r13/D"
+      ],
+      "cwd": "/workspace/rocket-planer/Turbojet/C5_Integrated_Core",
+      "returncode": 0,
+      "wall_seconds": 0.08864270600315649,
+      "log": "D_air_fuel_heat.log",
+      "log_sha256": "ed25109bbe3ee173408ed612bbac92d1eb3c1cab9d56a102cdff5df44ebff623"
+    },
+    {
+      "label": "F_independent_components",
+      "argv": [
+        "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python",
+        "/workspace/rocket-planer/Turbojet/C5_Integrated_Core/07_verification/independent_components.py",
+        "--root",
+        "/workspace/rocket-planer/Turbojet/C5_Integrated_Core",
+        "--out",
+        "/workspace/work/c5/release_replay_r13/independent_components.json"
+      ],
+      "cwd": "/workspace/rocket-planer/Turbojet/C5_Integrated_Core",
+      "returncode": 0,
+      "wall_seconds": 0.5289736070044455,
+      "log": "F_independent_components.log",
+      "log_sha256": "b95f83f829cdff8d8235f598038dc0f624488fc19c690fcec08ae11c6de8564f"
+    },
+    {
+      "label": "F_independent_system",
+      "argv": [
+        "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python",
+        "/workspace/rocket-planer/Turbojet/C5_Integrated_Core/07_verification/independent_system.py",
+        "--root",
+        "/workspace/rocket-planer/Turbojet/C5_Integrated_Core",
+        "--results",
+        "/workspace/work/c5/release_replay_r13/A/results.json",
+        "--out",
+        "/workspace/work/c5/release_replay_r13/independent_system.json"
+      ],
+      "cwd": "/workspace/rocket-planer/Turbojet/C5_Integrated_Core",
+      "returncode": 0,
+      "wall_seconds": 0.608654696996382,
+      "log": "F_independent_system.log",
+      "log_sha256": "a178104b139344257d16a23f107b09b6f3e1916ad32420c683d976b0a1e6d786"
+    }
+  ],
+  "CFD_last_logged_times": [
+    {
+      "case": "04_diffuser/cfd/cases/baseline/100x10",
+      "last_logged_clock_seconds": 14.0,
+      "scope": "rounded last pre-fatal clock, excludes startup/fatal tail/meshing and is not total billed computation"
+    },
+    {
+      "case": "04_diffuser/cfd/cases/baseline/150x15",
+      "last_logged_clock_seconds": 30.0,
+      "scope": "rounded last pre-fatal clock, excludes startup/fatal tail/meshing and is not total billed computation"
+    },
+    {
+      "case": "04_diffuser/cfd/cases/baseline/225x22",
+      "last_logged_clock_seconds": 83.0,
+      "scope": "rounded last pre-fatal clock, excludes startup/fatal tail/meshing and is not total billed computation"
+    },
+    {
+      "case": "04_diffuser/cfd/cases/minimal_change/100x10",
+      "last_logged_clock_seconds": 3.0,
+      "scope": "rounded last pre-fatal clock, excludes startup/fatal tail/meshing and is not total billed computation"
+    },
+    {
+      "case": "04_diffuser/cfd/cases/minimal_change/150x15",
+      "last_logged_clock_seconds": 5.0,
+      "scope": "rounded last pre-fatal clock, excludes startup/fatal tail/meshing and is not total billed computation"
+    },
+    {
+      "case": "04_diffuser/cfd/cases/minimal_change/225x22",
+      "last_logged_clock_seconds": 10.0,
+      "scope": "rounded last pre-fatal clock, excludes startup/fatal tail/meshing and is not total billed computation"
+    },
+    {
+      "case": "04_diffuser/cfd/cases/performance_candidate/100x10",
+      "last_logged_clock_seconds": 5.0,
+      "scope": "rounded last pre-fatal clock, excludes startup/fatal tail/meshing and is not total billed computation"
+    },
+    {
+      "case": "04_diffuser/cfd/cases/performance_candidate/150x15",
+      "last_logged_clock_seconds": 8.0,
+      "scope": "rounded last pre-fatal clock, excludes startup/fatal tail/meshing and is not total billed computation"
+    },
+    {
+      "case": "04_diffuser/cfd/cases/performance_candidate/225x22",
+      "last_logged_clock_seconds": 14.0,
+      "scope": "rounded last pre-fatal clock, excludes startup/fatal tail/meshing and is not total billed computation"
+    }
+  ],
+  "CFD_last_logged_sum_seconds": 172.0,
+  "actual_CFD_cases": 9,
+  "accepted_CFD_cases": 0,
+  "cost_status": {
+    "license_purchase": "No paid solver or CAD license purchased by this task",
+    "compute_billing_KRW": null,
+    "manufacturing_and_instrumentation_KRW": null,
+    "historic_500000_KRW_limit": "not reconfirmed; no fit-to-budget claim"
+  },
+  "further_work": "High-resolution rotor/reacting CFD is not silently scheduled; needs validated boundary/mesh/model plus resource estimate after current failed-stage diagnosis.",
+  "numerical_replay_interpretation": "Computations and existing failure classifications reproduced, including independent coordinateFAIL13/27; not all quality gatesPASS",
+  "shared_sha256": "4efaf0a9392704611e7d11cc54700beeff8bbe1e4c341bf5e0fe0059f56ce2da"
+}

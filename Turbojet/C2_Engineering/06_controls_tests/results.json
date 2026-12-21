@@ -1,0 +1,180 @@
+{
+  "schema_version": "1.0",
+  "review_date_KST": "2026-10-21",
+  "scope": "C2_CONTROLS_MEASUREMENT_TEST_SPEC_AND_OFFLINE_LOGIC_ONLY",
+  "requirements": {
+    "initial_total_mass_kg": 30,
+    "target_speed_m_s": 15,
+    "qualified_duration_s": 600,
+    "total_budget_KRW": 500000,
+    "acceleration_time_s": null,
+    "speed_tolerance_m_s": null
+  },
+  "actual_physical_evidence": {
+    "cold_system_test_performed": false,
+    "rotor_test_performed": false,
+    "heated_powered_test_performed": false,
+    "endurance_test_performed": false,
+    "moving_test_performed": false,
+    "physical_ECU_test_performed": false,
+    "all_user_requirements_simultaneously_proven": false
+  },
+  "missing_operating_inputs": {
+    "rpm_limit": null,
+    "rpm_acceleration_limit": null,
+    "TIT_limit_K": null,
+    "EGT_limit_K": null,
+    "pump_flow_pressure_map": null,
+    "injector_delta_p_requirement_Pa": null,
+    "verified_lubrication_limits": null,
+    "physical_shutdown_deadline_s": null,
+    "start_fuel_schedule": null
+  },
+  "actual_start_specification_status": "INHIBITED_MISSING_ENGINEERING_INPUTS",
+  "simulation": {
+    "unittest_methods": 26,
+    "failures": 0,
+    "errors": 0,
+    "sensor_injection_rows": 60,
+    "independent_injection_rows": 18,
+    "trace_rows": 11,
+    "physical_ECU_verified": false,
+    "real_time_deadline_verified": false,
+    "real_actuator_verified": false,
+    "operating_limits_supplied": false
+  },
+  "calculations": {
+    "load_scenarios": [
+      {
+        "basis": "ASSUMPTIONS_NOT_MEASUREMENTS",
+        "scenario": "shared_baseline_assumptions",
+        "mass_kg": 30.0,
+        "speed_m_s": 15.0,
+        "Crr": 0.02,
+        "CdA_m2": 0.3,
+        "rho_kg_m3": 1.225,
+        "g_m_s2": 9.81,
+        "rolling_N": 5.886,
+        "aero_N": 41.34375,
+        "hold_N": 47.22975,
+        "uniform_30s_accel_example_end_N": 62.22975
+      },
+      {
+        "basis": "ASSUMPTIONS_NOT_MEASUREMENTS",
+        "scenario": "shared_low_drag_assumptions",
+        "mass_kg": 30.0,
+        "speed_m_s": 15.0,
+        "Crr": 0.01,
+        "CdA_m2": 0.1,
+        "rho_kg_m3": 1.225,
+        "g_m_s2": 9.81,
+        "rolling_N": 2.943,
+        "aero_N": 13.781250000000002,
+        "hold_N": 16.72425,
+        "uniform_30s_accel_example_end_N": 31.72425
+      }
+    ],
+    "minimum_qualified_travel_m": 9000.0,
+    "force_range_example": {
+      "basis": "PROVISIONAL_ACQUISITION_ONLY_NOT_LOAD_RATING",
+      "predicted_end_force_N": 62.22975,
+      "headroom_factor_assumption": 1.5,
+      "required_example_positive_range_N": 93.34462500000001,
+      "candidate_example_range_N": [
+        -100,
+        100
+      ],
+      "actual_range_selection_blocked": true
+    },
+    "uncertainty_examples": {
+      "basis": "ALL_COMPONENT_VALUES_ARE_EXAMPLE_ALLOCATIONS_NOT_CALIBRATION_RESULTS",
+      "k": 2,
+      "covariances_assumed_zero_for_examples": true,
+      "force_standard_components_N": {
+        "calibration": 0.1,
+        "repeatability": 0.1,
+        "alignment_mount": 0.1,
+        "thermal_zero": 0.1,
+        "hose_cable": 0.1
+      },
+      "force_uc_N": 0.223606797749979,
+      "force_U_N": 0.447213595499958,
+      "demand_standard_inputs": {
+        "mass_kg": 0.05,
+        "Crr": 0.002,
+        "rho_kg_m3": 0.02,
+        "CdA_m2": 0.02,
+        "ground_speed_m_s": 0.05,
+        "wind_m_s": 0.2,
+        "slope_rad_small_angle": 0.0005,
+        "acceleration_m_s2": 0.01
+      },
+      "demand_sensitivity_contributions_N": {
+        "mass_kg": 0.009810000000000001,
+        "Crr": 0.5886,
+        "rho_kg_m3": 0.675,
+        "CdA_m2": 2.75625,
+        "ground_speed_m_s": 0.275625,
+        "wind_m_s": 1.1025,
+        "slope_rad_small_angle": 0.14715,
+        "acceleration_m_s2": 0.3
+      },
+      "demand_uc_N": 3.130848730252709,
+      "demand_U_N": 6.261697460505418,
+      "hypothetical_measured_moving_thrust_N": 50.0,
+      "hypothetical_thrust_minus_demand_mean_N": 2.770249999999997,
+      "hypothetical_margin_U_N": 6.277647257285168,
+      "hypothetical_margin_lower_N": -3.507397257285171,
+      "gravimetric_flow": [
+        {
+          "basis": "HYPOTHETICAL_GRAVIMETRIC_EXAMPLE",
+          "mdot_kg_s": 0.003,
+          "interval_s": 10.0,
+          "delta_mass_kg": 0.03,
+          "u_each_endpoint_kg": 0.0005,
+          "u_interval_s": 0.005,
+          "U_mdot_kg_s_k2": 0.00014145317246354005,
+          "U_relative_percent_k2": 4.715105748784668,
+          "meets_proposed_2_percent_mean_flow_target": false
+        },
+        {
+          "basis": "HYPOTHETICAL_GRAVIMETRIC_EXAMPLE",
+          "mdot_kg_s": 0.003,
+          "interval_s": 60.0,
+          "delta_mass_kg": 0.18,
+          "u_each_endpoint_kg": 0.0005,
+          "u_interval_s": 0.005,
+          "U_mdot_kg_s_k2": 2.3575528743923337e-05,
+          "U_relative_percent_k2": 0.7858509581307778,
+          "meets_proposed_2_percent_mean_flow_target": true
+        }
+      ],
+      "duration_clock_example": {
+        "bounded_clock_error_ppm": 20,
+        "bounded_each_trigger_error_s": 0.001,
+        "uniform_distribution_assumed": true,
+        "U_duration_s_k2": 0.0139522996909709,
+        "speed_boundary_and_sensor_delay_not_included": true
+      },
+      "speed_between_samples_example": {
+        "U_speed_m_s": 0.1,
+        "max_sample_gap_s": 0.05,
+        "hypothetical_absolute_accel_bound_m_s2": 0.5,
+        "required_measured_speed_m_s": 15.112499999999999,
+        "actual_accel_bound_verified": false
+      }
+    }
+  },
+  "cost_mass": {
+    "control_items_priced": false,
+    "school_loan_confirmed": false,
+    "zero_incremental_loan_cost_assumed_KRW": 0,
+    "ground_only_borrowed_mass_on_cart_assumed_kg": 0,
+    "control_total_cost_KRW": null,
+    "control_onboard_mass_kg": null,
+    "unknown_items_cannot_be_counted_as_zero": true,
+    "shared_costs_require_single_owner_to_avoid_double_counting": true
+  },
+  "qualification_evidence_status": "UNPROVEN",
+  "source_register": "sources.md"
+}

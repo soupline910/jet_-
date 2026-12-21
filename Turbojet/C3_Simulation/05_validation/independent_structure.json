@@ -1,0 +1,794 @@
+[
+  {
+    "name": "c1_backplate_64gon_3d_n16_60000",
+    "normal_job_finished": true,
+    "error_marker": false,
+    "input_nodes": 3077,
+    "frd_nodes": 3077,
+    "input_elements": 512,
+    "element_type": "C3D20R",
+    "units": "mm,tonne,s,MPa",
+    "rho_kg_m3": 2700.0,
+    "E_Pa": 70000000000.0,
+    "nu": 0.33,
+    "outer_radius_m": 0.07000000000000026,
+    "inner_radius_m": 0.0,
+    "omega_squared_s-2": 39478417.604357,
+    "rpm_from_load": 59999.999999999665,
+    "omega_squared_relative_error": 1.113479926231875e-14,
+    "solver_axis": [
+      0.0,
+      0.0,
+      1.0
+    ],
+    "C1_axis_mapping": "solver z -> C1 x, solver x/y -> C1 y/(z-90), midplane at C1 x146mm",
+    "boundaries": [
+      "XZERO,1,1,0",
+      "YZERO,2,2,0",
+      "ZZERO,3,3,0"
+    ],
+    "load_record": [
+      "ALLE",
+      "CENTRIF",
+      "39478417.604357",
+      "0.0",
+      "0.0",
+      "0.0",
+      "0",
+      "0",
+      "1"
+    ],
+    "free_outer_rim": true,
+    "maximum_nodal_vm_MPa": 217.47558914788905,
+    "maximum_nodal_hoop_MPa": 217.458,
+    "centre_hoop_mean_MPa": 217.23780000000002,
+    "rim_ur_mean_mm": 0.08725098535549627,
+    "maximum_ur_mm": 0.0886095,
+    "plane_stress_reference_peak_hoop_MPa": 217.40715226697552,
+    "sr_st_ur_unweighted_RMSE_MPa_MPa_mm": [
+      0.38869540341489134,
+      0.8202331754312645,
+      0.00021275384853662837
+    ],
+    "sr_st_RMSE_relative_to_peak": [
+      0.0017878685193280773,
+      0.0037727975684259916
+    ],
+    "raw_frd_vs_team_csv_max_abs_numerical_difference": 1.4210854715202004e-13,
+    "symmetry_plane_reaction_checks": {
+      "XZERO": {
+        "observed_N": -48629.9887,
+        "expected_N": -48630.582706011206,
+        "relative_error": 1.22146595444949e-05
+      },
+      "YZERO": {
+        "observed_N": -48629.9887,
+        "expected_N": -48630.582706011206,
+        "relative_error": 1.22146595444949e-05
+      }
+    },
+    "reference_comparison_is_exact_model_benchmark": false,
+    "material_allowable_rpm": null,
+    "scope": "Numerical linear elastic response only; no material strength, temperature, blades, hub, shaft, bore fit, fatigue or rotor-dynamics qualification"
+  },
+  {
+    "name": "c1_backplate_64gon_3d_n32_30000",
+    "normal_job_finished": true,
+    "error_marker": false,
+    "input_nodes": 20361,
+    "frd_nodes": 20361,
+    "input_elements": 4096,
+    "element_type": "C3D20R",
+    "units": "mm,tonne,s,MPa",
+    "rho_kg_m3": 2700.0,
+    "E_Pa": 70000000000.0,
+    "nu": 0.33,
+    "outer_radius_m": 0.07000000000000026,
+    "inner_radius_m": 0.0,
+    "omega_squared_s-2": 9869604.4010894,
+    "rpm_from_load": 30000.000000000062,
+    "omega_squared_relative_error": 4.15195904696625e-15,
+    "solver_axis": [
+      0.0,
+      0.0,
+      1.0
+    ],
+    "C1_axis_mapping": "solver z -> C1 x, solver x/y -> C1 y/(z-90), midplane at C1 x146mm",
+    "boundaries": [
+      "XZERO,1,1,0",
+      "YZERO,2,2,0",
+      "ZZERO,3,3,0"
+    ],
+    "load_record": [
+      "ALLE",
+      "CENTRIF",
+      "9869604.4010894",
+      "0.0",
+      "0.0",
+      "0.0",
+      "0",
+      "0",
+      "1"
+    ],
+    "free_outer_rim": true,
+    "maximum_nodal_vm_MPa": 54.324532688509365,
+    "maximum_nodal_hoop_MPa": 54.3231,
+    "centre_hoop_mean_MPa": 54.27278888888889,
+    "rim_ur_mean_mm": 0.021809136373991587,
+    "maximum_ur_mm": 0.02215294834779335,
+    "plane_stress_reference_peak_hoop_MPa": 54.35178806674471,
+    "sr_st_ur_unweighted_RMSE_MPa_MPa_mm": [
+      0.10631317080091236,
+      0.21918415707285582,
+      4.9451297604612366e-05
+    ],
+    "sr_st_RMSE_relative_to_peak": [
+      0.0019560197480597767,
+      0.004032694504984727
+    ],
+    "raw_frd_vs_team_csv_max_abs_numerical_difference": 3.552713678800501e-14,
+    "symmetry_plane_reaction_checks": {
+      "XZERO": {
+        "observed_N": -12157.62554,
+        "expected_N": -12157.645676502989,
+        "relative_error": 1.6562830934190858e-06
+      },
+      "YZERO": {
+        "observed_N": -12157.62554,
+        "expected_N": -12157.645676502989,
+        "relative_error": 1.6562830934190858e-06
+      }
+    },
+    "reference_comparison_is_exact_model_benchmark": false,
+    "material_allowable_rpm": null,
+    "scope": "Numerical linear elastic response only; no material strength, temperature, blades, hub, shaft, bore fit, fatigue or rotor-dynamics qualification"
+  },
+  {
+    "name": "c1_backplate_64gon_3d_n32_60000",
+    "normal_job_finished": true,
+    "error_marker": false,
+    "input_nodes": 20361,
+    "frd_nodes": 20361,
+    "input_elements": 4096,
+    "element_type": "C3D20R",
+    "units": "mm,tonne,s,MPa",
+    "rho_kg_m3": 2700.0,
+    "E_Pa": 70000000000.0,
+    "nu": 0.33,
+    "outer_radius_m": 0.07000000000000026,
+    "inner_radius_m": 0.0,
+    "omega_squared_s-2": 39478417.604357,
+    "rpm_from_load": 59999.999999999665,
+    "omega_squared_relative_error": 1.113479926231875e-14,
+    "solver_axis": [
+      0.0,
+      0.0,
+      1.0
+    ],
+    "C1_axis_mapping": "solver z -> C1 x, solver x/y -> C1 y/(z-90), midplane at C1 x146mm",
+    "boundaries": [
+      "XZERO,1,1,0",
+      "YZERO,2,2,0",
+      "ZZERO,3,3,0"
+    ],
+    "load_record": [
+      "ALLE",
+      "CENTRIF",
+      "39478417.604357",
+      "0.0",
+      "0.0",
+      "0.0",
+      "0",
+      "0",
+      "1"
+    ],
+    "free_outer_rim": true,
+    "maximum_nodal_vm_MPa": 217.2977307440451,
+    "maximum_nodal_hoop_MPa": 217.292,
+    "centre_hoop_mean_MPa": 217.0912222222222,
+    "rim_ur_mean_mm": 0.08723655613965797,
+    "maximum_ur_mm": 0.08861193481252963,
+    "plane_stress_reference_peak_hoop_MPa": 217.40715226697552,
+    "sr_st_ur_unweighted_RMSE_MPa_MPa_mm": [
+      0.42525204154338897,
+      0.8767360550462386,
+      0.00019780334151723268
+    ],
+    "sr_st_RMSE_relative_to_peak": [
+      0.0019560167966377684,
+      0.004032691868249158
+    ],
+    "raw_frd_vs_team_csv_max_abs_numerical_difference": 1.4210854715202004e-13,
+    "symmetry_plane_reaction_checks": {
+      "XZERO": {
+        "observed_N": -48630.498999999996,
+        "expected_N": -48630.582706011206,
+        "relative_error": 1.721262764131405e-06
+      },
+      "YZERO": {
+        "observed_N": -48630.498999999996,
+        "expected_N": -48630.582706011206,
+        "relative_error": 1.721262764131405e-06
+      }
+    },
+    "reference_comparison_is_exact_model_benchmark": false,
+    "material_allowable_rpm": null,
+    "scope": "Numerical linear elastic response only; no material strength, temperature, blades, hub, shaft, bore fit, fatigue or rotor-dynamics qualification"
+  },
+  {
+    "name": "c1_backplate_64gon_3d_n32_90000",
+    "normal_job_finished": true,
+    "error_marker": false,
+    "input_nodes": 20361,
+    "frd_nodes": 20361,
+    "input_elements": 4096,
+    "element_type": "C3D20R",
+    "units": "mm,tonne,s,MPa",
+    "rho_kg_m3": 2700.0,
+    "E_Pa": 70000000000.0,
+    "nu": 0.33,
+    "outer_radius_m": 0.07000000000000026,
+    "inner_radius_m": 0.0,
+    "omega_squared_s-2": 88826439.609804,
+    "rpm_from_load": 89999.9999999999,
+    "omega_squared_relative_error": 2.348582895253652e-15,
+    "solver_axis": [
+      0.0,
+      0.0,
+      1.0
+    ],
+    "C1_axis_mapping": "solver z -> C1 x, solver x/y -> C1 y/(z-90), midplane at C1 x146mm",
+    "boundaries": [
+      "XZERO,1,1,0",
+      "YZERO,2,2,0",
+      "ZZERO,3,3,0"
+    ],
+    "load_record": [
+      "ALLE",
+      "CENTRIF",
+      "88826439.609804",
+      "0.0",
+      "0.0",
+      "0.0",
+      "0",
+      "0",
+      "1"
+    ],
+    "free_outer_rim": true,
+    "maximum_nodal_vm_MPa": 488.92089417658246,
+    "maximum_nodal_hoop_MPa": 488.908,
+    "centre_hoop_mean_MPa": 488.4552222222222,
+    "rim_ur_mean_mm": 0.19628225905249463,
+    "maximum_ur_mm": 0.19937724223692133,
+    "plane_stress_reference_peak_hoop_MPa": 489.16609260069913,
+    "sr_st_ur_unweighted_RMSE_MPa_MPa_mm": [
+      0.9568207735043606,
+      1.97265999746563,
+      0.0004450569162318417
+    ],
+    "sr_st_RMSE_relative_to_peak": [
+      0.001956024319709753,
+      0.00403269978705554
+    ],
+    "raw_frd_vs_team_csv_max_abs_numerical_difference": 2.8421709430404007e-13,
+    "symmetry_plane_reaction_checks": {
+      "XZERO": {
+        "observed_N": -109418.6353,
+        "expected_N": -109418.81108852616,
+        "relative_error": 1.6065658583981313e-06
+      },
+      "YZERO": {
+        "observed_N": -109418.6353,
+        "expected_N": -109418.81108852616,
+        "relative_error": 1.6065658583981313e-06
+      }
+    },
+    "reference_comparison_is_exact_model_benchmark": false,
+    "material_allowable_rpm": null,
+    "scope": "Numerical linear elastic response only; no material strength, temperature, blades, hub, shaft, bore fit, fatigue or rotor-dynamics qualification"
+  },
+  {
+    "name": "c1_backplate_64gon_3d_n8_60000",
+    "normal_job_finished": true,
+    "error_marker": false,
+    "input_nodes": 531,
+    "frd_nodes": 531,
+    "input_elements": 64,
+    "element_type": "C3D20R",
+    "units": "mm,tonne,s,MPa",
+    "rho_kg_m3": 2700.0,
+    "E_Pa": 70000000000.0,
+    "nu": 0.33,
+    "outer_radius_m": 0.07000000000000026,
+    "inner_radius_m": 0.0,
+    "omega_squared_s-2": 39478417.604357,
+    "rpm_from_load": 59999.999999999665,
+    "omega_squared_relative_error": 1.113479926231875e-14,
+    "solver_axis": [
+      0.0,
+      0.0,
+      1.0
+    ],
+    "C1_axis_mapping": "solver z -> C1 x, solver x/y -> C1 y/(z-90), midplane at C1 x146mm",
+    "boundaries": [
+      "XZERO,1,1,0",
+      "YZERO,2,2,0",
+      "ZZERO,3,3,0"
+    ],
+    "load_record": [
+      "ALLE",
+      "CENTRIF",
+      "39478417.604357",
+      "0.0",
+      "0.0",
+      "0.0",
+      "0",
+      "0",
+      "1"
+    ],
+    "free_outer_rim": true,
+    "maximum_nodal_vm_MPa": 218.14317224123485,
+    "maximum_nodal_hoop_MPa": 218.107,
+    "centre_hoop_mean_MPa": 217.857,
+    "rim_ur_mean_mm": 0.08723394172942886,
+    "maximum_ur_mm": 0.08854085409702092,
+    "plane_stress_reference_peak_hoop_MPa": 217.40715226697552,
+    "sr_st_ur_unweighted_RMSE_MPa_MPa_mm": [
+      0.49487378750946215,
+      0.4067419922042264,
+      0.00023965355090995325
+    ],
+    "sr_st_RMSE_relative_to_peak": [
+      0.0022762534826902023,
+      0.0018708767764215417
+    ],
+    "raw_frd_vs_team_csv_max_abs_numerical_difference": 1.1368683772161603e-13,
+    "symmetry_plane_reaction_checks": {
+      "XZERO": {
+        "observed_N": -48625.906,
+        "expected_N": -48630.582706011206,
+        "relative_error": 9.616800274583724e-05
+      },
+      "YZERO": {
+        "observed_N": -48625.906,
+        "expected_N": -48630.582706011206,
+        "relative_error": 9.616800274583724e-05
+      }
+    },
+    "reference_comparison_is_exact_model_benchmark": false,
+    "material_allowable_rpm": null,
+    "scope": "Numerical linear elastic response only; no material strength, temperature, blades, hub, shaft, bore fit, fatigue or rotor-dynamics qualification"
+  },
+  {
+    "name": "verify_annulus_a8_cps8_n16",
+    "normal_job_finished": true,
+    "error_marker": false,
+    "input_nodes": 1633,
+    "frd_nodes": 1633,
+    "input_elements": 512,
+    "element_type": "CPS8",
+    "units": "mm,tonne,s,MPa",
+    "rho_kg_m3": 2700.0,
+    "E_Pa": 70000000000.0,
+    "nu": 0.33,
+    "outer_radius_m": 0.07000000000000053,
+    "inner_radius_m": 0.00799999999999995,
+    "omega_squared_s-2": 39478417.604357,
+    "rpm_from_load": 59999.999999999665,
+    "omega_squared_relative_error": 1.113479926231875e-14,
+    "solver_axis": [
+      0.0,
+      0.0,
+      1.0
+    ],
+    "C1_axis_mapping": "independent plane-stress benchmark, not C1 thickness",
+    "boundaries": [
+      "XZERO,1,1,0",
+      "YZERO,2,2,0",
+      "ALLN,3,3,0"
+    ],
+    "load_record": [
+      "ALLE",
+      "CENTRIF",
+      "39478417.604357",
+      "0.0",
+      "0.0",
+      "0.0",
+      "0",
+      "0",
+      "1"
+    ],
+    "free_outer_rim": true,
+    "maximum_nodal_vm_MPa": 435.93517325702356,
+    "maximum_nodal_hoop_MPa": 435.96781497475934,
+    "centre_hoop_mean_MPa": null,
+    "rim_ur_mean_mm": 0.09316435204296655,
+    "maximum_ur_mm": 0.09446362719020453,
+    "plane_stress_reference_peak_hoop_MPa": 435.9569678530949,
+    "sr_st_ur_unweighted_RMSE_MPa_MPa_mm": [
+      0.7459345167909364,
+      0.2480080566116055,
+      3.1597170240139755e-07
+    ],
+    "sr_st_RMSE_relative_to_peak": [
+      0.0017110278577822733,
+      0.0005688819651924388
+    ],
+    "raw_frd_vs_team_csv_max_abs_numerical_difference": 2.2737367544323206e-13,
+    "symmetry_plane_reaction_checks": {
+      "XZERO": {
+        "observed_N": -973.50362,
+        "expected_N": -973.5036687706554,
+        "relative_error": 5.0098070509687497e-08
+      },
+      "YZERO": {
+        "observed_N": -973.50362,
+        "expected_N": -973.5036687706554,
+        "relative_error": 5.0098070509687497e-08
+      }
+    },
+    "reference_comparison_is_exact_model_benchmark": true,
+    "material_allowable_rpm": null,
+    "scope": "Numerical linear elastic response only; no material strength, temperature, blades, hub, shaft, bore fit, fatigue or rotor-dynamics qualification"
+  },
+  {
+    "name": "verify_annulus_a8_cps8_n32",
+    "normal_job_finished": true,
+    "error_marker": false,
+    "input_nodes": 6337,
+    "frd_nodes": 6337,
+    "input_elements": 2048,
+    "element_type": "CPS8",
+    "units": "mm,tonne,s,MPa",
+    "rho_kg_m3": 2700.0,
+    "E_Pa": 70000000000.0,
+    "nu": 0.33,
+    "outer_radius_m": 0.07000000000000058,
+    "inner_radius_m": 0.00799999999999995,
+    "omega_squared_s-2": 39478417.604357,
+    "rpm_from_load": 59999.999999999665,
+    "omega_squared_relative_error": 1.113479926231875e-14,
+    "solver_axis": [
+      0.0,
+      0.0,
+      1.0
+    ],
+    "C1_axis_mapping": "independent plane-stress benchmark, not C1 thickness",
+    "boundaries": [
+      "XZERO,1,1,0",
+      "YZERO,2,2,0",
+      "ALLN,3,3,0"
+    ],
+    "load_record": [
+      "ALLE",
+      "CENTRIF",
+      "39478417.604357",
+      "0.0",
+      "0.0",
+      "0.0",
+      "0",
+      "0",
+      "1"
+    ],
+    "free_outer_rim": true,
+    "maximum_nodal_vm_MPa": 435.9717507406729,
+    "maximum_nodal_hoop_MPa": 435.9789739705213,
+    "centre_hoop_mean_MPa": null,
+    "rim_ur_mean_mm": 0.09316436208322824,
+    "maximum_ur_mm": 0.09459705171261935,
+    "plane_stress_reference_peak_hoop_MPa": 435.9569678530955,
+    "sr_st_ur_unweighted_RMSE_MPa_MPa_mm": [
+      0.1841231451793111,
+      0.06320109263226538,
+      3.6949406060884866e-08
+    ],
+    "sr_st_RMSE_relative_to_peak": [
+      0.00042234247587792916,
+      0.00014497094275956675
+    ],
+    "raw_frd_vs_team_csv_max_abs_numerical_difference": 2.8421709430404007e-13,
+    "symmetry_plane_reaction_checks": {
+      "XZERO": {
+        "observed_N": -973.50374,
+        "expected_N": -973.5036687706572,
+        "relative_error": 7.316802705996688e-08
+      },
+      "YZERO": {
+        "observed_N": -973.50374,
+        "expected_N": -973.5036687706572,
+        "relative_error": 7.316802705996688e-08
+      }
+    },
+    "reference_comparison_is_exact_model_benchmark": true,
+    "material_allowable_rpm": null,
+    "scope": "Numerical linear elastic response only; no material strength, temperature, blades, hub, shaft, bore fit, fatigue or rotor-dynamics qualification"
+  },
+  {
+    "name": "verify_annulus_a8_cps8_n8",
+    "normal_job_finished": true,
+    "error_marker": false,
+    "input_nodes": 433,
+    "frd_nodes": 433,
+    "input_elements": 128,
+    "element_type": "CPS8",
+    "units": "mm,tonne,s,MPa",
+    "rho_kg_m3": 2700.0,
+    "E_Pa": 70000000000.0,
+    "nu": 0.33,
+    "outer_radius_m": 0.07000000000000028,
+    "inner_radius_m": 0.007999999999999952,
+    "omega_squared_s-2": 39478417.604357,
+    "rpm_from_load": 59999.999999999665,
+    "omega_squared_relative_error": 1.113479926231875e-14,
+    "solver_axis": [
+      0.0,
+      0.0,
+      1.0
+    ],
+    "C1_axis_mapping": "independent plane-stress benchmark, not C1 thickness",
+    "boundaries": [
+      "XZERO,1,1,0",
+      "YZERO,2,2,0",
+      "ALLN,3,3,0"
+    ],
+    "load_record": [
+      "ALLE",
+      "CENTRIF",
+      "39478417.604357",
+      "0.0",
+      "0.0",
+      "0.0",
+      "0",
+      "0",
+      "1"
+    ],
+    "free_outer_rim": true,
+    "maximum_nodal_vm_MPa": 435.7223804093076,
+    "maximum_nodal_hoop_MPa": 435.86930937462824,
+    "centre_hoop_mean_MPa": null,
+    "rim_ur_mean_mm": 0.09316400253834822,
+    "maximum_ur_mm": 0.09444872503236694,
+    "plane_stress_reference_peak_hoop_MPa": 435.9569678530918,
+    "sr_st_ur_unweighted_RMSE_MPa_MPa_mm": [
+      2.977920046349397,
+      0.9835682112434091,
+      3.769504302684794e-06
+    ],
+    "sr_st_RMSE_relative_to_peak": [
+      0.00683076602953366,
+      0.002256113065670396
+    ],
+    "raw_frd_vs_team_csv_max_abs_numerical_difference": 1.7053025658242404e-13,
+    "symmetry_plane_reaction_checks": {
+      "XZERO": {
+        "observed_N": -973.5028,
+        "expected_N": -973.5036687706453,
+        "relative_error": 8.924164059849324e-07
+      },
+      "YZERO": {
+        "observed_N": -973.5028,
+        "expected_N": -973.5036687706453,
+        "relative_error": 8.924164059849324e-07
+      }
+    },
+    "reference_comparison_is_exact_model_benchmark": true,
+    "material_allowable_rpm": null,
+    "scope": "Numerical linear elastic response only; no material strength, temperature, blades, hub, shaft, bore fit, fatigue or rotor-dynamics qualification"
+  },
+  {
+    "name": "verify_solid_cps8_n16",
+    "normal_job_finished": true,
+    "error_marker": false,
+    "input_nodes": 833,
+    "frd_nodes": 833,
+    "input_elements": 256,
+    "element_type": "CPS8",
+    "units": "mm,tonne,s,MPa",
+    "rho_kg_m3": 2700.0,
+    "E_Pa": 70000000000.0,
+    "nu": 0.33,
+    "outer_radius_m": 0.07000000000000044,
+    "inner_radius_m": 0.0,
+    "omega_squared_s-2": 39478417.604357,
+    "rpm_from_load": 59999.999999999665,
+    "omega_squared_relative_error": 1.113479926231875e-14,
+    "solver_axis": [
+      0.0,
+      0.0,
+      1.0
+    ],
+    "C1_axis_mapping": "independent plane-stress benchmark, not C1 thickness",
+    "boundaries": [
+      "XZERO,1,1,0",
+      "YZERO,2,2,0",
+      "ALLN,3,3,0"
+    ],
+    "load_record": [
+      "ALLE",
+      "CENTRIF",
+      "39478417.604357",
+      "0.0",
+      "0.0",
+      "0.0",
+      "0",
+      "0",
+      "1"
+    ],
+    "free_outer_rim": true,
+    "maximum_nodal_vm_MPa": 217.63906334326492,
+    "maximum_nodal_hoop_MPa": 217.688,
+    "centre_hoop_mean_MPa": 217.688,
+    "rim_ur_mean_mm": 0.08748526590386195,
+    "maximum_ur_mm": 0.08870638299434157,
+    "plane_stress_reference_peak_hoop_MPa": 217.40715226697665,
+    "sr_st_ur_unweighted_RMSE_MPa_MPa_mm": [
+      0.3041472578938094,
+      0.1541449569609931,
+      2.1169665915890854e-06
+    ],
+    "sr_st_RMSE_relative_to_peak": [
+      0.0013989754004059428,
+      0.000709015114515196
+    ],
+    "raw_frd_vs_team_csv_max_abs_numerical_difference": 1.1368683772161603e-13,
+    "symmetry_plane_reaction_checks": {
+      "XZERO": {
+        "observed_N": -974.9519,
+        "expected_N": -974.9590011572187,
+        "relative_error": 7.283544446761678e-06
+      },
+      "YZERO": {
+        "observed_N": -974.9519,
+        "expected_N": -974.9590011572187,
+        "relative_error": 7.283544446761678e-06
+      }
+    },
+    "reference_comparison_is_exact_model_benchmark": true,
+    "material_allowable_rpm": null,
+    "scope": "Numerical linear elastic response only; no material strength, temperature, blades, hub, shaft, bore fit, fatigue or rotor-dynamics qualification"
+  },
+  {
+    "name": "verify_solid_cps8_n32",
+    "normal_job_finished": true,
+    "error_marker": false,
+    "input_nodes": 3201,
+    "frd_nodes": 3201,
+    "input_elements": 1024,
+    "element_type": "CPS8",
+    "units": "mm,tonne,s,MPa",
+    "rho_kg_m3": 2700.0,
+    "E_Pa": 70000000000.0,
+    "nu": 0.33,
+    "outer_radius_m": 0.07000000000000058,
+    "inner_radius_m": 0.0,
+    "omega_squared_s-2": 39478417.604357,
+    "rpm_from_load": 59999.999999999665,
+    "omega_squared_relative_error": 1.113479926231875e-14,
+    "solver_axis": [
+      0.0,
+      0.0,
+      1.0
+    ],
+    "C1_axis_mapping": "independent plane-stress benchmark, not C1 thickness",
+    "boundaries": [
+      "XZERO,1,1,0",
+      "YZERO,2,2,0",
+      "ALLN,3,3,0"
+    ],
+    "load_record": [
+      "ALLE",
+      "CENTRIF",
+      "39478417.604357",
+      "0.0",
+      "0.0",
+      "0.0",
+      "0",
+      "0",
+      "1"
+    ],
+    "free_outer_rim": true,
+    "maximum_nodal_vm_MPa": 217.46867240270274,
+    "maximum_nodal_hoop_MPa": 217.481,
+    "centre_hoop_mean_MPa": 217.481,
+    "rim_ur_mean_mm": 0.08748517100017988,
+    "maximum_ur_mm": 0.08871092976189573,
+    "plane_stress_reference_peak_hoop_MPa": 217.40715226697748,
+    "sr_st_ur_unweighted_RMSE_MPa_MPa_mm": [
+      0.08889918089382316,
+      0.04491425118639742,
+      4.005061686700415e-07
+    ],
+    "sr_st_RMSE_relative_to_peak": [
+      0.0004089064226583234,
+      0.0002065904949219077
+    ],
+    "raw_frd_vs_team_csv_max_abs_numerical_difference": 1.1368683772161603e-13,
+    "symmetry_plane_reaction_checks": {
+      "XZERO": {
+        "observed_N": -974.95834,
+        "expected_N": -974.9590011572242,
+        "relative_error": 6.781384892835509e-07
+      },
+      "YZERO": {
+        "observed_N": -974.95834,
+        "expected_N": -974.9590011572242,
+        "relative_error": 6.781384892835509e-07
+      }
+    },
+    "reference_comparison_is_exact_model_benchmark": true,
+    "material_allowable_rpm": null,
+    "scope": "Numerical linear elastic response only; no material strength, temperature, blades, hub, shaft, bore fit, fatigue or rotor-dynamics qualification"
+  },
+  {
+    "name": "verify_solid_cps8_n8",
+    "normal_job_finished": true,
+    "error_marker": false,
+    "input_nodes": 225,
+    "frd_nodes": 225,
+    "input_elements": 64,
+    "element_type": "CPS8",
+    "units": "mm,tonne,s,MPa",
+    "rho_kg_m3": 2700.0,
+    "E_Pa": 70000000000.0,
+    "nu": 0.33,
+    "outer_radius_m": 0.07000000000000028,
+    "inner_radius_m": 0.0,
+    "omega_squared_s-2": 39478417.604357,
+    "rpm_from_load": 59999.999999999665,
+    "omega_squared_relative_error": 1.113479926231875e-14,
+    "solver_axis": [
+      0.0,
+      0.0,
+      1.0
+    ],
+    "C1_axis_mapping": "independent plane-stress benchmark, not C1 thickness",
+    "boundaries": [
+      "XZERO,1,1,0",
+      "YZERO,2,2,0",
+      "ALLN,3,3,0"
+    ],
+    "load_record": [
+      "ALLE",
+      "CENTRIF",
+      "39478417.604357",
+      "0.0",
+      "0.0",
+      "0.0",
+      "0",
+      "0",
+      "1"
+    ],
+    "free_outer_rim": true,
+    "maximum_nodal_vm_MPa": 218.32061468930456,
+    "maximum_nodal_hoop_MPa": 218.516,
+    "centre_hoop_mean_MPa": 218.516,
+    "rim_ur_mean_mm": 0.08748599045952164,
+    "maximum_ur_mm": 0.08862801671348522,
+    "plane_stress_reference_peak_hoop_MPa": 217.40715226697571,
+    "sr_st_ur_unweighted_RMSE_MPa_MPa_mm": [
+      1.0099527142072382,
+      0.5152327905776367,
+      1.042182682025596e-05
+    ],
+    "sr_st_RMSE_relative_to_peak": [
+      0.004645443830509391,
+      0.002369898070073295
+    ],
+    "raw_frd_vs_team_csv_max_abs_numerical_difference": 8.526512829121202e-14,
+    "symmetry_plane_reaction_checks": {
+      "XZERO": {
+        "observed_N": -974.9037,
+        "expected_N": -974.9590011572122,
+        "relative_error": 5.672152074768814e-05
+      },
+      "YZERO": {
+        "observed_N": -974.9037,
+        "expected_N": -974.9590011572122,
+        "relative_error": 5.672152074768814e-05
+      }
+    },
+    "reference_comparison_is_exact_model_benchmark": true,
+    "material_allowable_rpm": null,
+    "scope": "Numerical linear elastic response only; no material strength, temperature, blades, hub, shaft, bore fit, fatigue or rotor-dynamics qualification"
+  }
+]

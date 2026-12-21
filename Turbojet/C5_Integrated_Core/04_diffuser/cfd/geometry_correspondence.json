@@ -1,0 +1,61 @@
+{
+  "shared_sha256": "4efaf0a9392704611e7d11cc54700beeff8bbe1e4c341bf5e0fe0059f56ce2da",
+  "comparison_scope": "Only S2->S3 physical wall envelope in meridional plane; no equality of complete fluid topology or actual fuel/holes claimed",
+  "additional_CAD_difference": "Full CAD adds a rotor-backface clearance cavity and declared seal interface after interference review. CFD omits that cavity, rotor windage/backface pumping and seal leakage. A 2% assumed seal fraction is not measured cavity leakage.",
+  "results": [
+    {
+      "variant": "baseline",
+      "max_bidirectional_inner_wall_distance_m": 2.4459267639961307e-17,
+      "max_bidirectional_outer_wall_distance_m": 2.775562855513763e-17,
+      "matches_frozen_polyline_to_1nm": true,
+      "CAD_reference": "frozen reconstructed C3 surrogate only; not an exact C3 surface extraction",
+      "cfd_omissions": [
+        "rotor blades/disks upstream of boundary",
+        "circumferential jet-wake variations and unsteady blade passing",
+        "fuel manifold and branches (ROM blockage only)",
+        "individual combustor dome/liner holes",
+        "reacting chamber/turbine/exhaust",
+        "small joint steps and actual metal roughness"
+      ],
+      "wall_facets": "piecewise miter walls; sharp corners retained",
+      "max_outer_arc_to_analytic_chord_sagitta_m": null,
+      "max_inner_arc_to_analytic_chord_sagitta_m": null
+    },
+    {
+      "variant": "minimal_change",
+      "max_bidirectional_inner_wall_distance_m": 2.003993085693669e-17,
+      "max_bidirectional_outer_wall_distance_m": 2.775562855513763e-17,
+      "matches_frozen_polyline_to_1nm": true,
+      "CAD_reference": "frozen geometry.variants diffuser walls",
+      "cfd_omissions": [
+        "rotor blades/disks upstream of boundary",
+        "circumferential jet-wake variations and unsteady blade passing",
+        "fuel manifold and branches (ROM blockage only)",
+        "individual combustor dome/liner holes",
+        "reacting chamber/turbine/exhaust",
+        "small joint steps and actual metal roughness"
+      ],
+      "wall_facets": "piecewise miter walls; sharp corners retained",
+      "max_outer_arc_to_analytic_chord_sagitta_m": null,
+      "max_inner_arc_to_analytic_chord_sagitta_m": null
+    },
+    {
+      "variant": "performance_candidate",
+      "max_bidirectional_inner_wall_distance_m": 3.152786786054455e-17,
+      "max_bidirectional_outer_wall_distance_m": 2.7464824913884542e-17,
+      "matches_frozen_polyline_to_1nm": true,
+      "CAD_reference": "frozen geometry.variants diffuser walls",
+      "cfd_omissions": [
+        "rotor blades/disks upstream of boundary",
+        "circumferential jet-wake variations and unsteady blade passing",
+        "fuel manifold and branches (ROM blockage only)",
+        "individual combustor dome/liner holes",
+        "reacting chamber/turbine/exhaust",
+        "small joint steps and actual metal roughness"
+      ],
+      "wall_facets": "12 quarter-arc subdivisions at 7.5deg for performance outerR12mm/innerR4mm; same facets as shared CAD, not exact analytic arcs",
+      "max_outer_arc_to_analytic_chord_sagitta_m": 2.569292113675825e-05,
+      "max_inner_arc_to_analytic_chord_sagitta_m": 8.564307045586084e-06
+    }
+  ]
+}

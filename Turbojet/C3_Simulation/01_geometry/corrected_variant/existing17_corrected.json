@@ -1,0 +1,105 @@
+{
+  "scope": "Static mesh line-segment clearance only; NOT pressure, atomization, combustion, CFD or performance validation",
+  "source_file": "C3_local_fuel_clearance.blend",
+  "source_blend_sha256": "bdf6aa250309b77f3f68e3e2fbf6dc84f057f31976bced4c83e860defb4cb900",
+  "checks": {
+    "radial_outlet_and_return_are_open": {
+      "pass": true,
+      "collisions": []
+    },
+    "primary_air_passes_real_dome_opening": {
+      "pass": true,
+      "collisions": []
+    },
+    "outer_liner_primary_opening": {
+      "pass": true,
+      "collisions": []
+    },
+    "inner_liner_primary_opening": {
+      "pass": true,
+      "collisions": []
+    },
+    "outer_liner_dilution_opening": {
+      "pass": true,
+      "collisions": []
+    },
+    "hot_gas_exit_between_symbolic_blades": {
+      "pass": true,
+      "collisions": []
+    },
+    "continuous_primary_air_to_exhaust": {
+      "pass": true,
+      "collisions": []
+    },
+    "impeller_backplate_remains_solid": {
+      "pass": true,
+      "hits": [
+        {
+          "object": "Centrifugal_impeller_backplate_D140",
+          "distance_mm": 4.0
+        }
+      ]
+    },
+    "dome_material_between_ports_retained": {
+      "pass": true,
+      "hits": [
+        {
+          "object": "Annular_combustor_perforated_dome",
+          "distance_mm": 4.0
+        }
+      ]
+    },
+    "liner_material_between_ports_retained": {
+      "pass": true,
+      "hits": [
+        {
+          "object": "Annular_combustor_outer_liner_cutaway",
+          "distance_mm": 6.02536
+        }
+      ]
+    },
+    "fuel_network_present": {
+      "pass": true
+    },
+    "fuel_feed_through_case_and_manifold": {
+      "pass": true,
+      "collisions": []
+    },
+    "fuel_ring_lumen_connected": {
+      "pass": true,
+      "collisions": []
+    },
+    "fuel_branch_and_nozzle_lumen_connected": {
+      "pass": true,
+      "collisions": []
+    },
+    "fuel_pipe_has_a_real_wall": {
+      "pass": true,
+      "hits": [
+        {
+          "object": "Fuel_connected_manifold_branches_and_inlet",
+          "distance_mm": 1.29999
+        }
+      ]
+    },
+    "fuel_branch_tee_opposite_wall_retained": {
+      "pass": true,
+      "hits": [
+        {
+          "object": "Fuel_connected_manifold_branches_and_inlet",
+          "distance_mm": 1.1771
+        }
+      ]
+    },
+    "fuel_feed_tee_opposite_wall_retained": {
+      "pass": true,
+      "hits": [
+        {
+          "object": "Fuel_connected_manifold_branches_and_inlet",
+          "distance_mm": 1.2
+        }
+      ]
+    }
+  },
+  "pass": true
+}

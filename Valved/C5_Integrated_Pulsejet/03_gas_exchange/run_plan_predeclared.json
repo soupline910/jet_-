@@ -1,0 +1,37 @@
+{
+  "declared_utc": "2026-10-22T23:52:39.344597+00:00",
+  "parameter_sha256": "d630e9327610a5fa5f3f35a21a99c85a76565dac515d06cd6e14ccb84904b959",
+  "PIMPLE_outer_correctors": 4,
+  "selection_note": "2-to4outercorrector smoke sensitivity beforefinal8runs; allfinalcases4outers. Preserve55.8%gaugeenergypilotfailure. Noafter-resultgaterelaxation.",
+  "max_concurrent_solver_processes": 2,
+  "cases": [
+    {
+      "name": "coarse",
+      "dx_target_m": 0.01,
+      "nr_base": 8,
+      "dt_s": 2e-06,
+      "end_s": 0.02
+    },
+    {
+      "name": "medium",
+      "dx_target_m": 0.006666666666666667,
+      "nr_base": 12,
+      "dt_s": 2e-06,
+      "end_s": 0.02
+    },
+    {
+      "name": "fine",
+      "dx_target_m": 0.0044444444444444444,
+      "nr_base": 18,
+      "dt_s": 2e-06,
+      "end_s": 0.02
+    },
+    {
+      "name": "medium_half_dt",
+      "dx_target_m": 0.006666666666666667,
+      "nr_base": 12,
+      "dt_s": 1e-06,
+      "end_s": 0.02
+    }
+  ]
+}

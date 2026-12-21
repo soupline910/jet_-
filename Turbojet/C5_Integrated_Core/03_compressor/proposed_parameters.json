@@ -1,0 +1,318 @@
+{
+  "pressure_scope": "impeller_only",
+  "scope_note": "Designer selected conditional parametric candidates; not HECC-scaled blades or measured performance. Source reference hardware remains separate.",
+  "common": {
+    "pressure_scope": "impeller_only",
+    "cp_air_J_kgK": 1005.0,
+    "R_air_J_kgK": 287.0,
+    "reference_Pt_Pa": 101325.0,
+    "reference_Tt_K": 288.15,
+    "blockage_eye": 0.97,
+    "blockage_exit": 0.97,
+    "eta_penalty_quadratic": 0.2,
+    "flow_ratio_min": 0.6,
+    "flow_ratio_max": 1.5,
+    "speed_ratio_min": 0.5,
+    "speed_ratio_max": 1.15,
+    "mach_relative_eye_limit": 0.95,
+    "mach_exit_absolute_limit": 1.0,
+    "roughness_height_scenarios_m": [
+      1e-06,
+      5e-06,
+      2e-05
+    ],
+    "screen_material_density_kg_m3": 2700.0,
+    "screen_poisson_ratio": 0.33,
+    "screen_thermal_alpha_1_K": 2.3e-05,
+    "screen_rotor_deltaT_K": [
+      50.0,
+      100.0,
+      150.0
+    ],
+    "screen_material_note": "Hypothetical constant-property screening only, not a selected certified alloy or allowable. No maximum allowed RPM is provided.",
+    "assumption_status": "not_calibrated_reduced_order",
+    "blockage_eye_scope": "aerodynamic_only_after_explicit_nominal_LE_metal_projection"
+  },
+  "variants": {
+    "baseline": {
+      "D2_m": 0.14,
+      "eye_tip_radius_m": 0.032,
+      "eye_hub_radius_m": 0.018,
+      "b2_m": 0.008,
+      "beta2_from_tangent_deg": 43.191205,
+      "blade_count_main": 12,
+      "blade_count_splitter": 0,
+      "splitter_start_fraction": null,
+      "thickness_le_m": 0.001104,
+      "thickness_te_m": 0.00322,
+      "tip_clearance_m": 0.0,
+      "slip_factor": 0.75,
+      "slip_bounds": [
+        0.6,
+        0.9
+      ],
+      "eta_tt_impeller_ref": 0.45,
+      "eta_bounds": [
+        0.25,
+        0.7
+      ],
+      "N_ref_rpm": 52000.0,
+      "mdot_ref_kg_s": 0.2,
+      "blade_geometry_symbolic": true,
+      "status": "geometry_only_unassessed; numerical rows are hypothetical surrogate comparisons",
+      "tip_clearance_note": "Source visual blade front at x134 touches nominal shroud rear x134. Zero is not an approved running clearance.",
+      "beta1_metal_hub_deg": 40,
+      "beta1_metal_tip_deg": 25,
+      "inlet_beta_note": "40/25 degree surrogate projection angles only; source baseline has no aerodynamic LE definition"
+    },
+    "minimal_change": {
+      "D2_m": 0.14,
+      "eye_tip_radius_m": 0.032,
+      "eye_hub_radius_m": 0.018,
+      "b2_m": 0.008,
+      "beta2_from_tangent_deg": 60.0,
+      "blade_count_main": 12,
+      "blade_count_splitter": 0,
+      "splitter_start_fraction": null,
+      "thickness_le_m": 0.0008,
+      "thickness_te_m": 0.001,
+      "tip_clearance_m": 0.0003,
+      "slip_factor": 0.84,
+      "slip_bounds": [
+        0.76,
+        0.9
+      ],
+      "eta_tt_impeller_ref": 0.72,
+      "eta_bounds": [
+        0.55,
+        0.8
+      ],
+      "N_ref_rpm": 52000.0,
+      "mdot_ref_kg_s": 0.2,
+      "blade_geometry_symbolic": false,
+      "status": "conditional_candidate; material, geometry-flow coupling and measured map held open",
+      "beta1_metal_hub_deg": 40,
+      "beta1_metal_tip_deg": 25
+    },
+    "performance_candidate": {
+      "D2_m": 0.16,
+      "eye_tip_radius_m": 0.042,
+      "eye_hub_radius_m": 0.02,
+      "b2_m": 0.006,
+      "beta2_from_tangent_deg": 55.0,
+      "blade_count_main": 12,
+      "blade_count_splitter": 12,
+      "splitter_start_fraction": 0.5,
+      "thickness_le_m": 0.0008,
+      "thickness_te_m": 0.001,
+      "tip_clearance_m": 0.0003,
+      "slip_factor": 0.88,
+      "slip_bounds": [
+        0.78,
+        0.93
+      ],
+      "eta_tt_impeller_ref": 0.75,
+      "eta_bounds": [
+        0.6,
+        0.82
+      ],
+      "N_ref_rpm": 48000.0,
+      "mdot_ref_kg_s": 0.27,
+      "blade_geometry_symbolic": false,
+      "status": "conditional_candidate; increased package and machining burden, not demonstrated higher performance",
+      "beta1_metal_hub_deg": 29,
+      "beta1_metal_tip_deg": 15
+    }
+  },
+  "candidate_geometry": {
+    "angle_convention": "beta is relative-flow metal angle from backward tangential direction toward meridional direction; beta=90 radial exit. theta increases with rotation. Use dtheta/ds_meridional=-cot(beta)/r and theta_TE=0 per span.",
+    "t": [
+      0,
+      0.2,
+      0.4,
+      0.6,
+      0.8,
+      1
+    ],
+    "thickness_t": [
+      0,
+      0.25,
+      0.5,
+      0.75,
+      1
+    ],
+    "thickness_normal_m": [
+      0.0008,
+      0.0012,
+      0.0012,
+      0.0011,
+      0.001
+    ],
+    "minimal_change": {
+      "global_LE_x_m": 0.094,
+      "hub_local_xr_m": [
+        [
+          0,
+          0.018
+        ],
+        [
+          0.01,
+          0.018
+        ],
+        [
+          0.023,
+          0.021
+        ],
+        [
+          0.034,
+          0.033
+        ],
+        [
+          0.042,
+          0.052
+        ],
+        [
+          0.048,
+          0.07
+        ]
+      ],
+      "shroud_local_xr_m": [
+        [
+          0,
+          0.032
+        ],
+        [
+          0.01,
+          0.034
+        ],
+        [
+          0.02,
+          0.043
+        ],
+        [
+          0.03,
+          0.054
+        ],
+        [
+          0.036,
+          0.064
+        ],
+        [
+          0.04,
+          0.07
+        ]
+      ],
+      "beta_hub_deg": [
+        40,
+        44,
+        48,
+        53,
+        57,
+        60
+      ],
+      "beta_mid_deg": [
+        31,
+        37,
+        44,
+        51,
+        57,
+        60
+      ],
+      "beta_shroud_deg": [
+        25,
+        32,
+        41,
+        50,
+        57,
+        60
+      ],
+      "backplate_x_m": [
+        0.142,
+        0.15
+      ]
+    },
+    "performance_candidate": {
+      "global_LE_x_m": 0.08,
+      "hub_local_xr_m": [
+        [
+          0,
+          0.02
+        ],
+        [
+          0.012,
+          0.02
+        ],
+        [
+          0.028,
+          0.024
+        ],
+        [
+          0.042,
+          0.04
+        ],
+        [
+          0.055,
+          0.06
+        ],
+        [
+          0.062,
+          0.08
+        ]
+      ],
+      "shroud_local_xr_m": [
+        [
+          0,
+          0.042
+        ],
+        [
+          0.012,
+          0.043
+        ],
+        [
+          0.025,
+          0.05
+        ],
+        [
+          0.036,
+          0.062
+        ],
+        [
+          0.047,
+          0.073
+        ],
+        [
+          0.056,
+          0.08
+        ]
+      ],
+      "beta_hub_deg": [
+        29,
+        34,
+        40,
+        47,
+        52,
+        55
+      ],
+      "beta_mid_deg": [
+        21,
+        29,
+        37,
+        46,
+        52,
+        55
+      ],
+      "beta_shroud_deg": [
+        15,
+        24,
+        34,
+        44,
+        51,
+        55
+      ],
+      "backplate_x_m": [
+        0.142,
+        0.151
+      ]
+    }
+  }
+}

@@ -1,0 +1,12 @@
+FoamFile
+{ version 2.0; format ascii; class dictionary; object fvSolution; }
+solvers
+{
+ rho { solver diagonal; }
+ rhoFinal { solver diagonal; }
+ pFinal { solver PCG; preconditioner DIC; tolerance 1e-8; relTol 0; }
+ p { solver PCG; preconditioner DIC; tolerance 1e-8; relTol 0.01; }
+ "(U|h|k|omega|UFinal|hFinal|kFinal|omegaFinal)" { solver smoothSolver; smoother symGaussSeidel; tolerance 1e-9; relTol 0.02; }
+}
+PIMPLE { maxCo .05; maxDeltaT .000002; rDeltaTSmoothingCoeff .1; rDeltaTDampingCoeff .2; nOuterCorrectors 1; nCorrectors 2; nNonOrthogonalCorrectors 1; momentumPredictor yes; transonic no; }
+relaxationFactors { fields { p .3; rho .3; } equations { U .3; h .3; k .3; omega .3; } }

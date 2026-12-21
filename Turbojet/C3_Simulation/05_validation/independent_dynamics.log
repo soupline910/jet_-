@@ -1,0 +1,146 @@
+{
+  "scope": "Demand model only, no available-engine thrust or real control verification",
+  "original_requirements": "UNPROVEN",
+  "constant_force": {
+    "fixed_47": {
+      "assumed_force_N": 47.22975,
+      "terminal_speed_m_s": 15.0,
+      "tau_s": 10.884353741496598,
+      "analytic_exact_t15_s": null,
+      "analytic_exact_x15_m": null,
+      "max_raw_csv_speed_error_m_s": 5.649235745863734e-09,
+      "max_raw_csv_distance_error_m": 3.410343651921721e-08,
+      "max_raw_csv_thrust_work_error_J": 1.6106969269458205e-06,
+      "max_raw_csv_energy_balance_error_J": 8.037541761041211e-07,
+      "five_point_F_equals_ma_residual_max_N": 8.783675243817513e-07,
+      "exact_equilibrium_arrival_is_infinite": true
+    },
+    "force_cap_calm": {
+      "assumed_force_N": 62.22975,
+      "terminal_speed_m_s": 17.51092953161609,
+      "tau_s": 9.323623045120048,
+      "analytic_exact_t15_s": 11.938541795757752,
+      "analytic_exact_x15_m": 108.034377085827,
+      "max_raw_csv_speed_error_m_s": 1.156731599394334e-09,
+      "max_raw_csv_distance_error_m": 8.054840350268933e-09,
+      "max_raw_csv_thrust_work_error_J": 5.012498149881139e-07,
+      "max_raw_csv_energy_balance_error_J": 1.8957890688398038e-06,
+      "five_point_F_equals_ma_residual_max_N": 4.218873783656818e-07,
+      "exact_equilibrium_arrival_is_infinite": false
+    }
+  },
+  "independent_hold": {
+    "mdot_assumed_kg_s": 0.0024672,
+    "fuel_600s_kg": 1.48032,
+    "end_mass_kg": 28.51968,
+    "end_required_force_N": 46.939311216,
+    "total_work_J": 423760.77547200007,
+    "mass_kinetic_energy_term_J": -166.53599999999997,
+    "distance_m": 9000.0,
+    "max_raw_csv_analytic_errors": {
+      "mass_kg": 2.4868995751603507e-14,
+      "force_N": 7.105427357601002e-15,
+      "distance_m": 2.2737367544323206e-13,
+      "work_J": 2.3283064365386963e-10,
+      "mass_energy_J": 1.9895196601282805e-12,
+      "kinetic_energy_J": 3.183231456205249e-12,
+      "momentum_Ns": 7.815970093361102e-14,
+      "balance_J": 2.32574848268996e-10
+    },
+    "scope_limit": "Starts at target speed with30kg at hold start; acceleration/start fuel is unknown and not propagated. Ideal algebraic force cancels assumed load; no engine/RPM/fuel loop."
+  },
+  "scipy_provenance": {
+    "wheel": "/workspace/work/turbojet_c3/04_dynamics/wheels/scipy-1.17.0-cp312-cp312-manylinux_2_27_x86_64.manylinux_2_28_x86_64.whl",
+    "sha256_recomputed": "9eeb9b5f5997f75507814ed9d298ab23f62cf79f5a3ef90031b1ee2506abdb5b",
+    "matches_saved_pypi_record": true,
+    "version": "1.17.0"
+  },
+  "team_numeric_checks": {
+    "rows": 30,
+    "status_limit": "Numerical check labels do not establish original hardware requirements"
+  },
+  "convergence_rows": [
+    {
+      "varied": "rtol",
+      "method": "RK45",
+      "rtol": "0.0001",
+      "atol": "1.0000000000000002e-06",
+      "max_step_s": "100.0",
+      "output_comparison_grid_s": "0.05",
+      "max_speed_error_m_s": "0.000570573921681472",
+      "max_distance_error_m": "0.007928256113814314",
+      "nfev": "104",
+      "accepted_steps": "16"
+    },
+    {
+      "varied": "rtol",
+      "method": "RK45",
+      "rtol": "1e-07",
+      "atol": "1e-09",
+      "max_step_s": "100.0",
+      "output_comparison_grid_s": "0.05",
+      "max_speed_error_m_s": "7.863933610963159e-07",
+      "max_distance_error_m": "5.470141104524373e-06",
+      "nfev": "266",
+      "accepted_steps": "42"
+    },
+    {
+      "varied": "rtol",
+      "method": "RK45",
+      "rtol": "1e-10",
+      "atol": "1e-12",
+      "max_step_s": "100.0",
+      "output_comparison_grid_s": "0.05",
+      "max_speed_error_m_s": "9.13345843400748e-10",
+      "max_distance_error_m": "5.134438652021345e-09",
+      "nfev": "860",
+      "accepted_steps": "143"
+    },
+    {
+      "varied": "max_step",
+      "method": "RK45",
+      "rtol": "0.001",
+      "atol": "1e-05",
+      "max_step_s": "5.0",
+      "output_comparison_grid_s": "0.05",
+      "max_speed_error_m_s": "0.0007167127887459657",
+      "max_distance_error_m": "0.007832461742339092",
+      "nfev": "110",
+      "accepted_steps": "18"
+    },
+    {
+      "varied": "max_step",
+      "method": "RK45",
+      "rtol": "0.001",
+      "atol": "1e-05",
+      "max_step_s": "1.0",
+      "output_comparison_grid_s": "0.05",
+      "max_speed_error_m_s": "1.314081288228408e-07",
+      "max_distance_error_m": "5.616467433355865e-07",
+      "nfev": "386",
+      "accepted_steps": "64"
+    },
+    {
+      "varied": "max_step",
+      "method": "RK45",
+      "rtol": "0.001",
+      "atol": "1e-05",
+      "max_step_s": "0.2",
+      "output_comparison_grid_s": "0.05",
+      "max_speed_error_m_s": "3.479780352755313e-11",
+      "max_distance_error_m": "1.60291335760121e-10",
+      "nfev": "1826",
+      "accepted_steps": "304"
+    }
+  ],
+  "independent_scipy_replay": {
+    "engine": "SciPy 1.17.0",
+    "script_imports_team_model": false,
+    "normal_success": true,
+    "time_s": 11.938541795801136,
+    "distance_m": 108.03437708656185,
+    "time_error_to_independent_exact_s": 4.338396308867232e-11,
+    "distance_error_to_independent_exact_m": 7.348432973230956e-10,
+    "nfev": 470
+  }
+}

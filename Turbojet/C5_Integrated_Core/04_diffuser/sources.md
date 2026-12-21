@@ -1,0 +1,12 @@
+# 출처·열람 범위
+
+| ID | 1차 자료 | 실제 열람과 적용 범위 |
+|---|---|---|
+| N1 | Harrison, McNichols, Blaha, *NASA Small Engine Components Compressor Test Facility: High Efficiency Centrifugal Compressor Vaneless Diffuser and Transition Duct Configurations*, 2023, GT2023-103128. [NASA](https://ntrs.nasa.gov/citations/20230008978), [원문 PDF](https://ntrs.nasa.gov/api/citations/20230008978/downloads/TE2023%20-%20HECC%20Facility%20%26%20Transition%20Duct_Final.pdf) | B가 Exa로 확보한 원문 텍스트 `../03_compressor/sources/NASA_primary_fetched_text.md`에서 abstract, HECC configurations, impeller/diffuser interaction, instrumentation/clearance/bleed/transition-duct 설명을 읽었다. 도면 슬라이드 번호를 추측하지 않는다. 공개 archive 존재를 확인하는 자료이며 C5 손실 계수 보정값이 아니다. |
+| N2 | Kulkarni, Beach, Skoch, *Computational Study of the CC3 Impeller and Vaneless Diffuser Experiment*, NASA/TM-2013-216566; AIAA-2013-3631, 2013. [NASA](https://ntrs.nasa.gov/citations/20140009583), [원문 PDF](https://ntrs.nasa.gov/api/citations/20140009583/downloads/20140009583.pdf) | 같은 보존 텍스트의 Table1/Fig3 실험, Fig8 속도선, Fig9–14 shroud 회복/역류, Discussion/Conclusion을 읽었다. R/RTE=1.18 계측면, 6.8M/14M points, k-epsilon/k-omega 차이와 7.0 point 효율 차이 언급을 확인했다. 본 C5 SST/1k–5k wedge의 정확도를 보장하지 않는다. |
+| N3 | NASA NPARC Alliance, *Examining Spatial (Grid) Convergence*, John W. Slater, updated 2021-02-10. [원문](https://www.grc.nasa.gov/www/wind/valid/tutorial/spatconv.html) | Exa 원문 전체 텍스트를 직접 읽고 `sources/NASA_spatial_convergence_fetched.md`에 보존했다. 같은 grid generation parameters, 정련비, iterative convergence, 관측 차수, asymptotic range, GCI Fs=1.25/3.0의 전제에 적용했다. 수렴하지 않은 세 해에서 GCI를 만들어내지 않는다. |
+| L1 | 저장소의 C1 generator와 C2/C3/C4 원문 | `Shared/Blender/generate_concepts.py`의 diffuser shroud, tapered return, fuel ring/branches/dome; C2 cycle/combustion; C3 CFD; C4 README를 읽었다. 역사적 스테이션/면적/검사 범위를 추적한다. C4 연결성은 유동 성능 검증이 아니다. |
+| S1 | Debian OpenFOAM v1912 patch200626 배포 바이너리와 C3 설치 이력 | `/workspace/work/turbojet_c3/02_cfd/tools/openfoam`의 실제 solver/checkMesh를 실행했다. 설치 패키지 고정 URL/해시는 C3 tools/installation.json에 있다. GPL 라이선스를 유지하며 새 solver를 작성했다고 주장하지 않는다. |
+| S2 | OpenFOAM Foundation `pressureInletOutletVelocity`, `fixedMean`, `setRDeltaT.H` 공개 소스 | 경계의 tangentialVelocity, 면적 평균 압력의 별도 진단 의미, localEuler 시간 제어의 PIMPLE dictionary 위치를 교차 검토했다. 소스 버전 7/dev는 v1912 실행 사실과 구분하며 v1912 exact 구현 검증의 대체로 쓰지 않는다. |
+
+ROM의 Darcy f, 혼합 COV, 분리·복귀·스월 K, 연료 투영 막힘 비율, vane profile/incidence K는 **본 연구의 노출된 가정**이다. HECC/CC3에서 같은 숫자를 가져왔다는 주장을 하지 않는다. 6°/12° vane 목 용량은 명시 치수와 완전기체 sonic 관계로 독립 계산한 상한이며 실험 자료가 아니다.

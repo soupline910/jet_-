@@ -1,0 +1,96 @@
+{
+  "candidate": "acoustic_layout",
+  "boundary": "fixed_open",
+  "parameters_sha256": "d630e9327610a5fa5f3f35a21a99c85a76565dac515d06cd6e14ccb84904b959",
+  "engine_kind": "valved",
+  "planes": {
+    "inlet_chamber_junction": {
+      "xyz_m": [
+        0.11,
+        0,
+        0.185
+      ],
+      "normal_from_chamber": [
+        -1,
+        0,
+        0
+      ],
+      "p_column": "inlet_chamber_p_prime_Pa",
+      "Q_column": "inlet_junction_Q_out_m3_s"
+    },
+    "tail_chamber_junction": {
+      "xyz_m": [
+        0.37,
+        0,
+        0.185
+      ],
+      "normal_from_chamber": [
+        1,
+        0,
+        0
+      ],
+      "p_column": "tail_chamber_p_prime_Pa",
+      "Q_column": "tail_junction_Q_out_m3_s"
+    },
+    "inlet_mouth": {
+      "xyz_m": [
+        0,
+        0,
+        0.185
+      ],
+      "normal_outward": [
+        -1,
+        0,
+        0
+      ],
+      "p_column": "inlet_mouth_p_prime_Pa",
+      "Q_column": "inlet_mouth_Q_out_m3_s",
+      "status": "active"
+    },
+    "tail_mouth": {
+      "xyz_m": [
+        1.25,
+        0,
+        0.185
+      ],
+      "normal_outward": [
+        1,
+        0,
+        0
+      ],
+      "p_column": "tail_mouth_p_prime_Pa",
+      "Q_column": "tail_mouth_Q_out_m3_s"
+    },
+    "valve_upstream": {
+      "xyz_m": [
+        0.08925,
+        0.0,
+        0.185
+      ],
+      "p_column": "valve_upstream_p_prime_Pa",
+      "absolute_p_column": "valve_upstream_absolute_p_Pa",
+      "T_column": "valve_upstream_T_K",
+      "status": "fixed_open_area_equivalent_bank_snapshot_not_moving_reed_state"
+    },
+    "valve_downstream": {
+      "xyz_m": [
+        0.09075,
+        0.0,
+        0.185
+      ],
+      "p_column": "valve_downstream_p_prime_Pa",
+      "absolute_p_column": "valve_downstream_absolute_p_Pa",
+      "T_column": "valve_downstream_T_K",
+      "status": "fixed_open_area_equivalent_bank_snapshot_not_moving_reed_state"
+    }
+  },
+  "coordinate_status": "shared_CAD_coordinate_mapping",
+  "pressure_basis": "static perturbation relative absolute ambient, SI Pa",
+  "temperature_basis": "uniform prescribed reference gas temperature; no solved entropy/temperature field",
+  "volume_flow_basis": "acoustic signed m3/s; positive outward from chamber",
+  "mass_flow_basis": "rho0 times Qprime, no mean engine transport",
+  "closed_boundary": null,
+  "baseline_closed_seat_origin": null,
+  "two_way_reed_coupling": false,
+  "thrust_or_self_running_validated": false
+}

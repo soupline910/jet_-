@@ -1,0 +1,139 @@
+{
+  "engine": "Turbojet",
+  "execution": "COMPLETED",
+  "numerical": "NOT_ASSESSED",
+  "model_applicability": "CONDITIONAL",
+  "experimental_validation": "NOT_AVAILABLE",
+  "material_ledger": {
+    "rotor_shaft_blades_hub": "MISSING_INPUT actual C5 alloy/heat treatment/lot/temperature-dependent properties",
+    "stationary_shell_liner_fuel_stems": "MISSING_INPUT actual alloy/lot/weld and thermal property assignment",
+    "legacy_C3_reference_only": {
+      "E_Pa": 70000000000.0,
+      "nu": 0.33,
+      "rho_kg_m3": 2700,
+      "scope": "C3 rotor_fea.py numerical aluminium-like assumption in N/mm/tonne/MPa; not an actual C5 material assignment"
+    },
+    "E_T_k_cp_alpha_yield_fatigue_creep": null
+  },
+  "support_contact_weld_ledger": {
+    "bearing_seal_axial_radial_constraints": null,
+    "shaft_runout_balance_gyro_damping": null,
+    "hardware_cold_hot_tolerance_stack": null,
+    "preserved_nominal_gap_m": 0.0003,
+    "cold_backface_plane_separations": [
+      {
+        "model": "turbojet::minimal_change::static::physical",
+        "source_glb_sha256": "e0a0fec4cf1bc2afd1b0fd4a5631b497e7016042b899490e95f019b90f32dd0b",
+        "feature": "backplate rear plane to conditional rear-cover front plane",
+        "axis": "X",
+        "unit": "m",
+        "rotor_rear_x_m": 0.15000000596046448,
+        "cover_front_x_m": 0.15029999613761902,
+        "axial_plane_separation_m": 0.000299990177154541,
+        "nominal_gap_m": 0.0003,
+        "representation_error_m": 9.822845458958094e-09,
+        "predeclared_feature_error_max_m": 3e-06,
+        "numerical": "PASS",
+        "scope": "Measured axial plane separation only, not global rotor-stator minimum. Conditional cold nominal; bearing/runout/temperature/tolerances unavailable.",
+        "global_minimum_gap": "NOT_ASSESSED",
+        "hot_clearance": "MISSING_INPUT"
+      },
+      {
+        "model": "turbojet::performance_candidate::static::physical",
+        "source_glb_sha256": "ef5e9e7ffe29970a25604d1e24993327f40664da355564f660bf071b2ea4f804",
+        "feature": "backplate rear plane to conditional rear-cover front plane",
+        "axis": "X",
+        "unit": "m",
+        "rotor_rear_x_m": 0.1509999930858612,
+        "cover_front_x_m": 0.15129999816417694,
+        "axial_plane_separation_m": 0.00030000507831573486,
+        "nominal_gap_m": 0.0003,
+        "representation_error_m": 5.078315734889562e-09,
+        "predeclared_feature_error_max_m": 3e-06,
+        "numerical": "PASS",
+        "scope": "Measured axial plane separation only, not global rotor-stator minimum. Conditional cold nominal; bearing/runout/temperature/tolerances unavailable.",
+        "global_minimum_gap": "NOT_ASSESSED",
+        "hot_clearance": "MISSING_INPUT"
+      }
+    ],
+    "support_status": "MISSING_INPUT; rear pressure cover and R12mm gas cap are not a bearing or physical shaft seal"
+  },
+  "stress_free_and_temperature_ledger": {
+    "actual_stress_free_reference_K": null,
+    "actual_solid_temperature_field_K": null,
+    "alpha_tangent_or_secant": null,
+    "gas_temperature_to_metal_temperature": "Not assigned; actual wall thermal BC/CHT/radiation inputs missing"
+  },
+  "load_ledger": {
+    "actual_FE_pressure_load": null,
+    "absolute_ambient_Pa": 101325.0,
+    "gauge_convention": "p_gauge=p_fluid_absolute-p_ambient_absolute on each exposed side; evaluate actual closed/open load path",
+    "source_raw_to_FE_force_moment_work_mapping": "NOT_ASSESSED; no actual FE target/deformed surface supplied"
+  },
+  "missing_input_requests": [
+    {
+      "input": "Actual C5 rotor/shaft/liner material and temperature-dependent range",
+      "same_candidate_measurement_required": true,
+      "affected_QOI": "stress/displacement/contact/hot clearance/life as applicable",
+      "required_uncertainty": "State calibration, spatial location/frame and measurement/material tolerance; no arbitrary probability distribution"
+    },
+    {
+      "input": "Bearing/seal/support load path, fit, runout and manufacturing tolerances",
+      "same_candidate_measurement_required": true,
+      "affected_QOI": "stress/displacement/contact/hot clearance/life as applicable",
+      "required_uncertainty": "State calibration, spatial location/frame and measurement/material tolerance; no arbitrary probability distribution"
+    },
+    {
+      "input": "Physical turbine/NGV geometry, materials and interfaces",
+      "same_candidate_measurement_required": true,
+      "affected_QOI": "stress/displacement/contact/hot clearance/life as applicable",
+      "required_uncertainty": "State calibration, spatial location/frame and measurement/material tolerance; no arbitrary probability distribution"
+    },
+    {
+      "input": "Metal temperature and stress-free reference",
+      "same_candidate_measurement_required": true,
+      "affected_QOI": "stress/displacement/contact/hot clearance/life as applicable",
+      "required_uncertainty": "State calibration, spatial location/frame and measurement/material tolerance; no arbitrary probability distribution"
+    },
+    {
+      "input": "Actual pressure/rotation/load combination and force/moment/work-conserving FE mapping",
+      "same_candidate_measurement_required": true,
+      "affected_QOI": "stress/displacement/contact/hot clearance/life as applicable",
+      "required_uncertainty": "State calibration, spatial location/frame and measurement/material tolerance; no arbitrary probability distribution"
+    },
+    {
+      "input": "Blade/shaft fillet radii, weld/contact geometry, fatigue/creep and imbalance inputs",
+      "same_candidate_measurement_required": true,
+      "affected_QOI": "stress/displacement/contact/hot clearance/life as applicable",
+      "required_uncertainty": "State calibration, spatial location/frame and measurement/material tolerance; no arbitrary probability distribution"
+    }
+  ],
+  "native_actual_engine_FE": {
+    "execution": "MISSING_INPUT",
+    "numerical": "NOT_ASSESSED",
+    "model_applicability": "UNDETERMINED",
+    "experimental_validation": "NOT_AVAILABLE"
+  },
+  "preserved_source_material_files": [
+    {
+      "path": "Turbojet/C5_Integrated_Core/shared/parameters.json",
+      "sha256": "4efaf0a9392704611e7d11cc54700beeff8bbe1e4c341bf5e0fe0059f56ce2da",
+      "bytes": 107230,
+      "use": "stored_source_claim_or_code; fresh independent geometry findings have their own evidence"
+    },
+    {
+      "path": "Turbojet/C3_Simulation/03_structure/scripts/rotor_fea.py",
+      "sha256": "795791418c1170c17f0ea9493b914824a86397b452c40487c7320cc9d65099c1",
+      "bytes": 18089,
+      "use": "stored_source_claim_or_code; fresh independent geometry findings have their own evidence"
+    }
+  ],
+  "separate_synthetic_thermal_tool_verification": {
+    "evidence": "Turbojet/C6_Verification/geometry/structure/coupon_attempts/syntax_nset_wrap/independent_coupon_results.json",
+    "execution": "COMPLETED",
+    "numerical": "PASS",
+    "model_applicability": "APPLICABLE",
+    "experimental_validation": "NOT_APPLICABLE",
+    "scope": "Synthetic scalar conduction/free expansion only; does not fill hardware input gaps"
+  }
+}

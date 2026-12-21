@@ -1,0 +1,49 @@
+{
+  "config_sha256": "4efaf0a9392704611e7d11cc54700beeff8bbe1e4c341bf5e0fe0059f56ce2da",
+  "scope": "equation and dimensional verification only; no rig or material validation",
+  "checks": [
+    {
+      "variant": "baseline",
+      "pass": true,
+      "residuals": {
+        "mass_relative": 6.938893903907228e-16,
+        "energy_relative": 0.0,
+        "Euler_relative": 0.0,
+        "torque_power_relative": 0.0,
+        "static_total_energy_relative": 1.981559183617303e-16,
+        "ideal_gas_relative": 1.2187906335640398e-16
+      },
+      "entropy_change_J_kgK": 142.71643360907046,
+      "invalid_input_cases": 5
+    },
+    {
+      "variant": "minimal_change",
+      "pass": true,
+      "residuals": {
+        "mass_relative": 1.3877787807814457e-16,
+        "energy_relative": 2.534868820014031e-16,
+        "Euler_relative": 0.0,
+        "torque_power_relative": 0.0,
+        "static_total_energy_relative": 2.534868820014031e-16,
+        "ideal_gas_relative": 0.0
+      },
+      "entropy_change_J_kgK": 83.25267342273989,
+      "invalid_input_cases": 5
+    },
+    {
+      "variant": "performance_candidate",
+      "pass": true,
+      "residuals": {
+        "mass_relative": 0.0,
+        "energy_relative": 2.283014128573965e-16,
+        "Euler_relative": 0.0,
+        "torque_power_relative": 0.0,
+        "static_total_energy_relative": 1.1415070642869826e-16,
+        "ideal_gas_relative": 0.0
+      },
+      "entropy_change_J_kgK": 79.89542123547562,
+      "invalid_input_cases": 5
+    }
+  ],
+  "passed": true
+}

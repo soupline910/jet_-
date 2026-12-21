@@ -1,0 +1,18 @@
+{
+  "parameters_sha256": "4efaf0a9392704611e7d11cc54700beeff8bbe1e4c341bf5e0fe0059f56ce2da",
+  "derived_dimensions": {
+    "bore_radius_m": 0.0083,
+    "bore_x0_m": 0.47400000000000003,
+    "bore_x1_m": 0.4853,
+    "gap_source": "geometry.variants.minimal_change.compressor.tip_clearance_m reused ONLY as unvalidated conditional assembly placeholder"
+  },
+  "rule": "r_bore=shared shaft.radius+shared compressor.tip_clearance; x0=shared turbine_interface.x1; x1=shared shaft.x1+same gap, ONLY when x0<shaft.x1",
+  "clearance_status": "Conditional nominal assembly placeholder; NOT validated hot-shaft clearance",
+  "air_scope": "Actual blind bore minus actual rotating shaft. Separate hot cavity domain outside C core CFD, capped upstream annular support/seal interface is computational only.",
+  "remaining_shaft_body_intersection_volume_m3": 0.0,
+  "body_volume_before_m3": 6.407322526230305e-05,
+  "body_volume_after_m3": 6.162861303242846e-05,
+  "air_volume_m3": 2.338175788035283e-07,
+  "original_shape_build_parameters_sha256": "6c29cfcbf52b03ddb4881b30b0d0ec9cc74b0cda4262ce26e58118ce5b95461d",
+  "metadata_refresh_only_geometry_unchanged": true
+}

@@ -1,0 +1,22 @@
+id,requirement_or_check,evidence,status,limit_or_next_check
+REQ01,total_departure_mass<=30kg,cart assumption + unresolved real BOM,UNPROVEN,Mass input is not a measured departure mass
+REQ02,ground_speed=15m/s,demand-side ODE assumed thrust,UNPROVEN,Tolerance and installed measured net thrust unknown
+REQ03,hold>=600s,prescribed hold demand only,UNPROVEN,No installed engine/cart endurance test
+REQ04,cash_cost<=500000KRW,C2 83 mandatory + 7 conditional unquoted,UNPROVEN,No new compatible item quote accepted
+REQ05,DIY compressor,C1 symbolic blades + rear-disc subset FEA,UNPROVEN,No qualified aerodynamic design or manufacturing evidence
+GEO01,saved geometry vs generator,01_geometry,VERIFIED_GEOMETRY_ONLY,Independent Blender direct read; original hash unchanged; r70 x142..15064gon;24negative blade volumes; overlap witnesses
+CFD01,C1 subdomain and 33mm alternative,02_cfd,VERIFIED_LIMITED_SUBDOMAIN,x551..650L99 ri62.984210526->51; D33 is separate idealized hypothetical duct
+CFD02,SI and thermal properties,02_cfd,VERIFIED_ASSUMED_PROPERTIES,"Cp1150 gamma1.332560834; actual EOS R287.000257; absolute p, total p0 distinct; slip/laminar assumed"
+CFD03,pressure and flow BC,02_cfd,VERIFIED_BOUNDARY_TYPES,"Prescribed inlet total p/T and exit static p; pressure velocity, no imposed mdot; upstream values unmeasured"
+CFD04,mass conservation,02_cfd,VERIFIED_CONSERVATIVE_PHI_ONLY,6case phi closure<=8.21e-10; facearea angle corrections distinct; finest D33 rhoUxA mismatch4.895%
+CFD05,energy conservation,02_cfd,VERIFIED_CONVECTIVE_H0_ONLY,Convected h0 closure<=1.38e-9; open-boundary molecular heat flux not independently integrated
+CFD06,solver stabilization,02_cfd,VERIFIED_ITERATION_STABILITY_ONLY,MeshOK/End; last2250->2500 saved outputs unchanged; positive p/T; residuals checked jointly
+CFD07,mesh comparison,02_cfd,UNRESOLVED_GRID_ERROR,"120/270/480cells, h ratios1.5/1.333; D33 last mdot delta-.962%,rhoUxA mismatch-4.895%;80x24 FPE; no GCI"
+STR01,C1 rear disc scope and units,03_structure,VERIFIED_LIMITED_DISC,C1 saved64gon solid backplate8mm; E70GPa rho2700 nu.33 assumed; thin.08mm cases are benchmarks
+STR02,axis centrifugal load and constraints,03_structure,VERIFIED_LOAD_MAPPING,Omega squared input; localZ->C1X direct regression; symmetry not rim clamping; reaction balance finest1.72e-6
+STR03,reference solution and mesh comparison,03_structure,VERIFIED_NUMERICAL_REFERENCE_ONLY,Fine thin solid sr/st RMSE.04089/.02066%; 3D64polygon geometry separate; no material allowable rpm
+DYN01,independent analytic solution,04_dynamics,VERIFIED_DEMAND_ODE_ONLY,RawCSV analytic speed error<=5.65e-9m/s; separate SciPy rhs replay; exact-equilibrium asymptote not original failure
+DYN02,hold energy and fuel accounting,04_dynamics,VERIFIED_IDEAL_HOLD_ACCOUNTING,"9000m,423760.775472J, mass term-166.536J; prescribed ideal force; startup/acceleration fuel unknown"
+SCOPE01,full engine performance,all limited solvers,UNPROVEN,No compressor/turbine maps combustion or coupled common-shaft solve
+SCOPE02,physical controls and cart,C2 offline control only,UNPROVEN,No ECU power wheel brake or physical test evidence
+GEO02,derived_local_fuel_clearance,independent_variant.json + original/derived blend,VERIFIED_LOCAL_GEOMETRY_ONLY,68object names unchanged; only returnshroud geometry differs; same offseam wall2hits->0; original hash unchanged; no global fluid/fuel/engine PASS

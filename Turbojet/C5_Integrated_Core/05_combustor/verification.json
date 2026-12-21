@@ -1,0 +1,140 @@
+{
+  "all_pass": true,
+  "check_count": 13,
+  "checks": [
+    {
+      "name": "supply_split_including_cooling_and_leak_closes",
+      "pass": true,
+      "evidence": -1.27675647831893e-15
+    },
+    {
+      "name": "air_fuel_gas_leak_mass_closes",
+      "pass": true,
+      "evidence": {
+        "air_in_kg_s": 0.2,
+        "fuel_in_kg_s": 0.004021522101629081,
+        "gas_out_kg_s": 0.2000215221016291,
+        "leak_out_kg_s": 0.004,
+        "residual_kg_s": 3.469446951953614e-18
+      }
+    },
+    {
+      "name": "hot_chemical_sensible_wall_leak_energy_closes",
+      "pass": true,
+      "evidence": {
+        "reference_temperature_K": 298.15,
+        "air_in_sensible_W": 20471.850000000006,
+        "fuel_LHV_input_W": 172925.45037005047,
+        "released_chemical_W": 167737.68685894893,
+        "unreleased_chemical_W": 5187.763511101519,
+        "external_heat_loss_W": 3354.7537371789786,
+        "gas_out_sensible_W": 184445.34612176998,
+        "leak_out_sensible_W": 409.4370000000001,
+        "residual_W": 0.0,
+        "relative_residual": 0.0
+      }
+    },
+    {
+      "name": "cold_zero_fuel_and_same_species_energy_limit",
+      "pass": true,
+      "evidence": {
+        "reference_temperature_K": 298.15,
+        "air_in_sensible_W": 20471.850000000006,
+        "fuel_LHV_input_W": 0.0,
+        "released_chemical_W": 0.0,
+        "unreleased_chemical_W": 0.0,
+        "external_heat_loss_W": 0.0,
+        "gas_out_sensible_W": 20062.413000000008,
+        "leak_out_sensible_W": 409.4370000000001,
+        "residual_W": -3.637978807091713e-12,
+        "relative_residual": -1.777064020638932e-16
+      }
+    },
+    {
+      "name": "orifice_small_dp_Bernoulli_limit",
+      "pass": true,
+      "evidence": {
+        "compressible": 1.9577369444431318,
+        "independent_Bernoulli": 1.9577417125965362
+      }
+    },
+    {
+      "name": "orifice_chokes_without_artificial_flow_growth",
+      "pass": true,
+      "evidence": 444.57206940339626
+    },
+    {
+      "name": "subsonic_plane_rejects_above_analytic_choked_capacity",
+      "pass": true,
+      "evidence": {
+        "admissible": false,
+        "reason": "flow_exceeds_choked_plane_capacity",
+        "capacity_kg_s": 4.445720694033963,
+        "requested_kg_s": 4.490177900974303
+      }
+    },
+    {
+      "name": "fixed_flow_lower_Cd_requires_more_static_dp",
+      "pass": true,
+      "evidence": {
+        "nominal_dp": 5128.743967209477,
+        "lower_Cd_dp": 7171.820097945456
+      }
+    },
+    {
+      "name": "zone_Cd_changes_backsolved_fraction_instead_of_forcing_target",
+      "pass": true,
+      "evidence": {
+        "nominal": {
+          "mdot_kg_s": 0.05600000000000037,
+          "fraction_of_S4": 0.2800000000000018
+        },
+        "lower_primary_Cd": {
+          "mdot_kg_s": 0.04973134328358244,
+          "fraction_of_S4": 0.24865671641791218
+        }
+      }
+    },
+    {
+      "name": "tiny_total_loss_conflicting_with_fixed_ports_is_flagged",
+      "pass": true,
+      "evidence": -4592.47717070338
+    },
+    {
+      "name": "loss_above_unity_is_not_silently_capped",
+      "pass": true,
+      "evidence": {
+        "loss_fraction": 1.1,
+        "Pt5_Pa": null
+      }
+    },
+    {
+      "name": "thin_wall_radiation_convection_energy_balance",
+      "pass": true,
+      "evidence": {
+        "Tgas_local_assumed_K": 1800,
+        "Tcool_assumed_K": 400,
+        "h_hot_assumed_W_m2K": 160,
+        "h_cold_assumed_W_m2K": 160,
+        "eps_hot_effective_assumed": 0.3,
+        "film_effectiveness_assumed": 0.3,
+        "Taw_assumed_K": 1380.0,
+        "metal_temperature_scenario_K": 1161.0076089969689,
+        "q_hot_conv_W_m2": 35038.78256048498,
+        "q_hot_rad_W_m2": 147667.80012454602,
+        "q_cold_conv_W_m2": 121761.21743951502,
+        "q_cold_rad_W_m2": 60945.36524551596,
+        "balance_residual_W_m2": 0.0,
+        "status": "uncalibrated scenario, not measured/predicted C5 metal temperature or life"
+      }
+    },
+    {
+      "name": "unknown_spray_is_not_filled_by_hydraulic_scaling",
+      "pass": true,
+      "evidence": "Every hydraulic comparison leaves SMD and actual spray angle null"
+    }
+  ],
+  "scope": "Mathematical limits and conservation only; not a flow/combustion/thermal validation",
+  "input_parameters_sha256": "4efaf0a9392704611e7d11cc54700beeff8bbe1e4c341bf5e0fe0059f56ce2da",
+  "variant": "minimal_change"
+}

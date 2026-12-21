@@ -1,0 +1,231 @@
+{
+  "variant": "performance_candidate",
+  "scope": "stationary axisymmetric physical S2->S3 subregion, no resolved rotor/combustion/vane/fuelpipe; D restriction connected by reduced-order network only",
+  "physical_profile": "same straight-segment meridional wall polylines as shared CAD, with collinear station splits",
+  "physical_plenum_end_x_m": 0.265,
+  "porous_extension_length_m": 0.0,
+  "porous_CdA_m2": null,
+  "porous_axial_f_per_m": null,
+  "inlet_Pt_mean_Pa": 241949.0,
+  "inlet_Tt_K": 402.511,
+  "inlet_swirl_mean_m_s": 301.22,
+  "inlet_swirl_amplitude_fraction": 0.2,
+  "inlet_Pt_amplitude_fraction": 0.01,
+  "inlet_profile": "cosine across impeller axial outlet height, conditional nonuniformity (not measured jet/wake)",
+  "outlet_static_Pa": 180000.0,
+  "massflow_prescribed": false,
+  "walls": "noSlip adiabatic SST kOmega wall functions",
+  "wedge_angle_deg": 5,
+  "full_annulus_scale": 72.09146648398465,
+  "npath": 100,
+  "nr": 10,
+  "cells": 1000,
+  "segment_counts": [
+    20,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    10,
+    36,
+    10
+  ],
+  "stations_xr_m": [
+    [
+      [
+        0.142,
+        0.08
+      ],
+      [
+        0.136,
+        0.08
+      ]
+    ],
+    [
+      [
+        0.142,
+        0.112
+      ],
+      [
+        0.136,
+        0.112
+      ]
+    ],
+    [
+      [
+        0.14203422055450474,
+        0.11252210476888021
+      ],
+      [
+        0.13610266166351426,
+        0.11356631430664062
+      ]
+    ],
+    [
+      [
+        0.1421362966948437,
+        0.11303527618041008
+      ],
+      [
+        0.13640889008453116,
+        0.11510582854123025
+      ]
+    ],
+    [
+      [
+        0.14230448186995484,
+        0.11353073372946036
+      ],
+      [
+        0.13691344560986454,
+        0.11659220118838108
+      ]
+    ],
+    [
+      [
+        0.14253589838486225,
+        0.114
+      ],
+      [
+        0.13760769515458673,
+        0.11800000000000001
+      ]
+    ],
+    [
+      [
+        0.14282658663883505,
+        0.11443504571603488
+      ],
+      [
+        0.13847975991650519,
+        0.11930513714810465
+      ]
+    ],
+    [
+      [
+        0.1431715728752538,
+        0.1148284271247462
+      ],
+      [
+        0.13951471862576142,
+        0.12048528137423857
+      ]
+    ],
+    [
+      [
+        0.1435649542839651,
+        0.11517341336116495
+      ],
+      [
+        0.14069486285189534,
+        0.12152024008349482
+      ]
+    ],
+    [
+      [
+        0.144,
+        0.11546410161513776
+      ],
+      [
+        0.142,
+        0.12239230484541326
+      ]
+    ],
+    [
+      [
+        0.14446926627053963,
+        0.11569551813004515
+      ],
+      [
+        0.14340779881161891,
+        0.12308655439013544
+      ]
+    ],
+    [
+      [
+        0.1449647238195899,
+        0.11586370330515627
+      ],
+      [
+        0.14489417145876973,
+        0.12359110991546882
+      ]
+    ],
+    [
+      [
+        0.14547789523111979,
+        0.11596577944549524
+      ],
+      [
+        0.14643368569335938,
+        0.12389733833648572
+      ]
+    ],
+    [
+      [
+        0.146,
+        0.116
+      ],
+      [
+        0.148,
+        0.124
+      ]
+    ],
+    [
+      [
+        0.166,
+        0.11
+      ],
+      [
+        0.166,
+        0.124
+      ]
+    ],
+    [
+      [
+        0.235,
+        0.041
+      ],
+      [
+        0.235,
+        0.124
+      ]
+    ],
+    [
+      [
+        0.265,
+        0.041
+      ],
+      [
+        0.265,
+        0.124
+      ]
+    ]
+  ],
+  "CP_J_kgK": 1005.0,
+  "R_J_kgK": 287.0,
+  "mu_Pa_s": 2.3e-05,
+  "parameter_source_path": "/workspace/rocket-planer/Turbojet/C5_Integrated_Core/shared/parameters.json",
+  "parameter_source_sha256": "4efaf0a9392704611e7d11cc54700beeff8bbe1e4c341bf5e0fe0059f56ce2da",
+  "Prandtl_number": 0.71,
+  "inlet_turbulent_k_m2_s2": 340.0,
+  "inlet_turbulent_omega_s_inv": 10000.0,
+  "inlet_tangential_COV_continuum": 0.1414213562373095,
+  "physical_boundary_source": "shared system.cold_CFD_common_comparison and system.properties.cfd_air_viscosity",
+  "nonuniformity_mapping_note": "Shared legacy inlet_velocity_COV was a 20 percent nonuniformity amplitude choice for this cosine CFD BC. Actual tangential RMS COV is amplitude/sqrt(2); ROM mixing COV=.20 is a separate uncalibrated assumption.",
+  "solver": "rhoPimpleFoam true transient Euler",
+  "time_step_s": 4.95017456354839e-08,
+  "end_time_s": 0.0002,
+  "initialization": "conditional .20kg/s used only for initial guess; Pt/Tt isentropic and r*Ctheta free vortex, not a boundary mass flow",
+  "acoustic_Courant_upper_bound_initial": 0.15,
+  "outlet_pressure_BC": "uniform fixedValue",
+  "short_time_limit": "Not enough residence times unless independently established; stationarity gates apply, no automatic GCI"
+}

@@ -1,0 +1,91 @@
+{
+  "source": "Turbojet/C5_Integrated_Core/08_integration/gate_results.json",
+  "source_sha256": "439c7fd93437fbf16f2b7d7dcb80ee59e2f8e99a231790ee2c3ec6034b0554b0",
+  "preserved_without_reinterpretation": true,
+  "ledger": {
+    "schema": "C5 gate ledger 1",
+    "shared_revision": "C5-R1.3",
+    "shared_sha256": "4efaf0a9392704611e7d11cc54700beeff8bbe1e4c341bf5e0fe0059f56ce2da",
+    "status_meaning": "Each gate has a separate scope. PASS does not promote downstream INSUFFICIENT/FAIL gates.",
+    "gates": [
+      {
+        "id": "baseline_version",
+        "status": "PASS",
+        "meaning": "시작 시 HEAD/지정 BLEND 해시 일치; 최종 보존 감사는 별도 파일",
+        "evidence": "00_audit/baseline_audit.json"
+      },
+      {
+        "id": "CFD_physical_BC_single_source",
+        "status": "PASS",
+        "meaning": "최종 공유 Pt/Tt/선회/pout와 ±1% 전압분포·SST입구·Pr를 실제9개 case dictionary와 대조. 수치법 설정은 각 case로 보존",
+        "evidence": "07_verification/cfd_contract_audit.json;shared/parameters.json"
+      },
+      {
+        "id": "conditional_network_numerics",
+        "status": "PASS",
+        "meaning": "가정 맵 아래 질량/압력/에너지/유량 용량 방정식 근의 잔차; 실험 검증 아님",
+        "evidence": "02_system/results/results.json;07_verification/system_replay.json"
+      },
+      {
+        "id": "independent_local_root_coordinates",
+        "status": "FAIL",
+        "meaning": "사전 max(rtol1e-8×|값|,atol1e-9) 좌표 일치에서 13/27개 실패. 최대 상대차2.32e-8; 저장 입력 산술/방정식 잔차 통과와 별개",
+        "evidence": "07_verification/system_replay.json;07_verification/ACCEPTANCE_KO.md"
+      },
+      {
+        "id": "S3_S4_momentum_static_feed",
+        "status": "INSUFFICIENT",
+        "meaning": "C의 잔류 선회/정압 분포를 D의 저속 저장소에 전달하지 않음. 손실 없는 거의 완전한 정압 회복을 입증한 부품 없음",
+        "evidence": "08_integration/interface_gap_review.json;02_system/results"
+      },
+      {
+        "id": "nominal_self_sustaining",
+        "status": "FAIL",
+        "meaning": "탐색한 명목 맵/TIT 범위에서 외부 축동력 0인 자립 운전점을 확보하지 못함. 전 영역 불가능 판정 아님",
+        "evidence": "02_system/results/case_summary.csv"
+      },
+      {
+        "id": "full360_geometry",
+        "status": "PASS",
+        "meaning": "주어진 조건부 메시의 닫힘/변환/부품과 냉간 rotor-stator 교차0 검사. 실제 씰/지지/열간간극 또는 충분한 유량을 입증하지 않음",
+        "evidence": "06_geometry/FINAL_GEOMETRY_VERIFICATION.json;07_verification/*geometry*;07_verification/*rotor_clearance*"
+      },
+      {
+        "id": "component_CFD",
+        "status": "FAIL",
+        "meaning": "9건 모두 negative-T solver fatal; 수렴/관심량/수지 기준 미통과",
+        "evidence": "04_diffuser/cfd/numerical_validation.json"
+      },
+      {
+        "id": "CFD_grid_accuracy",
+        "status": "INSUFFICIENT",
+        "meaning": "3개 체계 격자는 만들었지만 수렴해 없음. GCI/오차막대 산출 불가",
+        "evidence": "04_diffuser/cfd/failure_summary.csv"
+      },
+      {
+        "id": "measured_maps",
+        "status": "INSUFFICIENT",
+        "meaning": "후보 압축기/터빈 실제 맵, 서지여유, 누설/손실 측정 미확보",
+        "evidence": "01_requirements/REQUIREMENTS_KO.md"
+      },
+      {
+        "id": "reacting_thermal_life",
+        "status": "INSUFFICIENT",
+        "meaning": "반응/분무/열 연계 CFD 및 화염안정/출구패턴/금속온도 실험 미수행",
+        "evidence": "05_combustor/required_evidence.json"
+      },
+      {
+        "id": "rotor_release",
+        "status": "INSUFFICIENT",
+        "meaning": "재료, FEA, 피로/고유진동, 열팽창, 밸런싱 및 봉쇄 근거 없음; 어느 rpm도 운전 허가 아님",
+        "evidence": "03_compressor/report_KO.md"
+      },
+      {
+        "id": "historical_mission",
+        "status": "INSUFFICIENT",
+        "meaning": "30kg/15m/s/600s/50만원은 과거 목표로 보존. 현재 합격 요구로 재확정되지 않음",
+        "evidence": "01_requirements/REQUIREMENTS_KO.md"
+      }
+    ]
+  }
+}

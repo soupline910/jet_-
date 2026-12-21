@@ -1,0 +1,30 @@
+{
+  "id": "turbojet::legacy_saved_display",
+  "command": [
+    "/usr/bin/blender",
+    "--background",
+    "--factory-startup",
+    "-t",
+    "1",
+    "--python-exit-code",
+    "1",
+    "--python",
+    "/workspace/rocket-planer/Turbojet/C6_Verification/geometry/blender_extract.py",
+    "--",
+    "--blend",
+    "/workspace/rocket-planer/Turbojet/C3_Simulation/01_geometry/corrected_variant/C3_local_fuel_clearance.blend",
+    "--out",
+    "/workspace/rocket-planer/Turbojet/C6_Verification/geometry/fresh_blend/legacy_saved_display",
+    "--source-unit-m",
+    "0.001",
+    "--bvh-audit"
+  ],
+  "execution": "COMPLETED",
+  "exit_code": 0,
+  "elapsed_s": 1.116396249999525,
+  "engine": "Turbojet",
+  "output": "Turbojet/C6_Verification/geometry/fresh_blend/legacy_saved_display",
+  "numerical": "NOT_ASSESSED",
+  "model_applicability": "UNDETERMINED",
+  "experimental_validation": "NOT_AVAILABLE"
+}

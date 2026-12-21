@@ -1,0 +1,51 @@
+{
+  "schema": "c6.turbojet.new_gates.v1",
+  "gates": [
+    {
+      "id": "exact_low_order_replay",
+      "status": "PASS",
+      "scope": "producer arithmetic replay only",
+      "evidence": "postprocess/matching_replay_comparison.json"
+    },
+    {
+      "id": "local_root_coordinates_strict",
+      "status": "FAIL",
+      "scope": "original strict coordinate criterion retained13/27",
+      "evidence": "postprocess/root_diagnostics.json"
+    },
+    {
+      "id": "S3_S4_momentum_static_feed",
+      "status": "INSUFFICIENT",
+      "scope": "no recovery/momentum closure",
+      "evidence": "postprocess/S3_to_S4_feed_diagnostics.json"
+    },
+    {
+      "id": "nominal_zero_external_shaft",
+      "status": "FAIL",
+      "scope": "declared nominal search range only",
+      "evidence": "raw/matching/results.json"
+    },
+    {
+      "id": "C6_T_NEGT_EXACT",
+      "status": "FAIL",
+      "execution": "FAILED",
+      "scope": "bounded stationary cold numerical diagnostic",
+      "evidence": "postprocess/retry_execution_summary.json"
+    },
+    {
+      "id": "C6_T_NEGT_DT_HALF",
+      "status": "FAIL",
+      "execution": "FAILED",
+      "scope": "bounded stationary cold numerical diagnostic",
+      "evidence": "postprocess/retry_execution_summary.json"
+    },
+    {
+      "id": "C6_T_NEGT_OUTER4",
+      "status": "FAIL",
+      "execution": "FAILED",
+      "scope": "bounded stationary cold numerical diagnostic",
+      "evidence": "postprocess/retry_execution_summary.json"
+    }
+  ],
+  "aggregation": "Count status strings only; bool/numeric fields are evidence, not gates."
+}

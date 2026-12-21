@@ -1,0 +1,37 @@
+{
+  "blockMesh": {
+    "returncode": 0,
+    "elapsed_s": 0.2144305680000116,
+    "log": "verification_runs/cfd_120/root_blockMesh.log"
+  },
+  "checkMesh": {
+    "returncode": 0,
+    "elapsed_s": 0.21464547499999753,
+    "log": "verification_runs/cfd_120/root_checkMesh.log"
+  },
+  "rhoSimpleFoam": {
+    "returncode": 0,
+    "elapsed_s": 1.7180531049999672,
+    "log": "verification_runs/cfd_120/root_rhoSimpleFoam.log"
+  },
+  "cfd_metrics": {
+    "hot_gas_full_circle_mass_flow_kg_s": 1.2119950287658123,
+    "mass_error_relative": 7.316236505516827e-11,
+    "difference_vs_team_run_relative": -2.220446049250313e-16,
+    "source_control_sha256": "fea0d6953d914fd5f419b6b29db4a0a8ad1e7a9bf1265b2a774fe6ffcd49ce2c",
+    "SIMPLE_iterations_not_physical_seconds": 2500
+  },
+  "ccx": {
+    "returncode": 0,
+    "elapsed_s": 0.21438371699991876,
+    "log": "verification_runs/fea_64/root_ccx.log"
+  },
+  "fea_metrics": {
+    "maximum_nodal_von_mises_MPa": 218.14317224123485,
+    "difference_vs_team_run_relative": 0.0,
+    "source_deck_sha256": "653a656d2dcac79f1697eb942dcd9e2120118a9f40492e9add34122c23087808",
+    "RPM_input_is_not_qualified_operating_speed": 60000
+  },
+  "scope": "Fresh execution of installed real binaries, independent boundary-flux and nodal-stress parsing; not a physical engine test",
+  "status": "PASS_NUMERICAL_REPRODUCTION_ONLY"
+}

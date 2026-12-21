@@ -1,0 +1,4779 @@
+{
+  "scope": "Local diagnostic of C5 root stopping/conditioning, not an independent checker.",
+  "contract_sha256": "be089ad4878841f4f91632ed1b77afa4f45c2ade088a96729968f26434124480",
+  "source_result_sha256": "4bd26313ff3cb588d0da412b8647c34c2e0b2aea88be7a921cd5e562ef4bce4b",
+  "historical_F_equations_sha256": "3ac9ceaeafc74d539698255ccdfe1bb68a79ab2ad46d33ea6ffa54bb370a86e9",
+  "historical_F_components_sha256": "0e4df8f63e6b20168e0826dec8fdc28dcf7eaebc3ee0121ff1cc895a1cbddf47",
+  "library_versions": {
+    "numpy": "2.3.5",
+    "scipy": "1.17.0"
+  },
+  "cases": [
+    {
+      "case_id": "C5A_0001",
+      "variant": "baseline",
+      "mode": "cold_external_drive",
+      "N_rpm": 30000.0,
+      "TIT_K": 320.50914085744006,
+      "saved_coordinates": {
+        "mdot_kg_s": 0.074666055213297,
+        "Pt6_core_Pa": 103429.7090802062
+      },
+      "saved_equation_residual_scaled": [
+        1.1745062700185827e-08,
+        7.700676624144975e-09
+      ],
+      "historical_coordinate_gate": "PASS",
+      "local_solutions": [
+        {
+          "seed_multiplier": [
+            1.0,
+            1.0
+          ],
+          "success_flag": true,
+          "converged_residual": true,
+          "coordinate_scaled": [
+            0.7466605618518791,
+            1.0342970908038636
+          ],
+          "residual_scaled": [
+            -1.942890293094024e-15,
+            2.3619994848900205e-13
+          ],
+          "message": "The solution converged."
+        },
+        {
+          "seed_multiplier": [
+            0.997,
+            1.003
+          ],
+          "success_flag": true,
+          "converged_residual": true,
+          "coordinate_scaled": [
+            0.746660561851876,
+            1.0342970908038636
+          ],
+          "residual_scaled": [
+            9.71445146547012e-16,
+            2.391142839286431e-13
+          ],
+          "message": "The solution converged."
+        },
+        {
+          "seed_multiplier": [
+            1.003,
+            0.997
+          ],
+          "converged_residual": false,
+          "error": "independent compressor screening envelope excluded"
+        },
+        {
+          "seed_multiplier": [
+            0.99,
+            1.01
+          ],
+          "converged_residual": false,
+          "error": "independent compressor screening envelope excluded"
+        },
+        {
+          "seed_multiplier": [
+            1.01,
+            0.99
+          ],
+          "converged_residual": false,
+          "error": "f(a) and f(b) must have different signs"
+        }
+      ],
+      "local_cluster_count": 1,
+      "jacobian_probes": [
+        {
+          "step_scaled": 0.0001,
+          "matrix": [
+            [
+              -1.2071555963132086,
+              -7.12383153944826
+            ],
+            [
+              -0.9763283575200954,
+              1002.1545285416014
+            ]
+          ],
+          "condition_2_scaled": 825.4752780908237,
+          "determinant_scaled": -1216.7116462457782,
+          "newton_correction_scaled": [
+            9.719004607619024e-09,
+            1.7844186003373542e-12
+          ]
+        },
+        {
+          "step_scaled": 1e-05,
+          "matrix": [
+            [
+              -1.2071555948248158,
+              -7.123827445193464
+            ],
+            [
+              -0.9763283511307618,
+              992.7993719527072
+            ]
+          ],
+          "condition_2_scaled": 817.7261831690033,
+          "determinant_scaled": -1205.4185110945796,
+          "newton_correction_scaled": [
+            9.718905969954935e-09,
+            1.8011361276135298e-12
+          ]
+        },
+        {
+          "step_scaled": 1e-06,
+          "matrix": [
+            [
+              -1.2071555946513435,
+              -7.123827403393568
+            ],
+            [
+              -0.9763283188857219,
+              992.7088692728709
+            ]
+          ],
+          "condition_2_scaled": 817.6512180071028,
+          "determinant_scaled": -1205.3092598355424,
+          "newton_correction_scaled": [
+            9.71890500982175e-09,
+            1.8012990725207193e-12
+          ]
+        }
+      ],
+      "json_binary64_roundtrip_exact": true,
+      "hypothetical_14g_absolute_differences": {
+        "mdot_kg_s": 0.0,
+        "Pt6_core_Pa": 3.798049874603748e-09
+      },
+      "best_local_coordinates": {
+        "mdot_kg_s": 0.07466605618518792,
+        "Pt6_core_Pa": 103429.70908038635
+      },
+      "best_minus_saved": {
+        "mdot_kg_s": 9.718909149691868e-10,
+        "Pt6_core_Pa": 1.8015271052718163e-07
+      },
+      "best_vs_saved_strict_gate": "PASS",
+      "Newton_prediction_relative_disagreement": 4.233814744187328e-07
+    },
+    {
+      "case_id": "C5A_0002",
+      "variant": "baseline",
+      "mode": "cold_external_drive",
+      "N_rpm": 45000.0,
+      "TIT_K": 359.56877653308834,
+      "saved_coordinates": {
+        "mdot_kg_s": 0.13002748179188328,
+        "Pt6_core_Pa": 103516.06257656156
+      },
+      "saved_equation_residual_scaled": [
+        1.4676428128357344e-08,
+        4.763460181855805e-09
+      ],
+      "historical_coordinate_gate": "PASS",
+      "local_solutions": [
+        {
+          "seed_multiplier": [
+            1.0,
+            1.0
+          ],
+          "success_flag": true,
+          "converged_residual": true,
+          "coordinate_scaled": [
+            1.3002748289699697,
+            1.0351606257772659
+          ],
+          "residual_scaled": [
+            -1.6653345369377348e-15,
+            1.1879386363489175e-13
+          ],
+          "message": "The solution converged."
+        },
+        {
+          "seed_multiplier": [
+            0.997,
+            1.003
+          ],
+          "success_flag": true,
+          "converged_residual": true,
+          "coordinate_scaled": [
+            1.300274828969969,
+            1.035160625777266
+          ],
+          "residual_scaled": [
+            -5.551115123125783e-16,
+            1.1907141939104804e-13
+          ],
+          "message": "The solution converged."
+        },
+        {
+          "seed_multiplier": [
+            1.003,
+            0.997
+          ],
+          "converged_residual": false,
+          "error": "independent compressor screening envelope excluded"
+        },
+        {
+          "seed_multiplier": [
+            0.99,
+            1.01
+          ],
+          "success_flag": true,
+          "converged_residual": true,
+          "coordinate_scaled": [
+            1.3002748289699695,
+            1.0351606257772663
+          ],
+          "residual_scaled": [
+            -8.326672684688674e-16,
+            1.1879386363489175e-13
+          ],
+          "message": "The solution converged."
+        },
+        {
+          "seed_multiplier": [
+            1.01,
+            0.99
+          ],
+          "converged_residual": false,
+          "error": "independent compressor screening envelope excluded"
+        }
+      ],
+      "local_cluster_count": 1,
+      "jacobian_probes": [
+        {
+          "step_scaled": 0.0001,
+          "matrix": [
+            [
+              -1.3247301117846888,
+              -3.1462215842062435
+            ],
+            [
+              -0.9760495677829661,
+              517.4113488858351
+            ]
+          ],
+          "condition_2_scaled": 388.85235848314403,
+          "determinant_scaled": -688.5012622656134,
+          "newton_correction_scaled": [
+            1.1051159660799165e-08,
+            1.1640679010109473e-11
+          ]
+        },
+        {
+          "step_scaled": 1e-05,
+          "matrix": [
+            [
+              -1.324730110302541,
+              -3.1462213915256494
+            ],
+            [
+              -0.9760495768978971,
+              516.9884092656174
+            ]
+          ],
+          "condition_2_scaled": 388.5331134155067,
+          "determinant_scaled": -687.9409804896023,
+          "newton_correction_scaled": [
+            1.1051137158149525e-08,
+            1.1650159766932376e-11
+          ]
+        },
+        {
+          "step_scaled": 1e-06,
+          "matrix": [
+            [
+              -1.3247301103302966,
+              -3.1462213903599157
+            ],
+            [
+              -0.976049531059564,
+              516.9841921455476
+            ]
+          ],
+          "condition_2_scaled": 388.52993029995986,
+          "determinant_scaled": -687.935393812661,
+          "newton_correction_scaled": [
+            1.1051136935553e-08,
+            1.165025339898606e-11
+          ]
+        }
+      ],
+      "json_binary64_roundtrip_exact": true,
+      "hypothetical_14g_absolute_differences": {
+        "mdot_kg_s": -3.2751579226442118e-15,
+        "Pt6_core_Pa": -1.5570549294352531e-09
+      },
+      "best_local_coordinates": {
+        "mdot_kg_s": 0.13002748289699698,
+        "Pt6_core_Pa": 103516.06257772658
+      },
+      "best_minus_saved": {
+        "mdot_kg_s": 1.1051136949991047e-09,
+        "Pt6_core_Pa": 1.1650263331830502e-06
+      },
+      "best_vs_saved_strict_gate": "PASS",
+      "Newton_prediction_relative_disagreement": 4.0247588187169115e-09
+    },
+    {
+      "case_id": "C5A_0003",
+      "variant": "baseline",
+      "mode": "cold_external_drive",
+      "N_rpm": 52000.0,
+      "TIT_K": 383.16518677940866,
+      "saved_coordinates": {
+        "mdot_kg_s": 0.15512179613275545,
+        "Pt6_core_Pa": 103577.5319136226
+      },
+      "saved_equation_residual_scaled": [
+        -2.6378910167323966e-08,
+        2.5528459346446652e-08
+      ],
+      "historical_coordinate_gate": "FAIL",
+      "local_solutions": [
+        {
+          "seed_multiplier": [
+            1.0,
+            1.0
+          ],
+          "success_flag": true,
+          "converged_residual": true,
+          "coordinate_scaled": [
+            1.551217941400906,
+            1.0357753190269077
+          ],
+          "residual_scaled": [
+            8.326672684688674e-16,
+            -9.381384558082573e-14
+          ],
+          "message": "The solution converged."
+        },
+        {
+          "seed_multiplier": [
+            0.997,
+            1.003
+          ],
+          "success_flag": true,
+          "converged_residual": true,
+          "coordinate_scaled": [
+            1.5512179414009049,
+            1.0357753190269081
+          ],
+          "residual_scaled": [
+            5.551115123125783e-16,
+            1.3739009929736312e-13
+          ],
+          "message": "The solution converged."
+        },
+        {
+          "seed_multiplier": [
+            1.003,
+            0.997
+          ],
+          "converged_residual": false,
+          "error": "f(a) and f(b) must have different signs"
+        },
+        {
+          "seed_multiplier": [
+            0.99,
+            1.01
+          ],
+          "success_flag": true,
+          "converged_residual": true,
+          "coordinate_scaled": [
+            1.5512179414009053,
+            1.035775319026908
+          ],
+          "residual_scaled": [
+            0.0,
+            1.3711254354120683e-13
+          ],
+          "message": "The solution converged."
+        },
+        {
+          "seed_multiplier": [
+            1.01,
+            0.99
+          ],
+          "converged_residual": false,
+          "error": "f(a) and f(b) must have different signs"
+        }
+      ],
+      "local_cluster_count": 1,
+      "jacobian_probes": [
+        {
+          "step_scaled": 0.0001,
+          "matrix": [
+            [
+              -1.3118180165694326,
+              -2.1842022724344323
+            ],
+            [
+              -0.9758906620568886,
+              411.56258725066755
+            ]
+          ],
+          "condition_2_scaled": 312.51127329093197,
+          "determinant_scaled": -542.0267595030667,
+          "newton_correction_scaled": [
+            -1.992671581067838e-08,
+            -1.0927804573294847e-10
+          ]
+        },
+        {
+          "step_scaled": 1e-05,
+          "matrix": [
+            [
+              -1.3118180155202719,
+              -2.1842022052409593
+            ],
+            [
+              -0.9758906586165849,
+              411.4129843649644
+            ]
+          ],
+          "condition_2_scaled": 312.3972367437373,
+          "determinant_scaled": -541.830507237545,
+          "newton_correction_scaled": [
+            -1.9926649929845447e-08,
+            -1.093176262774648e-10
+          ]
+        },
+        {
+          "step_scaled": 1e-06,
+          "matrix": [
+            [
+              -1.3118180146320935,
+              -2.1842022041029807
+            ],
+            [
+              -0.9758906931167655,
+              411.4114901875021
+            ]
+          ],
+          "condition_2_scaled": 312.3960979546175,
+          "determinant_scaled": -541.8285468574694,
+          "newton_correction_scaled": [
+            -1.9926649282156228e-08,
+            -1.0931802343538687e-10
+          ]
+        }
+      ],
+      "json_binary64_roundtrip_exact": true,
+      "hypothetical_14g_absolute_differences": {
+        "mdot_kg_s": 4.551914400963142e-15,
+        "Pt6_core_Pa": -2.6047928258776665e-09
+      },
+      "best_local_coordinates": {
+        "mdot_kg_s": 0.1551217941400906,
+        "Pt6_core_Pa": 103577.53190269077
+      },
+      "best_minus_saved": {
+        "mdot_kg_s": -1.9926648386903167e-09,
+        "Pt6_core_Pa": -1.093183527700603e-05
+      },
+      "best_vs_saved_strict_gate": "FAIL",
+      "Newton_prediction_relative_disagreement": 3.9716072542746234e-08
+    },
+    {
+      "case_id": "C5A_0004",
+      "variant": "minimal_change",
+      "mode": "cold_external_drive",
+      "N_rpm": 30000.0,
+      "TIT_K": 325.4295000953822,
+      "saved_coordinates": {
+        "mdot_kg_s": 0.1275646816392223,
+        "Pt6_core_Pa": 105260.8661198956
+      },
+      "saved_equation_residual_scaled": [
+        1.781835401448717e-08,
+        5.8875077590947456e-08
+      ],
+      "historical_coordinate_gate": "FAIL",
+      "local_solutions": [
+        {
+          "seed_multiplier": [
+            1.0,
+            1.0
+          ],
+          "success_flag": true,
+          "converged_residual": true,
+          "coordinate_scaled": [
+            1.2756468304485105,
+            1.0526086598488877
+          ],
+          "residual_scaled": [
+            8.326672684688674e-16,
+            -6.38378239159465e-15
+          ],
+          "message": "The solution converged."
+        },
+        {
+          "seed_multiplier": [
+            0.997,
+            1.003
+          ],
+          "success_flag": true,
+          "converged_residual": true,
+          "coordinate_scaled": [
+            1.2756468304485105,
+            1.052608659848888
+          ],
+          "residual_scaled": [
+            1.3877787807814457e-15,
+            -6.38378239159465e-15
+          ],
+          "message": "The solution converged."
+        },
+        {
+          "seed_multiplier": [
+            1.003,
+            0.997
+          ],
+          "success_flag": true,
+          "converged_residual": true,
+          "coordinate_scaled": [
+            1.2756468304485136,
+            1.052608659848887
+          ],
+          "residual_scaled": [
+            -3.0531133177191805e-15,
+            -3.108624468950438e-14
+          ],
+          "message": "The solution converged."
+        },
+        {
+          "seed_multiplier": [
+            0.99,
+            1.01
+          ],
+          "success_flag": true,
+          "converged_residual": true,
+          "coordinate_scaled": [
+            1.2756468304485484,
+            1.0526086598488806
+          ],
+          "residual_scaled": [
+            -3.4139358007223564e-14,
+            -2.856048730848215e-13
+          ],
+          "message": "The solution converged."
+        },
+        {
+          "seed_multiplier": [
+            1.01,
+            0.99
+          ],
+          "success_flag": true,
+          "converged_residual": true,
+          "coordinate_scaled": [
+            1.2756468304485107,
+            1.0526086598488875
+          ],
+          "residual_scaled": [
+            2.7755575615628914e-16,
+            -6.661338147750939e-15
+          ],
+          "message": "The solution converged."
+        }
+      ],
+      "local_cluster_count": 1,
+      "jacobian_probes": [
+        {
+          "step_scaled": 0.0001,
+          "matrix": [
+            [
+              -1.6261338958989402,
+              -3.732444243834121
+            ],
+            [
+              -0.9884140158830657,
+              33.31816863814674
+            ]
+          ],
+          "condition_2_scaled": 19.43484621575533,
+          "determinant_scaled": -57.86900357587515,
+          "newton_correction_scaled": [
+            1.4056279149544697e-08,
+            -1.3500638272438556e-09
+          ]
+        },
+        {
+          "step_scaled": 1e-05,
+          "matrix": [
+            [
+              -1.6261338916662147,
+              -3.732443946011243
+            ],
+            [
+              -0.9884140158566977,
+              33.31804944731176
+            ]
+          ],
+          "condition_2_scaled": 19.434774149666715,
+          "determinant_scaled": -57.86880932012144,
+          "newton_correction_scaled": [
+            1.4056289331096206e-08,
+            -1.3500683548803697e-09
+          ]
+        },
+        {
+          "step_scaled": 1e-06,
+          "matrix": [
+            [
+              -1.6261338905976253,
+              -3.7324439441932533
+            ],
+            [
+              -0.9884140135529851,
+              33.31804825520979
+            ]
+          ],
+          "condition_2_scaled": 19.43477344296193,
+          "determinant_scaled": -57.8688073356053,
+          "newton_correction_scaled": [
+            1.4056289444224574e-08,
+            -1.3500684008009207e-09
+          ]
+        }
+      ],
+      "json_binary64_roundtrip_exact": true,
+      "hypothetical_14g_absolute_differences": {
+        "mdot_kg_s": -2.3037127760972e-15,
+        "Pt6_core_Pa": 4.409230314195156e-09
+      },
+      "best_local_coordinates": {
+        "mdot_kg_s": 0.12756468304485105,
+        "Pt6_core_Pa": 105260.86598488878
+      },
+      "best_minus_saved": {
+        "mdot_kg_s": 1.4056287522823396e-09,
+        "Pt6_core_Pa": -0.00013500681961886585
+      },
+      "best_vs_saved_strict_gate": "FAIL",
+      "Newton_prediction_relative_disagreement": 1.4026205549512062e-07
+    },
+    {
+      "case_id": "C5A_0005",
+      "variant": "minimal_change",
+      "mode": "hot_conditional",
+      "N_rpm": 30000.0,
+      "TIT_K": 850.0,
+      "saved_coordinates": {
+        "mdot_kg_s": 0.08595681542730313,
+        "Pt6_core_Pa": 105676.03788462486
+      },
+      "saved_equation_residual_scaled": [
+        -4.0094809417023924e-09,
+        8.718514660221999e-09
+      ],
+      "historical_coordinate_gate": "PASS",
+      "local_solutions": [
+        {
+          "seed_multiplier": [
+            1.0,
+            1.0
+          ],
+          "success_flag": true,
+          "converged_residual": true,
+          "coordinate_scaled": [
+            0.8595681516175584,
+            1.0567603782357604
+          ],
+          "residual_scaled": [
+            -1.8041124150158794e-15,
+            1.8041124150158794e-15
+          ],
+          "message": "The solution converged."
+        },
+        {
+          "seed_multiplier": [
+            0.997,
+            1.003
+          ],
+          "success_flag": true,
+          "converged_residual": true,
+          "coordinate_scaled": [
+            0.8595681516175563,
+            1.0567603782357602
+          ],
+          "residual_scaled": [
+            1.942890293094024e-15,
+            -6.938893903907228e-15
+          ],
+          "message": "The solution converged."
+        },
+        {
+          "seed_multiplier": [
+            1.003,
+            0.997
+          ],
+          "success_flag": true,
+          "converged_residual": true,
+          "coordinate_scaled": [
+            0.8595681516175564,
+            1.0567603782357615
+          ],
+          "residual_scaled": [
+            -5.551115123125783e-16,
+            2.55351295663786e-14
+          ],
+          "message": "The solution converged."
+        },
+        {
+          "seed_multiplier": [
+            0.99,
+            1.01
+          ],
+          "success_flag": true,
+          "converged_residual": true,
+          "coordinate_scaled": [
+            0.8595681516175565,
+            1.05676037823576
+          ],
+          "residual_scaled": [
+            1.5265566588595902e-15,
+            -7.216449660063518e-15
+          ],
+          "message": "The solution converged."
+        },
+        {
+          "seed_multiplier": [
+            1.01,
+            0.99
+          ],
+          "success_flag": true,
+          "converged_residual": true,
+          "coordinate_scaled": [
+            0.8595681516175644,
+            1.0567603782357866
+          ],
+          "residual_scaled": [
+            -6.022959908591474e-14,
+            4.822531263215524e-13
+          ],
+          "message": "The solution converged."
+        }
+      ],
+      "local_cluster_count": 1,
+      "jacobian_probes": [
+        {
+          "step_scaled": 0.0001,
+          "matrix": [
+            [
+              -1.0564511154678713,
+              -1.9723587584716262
+            ],
+            [
+              -0.9961347344690508,
+              18.614203857628823
+            ]
+          ],
+          "condition_2_scaled": 16.234822562361337,
+          "determinant_scaled": -21.629731497086162,
+          "newton_correction_scaled": [
+            -2.6554771088541445e-09,
+            -6.104869019300961e-10
+          ]
+        },
+        {
+          "step_scaled": 1e-05,
+          "matrix": [
+            [
+              -1.0564511157967749,
+              -1.9723586461503626
+            ],
+            [
+              -0.9961347345391335,
+              18.614159132339378
+            ]
+          ],
+          "condition_2_scaled": 16.23478108385346,
+          "determinant_scaled": -21.629684141377616,
+          "newton_correction_scaled": [
+            -2.655474677292005e-09,
+            -6.104882386665993e-10
+          ]
+        },
+        {
+          "step_scaled": 1e-06,
+          "matrix": [
+            [
+              -1.0564511154775857,
+              -1.9723586456438236
+            ],
+            [
+              -0.9961347373355078,
+              18.614158682830894
+            ]
+          ],
+          "condition_2_scaled": 16.234780667218253,
+          "determinant_scaled": -21.62968366556331,
+          "newton_correction_scaled": [
+            -2.6554746525867617e-09,
+            -6.104882524859504e-10
+          ]
+        }
+      ],
+      "json_binary64_roundtrip_exact": true,
+      "hypothetical_14g_absolute_differences": {
+        "mdot_kg_s": -1.249000902703301e-16,
+        "Pt6_core_Pa": -4.8603396862745285e-09
+      },
+      "best_local_coordinates": {
+        "mdot_kg_s": 0.08595681516175585,
+        "Pt6_core_Pa": 105676.03782357604
+      },
+      "best_minus_saved": {
+        "mdot_kg_s": -2.6554727861061167e-10,
+        "Pt6_core_Pa": -6.104882049839944e-05
+      },
+      "best_vs_saved_strict_gate": "PASS",
+      "Newton_prediction_relative_disagreement": 6.6519402777565e-07
+    },
+    {
+      "case_id": "C5A_0006",
+      "variant": "minimal_change",
+      "mode": "hot_conditional",
+      "N_rpm": 30000.0,
+      "TIT_K": 1000.0,
+      "saved_coordinates": {
+        "mdot_kg_s": 0.07911127899519427,
+        "Pt6_core_Pa": 105687.5557752861
+      },
+      "saved_equation_residual_scaled": [
+        2.5502337741567516e-09,
+        2.7061633350866643e-08
+      ],
+      "historical_coordinate_gate": "PASS",
+      "local_solutions": [
+        {
+          "seed_multiplier": [
+            1.0,
+            1.0
+          ],
+          "success_flag": true,
+          "converged_residual": true,
+          "coordinate_scaled": [
+            0.7911127948166881,
+            1.0568755564559955
+          ],
+          "residual_scaled": [
+            -1.3877787807814457e-16,
+            2.3592239273284576e-15
+          ],
+          "message": "The solution converged."
+        },
+        {
+          "seed_multiplier": [
+            0.997,
+            1.003
+          ],
+          "success_flag": true,
+          "converged_residual": true,
+          "coordinate_scaled": [
+            0.7911127948166883,
+            1.0568755564559957
+          ],
+          "residual_scaled": [
+            -2.7755575615628914e-16,
+            2.0816681711721685e-15
+          ],
+          "message": "The solution converged."
+        },
+        {
+          "seed_multiplier": [
+            1.003,
+            0.997
+          ],
+          "success_flag": true,
+          "converged_residual": true,
+          "coordinate_scaled": [
+            0.7911127948166895,
+            1.0568755564559964
+          ],
+          "residual_scaled": [
+            -2.3592239273284576e-15,
+            1.7763568394002505e-14
+          ],
+          "message": "The solution converged."
+        },
+        {
+          "seed_multiplier": [
+            0.99,
+            1.01
+          ],
+          "success_flag": true,
+          "converged_residual": true,
+          "coordinate_scaled": [
+            0.7911127948166905,
+            1.056875556455994
+          ],
+          "residual_scaled": [
+            1.2490009027033011e-15,
+            -3.4139358007223564e-14
+          ],
+          "message": "The solution converged."
+        },
+        {
+          "seed_multiplier": [
+            1.01,
+            0.99
+          ],
+          "success_flag": true,
+          "converged_residual": true,
+          "coordinate_scaled": [
+            0.7911127948166892,
+            1.0568755564559955
+          ],
+          "residual_scaled": [
+            -1.2490009027033011e-15,
+            1.2490009027033011e-15
+          ],
+          "message": "The solution converged."
+        }
+      ],
+      "local_cluster_count": 1,
+      "jacobian_probes": [
+        {
+          "step_scaled": 0.0001,
+          "matrix": [
+            [
+              -1.0071845391229628,
+              -1.8116474490417755
+            ],
+            [
+              -0.999261964876319,
+              17.11860354655231
+            ]
+          ],
+          "condition_2_scaled": 15.59528993067728,
+          "determinant_scaled": -19.05190321305566,
+          "newton_correction_scaled": [
+            4.864741276572633e-09,
+            -1.2968629341670175e-09
+          ]
+        },
+        {
+          "step_scaled": 1e-05,
+          "matrix": [
+            [
+              -1.0071845398945678,
+              -1.8116473467083558
+            ],
+            [
+              -0.9992619645696198,
+              17.118562824172677
+            ]
+          ],
+          "condition_2_scaled": 15.595250353664282,
+          "determinant_scaled": -19.051862108499744,
+          "newton_correction_scaled": [
+            4.864746175943199e-09,
+            -1.2968657332969784e-09
+          ]
+        },
+        {
+          "step_scaled": 1e-06,
+          "matrix": [
+            [
+              -1.0071845403525348,
+              -1.8116473451956772
+            ],
+            [
+              -0.9992619659504598,
+              17.118562413986904
+            ]
+          ],
+          "condition_2_scaled": 15.595249947084682,
+          "determinant_scaled": -19.05186170419674,
+          "newton_correction_scaled": [
+            4.8647462221237936e-09,
+            -1.2968657612836702e-09
+          ]
+        }
+      ],
+      "json_binary64_roundtrip_exact": true,
+      "hypothetical_14g_absolute_differences": {
+        "mdot_kg_s": -2.636779683484747e-16,
+        "Pt6_core_Pa": 3.899913281202316e-09
+      },
+      "best_local_coordinates": {
+        "mdot_kg_s": 0.07911127948166892,
+        "Pt6_core_Pa": 105687.55564559955
+      },
+      "best_minus_saved": {
+        "mdot_kg_s": 4.864746522281749e-10,
+        "Pt6_core_Pa": -0.00012968655209988356
+      },
+      "best_vs_saved_strict_gate": "PASS",
+      "Newton_prediction_relative_disagreement": 7.444087500304076e-08
+    },
+    {
+      "case_id": "C5A_0007",
+      "variant": "minimal_change",
+      "mode": "hot_conditional",
+      "N_rpm": 30000.0,
+      "TIT_K": 1100.0,
+      "saved_coordinates": {
+        "mdot_kg_s": 0.07519223536213572,
+        "Pt6_core_Pa": 105686.29161439692
+      },
+      "saved_equation_residual_scaled": [
+        -1.0456258081603664e-09,
+        -1.3650030550316217e-08
+      ],
+      "historical_coordinate_gate": "PASS",
+      "local_solutions": [
+        {
+          "seed_multiplier": [
+            1.0,
+            1.0
+          ],
+          "success_flag": true,
+          "converged_residual": true,
+          "coordinate_scaled": [
+            0.7519223513328205,
+            1.0568629168396528
+          ],
+          "residual_scaled": [
+            -8.326672684688674e-16,
+            6.2450045135165055e-15
+          ],
+          "message": "The solution converged."
+        },
+        {
+          "seed_multiplier": [
+            0.997,
+            1.003
+          ],
+          "success_flag": true,
+          "converged_residual": true,
+          "coordinate_scaled": [
+            0.7519223513328209,
+            1.0568629168396528
+          ],
+          "residual_scaled": [
+            -1.3877787807814457e-15,
+            5.689893001203927e-15
+          ],
+          "message": "The solution converged."
+        },
+        {
+          "seed_multiplier": [
+            1.003,
+            0.997
+          ],
+          "success_flag": true,
+          "converged_residual": true,
+          "coordinate_scaled": [
+            0.7519223513328218,
+            1.0568629168396544
+          ],
+          "residual_scaled": [
+            -5.551115123125783e-15,
+            3.4139358007223564e-14
+          ],
+          "message": "The solution converged."
+        },
+        {
+          "seed_multiplier": [
+            0.99,
+            1.01
+          ],
+          "success_flag": true,
+          "converged_residual": true,
+          "coordinate_scaled": [
+            0.7519223513328197,
+            1.0568629168396502
+          ],
+          "residual_scaled": [
+            4.718447854656915e-15,
+            -3.70536934468646e-14
+          ],
+          "message": "The solution converged."
+        },
+        {
+          "seed_multiplier": [
+            1.01,
+            0.99
+          ],
+          "success_flag": true,
+          "converged_residual": true,
+          "coordinate_scaled": [
+            0.7519223513328183,
+            1.0568629168396526
+          ],
+          "residual_scaled": [
+            3.608224830031759e-15,
+            -6.2450045135165055e-15
+          ],
+          "message": "The solution converged."
+        }
+      ],
+      "local_cluster_count": 1,
+      "jacobian_probes": [
+        {
+          "step_scaled": 0.0001,
+          "matrix": [
+            [
+              -0.9821992605706098,
+              -1.7280450643884782
+            ],
+            [
+              -1.001533306241309,
+              16.32641664561993
+            ]
+          ],
+          "condition_2_scaled": 15.21618589298186,
+          "determinant_scaled": -17.766489043766562,
+          "newton_correction_scaled": [
+            -2.2885326650923468e-09,
+            6.956816740832214e-10
+          ]
+        },
+        {
+          "step_scaled": 1e-05,
+          "matrix": [
+            [
+              -0.9821992615968721,
+              -1.72804496666179
+            ],
+            [
+              -1.0015333063578824,
+              16.326377765663036
+            ]
+          ],
+          "condition_2_scaled": 15.216147166821504,
+          "determinant_scaled": -17.766450774981703,
+          "newton_correction_scaled": [
+            -2.2885352312495457e-09,
+            6.956831733572897e-10
+          ]
+        },
+        {
+          "step_scaled": 1e-06,
+          "matrix": [
+            [
+              -0.9821992614372776,
+              -1.7280449660095343
+            ],
+            [
+              -1.0015333020557682,
+              16.326377379541345
+            ]
+          ],
+          "condition_2_scaled": 15.216146790326617,
+          "determinant_scaled": -17.766450385040162,
+          "newton_correction_scaled": [
+            -2.288535258252849e-09,
+            6.9568318875686e-10
+          ]
+        }
+      ],
+      "json_binary64_roundtrip_exact": true,
+      "hypothetical_14g_absolute_differences": {
+        "mdot_kg_s": 2.7755575615628914e-16,
+        "Pt6_core_Pa": 3.0850060284137726e-09
+      },
+      "best_local_coordinates": {
+        "mdot_kg_s": 0.0751922351332821,
+        "Pt6_core_Pa": 105686.29168396529
+      },
+      "best_minus_saved": {
+        "mdot_kg_s": -2.288536166128452e-10,
+        "Pt6_core_Pa": 6.956837023608387e-05
+      },
+      "best_vs_saved_strict_gate": "PASS",
+      "Newton_prediction_relative_disagreement": 4.7269609930536996e-07
+    },
+    {
+      "case_id": "C5A_0008",
+      "variant": "minimal_change",
+      "mode": "cold_external_drive",
+      "N_rpm": 45000.0,
+      "TIT_K": 372.1004316712216,
+      "saved_coordinates": {
+        "mdot_kg_s": 0.20832360400449645,
+        "Pt6_core_Pa": 108911.93158982696
+      },
+      "saved_equation_residual_scaled": [
+        -5.702839034338325e-09,
+        2.7672573121861888e-08
+      ],
+      "historical_coordinate_gate": "PASS",
+      "local_solutions": [
+        {
+          "seed_multiplier": [
+            1.0,
+            1.0
+          ],
+          "success_flag": true,
+          "converged_residual": true,
+          "coordinate_scaled": [
+            2.083236037840013,
+            1.0891193142630515
+          ],
+          "residual_scaled": [
+            -1.3877787807814457e-15,
+            1.3877787807814457e-15
+          ],
+          "message": "The solution converged."
+        },
+        {
+          "seed_multiplier": [
+            0.997,
+            1.003
+          ],
+          "success_flag": true,
+          "converged_residual": true,
+          "coordinate_scaled": [
+            2.0832360378400128,
+            1.0891193142630515
+          ],
+          "residual_scaled": [
+            -8.326672684688674e-16,
+            1.942890293094024e-15
+          ],
+          "message": "The solution converged."
+        },
+        {
+          "seed_multiplier": [
+            1.003,
+            0.997
+          ],
+          "success_flag": true,
+          "converged_residual": true,
+          "coordinate_scaled": [
+            2.0832360378400137,
+            1.0891193142630518
+          ],
+          "residual_scaled": [
+            -1.1102230246251565e-15,
+            1.2490009027033011e-14
+          ],
+          "message": "The solution converged."
+        },
+        {
+          "seed_multiplier": [
+            0.99,
+            1.01
+          ],
+          "success_flag": true,
+          "converged_residual": true,
+          "coordinate_scaled": [
+            2.0832360378400137,
+            1.0891193142630518
+          ],
+          "residual_scaled": [
+            -1.1102230246251565e-15,
+            1.2490009027033011e-14
+          ],
+          "message": "The solution converged."
+        },
+        {
+          "seed_multiplier": [
+            1.01,
+            0.99
+          ],
+          "success_flag": true,
+          "converged_residual": true,
+          "coordinate_scaled": [
+            2.0832360378400123,
+            1.0891193142630515
+          ],
+          "residual_scaled": [
+            -5.551115123125783e-16,
+            2.220446049250313e-15
+          ],
+          "message": "The solution converged."
+        }
+      ],
+      "local_cluster_count": 1,
+      "jacobian_probes": [
+        {
+          "step_scaled": 0.0001,
+          "matrix": [
+            [
+              -1.5837380801048129,
+              -1.3519744832338199
+            ],
+            [
+              -0.9992519864138183,
+              18.270277329435203
+            ]
+          ],
+          "condition_2_scaled": 11.107696441896024,
+          "determinant_scaled": -30.286297128654386,
+          "newton_correction_scaled": [
+            -2.204952216265777e-09,
+            -1.6352174334967571e-09
+          ]
+        },
+        {
+          "step_scaled": 1e-05,
+          "matrix": [
+            [
+              -1.5837380782923736,
+              -1.3519744642004339
+            ],
+            [
+              -0.9992519862805914,
+              18.27026971731871
+            ]
+          ],
+          "condition_2_scaled": 11.107691694111491,
+          "determinant_scaled": -30.286285020742604,
+          "newton_correction_scaled": [
+            -2.204951681812463e-09,
+            -1.6352180855461515e-09
+          ]
+        },
+        {
+          "step_scaled": 1e-06,
+          "matrix": [
+            [
+              -1.583738079846686,
+              -1.3519744639090003
+            ],
+            [
+              -0.9992519883761375,
+              18.270269644127257
+            ]
+          ],
+          "condition_2_scaled": 11.107691637036163,
+          "determinant_scaled": -30.286284935766123,
+          "newton_correction_scaled": [
+            -2.2049516744835573e-09,
+            -1.6352180919489654e-09
+          ]
+        }
+      ],
+      "json_binary64_roundtrip_exact": true,
+      "hypothetical_14g_absolute_differences": {
+        "mdot_kg_s": 3.552713678800501e-15,
+        "Pt6_core_Pa": 3.041350282728672e-09
+      },
+      "best_local_coordinates": {
+        "mdot_kg_s": 0.20832360378400133,
+        "Pt6_core_Pa": 108911.93142630515
+      },
+      "best_minus_saved": {
+        "mdot_kg_s": -2.204951221607132e-10,
+        "Pt6_core_Pa": -0.0001635218068258837
+      },
+      "best_vs_saved_strict_gate": "PASS",
+      "Newton_prediction_relative_disagreement": 1.3334979491419533e-07
+    },
+    {
+      "case_id": "C5A_0009",
+      "variant": "minimal_change",
+      "mode": "hot_conditional",
+      "N_rpm": 45000.0,
+      "TIT_K": 850.0,
+      "saved_coordinates": {
+        "mdot_kg_s": 0.1482061584049864,
+        "Pt6_core_Pa": 109972.90014508081
+      },
+      "saved_equation_residual_scaled": [
+        2.9366211129477904e-08,
+        2.2519019982070176e-08
+      ],
+      "historical_coordinate_gate": "FAIL",
+      "local_solutions": [
+        {
+          "seed_multiplier": [
+            1.0,
+            1.0
+          ],
+          "success_flag": true,
+          "converged_residual": true,
+          "coordinate_scaled": [
+            1.4820616108873637,
+            1.0997290018386356
+          ],
+          "residual_scaled": [
+            0.0,
+            0.0
+          ],
+          "message": "The solution converged."
+        },
+        {
+          "seed_multiplier": [
+            0.997,
+            1.003
+          ],
+          "success_flag": true,
+          "converged_residual": true,
+          "coordinate_scaled": [
+            1.482061610887364,
+            1.0997290018386354
+          ],
+          "residual_scaled": [
+            -2.7755575615628914e-16,
+            -2.7755575615628914e-16
+          ],
+          "message": "The solution converged."
+        },
+        {
+          "seed_multiplier": [
+            1.003,
+            0.997
+          ],
+          "success_flag": true,
+          "converged_residual": true,
+          "coordinate_scaled": [
+            1.4820616108873639,
+            1.0997290018386354
+          ],
+          "residual_scaled": [
+            0.0,
+            0.0
+          ],
+          "message": "The solution converged."
+        },
+        {
+          "seed_multiplier": [
+            0.99,
+            1.01
+          ],
+          "success_flag": true,
+          "converged_residual": true,
+          "coordinate_scaled": [
+            1.482061610887364,
+            1.0997290018386354
+          ],
+          "residual_scaled": [
+            -2.7755575615628914e-16,
+            -2.7755575615628914e-16
+          ],
+          "message": "The solution converged."
+        },
+        {
+          "seed_multiplier": [
+            1.01,
+            0.99
+          ],
+          "success_flag": true,
+          "converged_residual": true,
+          "coordinate_scaled": [
+            1.4820616108873834,
+            1.0997290018386492
+          ],
+          "residual_scaled": [
+            -2.942091015256665e-14,
+            1.249000902703301e-13
+          ],
+          "message": "The solution converged."
+        }
+      ],
+      "local_cluster_count": 1,
+      "jacobian_probes": [
+        {
+          "step_scaled": 0.0001,
+          "matrix": [
+            [
+              -1.0848742117888777,
+              -0.6469329064409668
+            ],
+            [
+              -0.9981345041348844,
+              11.0059564842363
+            ]
+          ],
+          "condition_2_scaled": 9.7275461612422,
+          "determinant_scaled": -12.585804421597535,
+          "newton_correction_scaled": [
+            2.683750084861548e-08,
+            3.878277754228611e-10
+          ]
+        },
+        {
+          "step_scaled": 1e-05,
+          "matrix": [
+            [
+              -1.0848742117569588,
+              -0.646932898723529
+            ],
+            [
+              -0.9981345042014976,
+              11.005953228865327
+            ]
+          ],
+          "condition_2_scaled": 9.727543200414425,
+          "determinant_scaled": -12.58580088191827,
+          "newton_correction_scaled": [
+            2.683750078699404e-08,
+            3.8782788470958106e-10
+          ]
+        },
+        {
+          "step_scaled": 1e-06,
+          "matrix": [
+            [
+              -1.0848742112989918,
+              -0.6469328982239286
+            ],
+            [
+              -0.9981345032439304,
+              11.00595319422637
+            ]
+          ],
+          "condition_2_scaled": 9.727543173427136,
+          "determinant_scaled": -12.585800838180848,
+          "newton_correction_scaled": [
+            2.6837500798541795e-08,
+            3.878278846424768e-10
+          ]
+        }
+      ],
+      "json_binary64_roundtrip_exact": true,
+      "hypothetical_14g_absolute_differences": {
+        "mdot_kg_s": 3.58046925441613e-15,
+        "Pt6_core_Pa": -8.149072527885437e-10
+      },
+      "best_local_coordinates": {
+        "mdot_kg_s": 0.14820616108873638,
+        "Pt6_core_Pa": 109972.90018386356
+      },
+      "best_minus_saved": {
+        "mdot_kg_s": 2.68374997225429e-09,
+        "Pt6_core_Pa": 3.878274583257735e-05
+      },
+      "best_vs_saved_strict_gate": "FAIL",
+      "Newton_prediction_relative_disagreement": 4.7963942837010185e-08
+    },
+    {
+      "case_id": "C5A_0010",
+      "variant": "minimal_change",
+      "mode": "hot_conditional",
+      "N_rpm": 45000.0,
+      "TIT_K": 1000.0,
+      "saved_coordinates": {
+        "mdot_kg_s": 0.13671093106020082,
+        "Pt6_core_Pa": 110034.24830113101
+      },
+      "saved_equation_residual_scaled": [
+        -1.263857907218835e-09,
+        -5.5919986141628186e-08
+      ],
+      "historical_coordinate_gate": "PASS",
+      "local_solutions": [
+        {
+          "seed_multiplier": [
+            1.0,
+            1.0
+          ],
+          "success_flag": true,
+          "converged_residual": true,
+          "coordinate_scaled": [
+            1.3671093064689073,
+            1.1003424881387007
+          ],
+          "residual_scaled": [
+            2.7755575615628914e-16,
+            -5.551115123125783e-16
+          ],
+          "message": "The solution converged."
+        },
+        {
+          "seed_multiplier": [
+            0.997,
+            1.003
+          ],
+          "success_flag": true,
+          "converged_residual": true,
+          "coordinate_scaled": [
+            1.367109306468905,
+            1.1003424881387005
+          ],
+          "residual_scaled": [
+            2.220446049250313e-15,
+            1.6653345369377348e-15
+          ],
+          "message": "The solution converged."
+        },
+        {
+          "seed_multiplier": [
+            1.003,
+            0.997
+          ],
+          "success_flag": true,
+          "converged_residual": true,
+          "coordinate_scaled": [
+            1.3671093064689062,
+            1.1003424881387005
+          ],
+          "residual_scaled": [
+            1.1102230246251565e-15,
+            5.551115123125783e-16
+          ],
+          "message": "The solution converged."
+        },
+        {
+          "seed_multiplier": [
+            0.99,
+            1.01
+          ],
+          "success_flag": true,
+          "converged_residual": true,
+          "coordinate_scaled": [
+            1.3671093064689055,
+            1.1003424881387007
+          ],
+          "residual_scaled": [
+            2.220446049250313e-15,
+            1.3877787807814457e-15
+          ],
+          "message": "The solution converged."
+        },
+        {
+          "seed_multiplier": [
+            1.01,
+            0.99
+          ],
+          "success_flag": true,
+          "converged_residual": true,
+          "coordinate_scaled": [
+            1.3671093064689366,
+            1.1003424881387218
+          ],
+          "residual_scaled": [
+            -4.413136522884997e-14,
+            1.8041124150158794e-13
+          ],
+          "message": "The solution converged."
+        }
+      ],
+      "local_cluster_count": 1,
+      "jacobian_probes": [
+        {
+          "step_scaled": 0.0001,
+          "matrix": [
+            [
+              -1.0341513978440187,
+              -0.58712022088514
+            ],
+            [
+              -0.9997362865180048,
+              10.100262715379005
+            ]
+          ],
+          "condition_2_scaled": 9.359012766839962,
+          "determinant_scaled": -11.032166195068363,
+          "newton_correction_scaled": [
+            -4.133100490597123e-09,
+            5.127388966476955e-09
+          ]
+        },
+        {
+          "step_scaled": 1e-05,
+          "matrix": [
+            [
+              -1.0341513979328365,
+              -0.5871202139323684
+            ],
+            [
+              -0.9997362864361258,
+              10.100259782111486
+            ]
+          ],
+          "condition_2_scaled": 9.359009971206556,
+          "determinant_scaled": -11.032163155523731,
+          "newton_correction_scaled": [
+            -4.133101258054153e-09,
+            5.1273903796175655e-09
+          ]
+        },
+        {
+          "step_scaled": 1e-06,
+          "matrix": [
+            [
+              -1.0341513974332361,
+              -0.5871202142515575
+            ],
+            [
+              -0.9997362840352686,
+              10.100259752593432
+            ]
+          ],
+          "condition_2_scaled": 9.35900994785336,
+          "determinant_scaled": -11.03216311886101,
+          "newton_correction_scaled": [
+            -4.133101270025798e-09,
+            5.127390394399867e-09
+          ]
+        }
+      ],
+      "json_binary64_roundtrip_exact": true,
+      "hypothetical_14g_absolute_differences": {
+        "mdot_kg_s": -8.326672684688674e-16,
+        "Pt6_core_Pa": -1.0040821507573128e-09
+      },
+      "best_local_coordinates": {
+        "mdot_kg_s": 0.13671093064689074,
+        "Pt6_core_Pa": 110034.24881387007
+      },
+      "best_minus_saved": {
+        "mdot_kg_s": -4.1331008060474517e-10,
+        "Pt6_core_Pa": 0.0005127390613779426
+      },
+      "best_vs_saved_strict_gate": "PASS",
+      "Newton_prediction_relative_disagreement": 4.857608768551329e-08
+    },
+    {
+      "case_id": "C5A_0011",
+      "variant": "minimal_change",
+      "mode": "hot_conditional",
+      "N_rpm": 45000.0,
+      "TIT_K": 1100.0,
+      "saved_coordinates": {
+        "mdot_kg_s": 0.1301087531626243,
+        "Pt6_core_Pa": 110047.40680693202
+      },
+      "saved_equation_residual_scaled": [
+        8.47566461459337e-11,
+        -9.077444629301823e-09
+      ],
+      "historical_coordinate_gate": "PASS",
+      "local_solutions": [
+        {
+          "seed_multiplier": [
+            1.0,
+            1.0
+          ],
+          "success_flag": true,
+          "converged_residual": true,
+          "coordinate_scaled": [
+            1.3010875312123462,
+            1.1004740689697745
+          ],
+          "residual_scaled": [
+            -5.551115123125783e-16,
+            0.0
+          ],
+          "message": "The solution converged."
+        },
+        {
+          "seed_multiplier": [
+            0.997,
+            1.003
+          ],
+          "success_flag": true,
+          "converged_residual": true,
+          "coordinate_scaled": [
+            1.3010875312123453,
+            1.1004740689697747
+          ],
+          "residual_scaled": [
+            2.7755575615628914e-16,
+            8.326672684688674e-16
+          ],
+          "message": "The solution converged."
+        },
+        {
+          "seed_multiplier": [
+            1.003,
+            0.997
+          ],
+          "success_flag": true,
+          "converged_residual": true,
+          "coordinate_scaled": [
+            1.3010875312123464,
+            1.1004740689697743
+          ],
+          "residual_scaled": [
+            -5.551115123125783e-16,
+            -5.2735593669694936e-15
+          ],
+          "message": "The solution converged."
+        },
+        {
+          "seed_multiplier": [
+            0.99,
+            1.01
+          ],
+          "success_flag": true,
+          "converged_residual": true,
+          "coordinate_scaled": [
+            1.3010875312123467,
+            1.1004740689697743
+          ],
+          "residual_scaled": [
+            -8.326672684688674e-16,
+            -5.551115123125783e-15
+          ],
+          "message": "The solution converged."
+        },
+        {
+          "seed_multiplier": [
+            1.01,
+            0.99
+          ],
+          "success_flag": true,
+          "converged_residual": true,
+          "coordinate_scaled": [
+            1.3010875312123833,
+            1.1004740689698012
+          ],
+          "residual_scaled": [
+            -5.3013149425851225e-14,
+            2.148281552649678e-13
+          ],
+          "message": "The solution converged."
+        }
+      ],
+      "local_cluster_count": 1,
+      "jacobian_probes": [
+        {
+          "step_scaled": 0.0001,
+          "matrix": [
+            [
+              -1.008971656066282,
+              -0.5579036969474704
+            ],
+            [
+              -1.0012294961295187,
+              9.620746044530781
+            ]
+          ],
+          "condition_2_scaled": 9.134015446377695,
+          "determinant_scaled": -10.265649706526867,
+          "newton_correction_scaled": [
+            -4.138966232858903e-10,
+            9.004539857534605e-10
+          ]
+        },
+        {
+          "step_scaled": 1e-05,
+          "matrix": [
+            [
+              -1.008971656210611,
+              -0.5579036903430312
+            ],
+            [
+              -1.001229495964373,
+              9.620743261135045
+            ]
+          ],
+          "condition_2_scaled": 9.13401272953896,
+          "determinant_scaled": -10.265646892843316,
+          "newton_correction_scaled": [
+            -4.138967538703522e-10,
+            9.004542326827319e-10
+          ]
+        },
+        {
+          "step_scaled": 1e-06,
+          "matrix": [
+            [
+              -1.008971655946933,
+              -0.5579036901903756
+            ],
+            [
+              -1.0012294959782508,
+              9.620743233046403
+            ]
+          ],
+          "condition_2_scaled": 9.134012704458078,
+          "determinant_scaled": -10.265646861820796,
+          "newton_correction_scaled": [
+            -4.138967552180605e-10,
+            9.004542351708377e-10
+          ]
+        }
+      ],
+      "json_binary64_roundtrip_exact": true,
+      "hypothetical_14g_absolute_differences": {
+        "mdot_kg_s": -4.3021142204224816e-15,
+        "Pt6_core_Pa": -2.0227162167429924e-09
+      },
+      "best_local_coordinates": {
+        "mdot_kg_s": 0.13010875312123463,
+        "Pt6_core_Pa": 110047.40689697745
+      },
+      "best_minus_saved": {
+        "mdot_kg_s": -4.138966946953815e-11,
+        "Pt6_core_Pa": 9.004543244373053e-05
+      },
+      "best_vs_saved_strict_gate": "PASS",
+      "Newton_prediction_relative_disagreement": 1.562753930448438e-07
+    },
+    {
+      "case_id": "C5A_0012",
+      "variant": "minimal_change",
+      "mode": "cold_external_drive",
+      "N_rpm": 52000.0,
+      "TIT_K": 400.47390769547457,
+      "saved_coordinates": {
+        "mdot_kg_s": 0.2491007948069694,
+        "Pt6_core_Pa": 111726.73420282306
+      },
+      "saved_equation_residual_scaled": [
+        2.999287901372938e-08,
+        6.260439944227869e-09
+      ],
+      "historical_coordinate_gate": "PASS",
+      "local_solutions": [
+        {
+          "seed_multiplier": [
+            1.0,
+            1.0
+          ],
+          "success_flag": true,
+          "converged_residual": true,
+          "coordinate_scaled": [
+            2.4910079668802654,
+            1.117267342906254
+          ],
+          "residual_scaled": [
+            5.551115123125783e-16,
+            -2.220446049250313e-15
+          ],
+          "message": "The solution converged."
+        },
+        {
+          "seed_multiplier": [
+            0.997,
+            1.003
+          ],
+          "success_flag": true,
+          "converged_residual": true,
+          "coordinate_scaled": [
+            2.4910079668802663,
+            1.1172673429062536
+          ],
+          "residual_scaled": [
+            2.7755575615628914e-16,
+            -3.3306690738754696e-15
+          ],
+          "message": "The solution converged."
+        },
+        {
+          "seed_multiplier": [
+            1.003,
+            0.997
+          ],
+          "success_flag": true,
+          "converged_residual": true,
+          "coordinate_scaled": [
+            2.491007966880266,
+            1.1172673429062536
+          ],
+          "residual_scaled": [
+            8.326672684688674e-16,
+            -2.7755575615628914e-15
+          ],
+          "message": "The solution converged."
+        },
+        {
+          "seed_multiplier": [
+            0.99,
+            1.01
+          ],
+          "success_flag": true,
+          "converged_residual": true,
+          "coordinate_scaled": [
+            2.4910079668802667,
+            1.117267342906254
+          ],
+          "residual_scaled": [
+            -5.551115123125783e-16,
+            -3.3306690738754696e-15
+          ],
+          "message": "The solution converged."
+        },
+        {
+          "seed_multiplier": [
+            1.01,
+            0.99
+          ],
+          "success_flag": true,
+          "converged_residual": true,
+          "coordinate_scaled": [
+            2.491007966880265,
+            1.117267342906254
+          ],
+          "residual_scaled": [
+            8.326672684688674e-16,
+            -1.942890293094024e-15
+          ],
+          "message": "The solution converged."
+        }
+      ],
+      "local_cluster_count": 1,
+      "jacobian_probes": [
+        {
+          "step_scaled": 0.0001,
+          "matrix": [
+            [
+              -1.5634854769977502,
+              -0.6637883786991816
+            ],
+            [
+              -1.004226791058438,
+              14.384178107934575
+            ]
+          ],
+          "condition_2_scaled": 8.992165699387588,
+          "determinant_scaled": -23.156047643787648,
+          "newton_correction_scaled": [
+            1.88105728440491e-08,
+            8.780231422437557e-10
+          ]
+        },
+        {
+          "step_scaled": 1e-05,
+          "matrix": [
+            [
+              -1.5634854756696457,
+              -0.6637883729759819
+            ],
+            [
+              -1.0042267909043945,
+              14.384175446899294
+            ]
+          ],
+          "condition_2_scaled": 8.992164017508797,
+          "determinant_scaled": -23.156043458344296,
+          "newton_correction_scaled": [
+            1.8810572795795952e-08,
+            8.780233011055422e-10
+          ]
+        },
+        {
+          "step_scaled": 1e-06,
+          "matrix": [
+            [
+              -1.5634854763635353,
+              -0.6637883735727268
+            ],
+            [
+              -1.0042267936660743,
+              14.38417541882453
+            ]
+          ],
+          "condition_2_scaled": 8.992163995096032,
+          "determinant_scaled": -23.15604342686328,
+          "newton_correction_scaled": [
+            1.881057278516671e-08,
+            8.780233056886972e-10
+          ]
+        }
+      ],
+      "json_binary64_roundtrip_exact": true,
+      "hypothetical_14g_absolute_differences": {
+        "mdot_kg_s": 6.106226635438361e-16,
+        "Pt6_core_Pa": -3.0704541131854057e-09
+      },
+      "best_local_coordinates": {
+        "mdot_kg_s": 0.2491007966880265,
+        "Pt6_core_Pa": 111726.7342906254
+      },
+      "best_minus_saved": {
+        "mdot_kg_s": 1.8810571156269162e-09,
+        "Pt6_core_Pa": 8.780234202276915e-05
+      },
+      "best_vs_saved_strict_gate": "PASS",
+      "Newton_prediction_relative_disagreement": 7.794500969197661e-08
+    },
+    {
+      "case_id": "C5A_0013",
+      "variant": "minimal_change",
+      "mode": "hot_conditional",
+      "N_rpm": 52000.0,
+      "TIT_K": 850.0,
+      "saved_coordinates": {
+        "mdot_kg_s": 0.18245000962868635,
+        "Pt6_core_Pa": 113194.0823999194
+      },
+      "saved_equation_residual_scaled": [
+        -4.0276484924994804e-09,
+        -4.172809903169039e-08
+      ],
+      "historical_coordinate_gate": "PASS",
+      "local_solutions": [
+        {
+          "seed_multiplier": [
+            1.0,
+            1.0
+          ],
+          "success_flag": true,
+          "converged_residual": true,
+          "coordinate_scaled": [
+            1.8245000917516032,
+            1.1319408281220915
+          ],
+          "residual_scaled": [
+            -2.7755575615628914e-16,
+            1.1102230246251565e-15
+          ],
+          "message": "The solution converged."
+        },
+        {
+          "seed_multiplier": [
+            0.997,
+            1.003
+          ],
+          "success_flag": true,
+          "converged_residual": true,
+          "coordinate_scaled": [
+            1.824500091751603,
+            1.1319408281220913
+          ],
+          "residual_scaled": [
+            -2.7755575615628914e-16,
+            1.3877787807814457e-15
+          ],
+          "message": "The solution converged."
+        },
+        {
+          "seed_multiplier": [
+            1.003,
+            0.997
+          ],
+          "success_flag": true,
+          "converged_residual": true,
+          "coordinate_scaled": [
+            1.8245000917516028,
+            1.1319408281220913
+          ],
+          "residual_scaled": [
+            -2.7755575615628914e-16,
+            1.3877787807814457e-15
+          ],
+          "message": "The solution converged."
+        },
+        {
+          "seed_multiplier": [
+            0.99,
+            1.01
+          ],
+          "success_flag": true,
+          "converged_residual": true,
+          "coordinate_scaled": [
+            1.8245000917516032,
+            1.1319408281220908
+          ],
+          "residual_scaled": [
+            -2.7755575615628914e-16,
+            -4.9960036108132044e-15
+          ],
+          "message": "The solution converged."
+        },
+        {
+          "seed_multiplier": [
+            1.01,
+            0.99
+          ],
+          "success_flag": true,
+          "converged_residual": true,
+          "coordinate_scaled": [
+            1.8245000917516039,
+            1.131940828122092
+          ],
+          "residual_scaled": [
+            -2.7755575615628914e-16,
+            6.38378239159465e-15
+          ],
+          "message": "The solution converged."
+        }
+      ],
+      "local_cluster_count": 1,
+      "jacobian_probes": [
+        {
+          "step_scaled": 0.0001,
+          "matrix": [
+            [
+              -1.0965691250183762,
+              -0.22934808442259813
+            ],
+            [
+              -0.9994659338680156,
+              9.021632174377459
+            ]
+          ],
+          "condition_2_scaled": 8.140672603985092,
+          "determinant_scaled": -10.122068897072992,
+          "newton_correction_scaled": [
+            -4.5352608516432424e-09,
+            4.1228970091361985e-09
+          ]
+        },
+        {
+          "step_scaled": 1e-05,
+          "matrix": [
+            [
+              -1.0965691248782106,
+              -0.2293480822063154
+            ],
+            [
+              -0.9994659337791977,
+              9.02163095192754
+            ]
+          ],
+          "condition_2_scaled": 8.140671505383638,
+          "determinant_scaled": -10.12206755307216,
+          "newton_correction_scaled": [
+            -4.535260958273089e-09,
+            4.1228975560290006e-09
+          ]
+        },
+        {
+          "step_scaled": 1e-06,
+          "matrix": [
+            [
+              -1.096569126612934,
+              -0.2293480823312155
+            ],
+            [
+              -0.99946593376532,
+              9.021630938410574
+            ]
+          ],
+          "condition_2_scaled": 8.140671480517225,
+          "determinant_scaled": -10.12206755402156,
+          "newton_correction_scaled": [
+            -4.5352609529841e-09,
+            4.122897562799192e-09
+          ]
+        }
+      ],
+      "json_binary64_roundtrip_exact": true,
+      "hypothetical_14g_absolute_differences": {
+        "mdot_kg_s": 3.6637359812630166e-15,
+        "Pt6_core_Pa": 5.966285243630409e-10
+      },
+      "best_local_coordinates": {
+        "mdot_kg_s": 0.18245000917516033,
+        "Pt6_core_Pa": 113194.08281220915
+      },
+      "best_minus_saved": {
+        "mdot_kg_s": -4.535260222926496e-10,
+        "Pt6_core_Pa": 0.0004122897516936064
+      },
+      "best_vs_saved_strict_gate": "PASS",
+      "Newton_prediction_relative_disagreement": 1.281955195653614e-07
+    },
+    {
+      "case_id": "C5A_0014",
+      "variant": "minimal_change",
+      "mode": "hot_conditional",
+      "N_rpm": 52000.0,
+      "TIT_K": 1000.0,
+      "saved_coordinates": {
+        "mdot_kg_s": 0.168459923794683,
+        "Pt6_core_Pa": 113303.08897787947
+      },
+      "saved_equation_residual_scaled": [
+        2.8051122535899253e-08,
+        -1.4627465905192594e-09
+      ],
+      "historical_coordinate_gate": "FAIL",
+      "local_solutions": [
+        {
+          "seed_multiplier": [
+            1.0,
+            1.0
+          ],
+          "success_flag": true,
+          "converged_residual": true,
+          "coordinate_scaled": [
+            1.6845992641898666,
+            1.133030893128825
+          ],
+          "residual_scaled": [
+            5.551115123125783e-16,
+            -1.1102230246251565e-15
+          ],
+          "message": "The solution converged."
+        },
+        {
+          "seed_multiplier": [
+            0.997,
+            1.003
+          ],
+          "success_flag": true,
+          "converged_residual": true,
+          "coordinate_scaled": [
+            1.6845992641898666,
+            1.1330308931288255
+          ],
+          "residual_scaled": [
+            0.0,
+            3.885780586188048e-15
+          ],
+          "message": "The solution converged."
+        },
+        {
+          "seed_multiplier": [
+            1.003,
+            0.997
+          ],
+          "success_flag": true,
+          "converged_residual": true,
+          "coordinate_scaled": [
+            1.684599264189866,
+            1.1330308931288247
+          ],
+          "residual_scaled": [
+            1.1102230246251565e-15,
+            -5.2735593669694936e-15
+          ],
+          "message": "The solution converged."
+        },
+        {
+          "seed_multiplier": [
+            0.99,
+            1.01
+          ],
+          "success_flag": true,
+          "converged_residual": true,
+          "coordinate_scaled": [
+            1.6845992641898666,
+            1.1330308931288255
+          ],
+          "residual_scaled": [
+            0.0,
+            3.885780586188048e-15
+          ],
+          "message": "The solution converged."
+        },
+        {
+          "seed_multiplier": [
+            1.01,
+            0.99
+          ],
+          "success_flag": true,
+          "converged_residual": true,
+          "coordinate_scaled": [
+            1.6845992641898666,
+            1.133030893128825
+          ],
+          "residual_scaled": [
+            5.551115123125783e-16,
+            -1.1102230246251565e-15
+          ],
+          "message": "The solution converged."
+        }
+      ],
+      "local_cluster_count": 1,
+      "jacobian_probes": [
+        {
+          "step_scaled": 0.0001,
+          "matrix": [
+            [
+              -1.0432161442697208,
+              -0.20118139744396135
+            ],
+            [
+              -1.0001590801084204,
+              8.271553886987636
+            ]
+          ],
+          "condition_2_scaled": 7.862144894451138,
+          "determinant_scaled": -8.83023195450494,
+          "newton_correction_scaled": [
+            2.624303590629616e-08,
+            3.3500304320575707e-09
+          ]
+        },
+        {
+          "step_scaled": 1e-05,
+          "matrix": [
+            [
+              -1.043216144261394,
+              -0.2011813955427044
+            ],
+            [
+              -1.0001590802916072,
+              8.271552790165003
+            ]
+          ],
+          "condition_2_scaled": 7.8621438598191915,
+          "determinant_scaled": -8.830230808348286,
+          "newton_correction_scaled": [
+            2.624303582864307e-08,
+            3.3500308674693044e-09
+          ]
+        },
+        {
+          "step_scaled": 1e-06,
+          "matrix": [
+            [
+              -1.043216144858139,
+              -0.20118139515412636
+            ],
+            [
+              -1.0001590804165073,
+              8.271552779659519
+            ]
+          ],
+          "condition_2_scaled": 7.862143845841797,
+          "determinant_scaled": -8.830230801961285,
+          "newton_correction_scaled": [
+            2.624303581431637e-08,
+            3.3500308703880397e-09
+          ]
+        }
+      ],
+      "json_binary64_roundtrip_exact": true,
+      "hypothetical_14g_absolute_differences": {
+        "mdot_kg_s": -2.9976021664879227e-15,
+        "Pt6_core_Pa": 5.384208634495735e-10
+      },
+      "best_local_coordinates": {
+        "mdot_kg_s": 0.16845992641898666,
+        "Pt6_core_Pa": 113303.08931288251
+      },
+      "best_minus_saved": {
+        "mdot_kg_s": 2.624303663267824e-09,
+        "Pt6_core_Pa": 0.00033500304562039673
+      },
+      "best_vs_saved_strict_gate": "FAIL",
+      "Newton_prediction_relative_disagreement": 3.435004169845779e-08
+    },
+    {
+      "case_id": "C5A_0015",
+      "variant": "minimal_change",
+      "mode": "hot_conditional",
+      "N_rpm": 52000.0,
+      "TIT_K": 1100.0,
+      "saved_coordinates": {
+        "mdot_kg_s": 0.1603987837820466,
+        "Pt6_core_Pa": 113331.41400968026
+      },
+      "saved_equation_residual_scaled": [
+        6.2005178769197755e-09,
+        1.2061208976010818e-08
+      ],
+      "historical_coordinate_gate": "PASS",
+      "local_solutions": [
+        {
+          "seed_multiplier": [
+            1.0,
+            1.0
+          ],
+          "success_flag": true,
+          "converged_residual": true,
+          "coordinate_scaled": [
+            1.6039878440557342,
+            1.1333141393579775
+          ],
+          "residual_scaled": [
+            -5.551115123125783e-16,
+            1.6653345369377348e-15
+          ],
+          "message": "The solution converged."
+        },
+        {
+          "seed_multiplier": [
+            0.997,
+            1.003
+          ],
+          "success_flag": true,
+          "converged_residual": true,
+          "coordinate_scaled": [
+            1.6039878440557351,
+            1.1333141393579775
+          ],
+          "residual_scaled": [
+            -1.6653345369377348e-15,
+            5.551115123125783e-16
+          ],
+          "message": "The solution converged."
+        },
+        {
+          "seed_multiplier": [
+            1.003,
+            0.997
+          ],
+          "success_flag": true,
+          "converged_residual": true,
+          "coordinate_scaled": [
+            1.6039878440557347,
+            1.133314139357978
+          ],
+          "residual_scaled": [
+            -2.7755575615628914e-16,
+            4.9960036108132044e-15
+          ],
+          "message": "The solution converged."
+        },
+        {
+          "seed_multiplier": [
+            0.99,
+            1.01
+          ],
+          "success_flag": true,
+          "converged_residual": true,
+          "coordinate_scaled": [
+            1.603987844055734,
+            1.1333141393579775
+          ],
+          "residual_scaled": [
+            -5.551115123125783e-16,
+            1.6653345369377348e-15
+          ],
+          "message": "The solution converged."
+        },
+        {
+          "seed_multiplier": [
+            1.01,
+            0.99
+          ],
+          "success_flag": true,
+          "converged_residual": true,
+          "coordinate_scaled": [
+            1.6039878440557347,
+            1.1333141393579773
+          ],
+          "residual_scaled": [
+            -2.7755575615628914e-16,
+            -2.7755575615628914e-15
+          ],
+          "message": "The solution converged."
+        }
+      ],
+      "local_cluster_count": 1,
+      "jacobian_probes": [
+        {
+          "step_scaled": 0.0001,
+          "matrix": [
+            [
+              -1.0168567422974562,
+              -0.18929623468999512
+            ],
+            [
+              -1.0011930087303056,
+              7.875341475035991
+            ]
+          ],
+          "condition_2_scaled": 7.688454323002498,
+          "determinant_scaled": -8.197616143535734,
+          "newton_correction_scaled": [
+            6.235268418622267e-09,
+            -7.38825338072435e-10
+          ]
+        },
+        {
+          "step_scaled": 1e-05,
+          "matrix": [
+            [
+              -1.0168567423085584,
+              -0.18929623288310712
+            ],
+            [
+              -1.0011930089426357,
+              7.875340436863664
+            ]
+          ],
+          "condition_2_scaled": 7.688453319741581,
+          "determinant_scaled": -8.19761508618179,
+          "newton_correction_scaled": [
+            6.235268434954621e-09,
+            -7.388254332241624e-10
+          ]
+        },
+        {
+          "step_scaled": 1e-06,
+          "matrix": [
+            [
+              -1.016856742003247,
+              -0.1892962332716852
+            ],
+            [
+              -1.0011930089148802,
+              7.87534042603899
+            ]
+          ],
+          "condition_2_scaled": 7.688453311158889,
+          "determinant_scaled": -8.197615073154005,
+          "newton_correction_scaled": [
+            6.235268437247956e-09,
+            -7.388254339701032e-10
+          ]
+        }
+      ],
+      "json_binary64_roundtrip_exact": true,
+      "hypothetical_14g_absolute_differences": {
+        "mdot_kg_s": 3.3861802251067274e-15,
+        "Pt6_core_Pa": -2.6193447411060333e-10
+      },
+      "best_local_coordinates": {
+        "mdot_kg_s": 0.16039878440557342,
+        "Pt6_core_Pa": 113331.41393579775
+      },
+      "best_minus_saved": {
+        "mdot_kg_s": 6.235268135146299e-10,
+        "Pt6_core_Pa": -7.388250378426164e-05
+      },
+      "best_vs_saved_strict_gate": "PASS",
+      "Newton_prediction_relative_disagreement": 7.223054937087412e-08
+    },
+    {
+      "case_id": "C5A_0016",
+      "variant": "performance_candidate",
+      "mode": "cold_external_drive",
+      "N_rpm": 30000.0,
+      "TIT_K": 336.9443186527693,
+      "saved_coordinates": {
+        "mdot_kg_s": 0.1577323403570265,
+        "Pt6_core_Pa": 110576.60763811029
+      },
+      "saved_equation_residual_scaled": [
+        1.923339404408253e-08,
+        -5.152436366451241e-08
+      ],
+      "historical_coordinate_gate": "PASS",
+      "local_solutions": [
+        {
+          "seed_multiplier": [
+            1.0,
+            1.0
+          ],
+          "success_flag": true,
+          "converged_residual": true,
+          "coordinate_scaled": [
+            1.5773234074363478,
+            1.105766081603884
+          ],
+          "residual_scaled": [
+            2.7755575615628914e-16,
+            -5.551115123125783e-16
+          ],
+          "message": "The solution converged."
+        },
+        {
+          "seed_multiplier": [
+            0.997,
+            1.003
+          ],
+          "success_flag": true,
+          "converged_residual": true,
+          "coordinate_scaled": [
+            1.5773234074363467,
+            1.1057660816038841
+          ],
+          "residual_scaled": [
+            -1.3877787807814457e-15,
+            -2.7755575615628914e-16
+          ],
+          "message": "The solution converged."
+        },
+        {
+          "seed_multiplier": [
+            1.003,
+            0.997
+          ],
+          "success_flag": true,
+          "converged_residual": true,
+          "coordinate_scaled": [
+            1.5773234074363476,
+            1.1057660816038837
+          ],
+          "residual_scaled": [
+            3.0531133177191805e-15,
+            -2.7755575615628914e-16
+          ],
+          "message": "The solution converged."
+        },
+        {
+          "seed_multiplier": [
+            0.99,
+            1.01
+          ],
+          "success_flag": true,
+          "converged_residual": true,
+          "coordinate_scaled": [
+            1.5773234074363458,
+            1.1057660816038843
+          ],
+          "residual_scaled": [
+            0.0,
+            8.049116928532385e-15
+          ],
+          "message": "The solution converged."
+        },
+        {
+          "seed_multiplier": [
+            1.01,
+            0.99
+          ],
+          "success_flag": true,
+          "converged_residual": true,
+          "coordinate_scaled": [
+            1.5773234074363478,
+            1.1057660816038835
+          ],
+          "residual_scaled": [
+            2.4980018054066022e-15,
+            -8.049116928532385e-15
+          ],
+          "message": "The solution converged."
+        }
+      ],
+      "local_cluster_count": 1,
+      "jacobian_probes": [
+        {
+          "step_scaled": 0.0001,
+          "matrix": [
+            [
+              -1.171156200900636,
+              -2.8156660138528578
+            ],
+            [
+              -0.9761173984879079,
+              10.587870601760917
+            ]
+          ],
+          "condition_2_scaled": 7.9513132727719755,
+          "determinant_scaled": -15.148470894038713,
+          "newton_correction_scaled": [
+            3.866085767039967e-09,
+            5.2227798511789234e-09
+          ]
+        },
+        {
+          "step_scaled": 1e-05,
+          "matrix": [
+            [
+              -1.1711562008520637,
+              -2.8156659040434735
+            ],
+            [
+              -0.9761173986044812,
+              10.587867977085441
+            ]
+          ],
+          "condition_2_scaled": 7.951311226857098,
+          "determinant_scaled": -15.148467712760864,
+          "newton_correction_scaled": [
+            3.866083619993371e-09,
+            5.222780947979845e-09
+          ]
+        },
+        {
+          "step_scaled": 1e-06,
+          "matrix": [
+            [
+              -1.1711562017402422,
+              -2.815665902655695
+            ],
+            [
+              -0.9761174010747276,
+              10.587867949607421
+            ]
+          ],
+          "condition_2_scaled": 7.951311197073173,
+          "determinant_scaled": -15.148467695584479,
+          "newton_correction_scaled": [
+            3.866083594209521e-09,
+            5.222780960059121e-09
+          ]
+        }
+      ],
+      "json_binary64_roundtrip_exact": true,
+      "hypothetical_14g_absolute_differences": {
+        "mdot_kg_s": 3.497202527569243e-15,
+        "Pt6_core_Pa": -2.9103830456733704e-10
+      },
+      "best_local_coordinates": {
+        "mdot_kg_s": 0.1577323407436348,
+        "Pt6_core_Pa": 110576.6081603884
+      },
+      "best_minus_saved": {
+        "mdot_kg_s": 3.8660830092851484e-10,
+        "Pt6_core_Pa": 0.0005222781037446111
+      },
+      "best_vs_saved_strict_gate": "PASS",
+      "Newton_prediction_relative_disagreement": 9.243226258097614e-08
+    },
+    {
+      "case_id": "C5A_0017",
+      "variant": "performance_candidate",
+      "mode": "cold_external_drive",
+      "N_rpm": 45000.0,
+      "TIT_K": 398.58622911783823,
+      "saved_coordinates": {
+        "mdot_kg_s": 0.262797044688282,
+        "Pt6_core_Pa": 126355.89117127185
+      },
+      "saved_equation_residual_scaled": [
+        -1.0543407258367665e-08,
+        -9.81820585943538e-08
+      ],
+      "historical_coordinate_gate": "FAIL",
+      "local_solutions": [
+        {
+          "seed_multiplier": [
+            1.0,
+            1.0
+          ],
+          "success_flag": true,
+          "converged_residual": true,
+          "coordinate_scaled": [
+            2.627970426614685,
+            1.2635589263672926
+          ],
+          "residual_scaled": [
+            0.0,
+            -2.220446049250313e-15
+          ],
+          "message": "The solution converged."
+        },
+        {
+          "seed_multiplier": [
+            0.997,
+            1.003
+          ],
+          "success_flag": true,
+          "converged_residual": true,
+          "coordinate_scaled": [
+            2.6279704266146857,
+            1.2635589263672933
+          ],
+          "residual_scaled": [
+            -1.1102230246251565e-15,
+            1.1102230246251565e-15
+          ],
+          "message": "The solution converged."
+        },
+        {
+          "seed_multiplier": [
+            1.003,
+            0.997
+          ],
+          "success_flag": true,
+          "converged_residual": true,
+          "coordinate_scaled": [
+            2.6279704266146844,
+            1.2635589263672935
+          ],
+          "residual_scaled": [
+            -2.220446049250313e-15,
+            1.6653345369377348e-15
+          ],
+          "message": "The solution converged."
+        },
+        {
+          "seed_multiplier": [
+            0.99,
+            1.01
+          ],
+          "success_flag": true,
+          "converged_residual": true,
+          "coordinate_scaled": [
+            2.627970426614686,
+            1.263558926367293
+          ],
+          "residual_scaled": [
+            -2.220446049250313e-15,
+            5.551115123125783e-16
+          ],
+          "message": "The solution converged."
+        },
+        {
+          "seed_multiplier": [
+            1.01,
+            0.99
+          ],
+          "success_flag": true,
+          "converged_residual": true,
+          "coordinate_scaled": [
+            2.6279704266146866,
+            1.2635589263672933
+          ],
+          "residual_scaled": [
+            -2.220446049250313e-15,
+            0.0
+          ],
+          "message": "The solution converged."
+        }
+      ],
+      "local_cluster_count": 1,
+      "jacobian_probes": [
+        {
+          "step_scaled": 0.0001,
+          "matrix": [
+            [
+              -1.1741686653576888,
+              -0.9044822632225946
+            ],
+            [
+              -0.9739846629663873,
+              5.352677378842041
+            ]
+          ],
+          "condition_2_scaled": 4.199056758998646,
+          "determinant_scaled": -7.165897906309184,
+          "newton_correction_scaled": [
+            -2.026813526957769e-08,
+            1.4654573803554444e-08
+          ]
+        },
+        {
+          "step_scaled": 1e-05,
+          "matrix": [
+            [
+              -1.174168665268871,
+              -0.9044822561199427
+            ],
+            [
+              -0.9739846630330006,
+              5.352677239917059
+            ]
+          ],
+          "condition_2_scaled": 4.199056648956645,
+          "determinant_scaled": -7.165897735854787,
+          "newton_correction_scaled": [
+            -2.026813544997339e-08,
+            1.4654574150826202e-08
+          ]
+        },
+        {
+          "step_scaled": 1e-06,
+          "matrix": [
+            [
+              -1.1741686659072492,
+              -0.9044822560366761
+            ],
+            [
+              -0.9739846631995341,
+              5.352677239223169
+            ]
+          ],
+          "condition_2_scaled": 4.199056646351296,
+          "determinant_scaled": -7.1658977385266045,
+          "newton_correction_scaled": [
+            -2.0268135440254582e-08,
+            1.4654574153863802e-08
+          ]
+        }
+      ],
+      "json_binary64_roundtrip_exact": true,
+      "hypothetical_14g_absolute_differences": {
+        "mdot_kg_s": -1.9984014443252818e-15,
+        "Pt6_core_Pa": -1.8480932340025902e-09
+      },
+      "best_local_coordinates": {
+        "mdot_kg_s": 0.2627970426614686,
+        "Pt6_core_Pa": 126355.89263672933
+      },
+      "best_minus_saved": {
+        "mdot_kg_s": -2.0268134393042203e-09,
+        "Pt6_core_Pa": 0.0014654574770247564
+      },
+      "best_vs_saved_strict_gate": "FAIL",
+      "Newton_prediction_relative_disagreement": 5.0615731980844266e-08
+    },
+    {
+      "case_id": "C5A_0018",
+      "variant": "performance_candidate",
+      "mode": "hot_conditional",
+      "N_rpm": 45000.0,
+      "TIT_K": 850.0,
+      "saved_coordinates": {
+        "mdot_kg_s": 0.17484962334096413,
+        "Pt6_core_Pa": 126075.96824791245
+      },
+      "saved_equation_residual_scaled": [
+        -8.904812165422271e-09,
+        3.5122557640043794e-09
+      ],
+      "historical_coordinate_gate": "PASS",
+      "local_solutions": [
+        {
+          "seed_multiplier": [
+            1.0,
+            1.0
+          ],
+          "success_flag": true,
+          "converged_residual": true,
+          "coordinate_scaled": [
+            1.7484962248295672,
+            1.2607596791861202
+          ],
+          "residual_scaled": [
+            0.0,
+            8.326672684688674e-16
+          ],
+          "message": "The solution converged."
+        },
+        {
+          "seed_multiplier": [
+            0.997,
+            1.003
+          ],
+          "success_flag": true,
+          "converged_residual": true,
+          "coordinate_scaled": [
+            1.7484962248295677,
+            1.2607596791861202
+          ],
+          "residual_scaled": [
+            -2.7755575615628914e-16,
+            1.1102230246251565e-15
+          ],
+          "message": "The solution converged."
+        },
+        {
+          "seed_multiplier": [
+            1.003,
+            0.997
+          ],
+          "success_flag": true,
+          "converged_residual": true,
+          "coordinate_scaled": [
+            1.748496224829567,
+            1.2607596791861204
+          ],
+          "residual_scaled": [
+            -8.326672684688674e-16,
+            1.1102230246251565e-15
+          ],
+          "message": "The solution converged."
+        },
+        {
+          "seed_multiplier": [
+            0.99,
+            1.01
+          ],
+          "success_flag": true,
+          "converged_residual": true,
+          "coordinate_scaled": [
+            1.7484962248295672,
+            1.26075967918612
+          ],
+          "residual_scaled": [
+            -2.7755575615628914e-16,
+            -1.942890293094024e-15
+          ],
+          "message": "The solution converged."
+        },
+        {
+          "seed_multiplier": [
+            1.01,
+            0.99
+          ],
+          "success_flag": true,
+          "converged_residual": true,
+          "coordinate_scaled": [
+            1.7484962248295675,
+            1.2607596791861198
+          ],
+          "residual_scaled": [
+            -8.326672684688674e-16,
+            -1.942890293094024e-15
+          ],
+          "message": "The solution converged."
+        }
+      ],
+      "local_cluster_count": 1,
+      "jacobian_probes": [
+        {
+          "step_scaled": 0.0001,
+          "matrix": [
+            [
+              -0.8149994967523999,
+              -0.5806420039236593
+            ],
+            [
+              -0.9841008853650468,
+              3.630700787296548
+            ]
+          ],
+          "condition_2_scaled": 4.044528065356096,
+          "determinant_scaled": -3.530429624646637,
+          "newton_correction_scaled": [
+            -8.580073400458868e-09,
+            -3.2930043796849254e-09
+          ]
+        },
+        {
+          "step_scaled": 1e-05,
+          "matrix": [
+            [
+              -0.8149994974310236,
+              -0.5806419988707567
+            ],
+            [
+              -0.9841008854066801,
+              3.6307006893443456
+            ]
+          ],
+          "condition_2_scaled": 4.044527955940394,
+          "determinant_scaled": -3.5304295423311287,
+          "newton_correction_scaled": [
+            -8.580073358473674e-09,
+            -3.2930044572447694e-09
+          ]
+        },
+        {
+          "step_scaled": 1e-06,
+          "matrix": [
+            [
+              -0.8149994978889907,
+              -0.5806419986487121
+            ],
+            [
+              -0.984100885087491,
+              3.630700687595745
+            ]
+          ],
+          "condition_2_scaled": 4.044527952282788,
+          "determinant_scaled": -3.530429542164913,
+          "newton_correction_scaled": [
+            -8.58007335468803e-09,
+            -3.2930044570503253e-09
+          ]
+        }
+      ],
+      "json_binary64_roundtrip_exact": true,
+      "hypothetical_14g_absolute_differences": {
+        "mdot_kg_s": -4.135580766728708e-15,
+        "Pt6_core_Pa": -2.444721758365631e-09
+      },
+      "best_local_coordinates": {
+        "mdot_kg_s": 0.17484962248295674,
+        "Pt6_core_Pa": 126075.96791861202
+      },
+      "best_minus_saved": {
+        "mdot_kg_s": -8.580073873609706e-10,
+        "Pt6_core_Pa": -0.0003293004265287891
+      },
+      "best_vs_saved_strict_gate": "PASS",
+      "Newton_prediction_relative_disagreement": 7.02973969451348e-08
+    },
+    {
+      "case_id": "C5A_0019",
+      "variant": "performance_candidate",
+      "mode": "hot_conditional",
+      "N_rpm": 45000.0,
+      "TIT_K": 1000.0,
+      "saved_coordinates": {
+        "mdot_kg_s": 0.15746601060641346,
+        "Pt6_core_Pa": 125228.66824386001
+      },
+      "saved_equation_residual_scaled": [
+        5.2064777489313485e-09,
+        6.866442886499513e-08
+      ],
+      "historical_coordinate_gate": "FAIL",
+      "local_solutions": [
+        {
+          "seed_multiplier": [
+            1.0,
+            1.0
+          ],
+          "success_flag": false,
+          "converged_residual": true,
+          "coordinate_scaled": [
+            1.5746601240445544,
+            1.252286667529026
+          ],
+          "residual_scaled": [
+            0.0,
+            8.326672684688674e-16
+          ],
+          "message": "The iteration is not making good progress, as measured by the \n improvement from the last ten iterations."
+        },
+        {
+          "seed_multiplier": [
+            0.997,
+            1.003
+          ],
+          "success_flag": true,
+          "converged_residual": true,
+          "coordinate_scaled": [
+            1.5746601240445526,
+            1.2522866675290256
+          ],
+          "residual_scaled": [
+            1.1102230246251565e-15,
+            5.551115123125783e-16
+          ],
+          "message": "The solution converged."
+        },
+        {
+          "seed_multiplier": [
+            1.003,
+            0.997
+          ],
+          "success_flag": true,
+          "converged_residual": true,
+          "coordinate_scaled": [
+            1.574660124044554,
+            1.2522866675290258
+          ],
+          "residual_scaled": [
+            -5.551115123125783e-16,
+            -8.326672684688674e-16
+          ],
+          "message": "The solution converged."
+        },
+        {
+          "seed_multiplier": [
+            0.99,
+            1.01
+          ],
+          "success_flag": true,
+          "converged_residual": true,
+          "coordinate_scaled": [
+            1.5746601240445544,
+            1.2522866675290258
+          ],
+          "residual_scaled": [
+            -2.7755575615628914e-16,
+            -1.3877787807814457e-15
+          ],
+          "message": "The solution converged."
+        },
+        {
+          "seed_multiplier": [
+            1.01,
+            0.99
+          ],
+          "success_flag": true,
+          "converged_residual": true,
+          "coordinate_scaled": [
+            1.5746601240445528,
+            1.2522866675290256
+          ],
+          "residual_scaled": [
+            8.326672684688674e-16,
+            2.7755575615628914e-16
+          ],
+          "message": "The solution converged."
+        }
+      ],
+      "local_cluster_count": 1,
+      "jacobian_probes": [
+        {
+          "step_scaled": 0.0001,
+          "matrix": [
+            [
+              -0.7559726040759496,
+              -0.562472519377577
+            ],
+            [
+              -0.9853534851750334,
+              3.417090302211545
+            ]
+          ],
+          "condition_2_scaled": 4.068289237441094,
+          "determinant_scaled": -3.1374609114094123,
+          "newton_correction_scaled": [
+            1.798041808735329e-08,
+            -1.490957414989711e-08
+          ]
+        },
+        {
+          "step_scaled": 1e-05,
+          "matrix": [
+            [
+              -0.7559726051958869,
+              -0.5624725144121046
+            ],
+            [
+              -0.98535348520834,
+              3.4170902032115698
+            ]
+          ],
+          "condition_2_scaled": 4.068289117687515,
+          "determinant_scaled": -3.137460835521059,
+          "newton_correction_scaled": [
+            1.798041824930331e-08,
+            -1.490957453498223e-08
+          ]
+        },
+        {
+          "step_scaled": 1e-06,
+          "matrix": [
+            [
+              -0.7559726057648763,
+              -0.5624725139818931
+            ],
+            [
+              -0.9853534849169066,
+              3.417090202045836
+            ]
+          ],
+          "condition_2_scaled": 4.068289114222375,
+          "determinant_scaled": -3.137460835996251,
+          "newton_correction_scaled": [
+            1.7980418235230228e-08,
+            -1.490957454566022e-08
+          ]
+        }
+      ],
+      "json_binary64_roundtrip_exact": true,
+      "hypothetical_14g_absolute_differences": {
+        "mdot_kg_s": -3.469446951953614e-15,
+        "Pt6_core_Pa": -1.4551915228366852e-11
+      },
+      "best_local_coordinates": {
+        "mdot_kg_s": 0.15746601240445546,
+        "Pt6_core_Pa": 125228.6667529026
+      },
+      "best_minus_saved": {
+        "mdot_kg_s": 1.7980419930729852e-09,
+        "Pt6_core_Pa": -0.0014909574092598632
+      },
+      "best_vs_saved_strict_gate": "FAIL",
+      "Newton_prediction_relative_disagreement": 7.147255577580004e-08
+    },
+    {
+      "case_id": "C5A_0020",
+      "variant": "performance_candidate",
+      "mode": "cold_external_drive",
+      "N_rpm": 48000.0,
+      "TIT_K": 414.0262370270454,
+      "saved_coordinates": {
+        "mdot_kg_s": 0.28695086147247073,
+        "Pt6_core_Pa": 131716.60318966134
+      },
+      "saved_equation_residual_scaled": [
+        -5.0358692216256884e-08,
+        1.0919525783581463e-07
+      ],
+      "historical_coordinate_gate": "FAIL",
+      "local_solutions": [
+        {
+          "seed_multiplier": [
+            1.0,
+            1.0
+          ],
+          "success_flag": false,
+          "converged_residual": true,
+          "coordinate_scaled": [
+            2.8695085884548868,
+            1.3171660031883958
+          ],
+          "residual_scaled": [
+            0.0,
+            -1.6653345369377348e-15
+          ],
+          "message": "The iteration is not making good progress, as measured by the \n improvement from the last ten iterations."
+        },
+        {
+          "seed_multiplier": [
+            0.997,
+            1.003
+          ],
+          "success_flag": true,
+          "converged_residual": true,
+          "coordinate_scaled": [
+            2.8695085884548854,
+            1.3171660031883958
+          ],
+          "residual_scaled": [
+            1.6653345369377348e-15,
+            0.0
+          ],
+          "message": "The solution converged."
+        },
+        {
+          "seed_multiplier": [
+            1.003,
+            0.997
+          ],
+          "success_flag": true,
+          "converged_residual": true,
+          "coordinate_scaled": [
+            2.869508588454889,
+            1.3171660031883963
+          ],
+          "residual_scaled": [
+            -2.7755575615628914e-15,
+            -1.1102230246251565e-15
+          ],
+          "message": "The solution converged."
+        },
+        {
+          "seed_multiplier": [
+            0.99,
+            1.01
+          ],
+          "success_flag": true,
+          "converged_residual": true,
+          "coordinate_scaled": [
+            2.8695085884548877,
+            1.317166003188396
+          ],
+          "residual_scaled": [
+            0.0,
+            -2.7755575615628914e-15
+          ],
+          "message": "The solution converged."
+        },
+        {
+          "seed_multiplier": [
+            1.01,
+            0.99
+          ],
+          "success_flag": true,
+          "converged_residual": true,
+          "coordinate_scaled": [
+            2.8695085884548868,
+            1.3171660031883963
+          ],
+          "residual_scaled": [
+            1.1102230246251565e-15,
+            1.6653345369377348e-15
+          ],
+          "message": "The solution converged."
+        }
+      ],
+      "local_cluster_count": 1,
+      "jacobian_probes": [
+        {
+          "step_scaled": 0.0001,
+          "matrix": [
+            [
+              -1.1804831099582191,
+              -0.6739400063737744
+            ],
+            [
+              -0.9737938128973056,
+              4.694706225125134
+            ]
+          ],
+          "condition_2_scaled": 3.739536919266564,
+          "determinant_scaled": -6.198300013446682,
+          "newton_correction_scaled": [
+            -2.626981796972155e-08,
+            -2.870821678241977e-08
+          ]
+        },
+        {
+          "step_scaled": 1e-05,
+          "matrix": [
+            [
+              -1.180483109708419,
+              -0.6739400021660291
+            ],
+            [
+              -0.9737938130860434,
+              4.694706143199001
+            ]
+          ],
+          "condition_2_scaled": 3.739536855496204,
+          "determinant_scaled": -6.198299911591248,
+          "newton_correction_scaled": [
+            -2.6269817809919124e-08,
+            -2.8708217251308896e-08
+          ]
+        },
+        {
+          "step_scaled": 1e-06,
+          "matrix": [
+            [
+              -1.1804831109851754,
+              -0.673940001583162
+            ],
+            [
+              -0.9737938128084878,
+              4.694706142449601
+            ]
+          ],
+          "condition_2_scaled": 3.7395368515349463,
+          "determinant_scaled": -6.198299915945943,
+          "newton_correction_scaled": [
+            -2.62698177956427e-08,
+            -2.870821725137713e-08
+          ]
+        }
+      ],
+      "json_binary64_roundtrip_exact": true,
+      "hypothetical_14g_absolute_differences": {
+        "mdot_kg_s": -7.216449660063518e-16,
+        "Pt6_core_Pa": -1.3387762010097504e-09
+      },
+      "best_local_coordinates": {
+        "mdot_kg_s": 0.2869508588454887,
+        "Pt6_core_Pa": 131716.60031883957
+      },
+      "best_minus_saved": {
+        "mdot_kg_s": -2.626982020803581e-09,
+        "Pt6_core_Pa": -0.0028708217723760754
+      },
+      "best_vs_saved_strict_gate": "FAIL",
+      "Newton_prediction_relative_disagreement": 7.105928197730386e-08
+    },
+    {
+      "case_id": "C5A_0021",
+      "variant": "performance_candidate",
+      "mode": "hot_conditional",
+      "N_rpm": 48000.0,
+      "TIT_K": 850.0,
+      "saved_coordinates": {
+        "mdot_kg_s": 0.19516158608718642,
+        "Pt6_core_Pa": 131604.05350200232
+      },
+      "saved_equation_residual_scaled": [
+        2.5628624222839846e-09,
+        7.553407649352195e-08
+      ],
+      "historical_coordinate_gate": "FAIL",
+      "local_solutions": [
+        {
+          "seed_multiplier": [
+            1.0,
+            1.0
+          ],
+          "success_flag": true,
+          "converged_residual": true,
+          "coordinate_scaled": [
+            1.9516158739329896,
+            1.3160405155612096
+          ],
+          "residual_scaled": [
+            5.551115123125783e-16,
+            -5.551115123125783e-16
+          ],
+          "message": "The solution converged."
+        },
+        {
+          "seed_multiplier": [
+            0.997,
+            1.003
+          ],
+          "success_flag": true,
+          "converged_residual": true,
+          "coordinate_scaled": [
+            1.9516158739329896,
+            1.3160405155612105
+          ],
+          "residual_scaled": [
+            -2.7755575615628914e-16,
+            1.6653345369377348e-15
+          ],
+          "message": "The solution converged."
+        },
+        {
+          "seed_multiplier": [
+            1.003,
+            0.997
+          ],
+          "success_flag": true,
+          "converged_residual": true,
+          "coordinate_scaled": [
+            1.9516158739329894,
+            1.31604051556121
+          ],
+          "residual_scaled": [
+            -1.1102230246251565e-15,
+            -5.551115123125783e-16
+          ],
+          "message": "The solution converged."
+        },
+        {
+          "seed_multiplier": [
+            0.99,
+            1.01
+          ],
+          "success_flag": true,
+          "converged_residual": true,
+          "coordinate_scaled": [
+            1.9516158739329887,
+            1.3160405155612096
+          ],
+          "residual_scaled": [
+            -1.3877787807814457e-15,
+            0.0
+          ],
+          "message": "The solution converged."
+        },
+        {
+          "seed_multiplier": [
+            1.01,
+            0.99
+          ],
+          "success_flag": true,
+          "converged_residual": true,
+          "coordinate_scaled": [
+            1.9516158739329887,
+            1.3160405155612098
+          ],
+          "residual_scaled": [
+            -8.326672684688674e-16,
+            0.0
+          ],
+          "message": "The solution converged."
+        }
+      ],
+      "local_cluster_count": 1,
+      "jacobian_probes": [
+        {
+          "step_scaled": 0.0001,
+          "matrix": [
+            [
+              -0.8281503880033791,
+              -0.42416325948396727
+            ],
+            [
+              -0.9836127947859818,
+              3.221521514532033
+            ]
+          ],
+          "condition_2_scaled": 3.6869517106678535,
+          "determinant_scaled": -3.085116701327493,
+          "newton_correction_scaled": [
+            1.3061125532929945e-08,
+            -1.9458813489914644e-08
+          ]
+        },
+        {
+          "step_scaled": 1e-05,
+          "matrix": [
+            [
+              -0.8281503885848583,
+              -0.42416325653216175
+            ],
+            [
+              -0.9836127949358618,
+              3.2215214569863977
+            ]
+          ],
+          "condition_2_scaled": 3.6869516478455386,
+          "determinant_scaled": -3.0851166527044405,
+          "newton_correction_scaled": [
+            1.3061125618705734e-08,
+            -1.9458813810707796e-08
+          ]
+        },
+        {
+          "step_scaled": 1e-06,
+          "matrix": [
+            [
+              -0.8281503885432251,
+              -0.42416325535254984
+            ],
+            [
+              -0.983612794408506,
+              3.2215214548769744
+            ]
+          ],
+          "condition_2_scaled": 3.6869516468747414,
+          "determinant_scaled": -3.085116649439432,
+          "newton_correction_scaled": [
+            1.3061125601895232e-08,
+            -1.9458813830720005e-08
+          ]
+        }
+      ],
+      "json_binary64_roundtrip_exact": true,
+      "hypothetical_14g_absolute_differences": {
+        "mdot_kg_s": 3.58046925441613e-15,
+        "Pt6_core_Pa": -2.3283064365386963e-09
+      },
+      "best_local_coordinates": {
+        "mdot_kg_s": 0.19516158739329897,
+        "Pt6_core_Pa": 131604.05155612095
+      },
+      "best_minus_saved": {
+        "mdot_kg_s": 1.3061125514468586e-09,
+        "Pt6_core_Pa": -0.001945881376741454
+      },
+      "best_vs_saved_strict_gate": "FAIL",
+      "Newton_prediction_relative_disagreement": 7.751007208392103e-09
+    },
+    {
+      "case_id": "C5A_0022",
+      "variant": "performance_candidate",
+      "mode": "hot_conditional",
+      "N_rpm": 48000.0,
+      "TIT_K": 1000.0,
+      "saved_coordinates": {
+        "mdot_kg_s": 0.1759220829619679,
+        "Pt6_core_Pa": 130594.00692561427
+      },
+      "saved_equation_residual_scaled": [
+        3.315935470649123e-08,
+        -3.540234577714685e-08
+      ],
+      "historical_coordinate_gate": "FAIL",
+      "local_solutions": [
+        {
+          "seed_multiplier": [
+            1.0,
+            1.0
+          ],
+          "success_flag": true,
+          "converged_residual": true,
+          "coordinate_scaled": [
+            1.7592208609818478,
+            1.305940091125724
+          ],
+          "residual_scaled": [
+            0.0,
+            0.0
+          ],
+          "message": "The solution converged."
+        },
+        {
+          "seed_multiplier": [
+            0.997,
+            1.003
+          ],
+          "success_flag": true,
+          "converged_residual": true,
+          "coordinate_scaled": [
+            1.7592208609818503,
+            1.3059400911257248
+          ],
+          "residual_scaled": [
+            -2.7755575615628914e-15,
+            1.3877787807814457e-15
+          ],
+          "message": "The solution converged."
+        },
+        {
+          "seed_multiplier": [
+            1.003,
+            0.997
+          ],
+          "success_flag": true,
+          "converged_residual": true,
+          "coordinate_scaled": [
+            1.759220860981848,
+            1.3059400911257242
+          ],
+          "residual_scaled": [
+            -2.7755575615628914e-16,
+            2.220446049250313e-15
+          ],
+          "message": "The solution converged."
+        },
+        {
+          "seed_multiplier": [
+            0.99,
+            1.01
+          ],
+          "success_flag": true,
+          "converged_residual": true,
+          "coordinate_scaled": [
+            1.7592208609818487,
+            1.3059400911257237
+          ],
+          "residual_scaled": [
+            -5.551115123125783e-16,
+            -8.326672684688674e-16
+          ],
+          "message": "The solution converged."
+        },
+        {
+          "seed_multiplier": [
+            1.01,
+            0.99
+          ],
+          "success_flag": true,
+          "converged_residual": true,
+          "coordinate_scaled": [
+            1.7592208609818485,
+            1.3059400911257242
+          ],
+          "residual_scaled": [
+            -5.551115123125783e-16,
+            1.942890293094024e-15
+          ],
+          "message": "The solution converged."
+        }
+      ],
+      "local_cluster_count": 1,
+      "jacobian_probes": [
+        {
+          "step_scaled": 0.0001,
+          "matrix": [
+            [
+              -0.7687454451899001,
+              -0.41380891924458485
+            ],
+            [
+              -0.9844911481801666,
+              3.0306079135303254
+            ]
+          ],
+          "condition_2_scaled": 3.7192102640418434,
+          "determinant_scaled": -2.7371572477171995,
+          "newton_correction_scaled": [
+            3.136217197893206e-08,
+            2.186958140715167e-08
+          ]
+        },
+        {
+          "step_scaled": 1e-05,
+          "matrix": [
+            [
+              -0.7687454460780784,
+              -0.4138089162164515
+            ],
+            [
+              -0.984491148214861,
+              3.030607855503131
+            ]
+          ],
+          "condition_2_scaled": 3.7192101956013612,
+          "determinant_scaled": -2.7371572028339646,
+          "newton_correction_scaled": [
+            3.1362171829395304e-08,
+            2.1869581777671708e-08
+          ]
+        },
+        {
+          "step_scaled": 1e-06,
+          "matrix": [
+            [
+              -0.7687454456339893,
+              -0.4138089161609404
+            ],
+            [
+              -0.9844911470768825,
+              3.0306078538377967
+            ]
+          ],
+          "condition_2_scaled": 3.719210195406679,
+          "determinant_scaled": -2.7371571996823305,
+          "newton_correction_scaled": [
+            3.136217184604977e-08,
+            2.1869581783323002e-08
+          ]
+        }
+      ],
+      "json_binary64_roundtrip_exact": true,
+      "hypothetical_14g_absolute_differences": {
+        "mdot_kg_s": 2.1094237467877974e-15,
+        "Pt6_core_Pa": -4.2782630771398544e-09
+      },
+      "best_local_coordinates": {
+        "mdot_kg_s": 0.1759220860981848,
+        "Pt6_core_Pa": 130594.0091125724
+      },
+      "best_minus_saved": {
+        "mdot_kg_s": 3.1362168972925986e-09,
+        "Pt6_core_Pa": 0.002186958125093952
+      },
+      "best_vs_saved_strict_gate": "FAIL",
+      "Newton_prediction_relative_disagreement": 7.925328580447616e-08
+    },
+    {
+      "case_id": "C5A_0023",
+      "variant": "performance_candidate",
+      "mode": "hot_conditional",
+      "N_rpm": 48000.0,
+      "TIT_K": 1100.0,
+      "saved_coordinates": {
+        "mdot_kg_s": 0.16490529128800147,
+        "Pt6_core_Pa": 129836.65212536107
+      },
+      "saved_equation_residual_scaled": [
+        -1.609673033753367e-08,
+        -1.2342191990644125e-08
+      ],
+      "historical_coordinate_gate": "FAIL",
+      "local_solutions": [
+        {
+          "seed_multiplier": [
+            1.0,
+            1.0
+          ],
+          "success_flag": true,
+          "converged_residual": true,
+          "coordinate_scaled": [
+            1.6490528924527854,
+            1.2983665185999331
+          ],
+          "residual_scaled": [
+            -5.551115123125783e-16,
+            8.326672684688674e-16
+          ],
+          "message": "The solution converged."
+        },
+        {
+          "seed_multiplier": [
+            0.997,
+            1.003
+          ],
+          "success_flag": true,
+          "converged_residual": true,
+          "coordinate_scaled": [
+            1.6490528924527876,
+            1.2983665185999334
+          ],
+          "residual_scaled": [
+            -1.6653345369377348e-15,
+            5.551115123125783e-16
+          ],
+          "message": "The solution converged."
+        },
+        {
+          "seed_multiplier": [
+            1.003,
+            0.997
+          ],
+          "success_flag": true,
+          "converged_residual": true,
+          "coordinate_scaled": [
+            1.649052892452785,
+            1.298366518599933
+          ],
+          "residual_scaled": [
+            5.551115123125783e-16,
+            1.3877787807814457e-15
+          ],
+          "message": "The solution converged."
+        },
+        {
+          "seed_multiplier": [
+            0.99,
+            1.01
+          ],
+          "success_flag": true,
+          "converged_residual": true,
+          "coordinate_scaled": [
+            1.6490528924527859,
+            1.2983665185999331
+          ],
+          "residual_scaled": [
+            2.7755575615628914e-16,
+            5.551115123125783e-16
+          ],
+          "message": "The solution converged."
+        },
+        {
+          "seed_multiplier": [
+            1.01,
+            0.99
+          ],
+          "success_flag": true,
+          "converged_residual": true,
+          "coordinate_scaled": [
+            1.649052892452783,
+            1.2983665185999325
+          ],
+          "residual_scaled": [
+            1.1102230246251565e-15,
+            1.6653345369377348e-15
+          ],
+          "message": "The solution converged."
+        }
+      ],
+      "local_cluster_count": 1,
+      "jacobian_probes": [
+        {
+          "step_scaled": 0.0001,
+          "matrix": [
+            [
+              -0.7345178925338702,
+              -0.41171723893645984
+            ],
+            [
+              -0.9854738444586841,
+              2.934910348711961
+            ]
+          ],
+          "condition_2_scaled": 3.7522151399002124,
+          "determinant_scaled": -2.5614807343963837,
+          "newton_correction_scaled": [
+            -2.0427229045388567e-08,
+            -2.6536783148320293e-09
+          ]
+        },
+        {
+          "step_scaled": 1e-05,
+          "matrix": [
+            [
+              -0.7345178936191131,
+              -0.41171723584587644
+            ],
+            [
+              -0.9854738445141952,
+              2.934910289534298
+            ]
+          ],
+          "condition_2_scaled": 3.752215066704124,
+          "determinant_scaled": -2.5614806910915875,
+          "newton_correction_scaled": [
+            -2.0427229003961558e-08,
+            -2.653678354815258e-09
+          ]
+        },
+        {
+          "step_scaled": 1e-06,
+          "matrix": [
+            [
+              -0.7345178937301355,
+              -0.4117172362760879
+            ],
+            [
+              -0.9854738448888956,
+              2.934910288687753
+            ]
+          ],
+          "condition_2_scaled": 3.7522150646669408,
+          "determinant_scaled": -2.5614806913738586,
+          "newton_correction_scaled": [
+            -2.0427228998463623e-08,
+            -2.6536783563425527e-09
+          ]
+        }
+      ],
+      "json_binary64_roundtrip_exact": true,
+      "hypothetical_14g_absolute_differences": {
+        "mdot_kg_s": -1.4710455076283324e-15,
+        "Pt6_core_Pa": -1.076841726899147e-09
+      },
+      "best_local_coordinates": {
+        "mdot_kg_s": 0.16490528924527859,
+        "Pt6_core_Pa": 129836.65185999332
+      },
+      "best_minus_saved": {
+        "mdot_kg_s": -2.0427228797359476e-09,
+        "Pt6_core_Pa": -0.0002653677511261776
+      },
+      "best_vs_saved_strict_gate": "FAIL",
+      "Newton_prediction_relative_disagreement": 4.270496603793416e-08
+    },
+    {
+      "case_id": "C5A_0024",
+      "variant": "performance_candidate",
+      "mode": "cold_external_drive",
+      "N_rpm": 52000.0,
+      "TIT_K": 436.23177146522306,
+      "saved_coordinates": {
+        "mdot_kg_s": 0.32159903981213844,
+        "Pt6_core_Pa": 140750.39132901252
+      },
+      "saved_equation_residual_scaled": [
+        1.2919465497418514e-09,
+        5.616031917288211e-08
+      ],
+      "historical_coordinate_gate": "PASS",
+      "local_solutions": [
+        {
+          "seed_multiplier": [
+            1.0,
+            1.0
+          ],
+          "success_flag": true,
+          "converged_residual": true,
+          "coordinate_scaled": [
+            3.2159904037700686,
+            1.4075039004037753
+          ],
+          "residual_scaled": [
+            -5.551115123125783e-16,
+            5.551115123125783e-16
+          ],
+          "message": "The solution converged."
+        },
+        {
+          "seed_multiplier": [
+            0.997,
+            1.003
+          ],
+          "success_flag": true,
+          "converged_residual": true,
+          "coordinate_scaled": [
+            3.2159904037700673,
+            1.4075039004037753
+          ],
+          "residual_scaled": [
+            5.551115123125783e-16,
+            1.6653345369377348e-15
+          ],
+          "message": "The solution converged."
+        },
+        {
+          "seed_multiplier": [
+            1.003,
+            0.997
+          ],
+          "success_flag": true,
+          "converged_residual": true,
+          "coordinate_scaled": [
+            3.215990403770066,
+            1.407503900403775
+          ],
+          "residual_scaled": [
+            3.885780586188048e-15,
+            -5.551115123125783e-16
+          ],
+          "message": "The solution converged."
+        },
+        {
+          "seed_multiplier": [
+            0.99,
+            1.01
+          ],
+          "success_flag": true,
+          "converged_residual": true,
+          "coordinate_scaled": [
+            3.215990403770069,
+            1.4075039004037757
+          ],
+          "residual_scaled": [
+            0.0,
+            0.0
+          ],
+          "message": "The solution converged."
+        },
+        {
+          "seed_multiplier": [
+            1.01,
+            0.99
+          ],
+          "success_flag": true,
+          "converged_residual": true,
+          "coordinate_scaled": [
+            3.2159904037700677,
+            1.4075039004037755
+          ],
+          "residual_scaled": [
+            1.1102230246251565e-15,
+            1.1102230246251565e-15
+          ],
+          "message": "The solution converged."
+        }
+      ],
+      "local_cluster_count": 1,
+      "jacobian_probes": [
+        {
+          "step_scaled": 0.0001,
+          "matrix": [
+            [
+              -1.1964994234003878,
+              -0.42422396451247124
+            ],
+            [
+              -0.9738915811019488,
+              3.9312229673404975
+            ]
+          ],
+          "condition_2_scaled": 3.209008304465474,
+          "determinant_scaled": -5.116854161221655,
+          "newton_correction_scaled": [
+            5.648682234442761e-09,
+            -1.2886350003879185e-08
+          ]
+        },
+        {
+          "step_scaled": 1e-05,
+          "matrix": [
+            [
+              -1.1964994232893655,
+              -0.4242239623475363
+            ],
+            [
+              -0.9738915809909264,
+              3.9312229266619254
+            ]
+          ],
+          "condition_2_scaled": 3.2090082738005683,
+          "determinant_scaled": -5.116854109957803,
+          "newton_correction_scaled": [
+            5.648682257002566e-09,
+            -1.2886350131792218e-08
+          ]
+        },
+        {
+          "step_scaled": 1e-06,
+          "matrix": [
+            [
+              -1.196499423983255,
+              -0.42422396345775937
+            ],
+            [
+              -0.973891580435815,
+              3.9312229266341703
+            ]
+          ],
+          "condition_2_scaled": 3.2090082713846706,
+          "determinant_scaled": -5.116854113498173,
+          "newton_correction_scaled": [
+            5.64868226527253e-09,
+            -1.2886350130632086e-08
+          ]
+        }
+      ],
+      "json_binary64_roundtrip_exact": true,
+      "hypothetical_14g_absolute_differences": {
+        "mdot_kg_s": 1.5543122344752192e-15,
+        "Pt6_core_Pa": -2.5320332497358322e-09
+      },
+      "best_local_coordinates": {
+        "mdot_kg_s": 0.32159904037700693,
+        "Pt6_core_Pa": 140750.39004037756
+      },
+      "best_minus_saved": {
+        "mdot_kg_s": 5.648684853198915e-10,
+        "Pt6_core_Pa": -0.0012886349577456713
+      },
+      "best_vs_saved_strict_gate": "PASS",
+      "Newton_prediction_relative_disagreement": 1.7325967045923185e-07
+    },
+    {
+      "case_id": "C5A_0025",
+      "variant": "performance_candidate",
+      "mode": "hot_conditional",
+      "N_rpm": 52000.0,
+      "TIT_K": 850.0,
+      "saved_coordinates": {
+        "mdot_kg_s": 0.2257023452345494,
+        "Pt6_core_Pa": 141141.18938664568
+      },
+      "saved_equation_residual_scaled": [
+        -3.483756949584915e-08,
+        5.849428469373308e-08
+      ],
+      "historical_coordinate_gate": "FAIL",
+      "local_solutions": [
+        {
+          "seed_multiplier": [
+            1.0,
+            1.0
+          ],
+          "success_flag": true,
+          "converged_residual": true,
+          "coordinate_scaled": [
+            2.257023420888803,
+            1.4114118611569768
+          ],
+          "residual_scaled": [
+            2.7755575615628914e-16,
+            0.0
+          ],
+          "message": "The solution converged."
+        },
+        {
+          "seed_multiplier": [
+            0.997,
+            1.003
+          ],
+          "success_flag": true,
+          "converged_residual": true,
+          "coordinate_scaled": [
+            2.2570234208888023,
+            1.4114118611569755
+          ],
+          "residual_scaled": [
+            1.1102230246251565e-15,
+            -1.3877787807814457e-15
+          ],
+          "message": "The solution converged."
+        },
+        {
+          "seed_multiplier": [
+            1.003,
+            0.997
+          ],
+          "success_flag": true,
+          "converged_residual": true,
+          "coordinate_scaled": [
+            2.2570234208888027,
+            1.4114118611569768
+          ],
+          "residual_scaled": [
+            5.551115123125783e-16,
+            2.7755575615628914e-16
+          ],
+          "message": "The solution converged."
+        },
+        {
+          "seed_multiplier": [
+            0.99,
+            1.01
+          ],
+          "success_flag": true,
+          "converged_residual": true,
+          "coordinate_scaled": [
+            2.2570234208888036,
+            1.4114118611569766
+          ],
+          "residual_scaled": [
+            -2.7755575615628914e-16,
+            -5.551115123125783e-16
+          ],
+          "message": "The solution converged."
+        },
+        {
+          "seed_multiplier": [
+            1.01,
+            0.99
+          ],
+          "success_flag": true,
+          "converged_residual": true,
+          "coordinate_scaled": [
+            2.257023420888803,
+            1.411411861156976
+          ],
+          "residual_scaled": [
+            -5.551115123125783e-16,
+            0.0
+          ],
+          "message": "The solution converged."
+        }
+      ],
+      "local_cluster_count": 1,
+      "jacobian_probes": [
+        {
+          "step_scaled": 0.0001,
+          "matrix": [
+            [
+              -0.8476076276797695,
+              -0.2499165340882903
+            ],
+            [
+              -0.9833640905343444,
+              2.733998359563672
+            ]
+          ],
+          "condition_2_scaled": 3.294698486621499,
+          "determinant_scaled": -2.5631168088833722,
+          "newton_correction_scaled": [
+            -3.1456689245985215e-08,
+            -3.270947950371297e-08
+          ]
+        },
+        {
+          "step_scaled": 1e-05,
+          "matrix": [
+            [
+              -0.8476076279878563,
+              -0.24991653263528588
+            ],
+            [
+              -0.9833640905176909,
+              2.7339983312973932
+            ]
+          ],
+          "condition_2_scaled": 3.2946984580599326,
+          "determinant_scaled": -2.5631167843339737,
+          "newton_correction_scaled": [
+            -3.145668919624374e-08,
+            -3.2709479823807326e-08
+          ]
+        },
+        {
+          "step_scaled": 1e-06,
+          "matrix": [
+            [
+              -0.847607627557645,
+              -0.24991653232997457
+            ],
+            [
+              -0.98336409071198,
+              2.7339983305063598
+            ]
+          ],
+          "condition_2_scaled": 3.294698459231053,
+          "determinant_scaled": -2.5631167822356145,
+          "newton_correction_scaled": [
+            -3.145668921821258e-08,
+            -3.2709479843408416e-08
+          ]
+        }
+      ],
+      "json_binary64_roundtrip_exact": true,
+      "hypothetical_14g_absolute_differences": {
+        "mdot_kg_s": 5.828670879282072e-16,
+        "Pt6_core_Pa": 4.307366907596588e-09
+      },
+      "best_local_coordinates": {
+        "mdot_kg_s": 0.22570234208888032,
+        "Pt6_core_Pa": 141141.18611569767
+      },
+      "best_minus_saved": {
+        "mdot_kg_s": -3.1456690863240766e-09,
+        "Pt6_core_Pa": -0.0032709480146877468
+      },
+      "best_vs_saved_strict_gate": "FAIL",
+      "Newton_prediction_relative_disagreement": 3.036519725052982e-08
+    },
+    {
+      "case_id": "C5A_0026",
+      "variant": "performance_candidate",
+      "mode": "hot_conditional",
+      "N_rpm": 52000.0,
+      "TIT_K": 1000.0,
+      "saved_coordinates": {
+        "mdot_kg_s": 0.20372600204344649,
+        "Pt6_core_Pa": 139871.34996443815
+      },
+      "saved_equation_residual_scaled": [
+        -1.4526904124068096e-08,
+        -5.8275189396272964e-08
+      ],
+      "historical_coordinate_gate": "FAIL",
+      "local_solutions": [
+        {
+          "seed_multiplier": [
+            1.0,
+            1.0
+          ],
+          "success_flag": false,
+          "converged_residual": true,
+          "coordinate_scaled": [
+            2.037259997561932,
+            1.3987135135628022
+          ],
+          "residual_scaled": [
+            -5.551115123125783e-16,
+            5.551115123125783e-16
+          ],
+          "message": "The iteration is not making good progress, as measured by the \n improvement from the last ten iterations."
+        },
+        {
+          "seed_multiplier": [
+            0.997,
+            1.003
+          ],
+          "success_flag": true,
+          "converged_residual": true,
+          "coordinate_scaled": [
+            2.037259997561933,
+            1.3987135135628028
+          ],
+          "residual_scaled": [
+            -5.551115123125783e-16,
+            1.3877787807814457e-15
+          ],
+          "message": "The solution converged."
+        },
+        {
+          "seed_multiplier": [
+            1.003,
+            0.997
+          ],
+          "success_flag": true,
+          "converged_residual": true,
+          "coordinate_scaled": [
+            2.037259997561932,
+            1.3987135135628026
+          ],
+          "residual_scaled": [
+            5.551115123125783e-16,
+            2.4980018054066022e-15
+          ],
+          "message": "The solution converged."
+        },
+        {
+          "seed_multiplier": [
+            0.99,
+            1.01
+          ],
+          "success_flag": true,
+          "converged_residual": true,
+          "coordinate_scaled": [
+            2.037259997561932,
+            1.3987135135628022
+          ],
+          "residual_scaled": [
+            -5.551115123125783e-16,
+            5.551115123125783e-16
+          ],
+          "message": "The solution converged."
+        },
+        {
+          "seed_multiplier": [
+            1.01,
+            0.99
+          ],
+          "success_flag": true,
+          "converged_residual": true,
+          "coordinate_scaled": [
+            2.0372599975619314,
+            1.3987135135628015
+          ],
+          "residual_scaled": [
+            2.7755575615628914e-16,
+            -1.1102230246251565e-15
+          ],
+          "message": "The solution converged."
+        }
+      ],
+      "local_cluster_count": 1,
+      "jacobian_probes": [
+        {
+          "step_scaled": 0.0001,
+          "matrix": [
+            [
+              -0.785589126342523,
+              -0.24726274521907898
+            ],
+            [
+              -0.983647959963696,
+              2.570454736387784
+            ]
+          ],
+          "condition_2_scaled": 3.349123219772392,
+          "determinant_scaled": -2.2625407855716495,
+          "newton_correction_scaled": [
+            -2.2872530364561453e-08,
+            1.3918421148407671e-08
+          ]
+        },
+        {
+          "step_scaled": 1e-05,
+          "matrix": [
+            [
+              -0.7855891269448189,
+              -0.247262743738319
+            ],
+            [
+              -0.9836479600289215,
+              2.5704547079036244
+            ]
+          ],
+          "condition_2_scaled": 3.3491231882991284,
+          "determinant_scaled": -2.262540763302559,
+          "newton_correction_scaled": [
+            -2.28725303686596e-08,
+            1.3918421300494195e-08
+          ]
+        },
+        {
+          "step_scaled": 1e-06,
+          "matrix": [
+            [
+              -0.7855891268060411,
+              -0.24726274361341893
+            ],
+            [
+              -0.9836479608615889,
+              2.5704547076954576
+            ]
+          ],
+          "condition_2_scaled": 3.3491231892128397,
+          "determinant_scaled": -2.2625407628653336,
+          "newton_correction_scaled": [
+            -2.287253036852606e-08,
+            1.3918421294263196e-08
+          ]
+        }
+      ],
+      "json_binary64_roundtrip_exact": true,
+      "hypothetical_14g_absolute_differences": {
+        "mdot_kg_s": 3.524958103184872e-15,
+        "Pt6_core_Pa": 1.862645149230957e-09
+      },
+      "best_local_coordinates": {
+        "mdot_kg_s": 0.2037259997561932,
+        "Pt6_core_Pa": 139871.3513562802
+      },
+      "best_minus_saved": {
+        "mdot_kg_s": -2.287253275667922e-09,
+        "Pt6_core_Pa": 0.0013918420590925962
+      },
+      "best_vs_saved_strict_gate": "FAIL",
+      "Newton_prediction_relative_disagreement": 9.249900456910847e-08
+    },
+    {
+      "case_id": "C5A_0027",
+      "variant": "performance_candidate",
+      "mode": "hot_conditional",
+      "N_rpm": 52000.0,
+      "TIT_K": 1100.0,
+      "saved_coordinates": {
+        "mdot_kg_s": 0.19109143998901937,
+        "Pt6_core_Pa": 138889.34367153095
+      },
+      "saved_equation_residual_scaled": [
+        -2.741915222648217e-08,
+        -3.752740979079405e-08
+      ],
+      "historical_coordinate_gate": "FAIL",
+      "local_solutions": [
+        {
+          "seed_multiplier": [
+            1.0,
+            1.0
+          ],
+          "success_flag": true,
+          "converged_residual": true,
+          "coordinate_scaled": [
+            1.9109143631869174,
+            1.388893437277413
+          ],
+          "residual_scaled": [
+            0.0,
+            0.0
+          ],
+          "message": "The solution converged."
+        },
+        {
+          "seed_multiplier": [
+            0.997,
+            1.003
+          ],
+          "success_flag": true,
+          "converged_residual": true,
+          "coordinate_scaled": [
+            1.9109143631869179,
+            1.3888934372774122
+          ],
+          "residual_scaled": [
+            -2.7755575615628914e-16,
+            -1.6653345369377348e-15
+          ],
+          "message": "The solution converged."
+        },
+        {
+          "seed_multiplier": [
+            1.003,
+            0.997
+          ],
+          "success_flag": true,
+          "converged_residual": true,
+          "coordinate_scaled": [
+            1.9109143631869172,
+            1.388893437277412
+          ],
+          "residual_scaled": [
+            -2.7755575615628914e-16,
+            -1.3877787807814457e-15
+          ],
+          "message": "The solution converged."
+        },
+        {
+          "seed_multiplier": [
+            0.99,
+            1.01
+          ],
+          "success_flag": true,
+          "converged_residual": true,
+          "coordinate_scaled": [
+            1.9109143631869174,
+            1.388893437277413
+          ],
+          "residual_scaled": [
+            0.0,
+            0.0
+          ],
+          "message": "The solution converged."
+        },
+        {
+          "seed_multiplier": [
+            1.01,
+            0.99
+          ],
+          "success_flag": true,
+          "converged_residual": true,
+          "coordinate_scaled": [
+            1.9109143631869168,
+            1.3888934372774118
+          ],
+          "residual_scaled": [
+            5.551115123125783e-16,
+            -5.551115123125783e-16
+          ],
+          "message": "The solution converged."
+        }
+      ],
+      "local_cluster_count": 1,
+      "jacobian_probes": [
+        {
+          "step_scaled": 0.0001,
+          "matrix": [
+            [
+              -0.7508618258475486,
+              -0.24895025132337656
+            ],
+            [
+              -0.984331636727509,
+              2.4892478703172904
+            ]
+          ],
+          "condition_2_scaled": 3.3902552040190734,
+          "determinant_scaled": -2.1141308092424262,
+          "newton_correction_scaled": [
+            -3.670327495601622e-08,
+            5.621035561639225e-10
+          ]
+        },
+        {
+          "step_scaled": 1e-05,
+          "matrix": [
+            [
+              -0.7508618266177657,
+              -0.2489502497621254
+            ],
+            [
+              -0.9843316367968978,
+              2.4892478414917374
+            ]
+          ],
+          "condition_2_scaled": 3.390255170501793,
+          "determinant_scaled": -2.114130787996166,
+          "newton_correction_scaled": [
+            -3.670327492330557e-08,
+            5.621035745848596e-10
+          ]
+        },
+        {
+          "step_scaled": 1e-06,
+          "matrix": [
+            [
+              -0.7508618257712207,
+              -0.24895024930415843
+            ],
+            [
+              -0.9843316370328203,
+              2.4892478406313145
+            ]
+          ],
+          "condition_2_scaled": 3.3902551737516955,
+          "determinant_scaled": -2.1141307848507886,
+          "newton_correction_scaled": [
+            -3.670327495862375e-08,
+            5.621035573345512e-10
+          ]
+        }
+      ],
+      "json_binary64_roundtrip_exact": true,
+      "hypothetical_14g_absolute_differences": {
+        "mdot_kg_s": 6.38378239159465e-16,
+        "Pt6_core_Pa": -9.604264050722122e-10
+      },
+      "best_local_coordinates": {
+        "mdot_kg_s": 0.19109143631869174,
+        "Pt6_core_Pa": 138889.3437277413
+      },
+      "best_minus_saved": {
+        "mdot_kg_s": -3.6703276251603967e-09,
+        "Pt6_core_Pa": 5.621035234071314e-05
+      },
+      "best_vs_saved_strict_gate": "FAIL",
+      "Newton_prediction_relative_disagreement": 3.3925334249871565e-08
+    }
+  ],
+  "summary": {
+    "nominal_roots": 27,
+    "historical_strict_fail_count": 13,
+    "local_seed_attempts": 135,
+    "residual_qualified_local_seed_results": 128,
+    "scipy_success_flag_count": 125,
+    "excluded_or_residual_failed_local_seeds": 7,
+    "each_nominal_root_has_at_least_one_residual_qualified_seed": true,
+    "new_local_vs_saved_strict_fail_count": 13,
+    "root_cluster_counts": [
+      1
+    ],
+    "condition_2_scaled_range": [
+      3.2090082713846706,
+      825.4752780908237
+    ],
+    "all_saved_float_coordinates_JSON_roundtrip_exact": true
+  },
+  "execution": "COMPLETED",
+  "numerical": "INSUFFICIENT",
+  "model_applicability": "CONDITIONAL",
+  "experimental_validation": "NOT_AVAILABLE",
+  "interpretation": "Local simple-root conditioning/stopping diagnostic. Historical FAIL retained; no global multiplicity proof, no engine validation."
+}

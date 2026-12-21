@@ -1,0 +1,125 @@
+{
+  "finding_id": "ASTRA-R1-001",
+  "producer_assessment": "ACCEPTED_IN_OWNED_STATUS_REPORTING_SCOPE",
+  "implementation_status": "IMPLEMENTED_PENDING_REVIEWER_RECHECK",
+  "source_finding": "Shared/C6_Verification/review_log/astra_round1.json",
+  "source_finding_sha256": "09e51c4c3be558704239b2edb5829bdaadb4cfb088271b78ddb29ece5c7e3b04",
+  "recorded_utc": "2026-10-23T16:19:07.585969+00:00",
+  "before_snapshot_manifest": "Turbojet/C6_Verification/review/prior_versions/ASTRA-R1-001/snapshot_manifest.json",
+  "before_snapshot_manifest_sha256": "d40f947bd0175c782ef1904f100365ffb8e44b54930eb9d2b32f3083eafe63ef",
+  "before_nodes": {
+    "C6_T_CFD_REFINEMENT": {
+      "dependencies": [
+        "C6_T_NEGT_EXACT",
+        "C6_T_NEGT_DT_HALF",
+        "C6_T_NEGT_OUTER4"
+      ],
+      "execution": "MISSING_INPUT",
+      "numerical": "INSUFFICIENT",
+      "model_applicability": "CONDITIONAL",
+      "experimental_validation": "NOT_AVAILABLE",
+      "terminal_or_pause_reason": "No eligible CFD result; no observed order or GCI is computed."
+    },
+    "C6_T_ROTATING_TARGET": {
+      "dependencies": [
+        "C6_T_S3_S4"
+      ],
+      "execution": "MISSING_INPUT",
+      "numerical": "NOT_ASSESSED",
+      "model_applicability": "UNDETERMINED",
+      "experimental_validation": "NOT_AVAILABLE",
+      "terminal_or_pause_reason": "Actual rotating-stage target/deck and measured maps not supplied; stationary wedge is not rotor CFD."
+    },
+    "C6_T_HOT_TARGET": {
+      "dependencies": [
+        "C6_T_MATCH_EXACT",
+        "C6_T_S3_S4"
+      ],
+      "execution": "MISSING_INPUT",
+      "numerical": "NOT_ASSESSED",
+      "model_applicability": "UNDETERMINED",
+      "experimental_validation": "NOT_AVAILABLE",
+      "terminal_or_pause_reason": "Missing actual fuel/atomization/flame/metal heat input, no premixed-gas replacement or life claim."
+    },
+    "C6_T_GCL_ALE_VERIFY": {
+      "dependencies": [
+        "C6_T_IDENTITY"
+      ],
+      "execution": "MISSING_INPUT",
+      "numerical": "NOT_ASSESSED",
+      "model_applicability": "UNDETERMINED",
+      "experimental_validation": "NOT_APPLICABLE",
+      "terminal_or_pause_reason": "Stationary branch uses w=0; no moving-mesh claim. A future moving target must first pass the explicit GCL/uniform-state contract."
+    }
+  },
+  "after_nodes": {
+    "C6_T_CFD_REFINEMENT": {
+      "execution": "COMPLETED",
+      "numerical": "INSUFFICIENT",
+      "scope": "Completed GCI eligibility audit only, GCI_INELIGIBLE, no GCI or observed-order estimate",
+      "typed_blocker": "FAILED_GENERATED_NUMERICAL_PREREQUISITES",
+      "dependencies": [
+        "C6_T_NEGT_EXACT",
+        "C6_T_NEGT_DT_HALF",
+        "C6_T_NEGT_OUTER4"
+      ],
+      "evidence": "postprocess/GCI_eligibility.json"
+    },
+    "C6_T_GCL_ALE_VERIFY": {
+      "execution": "TOOL_BLOCKED",
+      "numerical": "NOT_ASSESSED",
+      "scope": "Moving verification not performed; adopted production/moving tool/deck path and prescribed-motion/discrete-flux fixtures unprepared",
+      "typed_blocker": "UNPREPARED_ADOPTED_MOVING_MESH_VERIFICATION_PATH",
+      "dependencies": [
+        "C6_T_IDENTITY",
+        "C6_PRODUCTION_TOOL"
+      ],
+      "evidence": [
+        "completion_manifest.json",
+        "Shared/C6_Verification/tool_lock.json",
+        "Shared/C6_Verification/resource_probe/v2512_distribution_access.json"
+      ]
+    },
+    "C6_T_ROTATING_TARGET": {
+      "execution": "MISSING_INPUT",
+      "numerical": "NOT_ASSESSED",
+      "typed_blocker": "MISSING_HARDWARE_AND_MODEL_DATA",
+      "scope": "Actual measured maps/NGV/seal/load data genuinely missing; supplied CAD not missing; production/mesh preparation distinguished as additional prerequisite",
+      "dependencies": [
+        "C6_T_S3_S4",
+        "C6_PRODUCTION_TOOL"
+      ]
+    },
+    "C6_T_HOT_TARGET": {
+      "execution": "MISSING_INPUT",
+      "numerical": "NOT_ASSESSED",
+      "typed_blocker": "MISSING_HARDWARE_AND_MODEL_DATA",
+      "scope": "Actual fuel/injector/mechanism-validity/heat-material boundary data genuinely missing",
+      "dependencies": [
+        "C6_T_MATCH_EXACT",
+        "C6_T_S3_S4",
+        "C6_PRODUCTION_TOOL"
+      ]
+    }
+  },
+  "claims_explicitly_not_made": {
+    "input_CAD_missing": false,
+    "resource_admission_denied": false,
+    "campaign_budget_exhausted": false,
+    "GCI_estimate_produced": false,
+    "GCL_verification_executed": false
+  },
+  "protected_calculation_results": {
+    "count": 297,
+    "all_hashes_unchanged_before_status_regeneration": true,
+    "hash_list_evidence": "Turbojet/C6_Verification/review/prior_versions/ASTRA-R1-001/snapshot_manifest.json"
+  },
+  "after_stable_source_hashes": {
+    "Turbojet/C6_Verification/REPORT_KO.md": "6add5b5213f1ac392c437e1a4fbd61006a3d4ec28a3783d3e94c7fc425709742",
+    "Turbojet/C6_Verification/reproduce/build_branch_manifest.py": "75fbd2bb80447860c5e5df5b40b777d38d87d53f13ad9e077a52ad682941b3a6"
+  },
+  "solver_runs_for_this_correction": 0,
+  "raw_fields_and_numerical_FAIL_results_changed": false,
+  "refresh_command": "python Turbojet/C6_Verification/reproduce/build_branch_manifest.py",
+  "ownership_limit": "Geometry and independent_checks statuses are owned and corrected separately; this response modifies producer status/report generators only."
+}

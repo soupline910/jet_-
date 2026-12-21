@@ -1,0 +1,91 @@
+{
+  "shared_sha256": "4efaf0a9392704611e7d11cc54700beeff8bbe1e4c341bf5e0fe0059f56ce2da",
+  "implementation_equation_interface_audits": "PASS",
+  "checks": [
+    {
+      "variant": "baseline",
+      "Cr_B_to_C_difference_m_s": 4.263256414560601e-14,
+      "S2_mass_residual_kg_s": 2.7755575615628914e-17,
+      "loss_component_sum_residual_Pa": 0.0,
+      "Cp_plus_omega": 0.7957065015138474
+    },
+    {
+      "variant": "minimal_change",
+      "Cr_B_to_C_difference_m_s": -1.4210854715202004e-14,
+      "S2_mass_residual_kg_s": -5.551115123125783e-17,
+      "loss_component_sum_residual_Pa": 0.0,
+      "Cp_plus_omega": 0.7914825092905193
+    },
+    {
+      "variant": "performance_candidate",
+      "Cr_B_to_C_difference_m_s": -1.4210854715202004e-14,
+      "S2_mass_residual_kg_s": -5.551115123125783e-17,
+      "loss_component_sum_residual_Pa": 0.0,
+      "Cp_plus_omega": 0.8710831581924124
+    },
+    {
+      "variant": "performance_vaned",
+      "Cr_B_to_C_difference_m_s": -1.4210854715202004e-14,
+      "S2_mass_residual_kg_s": -5.551115123125783e-17,
+      "loss_component_sum_residual_Pa": 0.0,
+      "Cp_plus_omega": 0.98124365835075
+    },
+    {
+      "variant": "performance_vaned_12deg",
+      "Cr_B_to_C_difference_m_s": -1.4210854715202004e-14,
+      "S2_mass_residual_kg_s": -5.551115123125783e-17,
+      "loss_component_sum_residual_Pa": 0.0,
+      "Cp_plus_omega": 0.9809753866778438
+    }
+  ],
+  "single_source_CFD_boundary_transport_checks": [
+    {
+      "case": "cfd/cases/baseline/100x10",
+      "inlet_p0_max_reconstruction_difference_Pa": 3.087916411459446e-08,
+      "k_omega_Pr_shared_match": true
+    },
+    {
+      "case": "cfd/cases/baseline/150x15",
+      "inlet_p0_max_reconstruction_difference_Pa": 2.0838342607021332e-08,
+      "k_omega_Pr_shared_match": true
+    },
+    {
+      "case": "cfd/cases/baseline/225x22",
+      "inlet_p0_max_reconstruction_difference_Pa": 4.7730281949043274e-08,
+      "k_omega_Pr_shared_match": true
+    },
+    {
+      "case": "cfd/cases/minimal_change/100x10",
+      "inlet_p0_max_reconstruction_difference_Pa": 3.087916411459446e-08,
+      "k_omega_Pr_shared_match": true
+    },
+    {
+      "case": "cfd/cases/minimal_change/150x15",
+      "inlet_p0_max_reconstruction_difference_Pa": 2.0838342607021332e-08,
+      "k_omega_Pr_shared_match": true
+    },
+    {
+      "case": "cfd/cases/minimal_change/225x22",
+      "inlet_p0_max_reconstruction_difference_Pa": 4.7730281949043274e-08,
+      "k_omega_Pr_shared_match": true
+    },
+    {
+      "case": "cfd/cases/performance_candidate/100x10",
+      "inlet_p0_max_reconstruction_difference_Pa": 3.087916411459446e-08,
+      "k_omega_Pr_shared_match": true
+    },
+    {
+      "case": "cfd/cases/performance_candidate/150x15",
+      "inlet_p0_max_reconstruction_difference_Pa": 2.0838342607021332e-08,
+      "k_omega_Pr_shared_match": true
+    },
+    {
+      "case": "cfd/cases/performance_candidate/225x22",
+      "inlet_p0_max_reconstruction_difference_Pa": 4.7730281949043274e-08,
+      "k_omega_Pr_shared_match": true
+    }
+  ],
+  "aerodynamic_CFD_validation": "HOLD_FAILED_ALL_9",
+  "GCI": "NOT_COMPUTED_INVALID_FAILED_SOLUTIONS",
+  "scope": "Internal consistency and retained failure provenance only; no physical validation from these assertions"
+}

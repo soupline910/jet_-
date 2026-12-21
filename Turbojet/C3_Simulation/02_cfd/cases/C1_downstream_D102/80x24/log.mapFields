@@ -1,0 +1,47 @@
+/*---------------------------------------------------------------------------*\
+| =========                 |                                                 |
+| \\      /  F ield         | OpenFOAM: The Open Source CFD Toolbox           |
+|  \\    /   O peration     | Version:                                        |
+|   \\  /    A nd           | Website:  www.openfoam.com                      |
+|    \\/     M anipulation  |                                                 |
+\*---------------------------------------------------------------------------*/
+Build  : OPENFOAM=1912 patch=200626
+Arch   : "LSB;label=32;scalar=64"
+Exec   : mapFields /workspace/work/turbojet_c3/02_cfd/cases/C1_downstream_D102/40x12 -sourceTime 2500 -consistent -case /workspace/work/turbojet_c3/02_cfd/cases/C1_downstream_D102/80x24
+Date   : Oct 21 2026
+Time   : 00:06:28
+Host   : 2a2d1d4c4f85
+PID    : 1388
+I/O    : uncollated
+Case   : /workspace/work/turbojet_c3/02_cfd/cases/C1_downstream_D102/80x24
+nProcs : 1
+trapFpe: Floating point exception trapping enabled (FOAM_SIGFPE).
+fileModificationChecking : Monitoring run-time modified files using timeStampMaster (fileModificationSkew 10)
+allowSystemOperations : Allowing user-supplied system call operations
+
+// * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * //
+Source: "/workspace/work/turbojet_c3/02_cfd/cases/C1_downstream_D102" "40x12"
+Target: "/workspace/work/turbojet_c3/02_cfd/cases/C1_downstream_D102" "80x24"
+
+Create databases as time
+
+Source time: 2500
+Target time: 0
+Create meshes
+
+Source mesh size: 480	Target mesh size: 1920
+
+--> FOAM Warning : 
+    From function void Foam::meshToMesh0::calcAddressing()
+    in file meshToMesh0/calculateMeshToMesh0Addressing.C at line 157
+    Source patch axis has no faces. Not performing mapping for it.
+
+Consistently creating and mapping fields for time 2500
+
+    interpolating p
+    interpolating T
+    interpolating rho
+    interpolating U
+
+End
+

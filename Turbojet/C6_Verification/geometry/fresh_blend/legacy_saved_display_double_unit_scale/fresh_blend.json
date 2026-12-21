@@ -1,0 +1,4974 @@
+{
+  "schema": "C6_fresh_evaluated_world_surface_v1",
+  "pid": 34609,
+  "source_blend": "/workspace/rocket-planer/Turbojet/C3_Simulation/01_geometry/corrected_variant/C3_local_fuel_clearance.blend",
+  "source_sha256_before": "bdf6aa250309b77f3f68e3e2fbf6dc84f057f31976bced4c83e860defb4cb900",
+  "source_sha256_after": "bdf6aa250309b77f3f68e3e2fbf6dc84f057f31976bced4c83e860defb4cb900",
+  "fresh_open_mainfile": true,
+  "blender_version": "4.3.2",
+  "blender_binary": "/usr/bin/blender",
+  "blender_build_hash": "Unknown",
+  "script_sha256": "aef4a54cfab996b4ca158bbd7cc3e14479c828c9fa79e6bdd04969df5770e4e4",
+  "scene_name": "Scene",
+  "scene_properties": {
+    "scope": "CONCEPT ONLY / NOT FOR FABRICATION",
+    "dimensions_status": "Designer-selected packaging assumptions; not a validated 100 N design",
+    "performance_status": "No thrust, operating RPM, acoustic tuning or fabrication validation",
+    "flow_revision": "C1: open radial diffuser, perforated dome/liners, connected hollow fuel manifold",
+    "flow_verification_scope": "Static mesh clearances only; no CFD, pressure, combustion, atomization or performance validation",
+    "c3_local_repair_scope": "C3 local fuel clearance repair ONLY; not whole-engine verification"
+  },
+  "scene_units": {
+    "system": "METRIC",
+    "scale_length": 0.0010000000474974513,
+    "length_unit": "MILLIMETERS"
+  },
+  "source_numeric_coordinate_to_m": 0.001,
+  "coordinate_contract": "World evaluated coordinates multiplied only by explicit source-unit-m; scene display unit does not rescale numeric vertices",
+  "visibility_policy": "All scene objects and collections enabled only in memory after recording original flags; no visibility-based role inference",
+  "collection_visibility_before": [
+    {
+      "name": "01_CUTAWAY_OUTER_SHELL",
+      "hide_viewport": false,
+      "hide_render": false
+    },
+    {
+      "name": "02_AIR_INLET_DIFFUSER",
+      "hide_viewport": false,
+      "hide_render": false
+    },
+    {
+      "name": "03_COMMON_SHAFT_AND_SYMBOLIC_ROTORS",
+      "hide_viewport": false,
+      "hide_render": false
+    },
+    {
+      "name": "04_ANNULAR_COMBUSTOR",
+      "hide_viewport": false,
+      "hide_render": false
+    },
+    {
+      "name": "05_EXHAUST",
+      "hide_viewport": false,
+      "hide_render": false
+    },
+    {
+      "name": "06_FUEL_MANIFOLD_AND_INJECTOR_POSITIONS",
+      "hide_viewport": false,
+      "hide_render": false
+    },
+    {
+      "name": "07_FLOW_ARROWS_VIEW_ONLY",
+      "hide_viewport": false,
+      "hide_render": false
+    },
+    {
+      "name": "OPTIONAL_1500x500_COMPARISON_FRAME_HIDDEN",
+      "hide_viewport": true,
+      "hide_render": true
+    }
+  ],
+  "mesh_objects": [
+    {
+      "object_name": "Inlet_outer_shell_cutaway",
+      "evaluated_name": "Inlet_outer_shell_cutaway",
+      "is_instance": false,
+      "persistent_id": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "object_type": "MESH",
+      "object_properties": {
+        "scope": "CONCEPT ONLY / NOT FOR FABRICATION",
+        "outer_diameter_mm": 180,
+        "axial_length_mm": 80
+      },
+      "visibility_before": {
+        "hide_viewport": false,
+        "hide_render": false,
+        "hide_get": false
+      },
+      "collection_membership": [
+        "01_CUTAWAY_OUTER_SHELL"
+      ],
+      "matrix_world": [
+        [
+          1.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          1.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          1.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "world_transform_determinant": 1.0,
+      "modifiers": [],
+      "materials": [
+        "shell"
+      ],
+      "polygon_material_indices": [
+        0
+      ],
+      "vertices": 244,
+      "triangles": 484,
+      "vertices_file": "000.vertices.f64",
+      "triangles_file": "000.triangles.u32",
+      "vertices_sha256": "21741776aeffe887fe61376e19a7f0edae4fddfc8acb1cbab7d3679e0b4feb96",
+      "triangles_sha256": "80c603ada72521cdd220e3b042cfe111d7249a8bb599c63b49325e43e8f0e403",
+      "self_intersection_candidate_check": {
+        "execution": "COMPLETED",
+        "numerical": "NOT_ASSESSED",
+        "nonadjacent_BVH_overlap_pairs": 0,
+        "first_100_pairs": [],
+        "scope": "BVH candidates only; coplanar contact, crossing and penetration not classified"
+      }
+    },
+    {
+      "object_name": "Compressor_outer_shell_cutaway",
+      "evaluated_name": "Compressor_outer_shell_cutaway",
+      "is_instance": false,
+      "persistent_id": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "object_type": "MESH",
+      "object_properties": {
+        "scope": "CONCEPT ONLY / NOT FOR FABRICATION",
+        "outer_diameter_mm": 180,
+        "axial_length_mm": 80
+      },
+      "visibility_before": {
+        "hide_viewport": false,
+        "hide_render": false,
+        "hide_get": false
+      },
+      "collection_membership": [
+        "01_CUTAWAY_OUTER_SHELL"
+      ],
+      "matrix_world": [
+        [
+          1.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          1.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          1.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "world_transform_determinant": 1.0,
+      "modifiers": [],
+      "materials": [
+        "shell"
+      ],
+      "polygon_material_indices": [
+        0
+      ],
+      "vertices": 244,
+      "triangles": 484,
+      "vertices_file": "001.vertices.f64",
+      "triangles_file": "001.triangles.u32",
+      "vertices_sha256": "bf7b24c334c4450a3769b5cbfc9a0e046722324b664c196eea7640480bf9e4f3",
+      "triangles_sha256": "80c603ada72521cdd220e3b042cfe111d7249a8bb599c63b49325e43e8f0e403",
+      "self_intersection_candidate_check": {
+        "execution": "COMPLETED",
+        "numerical": "NOT_ASSESSED",
+        "nonadjacent_BVH_overlap_pairs": 0,
+        "first_100_pairs": [],
+        "scope": "BVH candidates only; coplanar contact, crossing and penetration not classified"
+      }
+    },
+    {
+      "object_name": "Diffuser_outer_shell_cutaway",
+      "evaluated_name": "Diffuser_outer_shell_cutaway",
+      "is_instance": false,
+      "persistent_id": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "object_type": "MESH",
+      "object_properties": {
+        "scope": "CONCEPT ONLY / NOT FOR FABRICATION",
+        "outer_diameter_mm": 180,
+        "axial_length_mm": 60
+      },
+      "visibility_before": {
+        "hide_viewport": false,
+        "hide_render": false,
+        "hide_get": false
+      },
+      "collection_membership": [
+        "01_CUTAWAY_OUTER_SHELL"
+      ],
+      "matrix_world": [
+        [
+          1.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          1.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          1.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "world_transform_determinant": 1.0,
+      "modifiers": [],
+      "materials": [
+        "shell"
+      ],
+      "polygon_material_indices": [
+        0
+      ],
+      "vertices": 278,
+      "triangles": 552,
+      "vertices_file": "002.vertices.f64",
+      "triangles_file": "002.triangles.u32",
+      "vertices_sha256": "e9ed19983dc6896496d28b6b27dc50657dad15ca4b14f2581b7b1b9a3649fe01",
+      "triangles_sha256": "9da047c0a0cf1a9c827082f5c888a4b4fa8ca74ac8b9db084d787598f2744f05",
+      "self_intersection_candidate_check": {
+        "execution": "COMPLETED",
+        "numerical": "NOT_ASSESSED",
+        "nonadjacent_BVH_overlap_pairs": 0,
+        "first_100_pairs": [],
+        "scope": "BVH candidates only; coplanar contact, crossing and penetration not classified"
+      }
+    },
+    {
+      "object_name": "Annular_combustor_outer_shell_cutaway",
+      "evaluated_name": "Annular_combustor_outer_shell_cutaway",
+      "is_instance": false,
+      "persistent_id": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "object_type": "MESH",
+      "object_properties": {
+        "scope": "CONCEPT ONLY / NOT FOR FABRICATION",
+        "outer_diameter_mm": 180,
+        "axial_length_mm": 170
+      },
+      "visibility_before": {
+        "hide_viewport": false,
+        "hide_render": false,
+        "hide_get": false
+      },
+      "collection_membership": [
+        "01_CUTAWAY_OUTER_SHELL"
+      ],
+      "matrix_world": [
+        [
+          1.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          1.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          1.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "world_transform_determinant": 1.0,
+      "modifiers": [],
+      "materials": [
+        "shell"
+      ],
+      "polygon_material_indices": [
+        0
+      ],
+      "vertices": 244,
+      "triangles": 484,
+      "vertices_file": "003.vertices.f64",
+      "triangles_file": "003.triangles.u32",
+      "vertices_sha256": "2e2d130ea38a7c9bddd804974d101210d2bf929ac0517109fe4bd3902e7c8961",
+      "triangles_sha256": "80c603ada72521cdd220e3b042cfe111d7249a8bb599c63b49325e43e8f0e403",
+      "self_intersection_candidate_check": {
+        "execution": "COMPLETED",
+        "numerical": "NOT_ASSESSED",
+        "nonadjacent_BVH_overlap_pairs": 0,
+        "first_100_pairs": [],
+        "scope": "BVH candidates only; coplanar contact, crossing and penetration not classified"
+      }
+    },
+    {
+      "object_name": "Turbine_outer_shell_cutaway",
+      "evaluated_name": "Turbine_outer_shell_cutaway",
+      "is_instance": false,
+      "persistent_id": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "object_type": "MESH",
+      "object_properties": {
+        "scope": "CONCEPT ONLY / NOT FOR FABRICATION",
+        "outer_diameter_mm": 180,
+        "axial_length_mm": 70
+      },
+      "visibility_before": {
+        "hide_viewport": false,
+        "hide_render": false,
+        "hide_get": false
+      },
+      "collection_membership": [
+        "01_CUTAWAY_OUTER_SHELL"
+      ],
+      "matrix_world": [
+        [
+          1.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          1.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          1.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "world_transform_determinant": 1.0,
+      "modifiers": [],
+      "materials": [
+        "shell"
+      ],
+      "polygon_material_indices": [
+        0
+      ],
+      "vertices": 244,
+      "triangles": 484,
+      "vertices_file": "004.vertices.f64",
+      "triangles_file": "004.triangles.u32",
+      "vertices_sha256": "fe7a4ef36e0a525ea398e9b54bf0c79c3b341a5b988354d8e8227acf4c6bfc73",
+      "triangles_sha256": "80c603ada72521cdd220e3b042cfe111d7249a8bb599c63b49325e43e8f0e403",
+      "self_intersection_candidate_check": {
+        "execution": "COMPLETED",
+        "numerical": "NOT_ASSESSED",
+        "nonadjacent_BVH_overlap_pairs": 0,
+        "first_100_pairs": [],
+        "scope": "BVH candidates only; coplanar contact, crossing and penetration not classified"
+      }
+    },
+    {
+      "object_name": "Exhaust_outer_shell_cutaway",
+      "evaluated_name": "Exhaust_outer_shell_cutaway",
+      "is_instance": false,
+      "persistent_id": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "object_type": "MESH",
+      "object_properties": {
+        "scope": "CONCEPT ONLY / NOT FOR FABRICATION",
+        "outer_diameter_mm": 180,
+        "axial_length_mm": 190
+      },
+      "visibility_before": {
+        "hide_viewport": false,
+        "hide_render": false,
+        "hide_get": false
+      },
+      "collection_membership": [
+        "01_CUTAWAY_OUTER_SHELL"
+      ],
+      "matrix_world": [
+        [
+          1.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          1.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          1.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "world_transform_determinant": 1.0,
+      "modifiers": [],
+      "materials": [
+        "shell"
+      ],
+      "polygon_material_indices": [
+        0
+      ],
+      "vertices": 244,
+      "triangles": 484,
+      "vertices_file": "005.vertices.f64",
+      "triangles_file": "005.triangles.u32",
+      "vertices_sha256": "d18aeb8617e81d6c65e8f8e5fca29e9ec21817873a55c3cf2c072ae71d144391",
+      "triangles_sha256": "80c603ada72521cdd220e3b042cfe111d7249a8bb599c63b49325e43e8f0e403",
+      "self_intersection_candidate_check": {
+        "execution": "COMPLETED",
+        "numerical": "NOT_ASSESSED",
+        "nonadjacent_BVH_overlap_pairs": 0,
+        "first_100_pairs": [],
+        "scope": "BVH candidates only; coplanar contact, crossing and penetration not classified"
+      }
+    },
+    {
+      "object_name": "Front_full_envelope_rim",
+      "evaluated_name": "Front_full_envelope_rim",
+      "is_instance": false,
+      "persistent_id": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "object_type": "MESH",
+      "object_properties": {
+        "scope": "CONCEPT ONLY / NOT FOR FABRICATION",
+        "outer_diameter_mm": 180,
+        "axial_length_mm": 6
+      },
+      "visibility_before": {
+        "hide_viewport": false,
+        "hide_render": false,
+        "hide_get": false
+      },
+      "collection_membership": [
+        "01_CUTAWAY_OUTER_SHELL"
+      ],
+      "matrix_world": [
+        [
+          1.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          1.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          1.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "world_transform_determinant": 1.0,
+      "modifiers": [],
+      "materials": [
+        "shell"
+      ],
+      "polygon_material_indices": [
+        0
+      ],
+      "vertices": 484,
+      "triangles": 960,
+      "vertices_file": "006.vertices.f64",
+      "triangles_file": "006.triangles.u32",
+      "vertices_sha256": "82ef1eace1ced3a00b7cfb7538d11914f057d2c3f83b445ccd0ffb39cef3b62f",
+      "triangles_sha256": "1325dd178d44bdac910fced66908987653b0594370cc8d9166ac19bc9a0dd61c",
+      "self_intersection_candidate_check": {
+        "execution": "COMPLETED",
+        "numerical": "NOT_ASSESSED",
+        "nonadjacent_BVH_overlap_pairs": 0,
+        "first_100_pairs": [],
+        "scope": "BVH candidates only; coplanar contact, crossing and penetration not classified"
+      }
+    },
+    {
+      "object_name": "Rear_full_envelope_rim",
+      "evaluated_name": "Rear_full_envelope_rim",
+      "is_instance": false,
+      "persistent_id": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "object_type": "MESH",
+      "object_properties": {
+        "scope": "CONCEPT ONLY / NOT FOR FABRICATION",
+        "outer_diameter_mm": 180,
+        "axial_length_mm": 6
+      },
+      "visibility_before": {
+        "hide_viewport": false,
+        "hide_render": false,
+        "hide_get": false
+      },
+      "collection_membership": [
+        "01_CUTAWAY_OUTER_SHELL"
+      ],
+      "matrix_world": [
+        [
+          1.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          1.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          1.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "world_transform_determinant": 1.0,
+      "modifiers": [],
+      "materials": [
+        "shell"
+      ],
+      "polygon_material_indices": [
+        0
+      ],
+      "vertices": 484,
+      "triangles": 960,
+      "vertices_file": "007.vertices.f64",
+      "triangles_file": "007.triangles.u32",
+      "vertices_sha256": "a7f323ed65c35fdff7c4d95f02de8f01d799747d2212f8e1ed25520eb7c6ad27",
+      "triangles_sha256": "1325dd178d44bdac910fced66908987653b0594370cc8d9166ac19bc9a0dd61c",
+      "self_intersection_candidate_check": {
+        "execution": "COMPLETED",
+        "numerical": "NOT_ASSESSED",
+        "nonadjacent_BVH_overlap_pairs": 0,
+        "first_100_pairs": [],
+        "scope": "BVH candidates only; coplanar contact, crossing and penetration not classified"
+      }
+    },
+    {
+      "object_name": "Blue_inlet_lip",
+      "evaluated_name": "Blue_inlet_lip",
+      "is_instance": false,
+      "persistent_id": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "object_type": "MESH",
+      "object_properties": {
+        "scope": "CONCEPT ONLY / NOT FOR FABRICATION",
+        "outer_diameter_mm": 170,
+        "axial_length_mm": 69
+      },
+      "visibility_before": {
+        "hide_viewport": false,
+        "hide_render": false,
+        "hide_get": false
+      },
+      "collection_membership": [
+        "02_AIR_INLET_DIFFUSER"
+      ],
+      "matrix_world": [
+        [
+          1.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          1.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          1.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "world_transform_determinant": 1.0,
+      "modifiers": [],
+      "materials": [
+        "air"
+      ],
+      "polygon_material_indices": [
+        0
+      ],
+      "vertices": 244,
+      "triangles": 484,
+      "vertices_file": "008.vertices.f64",
+      "triangles_file": "008.triangles.u32",
+      "vertices_sha256": "683c1ec592de331ef5c786cca73c925f073beef3ab7951644725deb14e2fcbac",
+      "triangles_sha256": "80c603ada72521cdd220e3b042cfe111d7249a8bb599c63b49325e43e8f0e403",
+      "self_intersection_candidate_check": {
+        "execution": "COMPLETED",
+        "numerical": "NOT_ASSESSED",
+        "nonadjacent_BVH_overlap_pairs": 0,
+        "first_100_pairs": [],
+        "scope": "BVH candidates only; coplanar contact, crossing and penetration not classified"
+      }
+    },
+    {
+      "object_name": "Central_axial_intake_eye",
+      "evaluated_name": "Central_axial_intake_eye",
+      "is_instance": false,
+      "persistent_id": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "object_type": "MESH",
+      "object_properties": {
+        "scope": "CONCEPT ONLY / NOT FOR FABRICATION",
+        "outer_diameter_mm": 70,
+        "axial_length_mm": 25
+      },
+      "visibility_before": {
+        "hide_viewport": false,
+        "hide_render": false,
+        "hide_get": false
+      },
+      "collection_membership": [
+        "02_AIR_INLET_DIFFUSER"
+      ],
+      "matrix_world": [
+        [
+          1.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          1.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          1.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "world_transform_determinant": 1.0,
+      "modifiers": [],
+      "materials": [
+        "air"
+      ],
+      "polygon_material_indices": [
+        0
+      ],
+      "vertices": 244,
+      "triangles": 484,
+      "vertices_file": "009.vertices.f64",
+      "triangles_file": "009.triangles.u32",
+      "vertices_sha256": "27cb4cb07de57323b32ac1f9bef7c40c5ae647a0b28227333c9ca5091e3df5e5",
+      "triangles_sha256": "80c603ada72521cdd220e3b042cfe111d7249a8bb599c63b49325e43e8f0e403",
+      "self_intersection_candidate_check": {
+        "execution": "COMPLETED",
+        "numerical": "NOT_ASSESSED",
+        "nonadjacent_BVH_overlap_pairs": 0,
+        "first_100_pairs": [],
+        "scope": "BVH candidates only; coplanar contact, crossing and penetration not classified"
+      }
+    },
+    {
+      "object_name": "Radial_diffuser_front_shroud",
+      "evaluated_name": "Radial_diffuser_front_shroud",
+      "is_instance": false,
+      "persistent_id": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "object_type": "MESH",
+      "object_properties": {
+        "scope": "CONCEPT ONLY / NOT FOR FABRICATION",
+        "outer_diameter_mm": 168,
+        "axial_length_mm": 4
+      },
+      "visibility_before": {
+        "hide_viewport": false,
+        "hide_render": false,
+        "hide_get": false
+      },
+      "collection_membership": [
+        "02_AIR_INLET_DIFFUSER"
+      ],
+      "matrix_world": [
+        [
+          1.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          1.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          1.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "world_transform_determinant": 1.0,
+      "modifiers": [],
+      "materials": [
+        "air"
+      ],
+      "polygon_material_indices": [
+        0
+      ],
+      "vertices": 244,
+      "triangles": 484,
+      "vertices_file": "010.vertices.f64",
+      "triangles_file": "010.triangles.u32",
+      "vertices_sha256": "8d5268de4ed60cc7480f2a92cbc1b44b7542e731572a5399fa4b7dcb74436aee",
+      "triangles_sha256": "80c603ada72521cdd220e3b042cfe111d7249a8bb599c63b49325e43e8f0e403",
+      "self_intersection_candidate_check": {
+        "execution": "COMPLETED",
+        "numerical": "NOT_ASSESSED",
+        "nonadjacent_BVH_overlap_pairs": 0,
+        "first_100_pairs": [],
+        "scope": "BVH candidates only; coplanar contact, crossing and penetration not classified"
+      }
+    },
+    {
+      "object_name": "Radial_diffuser_back_shroud",
+      "evaluated_name": "Radial_diffuser_back_shroud",
+      "is_instance": false,
+      "persistent_id": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "object_type": "MESH",
+      "object_properties": {
+        "scope": "CONCEPT ONLY / NOT FOR FABRICATION",
+        "outer_diameter_mm": 156,
+        "axial_length_mm": 5
+      },
+      "visibility_before": {
+        "hide_viewport": false,
+        "hide_render": false,
+        "hide_get": false
+      },
+      "collection_membership": [
+        "02_AIR_INLET_DIFFUSER"
+      ],
+      "matrix_world": [
+        [
+          1.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          1.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          1.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "world_transform_determinant": 1.0,
+      "modifiers": [],
+      "materials": [
+        "air"
+      ],
+      "polygon_material_indices": [
+        0
+      ],
+      "vertices": 244,
+      "triangles": 484,
+      "vertices_file": "011.vertices.f64",
+      "triangles_file": "011.triangles.u32",
+      "vertices_sha256": "29369227d9f3c437f8760314213eed7f39f796aa93579ced409a6defa6da37ce",
+      "triangles_sha256": "80c603ada72521cdd220e3b042cfe111d7249a8bb599c63b49325e43e8f0e403",
+      "self_intersection_candidate_check": {
+        "execution": "COMPLETED",
+        "numerical": "NOT_ASSESSED",
+        "nonadjacent_BVH_overlap_pairs": 0,
+        "first_100_pairs": [],
+        "scope": "BVH candidates only; coplanar contact, crossing and penetration not classified"
+      }
+    },
+    {
+      "object_name": "Radial_diffuser_return_path_outer",
+      "evaluated_name": "Radial_diffuser_return_path_outer",
+      "is_instance": false,
+      "persistent_id": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "object_type": "MESH",
+      "object_properties": {
+        "scope": "CONCEPT ONLY / NOT FOR FABRICATION",
+        "outer_diameter_mm": 174,
+        "axial_length_mm": 86
+      },
+      "visibility_before": {
+        "hide_viewport": false,
+        "hide_render": false,
+        "hide_get": false
+      },
+      "collection_membership": [
+        "02_AIR_INLET_DIFFUSER"
+      ],
+      "matrix_world": [
+        [
+          1.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          1.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          1.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "world_transform_determinant": 1.0,
+      "modifiers": [],
+      "materials": [
+        "air"
+      ],
+      "polygon_material_indices": [
+        0
+      ],
+      "vertices": 278,
+      "triangles": 552,
+      "vertices_file": "012.vertices.f64",
+      "triangles_file": "012.triangles.u32",
+      "vertices_sha256": "0e13603d0987d767ac024b49afe947a9c4d91eab32ae7228a3be774e0bfa8b82",
+      "triangles_sha256": "db1dff256372fafb4fee820d8b1fdf3aaabe7adb28f540cae4a5b480a83f3e48",
+      "self_intersection_candidate_check": {
+        "execution": "COMPLETED",
+        "numerical": "NOT_ASSESSED",
+        "nonadjacent_BVH_overlap_pairs": 0,
+        "first_100_pairs": [],
+        "scope": "BVH candidates only; coplanar contact, crossing and penetration not classified"
+      }
+    },
+    {
+      "object_name": "Radial_diffuser_return_path_inner",
+      "evaluated_name": "Radial_diffuser_return_path_inner",
+      "is_instance": false,
+      "persistent_id": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "object_type": "MESH",
+      "object_properties": {
+        "scope": "CONCEPT ONLY / NOT FOR FABRICATION",
+        "outer_diameter_mm": 156,
+        "axial_length_mm": 70
+      },
+      "visibility_before": {
+        "hide_viewport": false,
+        "hide_render": false,
+        "hide_get": false
+      },
+      "collection_membership": [
+        "02_AIR_INLET_DIFFUSER"
+      ],
+      "matrix_world": [
+        [
+          1.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          1.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          1.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "world_transform_determinant": 1.0,
+      "modifiers": [],
+      "materials": [
+        "air"
+      ],
+      "polygon_material_indices": [
+        0
+      ],
+      "vertices": 244,
+      "triangles": 484,
+      "vertices_file": "013.vertices.f64",
+      "triangles_file": "013.triangles.u32",
+      "vertices_sha256": "5f5c0442b9c4c09454de39efbf6ea77eaafae440cdbed58342d08455733d66e3",
+      "triangles_sha256": "80c603ada72521cdd220e3b042cfe111d7249a8bb599c63b49325e43e8f0e403",
+      "self_intersection_candidate_check": {
+        "execution": "COMPLETED",
+        "numerical": "NOT_ASSESSED",
+        "nonadjacent_BVH_overlap_pairs": 0,
+        "first_100_pairs": [],
+        "scope": "BVH candidates only; coplanar contact, crossing and penetration not classified"
+      }
+    },
+    {
+      "object_name": "Turbine_tip_review_ring_D120",
+      "evaluated_name": "Turbine_tip_review_ring_D120",
+      "is_instance": false,
+      "persistent_id": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "object_type": "MESH",
+      "object_properties": {
+        "scope": "CONCEPT ONLY / NOT FOR FABRICATION",
+        "outer_diameter_mm": 120,
+        "axial_length_mm": 6
+      },
+      "visibility_before": {
+        "hide_viewport": false,
+        "hide_render": false,
+        "hide_get": false
+      },
+      "collection_membership": [
+        "02_AIR_INLET_DIFFUSER"
+      ],
+      "matrix_world": [
+        [
+          1.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          1.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          1.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "world_transform_determinant": 1.0,
+      "modifiers": [],
+      "materials": [
+        "air"
+      ],
+      "polygon_material_indices": [
+        0
+      ],
+      "vertices": 244,
+      "triangles": 484,
+      "vertices_file": "014.vertices.f64",
+      "triangles_file": "014.triangles.u32",
+      "vertices_sha256": "cf4bd4c70628ff5702e766a75a005815de37f6f541cf1fa937ff75ee67703c53",
+      "triangles_sha256": "80c603ada72521cdd220e3b042cfe111d7249a8bb599c63b49325e43e8f0e403",
+      "self_intersection_candidate_check": {
+        "execution": "COMPLETED",
+        "numerical": "NOT_ASSESSED",
+        "nonadjacent_BVH_overlap_pairs": 0,
+        "first_100_pairs": [],
+        "scope": "BVH candidates only; coplanar contact, crossing and penetration not classified"
+      }
+    },
+    {
+      "object_name": "Common_shaft_LINKS_COMPRESSOR_TO_TURBINE",
+      "evaluated_name": "Common_shaft_LINKS_COMPRESSOR_TO_TURBINE",
+      "is_instance": false,
+      "persistent_id": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "object_type": "MESH",
+      "object_properties": {
+        "scope": "CONCEPT ONLY / NOT FOR FABRICATION"
+      },
+      "visibility_before": {
+        "hide_viewport": false,
+        "hide_render": false,
+        "hide_get": false
+      },
+      "collection_membership": [
+        "03_COMMON_SHAFT_AND_SYMBOLIC_ROTORS"
+      ],
+      "matrix_world": [
+        [
+          -4.371138828673793e-08,
+          0.0,
+          1.0,
+          282.5
+        ],
+        [
+          0.0,
+          1.0,
+          0.0,
+          0.0
+        ],
+        [
+          -1.0,
+          0.0,
+          -4.371138828673793e-08,
+          90.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "world_transform_determinant": 1.0,
+      "modifiers": [],
+      "materials": [
+        "rotor"
+      ],
+      "polygon_material_indices": [
+        0
+      ],
+      "vertices": 128,
+      "triangles": 252,
+      "vertices_file": "015.vertices.f64",
+      "triangles_file": "015.triangles.u32",
+      "vertices_sha256": "b0a2d890c8e41e526b1ca508459241c8cc44a5dd280d4334ac25b0ed94fd66f2",
+      "triangles_sha256": "3637a3a0b877d0af1f33510d07bb797c7d5a540cdc65b584020ee028b1ac7ea3",
+      "self_intersection_candidate_check": {
+        "execution": "COMPLETED",
+        "numerical": "NOT_ASSESSED",
+        "nonadjacent_BVH_overlap_pairs": 0,
+        "first_100_pairs": [],
+        "scope": "BVH candidates only; coplanar contact, crossing and penetration not classified"
+      }
+    },
+    {
+      "object_name": "Centrifugal_impeller_backplate_D140",
+      "evaluated_name": "Centrifugal_impeller_backplate_D140",
+      "is_instance": false,
+      "persistent_id": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "object_type": "MESH",
+      "object_properties": {
+        "scope": "CONCEPT ONLY / NOT FOR FABRICATION"
+      },
+      "visibility_before": {
+        "hide_viewport": false,
+        "hide_render": false,
+        "hide_get": false
+      },
+      "collection_membership": [
+        "03_COMMON_SHAFT_AND_SYMBOLIC_ROTORS"
+      ],
+      "matrix_world": [
+        [
+          -4.371138828673793e-08,
+          0.0,
+          1.0,
+          146.0
+        ],
+        [
+          0.0,
+          1.0,
+          0.0,
+          0.0
+        ],
+        [
+          -1.0,
+          0.0,
+          -4.371138828673793e-08,
+          90.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "world_transform_determinant": 1.0,
+      "modifiers": [],
+      "materials": [
+        "rotor"
+      ],
+      "polygon_material_indices": [
+        0
+      ],
+      "vertices": 128,
+      "triangles": 252,
+      "vertices_file": "016.vertices.f64",
+      "triangles_file": "016.triangles.u32",
+      "vertices_sha256": "69b231c9de6c05140fe2af6c25e9049564838b8c056382e82ddffc4cbc43dcd9",
+      "triangles_sha256": "3637a3a0b877d0af1f33510d07bb797c7d5a540cdc65b584020ee028b1ac7ea3",
+      "self_intersection_candidate_check": {
+        "execution": "COMPLETED",
+        "numerical": "NOT_ASSESSED",
+        "nonadjacent_BVH_overlap_pairs": 0,
+        "first_100_pairs": [],
+        "scope": "BVH candidates only; coplanar contact, crossing and penetration not classified"
+      }
+    },
+    {
+      "object_name": "Centrifugal_impeller_central_eye_hub",
+      "evaluated_name": "Centrifugal_impeller_central_eye_hub",
+      "is_instance": false,
+      "persistent_id": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "object_type": "MESH",
+      "object_properties": {
+        "scope": "CONCEPT ONLY / NOT FOR FABRICATION"
+      },
+      "visibility_before": {
+        "hide_viewport": false,
+        "hide_render": false,
+        "hide_get": false
+      },
+      "collection_membership": [
+        "03_COMMON_SHAFT_AND_SYMBOLIC_ROTORS"
+      ],
+      "matrix_world": [
+        [
+          -4.371138828673793e-08,
+          0.0,
+          1.0,
+          111.0
+        ],
+        [
+          0.0,
+          1.0,
+          0.0,
+          0.0
+        ],
+        [
+          -1.0,
+          0.0,
+          -4.371138828673793e-08,
+          90.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "world_transform_determinant": 1.0,
+      "modifiers": [],
+      "materials": [
+        "rotor"
+      ],
+      "polygon_material_indices": [
+        0
+      ],
+      "vertices": 128,
+      "triangles": 252,
+      "vertices_file": "017.vertices.f64",
+      "triangles_file": "017.triangles.u32",
+      "vertices_sha256": "4b9fdcd807969c65410829bf2c1cc24408b7951a464ea321fd2ada5b98707922",
+      "triangles_sha256": "3637a3a0b877d0af1f33510d07bb797c7d5a540cdc65b584020ee028b1ac7ea3",
+      "self_intersection_candidate_check": {
+        "execution": "COMPLETED",
+        "numerical": "NOT_ASSESSED",
+        "nonadjacent_BVH_overlap_pairs": 0,
+        "first_100_pairs": [],
+        "scope": "BVH candidates only; coplanar contact, crossing and penetration not classified"
+      }
+    },
+    {
+      "object_name": "Centrifugal_radial_swept_symbolic_blade_01",
+      "evaluated_name": "Centrifugal_radial_swept_symbolic_blade_01",
+      "is_instance": false,
+      "persistent_id": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "object_type": "MESH",
+      "object_properties": {
+        "scope": "CONCEPT ONLY / NOT FOR FABRICATION"
+      },
+      "visibility_before": {
+        "hide_viewport": false,
+        "hide_render": false,
+        "hide_get": false
+      },
+      "collection_membership": [
+        "03_COMMON_SHAFT_AND_SYMBOLIC_ROTORS"
+      ],
+      "matrix_world": [
+        [
+          1.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          1.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          1.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "world_transform_determinant": 1.0,
+      "modifiers": [],
+      "materials": [
+        "rotor"
+      ],
+      "polygon_material_indices": [
+        0
+      ],
+      "vertices": 60,
+      "triangles": 116,
+      "vertices_file": "018.vertices.f64",
+      "triangles_file": "018.triangles.u32",
+      "vertices_sha256": "61e57df97e825ca7db84e589ad60017d49c524783e7ef2ac80f6bcd79331311b",
+      "triangles_sha256": "1bdfa07971e342e757a235178e7a89edb8d9f137062d2f93ab7a8dd21b5b29e6",
+      "self_intersection_candidate_check": {
+        "execution": "COMPLETED",
+        "numerical": "NOT_ASSESSED",
+        "nonadjacent_BVH_overlap_pairs": 0,
+        "first_100_pairs": [],
+        "scope": "BVH candidates only; coplanar contact, crossing and penetration not classified"
+      }
+    },
+    {
+      "object_name": "Centrifugal_radial_swept_symbolic_blade_02",
+      "evaluated_name": "Centrifugal_radial_swept_symbolic_blade_02",
+      "is_instance": false,
+      "persistent_id": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "object_type": "MESH",
+      "object_properties": {
+        "scope": "CONCEPT ONLY / NOT FOR FABRICATION"
+      },
+      "visibility_before": {
+        "hide_viewport": false,
+        "hide_render": false,
+        "hide_get": false
+      },
+      "collection_membership": [
+        "03_COMMON_SHAFT_AND_SYMBOLIC_ROTORS"
+      ],
+      "matrix_world": [
+        [
+          1.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          1.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          1.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "world_transform_determinant": 1.0,
+      "modifiers": [],
+      "materials": [
+        "rotor"
+      ],
+      "polygon_material_indices": [
+        0
+      ],
+      "vertices": 60,
+      "triangles": 116,
+      "vertices_file": "019.vertices.f64",
+      "triangles_file": "019.triangles.u32",
+      "vertices_sha256": "e9e74b31285c205e3891036fb52e48e24005d6b433d17c57c47a6193f00a3c9b",
+      "triangles_sha256": "1bdfa07971e342e757a235178e7a89edb8d9f137062d2f93ab7a8dd21b5b29e6",
+      "self_intersection_candidate_check": {
+        "execution": "COMPLETED",
+        "numerical": "NOT_ASSESSED",
+        "nonadjacent_BVH_overlap_pairs": 0,
+        "first_100_pairs": [],
+        "scope": "BVH candidates only; coplanar contact, crossing and penetration not classified"
+      }
+    },
+    {
+      "object_name": "Centrifugal_radial_swept_symbolic_blade_03",
+      "evaluated_name": "Centrifugal_radial_swept_symbolic_blade_03",
+      "is_instance": false,
+      "persistent_id": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "object_type": "MESH",
+      "object_properties": {
+        "scope": "CONCEPT ONLY / NOT FOR FABRICATION"
+      },
+      "visibility_before": {
+        "hide_viewport": false,
+        "hide_render": false,
+        "hide_get": false
+      },
+      "collection_membership": [
+        "03_COMMON_SHAFT_AND_SYMBOLIC_ROTORS"
+      ],
+      "matrix_world": [
+        [
+          1.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          1.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          1.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "world_transform_determinant": 1.0,
+      "modifiers": [],
+      "materials": [
+        "rotor"
+      ],
+      "polygon_material_indices": [
+        0
+      ],
+      "vertices": 60,
+      "triangles": 116,
+      "vertices_file": "020.vertices.f64",
+      "triangles_file": "020.triangles.u32",
+      "vertices_sha256": "3a541555d1d2e153e09af194890c4f1747b8874500f91cbe812c82cab91d75f2",
+      "triangles_sha256": "1bdfa07971e342e757a235178e7a89edb8d9f137062d2f93ab7a8dd21b5b29e6",
+      "self_intersection_candidate_check": {
+        "execution": "COMPLETED",
+        "numerical": "NOT_ASSESSED",
+        "nonadjacent_BVH_overlap_pairs": 0,
+        "first_100_pairs": [],
+        "scope": "BVH candidates only; coplanar contact, crossing and penetration not classified"
+      }
+    },
+    {
+      "object_name": "Centrifugal_radial_swept_symbolic_blade_04",
+      "evaluated_name": "Centrifugal_radial_swept_symbolic_blade_04",
+      "is_instance": false,
+      "persistent_id": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "object_type": "MESH",
+      "object_properties": {
+        "scope": "CONCEPT ONLY / NOT FOR FABRICATION"
+      },
+      "visibility_before": {
+        "hide_viewport": false,
+        "hide_render": false,
+        "hide_get": false
+      },
+      "collection_membership": [
+        "03_COMMON_SHAFT_AND_SYMBOLIC_ROTORS"
+      ],
+      "matrix_world": [
+        [
+          1.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          1.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          1.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "world_transform_determinant": 1.0,
+      "modifiers": [],
+      "materials": [
+        "rotor"
+      ],
+      "polygon_material_indices": [
+        0
+      ],
+      "vertices": 60,
+      "triangles": 116,
+      "vertices_file": "021.vertices.f64",
+      "triangles_file": "021.triangles.u32",
+      "vertices_sha256": "44e5797cbcb11d052c82c328aad30ff5aaf8492e91d56073e2ad1ad68c40a787",
+      "triangles_sha256": "1bdfa07971e342e757a235178e7a89edb8d9f137062d2f93ab7a8dd21b5b29e6",
+      "self_intersection_candidate_check": {
+        "execution": "COMPLETED",
+        "numerical": "NOT_ASSESSED",
+        "nonadjacent_BVH_overlap_pairs": 0,
+        "first_100_pairs": [],
+        "scope": "BVH candidates only; coplanar contact, crossing and penetration not classified"
+      }
+    },
+    {
+      "object_name": "Centrifugal_radial_swept_symbolic_blade_05",
+      "evaluated_name": "Centrifugal_radial_swept_symbolic_blade_05",
+      "is_instance": false,
+      "persistent_id": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "object_type": "MESH",
+      "object_properties": {
+        "scope": "CONCEPT ONLY / NOT FOR FABRICATION"
+      },
+      "visibility_before": {
+        "hide_viewport": false,
+        "hide_render": false,
+        "hide_get": false
+      },
+      "collection_membership": [
+        "03_COMMON_SHAFT_AND_SYMBOLIC_ROTORS"
+      ],
+      "matrix_world": [
+        [
+          1.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          1.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          1.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "world_transform_determinant": 1.0,
+      "modifiers": [],
+      "materials": [
+        "rotor"
+      ],
+      "polygon_material_indices": [
+        0
+      ],
+      "vertices": 60,
+      "triangles": 116,
+      "vertices_file": "022.vertices.f64",
+      "triangles_file": "022.triangles.u32",
+      "vertices_sha256": "1352ff6b4dea858998d494a9d27de1933757b896b37740717b304028fde69174",
+      "triangles_sha256": "1bdfa07971e342e757a235178e7a89edb8d9f137062d2f93ab7a8dd21b5b29e6",
+      "self_intersection_candidate_check": {
+        "execution": "COMPLETED",
+        "numerical": "NOT_ASSESSED",
+        "nonadjacent_BVH_overlap_pairs": 0,
+        "first_100_pairs": [],
+        "scope": "BVH candidates only; coplanar contact, crossing and penetration not classified"
+      }
+    },
+    {
+      "object_name": "Centrifugal_radial_swept_symbolic_blade_06",
+      "evaluated_name": "Centrifugal_radial_swept_symbolic_blade_06",
+      "is_instance": false,
+      "persistent_id": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "object_type": "MESH",
+      "object_properties": {
+        "scope": "CONCEPT ONLY / NOT FOR FABRICATION"
+      },
+      "visibility_before": {
+        "hide_viewport": false,
+        "hide_render": false,
+        "hide_get": false
+      },
+      "collection_membership": [
+        "03_COMMON_SHAFT_AND_SYMBOLIC_ROTORS"
+      ],
+      "matrix_world": [
+        [
+          1.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          1.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          1.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "world_transform_determinant": 1.0,
+      "modifiers": [],
+      "materials": [
+        "rotor"
+      ],
+      "polygon_material_indices": [
+        0
+      ],
+      "vertices": 60,
+      "triangles": 116,
+      "vertices_file": "023.vertices.f64",
+      "triangles_file": "023.triangles.u32",
+      "vertices_sha256": "e0b2156bc4fd38719a16923e90a8779b5b63f45f8e5e98acfe1d01b0db5c1aeb",
+      "triangles_sha256": "1bdfa07971e342e757a235178e7a89edb8d9f137062d2f93ab7a8dd21b5b29e6",
+      "self_intersection_candidate_check": {
+        "execution": "COMPLETED",
+        "numerical": "NOT_ASSESSED",
+        "nonadjacent_BVH_overlap_pairs": 0,
+        "first_100_pairs": [],
+        "scope": "BVH candidates only; coplanar contact, crossing and penetration not classified"
+      }
+    },
+    {
+      "object_name": "Centrifugal_radial_swept_symbolic_blade_07",
+      "evaluated_name": "Centrifugal_radial_swept_symbolic_blade_07",
+      "is_instance": false,
+      "persistent_id": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "object_type": "MESH",
+      "object_properties": {
+        "scope": "CONCEPT ONLY / NOT FOR FABRICATION"
+      },
+      "visibility_before": {
+        "hide_viewport": false,
+        "hide_render": false,
+        "hide_get": false
+      },
+      "collection_membership": [
+        "03_COMMON_SHAFT_AND_SYMBOLIC_ROTORS"
+      ],
+      "matrix_world": [
+        [
+          1.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          1.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          1.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "world_transform_determinant": 1.0,
+      "modifiers": [],
+      "materials": [
+        "rotor"
+      ],
+      "polygon_material_indices": [
+        0
+      ],
+      "vertices": 60,
+      "triangles": 116,
+      "vertices_file": "024.vertices.f64",
+      "triangles_file": "024.triangles.u32",
+      "vertices_sha256": "4d871867b91c5f320a9451d937525228c681e53b1c2d7f4604c825ffc94e88ed",
+      "triangles_sha256": "1bdfa07971e342e757a235178e7a89edb8d9f137062d2f93ab7a8dd21b5b29e6",
+      "self_intersection_candidate_check": {
+        "execution": "COMPLETED",
+        "numerical": "NOT_ASSESSED",
+        "nonadjacent_BVH_overlap_pairs": 0,
+        "first_100_pairs": [],
+        "scope": "BVH candidates only; coplanar contact, crossing and penetration not classified"
+      }
+    },
+    {
+      "object_name": "Centrifugal_radial_swept_symbolic_blade_08",
+      "evaluated_name": "Centrifugal_radial_swept_symbolic_blade_08",
+      "is_instance": false,
+      "persistent_id": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "object_type": "MESH",
+      "object_properties": {
+        "scope": "CONCEPT ONLY / NOT FOR FABRICATION"
+      },
+      "visibility_before": {
+        "hide_viewport": false,
+        "hide_render": false,
+        "hide_get": false
+      },
+      "collection_membership": [
+        "03_COMMON_SHAFT_AND_SYMBOLIC_ROTORS"
+      ],
+      "matrix_world": [
+        [
+          1.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          1.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          1.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "world_transform_determinant": 1.0,
+      "modifiers": [],
+      "materials": [
+        "rotor"
+      ],
+      "polygon_material_indices": [
+        0
+      ],
+      "vertices": 60,
+      "triangles": 116,
+      "vertices_file": "025.vertices.f64",
+      "triangles_file": "025.triangles.u32",
+      "vertices_sha256": "917069db051741e5e8109447ab379ef8eb26abf376c1984020b636c3da8ed39e",
+      "triangles_sha256": "1bdfa07971e342e757a235178e7a89edb8d9f137062d2f93ab7a8dd21b5b29e6",
+      "self_intersection_candidate_check": {
+        "execution": "COMPLETED",
+        "numerical": "NOT_ASSESSED",
+        "nonadjacent_BVH_overlap_pairs": 0,
+        "first_100_pairs": [],
+        "scope": "BVH candidates only; coplanar contact, crossing and penetration not classified"
+      }
+    },
+    {
+      "object_name": "Centrifugal_radial_swept_symbolic_blade_09",
+      "evaluated_name": "Centrifugal_radial_swept_symbolic_blade_09",
+      "is_instance": false,
+      "persistent_id": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "object_type": "MESH",
+      "object_properties": {
+        "scope": "CONCEPT ONLY / NOT FOR FABRICATION"
+      },
+      "visibility_before": {
+        "hide_viewport": false,
+        "hide_render": false,
+        "hide_get": false
+      },
+      "collection_membership": [
+        "03_COMMON_SHAFT_AND_SYMBOLIC_ROTORS"
+      ],
+      "matrix_world": [
+        [
+          1.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          1.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          1.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "world_transform_determinant": 1.0,
+      "modifiers": [],
+      "materials": [
+        "rotor"
+      ],
+      "polygon_material_indices": [
+        0
+      ],
+      "vertices": 60,
+      "triangles": 116,
+      "vertices_file": "026.vertices.f64",
+      "triangles_file": "026.triangles.u32",
+      "vertices_sha256": "60355f35a1c292051ffe3e56703049844f8af98fdc51920bf384fe7da855613b",
+      "triangles_sha256": "1bdfa07971e342e757a235178e7a89edb8d9f137062d2f93ab7a8dd21b5b29e6",
+      "self_intersection_candidate_check": {
+        "execution": "COMPLETED",
+        "numerical": "NOT_ASSESSED",
+        "nonadjacent_BVH_overlap_pairs": 0,
+        "first_100_pairs": [],
+        "scope": "BVH candidates only; coplanar contact, crossing and penetration not classified"
+      }
+    },
+    {
+      "object_name": "Centrifugal_radial_swept_symbolic_blade_10",
+      "evaluated_name": "Centrifugal_radial_swept_symbolic_blade_10",
+      "is_instance": false,
+      "persistent_id": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "object_type": "MESH",
+      "object_properties": {
+        "scope": "CONCEPT ONLY / NOT FOR FABRICATION"
+      },
+      "visibility_before": {
+        "hide_viewport": false,
+        "hide_render": false,
+        "hide_get": false
+      },
+      "collection_membership": [
+        "03_COMMON_SHAFT_AND_SYMBOLIC_ROTORS"
+      ],
+      "matrix_world": [
+        [
+          1.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          1.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          1.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "world_transform_determinant": 1.0,
+      "modifiers": [],
+      "materials": [
+        "rotor"
+      ],
+      "polygon_material_indices": [
+        0
+      ],
+      "vertices": 60,
+      "triangles": 116,
+      "vertices_file": "027.vertices.f64",
+      "triangles_file": "027.triangles.u32",
+      "vertices_sha256": "0edf3620be0ad730833a900d09e136923820e4baba2b515180b34b2a08a94f54",
+      "triangles_sha256": "1bdfa07971e342e757a235178e7a89edb8d9f137062d2f93ab7a8dd21b5b29e6",
+      "self_intersection_candidate_check": {
+        "execution": "COMPLETED",
+        "numerical": "NOT_ASSESSED",
+        "nonadjacent_BVH_overlap_pairs": 0,
+        "first_100_pairs": [],
+        "scope": "BVH candidates only; coplanar contact, crossing and penetration not classified"
+      }
+    },
+    {
+      "object_name": "Centrifugal_radial_swept_symbolic_blade_11",
+      "evaluated_name": "Centrifugal_radial_swept_symbolic_blade_11",
+      "is_instance": false,
+      "persistent_id": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "object_type": "MESH",
+      "object_properties": {
+        "scope": "CONCEPT ONLY / NOT FOR FABRICATION"
+      },
+      "visibility_before": {
+        "hide_viewport": false,
+        "hide_render": false,
+        "hide_get": false
+      },
+      "collection_membership": [
+        "03_COMMON_SHAFT_AND_SYMBOLIC_ROTORS"
+      ],
+      "matrix_world": [
+        [
+          1.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          1.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          1.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "world_transform_determinant": 1.0,
+      "modifiers": [],
+      "materials": [
+        "rotor"
+      ],
+      "polygon_material_indices": [
+        0
+      ],
+      "vertices": 60,
+      "triangles": 116,
+      "vertices_file": "028.vertices.f64",
+      "triangles_file": "028.triangles.u32",
+      "vertices_sha256": "739d3cecef1fdc726884ea0910af0d83c190166b80b731e66fe096c7187a9629",
+      "triangles_sha256": "1bdfa07971e342e757a235178e7a89edb8d9f137062d2f93ab7a8dd21b5b29e6",
+      "self_intersection_candidate_check": {
+        "execution": "COMPLETED",
+        "numerical": "NOT_ASSESSED",
+        "nonadjacent_BVH_overlap_pairs": 0,
+        "first_100_pairs": [],
+        "scope": "BVH candidates only; coplanar contact, crossing and penetration not classified"
+      }
+    },
+    {
+      "object_name": "Centrifugal_radial_swept_symbolic_blade_12",
+      "evaluated_name": "Centrifugal_radial_swept_symbolic_blade_12",
+      "is_instance": false,
+      "persistent_id": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "object_type": "MESH",
+      "object_properties": {
+        "scope": "CONCEPT ONLY / NOT FOR FABRICATION"
+      },
+      "visibility_before": {
+        "hide_viewport": false,
+        "hide_render": false,
+        "hide_get": false
+      },
+      "collection_membership": [
+        "03_COMMON_SHAFT_AND_SYMBOLIC_ROTORS"
+      ],
+      "matrix_world": [
+        [
+          1.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          1.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          1.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "world_transform_determinant": 1.0,
+      "modifiers": [],
+      "materials": [
+        "rotor"
+      ],
+      "polygon_material_indices": [
+        0
+      ],
+      "vertices": 60,
+      "triangles": 116,
+      "vertices_file": "029.vertices.f64",
+      "triangles_file": "029.triangles.u32",
+      "vertices_sha256": "2d7da0754d7b63c3d75d0f62392f81330058f89cd332956294ad3ec947f3d6ec",
+      "triangles_sha256": "1bdfa07971e342e757a235178e7a89edb8d9f137062d2f93ab7a8dd21b5b29e6",
+      "self_intersection_candidate_check": {
+        "execution": "COMPLETED",
+        "numerical": "NOT_ASSESSED",
+        "nonadjacent_BVH_overlap_pairs": 0,
+        "first_100_pairs": [],
+        "scope": "BVH candidates only; coplanar contact, crossing and penetration not classified"
+      }
+    },
+    {
+      "object_name": "Turbine_hub_COUPLED_TO_COMMON_SHAFT",
+      "evaluated_name": "Turbine_hub_COUPLED_TO_COMMON_SHAFT",
+      "is_instance": false,
+      "persistent_id": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "object_type": "MESH",
+      "object_properties": {
+        "scope": "CONCEPT ONLY / NOT FOR FABRICATION"
+      },
+      "visibility_before": {
+        "hide_viewport": false,
+        "hide_render": false,
+        "hide_get": false
+      },
+      "collection_membership": [
+        "03_COMMON_SHAFT_AND_SYMBOLIC_ROTORS"
+      ],
+      "matrix_world": [
+        [
+          -4.371138828673793e-08,
+          0.0,
+          1.0,
+          425.0
+        ],
+        [
+          0.0,
+          1.0,
+          0.0,
+          0.0
+        ],
+        [
+          -1.0,
+          0.0,
+          -4.371138828673793e-08,
+          90.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "world_transform_determinant": 1.0,
+      "modifiers": [],
+      "materials": [
+        "rotor"
+      ],
+      "polygon_material_indices": [
+        0
+      ],
+      "vertices": 128,
+      "triangles": 252,
+      "vertices_file": "030.vertices.f64",
+      "triangles_file": "030.triangles.u32",
+      "vertices_sha256": "d9525bc45211c41063d8ddfd74b1f1ba3912d4e1c0be5f7ee151abfc6e4759ae",
+      "triangles_sha256": "3637a3a0b877d0af1f33510d07bb797c7d5a540cdc65b584020ee028b1ac7ea3",
+      "self_intersection_candidate_check": {
+        "execution": "COMPLETED",
+        "numerical": "NOT_ASSESSED",
+        "nonadjacent_BVH_overlap_pairs": 0,
+        "first_100_pairs": [],
+        "scope": "BVH candidates only; coplanar contact, crossing and penetration not classified"
+      }
+    },
+    {
+      "object_name": "Turbine_symbolic_non-aerodynamic_01",
+      "evaluated_name": "Turbine_symbolic_non-aerodynamic_01",
+      "is_instance": false,
+      "persistent_id": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "object_type": "MESH",
+      "object_properties": {
+        "scope": "CONCEPT ONLY / NOT FOR FABRICATION"
+      },
+      "visibility_before": {
+        "hide_viewport": false,
+        "hide_render": false,
+        "hide_get": false
+      },
+      "collection_membership": [
+        "03_COMMON_SHAFT_AND_SYMBOLIC_ROTORS"
+      ],
+      "matrix_world": [
+        [
+          1.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          1.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          1.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "world_transform_determinant": 1.0,
+      "modifiers": [],
+      "materials": [
+        "rotor"
+      ],
+      "polygon_material_indices": [
+        0
+      ],
+      "vertices": 8,
+      "triangles": 12,
+      "vertices_file": "031.vertices.f64",
+      "triangles_file": "031.triangles.u32",
+      "vertices_sha256": "3559bc5474a7644e3c7fe4222705f6f38a0f3889dc729e6c42eac2a14f9664f5",
+      "triangles_sha256": "f384d3e98d8d684baf363d37c88b9a3d46d905a59fae48b4fcf0b8f87667157d",
+      "self_intersection_candidate_check": {
+        "execution": "COMPLETED",
+        "numerical": "NOT_ASSESSED",
+        "nonadjacent_BVH_overlap_pairs": 0,
+        "first_100_pairs": [],
+        "scope": "BVH candidates only; coplanar contact, crossing and penetration not classified"
+      }
+    },
+    {
+      "object_name": "Turbine_symbolic_non-aerodynamic_02",
+      "evaluated_name": "Turbine_symbolic_non-aerodynamic_02",
+      "is_instance": false,
+      "persistent_id": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "object_type": "MESH",
+      "object_properties": {
+        "scope": "CONCEPT ONLY / NOT FOR FABRICATION"
+      },
+      "visibility_before": {
+        "hide_viewport": false,
+        "hide_render": false,
+        "hide_get": false
+      },
+      "collection_membership": [
+        "03_COMMON_SHAFT_AND_SYMBOLIC_ROTORS"
+      ],
+      "matrix_world": [
+        [
+          1.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          1.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          1.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "world_transform_determinant": 1.0,
+      "modifiers": [],
+      "materials": [
+        "rotor"
+      ],
+      "polygon_material_indices": [
+        0
+      ],
+      "vertices": 8,
+      "triangles": 12,
+      "vertices_file": "032.vertices.f64",
+      "triangles_file": "032.triangles.u32",
+      "vertices_sha256": "c3d8941f15150189a3abb6f79013515aa9c4d5cb2b7271c853864f127591bb3d",
+      "triangles_sha256": "f384d3e98d8d684baf363d37c88b9a3d46d905a59fae48b4fcf0b8f87667157d",
+      "self_intersection_candidate_check": {
+        "execution": "COMPLETED",
+        "numerical": "NOT_ASSESSED",
+        "nonadjacent_BVH_overlap_pairs": 0,
+        "first_100_pairs": [],
+        "scope": "BVH candidates only; coplanar contact, crossing and penetration not classified"
+      }
+    },
+    {
+      "object_name": "Turbine_symbolic_non-aerodynamic_03",
+      "evaluated_name": "Turbine_symbolic_non-aerodynamic_03",
+      "is_instance": false,
+      "persistent_id": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "object_type": "MESH",
+      "object_properties": {
+        "scope": "CONCEPT ONLY / NOT FOR FABRICATION"
+      },
+      "visibility_before": {
+        "hide_viewport": false,
+        "hide_render": false,
+        "hide_get": false
+      },
+      "collection_membership": [
+        "03_COMMON_SHAFT_AND_SYMBOLIC_ROTORS"
+      ],
+      "matrix_world": [
+        [
+          1.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          1.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          1.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "world_transform_determinant": 1.0,
+      "modifiers": [],
+      "materials": [
+        "rotor"
+      ],
+      "polygon_material_indices": [
+        0
+      ],
+      "vertices": 8,
+      "triangles": 12,
+      "vertices_file": "033.vertices.f64",
+      "triangles_file": "033.triangles.u32",
+      "vertices_sha256": "39d4a8cff9a2d1cd3eb348574757265e85ed0528c444db5f756b12155a922249",
+      "triangles_sha256": "f384d3e98d8d684baf363d37c88b9a3d46d905a59fae48b4fcf0b8f87667157d",
+      "self_intersection_candidate_check": {
+        "execution": "COMPLETED",
+        "numerical": "NOT_ASSESSED",
+        "nonadjacent_BVH_overlap_pairs": 0,
+        "first_100_pairs": [],
+        "scope": "BVH candidates only; coplanar contact, crossing and penetration not classified"
+      }
+    },
+    {
+      "object_name": "Turbine_symbolic_non-aerodynamic_04",
+      "evaluated_name": "Turbine_symbolic_non-aerodynamic_04",
+      "is_instance": false,
+      "persistent_id": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "object_type": "MESH",
+      "object_properties": {
+        "scope": "CONCEPT ONLY / NOT FOR FABRICATION"
+      },
+      "visibility_before": {
+        "hide_viewport": false,
+        "hide_render": false,
+        "hide_get": false
+      },
+      "collection_membership": [
+        "03_COMMON_SHAFT_AND_SYMBOLIC_ROTORS"
+      ],
+      "matrix_world": [
+        [
+          1.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          1.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          1.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "world_transform_determinant": 1.0,
+      "modifiers": [],
+      "materials": [
+        "rotor"
+      ],
+      "polygon_material_indices": [
+        0
+      ],
+      "vertices": 8,
+      "triangles": 12,
+      "vertices_file": "034.vertices.f64",
+      "triangles_file": "034.triangles.u32",
+      "vertices_sha256": "dc7f3415c1476a3bdfe421acf287227abe78422b4daadf8008f58bd0b8024040",
+      "triangles_sha256": "f384d3e98d8d684baf363d37c88b9a3d46d905a59fae48b4fcf0b8f87667157d",
+      "self_intersection_candidate_check": {
+        "execution": "COMPLETED",
+        "numerical": "NOT_ASSESSED",
+        "nonadjacent_BVH_overlap_pairs": 0,
+        "first_100_pairs": [],
+        "scope": "BVH candidates only; coplanar contact, crossing and penetration not classified"
+      }
+    },
+    {
+      "object_name": "Turbine_symbolic_non-aerodynamic_05",
+      "evaluated_name": "Turbine_symbolic_non-aerodynamic_05",
+      "is_instance": false,
+      "persistent_id": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "object_type": "MESH",
+      "object_properties": {
+        "scope": "CONCEPT ONLY / NOT FOR FABRICATION"
+      },
+      "visibility_before": {
+        "hide_viewport": false,
+        "hide_render": false,
+        "hide_get": false
+      },
+      "collection_membership": [
+        "03_COMMON_SHAFT_AND_SYMBOLIC_ROTORS"
+      ],
+      "matrix_world": [
+        [
+          1.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          1.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          1.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "world_transform_determinant": 1.0,
+      "modifiers": [],
+      "materials": [
+        "rotor"
+      ],
+      "polygon_material_indices": [
+        0
+      ],
+      "vertices": 8,
+      "triangles": 12,
+      "vertices_file": "035.vertices.f64",
+      "triangles_file": "035.triangles.u32",
+      "vertices_sha256": "aa65c0a900b9a6ec07110bfa68e54ab6a9e9e77d4bae8398cc2cd12225a91e8a",
+      "triangles_sha256": "f384d3e98d8d684baf363d37c88b9a3d46d905a59fae48b4fcf0b8f87667157d",
+      "self_intersection_candidate_check": {
+        "execution": "COMPLETED",
+        "numerical": "NOT_ASSESSED",
+        "nonadjacent_BVH_overlap_pairs": 0,
+        "first_100_pairs": [],
+        "scope": "BVH candidates only; coplanar contact, crossing and penetration not classified"
+      }
+    },
+    {
+      "object_name": "Turbine_symbolic_non-aerodynamic_06",
+      "evaluated_name": "Turbine_symbolic_non-aerodynamic_06",
+      "is_instance": false,
+      "persistent_id": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "object_type": "MESH",
+      "object_properties": {
+        "scope": "CONCEPT ONLY / NOT FOR FABRICATION"
+      },
+      "visibility_before": {
+        "hide_viewport": false,
+        "hide_render": false,
+        "hide_get": false
+      },
+      "collection_membership": [
+        "03_COMMON_SHAFT_AND_SYMBOLIC_ROTORS"
+      ],
+      "matrix_world": [
+        [
+          1.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          1.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          1.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "world_transform_determinant": 1.0,
+      "modifiers": [],
+      "materials": [
+        "rotor"
+      ],
+      "polygon_material_indices": [
+        0
+      ],
+      "vertices": 8,
+      "triangles": 12,
+      "vertices_file": "036.vertices.f64",
+      "triangles_file": "036.triangles.u32",
+      "vertices_sha256": "9c8047e40f00054fa42fcaea7fd2b34297e323166afdd1af2ca9d5bc37c2404c",
+      "triangles_sha256": "f384d3e98d8d684baf363d37c88b9a3d46d905a59fae48b4fcf0b8f87667157d",
+      "self_intersection_candidate_check": {
+        "execution": "COMPLETED",
+        "numerical": "NOT_ASSESSED",
+        "nonadjacent_BVH_overlap_pairs": 0,
+        "first_100_pairs": [],
+        "scope": "BVH candidates only; coplanar contact, crossing and penetration not classified"
+      }
+    },
+    {
+      "object_name": "Turbine_symbolic_non-aerodynamic_07",
+      "evaluated_name": "Turbine_symbolic_non-aerodynamic_07",
+      "is_instance": false,
+      "persistent_id": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "object_type": "MESH",
+      "object_properties": {
+        "scope": "CONCEPT ONLY / NOT FOR FABRICATION"
+      },
+      "visibility_before": {
+        "hide_viewport": false,
+        "hide_render": false,
+        "hide_get": false
+      },
+      "collection_membership": [
+        "03_COMMON_SHAFT_AND_SYMBOLIC_ROTORS"
+      ],
+      "matrix_world": [
+        [
+          1.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          1.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          1.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "world_transform_determinant": 1.0,
+      "modifiers": [],
+      "materials": [
+        "rotor"
+      ],
+      "polygon_material_indices": [
+        0
+      ],
+      "vertices": 8,
+      "triangles": 12,
+      "vertices_file": "037.vertices.f64",
+      "triangles_file": "037.triangles.u32",
+      "vertices_sha256": "bbdaaa34d522d9968418f6dab8cfc6cbcf14e155e7437478f0047486be3f9577",
+      "triangles_sha256": "f384d3e98d8d684baf363d37c88b9a3d46d905a59fae48b4fcf0b8f87667157d",
+      "self_intersection_candidate_check": {
+        "execution": "COMPLETED",
+        "numerical": "NOT_ASSESSED",
+        "nonadjacent_BVH_overlap_pairs": 0,
+        "first_100_pairs": [],
+        "scope": "BVH candidates only; coplanar contact, crossing and penetration not classified"
+      }
+    },
+    {
+      "object_name": "Turbine_symbolic_non-aerodynamic_08",
+      "evaluated_name": "Turbine_symbolic_non-aerodynamic_08",
+      "is_instance": false,
+      "persistent_id": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "object_type": "MESH",
+      "object_properties": {
+        "scope": "CONCEPT ONLY / NOT FOR FABRICATION"
+      },
+      "visibility_before": {
+        "hide_viewport": false,
+        "hide_render": false,
+        "hide_get": false
+      },
+      "collection_membership": [
+        "03_COMMON_SHAFT_AND_SYMBOLIC_ROTORS"
+      ],
+      "matrix_world": [
+        [
+          1.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          1.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          1.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "world_transform_determinant": 1.0,
+      "modifiers": [],
+      "materials": [
+        "rotor"
+      ],
+      "polygon_material_indices": [
+        0
+      ],
+      "vertices": 8,
+      "triangles": 12,
+      "vertices_file": "038.vertices.f64",
+      "triangles_file": "038.triangles.u32",
+      "vertices_sha256": "8a3071fa84a30cffdcd75eea92fdf3fd3776ded8be7bae7bd78dd9d2a22a8129",
+      "triangles_sha256": "f384d3e98d8d684baf363d37c88b9a3d46d905a59fae48b4fcf0b8f87667157d",
+      "self_intersection_candidate_check": {
+        "execution": "COMPLETED",
+        "numerical": "NOT_ASSESSED",
+        "nonadjacent_BVH_overlap_pairs": 0,
+        "first_100_pairs": [],
+        "scope": "BVH candidates only; coplanar contact, crossing and penetration not classified"
+      }
+    },
+    {
+      "object_name": "Turbine_symbolic_non-aerodynamic_09",
+      "evaluated_name": "Turbine_symbolic_non-aerodynamic_09",
+      "is_instance": false,
+      "persistent_id": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "object_type": "MESH",
+      "object_properties": {
+        "scope": "CONCEPT ONLY / NOT FOR FABRICATION"
+      },
+      "visibility_before": {
+        "hide_viewport": false,
+        "hide_render": false,
+        "hide_get": false
+      },
+      "collection_membership": [
+        "03_COMMON_SHAFT_AND_SYMBOLIC_ROTORS"
+      ],
+      "matrix_world": [
+        [
+          1.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          1.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          1.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "world_transform_determinant": 1.0,
+      "modifiers": [],
+      "materials": [
+        "rotor"
+      ],
+      "polygon_material_indices": [
+        0
+      ],
+      "vertices": 8,
+      "triangles": 12,
+      "vertices_file": "039.vertices.f64",
+      "triangles_file": "039.triangles.u32",
+      "vertices_sha256": "7efbae8412e3af4b613d61a2e2b9c1cff041b36d59b13ac6011610140054b535",
+      "triangles_sha256": "f384d3e98d8d684baf363d37c88b9a3d46d905a59fae48b4fcf0b8f87667157d",
+      "self_intersection_candidate_check": {
+        "execution": "COMPLETED",
+        "numerical": "NOT_ASSESSED",
+        "nonadjacent_BVH_overlap_pairs": 0,
+        "first_100_pairs": [],
+        "scope": "BVH candidates only; coplanar contact, crossing and penetration not classified"
+      }
+    },
+    {
+      "object_name": "Turbine_symbolic_non-aerodynamic_10",
+      "evaluated_name": "Turbine_symbolic_non-aerodynamic_10",
+      "is_instance": false,
+      "persistent_id": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "object_type": "MESH",
+      "object_properties": {
+        "scope": "CONCEPT ONLY / NOT FOR FABRICATION"
+      },
+      "visibility_before": {
+        "hide_viewport": false,
+        "hide_render": false,
+        "hide_get": false
+      },
+      "collection_membership": [
+        "03_COMMON_SHAFT_AND_SYMBOLIC_ROTORS"
+      ],
+      "matrix_world": [
+        [
+          1.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          1.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          1.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "world_transform_determinant": 1.0,
+      "modifiers": [],
+      "materials": [
+        "rotor"
+      ],
+      "polygon_material_indices": [
+        0
+      ],
+      "vertices": 8,
+      "triangles": 12,
+      "vertices_file": "040.vertices.f64",
+      "triangles_file": "040.triangles.u32",
+      "vertices_sha256": "36ffe12b2ea85f5388a57881aae8a2f5089019c980d85341bddbb22854e8fe4f",
+      "triangles_sha256": "f384d3e98d8d684baf363d37c88b9a3d46d905a59fae48b4fcf0b8f87667157d",
+      "self_intersection_candidate_check": {
+        "execution": "COMPLETED",
+        "numerical": "NOT_ASSESSED",
+        "nonadjacent_BVH_overlap_pairs": 0,
+        "first_100_pairs": [],
+        "scope": "BVH candidates only; coplanar contact, crossing and penetration not classified"
+      }
+    },
+    {
+      "object_name": "Turbine_symbolic_non-aerodynamic_11",
+      "evaluated_name": "Turbine_symbolic_non-aerodynamic_11",
+      "is_instance": false,
+      "persistent_id": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "object_type": "MESH",
+      "object_properties": {
+        "scope": "CONCEPT ONLY / NOT FOR FABRICATION"
+      },
+      "visibility_before": {
+        "hide_viewport": false,
+        "hide_render": false,
+        "hide_get": false
+      },
+      "collection_membership": [
+        "03_COMMON_SHAFT_AND_SYMBOLIC_ROTORS"
+      ],
+      "matrix_world": [
+        [
+          1.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          1.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          1.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "world_transform_determinant": 1.0,
+      "modifiers": [],
+      "materials": [
+        "rotor"
+      ],
+      "polygon_material_indices": [
+        0
+      ],
+      "vertices": 8,
+      "triangles": 12,
+      "vertices_file": "041.vertices.f64",
+      "triangles_file": "041.triangles.u32",
+      "vertices_sha256": "64d24bdd0e620d2208bf8650f287acac1280809427dae46678a1ef8a247b0653",
+      "triangles_sha256": "f384d3e98d8d684baf363d37c88b9a3d46d905a59fae48b4fcf0b8f87667157d",
+      "self_intersection_candidate_check": {
+        "execution": "COMPLETED",
+        "numerical": "NOT_ASSESSED",
+        "nonadjacent_BVH_overlap_pairs": 0,
+        "first_100_pairs": [],
+        "scope": "BVH candidates only; coplanar contact, crossing and penetration not classified"
+      }
+    },
+    {
+      "object_name": "Turbine_symbolic_non-aerodynamic_12",
+      "evaluated_name": "Turbine_symbolic_non-aerodynamic_12",
+      "is_instance": false,
+      "persistent_id": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "object_type": "MESH",
+      "object_properties": {
+        "scope": "CONCEPT ONLY / NOT FOR FABRICATION"
+      },
+      "visibility_before": {
+        "hide_viewport": false,
+        "hide_render": false,
+        "hide_get": false
+      },
+      "collection_membership": [
+        "03_COMMON_SHAFT_AND_SYMBOLIC_ROTORS"
+      ],
+      "matrix_world": [
+        [
+          1.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          1.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          1.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "world_transform_determinant": 1.0,
+      "modifiers": [],
+      "materials": [
+        "rotor"
+      ],
+      "polygon_material_indices": [
+        0
+      ],
+      "vertices": 8,
+      "triangles": 12,
+      "vertices_file": "042.vertices.f64",
+      "triangles_file": "042.triangles.u32",
+      "vertices_sha256": "8a69ae36a945ad589f859a0b51fa1a98dec3d3fff3bb564ee24ecbe38ce2259d",
+      "triangles_sha256": "f384d3e98d8d684baf363d37c88b9a3d46d905a59fae48b4fcf0b8f87667157d",
+      "self_intersection_candidate_check": {
+        "execution": "COMPLETED",
+        "numerical": "NOT_ASSESSED",
+        "nonadjacent_BVH_overlap_pairs": 0,
+        "first_100_pairs": [],
+        "scope": "BVH candidates only; coplanar contact, crossing and penetration not classified"
+      }
+    },
+    {
+      "object_name": "Annular_combustor_outer_liner_cutaway",
+      "evaluated_name": "Annular_combustor_outer_liner_cutaway",
+      "is_instance": false,
+      "persistent_id": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "object_type": "MESH",
+      "object_properties": {
+        "scope": "CONCEPT ONLY / NOT FOR FABRICATION",
+        "outer_diameter_mm": 148,
+        "axial_length_mm": 158,
+        "holes_are_real_mesh_openings": true,
+        "hole_sizes_status": "Illustrative layout only; not combustion or fabrication sizing"
+      },
+      "visibility_before": {
+        "hide_viewport": false,
+        "hide_render": false,
+        "hide_get": false
+      },
+      "collection_membership": [
+        "04_ANNULAR_COMBUSTOR"
+      ],
+      "matrix_world": [
+        [
+          1.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          1.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          1.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "world_transform_determinant": 1.0,
+      "modifiers": [],
+      "materials": [
+        "combustion"
+      ],
+      "polygon_material_indices": [
+        0
+      ],
+      "vertices": 802,
+      "triangles": 1632,
+      "vertices_file": "043.vertices.f64",
+      "triangles_file": "043.triangles.u32",
+      "vertices_sha256": "077182e9c4f6cf4a7bb094579d68f4026b943375a19a20795233e4992772649c",
+      "triangles_sha256": "efe92a03b2064e91bc6e65876cba3cb22ad0764d2c7e54bbbce0188bc212e42a",
+      "self_intersection_candidate_check": {
+        "execution": "COMPLETED",
+        "numerical": "NOT_ASSESSED",
+        "nonadjacent_BVH_overlap_pairs": 0,
+        "first_100_pairs": [],
+        "scope": "BVH candidates only; coplanar contact, crossing and penetration not classified"
+      }
+    },
+    {
+      "object_name": "Annular_combustor_inner_liner_cutaway",
+      "evaluated_name": "Annular_combustor_inner_liner_cutaway",
+      "is_instance": false,
+      "persistent_id": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "object_type": "MESH",
+      "object_properties": {
+        "scope": "CONCEPT ONLY / NOT FOR FABRICATION",
+        "outer_diameter_mm": 90,
+        "axial_length_mm": 158,
+        "holes_are_real_mesh_openings": true,
+        "hole_sizes_status": "Illustrative layout only; not combustion or fabrication sizing"
+      },
+      "visibility_before": {
+        "hide_viewport": false,
+        "hide_render": false,
+        "hide_get": false
+      },
+      "collection_membership": [
+        "04_ANNULAR_COMBUSTOR"
+      ],
+      "matrix_world": [
+        [
+          1.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          1.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          1.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "world_transform_determinant": 1.0,
+      "modifiers": [],
+      "materials": [
+        "combustion"
+      ],
+      "polygon_material_indices": [
+        0
+      ],
+      "vertices": 832,
+      "triangles": 1692,
+      "vertices_file": "044.vertices.f64",
+      "triangles_file": "044.triangles.u32",
+      "vertices_sha256": "65755b03ad3babb0d947ee1e515b7cdb18517fcecc5c5b1fef53c42b76568450",
+      "triangles_sha256": "09957a56f257b31499c00c02aef6dbe0db5bb413244f63607f56995377a1699c",
+      "self_intersection_candidate_check": {
+        "execution": "COMPLETED",
+        "numerical": "NOT_ASSESSED",
+        "nonadjacent_BVH_overlap_pairs": 1,
+        "first_100_pairs": [
+          [
+            921,
+            1195
+          ]
+        ],
+        "scope": "BVH candidates only; coplanar contact, crossing and penetration not classified"
+      }
+    },
+    {
+      "object_name": "Annular_combustor_perforated_dome",
+      "evaluated_name": "Annular_combustor_perforated_dome",
+      "is_instance": false,
+      "persistent_id": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "object_type": "MESH",
+      "object_properties": {
+        "scope": "CONCEPT ONLY / NOT FOR FABRICATION",
+        "outer_diameter_mm": 148,
+        "axial_length_mm": 4,
+        "primary_air_ports_are_real_mesh_openings": true,
+        "swirler_status": "Air passages around injector placeholders; swirl vane aero design not supplied"
+      },
+      "visibility_before": {
+        "hide_viewport": false,
+        "hide_render": false,
+        "hide_get": false
+      },
+      "collection_membership": [
+        "04_ANNULAR_COMBUSTOR"
+      ],
+      "matrix_world": [
+        [
+          1.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          1.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          1.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "world_transform_determinant": 1.0,
+      "modifiers": [],
+      "materials": [
+        "combustion"
+      ],
+      "polygon_material_indices": [
+        0
+      ],
+      "vertices": 580,
+      "triangles": 1172,
+      "vertices_file": "045.vertices.f64",
+      "triangles_file": "045.triangles.u32",
+      "vertices_sha256": "377fad324f92463b874d81e6a3f504cc3aef6301ea01c0875aeb2f4ba097b044",
+      "triangles_sha256": "1c9683c1b983e79a591f724210dad24ad8127bdd4307248802b4817a129961bd",
+      "self_intersection_candidate_check": {
+        "execution": "COMPLETED",
+        "numerical": "NOT_ASSESSED",
+        "nonadjacent_BVH_overlap_pairs": 0,
+        "first_100_pairs": [],
+        "scope": "BVH candidates only; coplanar contact, crossing and penetration not classified"
+      }
+    },
+    {
+      "object_name": "Exhaust_duct_illustrative",
+      "evaluated_name": "Exhaust_duct_illustrative",
+      "is_instance": false,
+      "persistent_id": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "object_type": "MESH",
+      "object_properties": {
+        "scope": "CONCEPT ONLY / NOT FOR FABRICATION",
+        "outer_diameter_mm": 156,
+        "axial_length_mm": 190
+      },
+      "visibility_before": {
+        "hide_viewport": false,
+        "hide_render": false,
+        "hide_get": false
+      },
+      "collection_membership": [
+        "05_EXHAUST"
+      ],
+      "matrix_world": [
+        [
+          1.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          1.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          1.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "world_transform_determinant": 1.0,
+      "modifiers": [],
+      "materials": [
+        "shell"
+      ],
+      "polygon_material_indices": [
+        0
+      ],
+      "vertices": 244,
+      "triangles": 484,
+      "vertices_file": "046.vertices.f64",
+      "triangles_file": "046.triangles.u32",
+      "vertices_sha256": "7b032bbcb5a5a6018f1bc11e540b8232199fc531c07d115afb0022dc51d7a591",
+      "triangles_sha256": "80c603ada72521cdd220e3b042cfe111d7249a8bb599c63b49325e43e8f0e403",
+      "self_intersection_candidate_check": {
+        "execution": "COMPLETED",
+        "numerical": "NOT_ASSESSED",
+        "nonadjacent_BVH_overlap_pairs": 0,
+        "first_100_pairs": [],
+        "scope": "BVH candidates only; coplanar contact, crossing and penetration not classified"
+      }
+    },
+    {
+      "object_name": "Exhaust_central_cone",
+      "evaluated_name": "Exhaust_central_cone",
+      "is_instance": false,
+      "persistent_id": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "object_type": "MESH",
+      "object_properties": {
+        "scope": "CONCEPT ONLY / NOT FOR FABRICATION",
+        "outer_diameter_mm": 50,
+        "axial_length_mm": 90
+      },
+      "visibility_before": {
+        "hide_viewport": false,
+        "hide_render": false,
+        "hide_get": false
+      },
+      "collection_membership": [
+        "05_EXHAUST"
+      ],
+      "matrix_world": [
+        [
+          1.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          1.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          1.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "world_transform_determinant": 1.0,
+      "modifiers": [],
+      "materials": [
+        "shell"
+      ],
+      "polygon_material_indices": [
+        0
+      ],
+      "vertices": 244,
+      "triangles": 484,
+      "vertices_file": "047.vertices.f64",
+      "triangles_file": "047.triangles.u32",
+      "vertices_sha256": "32a0da24d169f0f220d8e0b2b2b94616d075ac005e9c1726d2a0f9dd5667efe5",
+      "triangles_sha256": "80c603ada72521cdd220e3b042cfe111d7249a8bb599c63b49325e43e8f0e403",
+      "self_intersection_candidate_check": {
+        "execution": "COMPLETED",
+        "numerical": "NOT_ASSESSED",
+        "nonadjacent_BVH_overlap_pairs": 0,
+        "first_100_pairs": [],
+        "scope": "BVH candidates only; coplanar contact, crossing and penetration not classified"
+      }
+    },
+    {
+      "object_name": "Fuel_connected_manifold_branches_and_inlet",
+      "evaluated_name": "Fuel_connected_manifold_branches_and_inlet",
+      "is_instance": false,
+      "persistent_id": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "object_type": "MESH",
+      "object_properties": {
+        "scope": "CONCEPT ONLY / NOT FOR FABRICATION",
+        "fuel_route": "External inlet -> hollow annular manifold -> eight branches -> injector placeholders",
+        "injector_status": "Positions/directions only; actual atomization, flow, pressure and orifice design NOT specified",
+        "fuel_status": "Liquid-fuel supply architecture only; pump, regulator and control components not selected"
+      },
+      "visibility_before": {
+        "hide_viewport": false,
+        "hide_render": false,
+        "hide_get": false
+      },
+      "collection_membership": [
+        "06_FUEL_MANIFOLD_AND_INJECTOR_POSITIONS"
+      ],
+      "matrix_world": [
+        [
+          7.549790126404332e-08,
+          0.0,
+          1.0,
+          214.0
+        ],
+        [
+          0.0,
+          1.0,
+          0.0,
+          0.0
+        ],
+        [
+          -1.0,
+          0.0,
+          7.549790126404332e-08,
+          90.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "world_transform_determinant": 1.0,
+      "modifiers": [],
+      "materials": [
+        "fuel"
+      ],
+      "polygon_material_indices": [
+        0
+      ],
+      "vertices": 5576,
+      "triangles": 11188,
+      "vertices_file": "048.vertices.f64",
+      "triangles_file": "048.triangles.u32",
+      "vertices_sha256": "d1dc3813a04621be71cbbe90d99ad71fee4b170ac1aef0c26276144dd8301e90",
+      "triangles_sha256": "f3f0b1ce3562f64cf22de1731c19573beb6031f782ba85256bb1f2961f0c461a",
+      "self_intersection_candidate_check": {
+        "execution": "COMPLETED",
+        "numerical": "NOT_ASSESSED",
+        "nonadjacent_BVH_overlap_pairs": 0,
+        "first_100_pairs": [],
+        "scope": "BVH candidates only; coplanar contact, crossing and penetration not classified"
+      }
+    },
+    {
+      "object_name": "AIR_1_line",
+      "evaluated_name": "AIR_1_line",
+      "is_instance": false,
+      "persistent_id": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "object_type": "MESH",
+      "object_properties": {
+        "scope": "CONCEPT ONLY / NOT FOR FABRICATION",
+        "flow_annotation": true,
+        "excluded_from_engine_envelope": true
+      },
+      "visibility_before": {
+        "hide_viewport": false,
+        "hide_render": false,
+        "hide_get": false
+      },
+      "collection_membership": [
+        "07_FLOW_ARROWS_VIEW_ONLY"
+      ],
+      "matrix_world": [
+        [
+          -1.0,
+          5.2059412780636194e-08,
+          1.0883695011898453e-07,
+          138.0
+        ],
+        [
+          8.742277657347586e-08,
+          -0.30901774764060974,
+          0.9510562419891357,
+          70.85370635986328
+        ],
+        [
+          8.314398058928418e-08,
+          0.9510562419891357,
+          0.30901774764060974,
+          113.02177429199219
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "world_transform_determinant": 0.9999999403953552,
+      "modifiers": [],
+      "materials": [
+        "air"
+      ],
+      "polygon_material_indices": [
+        0
+      ],
+      "vertices": 64,
+      "triangles": 124,
+      "vertices_file": "049.vertices.f64",
+      "triangles_file": "049.triangles.u32",
+      "vertices_sha256": "d69e6e8422607bd7f423bb45afb3a7e51e332b175f8aef2dad72a0b68f0c3631",
+      "triangles_sha256": "e5b85689a299cf4ea6a7dfdfc84a61c97cb02487f9ff1bb7f61709dd0d97124f",
+      "self_intersection_candidate_check": {
+        "execution": "COMPLETED",
+        "numerical": "NOT_ASSESSED",
+        "nonadjacent_BVH_overlap_pairs": 0,
+        "first_100_pairs": [],
+        "scope": "BVH candidates only; coplanar contact, crossing and penetration not classified"
+      }
+    },
+    {
+      "object_name": "AIR_1_direction",
+      "evaluated_name": "AIR_1_direction",
+      "is_instance": false,
+      "persistent_id": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "object_type": "MESH",
+      "object_properties": {
+        "scope": "CONCEPT ONLY / NOT FOR FABRICATION",
+        "flow_annotation": true,
+        "excluded_from_engine_envelope": true
+      },
+      "visibility_before": {
+        "hide_viewport": false,
+        "hide_render": false,
+        "hide_get": false
+      },
+      "collection_membership": [
+        "07_FLOW_ARROWS_VIEW_ONLY"
+      ],
+      "matrix_world": [
+        [
+          -1.0,
+          5.205948383490977e-08,
+          1.0883690748642039e-07,
+          138.0
+        ],
+        [
+          8.742277657347586e-08,
+          -0.3090170621871948,
+          0.9510564804077148,
+          74.18240356445312
+        ],
+        [
+          8.314397348385683e-08,
+          0.9510564804077148,
+          0.3090170621871948,
+          114.10333251953125
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "world_transform_determinant": 0.9999999403953552,
+      "modifiers": [],
+      "materials": [
+        "air"
+      ],
+      "polygon_material_indices": [
+        0
+      ],
+      "vertices": 25,
+      "triangles": 46,
+      "vertices_file": "050.vertices.f64",
+      "triangles_file": "050.triangles.u32",
+      "vertices_sha256": "8560a267447ce6e474a157ac2f5c86b4121195b02c856d30ef9b7a3a7f7a9780",
+      "triangles_sha256": "65e67ee86b39f98ef68fae4ac58f33d092aa52e4a57d7706e4d37904cd0d0858",
+      "self_intersection_candidate_check": {
+        "execution": "COMPLETED",
+        "numerical": "NOT_ASSESSED",
+        "nonadjacent_BVH_overlap_pairs": 0,
+        "first_100_pairs": [],
+        "scope": "BVH candidates only; coplanar contact, crossing and penetration not classified"
+      }
+    },
+    {
+      "object_name": "AIR_2_line",
+      "evaluated_name": "AIR_2_line",
+      "is_instance": false,
+      "persistent_id": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "object_type": "MESH",
+      "object_properties": {
+        "scope": "CONCEPT ONLY / NOT FOR FABRICATION",
+        "flow_annotation": true,
+        "excluded_from_engine_envelope": true
+      },
+      "visibility_before": {
+        "hide_viewport": false,
+        "hide_render": false,
+        "hide_get": false
+      },
+      "collection_membership": [
+        "07_FLOW_ARROWS_VIEW_ONLY"
+      ],
+      "matrix_world": [
+        [
+          0.21974427998065948,
+          0.0694776251912117,
+          0.9730803370475769,
+          169.54037475585938
+        ],
+        [
+          0.9755575060844421,
+          -0.015649884939193726,
+          -0.21918627619743347,
+          73.08460235595703
+        ],
+        [
+          5.254693746792327e-08,
+          0.9974607229232788,
+          -0.07121839374303818,
+          113.74662780761719
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "world_transform_determinant": 1.0,
+      "modifiers": [],
+      "materials": [
+        "air"
+      ],
+      "polygon_material_indices": [
+        0
+      ],
+      "vertices": 64,
+      "triangles": 124,
+      "vertices_file": "051.vertices.f64",
+      "triangles_file": "051.triangles.u32",
+      "vertices_sha256": "4254eeea411f590c5194992669ebb271050fe223268c00cf6ca4ccda3aad3513",
+      "triangles_sha256": "e5b85689a299cf4ea6a7dfdfc84a61c97cb02487f9ff1bb7f61709dd0d97124f",
+      "self_intersection_candidate_check": {
+        "execution": "COMPLETED",
+        "numerical": "NOT_ASSESSED",
+        "nonadjacent_BVH_overlap_pairs": 0,
+        "first_100_pairs": [],
+        "scope": "BVH candidates only; coplanar contact, crossing and penetration not classified"
+      }
+    },
+    {
+      "object_name": "AIR_2_direction",
+      "evaluated_name": "AIR_2_direction",
+      "is_instance": false,
+      "persistent_id": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "object_type": "MESH",
+      "object_properties": {
+        "scope": "CONCEPT ONLY / NOT FOR FABRICATION",
+        "flow_annotation": true,
+        "excluded_from_engine_envelope": true
+      },
+      "visibility_before": {
+        "hide_viewport": false,
+        "hide_render": false,
+        "hide_get": false
+      },
+      "collection_membership": [
+        "07_FLOW_ARROWS_VIEW_ONLY"
+      ],
+      "matrix_world": [
+        [
+          0.21974438428878784,
+          0.06947749853134155,
+          0.9730802774429321,
+          187.0807647705078
+        ],
+        [
+          0.9755575060844421,
+          -0.01564989797770977,
+          -0.21918639540672302,
+          69.13362884521484
+        ],
+        [
+          8.426754760648691e-08,
+          0.9974607825279236,
+          -0.07121827453374863,
+          112.46287536621094
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "world_transform_determinant": 1.0,
+      "modifiers": [],
+      "materials": [
+        "air"
+      ],
+      "polygon_material_indices": [
+        0
+      ],
+      "vertices": 25,
+      "triangles": 46,
+      "vertices_file": "052.vertices.f64",
+      "triangles_file": "052.triangles.u32",
+      "vertices_sha256": "3247677ea47413b29447f00ba37e74329bd1f2c996002ba717a1a3ab063f31a0",
+      "triangles_sha256": "65e67ee86b39f98ef68fae4ac58f33d092aa52e4a57d7706e4d37904cd0d0858",
+      "self_intersection_candidate_check": {
+        "execution": "COMPLETED",
+        "numerical": "NOT_ASSESSED",
+        "nonadjacent_BVH_overlap_pairs": 0,
+        "first_100_pairs": [],
+        "scope": "BVH candidates only; coplanar contact, crossing and penetration not classified"
+      }
+    },
+    {
+      "object_name": "AIR_3_line",
+      "evaluated_name": "AIR_3_line",
+      "is_instance": false,
+      "persistent_id": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "object_type": "MESH",
+      "object_properties": {
+        "scope": "CONCEPT ONLY / NOT FOR FABRICATION",
+        "flow_annotation": true,
+        "excluded_from_engine_envelope": true
+      },
+      "visibility_before": {
+        "hide_viewport": false,
+        "hide_render": false,
+        "hide_get": false
+      },
+      "collection_membership": [
+        "07_FLOW_ARROWS_VIEW_ONLY"
+      ],
+      "matrix_world": [
+        [
+          0.02640889585018158,
+          0.00857750978320837,
+          0.999614417552948,
+          229.50057983398438
+        ],
+        [
+          0.9996512532234192,
+          -0.000226658332394436,
+          -0.02640792354941368,
+          58.52958679199219
+        ],
+        [
+          5.672321634619948e-08,
+          0.9999631643295288,
+          -0.008580503985285759,
+          109.01741027832031
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "world_transform_determinant": 1.0,
+      "modifiers": [],
+      "materials": [
+        "air"
+      ],
+      "polygon_material_indices": [
+        0
+      ],
+      "vertices": 64,
+      "triangles": 124,
+      "vertices_file": "053.vertices.f64",
+      "triangles_file": "053.triangles.u32",
+      "vertices_sha256": "e5fd303fa26114382225faac3a152956e90ca3ab0f06ea61c5f44b6a75bd59f0",
+      "triangles_sha256": "e5b85689a299cf4ea6a7dfdfc84a61c97cb02487f9ff1bb7f61709dd0d97124f",
+      "self_intersection_candidate_check": {
+        "execution": "COMPLETED",
+        "numerical": "NOT_ASSESSED",
+        "nonadjacent_BVH_overlap_pairs": 0,
+        "first_100_pairs": [],
+        "scope": "BVH candidates only; coplanar contact, crossing and penetration not classified"
+      }
+    },
+    {
+      "object_name": "AIR_3_direction",
+      "evaluated_name": "AIR_3_direction",
+      "is_instance": false,
+      "persistent_id": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "object_type": "MESH",
+      "object_properties": {
+        "scope": "CONCEPT ONLY / NOT FOR FABRICATION",
+        "flow_annotation": true,
+        "excluded_from_engine_envelope": true
+      },
+      "visibility_before": {
+        "hide_viewport": false,
+        "hide_render": false,
+        "hide_get": false
+      },
+      "collection_membership": [
+        "07_FLOW_ARROWS_VIEW_ONLY"
+      ],
+      "matrix_world": [
+        [
+          0.02640889585018158,
+          0.008577506989240646,
+          0.999614417552948,
+          246.00115966796875
+        ],
+        [
+          0.9996512532234192,
+          -0.00022674768115393817,
+          -0.026407921686768532,
+          58.09366989135742
+        ],
+        [
+          1.4610985488161532e-07,
+          0.9999631643295288,
+          -0.008580503985285759,
+          108.87577819824219
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "world_transform_determinant": 1.0,
+      "modifiers": [],
+      "materials": [
+        "air"
+      ],
+      "polygon_material_indices": [
+        0
+      ],
+      "vertices": 25,
+      "triangles": 46,
+      "vertices_file": "054.vertices.f64",
+      "triangles_file": "054.triangles.u32",
+      "vertices_sha256": "b008208959fb7f70c156a90acdbeb2491159acdb653fdbec6e9e3ed3d6c20a2c",
+      "triangles_sha256": "65e67ee86b39f98ef68fae4ac58f33d092aa52e4a57d7706e4d37904cd0d0858",
+      "self_intersection_candidate_check": {
+        "execution": "COMPLETED",
+        "numerical": "NOT_ASSESSED",
+        "nonadjacent_BVH_overlap_pairs": 0,
+        "first_100_pairs": [],
+        "scope": "BVH candidates only; coplanar contact, crossing and penetration not classified"
+      }
+    },
+    {
+      "object_name": "AIR_4_line",
+      "evaluated_name": "AIR_4_line",
+      "is_instance": false,
+      "persistent_id": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "object_type": "MESH",
+      "object_properties": {
+        "scope": "CONCEPT ONLY / NOT FOR FABRICATION",
+        "flow_annotation": true,
+        "excluded_from_engine_envelope": true
+      },
+      "visibility_before": {
+        "hide_viewport": false,
+        "hide_render": false,
+        "hide_get": false
+      },
+      "collection_membership": [
+        "07_FLOW_ARROWS_VIEW_ONLY"
+      ],
+      "matrix_world": [
+        [
+          1.0,
+          0.0,
+          0.0,
+          280.0
+        ],
+        [
+          0.0,
+          -0.25881892442703247,
+          -0.9659258723258972,
+          70.51258850097656
+        ],
+        [
+          0.0,
+          0.9659258723258972,
+          -0.25881892442703247,
+          108.89379119873047
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "world_transform_determinant": 1.0,
+      "modifiers": [],
+      "materials": [
+        "air"
+      ],
+      "polygon_material_indices": [
+        0
+      ],
+      "vertices": 64,
+      "triangles": 124,
+      "vertices_file": "055.vertices.f64",
+      "triangles_file": "055.triangles.u32",
+      "vertices_sha256": "91536a111ed7e8b09292d27ebdaa367941e648b47f474f62a6d15c3a8a8f4762",
+      "triangles_sha256": "e5b85689a299cf4ea6a7dfdfc84a61c97cb02487f9ff1bb7f61709dd0d97124f",
+      "self_intersection_candidate_check": {
+        "execution": "COMPLETED",
+        "numerical": "NOT_ASSESSED",
+        "nonadjacent_BVH_overlap_pairs": 0,
+        "first_100_pairs": [],
+        "scope": "BVH candidates only; coplanar contact, crossing and penetration not classified"
+      }
+    },
+    {
+      "object_name": "AIR_4_direction",
+      "evaluated_name": "AIR_4_direction",
+      "is_instance": false,
+      "persistent_id": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "object_type": "MESH",
+      "object_properties": {
+        "scope": "CONCEPT ONLY / NOT FOR FABRICATION",
+        "flow_annotation": true,
+        "excluded_from_engine_envelope": true
+      },
+      "visibility_before": {
+        "hide_viewport": false,
+        "hide_render": false,
+        "hide_get": false
+      },
+      "collection_membership": [
+        "07_FLOW_ARROWS_VIEW_ONLY"
+      ],
+      "matrix_world": [
+        [
+          1.0,
+          0.0,
+          0.0,
+          280.0
+        ],
+        [
+          0.0,
+          -0.2588188052177429,
+          -0.9659258723258972,
+          62.785179138183594
+        ],
+        [
+          0.0,
+          0.9659258723258972,
+          -0.2588188052177429,
+          106.8232421875
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "world_transform_determinant": 0.9999999403953552,
+      "modifiers": [],
+      "materials": [
+        "air"
+      ],
+      "polygon_material_indices": [
+        0
+      ],
+      "vertices": 25,
+      "triangles": 46,
+      "vertices_file": "056.vertices.f64",
+      "triangles_file": "056.triangles.u32",
+      "vertices_sha256": "c946dbbd3740989bcb8d7e771f98b7c006380789e8a1c7d623aad3262934961f",
+      "triangles_sha256": "65e67ee86b39f98ef68fae4ac58f33d092aa52e4a57d7706e4d37904cd0d0858",
+      "self_intersection_candidate_check": {
+        "execution": "COMPLETED",
+        "numerical": "NOT_ASSESSED",
+        "nonadjacent_BVH_overlap_pairs": 0,
+        "first_100_pairs": [],
+        "scope": "BVH candidates only; coplanar contact, crossing and penetration not classified"
+      }
+    },
+    {
+      "object_name": "AIR_5_line",
+      "evaluated_name": "AIR_5_line",
+      "is_instance": false,
+      "persistent_id": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "object_type": "MESH",
+      "object_properties": {
+        "scope": "CONCEPT ONLY / NOT FOR FABRICATION",
+        "flow_annotation": true,
+        "excluded_from_engine_envelope": true
+      },
+      "visibility_before": {
+        "hide_viewport": false,
+        "hide_render": false,
+        "hide_get": false
+      },
+      "collection_membership": [
+        "07_FLOW_ARROWS_VIEW_ONLY"
+      ],
+      "matrix_world": [
+        [
+          1.0,
+          0.0,
+          0.0,
+          350.0
+        ],
+        [
+          0.0,
+          -0.25881892442703247,
+          -0.9659258723258972,
+          70.51258850097656
+        ],
+        [
+          0.0,
+          0.9659258723258972,
+          -0.25881892442703247,
+          108.89379119873047
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "world_transform_determinant": 1.0,
+      "modifiers": [],
+      "materials": [
+        "air"
+      ],
+      "polygon_material_indices": [
+        0
+      ],
+      "vertices": 64,
+      "triangles": 124,
+      "vertices_file": "057.vertices.f64",
+      "triangles_file": "057.triangles.u32",
+      "vertices_sha256": "262629940d1ae96b23f85995536f22d3ca3f7ab602579947d945c2f4768adafe",
+      "triangles_sha256": "e5b85689a299cf4ea6a7dfdfc84a61c97cb02487f9ff1bb7f61709dd0d97124f",
+      "self_intersection_candidate_check": {
+        "execution": "COMPLETED",
+        "numerical": "NOT_ASSESSED",
+        "nonadjacent_BVH_overlap_pairs": 0,
+        "first_100_pairs": [],
+        "scope": "BVH candidates only; coplanar contact, crossing and penetration not classified"
+      }
+    },
+    {
+      "object_name": "AIR_5_direction",
+      "evaluated_name": "AIR_5_direction",
+      "is_instance": false,
+      "persistent_id": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "object_type": "MESH",
+      "object_properties": {
+        "scope": "CONCEPT ONLY / NOT FOR FABRICATION",
+        "flow_annotation": true,
+        "excluded_from_engine_envelope": true
+      },
+      "visibility_before": {
+        "hide_viewport": false,
+        "hide_render": false,
+        "hide_get": false
+      },
+      "collection_membership": [
+        "07_FLOW_ARROWS_VIEW_ONLY"
+      ],
+      "matrix_world": [
+        [
+          1.0,
+          0.0,
+          0.0,
+          350.0
+        ],
+        [
+          0.0,
+          -0.2588188052177429,
+          -0.9659258723258972,
+          62.785179138183594
+        ],
+        [
+          0.0,
+          0.9659258723258972,
+          -0.2588188052177429,
+          106.8232421875
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "world_transform_determinant": 0.9999999403953552,
+      "modifiers": [],
+      "materials": [
+        "air"
+      ],
+      "polygon_material_indices": [
+        0
+      ],
+      "vertices": 25,
+      "triangles": 46,
+      "vertices_file": "058.vertices.f64",
+      "triangles_file": "058.triangles.u32",
+      "vertices_sha256": "9a63cce0fec1a177367986854c83b28e38ba1ed7e19fffc40fc0e8ce3157dfcf",
+      "triangles_sha256": "65e67ee86b39f98ef68fae4ac58f33d092aa52e4a57d7706e4d37904cd0d0858",
+      "self_intersection_candidate_check": {
+        "execution": "COMPLETED",
+        "numerical": "NOT_ASSESSED",
+        "nonadjacent_BVH_overlap_pairs": 0,
+        "first_100_pairs": [],
+        "scope": "BVH candidates only; coplanar contact, crossing and penetration not classified"
+      }
+    },
+    {
+      "object_name": "HOT_GAS_line",
+      "evaluated_name": "HOT_GAS_line",
+      "is_instance": false,
+      "persistent_id": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "object_type": "MESH",
+      "object_properties": {
+        "scope": "CONCEPT ONLY / NOT FOR FABRICATION",
+        "flow_annotation": true,
+        "excluded_from_engine_envelope": true
+      },
+      "visibility_before": {
+        "hide_viewport": false,
+        "hide_render": false,
+        "hide_get": false
+      },
+      "collection_membership": [
+        "07_FLOW_ARROWS_VIEW_ONLY"
+      ],
+      "matrix_world": [
+        [
+          -4.371138828673793e-08,
+          4.371138828673793e-08,
+          1.0,
+          330.0
+        ],
+        [
+          1.0,
+          1.910685676922942e-15,
+          4.371138828673793e-08,
+          56.02369689941406
+        ],
+        [
+          0.0,
+          1.0,
+          -4.371138828673793e-08,
+          105.01150512695312
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "world_transform_determinant": 1.0,
+      "modifiers": [],
+      "materials": [
+        "combustion"
+      ],
+      "polygon_material_indices": [
+        0
+      ],
+      "vertices": 64,
+      "triangles": 124,
+      "vertices_file": "059.vertices.f64",
+      "triangles_file": "059.triangles.u32",
+      "vertices_sha256": "4f3e759aea879872a3ac9aed17fa912da2cd709bb84bd489d01390e3838e62d2",
+      "triangles_sha256": "e5b85689a299cf4ea6a7dfdfc84a61c97cb02487f9ff1bb7f61709dd0d97124f",
+      "self_intersection_candidate_check": {
+        "execution": "COMPLETED",
+        "numerical": "NOT_ASSESSED",
+        "nonadjacent_BVH_overlap_pairs": 0,
+        "first_100_pairs": [],
+        "scope": "BVH candidates only; coplanar contact, crossing and penetration not classified"
+      }
+    },
+    {
+      "object_name": "HOT_GAS_direction",
+      "evaluated_name": "HOT_GAS_direction",
+      "is_instance": false,
+      "persistent_id": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "object_type": "MESH",
+      "object_properties": {
+        "scope": "CONCEPT ONLY / NOT FOR FABRICATION",
+        "flow_annotation": true,
+        "excluded_from_engine_envelope": true
+      },
+      "visibility_before": {
+        "hide_viewport": false,
+        "hide_render": false,
+        "hide_get": false
+      },
+      "collection_membership": [
+        "07_FLOW_ARROWS_VIEW_ONLY"
+      ],
+      "matrix_world": [
+        [
+          -4.371138828673793e-08,
+          4.371138828673793e-08,
+          1.0,
+          375.0
+        ],
+        [
+          1.0,
+          1.910685676922942e-15,
+          4.371138828673793e-08,
+          56.02369689941406
+        ],
+        [
+          0.0,
+          1.0,
+          -4.371138828673793e-08,
+          105.01150512695312
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "world_transform_determinant": 1.0,
+      "modifiers": [],
+      "materials": [
+        "combustion"
+      ],
+      "polygon_material_indices": [
+        0
+      ],
+      "vertices": 25,
+      "triangles": 46,
+      "vertices_file": "060.vertices.f64",
+      "triangles_file": "060.triangles.u32",
+      "vertices_sha256": "7fcbbb74d9036039daaee256e64b958ab9085ceb5f9fb7f5823283a186c56b8f",
+      "triangles_sha256": "65e67ee86b39f98ef68fae4ac58f33d092aa52e4a57d7706e4d37904cd0d0858",
+      "self_intersection_candidate_check": {
+        "execution": "COMPLETED",
+        "numerical": "NOT_ASSESSED",
+        "nonadjacent_BVH_overlap_pairs": 0,
+        "first_100_pairs": [],
+        "scope": "BVH candidates only; coplanar contact, crossing and penetration not classified"
+      }
+    },
+    {
+      "object_name": "Common_comparison_rail_-1",
+      "evaluated_name": "Common_comparison_rail_-1",
+      "is_instance": false,
+      "persistent_id": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "object_type": "MESH",
+      "object_properties": {
+        "scope": "CONCEPT ONLY / NOT FOR FABRICATION",
+        "excluded_from_engine_envelope": true
+      },
+      "visibility_before": {
+        "hide_viewport": false,
+        "hide_render": false,
+        "hide_get": false
+      },
+      "collection_membership": [
+        "OPTIONAL_1500x500_COMPARISON_FRAME_HIDDEN"
+      ],
+      "matrix_world": [
+        [
+          1.0,
+          0.0,
+          0.0,
+          750.0
+        ],
+        [
+          0.0,
+          1.0,
+          0.0,
+          -238.0
+        ],
+        [
+          0.0,
+          0.0,
+          1.0,
+          -30.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "world_transform_determinant": 1.0,
+      "modifiers": [],
+      "materials": [
+        "frame"
+      ],
+      "polygon_material_indices": [
+        0
+      ],
+      "vertices": 8,
+      "triangles": 12,
+      "vertices_file": "061.vertices.f64",
+      "triangles_file": "061.triangles.u32",
+      "vertices_sha256": "6b283fcdd92cf5b90ab341c2d087561ce4a03f085b33ef4b4b9b12ffb639df7e",
+      "triangles_sha256": "ed0ea7ba4006868a4e0c8bd80a86027214bf9a1c1789077925d7142972625de0",
+      "self_intersection_candidate_check": {
+        "execution": "COMPLETED",
+        "numerical": "NOT_ASSESSED",
+        "nonadjacent_BVH_overlap_pairs": 0,
+        "first_100_pairs": [],
+        "scope": "BVH candidates only; coplanar contact, crossing and penetration not classified"
+      }
+    },
+    {
+      "object_name": "Common_comparison_rail_1",
+      "evaluated_name": "Common_comparison_rail_1",
+      "is_instance": false,
+      "persistent_id": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "object_type": "MESH",
+      "object_properties": {
+        "scope": "CONCEPT ONLY / NOT FOR FABRICATION",
+        "excluded_from_engine_envelope": true
+      },
+      "visibility_before": {
+        "hide_viewport": false,
+        "hide_render": false,
+        "hide_get": false
+      },
+      "collection_membership": [
+        "OPTIONAL_1500x500_COMPARISON_FRAME_HIDDEN"
+      ],
+      "matrix_world": [
+        [
+          1.0,
+          0.0,
+          0.0,
+          750.0
+        ],
+        [
+          0.0,
+          1.0,
+          0.0,
+          238.0
+        ],
+        [
+          0.0,
+          0.0,
+          1.0,
+          -30.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "world_transform_determinant": 1.0,
+      "modifiers": [],
+      "materials": [
+        "frame"
+      ],
+      "polygon_material_indices": [
+        0
+      ],
+      "vertices": 8,
+      "triangles": 12,
+      "vertices_file": "062.vertices.f64",
+      "triangles_file": "062.triangles.u32",
+      "vertices_sha256": "8b11656dcdeb12362d7809d4fde31e14444457c7c0ee81f4ce139d7e8f39b716",
+      "triangles_sha256": "ed0ea7ba4006868a4e0c8bd80a86027214bf9a1c1789077925d7142972625de0",
+      "self_intersection_candidate_check": {
+        "execution": "COMPLETED",
+        "numerical": "NOT_ASSESSED",
+        "nonadjacent_BVH_overlap_pairs": 0,
+        "first_100_pairs": [],
+        "scope": "BVH candidates only; coplanar contact, crossing and penetration not classified"
+      }
+    },
+    {
+      "object_name": "Common_comparison_end_12",
+      "evaluated_name": "Common_comparison_end_12",
+      "is_instance": false,
+      "persistent_id": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "object_type": "MESH",
+      "object_properties": {
+        "scope": "CONCEPT ONLY / NOT FOR FABRICATION",
+        "excluded_from_engine_envelope": true
+      },
+      "visibility_before": {
+        "hide_viewport": false,
+        "hide_render": false,
+        "hide_get": false
+      },
+      "collection_membership": [
+        "OPTIONAL_1500x500_COMPARISON_FRAME_HIDDEN"
+      ],
+      "matrix_world": [
+        [
+          1.0,
+          0.0,
+          0.0,
+          12.0
+        ],
+        [
+          0.0,
+          1.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          1.0,
+          -30.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "world_transform_determinant": 1.0,
+      "modifiers": [],
+      "materials": [
+        "frame"
+      ],
+      "polygon_material_indices": [
+        0
+      ],
+      "vertices": 8,
+      "triangles": 12,
+      "vertices_file": "063.vertices.f64",
+      "triangles_file": "063.triangles.u32",
+      "vertices_sha256": "6d859ecde1a0b4e2ff02bc21a40f99e8a45b5c54d96b1eb57af497f4d68ef287",
+      "triangles_sha256": "ed0ea7ba4006868a4e0c8bd80a86027214bf9a1c1789077925d7142972625de0",
+      "self_intersection_candidate_check": {
+        "execution": "COMPLETED",
+        "numerical": "NOT_ASSESSED",
+        "nonadjacent_BVH_overlap_pairs": 0,
+        "first_100_pairs": [],
+        "scope": "BVH candidates only; coplanar contact, crossing and penetration not classified"
+      }
+    },
+    {
+      "object_name": "Common_comparison_end_1488",
+      "evaluated_name": "Common_comparison_end_1488",
+      "is_instance": false,
+      "persistent_id": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "object_type": "MESH",
+      "object_properties": {
+        "scope": "CONCEPT ONLY / NOT FOR FABRICATION",
+        "excluded_from_engine_envelope": true
+      },
+      "visibility_before": {
+        "hide_viewport": false,
+        "hide_render": false,
+        "hide_get": false
+      },
+      "collection_membership": [
+        "OPTIONAL_1500x500_COMPARISON_FRAME_HIDDEN"
+      ],
+      "matrix_world": [
+        [
+          1.0,
+          0.0,
+          0.0,
+          1488.0
+        ],
+        [
+          0.0,
+          1.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          1.0,
+          -30.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "world_transform_determinant": 1.0,
+      "modifiers": [],
+      "materials": [
+        "frame"
+      ],
+      "polygon_material_indices": [
+        0
+      ],
+      "vertices": 8,
+      "triangles": 12,
+      "vertices_file": "064.vertices.f64",
+      "triangles_file": "064.triangles.u32",
+      "vertices_sha256": "0a9fcd186166b7aabbae832df88cc455d354f03f359fdfc07af0f843b7e07bd1",
+      "triangles_sha256": "ed0ea7ba4006868a4e0c8bd80a86027214bf9a1c1789077925d7142972625de0",
+      "self_intersection_candidate_check": {
+        "execution": "COMPLETED",
+        "numerical": "NOT_ASSESSED",
+        "nonadjacent_BVH_overlap_pairs": 0,
+        "first_100_pairs": [],
+        "scope": "BVH candidates only; coplanar contact, crossing and penetration not classified"
+      }
+    }
+  ],
+  "elapsed_s": 0.14364251899678493,
+  "source_file_preserved": true,
+  "not_assessed": [
+    "solid-solid penetration volume",
+    "fluid-metal complement partition",
+    "manufacturing tolerance",
+    "mesh cell quality",
+    "FE Jacobians"
+  ]
+}

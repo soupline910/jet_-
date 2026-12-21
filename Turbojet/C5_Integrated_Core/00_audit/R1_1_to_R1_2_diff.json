@@ -1,0 +1,634 @@
+{
+  "old_sha256": "be55feeb61d48569630aba0949213fde2a3a988cbeae9740181860c24b7fae14",
+  "new_sha256": "6c29cfcbf52b03ddb4881b30b0d0ec9cc74b0cda4262ce26e58118ce5b95461d",
+  "old_snapshot_is_authoritative": false,
+  "active_authority": "shared/parameters.json",
+  "purpose": "centralize alternative/properties and explicitly repair real rotor/stator interference; no nominal numerical-performance input change",
+  "unchanged_subsets": {
+    "main_geometry_excluding_new_cavity_and_status": {
+      "minimal_change": {
+        "old": "fb715bad982efde59f519ad4237c3c16bf853dd3c46631dd390f614ede4fa0ff",
+        "new": "fb715bad982efde59f519ad4237c3c16bf853dd3c46631dd390f614ede4fa0ff",
+        "identical": true
+      },
+      "performance_candidate": {
+        "old": "00fe0385a6389e07422bf1fb1cb61dc9d06d7fc40c42fc6145d4a0c4563abeb9",
+        "new": "00fe0385a6389e07422bf1fb1cb61dc9d06d7fc40c42fc6145d4a0c4563abeb9",
+        "identical": true
+      }
+    },
+    "numerical_design_variants": {
+      "old": "0045dd2658bb231047465d3da8a5b9a088e59b8448d7d3172e4ab0c79a313530",
+      "new": "0045dd2658bb231047465d3da8a5b9a088e59b8448d7d3172e4ab0c79a313530"
+    },
+    "cold_CFD_physical_BC_original_fields": {
+      "old": "fc52656a905ddb38f3b7767c72d11ad5b81eb04af2cbccce55d9395bdd4c4444",
+      "new": "fc52656a905ddb38f3b7767c72d11ad5b81eb04af2cbccce55d9395bdd4c4444"
+    }
+  },
+  "changes": [
+    {
+      "path": "diffuser_alternatives.vaned_12deg_conditional",
+      "change": "ADDED",
+      "new": {
+        "kind": "vaned",
+        "r2_m": 0.08,
+        "b2_m": 0.006,
+        "r3_m": 0.112,
+        "return_Ri_m": 0.11,
+        "return_Ro_m": 0.124,
+        "return_x_start_m": 0.164,
+        "return_x_end_m": 0.235,
+        "return_Ri_end_m": 0.041,
+        "plenum_x_end_m": 0.265,
+        "plenum_Ri_m": 0.041,
+        "plenum_Ro_m": 0.124,
+        "fuel_projected_blockage_fraction": 0.05,
+        "casing_OD_m": 0.254,
+        "geometry_note": "Root selected performance-priority OD254: true radialr3/r2=1.40;12mm bend allowance;14mm axial return;3mmcasewall; plenumend265/dome265..269/liner269..427mm. Exact wall profiles must match shared CAD.",
+        "fluid_stations_xr_m": [
+          [
+            [
+              0.142,
+              0.08
+            ],
+            [
+              0.136,
+              0.08
+            ]
+          ],
+          [
+            [
+              0.142,
+              0.112
+            ],
+            [
+              0.136,
+              0.112
+            ]
+          ],
+          [
+            [
+              0.14230448186995484,
+              0.11353073372946036
+            ],
+            [
+              0.13691344560986454,
+              0.11659220118838108
+            ]
+          ],
+          [
+            [
+              0.1431715728752538,
+              0.1148284271247462
+            ],
+            [
+              0.13951471862576142,
+              0.12048528137423857
+            ]
+          ],
+          [
+            [
+              0.14446926627053963,
+              0.11569551813004515
+            ],
+            [
+              0.14340779881161891,
+              0.12308655439013544
+            ]
+          ],
+          [
+            [
+              0.146,
+              0.116
+            ],
+            [
+              0.148,
+              0.124
+            ]
+          ],
+          [
+            [
+              0.166,
+              0.11
+            ],
+            [
+              0.166,
+              0.124
+            ]
+          ],
+          [
+            [
+              0.235,
+              0.041
+            ],
+            [
+              0.235,
+              0.124
+            ]
+          ],
+          [
+            [
+              0.265,
+              0.041
+            ],
+            [
+              0.265,
+              0.124
+            ]
+          ]
+        ],
+        "station_pair_order": "inner_wall,outer_wall",
+        "inner_wall_xr_m": [
+          [
+            0.142,
+            0.08
+          ],
+          [
+            0.142,
+            0.112
+          ],
+          [
+            0.14203422055450474,
+            0.11252210476888021
+          ],
+          [
+            0.1421362966948437,
+            0.11303527618041008
+          ],
+          [
+            0.14230448186995484,
+            0.11353073372946036
+          ],
+          [
+            0.14253589838486225,
+            0.114
+          ],
+          [
+            0.14282658663883505,
+            0.11443504571603488
+          ],
+          [
+            0.1431715728752538,
+            0.1148284271247462
+          ],
+          [
+            0.1435649542839651,
+            0.11517341336116495
+          ],
+          [
+            0.144,
+            0.11546410161513776
+          ],
+          [
+            0.14446926627053963,
+            0.11569551813004515
+          ],
+          [
+            0.1449647238195899,
+            0.11586370330515627
+          ],
+          [
+            0.14547789523111979,
+            0.11596577944549524
+          ],
+          [
+            0.146,
+            0.116
+          ],
+          [
+            0.166,
+            0.11
+          ],
+          [
+            0.235,
+            0.041
+          ],
+          [
+            0.265,
+            0.041
+          ]
+        ],
+        "outer_wall_xr_m": [
+          [
+            0.136,
+            0.08
+          ],
+          [
+            0.136,
+            0.112
+          ],
+          [
+            0.13610266166351426,
+            0.11356631430664062
+          ],
+          [
+            0.13640889008453116,
+            0.11510582854123025
+          ],
+          [
+            0.13691344560986454,
+            0.11659220118838108
+          ],
+          [
+            0.13760769515458673,
+            0.11800000000000001
+          ],
+          [
+            0.13847975991650519,
+            0.11930513714810465
+          ],
+          [
+            0.13951471862576142,
+            0.12048528137423857
+          ],
+          [
+            0.14069486285189534,
+            0.12152024008349482
+          ],
+          [
+            0.142,
+            0.12239230484541326
+          ],
+          [
+            0.14340779881161891,
+            0.12308655439013544
+          ],
+          [
+            0.14489417145876973,
+            0.12359110991546882
+          ],
+          [
+            0.14643368569335938,
+            0.12389733833648572
+          ],
+          [
+            0.148,
+            0.124
+          ],
+          [
+            0.265,
+            0.124
+          ]
+        ],
+        "fluid_polygon_xr_m": [
+          [
+            0.136,
+            0.08
+          ],
+          [
+            0.136,
+            0.112
+          ],
+          [
+            0.13610266166351426,
+            0.11356631430664062
+          ],
+          [
+            0.13640889008453116,
+            0.11510582854123025
+          ],
+          [
+            0.13691344560986454,
+            0.11659220118838108
+          ],
+          [
+            0.13760769515458673,
+            0.11800000000000001
+          ],
+          [
+            0.13847975991650519,
+            0.11930513714810465
+          ],
+          [
+            0.13951471862576142,
+            0.12048528137423857
+          ],
+          [
+            0.14069486285189534,
+            0.12152024008349482
+          ],
+          [
+            0.142,
+            0.12239230484541326
+          ],
+          [
+            0.14340779881161891,
+            0.12308655439013544
+          ],
+          [
+            0.14489417145876973,
+            0.12359110991546882
+          ],
+          [
+            0.14643368569335938,
+            0.12389733833648572
+          ],
+          [
+            0.148,
+            0.124
+          ],
+          [
+            0.265,
+            0.124
+          ],
+          [
+            0.265,
+            0.041
+          ],
+          [
+            0.235,
+            0.041
+          ],
+          [
+            0.166,
+            0.11
+          ],
+          [
+            0.146,
+            0.116
+          ],
+          [
+            0.14547789523111979,
+            0.11596577944549524
+          ],
+          [
+            0.1449647238195899,
+            0.11586370330515627
+          ],
+          [
+            0.14446926627053963,
+            0.11569551813004515
+          ],
+          [
+            0.144,
+            0.11546410161513776
+          ],
+          [
+            0.1435649542839651,
+            0.11517341336116495
+          ],
+          [
+            0.1431715728752538,
+            0.1148284271247462
+          ],
+          [
+            0.14282658663883505,
+            0.11443504571603488
+          ],
+          [
+            0.14253589838486225,
+            0.114
+          ],
+          [
+            0.14230448186995484,
+            0.11353073372946036
+          ],
+          [
+            0.1421362966948437,
+            0.11303527618041008
+          ],
+          [
+            0.14203422055450474,
+            0.11252210476888021
+          ],
+          [
+            0.142,
+            0.112
+          ],
+          [
+            0.142,
+            0.08
+          ]
+        ],
+        "wall_thickness_m": 0.003,
+        "inlet_edge_indices": [
+          17,
+          0
+        ],
+        "outlet_edge_indices": [
+          8,
+          9
+        ],
+        "Darcy_f": 0.024,
+        "Darcy_f_range": [
+          0.018,
+          0.04
+        ],
+        "inlet_velocity_COV": 0.2,
+        "inlet_velocity_COV_range": [
+          0.1,
+          0.35
+        ],
+        "vaneless_wall_swirl_retention": 0.96,
+        "vaned_exit_swirl_retention": 0.35,
+        "baseline_bend_K": 0.65,
+        "minimum_bend_K": 0.35,
+        "performance_bend_K": 0.22,
+        "K_note": "Uncalibrated screening assumptions, local dynamic pressure for each element; uncertainty must be swept.",
+        "bend_K": 0.22,
+        "return_swirl_drag_K": 0.12,
+        "plenum_swirl_mix_fraction": 0.35,
+        "swirl_retention": 0.35,
+        "diffuser_separation_K": 0.04,
+        "fuel_drag_Cd": 1.1,
+        "status": "conditional screening alternative; detailed throat/profile/incidence/experimental evidence unresolved; no vane CAD/CFD claim",
+        "vane_count_assumed": 12,
+        "vane_thickness_m": 0.001,
+        "vane_inlet_radius_ratio": 1.08,
+        "vane_design_inlet_angle_from_tangent_deg": 12.0,
+        "vane_exit_radius_m": 0.1,
+        "vane_design_exit_angle_from_tangent_deg": 45.0,
+        "reference_screening_scope": "Optimistic metal-subtracted normal pitch throat/sonic upper bound only; not real discharge capacity or measured map."
+      }
+    },
+    {
+      "path": "diffuser_alternatives.vaned_alternative.status",
+      "change": "ADDED",
+      "new": "REJECTED_THROAT_CAPACITY:6degree optimistic sonic screening below reference .27kg/s; not selected or built"
+    },
+    {
+      "path": "frozen_utc",
+      "change": "MODIFIED",
+      "old": "2026-10-21T11:01:19.738118+00:00",
+      "new": "2026-10-21T11:33:20.942345+00:00"
+    },
+    {
+      "path": "geometry.status",
+      "change": "MODIFIED",
+      "old": "frozen_conditional_reference_C5_R1",
+      "new": "frozen_conditional_reference_C5_R1.2_with_explicit_backface_cavity_and_unresolved_seal_port"
+    },
+    {
+      "path": "geometry.unresolved",
+      "change": "MODIFIED",
+      "old": [
+        "cold/hot clearances",
+        "blade fillets,leading/trailing edge radii",
+        "bearings/seals/lubrication",
+        "NGV and turbine sections/maps",
+        "swirler/stabilizer and atomization",
+        "materials and manufacturing tolerances",
+        "full-engine matched operating point"
+      ],
+      "new": [
+        "cold/hot clearances",
+        "blade fillets,leading/trailing edge radii",
+        "bearings/seals/lubrication",
+        "NGV and turbine sections/maps",
+        "swirler/stabilizer and atomization",
+        "materials and manufacturing tolerances",
+        "full-engine matched operating point",
+        "backface-cavity windage/heat/seal-port CdA/leakage; actual seal/bearing/support not designed; added cavity absent from C CFD"
+      ]
+    },
+    {
+      "path": "geometry.variants.minimal_change.backface_cavity",
+      "change": "ADDED",
+      "new": {
+        "status": "conditional geometry choice; not released seal/bearing/support design",
+        "backface_gap_m": 0.0003,
+        "rim_gap_m": 0.0003,
+        "cavity_envelope_x0_m": 0.142,
+        "cavity_envelope_x1_m": 0.1503,
+        "cavity_envelope_inner_radius_m": 0.012,
+        "cavity_envelope_outer_radius_m": 0.074,
+        "cavity_envelope_polygon_xr_m": [
+          [
+            0.142,
+            0.012
+          ],
+          [
+            0.142,
+            0.074
+          ],
+          [
+            0.1503,
+            0.074
+          ],
+          [
+            0.1503,
+            0.012
+          ]
+        ],
+        "rear_cover_x0_m": 0.1503,
+        "rear_cover_x1_m": 0.1533,
+        "rear_cover_inner_radius_m": 0.012,
+        "rear_cover_outer_radius_m": 0.0725,
+        "rear_cover_join_overlap_radius_bounds_m": [
+          0.071,
+          0.074
+        ],
+        "stationary_trim_x0_m": 0.1417,
+        "stationary_trim_x1_m": 0.1503,
+        "stationary_trim_circumscribed_radius_m": 0.07032117942450353,
+        "seal_interface": {
+          "type": "unresolved shaft-seal/backface-cavity interface, computational cap only",
+          "surface": "cylindrical R=0.012 m",
+          "radius_m": 0.012,
+          "x0_m": 0.15,
+          "x1_m": 0.1503,
+          "area_m2": 2.261946710584651e-05,
+          "physical_wall": false
+        },
+        "uncertainty": "Additional windage/leakage/thermal/support effects; not in C component CFD or calibrated by A 2% seal-overboard assumption"
+      }
+    },
+    {
+      "path": "geometry.variants.performance_candidate.backface_cavity",
+      "change": "ADDED",
+      "new": {
+        "status": "conditional geometry choice; not released seal/bearing/support design",
+        "backface_gap_m": 0.0003,
+        "rim_gap_m": 0.0003,
+        "cavity_envelope_x0_m": 0.142,
+        "cavity_envelope_x1_m": 0.1513,
+        "cavity_envelope_inner_radius_m": 0.012,
+        "cavity_envelope_outer_radius_m": 0.116,
+        "cavity_envelope_polygon_xr_m": [
+          [
+            0.142,
+            0.012
+          ],
+          [
+            0.142,
+            0.116
+          ],
+          [
+            0.1513,
+            0.116
+          ],
+          [
+            0.1513,
+            0.012
+          ]
+        ],
+        "rear_cover_x0_m": 0.1513,
+        "rear_cover_x1_m": 0.1543,
+        "rear_cover_inner_radius_m": 0.012,
+        "rear_cover_outer_radius_m": 0.11239395402366342,
+        "rear_cover_join_overlap_radius_bounds_m": [
+          0.11127790804732685,
+          0.11351
+        ],
+        "stationary_trim_x0_m": 0.1417,
+        "stationary_trim_x1_m": 0.1513,
+        "stationary_trim_circumscribed_radius_m": 0.08032419214491654,
+        "seal_interface": {
+          "type": "unresolved shaft-seal/backface-cavity interface, computational cap only",
+          "surface": "cylindrical R=0.012 m",
+          "radius_m": 0.012,
+          "x0_m": 0.151,
+          "x1_m": 0.1513,
+          "area_m2": 2.261946710584651e-05,
+          "physical_wall": false
+        },
+        "uncertainty": "Additional windage/leakage/thermal/support effects; not in C component CFD or calibrated by A 2% seal-overboard assumption"
+      }
+    },
+    {
+      "path": "revision",
+      "change": "MODIFIED",
+      "old": "C5-R1.1",
+      "new": "C5-R1.2"
+    },
+    {
+      "path": "system.cold_CFD_common_comparison.inlet_swirl_amplitude_fraction",
+      "change": "ADDED",
+      "new": 0.2
+    },
+    {
+      "path": "system.cold_CFD_common_comparison.inlet_swirl_continuum_RMS_COV",
+      "change": "ADDED",
+      "new": 0.1414213562373095
+    },
+    {
+      "path": "system.cold_CFD_common_comparison.inlet_velocity_COV_legacy_scope",
+      "change": "ADDED",
+      "new": "Legacy field interpreted by CFD as tangential sinusoid amplitude +/-20%, NOT RMS COV. ROM uses separate inlet_velocity_COV=.20 mixing assumption. No change to actual profiles."
+    },
+    {
+      "path": "system.properties.cfd_air_viscosity",
+      "change": "ADDED",
+      "new": {
+        "model": "constant dynamic viscosity",
+        "mu_Pa_s": 2.3e-05,
+        "scope": "C cold CFD/transport diagnostic, independent of B Sutherland diagnostic",
+        "source_status": "uncalibrated model assumption; unchanged from R1.1 C execution"
+      }
+    },
+    {
+      "path": "system.properties.diagnostic_air_viscosity",
+      "change": "ADDED",
+      "new": {
+        "model": "Sutherland dilute-air diagnostic approximation",
+        "mu_ref_Pa_s": 1.716e-05,
+        "T_ref_K": 273.15,
+        "S_K": 110.4,
+        "temperature_argument": "S1 eye absolute static temperature after axial kinetic subtraction",
+        "scope": "Reynolds diagnostic only; no contribution to head/pressure/flow/shaft-power matching",
+        "source_status": "Declared engineering constitutive approximation, not HECC measured properties; exact primary coefficient source not fetched in this session"
+      }
+    }
+  ]
+}

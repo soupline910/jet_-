@@ -1,0 +1,55 @@
+{
+  "python": {
+    "command": [
+      "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python",
+      "--version"
+    ],
+    "exit_code": 0,
+    "stdout": "Python 3.12.14",
+    "stderr": ""
+  },
+  "blender": {
+    "command": [
+      "blender",
+      "--version"
+    ],
+    "exit_code": 0,
+    "stdout": "Blender 4.3.2",
+    "stderr": ""
+  },
+  "numpy_scipy_matplotlib": {
+    "command": [
+      "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python",
+      "-c",
+      "import numpy,scipy,matplotlib; print(numpy.__version__,scipy.__version__,matplotlib.__version__)"
+    ],
+    "exit_code": 0,
+    "stdout": "2.3.5 1.17.0 3.10.8",
+    "stderr": ""
+  },
+  "cpu_memory": {
+    "command": [
+      "bash",
+      "-c",
+      "getconf _NPROCESSORS_ONLN; head -3 /proc/meminfo"
+    ],
+    "exit_code": 0,
+    "stdout": "5\nMemTotal:       18440112 kB\nMemFree:        16712852 kB\nMemAvailable:   17441312 kB",
+    "stderr": ""
+  },
+  "git": {
+    "command": [
+      "git",
+      "--version"
+    ],
+    "exit_code": 0,
+    "stdout": "git version 2.52.0",
+    "stderr": ""
+  },
+  "observed_utc": "2026-10-22T23:53:45.029283+00:00",
+  "disk_free_bytes": 29375291392,
+  "network": "Restricted enforced policy observed; direct unsupported hosts were not bypassed. Sources accessed using available connectors.",
+  "openfoam": "v1912 already installed at /workspace/work/turbojet_c3/02_cfd/tools/openfoam; actual run logs are in03_gas_exchange.",
+  "execution_cost": "Local container,5logicalCPU,~17.6GiBRAM;max2CFDprocesses. No paid compute service started; no external cost quotation.",
+  "reacting_CFD": "Not performed. ColdCFD and diagnostic heat/source sweeps remain distinct."
+}

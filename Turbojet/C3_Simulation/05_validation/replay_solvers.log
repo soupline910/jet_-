@@ -1,0 +1,93 @@
+{
+  "scope": "Independent solver replay of identical team inputs in isolated audit copies, confirming reproducibility only",
+  "cases": [
+    {
+      "command": [
+        "/workspace/work/turbojet_c3/03_structure/tools/root/usr/bin/ccx",
+        "-i",
+        "model"
+      ],
+      "cwd": "/workspace/work/turbojet_c3/05_validation/solver_replay/verify_solid_cps8_n32",
+      "returncode": 0,
+      "elapsed_s": 0.4673431530000016,
+      "log": "/workspace/work/turbojet_c3/05_validation/solver_replay/verify_solid_cps8_n32/solver.log",
+      "solver": "CalculiX",
+      "input_sha256": "b5e3425792aa190bc94f2ebc2e98fed0360e997124879625e7d55745cda10476",
+      "input_identical_to_team": true,
+      "job_finished": true,
+      "raw_frd_max_abs_field_difference": {
+        "DISP": 0.0,
+        "STRESS": 0.0,
+        "FORC": 0.0
+      }
+    },
+    {
+      "command": [
+        "/workspace/work/turbojet_c3/03_structure/tools/root/usr/bin/ccx",
+        "-i",
+        "model"
+      ],
+      "cwd": "/workspace/work/turbojet_c3/05_validation/solver_replay/c1_backplate_64gon_3d_n16_60000",
+      "returncode": 0,
+      "elapsed_s": 0.4180488990000413,
+      "log": "/workspace/work/turbojet_c3/05_validation/solver_replay/c1_backplate_64gon_3d_n16_60000/solver.log",
+      "solver": "CalculiX",
+      "input_sha256": "274a9025fc00751cebfa610e783c5c654e29ae3e59d6685ed55ea5f1b2e5f223",
+      "input_identical_to_team": true,
+      "job_finished": true,
+      "raw_frd_max_abs_field_difference": {
+        "DISP": 0.0,
+        "STRESS": 0.0,
+        "FORC": 0.0
+      }
+    },
+    {
+      "solver": "OpenFOAM1912",
+      "source": "/workspace/work/turbojet_c3/02_cfd/cases/C1_downstream_D102/40x12",
+      "replay": "/workspace/work/turbojet_c3/05_validation/solver_replay/cfd_C1_40x12",
+      "commands": [
+        {
+          "command": [
+            "/workspace/work/turbojet_c3/02_cfd/tools/openfoam/usr/bin/blockMesh",
+            "-case",
+            "/workspace/work/turbojet_c3/05_validation/solver_replay/cfd_C1_40x12"
+          ],
+          "cwd": "/workspace/work/turbojet_c3/05_validation/solver_replay/cfd_C1_40x12",
+          "returncode": 0,
+          "elapsed_s": 0.21561509599996498,
+          "log": "/workspace/work/turbojet_c3/05_validation/solver_replay/cfd_C1_40x12/log.blockMesh"
+        },
+        {
+          "command": [
+            "/workspace/work/turbojet_c3/02_cfd/tools/openfoam/usr/bin/checkMesh",
+            "-case",
+            "/workspace/work/turbojet_c3/05_validation/solver_replay/cfd_C1_40x12"
+          ],
+          "cwd": "/workspace/work/turbojet_c3/05_validation/solver_replay/cfd_C1_40x12",
+          "returncode": 0,
+          "elapsed_s": 0.21443577300010475,
+          "log": "/workspace/work/turbojet_c3/05_validation/solver_replay/cfd_C1_40x12/log.checkMesh"
+        },
+        {
+          "command": [
+            "/workspace/work/turbojet_c3/02_cfd/tools/openfoam/usr/bin/rhoSimpleFoam",
+            "-case",
+            "/workspace/work/turbojet_c3/05_validation/solver_replay/cfd_C1_40x12"
+          ],
+          "cwd": "/workspace/work/turbojet_c3/05_validation/solver_replay/cfd_C1_40x12",
+          "returncode": 0,
+          "elapsed_s": 3.4253380299999208,
+          "log": "/workspace/work/turbojet_c3/05_validation/solver_replay/cfd_C1_40x12/log.rhoSimpleFoam"
+        }
+      ],
+      "normal_End": true,
+      "mesh_OK": true,
+      "outlet_difference_from_team": {
+        "sector_mass_flow_kg_s": 0.0,
+        "mass_weighted_static_T_K": 0.0,
+        "mass_weighted_speed_m_s": 0.0,
+        "mass_weighted_total_p_Pa": 0.0
+      }
+    }
+  ]
+}

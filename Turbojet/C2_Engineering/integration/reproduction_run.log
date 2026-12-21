@@ -1,0 +1,36 @@
+Checking 01_load
+CALCULATION_CHECKS_PASS; no physical cart or engine validation performed
+{"hold_N": 47.22975, "30s_endpoint_N": 62.22975, "distance_hold_m": 9000.0, "mass_budget_status": "UNPROVEN", "output_dir": "/workspace/rocket-planer/Turbojet/C2_Engineering/01_load"}
+Checking 02_cycle
+{
+  "cases_written": 8,
+  "sized_rows": 24,
+  "grid": {
+    "total_parameter_combinations": 3500,
+    "0D_positive_discharge_and_thrust_combinations": 1004,
+    "physically_proven_designs": 0,
+    "minimum_assumed_fuel_600s_kg": 1.0708492826331153,
+    "maximum_assumed_fuel_600s_kg": 188.25162865590374,
+    "warning": "not probabilities or an attainable design envelope; independently chosen inputs lack maps"
+  },
+  "A_hold": {
+    "air_mass_flow_kg_s": 0.1239743962849294,
+    "fuel_mass_600s_kg": 1.4803294093067536,
+    "compressor_power_W": 14919.716998639102,
+    "nozzle_exit_area_m2": 0.0008546423683526685,
+    "nozzle_choked": false
+  },
+  "verification": "conservation, load arithmetic, both nozzle branches and failed cycle checks passed"
+}
+Checking 03_rotor
+Wrote results.json and 11 CSV tables. Screening only; no operating approval.
+ 60000 rpm: compressor/turbine U = 439.82/376.99 m/s
+100000 rpm: compressor/turbine U = 733.04/628.32 m/s
+Checking 04_combustion_fuel
+{"conditional_fuel_kg_h": 8.881976455840523, "conditional_600s_fuel_L": 1.8504117616334421, "nozzle_8x0p30_dp_bar_density_only": 10.199166765655136, "selected_system": false, "CSV_files": 12}
+Checking 05_cost_sourcing
+{"bom_rows": 94, "required_unquoted": 83, "conditional_unquoted": 7, "original_total_krw": null, "original_verdict": "미입증", "original_mass_kg": null, "all_mass_inputs_blank": true, "all_20_load_categories_linked": true, "P02_conditional_partial_krw": 535775, "P03_tax_sensitivity_krw": 518152, "P10_displayed_price_krw": 3133350}
+Checking 06_controls_tests
+{"unittest_methods_passed": 26, "sensor_fault_rows": 60, "independent_fault_rows": 18, "actual_engine_start": "INHIBITED_MISSING_ENGINEERING_INPUTS", "physical_performance_proven": false}
+{"independent_conservation": "PASS", "geometry_audit": "PASS", "nozzle_area_ratio": 9.561054769303418, "net_thrust_N": 47.22975000000001, "fuel_600s_kg": 1.4803294093067536, "fabrication_released": false}
+CALCULATIONS_AND_OFFLINE_TESTS_PASS; physical performance remains UNPROVEN

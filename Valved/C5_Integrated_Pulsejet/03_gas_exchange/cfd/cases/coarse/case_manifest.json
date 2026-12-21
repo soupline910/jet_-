@@ -1,0 +1,195 @@
+{
+  "engine": "valved",
+  "case_physical": {
+    "stations_m": [
+      [
+        0,
+        0.041
+      ],
+      [
+        0.11,
+        0.041
+      ],
+      [
+        0.11,
+        0.051
+      ],
+      [
+        0.37,
+        0.051
+      ],
+      [
+        0.435,
+        0.0295
+      ],
+      [
+        1.1,
+        0.0295
+      ]
+    ],
+    "chamber_center_m": 0.24,
+    "annular_inlet_step": true
+  },
+  "environment": {
+    "pressure_Pa": 101325,
+    "temperature_K": 293.15,
+    "R_J_kgK": 287.05,
+    "gamma": 1.4,
+    "mu_Pas": 1.8e-05,
+    "Pr": 0.71
+  },
+  "pulse": {
+    "amplitude_Pa": 100,
+    "sigma_m": 0.05,
+    "profile": "exp(-0.5*((s-center)/sigma)^2)",
+    "support": "all_cells"
+  },
+  "dx_target_m": 0.01,
+  "nr": 8,
+  "dt_s": 2e-06,
+  "end_s": 0.02,
+  "wedge_degrees": 5,
+  "full_circle_factor": 72.09146648398465,
+  "wall": "slip adiabatic",
+  "boundary": "ambient static p; pressureInletOutletVelocity; ambient inflow static T",
+  "model": "stationary laminar perfect gas; no heat addition/reeds/U curvature/radiation",
+  "shared_source": {
+    "path": "/workspace/rocket-planer/Valved/C5_Integrated_Pulsejet/shared/parameters.json",
+    "sha256": "d630e9327610a5fa5f3f35a21a99c85a76565dac515d06cd6e14ccb84904b959",
+    "frozen_cold_cfd": {
+      "enabled": true,
+      "geometry": "straightened_axisymmetric_fixed_open",
+      "selected_candidate": "minimum_change",
+      "stations_m": [
+        [
+          0,
+          0.041
+        ],
+        [
+          0.11,
+          0.041
+        ],
+        [
+          0.11,
+          0.051
+        ],
+        [
+          0.37,
+          0.051
+        ],
+        [
+          0.435,
+          0.0295
+        ],
+        [
+          1.1,
+          0.0295
+        ]
+      ],
+      "chamber_center_m": 0.24,
+      "wedge_angle_deg": 5,
+      "initial_pulse": {
+        "amplitude_Pa": 100,
+        "sigma_m": 0.05,
+        "profile": "exp(-0.5*((s-center)/sigma)^2)",
+        "support": "all_cells"
+      },
+      "ambient_static_p_Pa": 101325,
+      "ambient_static_T_K": 293.15,
+      "R_J_kgK": 287.05,
+      "gamma": 1.4,
+      "mu_Pa_s": 1.8e-05,
+      "Pr": 0.71,
+      "wall_velocity": "slip",
+      "wall_heat": "adiabatic",
+      "mouth_p": "fixed_ambient",
+      "mouth_U": "pressureInletOutletVelocity",
+      "mouth_T": "inletOutlet_ambient",
+      "radiation_end_correction_m": 0,
+      "reed_state": "fixed_open_duct",
+      "U_initial_m_s": [
+        0,
+        0,
+        0
+      ],
+      "T_initial": "ambient*(p/pamb)^((gamma-1)/gamma)",
+      "end_time_s": 0.02,
+      "numerical": {
+        "mesh_refinement_ratio": 1.5,
+        "mesh_levels": 3,
+        "dt_s": 2e-06,
+        "time_refined_dt_s": 1e-06,
+        "write_interval_s": 5e-05,
+        "max_concurrent_processes": 2,
+        "state": "predeclared_before_final_runs"
+      },
+      "equivalent_network": {
+        "chamber": [
+          {
+            "id": "chamber",
+            "length_m": 0.26,
+            "diameter_start_m": 0.102,
+            "diameter_end_m": 0.102,
+            "provenance": "design_choice_from_repaired_CAD_geometry"
+          }
+        ],
+        "inlet": [
+          {
+            "id": "cassette_fixed_open_sleeve",
+            "length_m": 0.035,
+            "diameter_start_m": 0.082,
+            "diameter_end_m": 0.082,
+            "provenance": "design_choice_from_repaired_CAD_geometry"
+          },
+          {
+            "id": "inlet_straight",
+            "length_m": 0.075,
+            "diameter_start_m": 0.082,
+            "diameter_end_m": 0.082,
+            "provenance": "design_choice_from_repaired_CAD_geometry"
+          }
+        ],
+        "tail": [
+          {
+            "id": "tail_transition",
+            "length_m": 0.065,
+            "diameter_start_m": 0.102,
+            "diameter_end_m": 0.059,
+            "provenance": "design_choice_from_repaired_CAD_geometry"
+          },
+          {
+            "id": "tail_straight",
+            "length_m": 0.665,
+            "diameter_start_m": 0.059,
+            "diameter_end_m": 0.059,
+            "provenance": "design_choice_from_repaired_CAD_geometry"
+          }
+        ]
+      },
+      "excluded_physics": [
+        "combustion",
+        "spray",
+        "hot_walls",
+        "fuel_service_dead_leg",
+        "structural_motion",
+        "radiation",
+        "viscous_no_slip_wall_boundary_layer",
+        "six_port_bank",
+        "reed",
+        "stop_hardware"
+      ],
+      "interpretation": "cold_small_signal_surrogate_only_no_operating_thrust_or_self_running_validation"
+    }
+  },
+  "OpenFOAM_v1912_universal_RR_J_kmolK": 8314.4700665,
+  "molWeight_kg_kmol": 28.96523276955234,
+  "numerics": {
+    "PIMPLE_outer_correctors": 4,
+    "pressure_correctors": 2,
+    "nonorthogonal_correctors": 1,
+    "time_scheme": "backward",
+    "convective_scheme": "Gauss linear",
+    "functionObjects": "disabled_known_sha1_runtime_failure"
+  },
+  "generator_sha256": "7ad4a95549409e2c362f30dd0b9f52c287f5e092fa3d23a5e0025b65e6d7f8ec"
+}

@@ -1,0 +1,27 @@
+{
+  "schema": "c5.system.proposal.v1",
+  "status": "ANALYSIS_CHOICES_NOT_OPERATING_REQUIREMENTS",
+  "system": {
+    "ambient": {"pressure_Pa": 101325.0, "temperature_K": 288.15, "flight_velocity_m_s": 0.0},
+    "properties": {"cp_air_J_kg_K": 1005.0, "cp_gas_J_kg_K": 1150.0, "R_J_kg_K": 287.0, "enthalpy_reference_K": 298.15},
+    "inlet_total_pressure_recovery": 0.99,
+    "mechanical_efficiency": 0.95,
+    "shaft_aux_power_W": 150.0,
+    "seal_leak_fraction_compressor_air": 0.02,
+    "turbine_bypass_cooling_fraction_compressor_air": 0.0,
+    "burner": {"efficiency_assumed": 0.97, "LHV_J_kg": 43000000.0, "wall_heat_loss_W": 0.0, "total_pressure_loss_fraction_ref": 0.05, "total_pressure_loss_fraction_bounds": [0.03, 0.08], "loss_model": "density_scaled_quadratic", "reference_mdot_kg_s": 0.20, "reference_Pt_Pa": 230000.0, "reference_Tt_K": 400.0, "maximum_total_pressure_loss_fraction": 0.35},
+    "turbine": {"model": "unknown_map_effective_area_surrogate", "effective_CdA_m2": 0.0007, "effective_CdA_bounds_m2": [0.0004, 0.0010], "eta_tt_assumed": 0.60, "eta_tt_bounds": [0.45, 0.75], "N_ref_rpm": 52000.0, "capacity_speed_coefficient": 0.0, "eta_speed_coefficient": 0.0, "fixed_N_map_validated": false, "pressure_ratio_definition": "Pt5_absolute_total_over_Pt6_core_absolute_total"},
+    "exhaust_total_pressure_recovery": 0.98,
+    "nozzle": {"model": "convergent", "discharge_coefficient": 1.0, "discharge_coefficient_bounds": [0.90, 1.0], "exit_area_meaning": "physical_exit_equals_geometric_throat_only_for_convergent_model"},
+    "exploration": {"N_rpm": [30000.0, 45000.0, 52000.0, 60000.0], "cold_TIT_equals_compressor_exit": true, "hot_TIT_bounds_K": [850.0, 1100.0], "hot_TIT_fixed_K": [850.0, 1000.0, 1100.0], "mdot_search_bounds_kg_s": [0.015, 0.60], "thrust_requirement_N": null, "acceleration_requirement_m_s2": null},
+    "numerics": {"mass_relative_tolerance": 1e-8, "energy_relative_tolerance": 1e-7, "pressure_relative_tolerance": 1e-6, "capacity_relative_tolerance": 1e-6, "shaft_relative_tolerance": 1e-5, "maximum_root_iterations": 100, "root_flow_scan_points": 80, "hot_temperature_scan_points": 21},
+    "measurement_gates": {"measured_compressor_map_required": true, "measured_turbine_map_required": true, "same_shaft_speed_required": true, "mechanical_speed_permission": "HOLD_ALL_SPEEDS_PENDING_ROTOR_REVIEW", "conditional_root_is_validation": false}
+  },
+  "variant_nozzle_proposal": {
+    "baseline": {"exit_diameter_m": 0.102, "status": "retained_C3_geometric_exit_NOT_matched_operating_point"},
+    "minimal_change": {"exit_diameter_m": 0.050, "status": "conditional_analysis_candidate_NOT_fabrication_release"},
+    "performance_candidate": {"exit_diameter_m": 0.040, "status": "conditional_analysis_candidate_NOT_fabrication_release"}
+  },
+  "station_contract": {"S0": "ambient static plus derived freestream total", "S1": "absolute-total rotor inlet", "S2": "absolute-total impeller exit", "S3": "absolute-total diffuser and return exit", "S4": "absolute-total combustor inlet before internal air split", "S5": "absolute-total combustor outlet / turbine inlet", "S6": "absolute-total mixed turbine outlet after separately tracked bypass cooling", "S7": "absolute-total convergent nozzle inlet; exit static state stored separately"},
+  "component_pressure_scope": {"primary": "impeller_only then diffuser and return losses exactly once", "legacy_C2": "S2-to-S3 historical numbering means whole compressor system; never subtract new diffuser loss from that same assumed PR/eta"}
+}

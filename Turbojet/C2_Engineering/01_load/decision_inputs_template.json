@@ -1,0 +1,40 @@
+{
+  "status": "UNPROVEN_ALL_MEASUREMENTS_MISSING",
+  "requirement_speed_mps": 15,
+  "requirement_hold_duration_s": 600,
+  "uniform_acceleration_time_requirement_s": null,
+  "speed_acceptance_tolerance_mps": null,
+  "speed_tolerance_evidence": null,
+  "approved_environment_envelope": {
+    "headwind_min_max_mps": null,
+    "crosswind_min_max_mps": null,
+    "grade_min_max": null,
+    "air_density_min_max_kg_m3": null,
+    "surface_condition": null,
+    "evidence": null
+  },
+  "cart": {
+    "mass_phase_evidence": null,
+    "CG_full_and_depleted_evidence": null,
+    "wheel_inertia_and_54kmh_rating_evidence": null,
+    "braking_and_steering_evidence": null,
+    "installed_geometry_revision": null
+  },
+  "at_each_speed_time_environment_point": {
+    "speed_mps": null,
+    "time_s": null,
+    "measured_resistance_estimate_N": null,
+    "resistance_expanded_uncertainty_N": null,
+    "uncertainty_coverage_basis": null,
+    "engine_boundary_correction_N": null,
+    "engine_boundary_correction_expanded_uncertainty_N": null,
+    "mass_upper_kg": null,
+    "wheel_rotational_equivalent_mass_upper_kg": null,
+    "required_acceleration_mps2": null,
+    "installed_available_net_thrust_lower_N": null,
+    "engine_600s_rating_or_endurance_evidence": null,
+    "fuel_flow_time_history_evidence": null,
+    "source_data": null
+  },
+  "decision_rule": "For every point: available installed net thrust lower bound >= resistance upper bound + engine boundary correction upper bound + effective mass upper bound * required acceleration. Separate mass, fuel, wheel, braking, steering and endurance conditions must also be satisfied. No arbitrary safety percentage is assigned."
+}

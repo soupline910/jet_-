@@ -1,0 +1,14 @@
+{
+  "schema": "C5_pulsejet_reed_screening_v1",
+  "status": "conditional_not_manufacturing_release",
+  "created_before_simulation": "2026-10-22",
+  "scope": "Six synchronous independent reeds, first Euler-Bernoulli mode, one-way prescribed pressure; no hot FSI or engine operating claim",
+  "gas": {"p_ambient_Pa": 101325.0, "T_ambient_K": 293.15, "T_chamber_K": 293.15, "R_J_kgK": 287.05, "gamma": 1.4},
+  "material": {"name": "Alleima 7C27Mo2 compressor valve steel numerical reference", "E_Pa": 210000000000.0, "rho_kg_m3": 7700.0, "E_temperature_C": 20, "source_id": "S1", "lot_certificate_present": false, "hot_allowable_Pa": null},
+  "baseline": {"count": 6, "width_m": 0.014, "free_length_m": 0.030, "clamp_length_m": 0.008, "thickness_m": 0.000152, "port_width_m": 0.012, "port_length_m": 0.024, "port_start_m": 0.003, "stop_lift_m": 0.003, "initial_gap_m": 0.0, "preload_pressure_Pa": 0.0, "damping_ratio": 0.03, "restitution": 0.0, "discharge_coefficient": 0.65, "leakage_area_total_m2": 0.0000001},
+  "cad_layout_m": {"seat_center_x": 0.090, "seat_thickness": 0.0015, "seat_downstream_x": 0.09075, "axis_y": 0.0, "axis_z": 0.185, "reed_y_centers": [-0.019, 0.0, 0.019], "clamp_z_ranges": [[0.142, 0.150], [0.182, 0.190]], "free_z_ranges": [[0.150, 0.180], [0.190, 0.220]], "port_z_ranges": [[0.153, 0.177], [0.193, 0.217]], "stop_inner_x": 0.093902, "stop_post_offset_y": 0.009},
+  "alternatives": {"single_wide_flapper": {"count": 1, "width_m": 0.040, "free_length_m": 0.060, "thickness_m": 0.000203, "port_width_m": 0.036, "port_length_m": 0.054, "port_start_m": 0.003, "stop_lift_m": 0.003}, "thin_custom": {"thickness_m": 0.000100}, "thick_standard": {"thickness_m": 0.000203}, "short_standard": {"free_length_m": 0.024, "port_length_m": 0.018, "stop_lift_m": 0.002}, "supplier_thin_tolerance": {"thickness_m": 0.000147}, "supplier_thick_tolerance": {"thickness_m": 0.000157}},
+  "benchmark": {"description": "Imposed laboratory numerical forcing only, not chamber prediction and not fed into A", "frequency_Hz": 150.0, "pressure_difference_amplitude_Pa": 5000.0, "cycles": 20, "retained_cycles": 10, "requested_steps_s": [0.000040, 0.000020, 0.000010]},
+  "sensitivity": {"damping_ratio": [0.01, 0.10], "restitution": [0.2], "preload_pressure_Pa": [20.0, 100.0], "leakage_area_total_m2": [0.00000001, 0.000001], "discharge_coefficient": [0.50, 0.80]},
+  "predeclared_gates": {"energy_relative_residual_max": 0.000001, "interface_mass_enthalpy_relative_residual_max": 0.000000000001, "time_refinement_metric_relative_difference_max": 0.02, "fem_first_frequency_relative_error_max": 0.002, "spatial_modal_relative_difference_max": 0.0001, "linear_mode_tip_over_length_max": 0.05, "hot_fatigue_release": "INSUFFICIENT_without_temperature_load_spectrum_surface_process_lot_and_contact_validation", "self_running_FSI": "INSUFFICIENT_one_way_prescribed_pressure_only"}
+}

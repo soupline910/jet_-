@@ -1,0 +1,73 @@
+{
+  "schema": "C6_geometry_QOI_v1",
+  "engine": "Turbojet",
+  "fixed_frame": "Evaluated Blender world SI m; explicit glTF inverse [x,-z,y], no fitted transform",
+  "time_window": "Static saved model state; no averaging/phase/time integration",
+  "source_membership": "Every per-object vertex/triangle binary SHA256 in fresh_blend.json; original BLEND and GLB hashes in model_inventory.json",
+  "qois": [
+    {
+      "name": "bidirectional complete surface distance bound",
+      "unit": "m",
+      "numerator": "max matched cyclic triangle corner Euclidean distance",
+      "denominator": null,
+      "threshold": 1e-07,
+      "basis": "Representation gate tighter than reed/gap preservation thresholds",
+      "invalidity": "No complete oriented triangle bijection -> NOT_ASSESSED"
+    },
+    {
+      "name": "bbox error",
+      "unit": "m",
+      "numerator": "max absolute min/max coordinate difference in fixed frame",
+      "denominator": null,
+      "threshold": 1e-07
+    },
+    {
+      "name": "area relative difference",
+      "unit": "1",
+      "numerator_unit": "m^2",
+      "denominator_unit": "m^2",
+      "numerator": "abs(area_GLB-area_fresh_source)",
+      "denominator": "fresh source area",
+      "threshold": 1e-05
+    },
+    {
+      "name": "signed volume relative difference",
+      "unit": "1",
+      "numerator_unit": "m^3",
+      "denominator_unit": "m^3",
+      "numerator": "abs(V_GLB-V_fresh_source)",
+      "denominator": "abs(fresh source signed V)",
+      "threshold": 1e-05,
+      "invalidity": "Near-zero volume is not an engine-volume or physical-solids PASS"
+    },
+    {
+      "name": "closed-body exact-coordinate incidence",
+      "unit": "edge or face count",
+      "threshold": null,
+      "basis": "Report degenerate/duplicate/boundary/nonmanifold counts; no engineering PASS from closed manifold alone"
+    },
+    {
+      "name": "selected opening patch",
+      "unit": "m^2, m, m^2 vector",
+      "numerator": "sum actual selected triangle area, area-weighted centroid and oriented area vector",
+      "denominator": "area only for centroid",
+      "threshold": null,
+      "invalidity": "Source selector is a partial cap inventory; no complete wall/material partition"
+    },
+    {
+      "name": "targeted feature gap",
+      "unit": "m",
+      "numerator": "fixed-axis plane separation from actual selected faces",
+      "denominator": null,
+      "threshold": null,
+      "invalidity": "Does not establish global minimum distance or hot manufacturing clearance"
+    }
+  ],
+  "uncertainty_sources": [
+    "float32 source/export coordinate quantization",
+    "transform arithmetic",
+    "faceted versus analytic geometry",
+    "unknown manufacturing/thermal/material inputs"
+  ],
+  "experimental_validation": "NOT_AVAILABLE"
+}

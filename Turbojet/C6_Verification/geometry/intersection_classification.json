@@ -1,0 +1,4990 @@
+{
+  "execution": "COMPLETED",
+  "numerical": "NOT_ASSESSED",
+  "model_applicability": "CONDITIONAL",
+  "experimental_validation": "NOT_APPLICABLE",
+  "mathematical_tests": [
+    {
+      "name": "crossing",
+      "expected": "proper_noncoplanar_crossing",
+      "actual": {
+        "kind": "proper_noncoplanar_crossing",
+        "intersection_segment_length_m": 0.6000000000000001,
+        "both_triangles_straddle_other_plane": true
+      }
+    },
+    {
+      "name": "separate",
+      "expected": "separated_planes_at_declared_epsilon",
+      "actual": {
+        "kind": "separated_planes_at_declared_epsilon"
+      }
+    },
+    {
+      "name": "coplanar",
+      "expected": "coplanar_positive_area_overlap",
+      "actual": {
+        "kind": "coplanar_positive_area_overlap",
+        "overlap_area_m2": 0.04499999999999994
+      }
+    }
+  ],
+  "declaration": {
+    "distance_epsilon_m": 1e-10,
+    "area_floor_m2": 1e-20,
+    "scope": "Mathematical candidate classification only; no geometry mutation. Shared geometric vertices and edge contacts remain unclassified. Prefer separately tagged complete candidate readback when available; otherwise declare any unstored pairs.",
+    "declared_before_results": true
+  },
+  "models": [
+    {
+      "model": "minimal_change_physical_full360",
+      "fresh_readback_sha256": "6605d8a3e54f824fb181018d998a6d87455e8723818274dbba04e77f93034b71",
+      "objects": [
+        {
+          "name": "Compressor_main_blade_01",
+          "vertices_sha256": "f63369c4198e78da43860c0ccd35dc0914b0e41323ecc357c3047b8dccb76b69",
+          "triangles_sha256": "0eb7fde85b864a2176d0e36b21ff348c2abab60bc029847568f57a6cac0e5053",
+          "BVH_candidate_total": 1,
+          "classified_candidates": 1,
+          "not_saved_candidates": 0,
+          "classification_counts": {
+            "proper_noncoplanar_crossing": 1
+          },
+          "pairs": [
+            {
+              "pair": [
+                166,
+                881
+              ],
+              "kind": "proper_noncoplanar_crossing",
+              "intersection_segment_length_m": 1.5542511488718181e-09,
+              "both_triangles_straddle_other_plane": true
+            }
+          ]
+        },
+        {
+          "name": "Compressor_main_blade_02",
+          "vertices_sha256": "c4e13c324a7444c4bea9ea1b58de7a3dfa159f2ed407cbf190071e5b6213f5de",
+          "triangles_sha256": "182dca63545e6fb5522a469b1ab71e82a86fce24c75397cd60328d26e1f54af5",
+          "BVH_candidate_total": 3,
+          "classified_candidates": 3,
+          "not_saved_candidates": 0,
+          "classification_counts": {
+            "edge_touch_or_tolerance_unclassified": 3
+          },
+          "pairs": [
+            {
+              "pair": [
+                186,
+                1008
+              ],
+              "kind": "edge_touch_or_tolerance_unclassified",
+              "intersection_segment_length_m": 5.325073545477278e-11,
+              "both_triangles_straddle_other_plane": false
+            },
+            {
+              "pair": [
+                205,
+                1035
+              ],
+              "kind": "edge_touch_or_tolerance_unclassified",
+              "intersection_segment_length_m": 8.269984119467706e-11,
+              "both_triangles_straddle_other_plane": false
+            },
+            {
+              "pair": [
+                206,
+                1035
+              ],
+              "kind": "edge_touch_or_tolerance_unclassified",
+              "intersection_segment_length_m": 1.340042886381942e-10,
+              "both_triangles_straddle_other_plane": false
+            }
+          ]
+        },
+        {
+          "name": "Compressor_main_blade_03",
+          "vertices_sha256": "74d1bd2455267fabcc13b254c198d54e382616ec8e22ba856103d8f1cb2cdaa3",
+          "triangles_sha256": "c1f81e2e43ccdd78e658925b6d7e3071ed18dece275b5f062f15638dccd02241",
+          "BVH_candidate_total": 6,
+          "classified_candidates": 6,
+          "not_saved_candidates": 0,
+          "classification_counts": {
+            "proper_noncoplanar_crossing": 5,
+            "edge_touch_or_tolerance_unclassified": 1
+          },
+          "pairs": [
+            {
+              "pair": [
+                22,
+                451
+              ],
+              "kind": "proper_noncoplanar_crossing",
+              "intersection_segment_length_m": 2.226693307067829e-09,
+              "both_triangles_straddle_other_plane": true
+            },
+            {
+              "pair": [
+                187,
+                1057
+              ],
+              "kind": "proper_noncoplanar_crossing",
+              "intersection_segment_length_m": 8.750040491162385e-10,
+              "both_triangles_straddle_other_plane": true
+            },
+            {
+              "pair": [
+                188,
+                1057
+              ],
+              "kind": "proper_noncoplanar_crossing",
+              "intersection_segment_length_m": 1.4727353082806513e-10,
+              "both_triangles_straddle_other_plane": true
+            },
+            {
+              "pair": [
+                191,
+                1057
+              ],
+              "kind": "proper_noncoplanar_crossing",
+              "intersection_segment_length_m": 1.3454338195192272e-09,
+              "both_triangles_straddle_other_plane": true
+            },
+            {
+              "pair": [
+                245,
+                1174
+              ],
+              "kind": "edge_touch_or_tolerance_unclassified",
+              "intersection_segment_length_m": 8.84513515601145e-11,
+              "both_triangles_straddle_other_plane": true
+            },
+            {
+              "pair": [
+                247,
+                1174
+              ],
+              "kind": "proper_noncoplanar_crossing",
+              "intersection_segment_length_m": 3.896581453841337e-09,
+              "both_triangles_straddle_other_plane": true
+            }
+          ]
+        },
+        {
+          "name": "Compressor_main_blade_04",
+          "vertices_sha256": "4860aa828bd5990b6bd4fce00f70ac58c609fd8cf050fc08182cb8c402f42598",
+          "triangles_sha256": "22cefbab717e487344c2ccda4b442bca5bdb5bba820f3d72eb88d0244ca8775f",
+          "BVH_candidate_total": 1,
+          "classified_candidates": 1,
+          "not_saved_candidates": 0,
+          "classification_counts": {
+            "proper_noncoplanar_crossing": 1
+          },
+          "pairs": [
+            {
+              "pair": [
+                179,
+                878
+              ],
+              "kind": "proper_noncoplanar_crossing",
+              "intersection_segment_length_m": 1.5542511488718181e-09,
+              "both_triangles_straddle_other_plane": true
+            }
+          ]
+        },
+        {
+          "name": "Compressor_main_blade_05",
+          "vertices_sha256": "c12bcfd125762cedfc711bc6cce35793aaaef2aa4193585166ecc4a277689882",
+          "triangles_sha256": "8ff49b429ce99c008b8fa81f47588645ce6193730a8b3afa2abe05ece27131b5",
+          "BVH_candidate_total": 3,
+          "classified_candidates": 3,
+          "not_saved_candidates": 0,
+          "classification_counts": {
+            "edge_touch_or_tolerance_unclassified": 3
+          },
+          "pairs": [
+            {
+              "pair": [
+                187,
+                997
+              ],
+              "kind": "edge_touch_or_tolerance_unclassified",
+              "intersection_segment_length_m": 5.325073545477278e-11,
+              "both_triangles_straddle_other_plane": false
+            },
+            {
+              "pair": [
+                202,
+                1033
+              ],
+              "kind": "edge_touch_or_tolerance_unclassified",
+              "intersection_segment_length_m": 8.269984119467706e-11,
+              "both_triangles_straddle_other_plane": false
+            },
+            {
+              "pair": [
+                203,
+                1033
+              ],
+              "kind": "edge_touch_or_tolerance_unclassified",
+              "intersection_segment_length_m": 1.340042886381942e-10,
+              "both_triangles_straddle_other_plane": false
+            }
+          ]
+        },
+        {
+          "name": "Compressor_main_blade_06",
+          "vertices_sha256": "20f5d9c1c6d955607f2ead7f7cb751d4f4ece658449d97ca6245db71e137dee9",
+          "triangles_sha256": "6e10a6b5a65c4cde1f9ddd1e2077473a9a1d31fac5db3e43a86efdd785674861",
+          "BVH_candidate_total": 6,
+          "classified_candidates": 6,
+          "not_saved_candidates": 0,
+          "classification_counts": {
+            "proper_noncoplanar_crossing": 5,
+            "edge_touch_or_tolerance_unclassified": 1
+          },
+          "pairs": [
+            {
+              "pair": [
+                115,
+                533
+              ],
+              "kind": "proper_noncoplanar_crossing",
+              "intersection_segment_length_m": 2.226693307067829e-09,
+              "both_triangles_straddle_other_plane": true
+            },
+            {
+              "pair": [
+                187,
+                989
+              ],
+              "kind": "proper_noncoplanar_crossing",
+              "intersection_segment_length_m": 8.750040491162385e-10,
+              "both_triangles_straddle_other_plane": true
+            },
+            {
+              "pair": [
+                188,
+                989
+              ],
+              "kind": "proper_noncoplanar_crossing",
+              "intersection_segment_length_m": 1.4727353082806513e-10,
+              "both_triangles_straddle_other_plane": true
+            },
+            {
+              "pair": [
+                191,
+                989
+              ],
+              "kind": "proper_noncoplanar_crossing",
+              "intersection_segment_length_m": 1.3454338195192272e-09,
+              "both_triangles_straddle_other_plane": true
+            },
+            {
+              "pair": [
+                245,
+                1093
+              ],
+              "kind": "edge_touch_or_tolerance_unclassified",
+              "intersection_segment_length_m": 8.84513515601145e-11,
+              "both_triangles_straddle_other_plane": true
+            },
+            {
+              "pair": [
+                247,
+                1093
+              ],
+              "kind": "proper_noncoplanar_crossing",
+              "intersection_segment_length_m": 3.896581453841337e-09,
+              "both_triangles_straddle_other_plane": true
+            }
+          ]
+        },
+        {
+          "name": "Compressor_main_blade_07",
+          "vertices_sha256": "5e3ec4bd6d476e411f470b7564b34b8f706e11b1f7786ef68670db68d8f22efa",
+          "triangles_sha256": "82c8039aea0ef1afc687010dbe86dcba3fbb60d96b96cef872bbeb6e92bf2b9b",
+          "BVH_candidate_total": 1,
+          "classified_candidates": 1,
+          "not_saved_candidates": 0,
+          "classification_counts": {
+            "proper_noncoplanar_crossing": 1
+          },
+          "pairs": [
+            {
+              "pair": [
+                27,
+                325
+              ],
+              "kind": "proper_noncoplanar_crossing",
+              "intersection_segment_length_m": 1.5542511472861743e-09,
+              "both_triangles_straddle_other_plane": true
+            }
+          ]
+        },
+        {
+          "name": "Compressor_main_blade_08",
+          "vertices_sha256": "aa6433c4eb24e8db93d17a1cd1a15c4dee68b8b3b60ff23b18025305e917226e",
+          "triangles_sha256": "92d29bb45f516dd7dc2c05361ff50bdcc1c981a8cf3ca734b52e4eb13d6d4552",
+          "BVH_candidate_total": 3,
+          "classified_candidates": 3,
+          "not_saved_candidates": 0,
+          "classification_counts": {
+            "edge_touch_or_tolerance_unclassified": 3
+          },
+          "pairs": [
+            {
+              "pair": [
+                241,
+                954
+              ],
+              "kind": "edge_touch_or_tolerance_unclassified",
+              "intersection_segment_length_m": 1.340042886381942e-10,
+              "both_triangles_straddle_other_plane": false
+            },
+            {
+              "pair": [
+                242,
+                954
+              ],
+              "kind": "edge_touch_or_tolerance_unclassified",
+              "intersection_segment_length_m": 8.269984119467706e-11,
+              "both_triangles_straddle_other_plane": false
+            },
+            {
+              "pair": [
+                248,
+                980
+              ],
+              "kind": "edge_touch_or_tolerance_unclassified",
+              "intersection_segment_length_m": 5.325073545477278e-11,
+              "both_triangles_straddle_other_plane": false
+            }
+          ]
+        },
+        {
+          "name": "Compressor_main_blade_09",
+          "vertices_sha256": "6e3246cb6986330af9c0050b1a30f83f0f5c680c3a5a77fe2029bd19e3f669f3",
+          "triangles_sha256": "e82ef250701bef0948ec1064c102bf33a9c36cf3b5880aa0681c3a43f4f88bd4",
+          "BVH_candidate_total": 6,
+          "classified_candidates": 6,
+          "not_saved_candidates": 0,
+          "classification_counts": {
+            "proper_noncoplanar_crossing": 5,
+            "edge_touch_or_tolerance_unclassified": 1
+          },
+          "pairs": [
+            {
+              "pair": [
+                115,
+                531
+              ],
+              "kind": "proper_noncoplanar_crossing",
+              "intersection_segment_length_m": 2.226693307067829e-09,
+              "both_triangles_straddle_other_plane": true
+            },
+            {
+              "pair": [
+                194,
+                904
+              ],
+              "kind": "edge_touch_or_tolerance_unclassified",
+              "intersection_segment_length_m": 8.84513515601145e-11,
+              "both_triangles_straddle_other_plane": true
+            },
+            {
+              "pair": [
+                196,
+                904
+              ],
+              "kind": "proper_noncoplanar_crossing",
+              "intersection_segment_length_m": 3.896581453841337e-09,
+              "both_triangles_straddle_other_plane": true
+            },
+            {
+              "pair": [
+                231,
+                944
+              ],
+              "kind": "proper_noncoplanar_crossing",
+              "intersection_segment_length_m": 1.3454338195192272e-09,
+              "both_triangles_straddle_other_plane": true
+            },
+            {
+              "pair": [
+                232,
+                944
+              ],
+              "kind": "proper_noncoplanar_crossing",
+              "intersection_segment_length_m": 1.4727353082806513e-10,
+              "both_triangles_straddle_other_plane": true
+            },
+            {
+              "pair": [
+                233,
+                944
+              ],
+              "kind": "proper_noncoplanar_crossing",
+              "intersection_segment_length_m": 8.750040491162385e-10,
+              "both_triangles_straddle_other_plane": true
+            }
+          ]
+        },
+        {
+          "name": "Compressor_main_blade_10",
+          "vertices_sha256": "8f804912d245ea1ab0632e1256e9f6de93b7b705c9386bc836142a00390cf5e1",
+          "triangles_sha256": "828c28f4b09a6e61768dea482f9f2a3b6bc6897a555ca62aa0f7249cc8142f7e",
+          "BVH_candidate_total": 1,
+          "classified_candidates": 1,
+          "not_saved_candidates": 0,
+          "classification_counts": {
+            "proper_noncoplanar_crossing": 1
+          },
+          "pairs": [
+            {
+              "pair": [
+                14,
+                328
+              ],
+              "kind": "proper_noncoplanar_crossing",
+              "intersection_segment_length_m": 1.5542511472861743e-09,
+              "both_triangles_straddle_other_plane": true
+            }
+          ]
+        },
+        {
+          "name": "Compressor_main_blade_11",
+          "vertices_sha256": "77fc377e529d1d7b80a130c144d2eaafb7b4a25539c220793ca4cdabc7eab58b",
+          "triangles_sha256": "48ad45e2b3ee2679cea94c315fce223bbd0b556aedce1a35ef652c9d51e209d0",
+          "BVH_candidate_total": 3,
+          "classified_candidates": 3,
+          "not_saved_candidates": 0,
+          "classification_counts": {
+            "edge_touch_or_tolerance_unclassified": 3
+          },
+          "pairs": [
+            {
+              "pair": [
+                244,
+                956
+              ],
+              "kind": "edge_touch_or_tolerance_unclassified",
+              "intersection_segment_length_m": 1.340042886381942e-10,
+              "both_triangles_straddle_other_plane": false
+            },
+            {
+              "pair": [
+                245,
+                956
+              ],
+              "kind": "edge_touch_or_tolerance_unclassified",
+              "intersection_segment_length_m": 8.269984119467706e-11,
+              "both_triangles_straddle_other_plane": false
+            },
+            {
+              "pair": [
+                247,
+                991
+              ],
+              "kind": "edge_touch_or_tolerance_unclassified",
+              "intersection_segment_length_m": 5.325073545477278e-11,
+              "both_triangles_straddle_other_plane": false
+            }
+          ]
+        },
+        {
+          "name": "Compressor_main_blade_12",
+          "vertices_sha256": "ae612ef494c8e355699cb591310f5c564ba9b3841280e947674a3c63e4c8dba1",
+          "triangles_sha256": "6c4d03e6c137777d47d49b8663fd19b50a79cb6b06c2574186fcc6dc5ee2656c",
+          "BVH_candidate_total": 6,
+          "classified_candidates": 6,
+          "not_saved_candidates": 0,
+          "classification_counts": {
+            "proper_noncoplanar_crossing": 5,
+            "edge_touch_or_tolerance_unclassified": 1
+          },
+          "pairs": [
+            {
+              "pair": [
+                22,
+                449
+              ],
+              "kind": "proper_noncoplanar_crossing",
+              "intersection_segment_length_m": 2.226693307067829e-09,
+              "both_triangles_straddle_other_plane": true
+            },
+            {
+              "pair": [
+                194,
+                985
+              ],
+              "kind": "edge_touch_or_tolerance_unclassified",
+              "intersection_segment_length_m": 8.84513515601145e-11,
+              "both_triangles_straddle_other_plane": true
+            },
+            {
+              "pair": [
+                196,
+                985
+              ],
+              "kind": "proper_noncoplanar_crossing",
+              "intersection_segment_length_m": 3.896581453841337e-09,
+              "both_triangles_straddle_other_plane": true
+            },
+            {
+              "pair": [
+                231,
+                1012
+              ],
+              "kind": "proper_noncoplanar_crossing",
+              "intersection_segment_length_m": 1.3454338195192272e-09,
+              "both_triangles_straddle_other_plane": true
+            },
+            {
+              "pair": [
+                232,
+                1012
+              ],
+              "kind": "proper_noncoplanar_crossing",
+              "intersection_segment_length_m": 1.4727353082806513e-10,
+              "both_triangles_straddle_other_plane": true
+            },
+            {
+              "pair": [
+                233,
+                1012
+              ],
+              "kind": "proper_noncoplanar_crossing",
+              "intersection_segment_length_m": 8.750040491162385e-10,
+              "both_triangles_straddle_other_plane": true
+            }
+          ]
+        },
+        {
+          "name": "Diffuser_return_back_inner_wall",
+          "vertices_sha256": "b88445ead735fd96c918c74aa270f528cbdbf27b33be58dc72ec097f6b165287",
+          "triangles_sha256": "fce96cd39b4492dc77705ffd3d01fb8d310f36ae2b9e8f4626cfe21edbb5287e",
+          "BVH_candidate_total": 8,
+          "classified_candidates": 8,
+          "not_saved_candidates": 0,
+          "classification_counts": {
+            "shared_geometric_vertex_candidate_unclassified": 8
+          },
+          "pairs": [
+            {
+              "pair": [
+                3180,
+                3188
+              ],
+              "kind": "shared_geometric_vertex_candidate_unclassified",
+              "shared_vertices": 2
+            },
+            {
+              "pair": [
+                3231,
+                3237
+              ],
+              "kind": "shared_geometric_vertex_candidate_unclassified",
+              "shared_vertices": 2
+            },
+            {
+              "pair": [
+                3248,
+                3257
+              ],
+              "kind": "shared_geometric_vertex_candidate_unclassified",
+              "shared_vertices": 2
+            },
+            {
+              "pair": [
+                3297,
+                3308
+              ],
+              "kind": "shared_geometric_vertex_candidate_unclassified",
+              "shared_vertices": 2
+            },
+            {
+              "pair": [
+                3557,
+                3564
+              ],
+              "kind": "shared_geometric_vertex_candidate_unclassified",
+              "shared_vertices": 2
+            },
+            {
+              "pair": [
+                3607,
+                3613
+              ],
+              "kind": "shared_geometric_vertex_candidate_unclassified",
+              "shared_vertices": 2
+            },
+            {
+              "pair": [
+                3624,
+                3633
+              ],
+              "kind": "shared_geometric_vertex_candidate_unclassified",
+              "shared_vertices": 2
+            },
+            {
+              "pair": [
+                3674,
+                3684
+              ],
+              "kind": "shared_geometric_vertex_candidate_unclassified",
+              "shared_vertices": 2
+            }
+          ]
+        },
+        {
+          "name": "Combustor_outer_liner_real_perforations",
+          "vertices_sha256": "f6c7e544f1469abc3c453d6661227e8020ca3ae1a4769ea15a217558d21ae3da",
+          "triangles_sha256": "5bfd5da24adf75a416dc1bffd4ff58582904ef0709f5981d15df4b66727bec31",
+          "BVH_candidate_total": 5,
+          "classified_candidates": 5,
+          "not_saved_candidates": 0,
+          "classification_counts": {
+            "edge_touch_or_tolerance_unclassified": 4,
+            "proper_noncoplanar_crossing": 1
+          },
+          "pairs": [
+            {
+              "pair": [
+                324,
+                13448
+              ],
+              "kind": "edge_touch_or_tolerance_unclassified",
+              "intersection_segment_length_m": 2.0787408644983203e-11,
+              "both_triangles_straddle_other_plane": true
+            },
+            {
+              "pair": [
+                671,
+                15145
+              ],
+              "kind": "proper_noncoplanar_crossing",
+              "intersection_segment_length_m": 5.892204734400901e-10,
+              "both_triangles_straddle_other_plane": true
+            },
+            {
+              "pair": [
+                2499,
+                11048
+              ],
+              "kind": "edge_touch_or_tolerance_unclassified",
+              "intersection_segment_length_m": 4.463595249263213e-12,
+              "both_triangles_straddle_other_plane": true
+            },
+            {
+              "pair": [
+                8584,
+                14857
+              ],
+              "kind": "edge_touch_or_tolerance_unclassified",
+              "intersection_segment_length_m": 1.094823820772617e-11,
+              "both_triangles_straddle_other_plane": true
+            },
+            {
+              "pair": [
+                8617,
+                14857
+              ],
+              "kind": "edge_touch_or_tolerance_unclassified",
+              "intersection_segment_length_m": 1.0981564201163267e-11,
+              "both_triangles_straddle_other_plane": true
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "model": "minimal_change_presentation_cutaway",
+      "fresh_readback_sha256": "e0c26e0b7b0dcd2e96ba5f55d791885153c33cd8d92cac7716e1a5e7e80cbb22",
+      "objects": [
+        {
+          "name": "Compressor_main_blade_01",
+          "vertices_sha256": "8056134a5eb004da2b03f83079f509c31706c075bad532240dce123e4f275731",
+          "triangles_sha256": "76ba13918b37d8e44f3652f2c7ad21e51971951a606de99be3d7d7732a4454f0",
+          "BVH_candidate_total": 1,
+          "classified_candidates": 1,
+          "not_saved_candidates": 0,
+          "classification_counts": {
+            "proper_noncoplanar_crossing": 1
+          },
+          "pairs": [
+            {
+              "pair": [
+                726,
+                731
+              ],
+              "kind": "proper_noncoplanar_crossing",
+              "intersection_segment_length_m": 1.5542511488718181e-09,
+              "both_triangles_straddle_other_plane": true
+            }
+          ]
+        },
+        {
+          "name": "Compressor_main_blade_02",
+          "vertices_sha256": "b79f76e5db9f8541f265727f781df2d05f378a4d96481bd8fad023a8b6d3fd19",
+          "triangles_sha256": "1b295bb8764418871323a1cfdb03115aaa4601bb62855a26203414e39b283b1f",
+          "BVH_candidate_total": 3,
+          "classified_candidates": 3,
+          "not_saved_candidates": 0,
+          "classification_counts": {
+            "edge_touch_or_tolerance_unclassified": 3
+          },
+          "pairs": [
+            {
+              "pair": [
+                546,
+                548
+              ],
+              "kind": "edge_touch_or_tolerance_unclassified",
+              "intersection_segment_length_m": 5.325073545477278e-11,
+              "both_triangles_straddle_other_plane": false
+            },
+            {
+              "pair": [
+                571,
+                582
+              ],
+              "kind": "edge_touch_or_tolerance_unclassified",
+              "intersection_segment_length_m": 8.269984119467706e-11,
+              "both_triangles_straddle_other_plane": false
+            },
+            {
+              "pair": [
+                571,
+                594
+              ],
+              "kind": "edge_touch_or_tolerance_unclassified",
+              "intersection_segment_length_m": 1.340042886381942e-10,
+              "both_triangles_straddle_other_plane": false
+            }
+          ]
+        },
+        {
+          "name": "Compressor_main_blade_03",
+          "vertices_sha256": "623b4c7b616568dfd285be9b85261bed583908b256a627e787d56ec1a9d53124",
+          "triangles_sha256": "91217f9d95da4cf118619365ea51071f00e2aa2490924cd9be296a648d662f07",
+          "BVH_candidate_total": 5,
+          "classified_candidates": 5,
+          "not_saved_candidates": 0,
+          "classification_counts": {
+            "proper_noncoplanar_crossing": 4,
+            "edge_touch_or_tolerance_unclassified": 1
+          },
+          "pairs": [
+            {
+              "pair": [
+                264,
+                270
+              ],
+              "kind": "proper_noncoplanar_crossing",
+              "intersection_segment_length_m": 8.750040491162385e-10,
+              "both_triangles_straddle_other_plane": true
+            },
+            {
+              "pair": [
+                265,
+                270
+              ],
+              "kind": "proper_noncoplanar_crossing",
+              "intersection_segment_length_m": 1.4727353082806513e-10,
+              "both_triangles_straddle_other_plane": true
+            },
+            {
+              "pair": [
+                266,
+                270
+              ],
+              "kind": "proper_noncoplanar_crossing",
+              "intersection_segment_length_m": 1.3454338195192272e-09,
+              "both_triangles_straddle_other_plane": true
+            },
+            {
+              "pair": [
+                534,
+                538
+              ],
+              "kind": "edge_touch_or_tolerance_unclassified",
+              "intersection_segment_length_m": 8.84513515601145e-11,
+              "both_triangles_straddle_other_plane": true
+            },
+            {
+              "pair": [
+                534,
+                543
+              ],
+              "kind": "proper_noncoplanar_crossing",
+              "intersection_segment_length_m": 3.896581453841337e-09,
+              "both_triangles_straddle_other_plane": true
+            }
+          ]
+        },
+        {
+          "name": "Compressor_main_blade_09",
+          "vertices_sha256": "9e0a65b2ed46ee141a81bf4df923303f255e4cbcf3b13db8eb3f035e0108d65a",
+          "triangles_sha256": "c06331de6a53da7329484da042e0359139ab763ab236a6398162ce05d48239dd",
+          "BVH_candidate_total": 1,
+          "classified_candidates": 1,
+          "not_saved_candidates": 0,
+          "classification_counts": {
+            "proper_noncoplanar_crossing": 1
+          },
+          "pairs": [
+            {
+              "pair": [
+                249,
+                256
+              ],
+              "kind": "proper_noncoplanar_crossing",
+              "intersection_segment_length_m": 2.226693307067829e-09,
+              "both_triangles_straddle_other_plane": true
+            }
+          ]
+        },
+        {
+          "name": "Compressor_main_blade_10",
+          "vertices_sha256": "2b5adea7221d6c8b6ba8989356e0acb1b139c720f143e1fc5ab0ef7ffb9dba57",
+          "triangles_sha256": "f382cbfcfa6b60ba5c6514fd6658d5c4e47a954ea0abfaad42633c3b9b0b52c3",
+          "BVH_candidate_total": 1,
+          "classified_candidates": 1,
+          "not_saved_candidates": 0,
+          "classification_counts": {
+            "proper_noncoplanar_crossing": 1
+          },
+          "pairs": [
+            {
+              "pair": [
+                62,
+                71
+              ],
+              "kind": "proper_noncoplanar_crossing",
+              "intersection_segment_length_m": 1.5542511488718181e-09,
+              "both_triangles_straddle_other_plane": true
+            }
+          ]
+        },
+        {
+          "name": "Compressor_main_blade_11",
+          "vertices_sha256": "77fc377e529d1d7b80a130c144d2eaafb7b4a25539c220793ca4cdabc7eab58b",
+          "triangles_sha256": "45b9bd6591b52e57328b5a643184259057dd3a6abacf6366dcadc9a8c2219a9e",
+          "BVH_candidate_total": 3,
+          "classified_candidates": 3,
+          "not_saved_candidates": 0,
+          "classification_counts": {
+            "edge_touch_or_tolerance_unclassified": 3
+          },
+          "pairs": [
+            {
+              "pair": [
+                869,
+                905
+              ],
+              "kind": "edge_touch_or_tolerance_unclassified",
+              "intersection_segment_length_m": 1.340042886381942e-10,
+              "both_triangles_straddle_other_plane": false
+            },
+            {
+              "pair": [
+                869,
+                906
+              ],
+              "kind": "edge_touch_or_tolerance_unclassified",
+              "intersection_segment_length_m": 8.269984119467706e-11,
+              "both_triangles_straddle_other_plane": false
+            },
+            {
+              "pair": [
+                927,
+                935
+              ],
+              "kind": "edge_touch_or_tolerance_unclassified",
+              "intersection_segment_length_m": 5.325073545477278e-11,
+              "both_triangles_straddle_other_plane": false
+            }
+          ]
+        },
+        {
+          "name": "Compressor_main_blade_12",
+          "vertices_sha256": "6e03cfc9271aed3d7853dd0aca4d3cca2bcec9b9abd68aa760eb51d13f87af38",
+          "triangles_sha256": "1bd6a624e59f08390d2b2ef9cde6610cb3466991bc7c2102db82702bb2b60034",
+          "BVH_candidate_total": 6,
+          "classified_candidates": 6,
+          "not_saved_candidates": 0,
+          "classification_counts": {
+            "proper_noncoplanar_crossing": 5,
+            "edge_touch_or_tolerance_unclassified": 1
+          },
+          "pairs": [
+            {
+              "pair": [
+                213,
+                218
+              ],
+              "kind": "proper_noncoplanar_crossing",
+              "intersection_segment_length_m": 2.226693307067829e-09,
+              "both_triangles_straddle_other_plane": true
+            },
+            {
+              "pair": [
+                905,
+                940
+              ],
+              "kind": "edge_touch_or_tolerance_unclassified",
+              "intersection_segment_length_m": 8.84513515601145e-11,
+              "both_triangles_straddle_other_plane": true
+            },
+            {
+              "pair": [
+                907,
+                940
+              ],
+              "kind": "proper_noncoplanar_crossing",
+              "intersection_segment_length_m": 3.896581453841337e-09,
+              "both_triangles_straddle_other_plane": true
+            },
+            {
+              "pair": [
+                981,
+                1000
+              ],
+              "kind": "proper_noncoplanar_crossing",
+              "intersection_segment_length_m": 1.3454338195192272e-09,
+              "both_triangles_straddle_other_plane": true
+            },
+            {
+              "pair": [
+                982,
+                1000
+              ],
+              "kind": "proper_noncoplanar_crossing",
+              "intersection_segment_length_m": 1.4727353082806513e-10,
+              "both_triangles_straddle_other_plane": true
+            },
+            {
+              "pair": [
+                983,
+                1000
+              ],
+              "kind": "proper_noncoplanar_crossing",
+              "intersection_segment_length_m": 8.750040491162385e-10,
+              "both_triangles_straddle_other_plane": true
+            }
+          ]
+        },
+        {
+          "name": "Combustor_outer_liner_real_perforations",
+          "vertices_sha256": "523c851e7059ed718a3b5b6aabf5a3afbe1370dca19c2e94ef56fffe769d5301",
+          "triangles_sha256": "542b7b53ad05cba3510cba5145988ca93ba0c149f1d9de5cfc0d2fff3f4a8eb7",
+          "BVH_candidate_total": 4,
+          "classified_candidates": 4,
+          "not_saved_candidates": 0,
+          "classification_counts": {
+            "edge_touch_or_tolerance_unclassified": 3,
+            "proper_noncoplanar_crossing": 1
+          },
+          "pairs": [
+            {
+              "pair": [
+                2462,
+                6073
+              ],
+              "kind": "edge_touch_or_tolerance_unclassified",
+              "intersection_segment_length_m": 1.094823820772617e-11,
+              "both_triangles_straddle_other_plane": true
+            },
+            {
+              "pair": [
+                2463,
+                6073
+              ],
+              "kind": "edge_touch_or_tolerance_unclassified",
+              "intersection_segment_length_m": 1.0981564201163267e-11,
+              "both_triangles_straddle_other_plane": true
+            },
+            {
+              "pair": [
+                4015,
+                7417
+              ],
+              "kind": "edge_touch_or_tolerance_unclassified",
+              "intersection_segment_length_m": 2.0787408644983203e-11,
+              "both_triangles_straddle_other_plane": true
+            },
+            {
+              "pair": [
+                7633,
+                8267
+              ],
+              "kind": "proper_noncoplanar_crossing",
+              "intersection_segment_length_m": 5.892204734400901e-10,
+              "both_triangles_straddle_other_plane": true
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "model": "minimal_change_fluid_full_annulus_all_bvh_pairs",
+      "fresh_readback_sha256": "3429725d92fa6b41dabe6ae882928363d418c15a8fc474aa87f1f8d4c8faa1f1",
+      "objects": [
+        {
+          "name": "Fluid_core_actual_metal_subtracted",
+          "vertices_sha256": "f387d6f6d04d06a3d06025a9692c5c37ad9537f03873e1f99c7c33d423969136",
+          "triangles_sha256": "b6e9cc79c84bff83d73b74c0dea48c64a510bd2d2990693f0147ed1bd2859ac6",
+          "BVH_candidate_total": 154,
+          "classified_candidates": 154,
+          "not_saved_candidates": 0,
+          "classification_counts": {
+            "edge_touch_or_tolerance_unclassified": 144,
+            "proper_noncoplanar_crossing": 9,
+            "shared_geometric_vertex_candidate_unclassified": 1
+          },
+          "pairs": [
+            {
+              "pair": [
+                787,
+                3852
+              ],
+              "kind": "edge_touch_or_tolerance_unclassified",
+              "intersection_segment_length_m": 0.0,
+              "both_triangles_straddle_other_plane": false
+            },
+            {
+              "pair": [
+                1479,
+                48315
+              ],
+              "kind": "proper_noncoplanar_crossing",
+              "intersection_segment_length_m": 1.3263020556971912e-07,
+              "both_triangles_straddle_other_plane": true
+            },
+            {
+              "pair": [
+                1483,
+                7357
+              ],
+              "kind": "edge_touch_or_tolerance_unclassified",
+              "intersection_segment_length_m": 0.0059153670958118736,
+              "both_triangles_straddle_other_plane": false
+            },
+            {
+              "pair": [
+                1816,
+                7384
+              ],
+              "kind": "proper_noncoplanar_crossing",
+              "intersection_segment_length_m": 0.0017110664147588653,
+              "both_triangles_straddle_other_plane": true
+            },
+            {
+              "pair": [
+                1817,
+                7384
+              ],
+              "kind": "proper_noncoplanar_crossing",
+              "intersection_segment_length_m": 0.0017110664116474878,
+              "both_triangles_straddle_other_plane": true
+            },
+            {
+              "pair": [
+                1926,
+                4572
+              ],
+              "kind": "edge_touch_or_tolerance_unclassified",
+              "intersection_segment_length_m": 0.0,
+              "both_triangles_straddle_other_plane": false
+            },
+            {
+              "pair": [
+                2015,
+                5017
+              ],
+              "kind": "edge_touch_or_tolerance_unclassified",
+              "intersection_segment_length_m": 0.0,
+              "both_triangles_straddle_other_plane": false
+            },
+            {
+              "pair": [
+                7314,
+                48071
+              ],
+              "kind": "proper_noncoplanar_crossing",
+              "intersection_segment_length_m": 3.831204545728125e-09,
+              "both_triangles_straddle_other_plane": true
+            },
+            {
+              "pair": [
+                7321,
+                48071
+              ],
+              "kind": "proper_noncoplanar_crossing",
+              "intersection_segment_length_m": 0.0019626900781951327,
+              "both_triangles_straddle_other_plane": true
+            },
+            {
+              "pair": [
+                7347,
+                48315
+              ],
+              "kind": "proper_noncoplanar_crossing",
+              "intersection_segment_length_m": 1.6200250308761419e-09,
+              "both_triangles_straddle_other_plane": true
+            },
+            {
+              "pair": [
+                7357,
+                48390
+              ],
+              "kind": "edge_touch_or_tolerance_unclassified",
+              "intersection_segment_length_m": 0.000981196582121465,
+              "both_triangles_straddle_other_plane": false
+            },
+            {
+              "pair": [
+                7380,
+                49598
+              ],
+              "kind": "proper_noncoplanar_crossing",
+              "intersection_segment_length_m": 3.831204545728125e-09,
+              "both_triangles_straddle_other_plane": true
+            },
+            {
+              "pair": [
+                7384,
+                49598
+              ],
+              "kind": "proper_noncoplanar_crossing",
+              "intersection_segment_length_m": 0.0019626900781951327,
+              "both_triangles_straddle_other_plane": true
+            },
+            {
+              "pair": [
+                7967,
+                11144
+              ],
+              "kind": "edge_touch_or_tolerance_unclassified",
+              "intersection_segment_length_m": 4.463595249263213e-12,
+              "both_triangles_straddle_other_plane": true
+            },
+            {
+              "pair": [
+                12366,
+                50157
+              ],
+              "kind": "edge_touch_or_tolerance_unclassified",
+              "intersection_segment_length_m": 0.0,
+              "both_triangles_straddle_other_plane": false
+            },
+            {
+              "pair": [
+                12369,
+                50478
+              ],
+              "kind": "edge_touch_or_tolerance_unclassified",
+              "intersection_segment_length_m": 0.0,
+              "both_triangles_straddle_other_plane": false
+            },
+            {
+              "pair": [
+                12370,
+                50478
+              ],
+              "kind": "edge_touch_or_tolerance_unclassified",
+              "intersection_segment_length_m": 0.0,
+              "both_triangles_straddle_other_plane": false
+            },
+            {
+              "pair": [
+                13729,
+                50567
+              ],
+              "kind": "edge_touch_or_tolerance_unclassified",
+              "intersection_segment_length_m": 0.0,
+              "both_triangles_straddle_other_plane": false
+            },
+            {
+              "pair": [
+                13918,
+                50473
+              ],
+              "kind": "edge_touch_or_tolerance_unclassified",
+              "intersection_segment_length_m": 0.0,
+              "both_triangles_straddle_other_plane": false
+            },
+            {
+              "pair": [
+                13924,
+                50478
+              ],
+              "kind": "edge_touch_or_tolerance_unclassified",
+              "intersection_segment_length_m": 4.4562709830813765e-06,
+              "both_triangles_straddle_other_plane": false
+            },
+            {
+              "pair": [
+                13926,
+                50478
+              ],
+              "kind": "edge_touch_or_tolerance_unclassified",
+              "intersection_segment_length_m": 3.906170028902804e-06,
+              "both_triangles_straddle_other_plane": false
+            },
+            {
+              "pair": [
+                16502,
+                50692
+              ],
+              "kind": "edge_touch_or_tolerance_unclassified",
+              "intersection_segment_length_m": 0.0,
+              "both_triangles_straddle_other_plane": false
+            },
+            {
+              "pair": [
+                16503,
+                50692
+              ],
+              "kind": "edge_touch_or_tolerance_unclassified",
+              "intersection_segment_length_m": 0.0,
+              "both_triangles_straddle_other_plane": false
+            },
+            {
+              "pair": [
+                16504,
+                50692
+              ],
+              "kind": "edge_touch_or_tolerance_unclassified",
+              "intersection_segment_length_m": 0.0,
+              "both_triangles_straddle_other_plane": false
+            },
+            {
+              "pair": [
+                16561,
+                50752
+              ],
+              "kind": "edge_touch_or_tolerance_unclassified",
+              "intersection_segment_length_m": 6.397392140294927e-11,
+              "both_triangles_straddle_other_plane": true
+            },
+            {
+              "pair": [
+                16693,
+                50747
+              ],
+              "kind": "edge_touch_or_tolerance_unclassified",
+              "intersection_segment_length_m": 0.0,
+              "both_triangles_straddle_other_plane": false
+            },
+            {
+              "pair": [
+                16867,
+                50684
+              ],
+              "kind": "edge_touch_or_tolerance_unclassified",
+              "intersection_segment_length_m": 9.991600372934582e-05,
+              "both_triangles_straddle_other_plane": false
+            },
+            {
+              "pair": [
+                16886,
+                50692
+              ],
+              "kind": "edge_touch_or_tolerance_unclassified",
+              "intersection_segment_length_m": 4.4755669273778385e-06,
+              "both_triangles_straddle_other_plane": false
+            },
+            {
+              "pair": [
+                16937,
+                50747
+              ],
+              "kind": "edge_touch_or_tolerance_unclassified",
+              "intersection_segment_length_m": 2.7275858175499876e-05,
+              "both_triangles_straddle_other_plane": false
+            },
+            {
+              "pair": [
+                16945,
+                50748
+              ],
+              "kind": "edge_touch_or_tolerance_unclassified",
+              "intersection_segment_length_m": 0.0,
+              "both_triangles_straddle_other_plane": false
+            },
+            {
+              "pair": [
+                17195,
+                50877
+              ],
+              "kind": "edge_touch_or_tolerance_unclassified",
+              "intersection_segment_length_m": 0.0,
+              "both_triangles_straddle_other_plane": false
+            },
+            {
+              "pair": [
+                17197,
+                50877
+              ],
+              "kind": "edge_touch_or_tolerance_unclassified",
+              "intersection_segment_length_m": 0.0,
+              "both_triangles_straddle_other_plane": false
+            },
+            {
+              "pair": [
+                17289,
+                50877
+              ],
+              "kind": "edge_touch_or_tolerance_unclassified",
+              "intersection_segment_length_m": 2.3172938667053737e-06,
+              "both_triangles_straddle_other_plane": false
+            },
+            {
+              "pair": [
+                17291,
+                50877
+              ],
+              "kind": "edge_touch_or_tolerance_unclassified",
+              "intersection_segment_length_m": 4.2581355484493685e-06,
+              "both_triangles_straddle_other_plane": false
+            },
+            {
+              "pair": [
+                17388,
+                17825
+              ],
+              "kind": "edge_touch_or_tolerance_unclassified",
+              "intersection_segment_length_m": 4.930898458363588e-13,
+              "both_triangles_straddle_other_plane": true
+            },
+            {
+              "pair": [
+                17951,
+                51072
+              ],
+              "kind": "edge_touch_or_tolerance_unclassified",
+              "intersection_segment_length_m": 0.0,
+              "both_triangles_straddle_other_plane": false
+            },
+            {
+              "pair": [
+                19019,
+                19331
+              ],
+              "kind": "edge_touch_or_tolerance_unclassified",
+              "intersection_segment_length_m": 1.094823820772617e-11,
+              "both_triangles_straddle_other_plane": true
+            },
+            {
+              "pair": [
+                19020,
+                19331
+              ],
+              "kind": "edge_touch_or_tolerance_unclassified",
+              "intersection_segment_length_m": 1.0981564201163267e-11,
+              "both_triangles_straddle_other_plane": true
+            },
+            {
+              "pair": [
+                20333,
+                51221
+              ],
+              "kind": "edge_touch_or_tolerance_unclassified",
+              "intersection_segment_length_m": 0.0,
+              "both_triangles_straddle_other_plane": false
+            },
+            {
+              "pair": [
+                20334,
+                51220
+              ],
+              "kind": "edge_touch_or_tolerance_unclassified",
+              "intersection_segment_length_m": 0.0,
+              "both_triangles_straddle_other_plane": false
+            },
+            {
+              "pair": [
+                20334,
+                51221
+              ],
+              "kind": "edge_touch_or_tolerance_unclassified",
+              "intersection_segment_length_m": 0.0,
+              "both_triangles_straddle_other_plane": false
+            },
+            {
+              "pair": [
+                20785,
+                51220
+              ],
+              "kind": "edge_touch_or_tolerance_unclassified",
+              "intersection_segment_length_m": 1.4378413259518328e-06,
+              "both_triangles_straddle_other_plane": false
+            },
+            {
+              "pair": [
+                20785,
+                51221
+              ],
+              "kind": "edge_touch_or_tolerance_unclassified",
+              "intersection_segment_length_m": 3.8064957207490008e-06,
+              "both_triangles_straddle_other_plane": false
+            },
+            {
+              "pair": [
+                21178,
+                51439
+              ],
+              "kind": "edge_touch_or_tolerance_unclassified",
+              "intersection_segment_length_m": 0.0,
+              "both_triangles_straddle_other_plane": false
+            },
+            {
+              "pair": [
+                21691,
+                51652
+              ],
+              "kind": "edge_touch_or_tolerance_unclassified",
+              "intersection_segment_length_m": 0.0,
+              "both_triangles_straddle_other_plane": false
+            },
+            {
+              "pair": [
+                21846,
+                51525
+              ],
+              "kind": "edge_touch_or_tolerance_unclassified",
+              "intersection_segment_length_m": 0.0,
+              "both_triangles_straddle_other_plane": false
+            },
+            {
+              "pair": [
+                21846,
+                51526
+              ],
+              "kind": "edge_touch_or_tolerance_unclassified",
+              "intersection_segment_length_m": 0.0,
+              "both_triangles_straddle_other_plane": false
+            },
+            {
+              "pair": [
+                21879,
+                51525
+              ],
+              "kind": "edge_touch_or_tolerance_unclassified",
+              "intersection_segment_length_m": 1.690005687603483e-05,
+              "both_triangles_straddle_other_plane": false
+            },
+            {
+              "pair": [
+                21879,
+                51526
+              ],
+              "kind": "edge_touch_or_tolerance_unclassified",
+              "intersection_segment_length_m": 1.690005687603483e-05,
+              "both_triangles_straddle_other_plane": false
+            },
+            {
+              "pair": [
+                23102,
+                23600
+              ],
+              "kind": "edge_touch_or_tolerance_unclassified",
+              "intersection_segment_length_m": 2.0787408644983203e-11,
+              "both_triangles_straddle_other_plane": true
+            },
+            {
+              "pair": [
+                23478,
+                51977
+              ],
+              "kind": "edge_touch_or_tolerance_unclassified",
+              "intersection_segment_length_m": 0.0,
+              "both_triangles_straddle_other_plane": false
+            },
+            {
+              "pair": [
+                23647,
+                51977
+              ],
+              "kind": "edge_touch_or_tolerance_unclassified",
+              "intersection_segment_length_m": 0.0,
+              "both_triangles_straddle_other_plane": false
+            },
+            {
+              "pair": [
+                24090,
+                52218
+              ],
+              "kind": "edge_touch_or_tolerance_unclassified",
+              "intersection_segment_length_m": 0.0,
+              "both_triangles_straddle_other_plane": false
+            },
+            {
+              "pair": [
+                24091,
+                52221
+              ],
+              "kind": "edge_touch_or_tolerance_unclassified",
+              "intersection_segment_length_m": 0.0,
+              "both_triangles_straddle_other_plane": false
+            },
+            {
+              "pair": [
+                24091,
+                52224
+              ],
+              "kind": "edge_touch_or_tolerance_unclassified",
+              "intersection_segment_length_m": 0.0,
+              "both_triangles_straddle_other_plane": false
+            },
+            {
+              "pair": [
+                24315,
+                51748
+              ],
+              "kind": "edge_touch_or_tolerance_unclassified",
+              "intersection_segment_length_m": 0.0,
+              "both_triangles_straddle_other_plane": false
+            },
+            {
+              "pair": [
+                24462,
+                51792
+              ],
+              "kind": "edge_touch_or_tolerance_unclassified",
+              "intersection_segment_length_m": 0.0,
+              "both_triangles_straddle_other_plane": false
+            },
+            {
+              "pair": [
+                24464,
+                51796
+              ],
+              "kind": "edge_touch_or_tolerance_unclassified",
+              "intersection_segment_length_m": 0.0,
+              "both_triangles_straddle_other_plane": false
+            },
+            {
+              "pair": [
+                24464,
+                51798
+              ],
+              "kind": "edge_touch_or_tolerance_unclassified",
+              "intersection_segment_length_m": 0.0,
+              "both_triangles_straddle_other_plane": false
+            },
+            {
+              "pair": [
+                24468,
+                51796
+              ],
+              "kind": "edge_touch_or_tolerance_unclassified",
+              "intersection_segment_length_m": 0.0,
+              "both_triangles_straddle_other_plane": false
+            },
+            {
+              "pair": [
+                24468,
+                51798
+              ],
+              "kind": "edge_touch_or_tolerance_unclassified",
+              "intersection_segment_length_m": 0.0,
+              "both_triangles_straddle_other_plane": false
+            },
+            {
+              "pair": [
+                24839,
+                51789
+              ],
+              "kind": "edge_touch_or_tolerance_unclassified",
+              "intersection_segment_length_m": 6.217082629311033e-05,
+              "both_triangles_straddle_other_plane": false
+            },
+            {
+              "pair": [
+                24840,
+                51789
+              ],
+              "kind": "edge_touch_or_tolerance_unclassified",
+              "intersection_segment_length_m": 5.910686526443393e-08,
+              "both_triangles_straddle_other_plane": false
+            },
+            {
+              "pair": [
+                24840,
+                51790
+              ],
+              "kind": "edge_touch_or_tolerance_unclassified",
+              "intersection_segment_length_m": 5.910686526443393e-08,
+              "both_triangles_straddle_other_plane": false
+            },
+            {
+              "pair": [
+                24840,
+                51792
+              ],
+              "kind": "edge_touch_or_tolerance_unclassified",
+              "intersection_segment_length_m": 6.637569376729353e-06,
+              "both_triangles_straddle_other_plane": false
+            },
+            {
+              "pair": [
+                24843,
+                51796
+              ],
+              "kind": "edge_touch_or_tolerance_unclassified",
+              "intersection_segment_length_m": 8.038079975252256e-07,
+              "both_triangles_straddle_other_plane": false
+            },
+            {
+              "pair": [
+                24844,
+                51796
+              ],
+              "kind": "edge_touch_or_tolerance_unclassified",
+              "intersection_segment_length_m": 3.3620615951324976e-06,
+              "both_triangles_straddle_other_plane": false
+            },
+            {
+              "pair": [
+                24844,
+                51798
+              ],
+              "kind": "edge_touch_or_tolerance_unclassified",
+              "intersection_segment_length_m": 3.3620615951324976e-06,
+              "both_triangles_straddle_other_plane": false
+            },
+            {
+              "pair": [
+                24909,
+                51860
+              ],
+              "kind": "edge_touch_or_tolerance_unclassified",
+              "intersection_segment_length_m": 0.0,
+              "both_triangles_straddle_other_plane": false
+            },
+            {
+              "pair": [
+                25054,
+                25523
+              ],
+              "kind": "proper_noncoplanar_crossing",
+              "intersection_segment_length_m": 5.892202982847361e-10,
+              "both_triangles_straddle_other_plane": true
+            },
+            {
+              "pair": [
+                25054,
+                25534
+              ],
+              "kind": "edge_touch_or_tolerance_unclassified",
+              "intersection_segment_length_m": 8.633693670096148e-13,
+              "both_triangles_straddle_other_plane": true
+            },
+            {
+              "pair": [
+                25169,
+                51981
+              ],
+              "kind": "edge_touch_or_tolerance_unclassified",
+              "intersection_segment_length_m": 0.0,
+              "both_triangles_straddle_other_plane": false
+            },
+            {
+              "pair": [
+                25320,
+                51977
+              ],
+              "kind": "edge_touch_or_tolerance_unclassified",
+              "intersection_segment_length_m": 2.611133915306734e-06,
+              "both_triangles_straddle_other_plane": false
+            },
+            {
+              "pair": [
+                25448,
+                52081
+              ],
+              "kind": "edge_touch_or_tolerance_unclassified",
+              "intersection_segment_length_m": 0.0,
+              "both_triangles_straddle_other_plane": false
+            },
+            {
+              "pair": [
+                25835,
+                52230
+              ],
+              "kind": "edge_touch_or_tolerance_unclassified",
+              "intersection_segment_length_m": 0.0,
+              "both_triangles_straddle_other_plane": false
+            },
+            {
+              "pair": [
+                25929,
+                52221
+              ],
+              "kind": "edge_touch_or_tolerance_unclassified",
+              "intersection_segment_length_m": 2.1939588749546427e-06,
+              "both_triangles_straddle_other_plane": false
+            },
+            {
+              "pair": [
+                31967,
+                47957
+              ],
+              "kind": "edge_touch_or_tolerance_unclassified",
+              "intersection_segment_length_m": 0.0,
+              "both_triangles_straddle_other_plane": false
+            },
+            {
+              "pair": [
+                32231,
+                47905
+              ],
+              "kind": "edge_touch_or_tolerance_unclassified",
+              "intersection_segment_length_m": 0.0,
+              "both_triangles_straddle_other_plane": false
+            },
+            {
+              "pair": [
+                32296,
+                48019
+              ],
+              "kind": "edge_touch_or_tolerance_unclassified",
+              "intersection_segment_length_m": 0.0,
+              "both_triangles_straddle_other_plane": false
+            },
+            {
+              "pair": [
+                32343,
+                48143
+              ],
+              "kind": "edge_touch_or_tolerance_unclassified",
+              "intersection_segment_length_m": 0.0,
+              "both_triangles_straddle_other_plane": false
+            },
+            {
+              "pair": [
+                32464,
+                47841
+              ],
+              "kind": "edge_touch_or_tolerance_unclassified",
+              "intersection_segment_length_m": 0.0,
+              "both_triangles_straddle_other_plane": false
+            },
+            {
+              "pair": [
+                32464,
+                47842
+              ],
+              "kind": "edge_touch_or_tolerance_unclassified",
+              "intersection_segment_length_m": 0.0,
+              "both_triangles_straddle_other_plane": false
+            },
+            {
+              "pair": [
+                32669,
+                47841
+              ],
+              "kind": "edge_touch_or_tolerance_unclassified",
+              "intersection_segment_length_m": 3.0304978790211628e-05,
+              "both_triangles_straddle_other_plane": false
+            },
+            {
+              "pair": [
+                35348,
+                48303
+              ],
+              "kind": "edge_touch_or_tolerance_unclassified",
+              "intersection_segment_length_m": 0.0,
+              "both_triangles_straddle_other_plane": false
+            },
+            {
+              "pair": [
+                35442,
+                48258
+              ],
+              "kind": "edge_touch_or_tolerance_unclassified",
+              "intersection_segment_length_m": 0.0,
+              "both_triangles_straddle_other_plane": false
+            },
+            {
+              "pair": [
+                35759,
+                48484
+              ],
+              "kind": "edge_touch_or_tolerance_unclassified",
+              "intersection_segment_length_m": 0.0,
+              "both_triangles_straddle_other_plane": false
+            },
+            {
+              "pair": [
+                35947,
+                48420
+              ],
+              "kind": "edge_touch_or_tolerance_unclassified",
+              "intersection_segment_length_m": 0.0,
+              "both_triangles_straddle_other_plane": false
+            },
+            {
+              "pair": [
+                35947,
+                48421
+              ],
+              "kind": "edge_touch_or_tolerance_unclassified",
+              "intersection_segment_length_m": 0.0,
+              "both_triangles_straddle_other_plane": false
+            },
+            {
+              "pair": [
+                36093,
+                48642
+              ],
+              "kind": "edge_touch_or_tolerance_unclassified",
+              "intersection_segment_length_m": 0.0,
+              "both_triangles_straddle_other_plane": false
+            },
+            {
+              "pair": [
+                36130,
+                48676
+              ],
+              "kind": "edge_touch_or_tolerance_unclassified",
+              "intersection_segment_length_m": 0.0,
+              "both_triangles_straddle_other_plane": false
+            },
+            {
+              "pair": [
+                36130,
+                48677
+              ],
+              "kind": "edge_touch_or_tolerance_unclassified",
+              "intersection_segment_length_m": 0.0,
+              "both_triangles_straddle_other_plane": false
+            },
+            {
+              "pair": [
+                36304,
+                48420
+              ],
+              "kind": "edge_touch_or_tolerance_unclassified",
+              "intersection_segment_length_m": 7.472572231718948e-07,
+              "both_triangles_straddle_other_plane": false
+            },
+            {
+              "pair": [
+                36304,
+                48421
+              ],
+              "kind": "edge_touch_or_tolerance_unclassified",
+              "intersection_segment_length_m": 1.4157761304488113e-06,
+              "both_triangles_straddle_other_plane": false
+            },
+            {
+              "pair": [
+                36310,
+                48420
+              ],
+              "kind": "edge_touch_or_tolerance_unclassified",
+              "intersection_segment_length_m": 8.49571145811526e-07,
+              "both_triangles_straddle_other_plane": false
+            },
+            {
+              "pair": [
+                36402,
+                48562
+              ],
+              "kind": "edge_touch_or_tolerance_unclassified",
+              "intersection_segment_length_m": 0.0,
+              "both_triangles_straddle_other_plane": false
+            },
+            {
+              "pair": [
+                36608,
+                48677
+              ],
+              "kind": "edge_touch_or_tolerance_unclassified",
+              "intersection_segment_length_m": 7.381586906153201e-07,
+              "both_triangles_straddle_other_plane": false
+            },
+            {
+              "pair": [
+                36657,
+                48745
+              ],
+              "kind": "edge_touch_or_tolerance_unclassified",
+              "intersection_segment_length_m": 0.0,
+              "both_triangles_straddle_other_plane": false
+            },
+            {
+              "pair": [
+                36658,
+                48745
+              ],
+              "kind": "edge_touch_or_tolerance_unclassified",
+              "intersection_segment_length_m": 0.0,
+              "both_triangles_straddle_other_plane": false
+            },
+            {
+              "pair": [
+                36658,
+                48747
+              ],
+              "kind": "edge_touch_or_tolerance_unclassified",
+              "intersection_segment_length_m": 0.0,
+              "both_triangles_straddle_other_plane": false
+            },
+            {
+              "pair": [
+                36808,
+                48833
+              ],
+              "kind": "edge_touch_or_tolerance_unclassified",
+              "intersection_segment_length_m": 0.0,
+              "both_triangles_straddle_other_plane": false
+            },
+            {
+              "pair": [
+                36809,
+                48833
+              ],
+              "kind": "edge_touch_or_tolerance_unclassified",
+              "intersection_segment_length_m": 0.0,
+              "both_triangles_straddle_other_plane": false
+            },
+            {
+              "pair": [
+                36809,
+                48834
+              ],
+              "kind": "edge_touch_or_tolerance_unclassified",
+              "intersection_segment_length_m": 0.0,
+              "both_triangles_straddle_other_plane": false
+            },
+            {
+              "pair": [
+                36877,
+                48745
+              ],
+              "kind": "edge_touch_or_tolerance_unclassified",
+              "intersection_segment_length_m": 2.9056434483859152e-06,
+              "both_triangles_straddle_other_plane": false
+            },
+            {
+              "pair": [
+                36878,
+                48745
+              ],
+              "kind": "edge_touch_or_tolerance_unclassified",
+              "intersection_segment_length_m": 4.822620396971093e-06,
+              "both_triangles_straddle_other_plane": false
+            },
+            {
+              "pair": [
+                36983,
+                48833
+              ],
+              "kind": "edge_touch_or_tolerance_unclassified",
+              "intersection_segment_length_m": 4.348072218193838e-07,
+              "both_triangles_straddle_other_plane": false
+            },
+            {
+              "pair": [
+                39474,
+                48928
+              ],
+              "kind": "edge_touch_or_tolerance_unclassified",
+              "intersection_segment_length_m": 0.0,
+              "both_triangles_straddle_other_plane": false
+            },
+            {
+              "pair": [
+                39475,
+                48928
+              ],
+              "kind": "edge_touch_or_tolerance_unclassified",
+              "intersection_segment_length_m": 0.0,
+              "both_triangles_straddle_other_plane": false
+            },
+            {
+              "pair": [
+                39605,
+                48928
+              ],
+              "kind": "edge_touch_or_tolerance_unclassified",
+              "intersection_segment_length_m": 3.3648492581749014e-06,
+              "both_triangles_straddle_other_plane": false
+            },
+            {
+              "pair": [
+                39606,
+                48928
+              ],
+              "kind": "edge_touch_or_tolerance_unclassified",
+              "intersection_segment_length_m": 1.5090469027689504e-06,
+              "both_triangles_straddle_other_plane": false
+            },
+            {
+              "pair": [
+                40081,
+                49134
+              ],
+              "kind": "edge_touch_or_tolerance_unclassified",
+              "intersection_segment_length_m": 0.0,
+              "both_triangles_straddle_other_plane": false
+            },
+            {
+              "pair": [
+                40081,
+                49139
+              ],
+              "kind": "edge_touch_or_tolerance_unclassified",
+              "intersection_segment_length_m": 0.0,
+              "both_triangles_straddle_other_plane": false
+            },
+            {
+              "pair": [
+                40082,
+                49134
+              ],
+              "kind": "edge_touch_or_tolerance_unclassified",
+              "intersection_segment_length_m": 0.0,
+              "both_triangles_straddle_other_plane": false
+            },
+            {
+              "pair": [
+                40173,
+                49263
+              ],
+              "kind": "edge_touch_or_tolerance_unclassified",
+              "intersection_segment_length_m": 0.0,
+              "both_triangles_straddle_other_plane": false
+            },
+            {
+              "pair": [
+                40200,
+                49333
+              ],
+              "kind": "edge_touch_or_tolerance_unclassified",
+              "intersection_segment_length_m": 0.0,
+              "both_triangles_straddle_other_plane": false
+            },
+            {
+              "pair": [
+                40201,
+                49333
+              ],
+              "kind": "edge_touch_or_tolerance_unclassified",
+              "intersection_segment_length_m": 0.0,
+              "both_triangles_straddle_other_plane": false
+            },
+            {
+              "pair": [
+                40414,
+                49134
+              ],
+              "kind": "edge_touch_or_tolerance_unclassified",
+              "intersection_segment_length_m": 2.749585388981008e-06,
+              "both_triangles_straddle_other_plane": false
+            },
+            {
+              "pair": [
+                40415,
+                49134
+              ],
+              "kind": "edge_touch_or_tolerance_unclassified",
+              "intersection_segment_length_m": 1.6682291003372983e-06,
+              "both_triangles_straddle_other_plane": false
+            },
+            {
+              "pair": [
+                40666,
+                49333
+              ],
+              "kind": "edge_touch_or_tolerance_unclassified",
+              "intersection_segment_length_m": 3.5857733341554223e-07,
+              "both_triangles_straddle_other_plane": false
+            },
+            {
+              "pair": [
+                43833,
+                49756
+              ],
+              "kind": "edge_touch_or_tolerance_unclassified",
+              "intersection_segment_length_m": 0.0,
+              "both_triangles_straddle_other_plane": false
+            },
+            {
+              "pair": [
+                43920,
+                49853
+              ],
+              "kind": "edge_touch_or_tolerance_unclassified",
+              "intersection_segment_length_m": 0.0,
+              "both_triangles_straddle_other_plane": false
+            },
+            {
+              "pair": [
+                44211,
+                49756
+              ],
+              "kind": "edge_touch_or_tolerance_unclassified",
+              "intersection_segment_length_m": 2.7032093832459855e-07,
+              "both_triangles_straddle_other_plane": false
+            },
+            {
+              "pair": [
+                44792,
+                49906
+              ],
+              "kind": "edge_touch_or_tolerance_unclassified",
+              "intersection_segment_length_m": 0.0,
+              "both_triangles_straddle_other_plane": false
+            },
+            {
+              "pair": [
+                45141,
+                50020
+              ],
+              "kind": "edge_touch_or_tolerance_unclassified",
+              "intersection_segment_length_m": 0.0,
+              "both_triangles_straddle_other_plane": false
+            },
+            {
+              "pair": [
+                45141,
+                50022
+              ],
+              "kind": "edge_touch_or_tolerance_unclassified",
+              "intersection_segment_length_m": 0.0,
+              "both_triangles_straddle_other_plane": false
+            },
+            {
+              "pair": [
+                47963,
+                47970
+              ],
+              "kind": "edge_touch_or_tolerance_unclassified",
+              "intersection_segment_length_m": 1.7162006614798234e-06,
+              "both_triangles_straddle_other_plane": false
+            },
+            {
+              "pair": [
+                49059,
+                49062
+              ],
+              "kind": "edge_touch_or_tolerance_unclassified",
+              "intersection_segment_length_m": 1.7344503797717889e-06,
+              "both_triangles_straddle_other_plane": false
+            },
+            {
+              "pair": [
+                49384,
+                49391
+              ],
+              "kind": "edge_touch_or_tolerance_unclassified",
+              "intersection_segment_length_m": 9.964033908096078e-07,
+              "both_triangles_straddle_other_plane": false
+            },
+            {
+              "pair": [
+                49387,
+                49393
+              ],
+              "kind": "edge_touch_or_tolerance_unclassified",
+              "intersection_segment_length_m": 1.517243628522065e-06,
+              "both_triangles_straddle_other_plane": false
+            },
+            {
+              "pair": [
+                49389,
+                49393
+              ],
+              "kind": "edge_touch_or_tolerance_unclassified",
+              "intersection_segment_length_m": 6.525376169447954e-06,
+              "both_triangles_straddle_other_plane": false
+            },
+            {
+              "pair": [
+                49690,
+                49695
+              ],
+              "kind": "edge_touch_or_tolerance_unclassified",
+              "intersection_segment_length_m": 2.3730212462405008e-06,
+              "both_triangles_straddle_other_plane": false
+            },
+            {
+              "pair": [
+                50007,
+                50010
+              ],
+              "kind": "edge_touch_or_tolerance_unclassified",
+              "intersection_segment_length_m": 3.888494520877142e-05,
+              "both_triangles_straddle_other_plane": false
+            },
+            {
+              "pair": [
+                50008,
+                50010
+              ],
+              "kind": "edge_touch_or_tolerance_unclassified",
+              "intersection_segment_length_m": 0.0010224299458680586,
+              "both_triangles_straddle_other_plane": false
+            },
+            {
+              "pair": [
+                50016,
+                50026
+              ],
+              "kind": "edge_touch_or_tolerance_unclassified",
+              "intersection_segment_length_m": 2.278998855479416e-06,
+              "both_triangles_straddle_other_plane": false
+            },
+            {
+              "pair": [
+                50021,
+                50026
+              ],
+              "kind": "edge_touch_or_tolerance_unclassified",
+              "intersection_segment_length_m": 4.0617496547164615e-06,
+              "both_triangles_straddle_other_plane": false
+            },
+            {
+              "pair": [
+                50022,
+                50026
+              ],
+              "kind": "edge_touch_or_tolerance_unclassified",
+              "intersection_segment_length_m": 1.762950502882914e-05,
+              "both_triangles_straddle_other_plane": false
+            },
+            {
+              "pair": [
+                50023,
+                50026
+              ],
+              "kind": "edge_touch_or_tolerance_unclassified",
+              "intersection_segment_length_m": 1.8780842586831305e-06,
+              "both_triangles_straddle_other_plane": false
+            },
+            {
+              "pair": [
+                50108,
+                50115
+              ],
+              "kind": "edge_touch_or_tolerance_unclassified",
+              "intersection_segment_length_m": 1.3773185834243064e-06,
+              "both_triangles_straddle_other_plane": false
+            },
+            {
+              "pair": [
+                50681,
+                50686
+              ],
+              "kind": "edge_touch_or_tolerance_unclassified",
+              "intersection_segment_length_m": 5.353493670808064e-06,
+              "both_triangles_straddle_other_plane": false
+            },
+            {
+              "pair": [
+                50803,
+                50809
+              ],
+              "kind": "edge_touch_or_tolerance_unclassified",
+              "intersection_segment_length_m": 5.409950067732458e-06,
+              "both_triangles_straddle_other_plane": false
+            },
+            {
+              "pair": [
+                50959,
+                50962
+              ],
+              "kind": "edge_touch_or_tolerance_unclassified",
+              "intersection_segment_length_m": 0.00030166977664062157,
+              "both_triangles_straddle_other_plane": false
+            },
+            {
+              "pair": [
+                51071,
+                51074
+              ],
+              "kind": "edge_touch_or_tolerance_unclassified",
+              "intersection_segment_length_m": 3.685369587358021e-06,
+              "both_triangles_straddle_other_plane": false
+            },
+            {
+              "pair": [
+                51729,
+                51735
+              ],
+              "kind": "edge_touch_or_tolerance_unclassified",
+              "intersection_segment_length_m": 1.2267108756684581e-05,
+              "both_triangles_straddle_other_plane": false
+            },
+            {
+              "pair": [
+                51741,
+                51754
+              ],
+              "kind": "edge_touch_or_tolerance_unclassified",
+              "intersection_segment_length_m": 9.290305244567792e-07,
+              "both_triangles_straddle_other_plane": false
+            },
+            {
+              "pair": [
+                51960,
+                51961
+              ],
+              "kind": "edge_touch_or_tolerance_unclassified",
+              "intersection_segment_length_m": 7.429790870485338e-06,
+              "both_triangles_straddle_other_plane": false
+            },
+            {
+              "pair": [
+                52070,
+                52072
+              ],
+              "kind": "edge_touch_or_tolerance_unclassified",
+              "intersection_segment_length_m": 1.339200502810476e-05,
+              "both_triangles_straddle_other_plane": false
+            },
+            {
+              "pair": [
+                52071,
+                52072
+              ],
+              "kind": "edge_touch_or_tolerance_unclassified",
+              "intersection_segment_length_m": 2.9147391090572447e-06,
+              "both_triangles_straddle_other_plane": false
+            },
+            {
+              "pair": [
+                52223,
+                52235
+              ],
+              "kind": "edge_touch_or_tolerance_unclassified",
+              "intersection_segment_length_m": 1.938859303652738e-06,
+              "both_triangles_straddle_other_plane": false
+            },
+            {
+              "pair": [
+                52224,
+                52235
+              ],
+              "kind": "edge_touch_or_tolerance_unclassified",
+              "intersection_segment_length_m": 8.744419481431091e-07,
+              "both_triangles_straddle_other_plane": false
+            },
+            {
+              "pair": [
+                52225,
+                52235
+              ],
+              "kind": "edge_touch_or_tolerance_unclassified",
+              "intersection_segment_length_m": 2.7678701760175356e-08,
+              "both_triangles_straddle_other_plane": false
+            },
+            {
+              "pair": [
+                53462,
+                56792
+              ],
+              "kind": "shared_geometric_vertex_candidate_unclassified",
+              "shared_vertices": 1
+            },
+            {
+              "pair": [
+                53463,
+                56792
+              ],
+              "kind": "edge_touch_or_tolerance_unclassified",
+              "intersection_segment_length_m": 9.58333055214001e-10,
+              "both_triangles_straddle_other_plane": false
+            },
+            {
+              "pair": [
+                54405,
+                54421
+              ],
+              "kind": "edge_touch_or_tolerance_unclassified",
+              "intersection_segment_length_m": 0.0,
+              "both_triangles_straddle_other_plane": false
+            },
+            {
+              "pair": [
+                54421,
+                57426
+              ],
+              "kind": "edge_touch_or_tolerance_unclassified",
+              "intersection_segment_length_m": 4.470348358154297e-08,
+              "both_triangles_straddle_other_plane": false
+            },
+            {
+              "pair": [
+                54784,
+                57676
+              ],
+              "kind": "edge_touch_or_tolerance_unclassified",
+              "intersection_segment_length_m": 9.58333055214001e-10,
+              "both_triangles_straddle_other_plane": false
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "model": "performance_candidate_physical_full360",
+      "fresh_readback_sha256": "4321d53bd29e3c14b03cbc7e3d291039f8960b2b066508cdccce9afe828fa9ee",
+      "objects": [
+        {
+          "name": "Compressor_main_blade_01",
+          "vertices_sha256": "98f6975e804eb7829765aeb6681c9c3b9b7b6864c57e0d6b7cdd2995994b53cc",
+          "triangles_sha256": "72d902483eb22f2022d0a195791497d8de4e861f5567af986cfcf09f9a7fca7a",
+          "BVH_candidate_total": 1,
+          "classified_candidates": 1,
+          "not_saved_candidates": 0,
+          "classification_counts": {
+            "proper_noncoplanar_crossing": 1
+          },
+          "pairs": [
+            {
+              "pair": [
+                295,
+                1199
+              ],
+              "kind": "proper_noncoplanar_crossing",
+              "intersection_segment_length_m": 4.097559848400975e-09,
+              "both_triangles_straddle_other_plane": true
+            }
+          ]
+        },
+        {
+          "name": "Compressor_main_blade_02",
+          "vertices_sha256": "040f7b8aca0f80cdee88f69643782ae38927a36b00ec1a168566b4b39ddd9c9c",
+          "triangles_sha256": "e3031a5b73eaeec4067a54ff183f81e1b150f617f141a866e5498098f680d59f",
+          "BVH_candidate_total": 5,
+          "classified_candidates": 5,
+          "not_saved_candidates": 0,
+          "classification_counts": {
+            "proper_noncoplanar_crossing": 3,
+            "edge_touch_or_tolerance_unclassified": 2
+          },
+          "pairs": [
+            {
+              "pair": [
+                137,
+                842
+              ],
+              "kind": "proper_noncoplanar_crossing",
+              "intersection_segment_length_m": 3.690145949130945e-10,
+              "both_triangles_straddle_other_plane": true
+            },
+            {
+              "pair": [
+                138,
+                842
+              ],
+              "kind": "edge_touch_or_tolerance_unclassified",
+              "intersection_segment_length_m": 3.295200277997372e-11,
+              "both_triangles_straddle_other_plane": true
+            },
+            {
+              "pair": [
+                139,
+                842
+              ],
+              "kind": "edge_touch_or_tolerance_unclassified",
+              "intersection_segment_length_m": 7.896123332645854e-12,
+              "both_triangles_straddle_other_plane": true
+            },
+            {
+              "pair": [
+                226,
+                1105
+              ],
+              "kind": "proper_noncoplanar_crossing",
+              "intersection_segment_length_m": 5.244665940038725e-10,
+              "both_triangles_straddle_other_plane": true
+            },
+            {
+              "pair": [
+                227,
+                1105
+              ],
+              "kind": "proper_noncoplanar_crossing",
+              "intersection_segment_length_m": 4.857111797455819e-09,
+              "both_triangles_straddle_other_plane": true
+            }
+          ]
+        },
+        {
+          "name": "Compressor_main_blade_03",
+          "vertices_sha256": "41caf2fc79c195cd78d749aa234493be5ec9efa13189ad823b85b7983d21e86c",
+          "triangles_sha256": "f4aec64718fe985db79733136371b8a3ce22024253650d0317223e3ff6dbe441",
+          "BVH_candidate_total": 7,
+          "classified_candidates": 7,
+          "not_saved_candidates": 0,
+          "classification_counts": {
+            "proper_noncoplanar_crossing": 7
+          },
+          "pairs": [
+            {
+              "pair": [
+                276,
+                1242
+              ],
+              "kind": "proper_noncoplanar_crossing",
+              "intersection_segment_length_m": 3.933615091616256e-09,
+              "both_triangles_straddle_other_plane": true
+            },
+            {
+              "pair": [
+                277,
+                1242
+              ],
+              "kind": "proper_noncoplanar_crossing",
+              "intersection_segment_length_m": 3.425273145196445e-10,
+              "both_triangles_straddle_other_plane": true
+            },
+            {
+              "pair": [
+                278,
+                1242
+              ],
+              "kind": "proper_noncoplanar_crossing",
+              "intersection_segment_length_m": 8.653290884503315e-10,
+              "both_triangles_straddle_other_plane": true
+            },
+            {
+              "pair": [
+                287,
+                1272
+              ],
+              "kind": "proper_noncoplanar_crossing",
+              "intersection_segment_length_m": 1.4012949164822211e-09,
+              "both_triangles_straddle_other_plane": true
+            },
+            {
+              "pair": [
+                289,
+                1271
+              ],
+              "kind": "proper_noncoplanar_crossing",
+              "intersection_segment_length_m": 1.5771697544671868e-09,
+              "both_triangles_straddle_other_plane": true
+            },
+            {
+              "pair": [
+                308,
+                1374
+              ],
+              "kind": "proper_noncoplanar_crossing",
+              "intersection_segment_length_m": 5.383844824653617e-10,
+              "both_triangles_straddle_other_plane": true
+            },
+            {
+              "pair": [
+                309,
+                1374
+              ],
+              "kind": "proper_noncoplanar_crossing",
+              "intersection_segment_length_m": 2.2859871627055163e-09,
+              "both_triangles_straddle_other_plane": true
+            }
+          ]
+        },
+        {
+          "name": "Compressor_main_blade_04",
+          "vertices_sha256": "6c017d9efdaa370bb00de901e41bc809c350ebef0c4ed62152e0f6a6166a51f9",
+          "triangles_sha256": "e9a03643351dab4c500eea75d0280d1cdd96ea45ef85e6e14018c4be1399dddf",
+          "BVH_candidate_total": 1,
+          "classified_candidates": 1,
+          "not_saved_candidates": 0,
+          "classification_counts": {
+            "proper_noncoplanar_crossing": 1
+          },
+          "pairs": [
+            {
+              "pair": [
+                322,
+                1463
+              ],
+              "kind": "proper_noncoplanar_crossing",
+              "intersection_segment_length_m": 4.097559848400975e-09,
+              "both_triangles_straddle_other_plane": true
+            }
+          ]
+        },
+        {
+          "name": "Compressor_main_blade_05",
+          "vertices_sha256": "4062a4a5c5203c92a6e3021603115458553b548664d65d7175506667d59c1eb4",
+          "triangles_sha256": "6a27b672eb9f68a12a46620369cd731cad175bc07ff4f0584f33fab605381d24",
+          "BVH_candidate_total": 5,
+          "classified_candidates": 5,
+          "not_saved_candidates": 0,
+          "classification_counts": {
+            "proper_noncoplanar_crossing": 3,
+            "edge_touch_or_tolerance_unclassified": 2
+          },
+          "pairs": [
+            {
+              "pair": [
+                137,
+                595
+              ],
+              "kind": "proper_noncoplanar_crossing",
+              "intersection_segment_length_m": 3.690145951055123e-10,
+              "both_triangles_straddle_other_plane": true
+            },
+            {
+              "pair": [
+                138,
+                595
+              ],
+              "kind": "edge_touch_or_tolerance_unclassified",
+              "intersection_segment_length_m": 3.295200277997372e-11,
+              "both_triangles_straddle_other_plane": true
+            },
+            {
+              "pair": [
+                139,
+                595
+              ],
+              "kind": "edge_touch_or_tolerance_unclassified",
+              "intersection_segment_length_m": 7.896123332645854e-12,
+              "both_triangles_straddle_other_plane": true
+            },
+            {
+              "pair": [
+                226,
+                1101
+              ],
+              "kind": "proper_noncoplanar_crossing",
+              "intersection_segment_length_m": 5.244665940038725e-10,
+              "both_triangles_straddle_other_plane": true
+            },
+            {
+              "pair": [
+                227,
+                1101
+              ],
+              "kind": "proper_noncoplanar_crossing",
+              "intersection_segment_length_m": 4.857111797455819e-09,
+              "both_triangles_straddle_other_plane": true
+            }
+          ]
+        },
+        {
+          "name": "Compressor_main_blade_06",
+          "vertices_sha256": "bfe6e3c1bc69538dbc8f6badf2d2de4046d620d1659d67d5a2160a1523ad371e",
+          "triangles_sha256": "c92ab1258eb7f7465220f554539e0e5c9fc2ea6e81df6c2688c42676689405ea",
+          "BVH_candidate_total": 7,
+          "classified_candidates": 7,
+          "not_saved_candidates": 0,
+          "classification_counts": {
+            "proper_noncoplanar_crossing": 7
+          },
+          "pairs": [
+            {
+              "pair": [
+                275,
+                1184
+              ],
+              "kind": "proper_noncoplanar_crossing",
+              "intersection_segment_length_m": 3.933615091616256e-09,
+              "both_triangles_straddle_other_plane": true
+            },
+            {
+              "pair": [
+                277,
+                1184
+              ],
+              "kind": "proper_noncoplanar_crossing",
+              "intersection_segment_length_m": 3.425273145196445e-10,
+              "both_triangles_straddle_other_plane": true
+            },
+            {
+              "pair": [
+                278,
+                1184
+              ],
+              "kind": "proper_noncoplanar_crossing",
+              "intersection_segment_length_m": 8.653290884503315e-10,
+              "both_triangles_straddle_other_plane": true
+            },
+            {
+              "pair": [
+                284,
+                1257
+              ],
+              "kind": "proper_noncoplanar_crossing",
+              "intersection_segment_length_m": 1.5771697544671868e-09,
+              "both_triangles_straddle_other_plane": true
+            },
+            {
+              "pair": [
+                289,
+                1258
+              ],
+              "kind": "proper_noncoplanar_crossing",
+              "intersection_segment_length_m": 1.4012949164822211e-09,
+              "both_triangles_straddle_other_plane": true
+            },
+            {
+              "pair": [
+                306,
+                1361
+              ],
+              "kind": "proper_noncoplanar_crossing",
+              "intersection_segment_length_m": 5.383844824653617e-10,
+              "both_triangles_straddle_other_plane": true
+            },
+            {
+              "pair": [
+                312,
+                1361
+              ],
+              "kind": "proper_noncoplanar_crossing",
+              "intersection_segment_length_m": 2.2859871627055163e-09,
+              "both_triangles_straddle_other_plane": true
+            }
+          ]
+        },
+        {
+          "name": "Compressor_main_blade_07",
+          "vertices_sha256": "a973a0acefc5edbdc4691ef847797c84bffae55cd815f49b4bb7a06a85a20ee2",
+          "triangles_sha256": "bd26afc979b74e79f5c0904c462c3d287906cdd750ce5c2c6477456f9104ba03",
+          "BVH_candidate_total": 1,
+          "classified_candidates": 1,
+          "not_saved_candidates": 0,
+          "classification_counts": {
+            "proper_noncoplanar_crossing": 1
+          },
+          "pairs": [
+            {
+              "pair": [
+                321,
+                1402
+              ],
+              "kind": "proper_noncoplanar_crossing",
+              "intersection_segment_length_m": 4.097559848400975e-09,
+              "both_triangles_straddle_other_plane": true
+            }
+          ]
+        },
+        {
+          "name": "Compressor_main_blade_08",
+          "vertices_sha256": "bec4ad79b1afd825724bfee276ca31dc44584c72c8182d8d5ca2b3b513c2b78a",
+          "triangles_sha256": "528f3fbe73903786c27b0935e3eb11a94f2c6a82b5f9e5259d4412dbcd1f2b2e",
+          "BVH_candidate_total": 5,
+          "classified_candidates": 5,
+          "not_saved_candidates": 0,
+          "classification_counts": {
+            "proper_noncoplanar_crossing": 3,
+            "edge_touch_or_tolerance_unclassified": 2
+          },
+          "pairs": [
+            {
+              "pair": [
+                0,
+                1071
+              ],
+              "kind": "proper_noncoplanar_crossing",
+              "intersection_segment_length_m": 5.244665940038725e-10,
+              "both_triangles_straddle_other_plane": true
+            },
+            {
+              "pair": [
+                1,
+                1071
+              ],
+              "kind": "proper_noncoplanar_crossing",
+              "intersection_segment_length_m": 4.857111797455819e-09,
+              "both_triangles_straddle_other_plane": true
+            },
+            {
+              "pair": [
+                205,
+                674
+              ],
+              "kind": "edge_touch_or_tolerance_unclassified",
+              "intersection_segment_length_m": 7.896123140227967e-12,
+              "both_triangles_straddle_other_plane": true
+            },
+            {
+              "pair": [
+                206,
+                674
+              ],
+              "kind": "edge_touch_or_tolerance_unclassified",
+              "intersection_segment_length_m": 3.295200277997372e-11,
+              "both_triangles_straddle_other_plane": true
+            },
+            {
+              "pair": [
+                207,
+                674
+              ],
+              "kind": "proper_noncoplanar_crossing",
+              "intersection_segment_length_m": 3.69014595490348e-10,
+              "both_triangles_straddle_other_plane": true
+            }
+          ]
+        },
+        {
+          "name": "Compressor_main_blade_09",
+          "vertices_sha256": "2fd1a5af1bf0c8fe1da6bd582586e85075f96abb3688ccf1ab1a6ba048fcaf86",
+          "triangles_sha256": "6a98a40839c3f0886318b59cfbb789a2b2ce9313690d047241251b95b313b2f3",
+          "BVH_candidate_total": 7,
+          "classified_candidates": 7,
+          "not_saved_candidates": 0,
+          "classification_counts": {
+            "proper_noncoplanar_crossing": 7
+          },
+          "pairs": [
+            {
+              "pair": [
+                233,
+                1015
+              ],
+              "kind": "proper_noncoplanar_crossing",
+              "intersection_segment_length_m": 1.5771697544671868e-09,
+              "both_triangles_straddle_other_plane": true
+            },
+            {
+              "pair": [
+                234,
+                1016
+              ],
+              "kind": "proper_noncoplanar_crossing",
+              "intersection_segment_length_m": 1.4012949164822211e-09,
+              "both_triangles_straddle_other_plane": true
+            },
+            {
+              "pair": [
+                240,
+                1273
+              ],
+              "kind": "proper_noncoplanar_crossing",
+              "intersection_segment_length_m": 5.383844824653617e-10,
+              "both_triangles_straddle_other_plane": true
+            },
+            {
+              "pair": [
+                304,
+                1124
+              ],
+              "kind": "proper_noncoplanar_crossing",
+              "intersection_segment_length_m": 3.425273145196445e-10,
+              "both_triangles_straddle_other_plane": true
+            },
+            {
+              "pair": [
+                305,
+                1124
+              ],
+              "kind": "proper_noncoplanar_crossing",
+              "intersection_segment_length_m": 8.653290884503315e-10,
+              "both_triangles_straddle_other_plane": true
+            },
+            {
+              "pair": [
+                306,
+                1124
+              ],
+              "kind": "proper_noncoplanar_crossing",
+              "intersection_segment_length_m": 3.933615091616256e-09,
+              "both_triangles_straddle_other_plane": true
+            },
+            {
+              "pair": [
+                344,
+                1273
+              ],
+              "kind": "proper_noncoplanar_crossing",
+              "intersection_segment_length_m": 2.2859871627055163e-09,
+              "both_triangles_straddle_other_plane": true
+            }
+          ]
+        },
+        {
+          "name": "Compressor_main_blade_10",
+          "vertices_sha256": "3794f1df07b49696458b8ccdbe887edff1ad31a34fdb5609c5ff776c677e8d60",
+          "triangles_sha256": "8bebb33fcc4e2fae18c86f0f344d62bd68037ffae0b5cbe2d2943875c5962830",
+          "BVH_candidate_total": 1,
+          "classified_candidates": 1,
+          "not_saved_candidates": 0,
+          "classification_counts": {
+            "proper_noncoplanar_crossing": 1
+          },
+          "pairs": [
+            {
+              "pair": [
+                294,
+                1138
+              ],
+              "kind": "proper_noncoplanar_crossing",
+              "intersection_segment_length_m": 4.097559848400975e-09,
+              "both_triangles_straddle_other_plane": true
+            }
+          ]
+        },
+        {
+          "name": "Compressor_main_blade_11",
+          "vertices_sha256": "f24b3305b8fb74cfa5d96489f670f5e6421eec5e9c24f3d7b412f4472e47eab2",
+          "triangles_sha256": "6c45a641a2c5bf984881200f65783e976242028bddcf46d565328b39d88efd41",
+          "BVH_candidate_total": 5,
+          "classified_candidates": 5,
+          "not_saved_candidates": 0,
+          "classification_counts": {
+            "proper_noncoplanar_crossing": 3,
+            "edge_touch_or_tolerance_unclassified": 2
+          },
+          "pairs": [
+            {
+              "pair": [
+                0,
+                1075
+              ],
+              "kind": "proper_noncoplanar_crossing",
+              "intersection_segment_length_m": 5.244665940038725e-10,
+              "both_triangles_straddle_other_plane": true
+            },
+            {
+              "pair": [
+                1,
+                1075
+              ],
+              "kind": "proper_noncoplanar_crossing",
+              "intersection_segment_length_m": 4.857111797455819e-09,
+              "both_triangles_straddle_other_plane": true
+            },
+            {
+              "pair": [
+                205,
+                921
+              ],
+              "kind": "edge_touch_or_tolerance_unclassified",
+              "intersection_segment_length_m": 7.896123140227967e-12,
+              "both_triangles_straddle_other_plane": true
+            },
+            {
+              "pair": [
+                206,
+                921
+              ],
+              "kind": "edge_touch_or_tolerance_unclassified",
+              "intersection_segment_length_m": 3.295200297239154e-11,
+              "both_triangles_straddle_other_plane": true
+            },
+            {
+              "pair": [
+                207,
+                921
+              ],
+              "kind": "proper_noncoplanar_crossing",
+              "intersection_segment_length_m": 3.690145956827659e-10,
+              "both_triangles_straddle_other_plane": true
+            }
+          ]
+        },
+        {
+          "name": "Compressor_main_blade_12",
+          "vertices_sha256": "8f6eabf435c89f6518a68fc6cc15625ad1bd9da25f6475e8bcdf5f99e3fcf0aa",
+          "triangles_sha256": "18b769090df72c5d187acf74ff94303a8c24c1d6e5fa699b50ac5f601e9157c5",
+          "BVH_candidate_total": 7,
+          "classified_candidates": 7,
+          "not_saved_candidates": 0,
+          "classification_counts": {
+            "proper_noncoplanar_crossing": 7
+          },
+          "pairs": [
+            {
+              "pair": [
+                232,
+                1030
+              ],
+              "kind": "proper_noncoplanar_crossing",
+              "intersection_segment_length_m": 1.4012949164822211e-09,
+              "both_triangles_straddle_other_plane": true
+            },
+            {
+              "pair": [
+                238,
+                1029
+              ],
+              "kind": "proper_noncoplanar_crossing",
+              "intersection_segment_length_m": 1.5771697544671868e-09,
+              "both_triangles_straddle_other_plane": true
+            },
+            {
+              "pair": [
+                242,
+                1286
+              ],
+              "kind": "proper_noncoplanar_crossing",
+              "intersection_segment_length_m": 5.383844824653617e-10,
+              "both_triangles_straddle_other_plane": true
+            },
+            {
+              "pair": [
+                304,
+                1182
+              ],
+              "kind": "proper_noncoplanar_crossing",
+              "intersection_segment_length_m": 3.425273145196445e-10,
+              "both_triangles_straddle_other_plane": true
+            },
+            {
+              "pair": [
+                305,
+                1182
+              ],
+              "kind": "proper_noncoplanar_crossing",
+              "intersection_segment_length_m": 8.653290884503315e-10,
+              "both_triangles_straddle_other_plane": true
+            },
+            {
+              "pair": [
+                307,
+                1182
+              ],
+              "kind": "proper_noncoplanar_crossing",
+              "intersection_segment_length_m": 3.933615091616256e-09,
+              "both_triangles_straddle_other_plane": true
+            },
+            {
+              "pair": [
+                341,
+                1286
+              ],
+              "kind": "proper_noncoplanar_crossing",
+              "intersection_segment_length_m": 2.2859871627055163e-09,
+              "both_triangles_straddle_other_plane": true
+            }
+          ]
+        },
+        {
+          "name": "Compressor_splitter_blade_03",
+          "vertices_sha256": "e7a8cda257a5b0f5e9be75a8e384fbece1d06418aac9aa056aa21dafa0a31c6e",
+          "triangles_sha256": "256ca9b398ded71a8e3a230cbe82c13ba210b92b412f2d5886f0d59ad93cf370",
+          "BVH_candidate_total": 2,
+          "classified_candidates": 2,
+          "not_saved_candidates": 0,
+          "classification_counts": {
+            "proper_noncoplanar_crossing": 1,
+            "edge_touch_or_tolerance_unclassified": 1
+          },
+          "pairs": [
+            {
+              "pair": [
+                60,
+                371
+              ],
+              "kind": "proper_noncoplanar_crossing",
+              "intersection_segment_length_m": 4.308777173108823e-09,
+              "both_triangles_straddle_other_plane": true
+            },
+            {
+              "pair": [
+                61,
+                371
+              ],
+              "kind": "edge_touch_or_tolerance_unclassified",
+              "intersection_segment_length_m": 3.599437498045228e-11,
+              "both_triangles_straddle_other_plane": true
+            }
+          ]
+        },
+        {
+          "name": "Compressor_splitter_blade_06",
+          "vertices_sha256": "ea43d8fe7e7523336fca846981cf0bcd399dc52fa0e84dcb7ada0ba9c3876502",
+          "triangles_sha256": "73a46f21c2963605a41611004ace6f8d8026f0597be517c3c79afa3b95bac130",
+          "BVH_candidate_total": 2,
+          "classified_candidates": 2,
+          "not_saved_candidates": 0,
+          "classification_counts": {
+            "proper_noncoplanar_crossing": 1,
+            "edge_touch_or_tolerance_unclassified": 1
+          },
+          "pairs": [
+            {
+              "pair": [
+                60,
+                250
+              ],
+              "kind": "proper_noncoplanar_crossing",
+              "intersection_segment_length_m": 4.308777173108823e-09,
+              "both_triangles_straddle_other_plane": true
+            },
+            {
+              "pair": [
+                61,
+                250
+              ],
+              "kind": "edge_touch_or_tolerance_unclassified",
+              "intersection_segment_length_m": 3.599437498045228e-11,
+              "both_triangles_straddle_other_plane": true
+            }
+          ]
+        },
+        {
+          "name": "Compressor_splitter_blade_09",
+          "vertices_sha256": "382833c0dae2984f9aac0b6e6469af731cbbd69fa3e290f96cbc6d7d8f66408c",
+          "triangles_sha256": "500d0e4c1a1c66d89621a6efdbee0b68298e271d77bd98d819a1df39357ac5aa",
+          "BVH_candidate_total": 2,
+          "classified_candidates": 2,
+          "not_saved_candidates": 0,
+          "classification_counts": {
+            "proper_noncoplanar_crossing": 1,
+            "edge_touch_or_tolerance_unclassified": 1
+          },
+          "pairs": [
+            {
+              "pair": [
+                26,
+                132
+              ],
+              "kind": "proper_noncoplanar_crossing",
+              "intersection_segment_length_m": 4.308777173108823e-09,
+              "both_triangles_straddle_other_plane": true
+            },
+            {
+              "pair": [
+                27,
+                132
+              ],
+              "kind": "edge_touch_or_tolerance_unclassified",
+              "intersection_segment_length_m": 3.599437498045228e-11,
+              "both_triangles_straddle_other_plane": true
+            }
+          ]
+        },
+        {
+          "name": "Compressor_splitter_blade_12",
+          "vertices_sha256": "12d600c1f3a439f94f1daed8122941a613331adef3c6661e0258d255a883827b",
+          "triangles_sha256": "48a39055dced7329e079dacc85730a464f7f31417bc1f11a3b948087cb1c0650",
+          "BVH_candidate_total": 2,
+          "classified_candidates": 2,
+          "not_saved_candidates": 0,
+          "classification_counts": {
+            "proper_noncoplanar_crossing": 1,
+            "edge_touch_or_tolerance_unclassified": 1
+          },
+          "pairs": [
+            {
+              "pair": [
+                26,
+                253
+              ],
+              "kind": "proper_noncoplanar_crossing",
+              "intersection_segment_length_m": 4.308777173108823e-09,
+              "both_triangles_straddle_other_plane": true
+            },
+            {
+              "pair": [
+                27,
+                253
+              ],
+              "kind": "edge_touch_or_tolerance_unclassified",
+              "intersection_segment_length_m": 3.599437498045228e-11,
+              "both_triangles_straddle_other_plane": true
+            }
+          ]
+        },
+        {
+          "name": "Combustor_outer_liner_real_perforations",
+          "vertices_sha256": "588dbed15f59714be62489ebe0ed7976bc219beabec8cd42a4cdf1a4e612e394",
+          "triangles_sha256": "69214cfca64268a0758cf9d4e551f4fa620be70e93bcc5182c0b1fae386dbfde",
+          "BVH_candidate_total": 1,
+          "classified_candidates": 1,
+          "not_saved_candidates": 0,
+          "classification_counts": {
+            "edge_touch_or_tolerance_unclassified": 1
+          },
+          "pairs": [
+            {
+              "pair": [
+                4036,
+                16428
+              ],
+              "kind": "edge_touch_or_tolerance_unclassified",
+              "intersection_segment_length_m": 2.8399647135835102e-11,
+              "both_triangles_straddle_other_plane": true
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "model": "performance_candidate_presentation_cutaway",
+      "fresh_readback_sha256": "56d8d8445d5473b93ce821e11a89b439da221c7d64e5f6069d247ecdba1d05c4",
+      "objects": [
+        {
+          "name": "Compressor_main_blade_01",
+          "vertices_sha256": "74b1bb04e2cf63d8693fa3f81aad963e69018342ddb4c33e77b113bb74e48d16",
+          "triangles_sha256": "20be906029f6a9377479b9dc8a339192d3aa20e8fea9ad241e31af161ab51ccf",
+          "BVH_candidate_total": 1,
+          "classified_candidates": 1,
+          "not_saved_candidates": 0,
+          "classification_counts": {
+            "proper_noncoplanar_crossing": 1
+          },
+          "pairs": [
+            {
+              "pair": [
+                1072,
+                1153
+              ],
+              "kind": "proper_noncoplanar_crossing",
+              "intersection_segment_length_m": 4.097559848400975e-09,
+              "both_triangles_straddle_other_plane": true
+            }
+          ]
+        },
+        {
+          "name": "Compressor_main_blade_02",
+          "vertices_sha256": "17a3b51ba8c0bd778964ec40611d7d65839647ba3a52fdcdb9bca63bd3c9ac36",
+          "triangles_sha256": "d60a1b51c2097061b25958b2f12af7d26dcf44453fd8377cc22c4d655be5a44c",
+          "BVH_candidate_total": 5,
+          "classified_candidates": 5,
+          "not_saved_candidates": 0,
+          "classification_counts": {
+            "proper_noncoplanar_crossing": 3,
+            "edge_touch_or_tolerance_unclassified": 2
+          },
+          "pairs": [
+            {
+              "pair": [
+                206,
+                240
+              ],
+              "kind": "proper_noncoplanar_crossing",
+              "intersection_segment_length_m": 3.6947278730650816e-10,
+              "both_triangles_straddle_other_plane": true
+            },
+            {
+              "pair": [
+                206,
+                242
+              ],
+              "kind": "edge_touch_or_tolerance_unclassified",
+              "intersection_segment_length_m": 3.2992914151784265e-11,
+              "both_triangles_straddle_other_plane": true
+            },
+            {
+              "pair": [
+                206,
+                243
+              ],
+              "kind": "edge_touch_or_tolerance_unclassified",
+              "intersection_segment_length_m": 7.90592803725734e-12,
+              "both_triangles_straddle_other_plane": true
+            },
+            {
+              "pair": [
+                466,
+                481
+              ],
+              "kind": "proper_noncoplanar_crossing",
+              "intersection_segment_length_m": 5.244665940038725e-10,
+              "both_triangles_straddle_other_plane": true
+            },
+            {
+              "pair": [
+                467,
+                481
+              ],
+              "kind": "proper_noncoplanar_crossing",
+              "intersection_segment_length_m": 4.857111797455819e-09,
+              "both_triangles_straddle_other_plane": true
+            }
+          ]
+        },
+        {
+          "name": "Compressor_main_blade_03",
+          "vertices_sha256": "4013f0082e238704d67d6a20100d51f2af1967e2c5a1022b36a82f387a1c5e55",
+          "triangles_sha256": "b4db5e813f62d726701f3d99dc0a754275454a1810c9a5a173c81f4c87e4ce1d",
+          "BVH_candidate_total": 7,
+          "classified_candidates": 7,
+          "not_saved_candidates": 0,
+          "classification_counts": {
+            "proper_noncoplanar_crossing": 7
+          },
+          "pairs": [
+            {
+              "pair": [
+                282,
+                292
+              ],
+              "kind": "proper_noncoplanar_crossing",
+              "intersection_segment_length_m": 3.933615091616256e-09,
+              "both_triangles_straddle_other_plane": true
+            },
+            {
+              "pair": [
+                282,
+                293
+              ],
+              "kind": "proper_noncoplanar_crossing",
+              "intersection_segment_length_m": 3.425273145196445e-10,
+              "both_triangles_straddle_other_plane": true
+            },
+            {
+              "pair": [
+                282,
+                299
+              ],
+              "kind": "proper_noncoplanar_crossing",
+              "intersection_segment_length_m": 8.653290884503315e-10,
+              "both_triangles_straddle_other_plane": true
+            },
+            {
+              "pair": [
+                326,
+                333
+              ],
+              "kind": "proper_noncoplanar_crossing",
+              "intersection_segment_length_m": 1.4012949164822211e-09,
+              "both_triangles_straddle_other_plane": true
+            },
+            {
+              "pair": [
+                328,
+                335
+              ],
+              "kind": "proper_noncoplanar_crossing",
+              "intersection_segment_length_m": 1.5771697544671868e-09,
+              "both_triangles_straddle_other_plane": true
+            },
+            {
+              "pair": [
+                472,
+                489
+              ],
+              "kind": "proper_noncoplanar_crossing",
+              "intersection_segment_length_m": 5.383844824653617e-10,
+              "both_triangles_straddle_other_plane": true
+            },
+            {
+              "pair": [
+                472,
+                490
+              ],
+              "kind": "proper_noncoplanar_crossing",
+              "intersection_segment_length_m": 2.2859871627055163e-09,
+              "both_triangles_straddle_other_plane": true
+            }
+          ]
+        },
+        {
+          "name": "Compressor_main_blade_10",
+          "vertices_sha256": "7bd8a8850cdb934303d68b08ea773e4b941e3174ae1d6991d0dbc22a286dffaf",
+          "triangles_sha256": "6876ef1b14dfb0e37b6bdfb71ba01e6be7f6f4123b3a002a500704093b6bd2cb",
+          "BVH_candidate_total": 1,
+          "classified_candidates": 1,
+          "not_saved_candidates": 0,
+          "classification_counts": {
+            "proper_noncoplanar_crossing": 1
+          },
+          "pairs": [
+            {
+              "pair": [
+                1126,
+                1210
+              ],
+              "kind": "proper_noncoplanar_crossing",
+              "intersection_segment_length_m": 4.097559848400975e-09,
+              "both_triangles_straddle_other_plane": true
+            }
+          ]
+        },
+        {
+          "name": "Compressor_main_blade_11",
+          "vertices_sha256": "b77907584f99d9648fb843385a0c96477d4ea484309591fd4f95f5e08d7fcb84",
+          "triangles_sha256": "ef8b9655fc98de055c267fd42fe7f6df2936310f11cbb464bd32f756c85cb8b9",
+          "BVH_candidate_total": 5,
+          "classified_candidates": 5,
+          "not_saved_candidates": 0,
+          "classification_counts": {
+            "proper_noncoplanar_crossing": 3,
+            "edge_touch_or_tolerance_unclassified": 2
+          },
+          "pairs": [
+            {
+              "pair": [
+                265,
+                1038
+              ],
+              "kind": "proper_noncoplanar_crossing",
+              "intersection_segment_length_m": 5.244665940038725e-10,
+              "both_triangles_straddle_other_plane": true
+            },
+            {
+              "pair": [
+                266,
+                1038
+              ],
+              "kind": "proper_noncoplanar_crossing",
+              "intersection_segment_length_m": 4.857111797455819e-09,
+              "both_triangles_straddle_other_plane": true
+            },
+            {
+              "pair": [
+                831,
+                837
+              ],
+              "kind": "proper_noncoplanar_crossing",
+              "intersection_segment_length_m": 3.69014595490348e-10,
+              "both_triangles_straddle_other_plane": true
+            },
+            {
+              "pair": [
+                831,
+                838
+              ],
+              "kind": "edge_touch_or_tolerance_unclassified",
+              "intersection_segment_length_m": 3.295200297239154e-11,
+              "both_triangles_straddle_other_plane": true
+            },
+            {
+              "pair": [
+                831,
+                839
+              ],
+              "kind": "edge_touch_or_tolerance_unclassified",
+              "intersection_segment_length_m": 7.896123140227967e-12,
+              "both_triangles_straddle_other_plane": true
+            }
+          ]
+        },
+        {
+          "name": "Compressor_main_blade_12",
+          "vertices_sha256": "1e6c3f93ccdf6fecfcfb17b2b9a5df293109b3cad1a76feade6839a60a49b7b4",
+          "triangles_sha256": "46235359bf3fd9dfdbc6cf47ef086583e186ac2b07a4fc820cafc3e396ae7334",
+          "BVH_candidate_total": 7,
+          "classified_candidates": 7,
+          "not_saved_candidates": 0,
+          "classification_counts": {
+            "proper_noncoplanar_crossing": 7
+          },
+          "pairs": [
+            {
+              "pair": [
+                964,
+                973
+              ],
+              "kind": "proper_noncoplanar_crossing",
+              "intersection_segment_length_m": 1.5771697544671868e-09,
+              "both_triangles_straddle_other_plane": true
+            },
+            {
+              "pair": [
+                966,
+                971
+              ],
+              "kind": "proper_noncoplanar_crossing",
+              "intersection_segment_length_m": 1.4012949164822211e-09,
+              "both_triangles_straddle_other_plane": true
+            },
+            {
+              "pair": [
+                1009,
+                1321
+              ],
+              "kind": "proper_noncoplanar_crossing",
+              "intersection_segment_length_m": 5.383844824653617e-10,
+              "both_triangles_straddle_other_plane": true
+            },
+            {
+              "pair": [
+                1179,
+                1181
+              ],
+              "kind": "proper_noncoplanar_crossing",
+              "intersection_segment_length_m": 3.425273145196445e-10,
+              "both_triangles_straddle_other_plane": true
+            },
+            {
+              "pair": [
+                1180,
+                1181
+              ],
+              "kind": "proper_noncoplanar_crossing",
+              "intersection_segment_length_m": 8.653290884503315e-10,
+              "both_triangles_straddle_other_plane": true
+            },
+            {
+              "pair": [
+                1181,
+                1185
+              ],
+              "kind": "proper_noncoplanar_crossing",
+              "intersection_segment_length_m": 3.933615091616256e-09,
+              "both_triangles_straddle_other_plane": true
+            },
+            {
+              "pair": [
+                1321,
+                1328
+              ],
+              "kind": "proper_noncoplanar_crossing",
+              "intersection_segment_length_m": 2.2859871627055163e-09,
+              "both_triangles_straddle_other_plane": true
+            }
+          ]
+        },
+        {
+          "name": "Compressor_splitter_blade_03",
+          "vertices_sha256": "387cd352179876047411035bf5a0f027f6cc3542ff1bf9e21927588b2a3583c3",
+          "triangles_sha256": "b972a31ea61887fd61ca92c8035946022b5e681e4e8add06a075e3c4dfdc4423",
+          "BVH_candidate_total": 2,
+          "classified_candidates": 2,
+          "not_saved_candidates": 0,
+          "classification_counts": {
+            "proper_noncoplanar_crossing": 1,
+            "edge_touch_or_tolerance_unclassified": 1
+          },
+          "pairs": [
+            {
+              "pair": [
+                95,
+                150
+              ],
+              "kind": "proper_noncoplanar_crossing",
+              "intersection_segment_length_m": 4.308777173108823e-09,
+              "both_triangles_straddle_other_plane": true
+            },
+            {
+              "pair": [
+                95,
+                152
+              ],
+              "kind": "edge_touch_or_tolerance_unclassified",
+              "intersection_segment_length_m": 3.599437498045228e-11,
+              "both_triangles_straddle_other_plane": true
+            }
+          ]
+        },
+        {
+          "name": "Compressor_splitter_blade_12",
+          "vertices_sha256": "12d600c1f3a439f94f1daed8122941a613331adef3c6661e0258d255a883827b",
+          "triangles_sha256": "4384e3ea464639eef15c22c712b2bb0f13014569a9af4420103d202821d5f9ba",
+          "BVH_candidate_total": 2,
+          "classified_candidates": 2,
+          "not_saved_candidates": 0,
+          "classification_counts": {
+            "proper_noncoplanar_crossing": 1,
+            "edge_touch_or_tolerance_unclassified": 1
+          },
+          "pairs": [
+            {
+              "pair": [
+                132,
+                173
+              ],
+              "kind": "proper_noncoplanar_crossing",
+              "intersection_segment_length_m": 4.308777173108823e-09,
+              "both_triangles_straddle_other_plane": true
+            },
+            {
+              "pair": [
+                132,
+                174
+              ],
+              "kind": "edge_touch_or_tolerance_unclassified",
+              "intersection_segment_length_m": 3.599437498045228e-11,
+              "both_triangles_straddle_other_plane": true
+            }
+          ]
+        },
+        {
+          "name": "Combustor_inner_liner_real_perforations",
+          "vertices_sha256": "2fc657d9d1cce7781314e54beb14ce5127c6ced6981d308dc7f0714a9b8871a7",
+          "triangles_sha256": "b0c382b510639c7c68562f3f4e39e94a51daa4209054be05d3cb40720be5e456",
+          "BVH_candidate_total": 2,
+          "classified_candidates": 2,
+          "not_saved_candidates": 0,
+          "classification_counts": {
+            "shared_geometric_vertex_candidate_unclassified": 1,
+            "edge_touch_or_tolerance_unclassified": 1
+          },
+          "pairs": [
+            {
+              "pair": [
+                20,
+                5386
+              ],
+              "kind": "shared_geometric_vertex_candidate_unclassified",
+              "shared_vertices": 1
+            },
+            {
+              "pair": [
+                20,
+                5388
+              ],
+              "kind": "edge_touch_or_tolerance_unclassified",
+              "intersection_segment_length_m": 0.0,
+              "both_triangles_straddle_other_plane": false
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "model": "performance_candidate_fluid_full_annulus_all_bvh_pairs",
+      "fresh_readback_sha256": "cf74404e33625903e15da870d6cd235981d1e4c36024a6801462025a0b9b4054",
+      "objects": [
+        {
+          "name": "Fluid_core_actual_metal_subtracted",
+          "vertices_sha256": "e5d356f00027967e4c2e0de1e9c47ab56390307d9eedc0d31b5c73f065b23632",
+          "triangles_sha256": "72d2201846476a2ce34ade9c44c2eb742fa7a61fbd9f28a9d03dd683eb7302e1",
+          "BVH_candidate_total": 145,
+          "classified_candidates": 145,
+          "not_saved_candidates": 0,
+          "classification_counts": {
+            "edge_touch_or_tolerance_unclassified": 139,
+            "proper_noncoplanar_crossing": 4,
+            "shared_geometric_vertex_candidate_unclassified": 2
+          },
+          "pairs": [
+            {
+              "pair": [
+                1316,
+                4646
+              ],
+              "kind": "edge_touch_or_tolerance_unclassified",
+              "intersection_segment_length_m": 0.0,
+              "both_triangles_straddle_other_plane": false
+            },
+            {
+              "pair": [
+                2286,
+                4944
+              ],
+              "kind": "edge_touch_or_tolerance_unclassified",
+              "intersection_segment_length_m": 0.0,
+              "both_triangles_straddle_other_plane": false
+            },
+            {
+              "pair": [
+                3925,
+                57927
+              ],
+              "kind": "proper_noncoplanar_crossing",
+              "intersection_segment_length_m": 1.284458815319641e-07,
+              "both_triangles_straddle_other_plane": true
+            },
+            {
+              "pair": [
+                3943,
+                17289
+              ],
+              "kind": "edge_touch_or_tolerance_unclassified",
+              "intersection_segment_length_m": 0.00564538216079807,
+              "both_triangles_straddle_other_plane": false
+            },
+            {
+              "pair": [
+                17289,
+                57927
+              ],
+              "kind": "proper_noncoplanar_crossing",
+              "intersection_segment_length_m": 1.5570123445819522e-09,
+              "both_triangles_straddle_other_plane": true
+            },
+            {
+              "pair": [
+                17290,
+                57927
+              ],
+              "kind": "proper_noncoplanar_crossing",
+              "intersection_segment_length_m": 1.2688910584544233e-07,
+              "both_triangles_straddle_other_plane": true
+            },
+            {
+              "pair": [
+                21092,
+                59801
+              ],
+              "kind": "edge_touch_or_tolerance_unclassified",
+              "intersection_segment_length_m": 0.0,
+              "both_triangles_straddle_other_plane": false
+            },
+            {
+              "pair": [
+                21097,
+                59803
+              ],
+              "kind": "edge_touch_or_tolerance_unclassified",
+              "intersection_segment_length_m": 0.0,
+              "both_triangles_straddle_other_plane": false
+            },
+            {
+              "pair": [
+                21097,
+                59804
+              ],
+              "kind": "edge_touch_or_tolerance_unclassified",
+              "intersection_segment_length_m": 0.0,
+              "both_triangles_straddle_other_plane": false
+            },
+            {
+              "pair": [
+                21100,
+                59803
+              ],
+              "kind": "edge_touch_or_tolerance_unclassified",
+              "intersection_segment_length_m": 0.0,
+              "both_triangles_straddle_other_plane": false
+            },
+            {
+              "pair": [
+                21100,
+                59804
+              ],
+              "kind": "edge_touch_or_tolerance_unclassified",
+              "intersection_segment_length_m": 0.0,
+              "both_triangles_straddle_other_plane": false
+            },
+            {
+              "pair": [
+                21100,
+                59805
+              ],
+              "kind": "edge_touch_or_tolerance_unclassified",
+              "intersection_segment_length_m": 0.0,
+              "both_triangles_straddle_other_plane": false
+            },
+            {
+              "pair": [
+                21122,
+                59779
+              ],
+              "kind": "edge_touch_or_tolerance_unclassified",
+              "intersection_segment_length_m": 0.0,
+              "both_triangles_straddle_other_plane": false
+            },
+            {
+              "pair": [
+                21315,
+                59803
+              ],
+              "kind": "edge_touch_or_tolerance_unclassified",
+              "intersection_segment_length_m": 5.650603399721668e-06,
+              "both_triangles_straddle_other_plane": false
+            },
+            {
+              "pair": [
+                21315,
+                59804
+              ],
+              "kind": "edge_touch_or_tolerance_unclassified",
+              "intersection_segment_length_m": 5.650603399721668e-06,
+              "both_triangles_straddle_other_plane": false
+            },
+            {
+              "pair": [
+                21318,
+                59802
+              ],
+              "kind": "edge_touch_or_tolerance_unclassified",
+              "intersection_segment_length_m": 3.0888397504775817e-06,
+              "both_triangles_straddle_other_plane": false
+            },
+            {
+              "pair": [
+                22005,
+                22515
+              ],
+              "kind": "edge_touch_or_tolerance_unclassified",
+              "intersection_segment_length_m": 3.1681409810522526e-13,
+              "both_triangles_straddle_other_plane": true
+            },
+            {
+              "pair": [
+                22005,
+                22516
+              ],
+              "kind": "edge_touch_or_tolerance_unclassified",
+              "intersection_segment_length_m": 7.9065034686575e-15,
+              "both_triangles_straddle_other_plane": true
+            },
+            {
+              "pair": [
+                22005,
+                22519
+              ],
+              "kind": "edge_touch_or_tolerance_unclassified",
+              "intersection_segment_length_m": 7.275698954588967e-13,
+              "both_triangles_straddle_other_plane": true
+            },
+            {
+              "pair": [
+                22196,
+                60086
+              ],
+              "kind": "edge_touch_or_tolerance_unclassified",
+              "intersection_segment_length_m": 0.0,
+              "both_triangles_straddle_other_plane": false
+            },
+            {
+              "pair": [
+                22288,
+                60122
+              ],
+              "kind": "edge_touch_or_tolerance_unclassified",
+              "intersection_segment_length_m": 0.0,
+              "both_triangles_straddle_other_plane": false
+            },
+            {
+              "pair": [
+                24041,
+                60425
+              ],
+              "kind": "edge_touch_or_tolerance_unclassified",
+              "intersection_segment_length_m": 0.0,
+              "both_triangles_straddle_other_plane": false
+            },
+            {
+              "pair": [
+                24041,
+                60426
+              ],
+              "kind": "edge_touch_or_tolerance_unclassified",
+              "intersection_segment_length_m": 0.0,
+              "both_triangles_straddle_other_plane": false
+            },
+            {
+              "pair": [
+                25372,
+                60240
+              ],
+              "kind": "edge_touch_or_tolerance_unclassified",
+              "intersection_segment_length_m": 0.0,
+              "both_triangles_straddle_other_plane": false
+            },
+            {
+              "pair": [
+                25427,
+                60280
+              ],
+              "kind": "edge_touch_or_tolerance_unclassified",
+              "intersection_segment_length_m": 0.0,
+              "both_triangles_straddle_other_plane": false
+            },
+            {
+              "pair": [
+                25437,
+                60281
+              ],
+              "kind": "edge_touch_or_tolerance_unclassified",
+              "intersection_segment_length_m": 0.0,
+              "both_triangles_straddle_other_plane": false
+            },
+            {
+              "pair": [
+                25438,
+                60280
+              ],
+              "kind": "edge_touch_or_tolerance_unclassified",
+              "intersection_segment_length_m": 0.0,
+              "both_triangles_straddle_other_plane": false
+            },
+            {
+              "pair": [
+                25443,
+                60290
+              ],
+              "kind": "edge_touch_or_tolerance_unclassified",
+              "intersection_segment_length_m": 0.0,
+              "both_triangles_straddle_other_plane": false
+            },
+            {
+              "pair": [
+                25450,
+                60260
+              ],
+              "kind": "edge_touch_or_tolerance_unclassified",
+              "intersection_segment_length_m": 0.0,
+              "both_triangles_straddle_other_plane": false
+            },
+            {
+              "pair": [
+                25599,
+                60264
+              ],
+              "kind": "edge_touch_or_tolerance_unclassified",
+              "intersection_segment_length_m": 0.002288833030362349,
+              "both_triangles_straddle_other_plane": false
+            },
+            {
+              "pair": [
+                25631,
+                60281
+              ],
+              "kind": "edge_touch_or_tolerance_unclassified",
+              "intersection_segment_length_m": 4.027636715200229e-07,
+              "both_triangles_straddle_other_plane": false
+            },
+            {
+              "pair": [
+                25656,
+                60290
+              ],
+              "kind": "edge_touch_or_tolerance_unclassified",
+              "intersection_segment_length_m": 0.0,
+              "both_triangles_straddle_other_plane": false
+            },
+            {
+              "pair": [
+                25656,
+                60291
+              ],
+              "kind": "edge_touch_or_tolerance_unclassified",
+              "intersection_segment_length_m": 0.0,
+              "both_triangles_straddle_other_plane": false
+            },
+            {
+              "pair": [
+                25661,
+                60290
+              ],
+              "kind": "edge_touch_or_tolerance_unclassified",
+              "intersection_segment_length_m": 1.8709276128798722e-06,
+              "both_triangles_straddle_other_plane": false
+            },
+            {
+              "pair": [
+                25689,
+                60299
+              ],
+              "kind": "edge_touch_or_tolerance_unclassified",
+              "intersection_segment_length_m": 0.0,
+              "both_triangles_straddle_other_plane": false
+            },
+            {
+              "pair": [
+                26050,
+                60426
+              ],
+              "kind": "edge_touch_or_tolerance_unclassified",
+              "intersection_segment_length_m": 1.1885274052173706e-07,
+              "both_triangles_straddle_other_plane": false
+            },
+            {
+              "pair": [
+                26114,
+                60440
+              ],
+              "kind": "edge_touch_or_tolerance_unclassified",
+              "intersection_segment_length_m": 0.0,
+              "both_triangles_straddle_other_plane": false
+            },
+            {
+              "pair": [
+                26210,
+                60483
+              ],
+              "kind": "edge_touch_or_tolerance_unclassified",
+              "intersection_segment_length_m": 0.0,
+              "both_triangles_straddle_other_plane": false
+            },
+            {
+              "pair": [
+                26759,
+                60645
+              ],
+              "kind": "edge_touch_or_tolerance_unclassified",
+              "intersection_segment_length_m": 0.0,
+              "both_triangles_straddle_other_plane": false
+            },
+            {
+              "pair": [
+                28772,
+                30335
+              ],
+              "kind": "edge_touch_or_tolerance_unclassified",
+              "intersection_segment_length_m": 2.8399647135835102e-11,
+              "both_triangles_straddle_other_plane": true
+            },
+            {
+              "pair": [
+                29839,
+                60773
+              ],
+              "kind": "edge_touch_or_tolerance_unclassified",
+              "intersection_segment_length_m": 0.0,
+              "both_triangles_straddle_other_plane": false
+            },
+            {
+              "pair": [
+                30041,
+                60774
+              ],
+              "kind": "edge_touch_or_tolerance_unclassified",
+              "intersection_segment_length_m": 2.8218044810549194e-06,
+              "both_triangles_straddle_other_plane": false
+            },
+            {
+              "pair": [
+                30564,
+                60928
+              ],
+              "kind": "edge_touch_or_tolerance_unclassified",
+              "intersection_segment_length_m": 0.0,
+              "both_triangles_straddle_other_plane": false
+            },
+            {
+              "pair": [
+                30638,
+                60987
+              ],
+              "kind": "edge_touch_or_tolerance_unclassified",
+              "intersection_segment_length_m": 0.0,
+              "both_triangles_straddle_other_plane": false
+            },
+            {
+              "pair": [
+                30793,
+                60947
+              ],
+              "kind": "proper_noncoplanar_crossing",
+              "intersection_segment_length_m": 1.3283175030577213e-10,
+              "both_triangles_straddle_other_plane": true
+            },
+            {
+              "pair": [
+                31143,
+                61135
+              ],
+              "kind": "edge_touch_or_tolerance_unclassified",
+              "intersection_segment_length_m": 0.0,
+              "both_triangles_straddle_other_plane": false
+            },
+            {
+              "pair": [
+                31215,
+                61156
+              ],
+              "kind": "edge_touch_or_tolerance_unclassified",
+              "intersection_segment_length_m": 0.0,
+              "both_triangles_straddle_other_plane": false
+            },
+            {
+              "pair": [
+                31230,
+                61178
+              ],
+              "kind": "edge_touch_or_tolerance_unclassified",
+              "intersection_segment_length_m": 0.0,
+              "both_triangles_straddle_other_plane": false
+            },
+            {
+              "pair": [
+                31286,
+                61190
+              ],
+              "kind": "edge_touch_or_tolerance_unclassified",
+              "intersection_segment_length_m": 0.0,
+              "both_triangles_straddle_other_plane": false
+            },
+            {
+              "pair": [
+                31404,
+                61156
+              ],
+              "kind": "edge_touch_or_tolerance_unclassified",
+              "intersection_segment_length_m": 4.384363649826469e-07,
+              "both_triangles_straddle_other_plane": false
+            },
+            {
+              "pair": [
+                31455,
+                61190
+              ],
+              "kind": "edge_touch_or_tolerance_unclassified",
+              "intersection_segment_length_m": 1.3029378300274376e-06,
+              "both_triangles_straddle_other_plane": false
+            },
+            {
+              "pair": [
+                32211,
+                61304
+              ],
+              "kind": "edge_touch_or_tolerance_unclassified",
+              "intersection_segment_length_m": 0.0,
+              "both_triangles_straddle_other_plane": false
+            },
+            {
+              "pair": [
+                32211,
+                61305
+              ],
+              "kind": "edge_touch_or_tolerance_unclassified",
+              "intersection_segment_length_m": 0.0,
+              "both_triangles_straddle_other_plane": false
+            },
+            {
+              "pair": [
+                34194,
+                34652
+              ],
+              "kind": "edge_touch_or_tolerance_unclassified",
+              "intersection_segment_length_m": 1.1113063502938195e-12,
+              "both_triangles_straddle_other_plane": true
+            },
+            {
+              "pair": [
+                34463,
+                61304
+              ],
+              "kind": "edge_touch_or_tolerance_unclassified",
+              "intersection_segment_length_m": 8.129382597288534e-07,
+              "both_triangles_straddle_other_plane": false
+            },
+            {
+              "pair": [
+                34908,
+                61360
+              ],
+              "kind": "edge_touch_or_tolerance_unclassified",
+              "intersection_segment_length_m": 0.0,
+              "both_triangles_straddle_other_plane": false
+            },
+            {
+              "pair": [
+                34908,
+                61363
+              ],
+              "kind": "edge_touch_or_tolerance_unclassified",
+              "intersection_segment_length_m": 0.0,
+              "both_triangles_straddle_other_plane": false
+            },
+            {
+              "pair": [
+                34909,
+                61360
+              ],
+              "kind": "edge_touch_or_tolerance_unclassified",
+              "intersection_segment_length_m": 0.0,
+              "both_triangles_straddle_other_plane": false
+            },
+            {
+              "pair": [
+                34912,
+                61360
+              ],
+              "kind": "edge_touch_or_tolerance_unclassified",
+              "intersection_segment_length_m": 0.0,
+              "both_triangles_straddle_other_plane": false
+            },
+            {
+              "pair": [
+                34988,
+                61445
+              ],
+              "kind": "edge_touch_or_tolerance_unclassified",
+              "intersection_segment_length_m": 0.0,
+              "both_triangles_straddle_other_plane": false
+            },
+            {
+              "pair": [
+                34988,
+                61446
+              ],
+              "kind": "edge_touch_or_tolerance_unclassified",
+              "intersection_segment_length_m": 0.0,
+              "both_triangles_straddle_other_plane": false
+            },
+            {
+              "pair": [
+                35004,
+                61427
+              ],
+              "kind": "edge_touch_or_tolerance_unclassified",
+              "intersection_segment_length_m": 0.0,
+              "both_triangles_straddle_other_plane": false
+            },
+            {
+              "pair": [
+                35075,
+                61360
+              ],
+              "kind": "edge_touch_or_tolerance_unclassified",
+              "intersection_segment_length_m": 5.546642087523186e-06,
+              "both_triangles_straddle_other_plane": false
+            },
+            {
+              "pair": [
+                35106,
+                61360
+              ],
+              "kind": "edge_touch_or_tolerance_unclassified",
+              "intersection_segment_length_m": 5.057313655105615e-06,
+              "both_triangles_straddle_other_plane": false
+            },
+            {
+              "pair": [
+                35136,
+                61427
+              ],
+              "kind": "edge_touch_or_tolerance_unclassified",
+              "intersection_segment_length_m": 2.7703372061305125e-07,
+              "both_triangles_straddle_other_plane": false
+            },
+            {
+              "pair": [
+                35178,
+                61445
+              ],
+              "kind": "edge_touch_or_tolerance_unclassified",
+              "intersection_segment_length_m": 6.159166414367768e-07,
+              "both_triangles_straddle_other_plane": false
+            },
+            {
+              "pair": [
+                35178,
+                61446
+              ],
+              "kind": "edge_touch_or_tolerance_unclassified",
+              "intersection_segment_length_m": 1.3379396265002847e-06,
+              "both_triangles_straddle_other_plane": false
+            },
+            {
+              "pair": [
+                35450,
+                61595
+              ],
+              "kind": "edge_touch_or_tolerance_unclassified",
+              "intersection_segment_length_m": 0.0,
+              "both_triangles_straddle_other_plane": false
+            },
+            {
+              "pair": [
+                35450,
+                61598
+              ],
+              "kind": "edge_touch_or_tolerance_unclassified",
+              "intersection_segment_length_m": 0.0,
+              "both_triangles_straddle_other_plane": false
+            },
+            {
+              "pair": [
+                35451,
+                61595
+              ],
+              "kind": "edge_touch_or_tolerance_unclassified",
+              "intersection_segment_length_m": 0.0,
+              "both_triangles_straddle_other_plane": false
+            },
+            {
+              "pair": [
+                35454,
+                61595
+              ],
+              "kind": "edge_touch_or_tolerance_unclassified",
+              "intersection_segment_length_m": 0.0,
+              "both_triangles_straddle_other_plane": false
+            },
+            {
+              "pair": [
+                35669,
+                61595
+              ],
+              "kind": "edge_touch_or_tolerance_unclassified",
+              "intersection_segment_length_m": 2.1250630303676497e-06,
+              "both_triangles_straddle_other_plane": false
+            },
+            {
+              "pair": [
+                35669,
+                61598
+              ],
+              "kind": "edge_touch_or_tolerance_unclassified",
+              "intersection_segment_length_m": 5.707916982089149e-07,
+              "both_triangles_straddle_other_plane": false
+            },
+            {
+              "pair": [
+                35670,
+                61595
+              ],
+              "kind": "edge_touch_or_tolerance_unclassified",
+              "intersection_segment_length_m": 5.546642087523186e-06,
+              "both_triangles_straddle_other_plane": false
+            },
+            {
+              "pair": [
+                35678,
+                61595
+              ],
+              "kind": "edge_touch_or_tolerance_unclassified",
+              "intersection_segment_length_m": 5.057313655105615e-06,
+              "both_triangles_straddle_other_plane": false
+            },
+            {
+              "pair": [
+                39876,
+                57572
+              ],
+              "kind": "edge_touch_or_tolerance_unclassified",
+              "intersection_segment_length_m": 0.0,
+              "both_triangles_straddle_other_plane": false
+            },
+            {
+              "pair": [
+                39924,
+                57513
+              ],
+              "kind": "edge_touch_or_tolerance_unclassified",
+              "intersection_segment_length_m": 0.0,
+              "both_triangles_straddle_other_plane": false
+            },
+            {
+              "pair": [
+                40013,
+                57719
+              ],
+              "kind": "edge_touch_or_tolerance_unclassified",
+              "intersection_segment_length_m": 0.0,
+              "both_triangles_straddle_other_plane": false
+            },
+            {
+              "pair": [
+                40288,
+                57737
+              ],
+              "kind": "edge_touch_or_tolerance_unclassified",
+              "intersection_segment_length_m": 0.0,
+              "both_triangles_straddle_other_plane": false
+            },
+            {
+              "pair": [
+                40339,
+                57699
+              ],
+              "kind": "edge_touch_or_tolerance_unclassified",
+              "intersection_segment_length_m": 0.0,
+              "both_triangles_straddle_other_plane": false
+            },
+            {
+              "pair": [
+                40720,
+                57513
+              ],
+              "kind": "edge_touch_or_tolerance_unclassified",
+              "intersection_segment_length_m": 6.49408672428247e-07,
+              "both_triangles_straddle_other_plane": false
+            },
+            {
+              "pair": [
+                43252,
+                58155
+              ],
+              "kind": "edge_touch_or_tolerance_unclassified",
+              "intersection_segment_length_m": 0.0,
+              "both_triangles_straddle_other_plane": false
+            },
+            {
+              "pair": [
+                44370,
+                58101
+              ],
+              "kind": "edge_touch_or_tolerance_unclassified",
+              "intersection_segment_length_m": 0.0,
+              "both_triangles_straddle_other_plane": false
+            },
+            {
+              "pair": [
+                44820,
+                58302
+              ],
+              "kind": "edge_touch_or_tolerance_unclassified",
+              "intersection_segment_length_m": 0.0,
+              "both_triangles_straddle_other_plane": false
+            },
+            {
+              "pair": [
+                44927,
+                58393
+              ],
+              "kind": "edge_touch_or_tolerance_unclassified",
+              "intersection_segment_length_m": 0.0,
+              "both_triangles_straddle_other_plane": false
+            },
+            {
+              "pair": [
+                44985,
+                58362
+              ],
+              "kind": "edge_touch_or_tolerance_unclassified",
+              "intersection_segment_length_m": 0.0,
+              "both_triangles_straddle_other_plane": false
+            },
+            {
+              "pair": [
+                44997,
+                58388
+              ],
+              "kind": "edge_touch_or_tolerance_unclassified",
+              "intersection_segment_length_m": 0.0,
+              "both_triangles_straddle_other_plane": false
+            },
+            {
+              "pair": [
+                44998,
+                58388
+              ],
+              "kind": "edge_touch_or_tolerance_unclassified",
+              "intersection_segment_length_m": 0.0,
+              "both_triangles_straddle_other_plane": false
+            },
+            {
+              "pair": [
+                45536,
+                58225
+              ],
+              "kind": "edge_touch_or_tolerance_unclassified",
+              "intersection_segment_length_m": 0.0,
+              "both_triangles_straddle_other_plane": false
+            },
+            {
+              "pair": [
+                45742,
+                58388
+              ],
+              "kind": "edge_touch_or_tolerance_unclassified",
+              "intersection_segment_length_m": 8.62177878108405e-07,
+              "both_triangles_straddle_other_plane": false
+            },
+            {
+              "pair": [
+                45849,
+                58225
+              ],
+              "kind": "edge_touch_or_tolerance_unclassified",
+              "intersection_segment_length_m": 7.224079041209995e-07,
+              "both_triangles_straddle_other_plane": false
+            },
+            {
+              "pair": [
+                48877,
+                58548
+              ],
+              "kind": "edge_touch_or_tolerance_unclassified",
+              "intersection_segment_length_m": 0.0,
+              "both_triangles_straddle_other_plane": false
+            },
+            {
+              "pair": [
+                48906,
+                58598
+              ],
+              "kind": "edge_touch_or_tolerance_unclassified",
+              "intersection_segment_length_m": 0.0,
+              "both_triangles_straddle_other_plane": false
+            },
+            {
+              "pair": [
+                49381,
+                58814
+              ],
+              "kind": "edge_touch_or_tolerance_unclassified",
+              "intersection_segment_length_m": 0.0,
+              "both_triangles_straddle_other_plane": false
+            },
+            {
+              "pair": [
+                49406,
+                58916
+              ],
+              "kind": "edge_touch_or_tolerance_unclassified",
+              "intersection_segment_length_m": 0.0,
+              "both_triangles_straddle_other_plane": false
+            },
+            {
+              "pair": [
+                49411,
+                58912
+              ],
+              "kind": "edge_touch_or_tolerance_unclassified",
+              "intersection_segment_length_m": 0.0,
+              "both_triangles_straddle_other_plane": false
+            },
+            {
+              "pair": [
+                49439,
+                58832
+              ],
+              "kind": "edge_touch_or_tolerance_unclassified",
+              "intersection_segment_length_m": 0.0,
+              "both_triangles_straddle_other_plane": false
+            },
+            {
+              "pair": [
+                49526,
+                58982
+              ],
+              "kind": "edge_touch_or_tolerance_unclassified",
+              "intersection_segment_length_m": 0.0,
+              "both_triangles_straddle_other_plane": false
+            },
+            {
+              "pair": [
+                49894,
+                58746
+              ],
+              "kind": "edge_touch_or_tolerance_unclassified",
+              "intersection_segment_length_m": 0.0,
+              "both_triangles_straddle_other_plane": false
+            },
+            {
+              "pair": [
+                49964,
+                58746
+              ],
+              "kind": "edge_touch_or_tolerance_unclassified",
+              "intersection_segment_length_m": 7.2669222693444e-06,
+              "both_triangles_straddle_other_plane": false
+            },
+            {
+              "pair": [
+                50149,
+                58912
+              ],
+              "kind": "edge_touch_or_tolerance_unclassified",
+              "intersection_segment_length_m": 9.983797919985406e-07,
+              "both_triangles_straddle_other_plane": false
+            },
+            {
+              "pair": [
+                53271,
+                59197
+              ],
+              "kind": "edge_touch_or_tolerance_unclassified",
+              "intersection_segment_length_m": 0.0,
+              "both_triangles_straddle_other_plane": false
+            },
+            {
+              "pair": [
+                53395,
+                59114
+              ],
+              "kind": "edge_touch_or_tolerance_unclassified",
+              "intersection_segment_length_m": 0.0,
+              "both_triangles_straddle_other_plane": false
+            },
+            {
+              "pair": [
+                53454,
+                59246
+              ],
+              "kind": "edge_touch_or_tolerance_unclassified",
+              "intersection_segment_length_m": 0.0,
+              "both_triangles_straddle_other_plane": false
+            },
+            {
+              "pair": [
+                53525,
+                59282
+              ],
+              "kind": "edge_touch_or_tolerance_unclassified",
+              "intersection_segment_length_m": 0.0,
+              "both_triangles_straddle_other_plane": false
+            },
+            {
+              "pair": [
+                53832,
+                59352
+              ],
+              "kind": "edge_touch_or_tolerance_unclassified",
+              "intersection_segment_length_m": 0.0,
+              "both_triangles_straddle_other_plane": false
+            },
+            {
+              "pair": [
+                53832,
+                59354
+              ],
+              "kind": "edge_touch_or_tolerance_unclassified",
+              "intersection_segment_length_m": 0.0,
+              "both_triangles_straddle_other_plane": false
+            },
+            {
+              "pair": [
+                54021,
+                59555
+              ],
+              "kind": "edge_touch_or_tolerance_unclassified",
+              "intersection_segment_length_m": 0.0,
+              "both_triangles_straddle_other_plane": false
+            },
+            {
+              "pair": [
+                54021,
+                59556
+              ],
+              "kind": "edge_touch_or_tolerance_unclassified",
+              "intersection_segment_length_m": 0.0,
+              "both_triangles_straddle_other_plane": false
+            },
+            {
+              "pair": [
+                54022,
+                59555
+              ],
+              "kind": "edge_touch_or_tolerance_unclassified",
+              "intersection_segment_length_m": 0.0,
+              "both_triangles_straddle_other_plane": false
+            },
+            {
+              "pair": [
+                57507,
+                57518
+              ],
+              "kind": "edge_touch_or_tolerance_unclassified",
+              "intersection_segment_length_m": 5.851388808111795e-07,
+              "both_triangles_straddle_other_plane": false
+            },
+            {
+              "pair": [
+                57674,
+                57675
+              ],
+              "kind": "edge_touch_or_tolerance_unclassified",
+              "intersection_segment_length_m": 0.00035340201870382587,
+              "both_triangles_straddle_other_plane": false
+            },
+            {
+              "pair": [
+                57675,
+                57676
+              ],
+              "kind": "edge_touch_or_tolerance_unclassified",
+              "intersection_segment_length_m": 2.710378091043723e-07,
+              "both_triangles_straddle_other_plane": false
+            },
+            {
+              "pair": [
+                57738,
+                57743
+              ],
+              "kind": "edge_touch_or_tolerance_unclassified",
+              "intersection_segment_length_m": 2.1318896468624443e-07,
+              "both_triangles_straddle_other_plane": false
+            },
+            {
+              "pair": [
+                58307,
+                58315
+              ],
+              "kind": "edge_touch_or_tolerance_unclassified",
+              "intersection_segment_length_m": 9.327672678522524e-07,
+              "both_triangles_straddle_other_plane": false
+            },
+            {
+              "pair": [
+                58582,
+                58587
+              ],
+              "kind": "edge_touch_or_tolerance_unclassified",
+              "intersection_segment_length_m": 4.672898662777256e-06,
+              "both_triangles_straddle_other_plane": false
+            },
+            {
+              "pair": [
+                58583,
+                58587
+              ],
+              "kind": "edge_touch_or_tolerance_unclassified",
+              "intersection_segment_length_m": 8.109991145592364e-06,
+              "both_triangles_straddle_other_plane": false
+            },
+            {
+              "pair": [
+                58586,
+                58587
+              ],
+              "kind": "edge_touch_or_tolerance_unclassified",
+              "intersection_segment_length_m": 6.3628684754969786e-06,
+              "both_triangles_straddle_other_plane": false
+            },
+            {
+              "pair": [
+                58748,
+                58749
+              ],
+              "kind": "edge_touch_or_tolerance_unclassified",
+              "intersection_segment_length_m": 2.652927614715937e-05,
+              "both_triangles_straddle_other_plane": false
+            },
+            {
+              "pair": [
+                58779,
+                58780
+              ],
+              "kind": "edge_touch_or_tolerance_unclassified",
+              "intersection_segment_length_m": 6.806105375289917e-06,
+              "both_triangles_straddle_other_plane": false
+            },
+            {
+              "pair": [
+                58983,
+                58984
+              ],
+              "kind": "edge_touch_or_tolerance_unclassified",
+              "intersection_segment_length_m": 3.4131646159180718e-06,
+              "both_triangles_straddle_other_plane": false
+            },
+            {
+              "pair": [
+                59354,
+                59359
+              ],
+              "kind": "edge_touch_or_tolerance_unclassified",
+              "intersection_segment_length_m": 2.8380038671496115e-07,
+              "both_triangles_straddle_other_plane": false
+            },
+            {
+              "pair": [
+                59355,
+                59359
+              ],
+              "kind": "edge_touch_or_tolerance_unclassified",
+              "intersection_segment_length_m": 1.098536718798058e-07,
+              "both_triangles_straddle_other_plane": false
+            },
+            {
+              "pair": [
+                59556,
+                59558
+              ],
+              "kind": "edge_touch_or_tolerance_unclassified",
+              "intersection_segment_length_m": 0.0011470378907097716,
+              "both_triangles_straddle_other_plane": false
+            },
+            {
+              "pair": [
+                59557,
+                59558
+              ],
+              "kind": "edge_touch_or_tolerance_unclassified",
+              "intersection_segment_length_m": 0.0005481741394208422,
+              "both_triangles_straddle_other_plane": false
+            },
+            {
+              "pair": [
+                60032,
+                60038
+              ],
+              "kind": "edge_touch_or_tolerance_unclassified",
+              "intersection_segment_length_m": 7.233275298483493e-06,
+              "both_triangles_straddle_other_plane": false
+            },
+            {
+              "pair": [
+                60084,
+                60098
+              ],
+              "kind": "edge_touch_or_tolerance_unclassified",
+              "intersection_segment_length_m": 1.463560611859378e-06,
+              "both_triangles_straddle_other_plane": false
+            },
+            {
+              "pair": [
+                60421,
+                60434
+              ],
+              "kind": "edge_touch_or_tolerance_unclassified",
+              "intersection_segment_length_m": 8.348466838064285e-07,
+              "both_triangles_straddle_other_plane": false
+            },
+            {
+              "pair": [
+                60422,
+                60434
+              ],
+              "kind": "edge_touch_or_tolerance_unclassified",
+              "intersection_segment_length_m": 2.6094391496155134e-07,
+              "both_triangles_straddle_other_plane": false
+            },
+            {
+              "pair": [
+                60428,
+                60434
+              ],
+              "kind": "edge_touch_or_tolerance_unclassified",
+              "intersection_segment_length_m": 3.928509611838474e-06,
+              "both_triangles_straddle_other_plane": false
+            },
+            {
+              "pair": [
+                60442,
+                60450
+              ],
+              "kind": "edge_touch_or_tolerance_unclassified",
+              "intersection_segment_length_m": 3.8087420424027704e-07,
+              "both_triangles_straddle_other_plane": false
+            },
+            {
+              "pair": [
+                60758,
+                60759
+              ],
+              "kind": "edge_touch_or_tolerance_unclassified",
+              "intersection_segment_length_m": 3.0358160254022227e-07,
+              "both_triangles_straddle_other_plane": false
+            },
+            {
+              "pair": [
+                61956,
+                65273
+              ],
+              "kind": "shared_geometric_vertex_candidate_unclassified",
+              "shared_vertices": 1
+            },
+            {
+              "pair": [
+                62163,
+                62198
+              ],
+              "kind": "edge_touch_or_tolerance_unclassified",
+              "intersection_segment_length_m": 2.3510970498987438e-05,
+              "both_triangles_straddle_other_plane": false
+            },
+            {
+              "pair": [
+                62163,
+                62220
+              ],
+              "kind": "edge_touch_or_tolerance_unclassified",
+              "intersection_segment_length_m": 0.0,
+              "both_triangles_straddle_other_plane": false
+            },
+            {
+              "pair": [
+                62413,
+                62425
+              ],
+              "kind": "edge_touch_or_tolerance_unclassified",
+              "intersection_segment_length_m": 2.3510970498987438e-05,
+              "both_triangles_straddle_other_plane": false
+            },
+            {
+              "pair": [
+                62413,
+                62511
+              ],
+              "kind": "edge_touch_or_tolerance_unclassified",
+              "intersection_segment_length_m": 0.0,
+              "both_triangles_straddle_other_plane": false
+            },
+            {
+              "pair": [
+                63307,
+                63326
+              ],
+              "kind": "edge_touch_or_tolerance_unclassified",
+              "intersection_segment_length_m": 2.3510970498987438e-05,
+              "both_triangles_straddle_other_plane": false
+            },
+            {
+              "pair": [
+                63307,
+                63347
+              ],
+              "kind": "edge_touch_or_tolerance_unclassified",
+              "intersection_segment_length_m": 0.0,
+              "both_triangles_straddle_other_plane": false
+            },
+            {
+              "pair": [
+                65427,
+                65497
+              ],
+              "kind": "edge_touch_or_tolerance_unclassified",
+              "intersection_segment_length_m": 1.9401327226928657e-10,
+              "both_triangles_straddle_other_plane": false
+            },
+            {
+              "pair": [
+                65868,
+                65928
+              ],
+              "kind": "edge_touch_or_tolerance_unclassified",
+              "intersection_segment_length_m": 4.72618913509847e-11,
+              "both_triangles_straddle_other_plane": false
+            },
+            {
+              "pair": [
+                66273,
+                66343
+              ],
+              "kind": "edge_touch_or_tolerance_unclassified",
+              "intersection_segment_length_m": 1.9401327226928657e-10,
+              "both_triangles_straddle_other_plane": false
+            },
+            {
+              "pair": [
+                66436,
+                66439
+              ],
+              "kind": "shared_geometric_vertex_candidate_unclassified",
+              "shared_vertices": 1
+            },
+            {
+              "pair": [
+                66519,
+                66616
+              ],
+              "kind": "edge_touch_or_tolerance_unclassified",
+              "intersection_segment_length_m": 1.9401327226928657e-10,
+              "both_triangles_straddle_other_plane": false
+            },
+            {
+              "pair": [
+                66705,
+                66758
+              ],
+              "kind": "edge_touch_or_tolerance_unclassified",
+              "intersection_segment_length_m": 4.72618913509847e-11,
+              "both_triangles_straddle_other_plane": false
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "model": "legacy_saved_display_double_unit_scale",
+      "fresh_readback_sha256": "e8be89e3f151a2f2d2227a76bc79e1e28084dfcc41db6e78f8222b8fd1c46ad5",
+      "objects": [
+        {
+          "name": "Annular_combustor_inner_liner_cutaway",
+          "vertices_sha256": "65755b03ad3babb0d947ee1e515b7cdb18517fcecc5c5b1fef53c42b76568450",
+          "triangles_sha256": "09957a56f257b31499c00c02aef6dbe0db5bb413244f63607f56995377a1699c",
+          "BVH_candidate_total": 1,
+          "classified_candidates": 1,
+          "not_saved_candidates": 0,
+          "classification_counts": {
+            "proper_noncoplanar_crossing": 1
+          },
+          "pairs": [
+            {
+              "pair": [
+                921,
+                1195
+              ],
+              "kind": "proper_noncoplanar_crossing",
+              "intersection_segment_length_m": 1.466234888529046e-10,
+              "both_triangles_straddle_other_plane": true
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "script_sha256": "7b76d048a117473418e2302ae6c8870c88e68874ab6e25efe277c702203da91c",
+  "interpretation": "Proper crossing/coplanar area overlap is a geometric finding for those saved pairs only. Unknown pairs, overlap volumes and fluid-metal partition remain NOT_ASSESSED; zero confirmed crossings is not an engine geometry PASS."
+}

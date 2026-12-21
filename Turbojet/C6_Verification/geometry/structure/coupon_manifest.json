@@ -1,0 +1,90 @@
+{
+  "schema": "C6_analytic_thermal_coupon_v1",
+  "declared_before_native_results": true,
+  "material": "Synthetic constant isotropic verification values only; no actual engine property assignment",
+  "parameters": {
+    "L_m": 0.1,
+    "width_m": 0.001,
+    "E_Pa": 200000000000.0,
+    "nu": 0.3,
+    "alpha_tangent_and_secant_K_inv": 1.2e-05,
+    "k_W_mK": 30.0,
+    "stress_free_reference_K": 293.15,
+    "uniform_expansion_temperature_K": 393.15
+  },
+  "analytic": {
+    "conduction_T_K": "300+100*x/0.1",
+    "conduction_qx_W_m2": -30000.0,
+    "conduction_total_heat_W": 0.03,
+    "expansion_u_m": "alpha*100*[x,y,z]",
+    "expansion_end_u_x_m": 0.00012000000000000002,
+    "expansion_stress_Pa": 0
+  },
+  "predeclared_gates": {
+    "temperature_max_absolute_K": 0.0001,
+    "heat_flux_max_relative": 1e-05,
+    "displacement_max_relative_nonzero_reference": 1e-05,
+    "displacement_reference_m": 0.00012000000000000002,
+    "stress_max_over_E_alpha_DT": 1e-06,
+    "stress_reference_Pa": 240000000.0,
+    "native_solver_exit_code": 0,
+    "positive_analytic_element_jacobian": true
+  },
+  "refinement": "n=4/8/16 axial; exact linear patch-test fields. No observed-order/GCI claim when roundoff/exact representation dominates.",
+  "execution": "READY",
+  "numerical": "NOT_ASSESSED",
+  "model_applicability": "APPLICABLE",
+  "experimental_validation": "NOT_APPLICABLE",
+  "cases": [
+    {
+      "id": "C6_conduction_n4",
+      "directory": "/workspace/rocket-planer/Turbojet/C6_Verification/geometry/structure/coupons/conduction_n4",
+      "deck_sha256": "007f81258ee4eed2879a587d2f0e31253722f220d674df96d84f7782a2ee6254",
+      "kind": "conduction"
+    },
+    {
+      "id": "C6_expansion_n4",
+      "directory": "/workspace/rocket-planer/Turbojet/C6_Verification/geometry/structure/coupons/expansion_n4",
+      "deck_sha256": "33c539b7b7b7b4cb869ef1174d114715badf455ede1503fc4be5d0e1836816d6",
+      "kind": "expansion"
+    },
+    {
+      "id": "C6_conduction_n8",
+      "directory": "/workspace/rocket-planer/Turbojet/C6_Verification/geometry/structure/coupons/conduction_n8",
+      "deck_sha256": "26eea97e6059722a21bef047bc14c451e5e691bfb035c8cc09eb18d10faeb879",
+      "kind": "conduction"
+    },
+    {
+      "id": "C6_expansion_n8",
+      "directory": "/workspace/rocket-planer/Turbojet/C6_Verification/geometry/structure/coupons/expansion_n8",
+      "deck_sha256": "332c078bf35b65a1f4be2cd865801b70dc03266eb417c8559e656483da46a6ae",
+      "kind": "expansion"
+    },
+    {
+      "id": "C6_conduction_n16",
+      "directory": "/workspace/rocket-planer/Turbojet/C6_Verification/geometry/structure/coupons/conduction_n16",
+      "deck_sha256": "52ec1a0916857f9c179aa72e52fb665df318f752a7099f30bbf977d3742b357f",
+      "kind": "conduction"
+    },
+    {
+      "id": "C6_expansion_n16",
+      "directory": "/workspace/rocket-planer/Turbojet/C6_Verification/geometry/structure/coupons/expansion_n16",
+      "deck_sha256": "4c8fd12245e42fce44386ca02afabcc367faf0f2bb919206d08903e5848ec212",
+      "kind": "expansion"
+    }
+  ],
+  "native_keyword_status": "Expected CalculiX 2.20 syntax; successful parser/solution readback required before support is claimed",
+  "resource_estimate": {
+    "serial_incremental_RAM_bytes": 268435456,
+    "output_peak_bytes": 10485760,
+    "deadline_s": 180
+  },
+  "not_assessed": [
+    "beam/modal",
+    "nonlinear contact",
+    "actual engine FE",
+    "actual metal temperature",
+    "fluid to solid force/work mapping",
+    "hot life"
+  ]
+}

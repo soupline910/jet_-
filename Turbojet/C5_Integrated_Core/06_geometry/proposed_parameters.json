@@ -1,0 +1,34 @@
+{
+  "geometry": {
+    "schema_version": 1,
+    "status": "PROPOSAL_NOT_FROZEN",
+    "coordinates": {"unit": "m", "engine_axis": "+X", "centerline_y_m": 0, "centerline_z_m": 0, "source_baseline_offset_z_m": 0.09},
+    "mesh": {"circumference_segments": 128, "hole_segments": 32, "blade_span_samples": 18, "cutaway_keep": "Y>=0", "render_samples": 32},
+    "source": {"path": "Turbojet/C3_Simulation/01_geometry/corrected_variant/C3_local_fuel_clearance.blend", "sha256": "bdf6aa250309b77f3f68e3e2fbf6dc84f057f31976bced4c83e860defb4cb900", "status": "unchanged_source_not_360_physical"},
+    "variants": {
+      "minimal_change": {
+        "status": "conditional_geometry_proposal",
+        "case": {"x0_m": 0, "x1_m": 0.65, "inner_radius_m": 0.087, "wall_thickness_m": 0.003, "breaks_x_m": [0,0.08,0.16,0.22,0.39,0.46,0.65]},
+        "shaft": {"x0_m": 0.08, "x1_m": 0.485, "radius_m": 0.008},
+        "inlet": {"x0_m": 0, "eye_x_m": 0.094, "mouth_inner_radius_m": 0.060, "eye_tip_radius_m": 0.032, "wall_thickness_m": 0.003},
+        "compressor": {"eye_x_m": 0.094, "eye_hub_radius_m": 0.018, "eye_tip_radius_m": 0.032, "exit_front_x_m": 0.134, "exit_back_x_m": 0.142, "exit_radius_m": 0.070, "backplate_x0_m": 0.142, "backplate_x1_m": 0.150, "blade_count": 12, "splitter_count": 0, "blade_thickness_m": 0.0015, "tip_clearance_m": 0.0005, "blade_angle_table_deg": null, "blade_status": "await_B_angle_meridional_definition"},
+        "diffuser": {"status": "await_C_selected_profile", "wall_thickness_m": 0.003, "fluid_polygon_xr_m": [[0.134,0.070],[0.134,0.084],[0.228,0.084],[0.228,0.041],[0.220,0.041],[0.150,0.078],[0.145,0.078],[0.145,0.071],[0.142,0.070]], "inlet_edge_indices": [8,0], "outlet_edge_indices": [2,3], "outer_wall_xr_m": [[0.134,0.070],[0.134,0.084],[0.228,0.084]], "inner_wall_xr_m": [[0.142,0.070],[0.145,0.071],[0.145,0.078],[0.150,0.078],[0.220,0.041],[0.228,0.041]]},
+        "combustor": {"status": "await_D_sized_hole_rows", "dome_x0_m": 0.228, "dome_x1_m": 0.232, "liner_end_x_m": 0.390, "inner_liner_inner_radius_m": 0.041, "inner_liner_outer_radius_m": 0.045, "outer_liner_inner_radius_m": 0.070, "outer_liner_outer_radius_m": 0.074, "plenum_inner_radius_m": 0.037, "plenum_outer_radius_m": 0.084, "hole_rows": [], "injectors": {"count": 8, "center_radius_m": 0.058, "phase_deg": 15, "stem_outer_radius_m": 0.003, "stem_inner_radius_m": 0.001, "stem_x0_m": 0.214, "tip_x_m": 0.244, "status": "positions_only_no_atomization_design"}},
+        "turbine_interface": {"status": "boundary_only_no_NGV_or_turbine_map", "x0_m": 0.390, "x1_m": 0.460, "inlet_hub_radius_m": 0.045, "inlet_tip_radius_m": 0.070, "outlet_hub_radius_m": 0.021, "outlet_tip_radius_m": 0.060, "wall_thickness_m": 0.003},
+        "exhaust": {"wall_thickness_m": 0.004, "inner_wall_xr_m": [[0.460,0.060],[0.550,0.045],[0.650,0.051]], "centerbody_xr_m": [[0.460,0.021],[0.550,0.008],[0.560,0.000]], "status": "baseline_D102_nozzle_mismatch_retained"}
+      },
+      "performance_candidate": {
+        "status": "conditional_geometry_proposal_needs_B_C_D_merge",
+        "case": {"x0_m": 0, "x1_m": 0.65, "inner_radius_m": 0.112, "wall_thickness_m": 0.003, "breaks_x_m": [0,0.08,0.16,0.22,0.39,0.46,0.65]},
+        "shaft": {"x0_m": 0.08, "x1_m": 0.485, "radius_m": 0.008},
+        "inlet": {"x0_m": 0, "eye_x_m": 0.094, "mouth_inner_radius_m": 0.060, "eye_tip_radius_m": 0.036, "wall_thickness_m": 0.003},
+        "compressor": {"eye_x_m": 0.094, "eye_hub_radius_m": 0.020, "eye_tip_radius_m": 0.036, "exit_front_x_m": 0.134, "exit_back_x_m": 0.146, "exit_radius_m": 0.080, "backplate_x0_m": 0.146, "backplate_x1_m": 0.154, "blade_count": 12, "splitter_count": 12, "blade_thickness_m": 0.0015, "tip_clearance_m": 0.0005, "blade_angle_table_deg": null, "blade_status": "await_B_angle_meridional_definition"},
+        "diffuser": {"status": "await_C_profile_for_OD230", "wall_thickness_m": 0.003, "fluid_polygon_xr_m": null, "outer_wall_xr_m": null, "inner_wall_xr_m": null},
+        "combustor": {"status": "await_D_hole_rows_and_radii", "dome_x0_m": 0.228, "dome_x1_m": 0.232, "liner_end_x_m": 0.390, "inner_liner_inner_radius_m": 0.041, "inner_liner_outer_radius_m": 0.045, "outer_liner_inner_radius_m": 0.070, "outer_liner_outer_radius_m": 0.074, "plenum_inner_radius_m": 0.037, "plenum_outer_radius_m": 0.109, "hole_rows": [], "injectors": {"count": 8, "center_radius_m": 0.058, "phase_deg": 15, "stem_outer_radius_m": 0.003, "stem_inner_radius_m": 0.001, "stem_x0_m": 0.214, "tip_x_m": 0.244, "status": "positions_only_no_atomization_design"}},
+        "turbine_interface": {"status": "boundary_only_no_NGV_or_turbine_map", "x0_m": 0.390, "x1_m": 0.460, "inlet_hub_radius_m": 0.045, "inlet_tip_radius_m": 0.070, "outlet_hub_radius_m": 0.021, "outlet_tip_radius_m": 0.060, "wall_thickness_m": 0.003},
+        "exhaust": {"wall_thickness_m": 0.004, "inner_wall_xr_m": null, "centerbody_xr_m": [[0.460,0.021],[0.550,0.008],[0.560,0.000]], "status": "await_A_matched_nozzle_area"}
+      }
+    },
+    "unresolved": ["cold/hot clearances", "blade fillets,leading/trailing edge radii", "bearings/seals/lubrication", "NGV and turbine sections/maps", "swirler/stabilizer and atomization", "materials and manufacturing tolerances", "full-engine matched operating point"]
+  }
+}

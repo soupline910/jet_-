@@ -1,0 +1,1 @@
+Common installed-runtime diagnostic on a VALVED cold surrogate. functionObjects/writeCellCentres fail withsha1 IOstream beforephysicaltimeadvancement. This is not aValvelessfluidresult or acceptedCFDcase. Originallogsandexit retained.

@@ -1,0 +1,106 @@
+{
+  "source_blend": "/workspace/rocket-planer/Turbojet/C3_Simulation/01_geometry/corrected_variant/C3_local_fuel_clearance.blend",
+  "sha256": "bdf6aa250309b77f3f68e3e2fbf6dc84f057f31976bced4c83e860defb4cb900",
+  "source_unmodified": true,
+  "blender_version": "4.3.2",
+  "all_physical_meshes_closed_after_analysis_weld": true,
+  "physical_meshes": 49,
+  "conclusion": "The actual C3 mesh contains continuous positive-clearance routes from intake through swept interblade passages around the backplate circumference, diffuser return and real dome/liner holes into the annular combustor. The solid backplate blocks straight axial paths at small radius; it does not completely disconnect these compartments.",
+  "full_routes": 20,
+  "all_full_routes_clear": true,
+  "full_route_categories": {
+    "dome": 4,
+    "outer_primary": 4,
+    "outer_dilution": 4,
+    "inner_primary": 4,
+    "inner_dilution": 4
+  },
+  "retained_port_center_angles_deg": [
+    -75,
+    -30,
+    15,
+    60
+  ],
+  "actual_route_dome_azimuths_deg": [
+    -72,
+    -27,
+    18,
+    63
+  ],
+  "full_route_min_sampled_clearance_mm": 1.4934015274047852,
+  "full_route_min_conservative_clearance_lower_bound_mm": 1.3684015274047852,
+  "dense_route_sample_step_mm": 0.25,
+  "parity_directions": [
+    [
+      0.9181586503982544,
+      0.34247317910194397,
+      0.19924041628837585
+    ],
+    [
+      0.16642898321151733,
+      0.909447968006134,
+      0.3810586929321289
+    ],
+    [
+      0.3499132990837097,
+      0.24502971768379211,
+      0.9041687250137329
+    ]
+  ],
+  "domain_bounds": "All full routes stay y>0, x15..370, r<=80mm inside retained physical half and casing inner apothem>=86.970mm; no absent cutaway half, exterior or casing fuel-feed hole is used.",
+  "bottlenecks": [
+    {
+      "location": "Impeller rim/radial outlet",
+      "dimensions_mm": "Front shroud trailing face x134; solid backplate leading face x142; approximately8mm axial opening. Main routes turn outward atx138 before backplate and reachr80."
+    },
+    {
+      "location": "Diffuser return entrance x145..150+",
+      "dimensions_mm": "Back shroud/inner return outer radius78 and outer return inner radius84: approximately6mm radial gap (actualmesh rays atx150.001 give77.99947..84.00002mm). This is geometric gap only, without flow adequacy."
+    },
+    {
+      "location": "Dome and injector vicinity",
+      "dimensions_mm": "Dome x228..232 has real ports centeredr58. Main paths atr61 and port+3deg miss injector solids; worst verified full-route clearance occurs near fuel branch and is1.4934mm sampled."
+    },
+    {
+      "location": "Inner-plenum feed",
+      "dimensions_mm": "Unsealed axial gap x220..228 before dome allows air to turn radially inward, avoid injector by angular detour, and feed innerliner holes. No validated seal or air split is supplied."
+    }
+  ],
+  "grid_results": [
+    {
+      "angle_deg": -72,
+      "connected_in_fixed_plane": false,
+      "visited_nodes": 8027
+    },
+    {
+      "angle_deg": -27,
+      "connected_in_fixed_plane": true,
+      "visited_nodes": 19786
+    },
+    {
+      "angle_deg": 18,
+      "connected_in_fixed_plane": false,
+      "visited_nodes": 8027
+    },
+    {
+      "angle_deg": 63,
+      "connected_in_fixed_plane": true,
+      "visited_nodes": 19787
+    }
+  ],
+  "grid_interpretation": "Two fixed-plane grids (-72,+18deg) fail because swept impeller blade solids cross a fixed-azimuth plane. Curved3D routes at all4 ports are clear; a failed constrained2D plane is not proof of3D blockage. The other grids reach chamber via dilution holes rather than proving dome entry.",
+  "wall_controls": "Backplate ray atx138..155,r25/50/65/69 hits x142 face. Between-port dome/liner radial/axial controls hit actual walls. At r85 an axial segment may have no surface crossing while lying inside the return wall; occupancy probes explicitly expose this limitation.",
+  "limitations": [
+    "Point/polyline connectivity of the saved triangulated mesh only; not CFD or adequate massflow/pressure/combustion proof.",
+    "Clearance is to actual mesh facets, with0.25mm distance sampling and Lipschitz subtraction0.125mm between samples. Float BVH,1e-3mm post-hit advance and1e-4mm analysis weld are numerical tolerances, not manufacturing tolerances.",
+    "Three independent parity directions classify samples against individually closed material meshes; objects were not Boolean-unioned. All checked route segments also have zero finite ray intersections.",
+    "A found clear route proves at least one finite-clearance geometric connection; these probes do not exhaust every compartment, operating rotor phase or actual blade aerodynamics."
+  ],
+  "files": {
+    "script": "probe_connectivity.py",
+    "full_routes": "full_routes_20_mm.json",
+    "full_details": "connectivity_result.json",
+    "wall_probes": "radial_and_axial_wall_probes.json"
+  },
+  "elapsed_seconds": 10.76563549041748
+}

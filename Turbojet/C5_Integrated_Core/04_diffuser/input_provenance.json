@@ -1,0 +1,36 @@
+{
+  "written_utc": "2026-10-21T12:13:42.873603+00:00",
+  "shared_parameters": {
+    "path": "/workspace/rocket-planer/Turbojet/C5_Integrated_Core/shared/parameters.json",
+    "sha256": "4efaf0a9392704611e7d11cc54700beeff8bbe1e4c341bf5e0fe0059f56ce2da",
+    "revision": "C5-R1.3"
+  },
+  "baseline_blend": {
+    "path": "/workspace/rocket-planer/Turbojet/C3_Simulation/01_geometry/corrected_variant/C3_local_fuel_clearance.blend",
+    "sha256": "bdf6aa250309b77f3f68e3e2fbf6dc84f057f31976bced4c83e860defb4cb900",
+    "used_as": "Immutable historical geometry reference; CFD walls are the explicit shared reconstructed meridional profile, not a full BLEND volume mesh"
+  },
+  "gates": {
+    "path": "cfd_gates_predeclared.json",
+    "sha256": "25a9ce3f47daebef9790f23e8fb88244ddefe64e78bb093f99a02ce9893487d9",
+    "declared_before_first_solver_run": true
+  },
+  "actual_runtime": {
+    "root": "/workspace/work/turbojet_c3/02_cfd/tools/openfoam",
+    "binaries": {
+      "rhoSimpleFoam": "6fea6027f009a3341db5e245b0504169438d92d9024bb08d0013a0cab10d6b16",
+      "rhoPimpleFoam": "925288f3e89e39b06f66e401542c5985eea0a538e9f9d781f1ef09c39155c586",
+      "blockMesh": "2a92e36ccfbfee209acc2f4dc61fe7c2690597c4bc7be1b63c6223a17fe53702",
+      "checkMesh": "d62326097607d40e460bdd5d63df245896dd51ea16cf965199b75509308de791"
+    },
+    "license": "OpenFOAM GPL; existing C3 verified Debian v1912.200626 runtime"
+  },
+  "python": "3.12.14",
+  "numpy": "2.3.5",
+  "matplotlib": "3.10.8",
+  "result_hierarchy": {
+    "ROM": "Conditional uncalibrated loss calculation; SI and pressure scope audited",
+    "CFD": "Actual execution, zero accepted converged cases, all nine final runs failed",
+    "CAD": "Only frozen S2->S3 wall envelope correspondence; fuel/holes/rotor cavity omitted from CFD"
+  }
+}

@@ -1,0 +1,36 @@
+{
+  "original_requirements_verdict": "UNPROVEN",
+  "independent_load": {
+    "rolling_N": 5.886,
+    "drag_N": 41.34375,
+    "hold_force_N": 47.22975,
+    "cart_power_W": 708.4462500000001,
+    "constant_mass_hold_work_J": 425067.75000000006,
+    "hold_distance_m": 9000.0,
+    "kinetic_energy_J": 3375.0
+  },
+  "reviewed_files": 330,
+  "implementation_diagnostics": {
+    "geometry_source_hash_unchanged": true,
+    "six_CFD_cases_normal_and_mesh_OK": true,
+    "CFD_phi_mass_closure_below_1e-6": true,
+    "CFD_convective_h0_closure_below_1e-6": true,
+    "FEA_main_cases_raw_csv_match_below_1e-8": true,
+    "FEA_main_cases_reaction_error_below_1e-3": true,
+    "dynamics_raw_csv_speed_error_below_1e-7": true,
+    "dynamics_raw_csv_distance_error_below_1e-6": true,
+    "dynamics_wheel_hash_matches_record": true,
+    "scipy_independent_rhs_replay_normal": true,
+    "downloaded_package_hashes_match_official_records": true,
+    "CalculiX_index_matches_signed_Release": true,
+    "Debian_signature_verified_and_matches_current_sources": true,
+    "derived_local_geometry_checks_true": true,
+    "relocated_path_lookup_checks_true": true
+  },
+  "team_status": {
+    "01_geometry": "VERIFIED_SAVED_GEOMETRY_WITH_LIMITS",
+    "02_cfd": "REPRODUCED_WITH_UNRESOLVED_GRID_ERROR",
+    "03_structure": "NUMERICALLY_VERIFIED_LIMITED_LINEAR_ELASTIC_DISC",
+    "04_dynamics": "NUMERICALLY_VERIFIED_DEMAND_SIDE_MODEL"
+  }
+}

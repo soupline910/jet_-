@@ -1,0 +1,27 @@
+{
+  "recorded_utc": "2026-10-23T15:24:15.357524+00:00",
+  "prior_v1": {
+    "path": "Turbojet/C6_Verification/reproduce/prior_versions/run_selected_case_relative_v1.sh",
+    "sha256": "ca3cd6c4fa6b7cfb131a28e999e156390b5aed1071aad66cc3a7bcfbd9591ede",
+    "preservation_method": "Reconstructed byte-for-byte from the exact original apply_patch text and observed source; original terminal input preserved in conversation",
+    "supports": "Registered full relative case paths",
+    "used_for": [
+      "C6_T_NEGT_EXACT preflight",
+      "C6_T_NEGT_EXACT_RUN1"
+    ]
+  },
+  "v2": {
+    "path": "Turbojet/C6_Verification/reproduce/run_selected_case.sh",
+    "sha256": "fd0ba1d0622440d386fb66d065ed741116b565fc72de66e2066230b3f5a43bfb",
+    "change": "Normalize current working-directory absolute prefix before same exact3-path whitelist",
+    "supports": "Same full relative paths plus their current-repository absolute equivalents",
+    "used_for_expected": [
+      "C6_T_NEGT_DT_HALF",
+      "C6_T_NEGT_OUTER4"
+    ]
+  },
+  "preflight_correction": "Root initially supplied abbreviated case ID C6_T_NEGT_EXACT, not an absolute path. Exit2 occurred before solver. Full relative path on RUN1 was already supported by v1. See Shared/C6_Verification/resource_pilot/metadata_corrections.json.",
+  "physics_case_input_change": false,
+  "source_case_manifest": "postprocess/reproduction_cases_manifest.json",
+  "post_run_case_hash_check": "postprocess/retry_execution_summary.json"
+}

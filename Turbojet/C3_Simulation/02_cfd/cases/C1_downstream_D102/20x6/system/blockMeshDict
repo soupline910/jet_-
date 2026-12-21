@@ -1,0 +1,23 @@
+FoamFile
+{ version 2.0; format ascii; class dictionary; object blockMeshDict; }
+convertToMeters 1;
+vertices (
+(0.551 0 0)
+(0.65 0 0)
+(0.65 0.05095145930067 -0.002224588755632)
+(0.551 0.06292426351405 -0.002747332676847)
+(0.65 0.05095145930067 0.002224588755632)
+(0.551 0.06292426351405 0.002747332676847)
+);
+blocks (hex (0 1 2 3 0 1 4 5) (20 6 1) simpleGrading (1 1 1));
+edges ();
+boundary
+(
+ inlet { type patch; faces ((0 3 5 0)); }
+ outlet { type patch; faces ((1 1 4 2)); }
+ wall { type wall; faces ((3 2 4 5)); }
+ wedgeLow { type wedge; faces ((0 1 2 3)); }
+ wedgeHigh { type wedge; faces ((0 5 4 1)); }
+ axis { type empty; faces ((0 0 1 1)); }
+);
+mergePatchPairs ();

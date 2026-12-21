@@ -1,0 +1,39 @@
+{
+  "parameters_sha256": "4efaf0a9392704611e7d11cc54700beeff8bbe1e4c341bf5e0fe0059f56ce2da",
+  "annulus_reference_state": {
+    "case_id": "C5A_0015",
+    "variant": "minimal_change",
+    "mode": "hot_conditional",
+    "N_rpm": 52000.0,
+    "mdot_air_kg_s": 0.1603987837820466,
+    "Pt4_Pa": 201695.8265774066,
+    "Tt4_K": 403.78014197255095,
+    "Tt5_K": 1100.0,
+    "component_compatible": true,
+    "status": "conditional_matched_minimal_change_state_used_as_common_boundary_for_separate_component_comparison_NOT_all_variants_operating_point",
+    "shared_input_sha256": "4efaf0a9392704611e7d11cc54700beeff8bbe1e4c341bf5e0fe0059f56ce2da"
+  },
+  "variants": {
+    "baseline": {
+      "count_full360": 40,
+      "net_area_m2": 0.002731677644149397,
+      "CdA_m2": 0.001775590468697108,
+      "source": "shared/parameters.json variant.combustor.geometry; areas recomputed from count/diameter/blockage"
+    },
+    "minimal_change": {
+      "count_full360": 232,
+      "net_area_m2": 0.002178222893965041,
+      "CdA_m2": 0.0014158448810772768,
+      "source": "shared/parameters.json variant.combustor.geometry; areas recomputed from count/diameter/blockage"
+    },
+    "performance_candidate": {
+      "count_full360": 232,
+      "net_area_m2": 0.0029406009068528058,
+      "CdA_m2": 0.0019113905894543237,
+      "source": "shared/parameters.json variant.combustor.geometry; areas recomputed from count/diameter/blockage"
+    }
+  },
+  "performance_minimum_net_area_ratio": 1.3500000000000003,
+  "hole_coordinates_count": 504,
+  "annulus_model_scope": "Sensitivity only. Candidate innerwall41mm/linerID44mm is the actual3mmfeed geometry; baseline central-feed topology is not replaced by this candidate assumption."
+}

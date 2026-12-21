@@ -1,0 +1,19 @@
+FoamFile
+{ version 2.0; format ascii; class dictionary; object fvOptions; }
+coldPorts
+{
+ type explicitPorositySource;
+ active yes;
+ explicitPorositySourceCoeffs
+ {
+  selectionMode cellZone;
+  cellZone coldRestriction;
+  type DarcyForchheimer;
+  DarcyForchheimerCoeffs
+  {
+   d (0 0 0);
+   f (46170.26848163 0 0);
+   coordinateSystem { type cartesian; origin (0 0 0); coordinateRotation { type axesRotation; e1 (1 0 0); e2 (0 1 0); } }
+  }
+ }
+}

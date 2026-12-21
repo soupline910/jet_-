@@ -1,0 +1,66 @@
+{
+  "source_code_path": "Shared/Blender/generate_concepts.py",
+  "source_code_sha256": "fe0cc9c762a2fa815a8d6fca2de2c7c2056befeb8aaf947f7b76b6172e5dd64b",
+  "source_functions": {
+    "valveless_lines": 205,
+    "valved_lines": 218,
+    "tube_inner_radius_rule_lines": 87,
+    "U_bend_lines": 112
+  },
+  "parameter_sha256": "d630e9327610a5fa5f3f35a21a99c85a76565dac515d06cd6e14ccb84904b959",
+  "cold_CFD_stations_m": [
+    [
+      0,
+      0.041
+    ],
+    [
+      0.11,
+      0.041
+    ],
+    [
+      0.11,
+      0.051
+    ],
+    [
+      0.37,
+      0.051
+    ],
+    [
+      0.435,
+      0.0295
+    ],
+    [
+      1.1,
+      0.0295
+    ]
+  ],
+  "differences_CAD_to_CFD": [
+    "Visual cutaway is closed circumferentially to define a connected fluid surrogate",
+    "Cold pressure pulse only; no combustion, fuel service lumen, injector blockage, structural motion, external plume, or hot density gradients",
+    "Slip adiabatic walls; no no-slip wall boundary layer or measured roughness",
+    "Both mouths pressure-release at ambient static p with ambient inflow static T; no radiation or end correction",
+    "Original inlet axis z180mm and chamber z185mm offset repaired to common z185mm",
+    "Symbolic cassette35mm region replaced by full ID82mm open sleeve; actual six-port area, reeds, lift, leakage, seat/stop/clamp blockage and two-way coupling all removed",
+    "True annular sudden expansion ID82 to ID102 at s110mm included; no artificial35mm taper",
+    "Source tail cone final ID57mm repaired to tail ID59mm",
+    "Only selected minimum-change cold profile simulated; acoustic_layout tail extension150mm assessed by A network only"
+  ],
+  "physical_CAD_mouth_normals": {
+    "inlet": [
+      -1,
+      0,
+      0
+    ],
+    "tail": [
+      1,
+      0,
+      0
+    ]
+  },
+  "full_circle_conversion": {
+    "factor": "2*pi/sin(wedge_angle_rad)",
+    "reason": "Planar5degreewedge cross-section area is .5*r^2*sin(theta); factor restores circular pi*r^2 exactly",
+    "applies_to": "all extensive volumes mass energies and mouth face fluxes; intensive pressure unchanged"
+  },
+  "raw_time_zero": "p,T,U are initialized fields; rho0=p0/(R*T0), phi0=0 exactly derived. No fabricated solver-written0rho/phi."
+}

@@ -1,0 +1,1426 @@
+{
+  "metadata": {
+    "scope": "SCREENING ONLY — NOT FOR FABRICATION OR OPERATION",
+    "review_date_KST": "2026-10-21",
+    "C1_diameters_are_packaging_assumptions": true,
+    "rpm_grid_is_not_an_allowable_operating_range": true,
+    "actual_rpm_rotor_material_fits_preload_hot_clearance_and_torque_are_unresolved": true,
+    "CFD_FEA_rotordynamics_hardware_tests_performed": false,
+    "power_input": "root conditional cycle example, compressor power 14.9 kW; no map/rpm fixed"
+  },
+  "source_urls": {
+    "S01": "https://www.nsk.com/engineering/7000ctynsulp4-apn.html",
+    "S02": "https://www.skf.com/us/products/super-precision-bearings/angular-contact-ball-bearings/productid-7000%20CD%2FHCP4A?failover=true",
+    "S03": "https://www.skf.com/binaries/pub12/Images/0901d19680495562-Super-precision-bearings-catalogue---13383_2-EN_tcm_12-129877.pdf",
+    "S04": "https://www.skf.com/us/products/rolling-bearings/principles-of-rolling-bearing-selection/bearing-selection-process/bearing-execution/selecting-internal-clearance-or-preload/selecting-preload",
+    "S05": "https://www.specialmetals.com/documents/technical-bulletins/inconel/inconel-alloy-718.pdf",
+    "S06": "https://www.gtba.co.uk/engine_designs/schreckling.php",
+    "S07": "https://www.gtba.co.uk/engine_designs/kj66.php",
+    "S08": "https://www.nsk.com/eu-en/products/data-sheets/grease-oil-air-lubrication/",
+    "S09": "https://bearingshop.co.kr/amp/product/detail.html?product_no=11040",
+    "S10": "https://bearingworks.co.kr/134/?idx=2882",
+    "S11": "https://www.iso.org/standard/54074.html",
+    "S12": "https://balancetechnology.com/resources/iso-21940-balance-tolerance-calculator/",
+    "S13": "https://www.schaeffler.com/remotemedien/media/_shared_media/08_media_library/01_publications/schaeffler_2/catalogue_1/downloads_6/sp1_de_en.pdf"
+  },
+  "assumptions": {
+    "rpm_grid": [
+      30000,
+      45000,
+      60000,
+      75000,
+      90000,
+      100000,
+      103000,
+      117000,
+      120000
+    ],
+    "stress_materials": {
+      "generic_aluminium_assumption": {
+        "density_kg_m3": 2700.0,
+        "poisson": 0.33
+      },
+      "generic_nickel_alloy_assumption": {
+        "density_kg_m3": 8200.0,
+        "poisson": 0.3
+      }
+    },
+    "C1_symbolic_shaft_diameter_mm": 16,
+    "C1_symbolic_shaft_axial_extent_mm": 405,
+    "C1_actual_bearing_positions": null,
+    "rotor_allowable_rpm": null,
+    "material_strength_allowables_MPa": null,
+    "bearing_temperature_limit_C_selected": null,
+    "hot_tip_clearance_mm_selected": null,
+    "tightening_torque_N_m_selected": null
+  },
+  "rotor_sensitivity": [
+    {
+      "rotor": "C1_compressor_envelope",
+      "rpm_screening_not_authorized": 30000,
+      "diameter_m_packaging_only": 0.14,
+      "frequency_1x_Hz": 500.0,
+      "tip_speed_m_s": 219.91148575128557,
+      "material_assumption": "generic_aluminium_assumption",
+      "rho_U2_MPa_not_allowable": 130.57486622641227,
+      "ideal_solid_disc_centre_stress_MPa_not_actual_rotor": 54.351788066744106,
+      "uniform_disc_kinetic_energy_J_per_kg": 12090.26539133447
+    },
+    {
+      "rotor": "C1_turbine_envelope",
+      "rpm_screening_not_authorized": 30000,
+      "diameter_m_packaging_only": 0.12,
+      "frequency_1x_Hz": 500.0,
+      "tip_speed_m_s": 188.4955592153876,
+      "material_assumption": "generic_nickel_alloy_assumption",
+      "rho_U2_MPa_not_allowable": 291.3507219201579,
+      "ideal_solid_disc_centre_stress_MPa_not_actual_rotor": 120.18217279206513,
+      "uniform_disc_kinetic_energy_J_per_kg": 8882.643960980424
+    },
+    {
+      "rotor": "C1_compressor_envelope",
+      "rpm_screening_not_authorized": 45000,
+      "diameter_m_packaging_only": 0.14,
+      "frequency_1x_Hz": 750.0,
+      "tip_speed_m_s": 329.8672286269283,
+      "material_assumption": "generic_aluminium_assumption",
+      "rho_U2_MPa_not_allowable": 293.7934490094275,
+      "ideal_solid_disc_centre_stress_MPa_not_actual_rotor": 122.2915231501742,
+      "uniform_disc_kinetic_energy_J_per_kg": 27203.097130502545
+    },
+    {
+      "rotor": "C1_turbine_envelope",
+      "rpm_screening_not_authorized": 45000,
+      "diameter_m_packaging_only": 0.12,
+      "frequency_1x_Hz": 750.0,
+      "tip_speed_m_s": 282.7433388230814,
+      "material_assumption": "generic_nickel_alloy_assumption",
+      "rho_U2_MPa_not_allowable": 655.5391243203552,
+      "ideal_solid_disc_centre_stress_MPa_not_actual_rotor": 270.40988878214654,
+      "uniform_disc_kinetic_energy_J_per_kg": 19985.94891220595
+    },
+    {
+      "rotor": "C1_compressor_envelope",
+      "rpm_screening_not_authorized": 60000,
+      "diameter_m_packaging_only": 0.14,
+      "frequency_1x_Hz": 1000.0,
+      "tip_speed_m_s": 439.82297150257114,
+      "material_assumption": "generic_aluminium_assumption",
+      "rho_U2_MPa_not_allowable": 522.2994649056491,
+      "ideal_solid_disc_centre_stress_MPa_not_actual_rotor": 217.40715226697642,
+      "uniform_disc_kinetic_energy_J_per_kg": 48361.06156533788
+    },
+    {
+      "rotor": "C1_turbine_envelope",
+      "rpm_screening_not_authorized": 60000,
+      "diameter_m_packaging_only": 0.12,
+      "frequency_1x_Hz": 1000.0,
+      "tip_speed_m_s": 376.9911184307752,
+      "material_assumption": "generic_nickel_alloy_assumption",
+      "rho_U2_MPa_not_allowable": 1165.4028876806317,
+      "ideal_solid_disc_centre_stress_MPa_not_actual_rotor": 480.7286911682605,
+      "uniform_disc_kinetic_energy_J_per_kg": 35530.575843921695
+    },
+    {
+      "rotor": "C1_compressor_envelope",
+      "rpm_screening_not_authorized": 75000,
+      "diameter_m_packaging_only": 0.14,
+      "frequency_1x_Hz": 1250.0,
+      "tip_speed_m_s": 549.7787143782139,
+      "material_assumption": "generic_aluminium_assumption",
+      "rho_U2_MPa_not_allowable": 816.0929139150763,
+      "ideal_solid_disc_centre_stress_MPa_not_actual_rotor": 339.6986754171506,
+      "uniform_disc_kinetic_energy_J_per_kg": 75564.15869584041
+    },
+    {
+      "rotor": "C1_turbine_envelope",
+      "rpm_screening_not_authorized": 75000,
+      "diameter_m_packaging_only": 0.12,
+      "frequency_1x_Hz": 1250.0,
+      "tip_speed_m_s": 471.23889803846896,
+      "material_assumption": "generic_nickel_alloy_assumption",
+      "rho_U2_MPa_not_allowable": 1820.9420120009863,
+      "ideal_solid_disc_centre_stress_MPa_not_actual_rotor": 751.1385799504068,
+      "uniform_disc_kinetic_energy_J_per_kg": 55516.524756127634
+    },
+    {
+      "rotor": "C1_compressor_envelope",
+      "rpm_screening_not_authorized": 90000,
+      "diameter_m_packaging_only": 0.14,
+      "frequency_1x_Hz": 1500.0,
+      "tip_speed_m_s": 659.7344572538566,
+      "material_assumption": "generic_aluminium_assumption",
+      "rho_U2_MPa_not_allowable": 1175.17379603771,
+      "ideal_solid_disc_centre_stress_MPa_not_actual_rotor": 489.1660926006968,
+      "uniform_disc_kinetic_energy_J_per_kg": 108812.38852201018
+    },
+    {
+      "rotor": "C1_turbine_envelope",
+      "rpm_screening_not_authorized": 90000,
+      "diameter_m_packaging_only": 0.12,
+      "frequency_1x_Hz": 1500.0,
+      "tip_speed_m_s": 565.4866776461628,
+      "material_assumption": "generic_nickel_alloy_assumption",
+      "rho_U2_MPa_not_allowable": 2622.156497281421,
+      "ideal_solid_disc_centre_stress_MPa_not_actual_rotor": 1081.6395551285862,
+      "uniform_disc_kinetic_energy_J_per_kg": 79943.7956488238
+    },
+    {
+      "rotor": "C1_compressor_envelope",
+      "rpm_screening_not_authorized": 100000,
+      "diameter_m_packaging_only": 0.14,
+      "frequency_1x_Hz": 1666.6666666666667,
+      "tip_speed_m_s": 733.0382858376184,
+      "material_assumption": "generic_aluminium_assumption",
+      "rho_U2_MPa_not_allowable": 1450.8318469601359,
+      "ideal_solid_disc_centre_stress_MPa_not_actual_rotor": 603.9087562971566,
+      "uniform_disc_kinetic_energy_J_per_kg": 134336.2821259385
+    },
+    {
+      "rotor": "C1_turbine_envelope",
+      "rpm_screening_not_authorized": 100000,
+      "diameter_m_packaging_only": 0.12,
+      "frequency_1x_Hz": 1666.6666666666667,
+      "tip_speed_m_s": 628.3185307179585,
+      "material_assumption": "generic_nickel_alloy_assumption",
+      "rho_U2_MPa_not_allowable": 3237.2302435573088,
+      "ideal_solid_disc_centre_stress_MPa_not_actual_rotor": 1335.3574754673898,
+      "uniform_disc_kinetic_energy_J_per_kg": 98696.04401089356
+    },
+    {
+      "rotor": "C1_compressor_envelope",
+      "rpm_screening_not_authorized": 103000,
+      "diameter_m_packaging_only": 0.14,
+      "frequency_1x_Hz": 1716.6666666666667,
+      "tip_speed_m_s": 755.029434412747,
+      "material_assumption": "generic_aluminium_assumption",
+      "rho_U2_MPa_not_allowable": 1539.187506440008,
+      "ideal_solid_disc_centre_stress_MPa_not_actual_rotor": 640.6867995556535,
+      "uniform_disc_kinetic_energy_J_per_kg": 142517.36170740816
+    },
+    {
+      "rotor": "C1_turbine_envelope",
+      "rpm_screening_not_authorized": 103000,
+      "diameter_m_packaging_only": 0.12,
+      "frequency_1x_Hz": 1716.6666666666667,
+      "tip_speed_m_s": 647.1680866394973,
+      "material_assumption": "generic_nickel_alloy_assumption",
+      "rho_U2_MPa_not_allowable": 3434.377565389949,
+      "ideal_solid_disc_centre_stress_MPa_not_actual_rotor": 1416.6807457233538,
+      "uniform_disc_kinetic_energy_J_per_kg": 104706.63309115698
+    },
+    {
+      "rotor": "C1_compressor_envelope",
+      "rpm_screening_not_authorized": 117000,
+      "diameter_m_packaging_only": 0.14,
+      "frequency_1x_Hz": 1950.0,
+      "tip_speed_m_s": 857.6547944300137,
+      "material_assumption": "generic_aluminium_assumption",
+      "rho_U2_MPa_not_allowable": 1986.0437153037306,
+      "ideal_solid_disc_centre_stress_MPa_not_actual_rotor": 826.6906964951779,
+      "uniform_disc_kinetic_energy_J_per_kg": 183892.93660219727
+    },
+    {
+      "rotor": "C1_turbine_envelope",
+      "rpm_screening_not_authorized": 117000,
+      "diameter_m_packaging_only": 0.12,
+      "frequency_1x_Hz": 1950.0,
+      "tip_speed_m_s": 735.1326809400116,
+      "material_assumption": "generic_nickel_alloy_assumption",
+      "rho_U2_MPa_not_allowable": 4431.4444804056,
+      "ideal_solid_disc_centre_stress_MPa_not_actual_rotor": 1827.9708481673104,
+      "uniform_disc_kinetic_energy_J_per_kg": 135105.01464651222
+    },
+    {
+      "rotor": "C1_compressor_envelope",
+      "rpm_screening_not_authorized": 120000,
+      "diameter_m_packaging_only": 0.14,
+      "frequency_1x_Hz": 2000.0,
+      "tip_speed_m_s": 879.6459430051423,
+      "material_assumption": "generic_aluminium_assumption",
+      "rho_U2_MPa_not_allowable": 2089.1978596225963,
+      "ideal_solid_disc_centre_stress_MPa_not_actual_rotor": 869.6286090679057,
+      "uniform_disc_kinetic_energy_J_per_kg": 193444.2462613515
+    },
+    {
+      "rotor": "C1_turbine_envelope",
+      "rpm_screening_not_authorized": 120000,
+      "diameter_m_packaging_only": 0.12,
+      "frequency_1x_Hz": 2000.0,
+      "tip_speed_m_s": 753.9822368615504,
+      "material_assumption": "generic_nickel_alloy_assumption",
+      "rho_U2_MPa_not_allowable": 4661.611550722527,
+      "ideal_solid_disc_centre_stress_MPa_not_actual_rotor": 1922.914764673042,
+      "uniform_disc_kinetic_energy_J_per_kg": 142122.30337568678
+    }
+  ],
+  "imbalance_sensitivity": [
+    {
+      "rpm_screening_not_authorized": 30000,
+      "unbalance_g_mm_assumed": 0.01,
+      "unbalance_kg_m": 1e-08,
+      "harmonic_excitation_N_not_bearing_reaction": 0.09869604401089359
+    },
+    {
+      "rpm_screening_not_authorized": 30000,
+      "unbalance_g_mm_assumed": 0.1,
+      "unbalance_kg_m": 1e-07,
+      "harmonic_excitation_N_not_bearing_reaction": 0.9869604401089359
+    },
+    {
+      "rpm_screening_not_authorized": 30000,
+      "unbalance_g_mm_assumed": 1.0,
+      "unbalance_kg_m": 1e-06,
+      "harmonic_excitation_N_not_bearing_reaction": 9.869604401089358
+    },
+    {
+      "rpm_screening_not_authorized": 30000,
+      "unbalance_g_mm_assumed": 2.0,
+      "unbalance_kg_m": 2e-06,
+      "harmonic_excitation_N_not_bearing_reaction": 19.739208802178716
+    },
+    {
+      "rpm_screening_not_authorized": 45000,
+      "unbalance_g_mm_assumed": 0.01,
+      "unbalance_kg_m": 1e-08,
+      "harmonic_excitation_N_not_bearing_reaction": 0.22206609902451055
+    },
+    {
+      "rpm_screening_not_authorized": 45000,
+      "unbalance_g_mm_assumed": 0.1,
+      "unbalance_kg_m": 1e-07,
+      "harmonic_excitation_N_not_bearing_reaction": 2.220660990245105
+    },
+    {
+      "rpm_screening_not_authorized": 45000,
+      "unbalance_g_mm_assumed": 1.0,
+      "unbalance_kg_m": 1e-06,
+      "harmonic_excitation_N_not_bearing_reaction": 22.206609902451053
+    },
+    {
+      "rpm_screening_not_authorized": 45000,
+      "unbalance_g_mm_assumed": 2.0,
+      "unbalance_kg_m": 2e-06,
+      "harmonic_excitation_N_not_bearing_reaction": 44.413219804902106
+    },
+    {
+      "rpm_screening_not_authorized": 60000,
+      "unbalance_g_mm_assumed": 0.01,
+      "unbalance_kg_m": 1e-08,
+      "harmonic_excitation_N_not_bearing_reaction": 0.39478417604357435
+    },
+    {
+      "rpm_screening_not_authorized": 60000,
+      "unbalance_g_mm_assumed": 0.1,
+      "unbalance_kg_m": 1e-07,
+      "harmonic_excitation_N_not_bearing_reaction": 3.9478417604357436
+    },
+    {
+      "rpm_screening_not_authorized": 60000,
+      "unbalance_g_mm_assumed": 1.0,
+      "unbalance_kg_m": 1e-06,
+      "harmonic_excitation_N_not_bearing_reaction": 39.47841760435743
+    },
+    {
+      "rpm_screening_not_authorized": 60000,
+      "unbalance_g_mm_assumed": 2.0,
+      "unbalance_kg_m": 2e-06,
+      "harmonic_excitation_N_not_bearing_reaction": 78.95683520871486
+    },
+    {
+      "rpm_screening_not_authorized": 75000,
+      "unbalance_g_mm_assumed": 0.01,
+      "unbalance_kg_m": 1e-08,
+      "harmonic_excitation_N_not_bearing_reaction": 0.6168502750680849
+    },
+    {
+      "rpm_screening_not_authorized": 75000,
+      "unbalance_g_mm_assumed": 0.1,
+      "unbalance_kg_m": 1e-07,
+      "harmonic_excitation_N_not_bearing_reaction": 6.168502750680848
+    },
+    {
+      "rpm_screening_not_authorized": 75000,
+      "unbalance_g_mm_assumed": 1.0,
+      "unbalance_kg_m": 1e-06,
+      "harmonic_excitation_N_not_bearing_reaction": 61.68502750680849
+    },
+    {
+      "rpm_screening_not_authorized": 75000,
+      "unbalance_g_mm_assumed": 2.0,
+      "unbalance_kg_m": 2e-06,
+      "harmonic_excitation_N_not_bearing_reaction": 123.37005501361698
+    },
+    {
+      "rpm_screening_not_authorized": 90000,
+      "unbalance_g_mm_assumed": 0.01,
+      "unbalance_kg_m": 1e-08,
+      "harmonic_excitation_N_not_bearing_reaction": 0.8882643960980422
+    },
+    {
+      "rpm_screening_not_authorized": 90000,
+      "unbalance_g_mm_assumed": 0.1,
+      "unbalance_kg_m": 1e-07,
+      "harmonic_excitation_N_not_bearing_reaction": 8.88264396098042
+    },
+    {
+      "rpm_screening_not_authorized": 90000,
+      "unbalance_g_mm_assumed": 1.0,
+      "unbalance_kg_m": 1e-06,
+      "harmonic_excitation_N_not_bearing_reaction": 88.82643960980421
+    },
+    {
+      "rpm_screening_not_authorized": 90000,
+      "unbalance_g_mm_assumed": 2.0,
+      "unbalance_kg_m": 2e-06,
+      "harmonic_excitation_N_not_bearing_reaction": 177.65287921960842
+    },
+    {
+      "rpm_screening_not_authorized": 100000,
+      "unbalance_g_mm_assumed": 0.01,
+      "unbalance_kg_m": 1e-08,
+      "harmonic_excitation_N_not_bearing_reaction": 1.0966227112321507
+    },
+    {
+      "rpm_screening_not_authorized": 100000,
+      "unbalance_g_mm_assumed": 0.1,
+      "unbalance_kg_m": 1e-07,
+      "harmonic_excitation_N_not_bearing_reaction": 10.966227112321507
+    },
+    {
+      "rpm_screening_not_authorized": 100000,
+      "unbalance_g_mm_assumed": 1.0,
+      "unbalance_kg_m": 1e-06,
+      "harmonic_excitation_N_not_bearing_reaction": 109.66227112321508
+    },
+    {
+      "rpm_screening_not_authorized": 100000,
+      "unbalance_g_mm_assumed": 2.0,
+      "unbalance_kg_m": 2e-06,
+      "harmonic_excitation_N_not_bearing_reaction": 219.32454224643016
+    },
+    {
+      "rpm_screening_not_authorized": 103000,
+      "unbalance_g_mm_assumed": 0.01,
+      "unbalance_kg_m": 1e-08,
+      "harmonic_excitation_N_not_bearing_reaction": 1.1634070343461889
+    },
+    {
+      "rpm_screening_not_authorized": 103000,
+      "unbalance_g_mm_assumed": 0.1,
+      "unbalance_kg_m": 1e-07,
+      "harmonic_excitation_N_not_bearing_reaction": 11.634070343461888
+    },
+    {
+      "rpm_screening_not_authorized": 103000,
+      "unbalance_g_mm_assumed": 1.0,
+      "unbalance_kg_m": 1e-06,
+      "harmonic_excitation_N_not_bearing_reaction": 116.34070343461889
+    },
+    {
+      "rpm_screening_not_authorized": 103000,
+      "unbalance_g_mm_assumed": 2.0,
+      "unbalance_kg_m": 2e-06,
+      "harmonic_excitation_N_not_bearing_reaction": 232.68140686923778
+    },
+    {
+      "rpm_screening_not_authorized": 117000,
+      "unbalance_g_mm_assumed": 0.01,
+      "unbalance_kg_m": 1e-08,
+      "harmonic_excitation_N_not_bearing_reaction": 1.5011668294056917
+    },
+    {
+      "rpm_screening_not_authorized": 117000,
+      "unbalance_g_mm_assumed": 0.1,
+      "unbalance_kg_m": 1e-07,
+      "harmonic_excitation_N_not_bearing_reaction": 15.011668294056916
+    },
+    {
+      "rpm_screening_not_authorized": 117000,
+      "unbalance_g_mm_assumed": 1.0,
+      "unbalance_kg_m": 1e-06,
+      "harmonic_excitation_N_not_bearing_reaction": 150.11668294056915
+    },
+    {
+      "rpm_screening_not_authorized": 117000,
+      "unbalance_g_mm_assumed": 2.0,
+      "unbalance_kg_m": 2e-06,
+      "harmonic_excitation_N_not_bearing_reaction": 300.2333658811383
+    },
+    {
+      "rpm_screening_not_authorized": 120000,
+      "unbalance_g_mm_assumed": 0.01,
+      "unbalance_kg_m": 1e-08,
+      "harmonic_excitation_N_not_bearing_reaction": 1.5791367041742974
+    },
+    {
+      "rpm_screening_not_authorized": 120000,
+      "unbalance_g_mm_assumed": 0.1,
+      "unbalance_kg_m": 1e-07,
+      "harmonic_excitation_N_not_bearing_reaction": 15.791367041742975
+    },
+    {
+      "rpm_screening_not_authorized": 120000,
+      "unbalance_g_mm_assumed": 1.0,
+      "unbalance_kg_m": 1e-06,
+      "harmonic_excitation_N_not_bearing_reaction": 157.91367041742973
+    },
+    {
+      "rpm_screening_not_authorized": 120000,
+      "unbalance_g_mm_assumed": 2.0,
+      "unbalance_kg_m": 2e-06,
+      "harmonic_excitation_N_not_bearing_reaction": 315.82734083485946
+    }
+  ],
+  "balance_grade_examples": [
+    {
+      "rpm_screening_not_authorized": 30000,
+      "G_mm_s_example_not_acceptance_grade": 1.0,
+      "rotor_mass_kg_assumed": 0.2,
+      "specific_unbalance_um": 0.31830988618379064,
+      "total_unbalance_g_mm_example_not_plane_allocation": 0.06366197723675814
+    },
+    {
+      "rpm_screening_not_authorized": 30000,
+      "G_mm_s_example_not_acceptance_grade": 1.0,
+      "rotor_mass_kg_assumed": 0.5,
+      "specific_unbalance_um": 0.31830988618379064,
+      "total_unbalance_g_mm_example_not_plane_allocation": 0.15915494309189532
+    },
+    {
+      "rpm_screening_not_authorized": 30000,
+      "G_mm_s_example_not_acceptance_grade": 2.5,
+      "rotor_mass_kg_assumed": 0.2,
+      "specific_unbalance_um": 0.7957747154594766,
+      "total_unbalance_g_mm_example_not_plane_allocation": 0.15915494309189535
+    },
+    {
+      "rpm_screening_not_authorized": 30000,
+      "G_mm_s_example_not_acceptance_grade": 2.5,
+      "rotor_mass_kg_assumed": 0.5,
+      "specific_unbalance_um": 0.7957747154594766,
+      "total_unbalance_g_mm_example_not_plane_allocation": 0.3978873577297383
+    },
+    {
+      "rpm_screening_not_authorized": 30000,
+      "G_mm_s_example_not_acceptance_grade": 6.3,
+      "rotor_mass_kg_assumed": 0.2,
+      "specific_unbalance_um": 2.0053522829578814,
+      "total_unbalance_g_mm_example_not_plane_allocation": 0.40107045659157625
+    },
+    {
+      "rpm_screening_not_authorized": 30000,
+      "G_mm_s_example_not_acceptance_grade": 6.3,
+      "rotor_mass_kg_assumed": 0.5,
+      "specific_unbalance_um": 2.0053522829578814,
+      "total_unbalance_g_mm_example_not_plane_allocation": 1.0026761414789407
+    },
+    {
+      "rpm_screening_not_authorized": 45000,
+      "G_mm_s_example_not_acceptance_grade": 1.0,
+      "rotor_mass_kg_assumed": 0.2,
+      "specific_unbalance_um": 0.2122065907891938,
+      "total_unbalance_g_mm_example_not_plane_allocation": 0.04244131815783876
+    },
+    {
+      "rpm_screening_not_authorized": 45000,
+      "G_mm_s_example_not_acceptance_grade": 1.0,
+      "rotor_mass_kg_assumed": 0.5,
+      "specific_unbalance_um": 0.2122065907891938,
+      "total_unbalance_g_mm_example_not_plane_allocation": 0.1061032953945969
+    },
+    {
+      "rpm_screening_not_authorized": 45000,
+      "G_mm_s_example_not_acceptance_grade": 2.5,
+      "rotor_mass_kg_assumed": 0.2,
+      "specific_unbalance_um": 0.5305164769729845,
+      "total_unbalance_g_mm_example_not_plane_allocation": 0.1061032953945969
+    },
+    {
+      "rpm_screening_not_authorized": 45000,
+      "G_mm_s_example_not_acceptance_grade": 2.5,
+      "rotor_mass_kg_assumed": 0.5,
+      "specific_unbalance_um": 0.5305164769729845,
+      "total_unbalance_g_mm_example_not_plane_allocation": 0.26525823848649227
+    },
+    {
+      "rpm_screening_not_authorized": 45000,
+      "G_mm_s_example_not_acceptance_grade": 6.3,
+      "rotor_mass_kg_assumed": 0.2,
+      "specific_unbalance_um": 1.336901521971921,
+      "total_unbalance_g_mm_example_not_plane_allocation": 0.2673803043943842
+    },
+    {
+      "rpm_screening_not_authorized": 45000,
+      "G_mm_s_example_not_acceptance_grade": 6.3,
+      "rotor_mass_kg_assumed": 0.5,
+      "specific_unbalance_um": 1.336901521971921,
+      "total_unbalance_g_mm_example_not_plane_allocation": 0.6684507609859605
+    },
+    {
+      "rpm_screening_not_authorized": 60000,
+      "G_mm_s_example_not_acceptance_grade": 1.0,
+      "rotor_mass_kg_assumed": 0.2,
+      "specific_unbalance_um": 0.15915494309189532,
+      "total_unbalance_g_mm_example_not_plane_allocation": 0.03183098861837907
+    },
+    {
+      "rpm_screening_not_authorized": 60000,
+      "G_mm_s_example_not_acceptance_grade": 1.0,
+      "rotor_mass_kg_assumed": 0.5,
+      "specific_unbalance_um": 0.15915494309189532,
+      "total_unbalance_g_mm_example_not_plane_allocation": 0.07957747154594766
+    },
+    {
+      "rpm_screening_not_authorized": 60000,
+      "G_mm_s_example_not_acceptance_grade": 2.5,
+      "rotor_mass_kg_assumed": 0.2,
+      "specific_unbalance_um": 0.3978873577297383,
+      "total_unbalance_g_mm_example_not_plane_allocation": 0.07957747154594767
+    },
+    {
+      "rpm_screening_not_authorized": 60000,
+      "G_mm_s_example_not_acceptance_grade": 2.5,
+      "rotor_mass_kg_assumed": 0.5,
+      "specific_unbalance_um": 0.3978873577297383,
+      "total_unbalance_g_mm_example_not_plane_allocation": 0.19894367886486916
+    },
+    {
+      "rpm_screening_not_authorized": 60000,
+      "G_mm_s_example_not_acceptance_grade": 6.3,
+      "rotor_mass_kg_assumed": 0.2,
+      "specific_unbalance_um": 1.0026761414789407,
+      "total_unbalance_g_mm_example_not_plane_allocation": 0.20053522829578813
+    },
+    {
+      "rpm_screening_not_authorized": 60000,
+      "G_mm_s_example_not_acceptance_grade": 6.3,
+      "rotor_mass_kg_assumed": 0.5,
+      "specific_unbalance_um": 1.0026761414789407,
+      "total_unbalance_g_mm_example_not_plane_allocation": 0.5013380707394703
+    },
+    {
+      "rpm_screening_not_authorized": 75000,
+      "G_mm_s_example_not_acceptance_grade": 1.0,
+      "rotor_mass_kg_assumed": 0.2,
+      "specific_unbalance_um": 0.12732395447351627,
+      "total_unbalance_g_mm_example_not_plane_allocation": 0.025464790894703253
+    },
+    {
+      "rpm_screening_not_authorized": 75000,
+      "G_mm_s_example_not_acceptance_grade": 1.0,
+      "rotor_mass_kg_assumed": 0.5,
+      "specific_unbalance_um": 0.12732395447351627,
+      "total_unbalance_g_mm_example_not_plane_allocation": 0.06366197723675814
+    },
+    {
+      "rpm_screening_not_authorized": 75000,
+      "G_mm_s_example_not_acceptance_grade": 2.5,
+      "rotor_mass_kg_assumed": 0.2,
+      "specific_unbalance_um": 0.3183098861837907,
+      "total_unbalance_g_mm_example_not_plane_allocation": 0.06366197723675814
+    },
+    {
+      "rpm_screening_not_authorized": 75000,
+      "G_mm_s_example_not_acceptance_grade": 2.5,
+      "rotor_mass_kg_assumed": 0.5,
+      "specific_unbalance_um": 0.3183098861837907,
+      "total_unbalance_g_mm_example_not_plane_allocation": 0.15915494309189535
+    },
+    {
+      "rpm_screening_not_authorized": 75000,
+      "G_mm_s_example_not_acceptance_grade": 6.3,
+      "rotor_mass_kg_assumed": 0.2,
+      "specific_unbalance_um": 0.8021409131831525,
+      "total_unbalance_g_mm_example_not_plane_allocation": 0.1604281826366305
+    },
+    {
+      "rpm_screening_not_authorized": 75000,
+      "G_mm_s_example_not_acceptance_grade": 6.3,
+      "rotor_mass_kg_assumed": 0.5,
+      "specific_unbalance_um": 0.8021409131831525,
+      "total_unbalance_g_mm_example_not_plane_allocation": 0.40107045659157625
+    },
+    {
+      "rpm_screening_not_authorized": 90000,
+      "G_mm_s_example_not_acceptance_grade": 1.0,
+      "rotor_mass_kg_assumed": 0.2,
+      "specific_unbalance_um": 0.1061032953945969,
+      "total_unbalance_g_mm_example_not_plane_allocation": 0.02122065907891938
+    },
+    {
+      "rpm_screening_not_authorized": 90000,
+      "G_mm_s_example_not_acceptance_grade": 1.0,
+      "rotor_mass_kg_assumed": 0.5,
+      "specific_unbalance_um": 0.1061032953945969,
+      "total_unbalance_g_mm_example_not_plane_allocation": 0.05305164769729845
+    },
+    {
+      "rpm_screening_not_authorized": 90000,
+      "G_mm_s_example_not_acceptance_grade": 2.5,
+      "rotor_mass_kg_assumed": 0.2,
+      "specific_unbalance_um": 0.26525823848649227,
+      "total_unbalance_g_mm_example_not_plane_allocation": 0.05305164769729845
+    },
+    {
+      "rpm_screening_not_authorized": 90000,
+      "G_mm_s_example_not_acceptance_grade": 2.5,
+      "rotor_mass_kg_assumed": 0.5,
+      "specific_unbalance_um": 0.26525823848649227,
+      "total_unbalance_g_mm_example_not_plane_allocation": 0.13262911924324614
+    },
+    {
+      "rpm_screening_not_authorized": 90000,
+      "G_mm_s_example_not_acceptance_grade": 6.3,
+      "rotor_mass_kg_assumed": 0.2,
+      "specific_unbalance_um": 0.6684507609859605,
+      "total_unbalance_g_mm_example_not_plane_allocation": 0.1336901521971921
+    },
+    {
+      "rpm_screening_not_authorized": 90000,
+      "G_mm_s_example_not_acceptance_grade": 6.3,
+      "rotor_mass_kg_assumed": 0.5,
+      "specific_unbalance_um": 0.6684507609859605,
+      "total_unbalance_g_mm_example_not_plane_allocation": 0.33422538049298023
+    },
+    {
+      "rpm_screening_not_authorized": 100000,
+      "G_mm_s_example_not_acceptance_grade": 1.0,
+      "rotor_mass_kg_assumed": 0.2,
+      "specific_unbalance_um": 0.0954929658551372,
+      "total_unbalance_g_mm_example_not_plane_allocation": 0.01909859317102744
+    },
+    {
+      "rpm_screening_not_authorized": 100000,
+      "G_mm_s_example_not_acceptance_grade": 1.0,
+      "rotor_mass_kg_assumed": 0.5,
+      "specific_unbalance_um": 0.0954929658551372,
+      "total_unbalance_g_mm_example_not_plane_allocation": 0.0477464829275686
+    },
+    {
+      "rpm_screening_not_authorized": 100000,
+      "G_mm_s_example_not_acceptance_grade": 2.5,
+      "rotor_mass_kg_assumed": 0.2,
+      "specific_unbalance_um": 0.238732414637843,
+      "total_unbalance_g_mm_example_not_plane_allocation": 0.047746482927568605
+    },
+    {
+      "rpm_screening_not_authorized": 100000,
+      "G_mm_s_example_not_acceptance_grade": 2.5,
+      "rotor_mass_kg_assumed": 0.5,
+      "specific_unbalance_um": 0.238732414637843,
+      "total_unbalance_g_mm_example_not_plane_allocation": 0.1193662073189215
+    },
+    {
+      "rpm_screening_not_authorized": 100000,
+      "G_mm_s_example_not_acceptance_grade": 6.3,
+      "rotor_mass_kg_assumed": 0.2,
+      "specific_unbalance_um": 0.6016056848873644,
+      "total_unbalance_g_mm_example_not_plane_allocation": 0.12032113697747289
+    },
+    {
+      "rpm_screening_not_authorized": 100000,
+      "G_mm_s_example_not_acceptance_grade": 6.3,
+      "rotor_mass_kg_assumed": 0.5,
+      "specific_unbalance_um": 0.6016056848873644,
+      "total_unbalance_g_mm_example_not_plane_allocation": 0.3008028424436822
+    },
+    {
+      "rpm_screening_not_authorized": 103000,
+      "G_mm_s_example_not_acceptance_grade": 1.0,
+      "rotor_mass_kg_assumed": 0.2,
+      "specific_unbalance_um": 0.09271161733508466,
+      "total_unbalance_g_mm_example_not_plane_allocation": 0.01854232346701693
+    },
+    {
+      "rpm_screening_not_authorized": 103000,
+      "G_mm_s_example_not_acceptance_grade": 1.0,
+      "rotor_mass_kg_assumed": 0.5,
+      "specific_unbalance_um": 0.09271161733508466,
+      "total_unbalance_g_mm_example_not_plane_allocation": 0.04635580866754233
+    },
+    {
+      "rpm_screening_not_authorized": 103000,
+      "G_mm_s_example_not_acceptance_grade": 2.5,
+      "rotor_mass_kg_assumed": 0.2,
+      "specific_unbalance_um": 0.23177904333771165,
+      "total_unbalance_g_mm_example_not_plane_allocation": 0.04635580866754233
+    },
+    {
+      "rpm_screening_not_authorized": 103000,
+      "G_mm_s_example_not_acceptance_grade": 2.5,
+      "rotor_mass_kg_assumed": 0.5,
+      "specific_unbalance_um": 0.23177904333771165,
+      "total_unbalance_g_mm_example_not_plane_allocation": 0.11588952166885583
+    },
+    {
+      "rpm_screening_not_authorized": 103000,
+      "G_mm_s_example_not_acceptance_grade": 6.3,
+      "rotor_mass_kg_assumed": 0.2,
+      "specific_unbalance_um": 0.5840831892110333,
+      "total_unbalance_g_mm_example_not_plane_allocation": 0.11681663784220667
+    },
+    {
+      "rpm_screening_not_authorized": 103000,
+      "G_mm_s_example_not_acceptance_grade": 6.3,
+      "rotor_mass_kg_assumed": 0.5,
+      "specific_unbalance_um": 0.5840831892110333,
+      "total_unbalance_g_mm_example_not_plane_allocation": 0.29204159460551665
+    },
+    {
+      "rpm_screening_not_authorized": 117000,
+      "G_mm_s_example_not_acceptance_grade": 1.0,
+      "rotor_mass_kg_assumed": 0.2,
+      "specific_unbalance_um": 0.08161791953430529,
+      "total_unbalance_g_mm_example_not_plane_allocation": 0.016323583906861058
+    },
+    {
+      "rpm_screening_not_authorized": 117000,
+      "G_mm_s_example_not_acceptance_grade": 1.0,
+      "rotor_mass_kg_assumed": 0.5,
+      "specific_unbalance_um": 0.08161791953430529,
+      "total_unbalance_g_mm_example_not_plane_allocation": 0.040808959767152646
+    },
+    {
+      "rpm_screening_not_authorized": 117000,
+      "G_mm_s_example_not_acceptance_grade": 2.5,
+      "rotor_mass_kg_assumed": 0.2,
+      "specific_unbalance_um": 0.20404479883576326,
+      "total_unbalance_g_mm_example_not_plane_allocation": 0.04080895976715265
+    },
+    {
+      "rpm_screening_not_authorized": 117000,
+      "G_mm_s_example_not_acceptance_grade": 2.5,
+      "rotor_mass_kg_assumed": 0.5,
+      "specific_unbalance_um": 0.20404479883576326,
+      "total_unbalance_g_mm_example_not_plane_allocation": 0.10202239941788163
+    },
+    {
+      "rpm_screening_not_authorized": 117000,
+      "G_mm_s_example_not_acceptance_grade": 6.3,
+      "rotor_mass_kg_assumed": 0.2,
+      "specific_unbalance_um": 0.5141928930661234,
+      "total_unbalance_g_mm_example_not_plane_allocation": 0.10283857861322467
+    },
+    {
+      "rpm_screening_not_authorized": 117000,
+      "G_mm_s_example_not_acceptance_grade": 6.3,
+      "rotor_mass_kg_assumed": 0.5,
+      "specific_unbalance_um": 0.5141928930661234,
+      "total_unbalance_g_mm_example_not_plane_allocation": 0.2570964465330617
+    },
+    {
+      "rpm_screening_not_authorized": 120000,
+      "G_mm_s_example_not_acceptance_grade": 1.0,
+      "rotor_mass_kg_assumed": 0.2,
+      "specific_unbalance_um": 0.07957747154594766,
+      "total_unbalance_g_mm_example_not_plane_allocation": 0.015915494309189534
+    },
+    {
+      "rpm_screening_not_authorized": 120000,
+      "G_mm_s_example_not_acceptance_grade": 1.0,
+      "rotor_mass_kg_assumed": 0.5,
+      "specific_unbalance_um": 0.07957747154594766,
+      "total_unbalance_g_mm_example_not_plane_allocation": 0.03978873577297383
+    },
+    {
+      "rpm_screening_not_authorized": 120000,
+      "G_mm_s_example_not_acceptance_grade": 2.5,
+      "rotor_mass_kg_assumed": 0.2,
+      "specific_unbalance_um": 0.19894367886486916,
+      "total_unbalance_g_mm_example_not_plane_allocation": 0.039788735772973836
+    },
+    {
+      "rpm_screening_not_authorized": 120000,
+      "G_mm_s_example_not_acceptance_grade": 2.5,
+      "rotor_mass_kg_assumed": 0.5,
+      "specific_unbalance_um": 0.19894367886486916,
+      "total_unbalance_g_mm_example_not_plane_allocation": 0.09947183943243458
+    },
+    {
+      "rpm_screening_not_authorized": 120000,
+      "G_mm_s_example_not_acceptance_grade": 6.3,
+      "rotor_mass_kg_assumed": 0.2,
+      "specific_unbalance_um": 0.5013380707394703,
+      "total_unbalance_g_mm_example_not_plane_allocation": 0.10026761414789406
+    },
+    {
+      "rpm_screening_not_authorized": 120000,
+      "G_mm_s_example_not_acceptance_grade": 6.3,
+      "rotor_mass_kg_assumed": 0.5,
+      "specific_unbalance_um": 0.5013380707394703,
+      "total_unbalance_g_mm_example_not_plane_allocation": 0.25066903536973517
+    }
+  ],
+  "shaft_torque_sensitivity": [
+    {
+      "rpm_screening_not_authorized": 30000,
+      "compressor_power_W_conditional_cycle_example": 14900,
+      "torque_N_m_without_startup_or_bearing_losses": 4.742817304138481,
+      "solid_shaft_diameter_m_assumed": 0.008,
+      "ideal_torsional_surface_shear_MPa_without_bending_not_strength_approval": 47.17767613346352
+    },
+    {
+      "rpm_screening_not_authorized": 30000,
+      "compressor_power_W_conditional_cycle_example": 14900,
+      "torque_N_m_without_startup_or_bearing_losses": 4.742817304138481,
+      "solid_shaft_diameter_m_assumed": 0.01,
+      "ideal_torsional_surface_shear_MPa_without_bending_not_strength_approval": 24.15497018033332
+    },
+    {
+      "rpm_screening_not_authorized": 30000,
+      "compressor_power_W_conditional_cycle_example": 14900,
+      "torque_N_m_without_startup_or_bearing_losses": 4.742817304138481,
+      "solid_shaft_diameter_m_assumed": 0.016,
+      "ideal_torsional_surface_shear_MPa_without_bending_not_strength_approval": 5.89720951668294
+    },
+    {
+      "rpm_screening_not_authorized": 45000,
+      "compressor_power_W_conditional_cycle_example": 14900,
+      "torque_N_m_without_startup_or_bearing_losses": 3.1618782027589876,
+      "solid_shaft_diameter_m_assumed": 0.008,
+      "ideal_torsional_surface_shear_MPa_without_bending_not_strength_approval": 31.451784088975685
+    },
+    {
+      "rpm_screening_not_authorized": 45000,
+      "compressor_power_W_conditional_cycle_example": 14900,
+      "torque_N_m_without_startup_or_bearing_losses": 3.1618782027589876,
+      "solid_shaft_diameter_m_assumed": 0.01,
+      "ideal_torsional_surface_shear_MPa_without_bending_not_strength_approval": 16.103313453555547
+    },
+    {
+      "rpm_screening_not_authorized": 45000,
+      "compressor_power_W_conditional_cycle_example": 14900,
+      "torque_N_m_without_startup_or_bearing_losses": 3.1618782027589876,
+      "solid_shaft_diameter_m_assumed": 0.016,
+      "ideal_torsional_surface_shear_MPa_without_bending_not_strength_approval": 3.9314730111219607
+    },
+    {
+      "rpm_screening_not_authorized": 60000,
+      "compressor_power_W_conditional_cycle_example": 14900,
+      "torque_N_m_without_startup_or_bearing_losses": 2.3714086520692406,
+      "solid_shaft_diameter_m_assumed": 0.008,
+      "ideal_torsional_surface_shear_MPa_without_bending_not_strength_approval": 23.58883806673176
+    },
+    {
+      "rpm_screening_not_authorized": 60000,
+      "compressor_power_W_conditional_cycle_example": 14900,
+      "torque_N_m_without_startup_or_bearing_losses": 2.3714086520692406,
+      "solid_shaft_diameter_m_assumed": 0.01,
+      "ideal_torsional_surface_shear_MPa_without_bending_not_strength_approval": 12.07748509016666
+    },
+    {
+      "rpm_screening_not_authorized": 60000,
+      "compressor_power_W_conditional_cycle_example": 14900,
+      "torque_N_m_without_startup_or_bearing_losses": 2.3714086520692406,
+      "solid_shaft_diameter_m_assumed": 0.016,
+      "ideal_torsional_surface_shear_MPa_without_bending_not_strength_approval": 2.94860475834147
+    },
+    {
+      "rpm_screening_not_authorized": 75000,
+      "compressor_power_W_conditional_cycle_example": 14900,
+      "torque_N_m_without_startup_or_bearing_losses": 1.8971269216553925,
+      "solid_shaft_diameter_m_assumed": 0.008,
+      "ideal_torsional_surface_shear_MPa_without_bending_not_strength_approval": 18.871070453385414
+    },
+    {
+      "rpm_screening_not_authorized": 75000,
+      "compressor_power_W_conditional_cycle_example": 14900,
+      "torque_N_m_without_startup_or_bearing_losses": 1.8971269216553925,
+      "solid_shaft_diameter_m_assumed": 0.01,
+      "ideal_torsional_surface_shear_MPa_without_bending_not_strength_approval": 9.66198807213333
+    },
+    {
+      "rpm_screening_not_authorized": 75000,
+      "compressor_power_W_conditional_cycle_example": 14900,
+      "torque_N_m_without_startup_or_bearing_losses": 1.8971269216553925,
+      "solid_shaft_diameter_m_assumed": 0.016,
+      "ideal_torsional_surface_shear_MPa_without_bending_not_strength_approval": 2.3588838066731768
+    },
+    {
+      "rpm_screening_not_authorized": 90000,
+      "compressor_power_W_conditional_cycle_example": 14900,
+      "torque_N_m_without_startup_or_bearing_losses": 1.5809391013794938,
+      "solid_shaft_diameter_m_assumed": 0.008,
+      "ideal_torsional_surface_shear_MPa_without_bending_not_strength_approval": 15.725892044487843
+    },
+    {
+      "rpm_screening_not_authorized": 90000,
+      "compressor_power_W_conditional_cycle_example": 14900,
+      "torque_N_m_without_startup_or_bearing_losses": 1.5809391013794938,
+      "solid_shaft_diameter_m_assumed": 0.01,
+      "ideal_torsional_surface_shear_MPa_without_bending_not_strength_approval": 8.051656726777773
+    },
+    {
+      "rpm_screening_not_authorized": 90000,
+      "compressor_power_W_conditional_cycle_example": 14900,
+      "torque_N_m_without_startup_or_bearing_losses": 1.5809391013794938,
+      "solid_shaft_diameter_m_assumed": 0.016,
+      "ideal_torsional_surface_shear_MPa_without_bending_not_strength_approval": 1.9657365055609803
+    },
+    {
+      "rpm_screening_not_authorized": 100000,
+      "compressor_power_W_conditional_cycle_example": 14900,
+      "torque_N_m_without_startup_or_bearing_losses": 1.4228451912415445,
+      "solid_shaft_diameter_m_assumed": 0.008,
+      "ideal_torsional_surface_shear_MPa_without_bending_not_strength_approval": 14.153302840039059
+    },
+    {
+      "rpm_screening_not_authorized": 100000,
+      "compressor_power_W_conditional_cycle_example": 14900,
+      "torque_N_m_without_startup_or_bearing_losses": 1.4228451912415445,
+      "solid_shaft_diameter_m_assumed": 0.01,
+      "ideal_torsional_surface_shear_MPa_without_bending_not_strength_approval": 7.246491054099997
+    },
+    {
+      "rpm_screening_not_authorized": 100000,
+      "compressor_power_W_conditional_cycle_example": 14900,
+      "torque_N_m_without_startup_or_bearing_losses": 1.4228451912415445,
+      "solid_shaft_diameter_m_assumed": 0.016,
+      "ideal_torsional_surface_shear_MPa_without_bending_not_strength_approval": 1.7691628550048824
+    },
+    {
+      "rpm_screening_not_authorized": 103000,
+      "compressor_power_W_conditional_cycle_example": 14900,
+      "torque_N_m_without_startup_or_bearing_losses": 1.3814030982927614,
+      "solid_shaft_diameter_m_assumed": 0.008,
+      "ideal_torsional_surface_shear_MPa_without_bending_not_strength_approval": 13.74107071848452
+    },
+    {
+      "rpm_screening_not_authorized": 103000,
+      "compressor_power_W_conditional_cycle_example": 14900,
+      "torque_N_m_without_startup_or_bearing_losses": 1.3814030982927614,
+      "solid_shaft_diameter_m_assumed": 0.01,
+      "ideal_torsional_surface_shear_MPa_without_bending_not_strength_approval": 7.035428207864074
+    },
+    {
+      "rpm_screening_not_authorized": 103000,
+      "compressor_power_W_conditional_cycle_example": 14900,
+      "torque_N_m_without_startup_or_bearing_losses": 1.3814030982927614,
+      "solid_shaft_diameter_m_assumed": 0.016,
+      "ideal_torsional_surface_shear_MPa_without_bending_not_strength_approval": 1.717633839810565
+    },
+    {
+      "rpm_screening_not_authorized": 117000,
+      "compressor_power_W_conditional_cycle_example": 14900,
+      "torque_N_m_without_startup_or_bearing_losses": 1.216107001061149,
+      "solid_shaft_diameter_m_assumed": 0.008,
+      "ideal_torsional_surface_shear_MPa_without_bending_not_strength_approval": 12.096840034221417
+    },
+    {
+      "rpm_screening_not_authorized": 117000,
+      "compressor_power_W_conditional_cycle_example": 14900,
+      "torque_N_m_without_startup_or_bearing_losses": 1.216107001061149,
+      "solid_shaft_diameter_m_assumed": 0.01,
+      "ideal_torsional_surface_shear_MPa_without_bending_not_strength_approval": 6.1935820975213645
+    },
+    {
+      "rpm_screening_not_authorized": 117000,
+      "compressor_power_W_conditional_cycle_example": 14900,
+      "torque_N_m_without_startup_or_bearing_losses": 1.216107001061149,
+      "solid_shaft_diameter_m_assumed": 0.016,
+      "ideal_torsional_surface_shear_MPa_without_bending_not_strength_approval": 1.5121050042776771
+    },
+    {
+      "rpm_screening_not_authorized": 120000,
+      "compressor_power_W_conditional_cycle_example": 14900,
+      "torque_N_m_without_startup_or_bearing_losses": 1.1857043260346203,
+      "solid_shaft_diameter_m_assumed": 0.008,
+      "ideal_torsional_surface_shear_MPa_without_bending_not_strength_approval": 11.79441903336588
+    },
+    {
+      "rpm_screening_not_authorized": 120000,
+      "compressor_power_W_conditional_cycle_example": 14900,
+      "torque_N_m_without_startup_or_bearing_losses": 1.1857043260346203,
+      "solid_shaft_diameter_m_assumed": 0.01,
+      "ideal_torsional_surface_shear_MPa_without_bending_not_strength_approval": 6.03874254508333
+    },
+    {
+      "rpm_screening_not_authorized": 120000,
+      "compressor_power_W_conditional_cycle_example": 14900,
+      "torque_N_m_without_startup_or_bearing_losses": 1.1857043260346203,
+      "solid_shaft_diameter_m_assumed": 0.016,
+      "ideal_torsional_surface_shear_MPa_without_bending_not_strength_approval": 1.474302379170735
+    }
+  ],
+  "thermal_growth": [
+    {
+      "dimension": "compressor_radius",
+      "initial_dimension_m_assumed": 0.07,
+      "mean_alpha_per_K_assumed": 2.3e-05,
+      "metal_delta_T_K_assumed": 100,
+      "material_assumption": "generic_aluminium_assumption",
+      "linear_growth_mm_without_gradients_or_centrifugal_growth": 0.16100000000000003,
+      "provenance": "assumed_scalar_sensitivity_not_material_certificate"
+    },
+    {
+      "dimension": "compressor_radius",
+      "initial_dimension_m_assumed": 0.07,
+      "mean_alpha_per_K_assumed": 2.3e-05,
+      "metal_delta_T_K_assumed": 200,
+      "material_assumption": "generic_aluminium_assumption",
+      "linear_growth_mm_without_gradients_or_centrifugal_growth": 0.32200000000000006,
+      "provenance": "assumed_scalar_sensitivity_not_material_certificate"
+    },
+    {
+      "dimension": "turbine_radius",
+      "initial_dimension_m_assumed": 0.06,
+      "mean_alpha_per_K_assumed": 1.3e-05,
+      "metal_delta_T_K_assumed": 400,
+      "material_assumption": "generic_nickel_alloy_assumption",
+      "linear_growth_mm_without_gradients_or_centrifugal_growth": 0.312,
+      "provenance": "assumed_scalar_sensitivity_not_material_certificate"
+    },
+    {
+      "dimension": "turbine_radius",
+      "initial_dimension_m_assumed": 0.06,
+      "mean_alpha_per_K_assumed": 1.3e-05,
+      "metal_delta_T_K_assumed": 600,
+      "material_assumption": "generic_nickel_alloy_assumption",
+      "linear_growth_mm_without_gradients_or_centrifugal_growth": 0.46799999999999997,
+      "provenance": "assumed_scalar_sensitivity_not_material_certificate"
+    },
+    {
+      "dimension": "turbine_radius",
+      "initial_dimension_m_assumed": 0.06,
+      "mean_alpha_per_K_assumed": 1.3e-05,
+      "metal_delta_T_K_assumed": 800,
+      "material_assumption": "generic_nickel_alloy_assumption",
+      "linear_growth_mm_without_gradients_or_centrifugal_growth": 0.624,
+      "provenance": "assumed_scalar_sensitivity_not_material_certificate"
+    },
+    {
+      "dimension": "shaft_length",
+      "initial_dimension_m_assumed": 0.3,
+      "mean_alpha_per_K_assumed": 1.2e-05,
+      "metal_delta_T_K_assumed": 100,
+      "material_assumption": "generic_steel_assumption",
+      "linear_growth_mm_without_gradients_or_centrifugal_growth": 0.36,
+      "provenance": "assumed_scalar_sensitivity_not_material_certificate"
+    },
+    {
+      "dimension": "shaft_length",
+      "initial_dimension_m_assumed": 0.3,
+      "mean_alpha_per_K_assumed": 1.2e-05,
+      "metal_delta_T_K_assumed": 300,
+      "material_assumption": "generic_steel_assumption",
+      "linear_growth_mm_without_gradients_or_centrifugal_growth": 1.08,
+      "provenance": "assumed_scalar_sensitivity_not_material_certificate"
+    },
+    {
+      "dimension": "bearing_housing_length",
+      "initial_dimension_m_assumed": 0.3,
+      "mean_alpha_per_K_assumed": 2.3e-05,
+      "metal_delta_T_K_assumed": 50,
+      "material_assumption": "generic_aluminium_assumption",
+      "linear_growth_mm_without_gradients_or_centrifugal_growth": 0.345,
+      "provenance": "assumed_scalar_sensitivity_not_material_certificate"
+    },
+    {
+      "dimension": "bearing_housing_length",
+      "initial_dimension_m_assumed": 0.3,
+      "mean_alpha_per_K_assumed": 2.3e-05,
+      "metal_delta_T_K_assumed": 150,
+      "material_assumption": "generic_aluminium_assumption",
+      "linear_growth_mm_without_gradients_or_centrifugal_growth": 1.035,
+      "provenance": "assumed_scalar_sensitivity_not_material_certificate"
+    },
+    {
+      "dimension": "source_IN718_turbine_radius_example",
+      "initial_dimension_m_assumed": 0.06,
+      "mean_alpha_per_K_assumed": 1.5101999999999999e-05,
+      "metal_delta_T_K_assumed": 627.7777777777778,
+      "material_assumption": "Special_Metals_IN718_Table5_sample_condition_only",
+      "linear_growth_mm_without_gradients_or_centrifugal_growth": 0.568842,
+      "provenance": "S05_Table5_70F_to1200F_CTE_source_radius_assumed_not_specification"
+    }
+  ],
+  "thermal_gap_change_examples": [
+    {
+      "rotor_radius_m_assumed": 0.06,
+      "shroud_bore_radius_m_assumed": 0.0605,
+      "rotor_mean_alpha_per_K_assumed": 1.3e-05,
+      "shroud_mean_alpha_per_K_assumed": 1.7e-05,
+      "rotor_metal_delta_T_K_assumed": 600,
+      "shroud_metal_delta_T_K_assumed": 50,
+      "rotor_radius_growth_mm": 0.46799999999999997,
+      "shroud_radius_growth_mm": 0.051425,
+      "change_in_radial_gap_mm_thermal_only": -0.416575,
+      "cold_gap_mm_required_from_design_not_selected": null
+    },
+    {
+      "rotor_radius_m_assumed": 0.06,
+      "shroud_bore_radius_m_assumed": 0.0605,
+      "rotor_mean_alpha_per_K_assumed": 1.3e-05,
+      "shroud_mean_alpha_per_K_assumed": 1.7e-05,
+      "rotor_metal_delta_T_K_assumed": 600,
+      "shroud_metal_delta_T_K_assumed": 200,
+      "rotor_radius_growth_mm": 0.46799999999999997,
+      "shroud_radius_growth_mm": 0.2057,
+      "change_in_radial_gap_mm_thermal_only": -0.26230000000000003,
+      "cold_gap_mm_required_from_design_not_selected": null
+    },
+    {
+      "rotor_radius_m_assumed": 0.06,
+      "shroud_bore_radius_m_assumed": 0.0605,
+      "rotor_mean_alpha_per_K_assumed": 1.3e-05,
+      "shroud_mean_alpha_per_K_assumed": 1.7e-05,
+      "rotor_metal_delta_T_K_assumed": 600,
+      "shroud_metal_delta_T_K_assumed": 600,
+      "rotor_radius_growth_mm": 0.46799999999999997,
+      "shroud_radius_growth_mm": 0.6171,
+      "change_in_radial_gap_mm_thermal_only": 0.14909999999999998,
+      "cold_gap_mm_required_from_design_not_selected": null
+    }
+  ],
+  "axial_differential_growth": [
+    {
+      "length_m_assumed": 0.3,
+      "shaft_metal_delta_T_K_assumed": 100,
+      "housing_metal_delta_T_K_assumed": 50,
+      "shaft_growth_mm": 0.36,
+      "housing_growth_mm": 0.345,
+      "shaft_minus_housing_growth_mm": 0.014999999999999986
+    },
+    {
+      "length_m_assumed": 0.3,
+      "shaft_metal_delta_T_K_assumed": 300,
+      "housing_metal_delta_T_K_assumed": 50,
+      "shaft_growth_mm": 1.08,
+      "housing_growth_mm": 0.345,
+      "shaft_minus_housing_growth_mm": 0.735
+    },
+    {
+      "length_m_assumed": 0.3,
+      "shaft_metal_delta_T_K_assumed": 100,
+      "housing_metal_delta_T_K_assumed": 150,
+      "shaft_growth_mm": 0.36,
+      "housing_growth_mm": 1.035,
+      "shaft_minus_housing_growth_mm": -0.6749999999999999
+    }
+  ],
+  "pressure_force_scale": [
+    {
+      "disc_diameter_m_assumed": 0.14,
+      "full_projected_area_m2_not_effective_pressure_area": 0.015393804002589988,
+      "uniform_delta_p_Pa_assumed": 50000,
+      "delta_p_A_N_not_actual_net_axial_load": 769.6902001294994
+    },
+    {
+      "disc_diameter_m_assumed": 0.14,
+      "full_projected_area_m2_not_effective_pressure_area": 0.015393804002589988,
+      "uniform_delta_p_Pa_assumed": 100000,
+      "delta_p_A_N_not_actual_net_axial_load": 1539.3804002589989
+    },
+    {
+      "disc_diameter_m_assumed": 0.14,
+      "full_projected_area_m2_not_effective_pressure_area": 0.015393804002589988,
+      "uniform_delta_p_Pa_assumed": 200000,
+      "delta_p_A_N_not_actual_net_axial_load": 3078.7608005179977
+    }
+  ],
+  "bare_shaft_critical_speed_sensitivity": [
+    {
+      "shaft_diameter_m_assumed": 0.008,
+      "bearing_span_m_assumed": 0.1,
+      "E_Pa_assumed": 200000000000.0,
+      "rho_kg_m3_assumed": 7850.0,
+      "bare_uniform_beam_first_bending_Hz": 1585.7329195035613,
+      "bare_uniform_beam_sync_critical_rpm_NOT_actual_rotor": 95143.97517021369
+    },
+    {
+      "shaft_diameter_m_assumed": 0.008,
+      "bearing_span_m_assumed": 0.2,
+      "E_Pa_assumed": 200000000000.0,
+      "rho_kg_m3_assumed": 7850.0,
+      "bare_uniform_beam_first_bending_Hz": 396.43322987589033,
+      "bare_uniform_beam_sync_critical_rpm_NOT_actual_rotor": 23785.99379255342
+    },
+    {
+      "shaft_diameter_m_assumed": 0.008,
+      "bearing_span_m_assumed": 0.3,
+      "E_Pa_assumed": 200000000000.0,
+      "rho_kg_m3_assumed": 7850.0,
+      "bare_uniform_beam_first_bending_Hz": 176.19254661150688,
+      "bare_uniform_beam_sync_critical_rpm_NOT_actual_rotor": 10571.552796690414
+    },
+    {
+      "shaft_diameter_m_assumed": 0.008,
+      "bearing_span_m_assumed": 0.405,
+      "E_Pa_assumed": 200000000000.0,
+      "rho_kg_m3_assumed": 7850.0,
+      "bare_uniform_beam_first_bending_Hz": 96.67629443704077,
+      "bare_uniform_beam_sync_critical_rpm_NOT_actual_rotor": 5800.577666222446
+    },
+    {
+      "shaft_diameter_m_assumed": 0.01,
+      "bearing_span_m_assumed": 0.1,
+      "E_Pa_assumed": 200000000000.0,
+      "rho_kg_m3_assumed": 7850.0,
+      "bare_uniform_beam_first_bending_Hz": 1982.1661493794516,
+      "bare_uniform_beam_sync_critical_rpm_NOT_actual_rotor": 118929.96896276709
+    },
+    {
+      "shaft_diameter_m_assumed": 0.01,
+      "bearing_span_m_assumed": 0.2,
+      "E_Pa_assumed": 200000000000.0,
+      "rho_kg_m3_assumed": 7850.0,
+      "bare_uniform_beam_first_bending_Hz": 495.5415373448629,
+      "bare_uniform_beam_sync_critical_rpm_NOT_actual_rotor": 29732.492240691772
+    },
+    {
+      "shaft_diameter_m_assumed": 0.01,
+      "bearing_span_m_assumed": 0.3,
+      "E_Pa_assumed": 200000000000.0,
+      "rho_kg_m3_assumed": 7850.0,
+      "bare_uniform_beam_first_bending_Hz": 220.24068326438353,
+      "bare_uniform_beam_sync_critical_rpm_NOT_actual_rotor": 13214.440995863013
+    },
+    {
+      "shaft_diameter_m_assumed": 0.01,
+      "bearing_span_m_assumed": 0.405,
+      "E_Pa_assumed": 200000000000.0,
+      "rho_kg_m3_assumed": 7850.0,
+      "bare_uniform_beam_first_bending_Hz": 120.84536804630095,
+      "bare_uniform_beam_sync_critical_rpm_NOT_actual_rotor": 7250.7220827780575
+    },
+    {
+      "shaft_diameter_m_assumed": 0.016,
+      "bearing_span_m_assumed": 0.1,
+      "E_Pa_assumed": 200000000000.0,
+      "rho_kg_m3_assumed": 7850.0,
+      "bare_uniform_beam_first_bending_Hz": 3171.4658390071227,
+      "bare_uniform_beam_sync_critical_rpm_NOT_actual_rotor": 190287.95034042737
+    },
+    {
+      "shaft_diameter_m_assumed": 0.016,
+      "bearing_span_m_assumed": 0.2,
+      "E_Pa_assumed": 200000000000.0,
+      "rho_kg_m3_assumed": 7850.0,
+      "bare_uniform_beam_first_bending_Hz": 792.8664597517807,
+      "bare_uniform_beam_sync_critical_rpm_NOT_actual_rotor": 47571.98758510684
+    },
+    {
+      "shaft_diameter_m_assumed": 0.016,
+      "bearing_span_m_assumed": 0.3,
+      "E_Pa_assumed": 200000000000.0,
+      "rho_kg_m3_assumed": 7850.0,
+      "bare_uniform_beam_first_bending_Hz": 352.38509322301377,
+      "bare_uniform_beam_sync_critical_rpm_NOT_actual_rotor": 21143.105593380827
+    },
+    {
+      "shaft_diameter_m_assumed": 0.016,
+      "bearing_span_m_assumed": 0.405,
+      "E_Pa_assumed": 200000000000.0,
+      "rho_kg_m3_assumed": 7850.0,
+      "bare_uniform_beam_first_bending_Hz": 193.35258887408153,
+      "bare_uniform_beam_sync_critical_rpm_NOT_actual_rotor": 11601.155332444892
+    }
+  ],
+  "bearing_catalogue_comparison": [
+    {
+      "manufacturer": "NSK",
+      "designation": "7000CTYNSULP4",
+      "source_id": "S01",
+      "bore_mm": 10,
+      "OD_mm": 26,
+      "width_mm": 8,
+      "contact_angle_deg": 15,
+      "basic_dynamic_C_N": 6700,
+      "basic_static_C0_N": 2490,
+      "catalogue_grease_rpm_NOT_engine_approval": 63000,
+      "catalogue_oil_air_rpm_NOT_engine_approval": 80000,
+      "load_value_is_not_continuous_allowed_load": true,
+      "preload_selected_N": null,
+      "selection_status": "comparison_only_full_arrangement_thermal_and_lubrication_TBD"
+    },
+    {
+      "manufacturer": "SKF",
+      "designation": "7000 CD/HCP4A",
+      "source_id": "S02",
+      "bore_mm": 10,
+      "OD_mm": 26,
+      "width_mm": 8,
+      "contact_angle_deg": 15,
+      "basic_dynamic_C_N": 4359.25718295529,
+      "basic_static_C0_N": 1659.1866624921663,
+      "catalogue_grease_rpm_NOT_engine_approval": 90000,
+      "catalogue_oil_air_rpm_NOT_engine_approval": 140000,
+      "load_value_is_not_continuous_allowed_load": true,
+      "preload_selected_N": null,
+      "selection_status": "comparison_only_rounded_imperial_loads_converted_hybrid_open_unlubricated_not_universally_matched"
+    }
+  ],
+  "bearing_speed_correction_examples": [
+    {
+      "manufacturer": "SKF",
+      "series": "70_D",
+      "arrangement_example_not_selected": "DB_two_rigidly_preloaded_matched_bearings",
+      "preload_class_example_not_selected": "A",
+      "source_speed_factor": 0.81,
+      "catalogue_grease_rpm_times_factor_example": 72900.0,
+      "catalogue_oil_air_rpm_times_factor_example": 113400.00000000001,
+      "catalogue_full_conditions_still_required": true
+    },
+    {
+      "manufacturer": "SKF",
+      "series": "70_D",
+      "arrangement_example_not_selected": "DB_two_rigidly_preloaded_matched_bearings",
+      "preload_class_example_not_selected": "B",
+      "source_speed_factor": 0.75,
+      "catalogue_grease_rpm_times_factor_example": 67500.0,
+      "catalogue_oil_air_rpm_times_factor_example": 105000.0,
+      "catalogue_full_conditions_still_required": true
+    },
+    {
+      "manufacturer": "SKF",
+      "series": "70_D",
+      "arrangement_example_not_selected": "DB_two_rigidly_preloaded_matched_bearings",
+      "preload_class_example_not_selected": "C",
+      "source_speed_factor": 0.65,
+      "catalogue_grease_rpm_times_factor_example": 58500.0,
+      "catalogue_oil_air_rpm_times_factor_example": 91000.0,
+      "catalogue_full_conditions_still_required": true
+    },
+    {
+      "manufacturer": "SKF",
+      "series": "70_D",
+      "arrangement_example_not_selected": "DB_two_rigidly_preloaded_matched_bearings",
+      "preload_class_example_not_selected": "D",
+      "source_speed_factor": 0.4,
+      "catalogue_grease_rpm_times_factor_example": 36000.0,
+      "catalogue_oil_air_rpm_times_factor_example": 56000.0,
+      "catalogue_full_conditions_still_required": true
+    }
+  ],
+  "sourced_material_reference": {
+    "IN718_annealed_density_lb_in3": 0.296,
+    "IN718_annealed_density_kg_m3_converted": 8193.251794220125,
+    "IN718_mean_CTE_from70F_to1200F_per_F": 8.39e-06,
+    "IN718_mean_CTE_from70F_to1200F_per_K_converted": 1.5101999999999999e-05,
+    "IN718_reference_not_fabrication_specification": true,
+    "source_id": "S05"
+  },
+  "catalogue_price_reference_not_purchase_quote": {
+    "source_id": "S09",
+    "currency": "KRW",
+    "display_price": 22280,
+    "product_title_lists": [
+      "7000CTYNSULP4",
+      "7000A5TYNSULP4"
+    ],
+    "exact_option_price_verified": false,
+    "VAT_status": "unverified",
+    "shipping_KRW": null,
+    "quantity_or_set_definition": "unverified",
+    "bearing_count_selected": null,
+    "may_be_counted_as_approved_engine_BOM": false
+  },
+  "requirements_assessment": {
+    "directly_fabricated_compressor_C1": "unproven_no_released_aero_structural_material_or_test_package",
+    "purchase_compressor_alternative_meets_user_DIY_fan": false,
+    "50_manwon_all_in": "unproven_missing_machining_balance_material_lube_and_test_quotes",
+    "600_second_continuous_operation": "unproven_no_hot_thermal_life_test",
+    "cart_30kg_15m_s": "rotor_review_cannot_establish_net_thrust_or_total_mass"
+  }
+}

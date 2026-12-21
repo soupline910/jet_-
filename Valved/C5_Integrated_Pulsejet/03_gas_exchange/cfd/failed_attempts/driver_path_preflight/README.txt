@@ -1,0 +1,2 @@
+Preflight driver used cases parent1(cfd) instead of parent2(03_gas_exchange) for initialization script. All8 initialize exited2 before solver. Meshes andexitcodespreserved. Fixeddriver; nofieldorphysicsresultfromthisattempt.
+The initial driver captured initializer stderr in memory but did not write it; that stderr is unavailable. No solver was launched. Exitcodes andmeshes are original. No replacement stderr hasbeen fabricated.

@@ -1,0 +1,444 @@
+{
+  "schema": "C6-independent-thermal-coupons-v1",
+  "utc": "2026-10-23T15:46:01.765701+00:00",
+  "contract_sha256": "114d855c260c1c86c6ccd1f48b2a4d43a571599c891ac5f4d95583f4d69299fa",
+  "code_sha256": "f447abb01405b31e98344b44951daded6143ac15b3fb1e19bb23da22a303a937",
+  "cases": [
+    {
+      "case_id": "C6_conduction_n16",
+      "kind": "conduction",
+      "n_axial": 16,
+      "four_statuses": {
+        "execution": "COMPLETED",
+        "numerical": "PASS",
+        "model_applicability": "APPLICABLE",
+        "experimental_validation": "NOT_APPLICABLE"
+      },
+      "qoi": {
+        "temperature_max_error_K": 0.0,
+        "temperature_nonzero_scale_K": 100.0,
+        "temperature_relative": 0.0,
+        "heat_flux_exact_W_m2": [
+          -30000.0,
+          0.0,
+          0.0
+        ],
+        "heat_flux_vector_max_component_error_W_m2": 2.946763e-09,
+        "heat_flux_relative": 9.822543333333334e-14,
+        "n_nodal_temperature_outputs": 68,
+        "n_expected_nodes": 68,
+        "n_integration_flux_outputs": 128,
+        "temperature_gate": "PASS",
+        "heat_flux_gate": "PASS"
+      },
+      "mesh_checks": {
+        "input_node_ids_match_contract": true,
+        "input_node_coordinates_match_contract": true,
+        "input_connectivity_match_contract": true,
+        "native_frd_node_ids_match_input": true,
+        "native_frd_connectivity_match_input": true,
+        "native_frd_coordinate_max_difference_m": 1.3877787807814457e-17,
+        "minimum_recomputed_gauss_Jacobian_m3": 7.812499999999977e-10,
+        "deck_hash_matches_mesh_contract": true,
+        "deck_hash_matches_execution": true
+      },
+      "provenance": {
+        "model.inp": {
+          "path": "Turbojet/C6_Verification/geometry/structure/coupon_attempts/syntax_nset_wrap/C6_conduction_n16/model.inp",
+          "bytes": 3183,
+          "sha256": "639631c2660da184659afeb23a1b83cf683fb3e78a5a6e3bb9ab9ba2f62aa92a"
+        },
+        "model.dat": {
+          "path": "Turbojet/C6_Verification/geometry/structure/coupon_attempts/syntax_nset_wrap/C6_conduction_n16/model.dat",
+          "bytes": 9126,
+          "sha256": "39e40133facb17fdc6a51ce2eaafb1e2e0f8646cb7dcb2d6789d857fbf308d1a"
+        },
+        "model.frd": {
+          "path": "Turbojet/C6_Verification/geometry/structure/coupon_attempts/syntax_nset_wrap/C6_conduction_n16/model.frd",
+          "bytes": 11872,
+          "sha256": "4dd669fff34c02c9066254b5e7d813996341f6b83c86058af38e1a3ddf68e450"
+        },
+        "mesh_contract.json": {
+          "path": "Turbojet/C6_Verification/geometry/structure/coupon_attempts/syntax_nset_wrap/C6_conduction_n16/mesh_contract.json",
+          "bytes": 6189,
+          "sha256": "9bfb641e3d21edca1b26c0693ee01de32e7c333f7263e5ea0217e361555795c9"
+        },
+        "execution.json": {
+          "path": "Turbojet/C6_Verification/geometry/structure/coupon_attempts/syntax_nset_wrap/C6_conduction_n16/execution.json",
+          "bytes": 1011,
+          "sha256": "a2a2bb49687206b43032fd35f2dfe2e6d574844a77042502d08ea222e93f7557"
+        },
+        "native.log": {
+          "path": "Turbojet/C6_Verification/geometry/structure/coupon_attempts/syntax_nset_wrap/C6_conduction_n16/native.log",
+          "bytes": 3323,
+          "sha256": "ae237947cfa0b340b2548e89db9e1406dc77959113972b07bd0714bf7255bf6d"
+        }
+      },
+      "limits": "Synthetic constant-property mathematical fixture; no engine hot load, weld, contact, rotor stability, material allowable or lifetime validation. Exact linear field is roundoff/print-precision dominated; no GCI claim."
+    },
+    {
+      "case_id": "C6_conduction_n4",
+      "kind": "conduction",
+      "n_axial": 4,
+      "four_statuses": {
+        "execution": "COMPLETED",
+        "numerical": "PASS",
+        "model_applicability": "APPLICABLE",
+        "experimental_validation": "NOT_APPLICABLE"
+      },
+      "qoi": {
+        "temperature_max_error_K": 0.0,
+        "temperature_nonzero_scale_K": 100.0,
+        "temperature_relative": 0.0,
+        "heat_flux_exact_W_m2": [
+          -30000.0,
+          0.0,
+          0.0
+        ],
+        "heat_flux_vector_max_component_error_W_m2": 2.619345e-09,
+        "heat_flux_relative": 8.73115e-14,
+        "n_nodal_temperature_outputs": 20,
+        "n_expected_nodes": 20,
+        "n_integration_flux_outputs": 32,
+        "temperature_gate": "PASS",
+        "heat_flux_gate": "PASS"
+      },
+      "mesh_checks": {
+        "input_node_ids_match_contract": true,
+        "input_node_coordinates_match_contract": true,
+        "input_connectivity_match_contract": true,
+        "native_frd_node_ids_match_input": true,
+        "native_frd_connectivity_match_input": true,
+        "native_frd_coordinate_max_difference_m": 1.3877787807814457e-17,
+        "minimum_recomputed_gauss_Jacobian_m3": 3.1250000000000023e-09,
+        "deck_hash_matches_mesh_contract": true,
+        "deck_hash_matches_execution": true
+      },
+      "provenance": {
+        "model.inp": {
+          "path": "Turbojet/C6_Verification/geometry/structure/coupon_attempts/syntax_nset_wrap/C6_conduction_n4/model.inp",
+          "bytes": 1196,
+          "sha256": "7f1aaea411134dc52bdb9dd32080be594302991a5c475c5bfa20a43c5153394e"
+        },
+        "model.dat": {
+          "path": "Turbojet/C6_Verification/geometry/structure/coupon_attempts/syntax_nset_wrap/C6_conduction_n4/model.dat",
+          "bytes": 2454,
+          "sha256": "6a5f3653a0b7aa161fa88f1af008d2f5d32684356f3dcb6dd0caa8dd59277a28"
+        },
+        "model.frd": {
+          "path": "Turbojet/C6_Verification/geometry/structure/coupon_attempts/syntax_nset_wrap/C6_conduction_n4/model.frd",
+          "bytes": 4468,
+          "sha256": "22833f20847f01c7096133d158eb80bf1dbf5ca98d44eaa1684362630c3b3eeb"
+        },
+        "mesh_contract.json": {
+          "path": "Turbojet/C6_Verification/geometry/structure/coupon_attempts/syntax_nset_wrap/C6_conduction_n4/mesh_contract.json",
+          "bytes": 1846,
+          "sha256": "2c0562989ce24debd67f55d9cee37845fc7d7da6d25d9ee5d305ff0b3f77263a"
+        },
+        "execution.json": {
+          "path": "Turbojet/C6_Verification/geometry/structure/coupon_attempts/syntax_nset_wrap/C6_conduction_n4/execution.json",
+          "bytes": 1010,
+          "sha256": "e86d4d593a3cec01602fcee7b09d2b2f397fc6c9131e4315e1fa7a0e5e1bcfe7"
+        },
+        "native.log": {
+          "path": "Turbojet/C6_Verification/geometry/structure/coupon_attempts/syntax_nset_wrap/C6_conduction_n4/native.log",
+          "bytes": 3320,
+          "sha256": "43195f93897ef1ecd1c4c55c7a31f5432b6425e7c6288e32d826974149fa09a5"
+        }
+      },
+      "limits": "Synthetic constant-property mathematical fixture; no engine hot load, weld, contact, rotor stability, material allowable or lifetime validation. Exact linear field is roundoff/print-precision dominated; no GCI claim."
+    },
+    {
+      "case_id": "C6_conduction_n8",
+      "kind": "conduction",
+      "n_axial": 8,
+      "four_statuses": {
+        "execution": "COMPLETED",
+        "numerical": "PASS",
+        "model_applicability": "APPLICABLE",
+        "experimental_validation": "NOT_APPLICABLE"
+      },
+      "qoi": {
+        "temperature_max_error_K": 0.0,
+        "temperature_nonzero_scale_K": 100.0,
+        "temperature_relative": 0.0,
+        "heat_flux_exact_W_m2": [
+          -30000.0,
+          0.0,
+          0.0
+        ],
+        "heat_flux_vector_max_component_error_W_m2": 3.710738e-09,
+        "heat_flux_relative": 1.2369126666666667e-13,
+        "n_nodal_temperature_outputs": 36,
+        "n_expected_nodes": 36,
+        "n_integration_flux_outputs": 64,
+        "temperature_gate": "PASS",
+        "heat_flux_gate": "PASS"
+      },
+      "mesh_checks": {
+        "input_node_ids_match_contract": true,
+        "input_node_coordinates_match_contract": true,
+        "input_connectivity_match_contract": true,
+        "native_frd_node_ids_match_input": true,
+        "native_frd_connectivity_match_input": true,
+        "native_frd_coordinate_max_difference_m": 1.3877787807814457e-17,
+        "minimum_recomputed_gauss_Jacobian_m3": 1.5624999999999983e-09,
+        "deck_hash_matches_mesh_contract": true,
+        "deck_hash_matches_execution": true
+      },
+      "provenance": {
+        "model.inp": {
+          "path": "Turbojet/C6_Verification/geometry/structure/coupon_attempts/syntax_nset_wrap/C6_conduction_n8/model.inp",
+          "bytes": 1852,
+          "sha256": "8ab913023e6b7b5447cc4098c2132f948e4bed13769a2f7df4c602acb2b4624c"
+        },
+        "model.dat": {
+          "path": "Turbojet/C6_Verification/geometry/structure/coupon_attempts/syntax_nset_wrap/C6_conduction_n8/model.dat",
+          "bytes": 4678,
+          "sha256": "09c98eca32422401683b0b8e7e6edc08105a4f0500531afc3ad80d4319202db1"
+        },
+        "model.frd": {
+          "path": "Turbojet/C6_Verification/geometry/structure/coupon_attempts/syntax_nset_wrap/C6_conduction_n8/model.frd",
+          "bytes": 6936,
+          "sha256": "42fc917fc58036b07667c0b8236766b104edd5df48126e9fcfbdefb90d241674"
+        },
+        "mesh_contract.json": {
+          "path": "Turbojet/C6_Verification/geometry/structure/coupon_attempts/syntax_nset_wrap/C6_conduction_n8/mesh_contract.json",
+          "bytes": 3318,
+          "sha256": "f5e008c9d9c1334baa135da12c704bf0eb91acf281347317f2f94fa6f052276f"
+        },
+        "execution.json": {
+          "path": "Turbojet/C6_Verification/geometry/structure/coupon_attempts/syntax_nset_wrap/C6_conduction_n8/execution.json",
+          "bytes": 1009,
+          "sha256": "2faf71b1e572e3053df5436df5a859ba0fd1bb7ea0b1136151566ea1fc1de023"
+        },
+        "native.log": {
+          "path": "Turbojet/C6_Verification/geometry/structure/coupon_attempts/syntax_nset_wrap/C6_conduction_n8/native.log",
+          "bytes": 3323,
+          "sha256": "5baaae25296a4ef45d1cc65293d736496b5db85cff8749ebfc6d4914b8f8828d"
+        }
+      },
+      "limits": "Synthetic constant-property mathematical fixture; no engine hot load, weld, contact, rotor stability, material allowable or lifetime validation. Exact linear field is roundoff/print-precision dominated; no GCI claim."
+    },
+    {
+      "case_id": "C6_expansion_n16",
+      "kind": "expansion",
+      "n_axial": 16,
+      "four_statuses": {
+        "execution": "COMPLETED",
+        "numerical": "PASS",
+        "model_applicability": "APPLICABLE",
+        "experimental_validation": "NOT_APPLICABLE"
+      },
+      "qoi": {
+        "deltaT_K": 100.0,
+        "alpha_K_inv": 1.2e-05,
+        "E_Pa": 200000000000.0,
+        "tip_axial_expansion_exact_m": 0.00012000000000000002,
+        "displacement_vector_max_component_error_m": 1.3552527156068805e-20,
+        "displacement_relative": 1.1293772630057336e-16,
+        "stress_max_component_abs_Pa": 3.275125e-05,
+        "stress_nonzero_scale_Pa": 240000000.0,
+        "stress_relative": 1.3646354166666667e-13,
+        "n_nodal_displacement_outputs": 68,
+        "n_expected_nodes": 68,
+        "n_integration_stress_outputs": 128,
+        "displacement_gate": "PASS",
+        "stress_gate": "PASS"
+      },
+      "mesh_checks": {
+        "input_node_ids_match_contract": true,
+        "input_node_coordinates_match_contract": true,
+        "input_connectivity_match_contract": true,
+        "native_frd_node_ids_match_input": true,
+        "native_frd_connectivity_match_input": true,
+        "native_frd_coordinate_max_difference_m": 1.3877787807814457e-17,
+        "minimum_recomputed_gauss_Jacobian_m3": 7.812499999999977e-10,
+        "deck_hash_matches_mesh_contract": true,
+        "deck_hash_matches_execution": true
+      },
+      "provenance": {
+        "model.inp": {
+          "path": "Turbojet/C6_Verification/geometry/structure/coupon_attempts/syntax_nset_wrap/C6_expansion_n16/model.inp",
+          "bytes": 3270,
+          "sha256": "faa3d446b6e59b4148558a6ea4521269d0dbe1673e1ca591c37610add297c527"
+        },
+        "model.dat": {
+          "path": "Turbojet/C6_Verification/geometry/structure/coupon_attempts/syntax_nset_wrap/C6_expansion_n16/model.dat",
+          "bytes": 16433,
+          "sha256": "c34ed02b0617e5b619e9b359b715728f831579fa10d1955ad134e16ea8b6e266"
+        },
+        "model.frd": {
+          "path": "Turbojet/C6_Verification/geometry/structure/coupon_attempts/syntax_nset_wrap/C6_expansion_n16/model.frd",
+          "bytes": 18099,
+          "sha256": "2f72c97acb294eaaa11ee74a909525a37d006b9283404bccd0641f648579bdc6"
+        },
+        "mesh_contract.json": {
+          "path": "Turbojet/C6_Verification/geometry/structure/coupon_attempts/syntax_nset_wrap/C6_expansion_n16/mesh_contract.json",
+          "bytes": 6188,
+          "sha256": "ef54ae6b16c7cd7406b7f14713e8ad53c95e1dc79b75e959a958d1977d9008ac"
+        },
+        "execution.json": {
+          "path": "Turbojet/C6_Verification/geometry/structure/coupon_attempts/syntax_nset_wrap/C6_expansion_n16/execution.json",
+          "bytes": 1010,
+          "sha256": "a5feb7cec7b9e2b3dbf7cdc5e156a2efed65a1701c0e5574dd6cf193d2037aaf"
+        },
+        "native.log": {
+          "path": "Turbojet/C6_Verification/geometry/structure/coupon_attempts/syntax_nset_wrap/C6_expansion_n16/native.log",
+          "bytes": 2598,
+          "sha256": "68646fcd6eb722c3ca938f944e76c7e8e4707385d9365ef80bbd18d97f21933c"
+        }
+      },
+      "limits": "Synthetic constant-property mathematical fixture; no engine hot load, weld, contact, rotor stability, material allowable or lifetime validation. Exact linear field is roundoff/print-precision dominated; no GCI claim."
+    },
+    {
+      "case_id": "C6_expansion_n4",
+      "kind": "expansion",
+      "n_axial": 4,
+      "four_statuses": {
+        "execution": "COMPLETED",
+        "numerical": "PASS",
+        "model_applicability": "APPLICABLE",
+        "experimental_validation": "NOT_APPLICABLE"
+      },
+      "qoi": {
+        "deltaT_K": 100.0,
+        "alpha_K_inv": 1.2e-05,
+        "E_Pa": 200000000000.0,
+        "tip_axial_expansion_exact_m": 0.00012000000000000002,
+        "displacement_vector_max_component_error_m": 1.3552527156068805e-20,
+        "displacement_relative": 1.1293772630057336e-16,
+        "stress_max_component_abs_Pa": 0.0002225116,
+        "stress_nonzero_scale_Pa": 240000000.0,
+        "stress_relative": 9.271316666666667e-13,
+        "n_nodal_displacement_outputs": 20,
+        "n_expected_nodes": 20,
+        "n_integration_stress_outputs": 32,
+        "displacement_gate": "PASS",
+        "stress_gate": "PASS"
+      },
+      "mesh_checks": {
+        "input_node_ids_match_contract": true,
+        "input_node_coordinates_match_contract": true,
+        "input_connectivity_match_contract": true,
+        "native_frd_node_ids_match_input": true,
+        "native_frd_connectivity_match_input": true,
+        "native_frd_coordinate_max_difference_m": 1.3877787807814457e-17,
+        "minimum_recomputed_gauss_Jacobian_m3": 3.1250000000000023e-09,
+        "deck_hash_matches_mesh_contract": true,
+        "deck_hash_matches_execution": true
+      },
+      "provenance": {
+        "model.inp": {
+          "path": "Turbojet/C6_Verification/geometry/structure/coupon_attempts/syntax_nset_wrap/C6_expansion_n4/model.inp",
+          "bytes": 1283,
+          "sha256": "9d59bcfa87ebbdcdfbefa8082c433935ca1082b71032f98d99e580fb5c8952bc"
+        },
+        "model.dat": {
+          "path": "Turbojet/C6_Verification/geometry/structure/coupon_attempts/syntax_nset_wrap/C6_expansion_n4/model.dat",
+          "bytes": 4385,
+          "sha256": "39bdb6e6c089157df2dcd922fa7491033e9054f594196f4182a27e439eedc077"
+        },
+        "model.frd": {
+          "path": "Turbojet/C6_Verification/geometry/structure/coupon_attempts/syntax_nset_wrap/C6_expansion_n4/model.frd",
+          "bytes": 6567,
+          "sha256": "a17511beed216532d07586a37f42ce38b4113c5db00449800462059004ad6812"
+        },
+        "mesh_contract.json": {
+          "path": "Turbojet/C6_Verification/geometry/structure/coupon_attempts/syntax_nset_wrap/C6_expansion_n4/mesh_contract.json",
+          "bytes": 1845,
+          "sha256": "a47f973342bb928d387272240fd3d7befde7b57a2ec144a91f591a131324783c"
+        },
+        "execution.json": {
+          "path": "Turbojet/C6_Verification/geometry/structure/coupon_attempts/syntax_nset_wrap/C6_expansion_n4/execution.json",
+          "bytes": 1007,
+          "sha256": "0ff98e096eee2f5c1d9c3cab94ce7346987af0351d0bc09b84d2632605f19189"
+        },
+        "native.log": {
+          "path": "Turbojet/C6_Verification/geometry/structure/coupon_attempts/syntax_nset_wrap/C6_expansion_n4/native.log",
+          "bytes": 2596,
+          "sha256": "5e07c33f7df833631bd88327fce21a5de05a82d4da090e98b6a6ed2f5af06cb9"
+        }
+      },
+      "limits": "Synthetic constant-property mathematical fixture; no engine hot load, weld, contact, rotor stability, material allowable or lifetime validation. Exact linear field is roundoff/print-precision dominated; no GCI claim."
+    },
+    {
+      "case_id": "C6_expansion_n8",
+      "kind": "expansion",
+      "n_axial": 8,
+      "four_statuses": {
+        "execution": "COMPLETED",
+        "numerical": "PASS",
+        "model_applicability": "APPLICABLE",
+        "experimental_validation": "NOT_APPLICABLE"
+      },
+      "qoi": {
+        "deltaT_K": 100.0,
+        "alpha_K_inv": 1.2e-05,
+        "E_Pa": 200000000000.0,
+        "tip_axial_expansion_exact_m": 0.00012000000000000002,
+        "displacement_vector_max_component_error_m": 1.3552527156068805e-20,
+        "displacement_relative": 1.1293772630057336e-16,
+        "stress_max_component_abs_Pa": 4.983994e-05,
+        "stress_nonzero_scale_Pa": 240000000.0,
+        "stress_relative": 2.0766641666666666e-13,
+        "n_nodal_displacement_outputs": 36,
+        "n_expected_nodes": 36,
+        "n_integration_stress_outputs": 64,
+        "displacement_gate": "PASS",
+        "stress_gate": "PASS"
+      },
+      "mesh_checks": {
+        "input_node_ids_match_contract": true,
+        "input_node_coordinates_match_contract": true,
+        "input_connectivity_match_contract": true,
+        "native_frd_node_ids_match_input": true,
+        "native_frd_connectivity_match_input": true,
+        "native_frd_coordinate_max_difference_m": 1.3877787807814457e-17,
+        "minimum_recomputed_gauss_Jacobian_m3": 1.5624999999999983e-09,
+        "deck_hash_matches_mesh_contract": true,
+        "deck_hash_matches_execution": true
+      },
+      "provenance": {
+        "model.inp": {
+          "path": "Turbojet/C6_Verification/geometry/structure/coupon_attempts/syntax_nset_wrap/C6_expansion_n8/model.inp",
+          "bytes": 1939,
+          "sha256": "9111c1e8e1274ed77eae93913ac8ac0f816ca2560469781b77b62ba9ea469a81"
+        },
+        "model.dat": {
+          "path": "Turbojet/C6_Verification/geometry/structure/coupon_attempts/syntax_nset_wrap/C6_expansion_n8/model.dat",
+          "bytes": 8401,
+          "sha256": "d8634bc655b0820627aa346686e9abbfc9caf32d76c6516317b37fea677c61bc"
+        },
+        "model.frd": {
+          "path": "Turbojet/C6_Verification/geometry/structure/coupon_attempts/syntax_nset_wrap/C6_expansion_n8/model.frd",
+          "bytes": 10411,
+          "sha256": "f24d2f911aef7b1661c380f111f07e7d93f15d315f3930caa518f9b391549af1"
+        },
+        "mesh_contract.json": {
+          "path": "Turbojet/C6_Verification/geometry/structure/coupon_attempts/syntax_nset_wrap/C6_expansion_n8/mesh_contract.json",
+          "bytes": 3317,
+          "sha256": "eff3d730987a88e217ea921a94146b5fe2d9b47f406d3a4807c22ee2337301fa"
+        },
+        "execution.json": {
+          "path": "Turbojet/C6_Verification/geometry/structure/coupon_attempts/syntax_nset_wrap/C6_expansion_n8/execution.json",
+          "bytes": 1008,
+          "sha256": "bcd4f9a26ef053f8c91994213eecc67a9ec177e800fdf98895d595b4ce4b059a"
+        },
+        "native.log": {
+          "path": "Turbojet/C6_Verification/geometry/structure/coupon_attempts/syntax_nset_wrap/C6_expansion_n8/native.log",
+          "bytes": 2596,
+          "sha256": "6110abb74a77bdff65e042af02c4614dc93842e24df22712f4f891fecf538d2d"
+        }
+      },
+      "limits": "Synthetic constant-property mathematical fixture; no engine hot load, weld, contact, rotor stability, material allowable or lifetime validation. Exact linear field is roundoff/print-precision dominated; no GCI claim."
+    }
+  ],
+  "four_statuses": {
+    "execution": "COMPLETED",
+    "numerical": "PASS",
+    "model_applicability": "APPLICABLE",
+    "experimental_validation": "NOT_APPLICABLE"
+  },
+  "setup_attempts": "Prior loader-path and overlength NSET-line setup failures remain in producer coupon_attempts; these are separate from mathematical physics verification."
+}

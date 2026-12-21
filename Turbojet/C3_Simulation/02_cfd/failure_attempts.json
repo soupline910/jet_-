@@ -1,0 +1,16 @@
+{
+  "function_objects_failure": {
+    "reproduction_case": "failed_reproductions/functionObjects_sha1",
+    "command": "bash failed_reproductions/functionObjects_sha1/run_failure_repro.sh",
+    "actual_exit_code": 1,
+    "failure": "IOstream sha1 before first SIMPLE iteration; successful cases exclude runtime functionObjects and parse raw ASCII fields instead"
+  },
+  "refinement_case": "cases/C1_downstream_D102/80x24",
+  "refinement_attempts": [
+    {"log":"log.attempt01_uniformInitial", "initial":"uniform p118000 Pa, T970 K, U(150 0 0) m/s", "pressure_relaxation":0.3,"density_relaxation":0.3,"U_and_h_relaxation":0.5,"transonic":false,"outcome":"diverged, GAMG floating point exception"},
+    {"log":"log.attempt02_mappedInitial", "initial":"mapFields -sourceTime 2500 -consistent from successful 40x12", "pressure_relaxation":0.3,"density_relaxation":0.3,"U_and_h_relaxation":0.5,"transonic":false,"outcome":"diverged, GAMG floating point exception"},
+    {"log":"log.attempt03_reducedRelaxation", "initial":"same mapped fields", "pressure_relaxation":0.1,"density_relaxation":0.1,"U_and_h_relaxation":0.2,"transonic":false,"outcome":"diverged, GAMG floating point exception"},
+    {"log":"log.rhoSimpleFoam", "initial":"same mapped fields (retained in case/0)", "pressure_relaxation":0.1,"density_relaxation":0.1,"U_and_h_relaxation":0.2,"transonic":true,"outcome":"diverged, negative initial temperature fatal error"}
+  ],
+  "interpretation":"Numerical setup failure, excluded from valid grid study. Not physical engine instability. rhoCentralFoam source inspected but no completed rhoCentralFoam run is claimed."
+}

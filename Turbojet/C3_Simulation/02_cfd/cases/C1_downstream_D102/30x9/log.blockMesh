@@ -1,0 +1,83 @@
+/*---------------------------------------------------------------------------*\
+| =========                 |                                                 |
+| \\      /  F ield         | OpenFOAM: The Open Source CFD Toolbox           |
+|  \\    /   O peration     | Version:                                        |
+|   \\  /    A nd           | Website:  www.openfoam.com                      |
+|    \\/     M anipulation  |                                                 |
+\*---------------------------------------------------------------------------*/
+Build  : OPENFOAM=1912 patch=200626
+Arch   : "LSB;label=32;scalar=64"
+Exec   : blockMesh -case /workspace/rocket-planer/Turbojet/C3_Simulation/02_cfd/cases/C1_downstream_D102/30x9
+Date   : Oct 21 2026
+Time   : 00:30:22
+Host   : 2a2d1d4c4f85
+PID    : 5444
+I/O    : uncollated
+Case   : /workspace/rocket-planer/Turbojet/C3_Simulation/02_cfd/cases/C1_downstream_D102/30x9
+nProcs : 1
+trapFpe: Floating point exception trapping enabled (FOAM_SIGFPE).
+fileModificationChecking : Monitoring run-time modified files using timeStampMaster (fileModificationSkew 10)
+allowSystemOperations : Allowing user-supplied system call operations
+
+// * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * //
+Create time
+
+Creating block mesh from "system/blockMeshDict"
+--> FOAM IOWarning :
+    Found [v1012] 'convertToMeters' entry instead of 'scale' in dictionary "/workspace/rocket-planer/Turbojet/C3_Simulation/02_cfd/cases/C1_downstream_D102/30x9/system/blockMeshDict" 
+
+    This keyword is deemed to be 108 months old.
+
+Creating block edges
+No non-planar block faces defined
+Creating topology blocks
+Creating topology patches
+
+Creating block mesh topology
+
+Check topology
+
+	Basic statistics
+		Number of internal faces : 0
+		Number of boundary faces : 6
+		Number of defined boundary faces : 6
+		Number of undefined boundary faces : 0
+	Checking patch -> block consistency
+
+Creating block offsets
+Creating merge list...
+Deleting polyMesh directory "constant/polyMesh"
+
+Creating polyMesh from blockMesh
+Creating patches
+Creating cells
+Creating points with scale 1
+    Block 0 cell size :
+        i : 0.0033 .. 0.0033
+        j : 0.006998245614 .. 0.006998245614
+        k : 0 .. 0
+
+
+There are no merge patch pairs
+
+Writing polyMesh with 0 cellZones
+----------------
+Mesh Information
+----------------
+  boundingBox: (0.551 0 -0.0027473326768) (0.65 0.062924263514 0.0027473326768)
+  nPoints: 589
+  nCells: 270
+  nFaces: 1089
+  nInternalFaces: 501
+----------------
+Patches
+----------------
+  patch 0 (start: 501 size: 9) name: inlet
+  patch 1 (start: 510 size: 9) name: outlet
+  patch 2 (start: 519 size: 30) name: wall
+  patch 3 (start: 549 size: 270) name: wedgeLow
+  patch 4 (start: 819 size: 270) name: wedgeHigh
+  patch 5 (start: 1089 size: 0) name: axis
+
+End
+

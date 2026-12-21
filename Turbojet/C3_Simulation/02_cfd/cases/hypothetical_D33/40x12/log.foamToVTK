@@ -1,0 +1,41 @@
+/*---------------------------------------------------------------------------*\
+| =========                 |                                                 |
+| \\      /  F ield         | OpenFOAM: The Open Source CFD Toolbox           |
+|  \\    /   O peration     | Version:                                        |
+|   \\  /    A nd           | Website:  www.openfoam.com                      |
+|    \\/     M anipulation  |                                                 |
+\*---------------------------------------------------------------------------*/
+Build  : OPENFOAM=1912 patch=200626
+Arch   : "LSB;label=32;scalar=64"
+Exec   : foamToVTK -case /workspace/work/turbojet_c3/02_cfd/cases/hypothetical_D33/40x12 -latestTime -fields (p T U rho)
+Date   : Oct 21 2026
+Time   : 00:17:19
+Host   : 2a2d1d4c4f85
+PID    : 3689
+I/O    : uncollated
+Case   : /workspace/work/turbojet_c3/02_cfd/cases/hypothetical_D33/40x12
+nProcs : 1
+trapFpe: Floating point exception trapping enabled (FOAM_SIGFPE).
+fileModificationChecking : Monitoring run-time modified files using timeStampMaster (fileModificationSkew 10)
+allowSystemOperations : Allowing user-supplied system call operations
+
+// * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * //
+Create time
+
+Initial memory 173112 kB
+Create mesh for time = 2500
+
+VTK mesh topology: 0.01 s, 173376 kB
+Time: 2500
+    volScalar    : T p rho
+    volVector    : U
+    Internal  : "VTK/40x12_2500/internal.vtu"
+    Boundary  : "VTK/40x12_2500/boundary/inlet.vtp"
+    Boundary  : "VTK/40x12_2500/boundary/outlet.vtp"
+    Boundary  : "VTK/40x12_2500/boundary/wall.vtp"
+    Boundary  : "VTK/40x12_2500/boundary/wedgeLow.vtp"
+    Boundary  : "VTK/40x12_2500/boundary/wedgeHigh.vtp"
+Wrote in 0.01 s, 174404 kB
+
+End: 0.02 s, 174404 kB (peak)
+

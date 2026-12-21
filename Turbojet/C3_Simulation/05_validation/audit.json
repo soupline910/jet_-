@@ -1,0 +1,3214 @@
+{
+  "schema_version": 1,
+  "audit_utc": "2026-10-21T00:31:10.052401+00:00",
+  "scope": "Independent limited-solver verification and original-requirement scope audit; not full-engine validation",
+  "original_requirements_verdict": "UNPROVEN",
+  "baseline": {
+    "assumed_cart": {
+      "mass_kg": 30.0,
+      "speed_m_s": 15.0,
+      "hold_s": 600.0,
+      "Crr": 0.02,
+      "CdA_m2": 0.3,
+      "rho_kg_m3": 1.225
+    },
+    "independent_load": {
+      "rolling_N": 5.886,
+      "drag_N": 41.34375,
+      "hold_force_N": 47.22975,
+      "cart_power_W": 708.4462500000001,
+      "constant_mass_hold_work_J": 425067.75000000006,
+      "hold_distance_m": 9000.0,
+      "kinetic_energy_J": 3375.0
+    },
+    "C2_conditional_A_arithmetic": {
+      "not_engine_validation": true,
+      "gamma": 1.3325608342989572,
+      "fuel_flow_kg_s": 0.0024672156821779227,
+      "fuel_600s_kg": 1.4803294093067536,
+      "hot_flow_kg_s": 0.12644161196710732,
+      "mass_closure_kg_s": 0.0,
+      "static_exit_T_from_total_K": 926.4596502661484,
+      "exit_velocity_from_enthalpy_m_s": 388.2374258012792,
+      "exit_T_difference_K": 0.0,
+      "exit_velocity_difference_m_s": 1.1368683772161603e-13,
+      "net_momentum_thrust_N": 47.229750000000024,
+      "thrust_difference_N": 2.1316282072803006e-14,
+      "fuel_LHV_power_W": 106090.27433365068,
+      "compressor_power_W": 14919.716998639102,
+      "cart_to_fuel_power_ratio": 0.006677768103152964
+    },
+    "independent_geometry": {
+      "C1_exit_area_m2": 0.00817128249198705,
+      "conditional_A_area_m2": 0.0008546423683526689,
+      "C1_to_conditional_A_area_ratio": 9.561054769303414,
+      "C1_cone_free_inlet_x_m": 0.551,
+      "C1_cone_free_inlet_radius_m": 0.0629842105263158,
+      "C1_exit_radius_m": 0.051
+    },
+    "independent_solid_disc": {
+      "scope": "thin solid plane-stress reference only",
+      "R_m": 0.07,
+      "rho_kg_m3": 2700,
+      "nu": 0.33,
+      "rpm": 30000,
+      "centre_stress_Pa": 54351788.0667441,
+      "rim_radial_stress_Pa": 0.0,
+      "allowable_rpm": null
+    }
+  },
+  "team_artifacts": {
+    "01_geometry": {
+      "status": "VERIFIED_SAVED_GEOMETRY_WITH_LIMITS",
+      "scope": "Saved concept mesh endpoints,24 inward-wound symbolic blades and two sample overlap witnesses independently confirmed"
+    },
+    "02_cfd": {
+      "status": "REPRODUCED_WITH_UNRESOLVED_GRID_ERROR",
+      "scope": "Six downstream nonreacting slip-wall wedge cases; D33 rho-U-area vs phi mismatch4.895% at finest successful grid"
+    },
+    "03_structure": {
+      "status": "NUMERICALLY_VERIFIED_LIMITED_LINEAR_ELASTIC_DISC",
+      "scope": "Six thin benchmark and five C1 rear-disc cases plus unit/axis regressions; no allowable RPM"
+    },
+    "04_dynamics": {
+      "status": "NUMERICALLY_VERIFIED_DEMAND_SIDE_MODEL",
+      "scope": "Force input and ideal speed hold; no available-engine or physical-control evidence"
+    }
+  },
+  "independent_checks": {
+    "saved_geometry": {
+      "blender_version": "4.3.2",
+      "source": "/workspace/rocket-planer/Turbojet/03_turbojet_concept.blend",
+      "source_sha256_before": "20171bf2b3982580f6c5fe375a4c48379092454b7496aa902ffa1aa78c0937fc",
+      "source_sha256_after": "20171bf2b3982580f6c5fe375a4c48379092454b7496aa902ffa1aa78c0937fc",
+      "unit_m_per_BU": 0.0010000000474974513,
+      "objects": {
+        "Centrifugal_impeller_backplate_D140": {
+          "vertices": 128,
+          "polygons": 66,
+          "x_range_mm": [
+            142.00000674463809,
+            150.0000071246177
+          ],
+          "ends": {
+            "142.00000674463809": {
+              "vertex_count": 64,
+              "radius_min_mm": 69.99999526725843,
+              "radius_max_mm": 70.00001305992961
+            },
+            "150.0000071246177": {
+              "vertex_count": 64,
+              "radius_min_mm": 69.99999526725843,
+              "radius_max_mm": 70.00001005281815
+            }
+          },
+          "modifiers": 0
+        },
+        "Common_shaft_LINKS_COMPRESSOR_TO_TURBINE": {
+          "vertices": 128,
+          "polygons": 66,
+          "x_range_mm": [
+            80.0000037997961,
+            485.0000230362639
+          ],
+          "ends": {
+            "80.0000037997961": {
+              "vertex_count": 64,
+              "radius_min_mm": 7.999986735701336,
+              "radius_max_mm": 8.00001446130041
+            },
+            "485.0000230362639": {
+              "vertex_count": 64,
+              "radius_min_mm": 7.999994275720859,
+              "radius_max_mm": 8.000006921275451
+            }
+          },
+          "modifiers": 0
+        },
+        "Exhaust_central_cone": {
+          "vertices": 244,
+          "polygons": 242,
+          "x_range_mm": [
+            460.0000218488276,
+            550.0000261235982
+          ],
+          "ends": {
+            "460.0000218488276": {
+              "vertex_count": 122,
+              "radius_min_mm": 21.999993559494676,
+              "radius_max_mm": 25.00000718264928
+            },
+            "550.0000261235982": {
+              "vertex_count": 122,
+              "radius_min_mm": 4.999992767913712,
+              "radius_max_mm": 8.000007164747364
+            }
+          },
+          "modifiers": 0
+        },
+        "Exhaust_duct_illustrative": {
+          "vertices": 244,
+          "polygons": 242,
+          "x_range_mm": [
+            460.0000218488276,
+            650.0000308733433
+          ],
+          "ends": {
+            "460.0000218488276": {
+              "vertex_count": 122,
+              "radius_min_mm": 73.99999841977194,
+              "radius_max_mm": 78.00001286090125
+            },
+            "650.0000308733433": {
+              "vertex_count": 122,
+              "radius_min_mm": 50.99999668133113,
+              "radius_max_mm": 55.0000118786318
+            }
+          },
+          "modifiers": 0
+        }
+      },
+      "disc_polygon_sides": 64,
+      "disc_polygon_area_to_circle_ratio": 0.9983943930356184,
+      "disc_polygon_volume_mm3_from_regular_polygon": 122952.70082940083,
+      "disc_polygon_area_deficit_pct": 0.16056069643816118,
+      "independent_blade_signed_volumes_mm3": {
+        "Centrifugal_radial_swept_symbolic_blade_01": -2459.2683073679614,
+        "Centrifugal_radial_swept_symbolic_blade_02": -2459.0967432657885,
+        "Centrifugal_radial_swept_symbolic_blade_03": -2459.2451222737623,
+        "Centrifugal_radial_swept_symbolic_blade_04": -2459.3430596987414,
+        "Centrifugal_radial_swept_symbolic_blade_05": -2459.251421446602,
+        "Centrifugal_radial_swept_symbolic_blade_06": -2459.279093424479,
+        "Centrifugal_radial_swept_symbolic_blade_07": -2459.207194010417,
+        "Centrifugal_radial_swept_symbolic_blade_08": -2459.2768300374346,
+        "Centrifugal_radial_swept_symbolic_blade_09": -2459.257024129232,
+        "Centrifugal_radial_swept_symbolic_blade_10": -2459.253033638001,
+        "Centrifugal_radial_swept_symbolic_blade_11": -2459.263942827781,
+        "Centrifugal_radial_swept_symbolic_blade_12": -2459.2500762939453,
+        "Turbine_symbolic_non-aerodynamic_01": -2989.197753906249,
+        "Turbine_symbolic_non-aerodynamic_02": -2989.139322916666,
+        "Turbine_symbolic_non-aerodynamic_03": -2989.1527506510415,
+        "Turbine_symbolic_non-aerodynamic_04": -2989.1583909988394,
+        "Turbine_symbolic_non-aerodynamic_05": -2989.1587727864567,
+        "Turbine_symbolic_non-aerodynamic_06": -2989.121500651038,
+        "Turbine_symbolic_non-aerodynamic_07": -2989.158365885414,
+        "Turbine_symbolic_non-aerodynamic_08": -2989.1630859375014,
+        "Turbine_symbolic_non-aerodynamic_09": -2989.178141276041,
+        "Turbine_symbolic_non-aerodynamic_10": -2989.169685363768,
+        "Turbine_symbolic_non-aerodynamic_11": -2989.1916097005187,
+        "Turbine_symbolic_non-aerodynamic_12": -2989.195068359374
+      },
+      "negative_blade_volume_count": 24,
+      "independent_overlap_witnesses": [
+        {
+          "point_mm": [
+            146,
+            2,
+            90
+          ],
+          "objects_to_ray_hit_counts": {
+            "Centrifugal_impeller_backplate_D140": [
+              1,
+              1,
+              1
+            ],
+            "Common_shaft_LINKS_COMPRESSOR_TO_TURBINE": [
+              1,
+              1,
+              1
+            ]
+          },
+          "all_inside_by_odd_parity": true
+        },
+        {
+          "point_mm": [
+            214,
+            2,
+            175
+          ],
+          "objects_to_ray_hit_counts": {
+            "Fuel_connected_manifold_branches_and_inlet": [
+              1,
+              1,
+              1
+            ],
+            "Radial_diffuser_return_path_outer": [
+              1,
+              1,
+              1
+            ]
+          },
+          "all_inside_by_odd_parity": true
+        }
+      ],
+      "ray_advance_mm": 0.001,
+      "duct_r551_from_saved_endpoint_linear_interpolation_mm": 62.98420811346608,
+      "scope": "Independent saved-vertex endpoint check only, not watertightness, aerodynamic map or material qualification"
+    },
+    "cfd": [
+      {
+        "case": "/workspace/rocket-planer/Turbojet/C3_Simulation/02_cfd/cases/C1_downstream_D102/20x6",
+        "mesh_OK": true,
+        "normal_End": true,
+        "cells": 120,
+        "theta_rad": 0.08726646259829136,
+        "angle_scale_360": 72.0000000011758,
+        "mesh_area_scale_360": 72.09146648515895,
+        "chord_to_sector_area_ratio": 0.9987312439537906,
+        "p0_Pa": 133245.65774953272,
+        "T0_K": 991.9936932195413,
+        "Cp_J_kgK": 1150.0,
+        "gamma": 1.3325608342989572,
+        "R_from_eos_internal_min_max": [
+          287.0002570909972,
+          287.0002571196494
+        ],
+        "minimum_T_K": 926.51834692,
+        "minimum_p_Pa": 102529.40792,
+        "history_last_saved": [
+          {
+            "iteration": 1750.0,
+            "inlet": {
+              "sector_mass_flow_kg_s": -0.01681190698134,
+              "mesh_face_area_m2": 0.0001728738853181032,
+              "effective_circle_radius_m": 0.06298421052671918,
+              "full_flow_by_angle_kg_s": -1.2104573026762475,
+              "full_flow_by_face_area_kg_s": -1.2119950286968821,
+              "sector_mass_flow_reconstructed_from_rho_U_area_kg_s": -0.016896518917498875,
+              "mass_weighted_static_p_Pa": 121764.65334354465,
+              "mass_weighted_static_T_K": 969.9197783252845,
+              "mass_weighted_total_T_K": 991.9937129943294,
+              "mass_weighted_total_p_Pa": 133245.668392482,
+              "mass_weighted_speed_m_s": 224.6972141510696,
+              "mass_weighted_axial_U_m_s": 224.6972141510696,
+              "convected_total_enthalpy_W": -19178.901933274967,
+              "rho_U_area_vs_phi_relative_difference": 0.0050328577390291035
+            },
+            "outlet": {
+              "sector_mass_flow_kg_s": 0.01681190698257,
+              "mesh_face_area_m2": 0.00011334604344357099,
+              "effective_circle_radius_m": 0.05100000000046971,
+              "full_flow_by_angle_kg_s": 1.2104573027648073,
+              "full_flow_by_face_area_kg_s": 1.2119950287855545,
+              "sector_mass_flow_reconstructed_from_rho_U_area_kg_s": 0.016705528885274264,
+              "mass_weighted_static_p_Pa": 101325.0,
+              "mass_weighted_static_T_K": 926.5674820767207,
+              "mass_weighted_total_T_K": 991.993714205336,
+              "mass_weighted_total_p_Pa": 133183.54626725306,
+              "mass_weighted_speed_m_s": 387.91793484084747,
+              "mass_weighted_axial_U_m_s": 386.8101381294993,
+              "convected_total_enthalpy_W": 19178.901958091374,
+              "rho_U_area_vs_phi_relative_difference": -0.006327544960011009
+            },
+            "wall_mass_flow_kg_s": -1.28642642193e-19,
+            "wedgeLow_mass_flow_kg_s": 5.664805680250004e-15,
+            "wedgeHigh_mass_flow_kg_s": 8.286855368120015e-15,
+            "mass_imbalance_fraction": 7.316235707363067e-11,
+            "convective_total_energy_imbalance_fraction": 1.2939430527975465e-09,
+            "total_T_out_in_difference_K": 1.2110066336390446e-06
+          },
+          {
+            "iteration": 2000.0,
+            "inlet": {
+              "sector_mass_flow_kg_s": -0.01681190698134,
+              "mesh_face_area_m2": 0.0001728738853181032,
+              "effective_circle_radius_m": 0.06298421052671918,
+              "full_flow_by_angle_kg_s": -1.2104573026762475,
+              "full_flow_by_face_area_kg_s": -1.2119950286968821,
+              "sector_mass_flow_reconstructed_from_rho_U_area_kg_s": -0.016896518917498875,
+              "mass_weighted_static_p_Pa": 121764.65334354465,
+              "mass_weighted_static_T_K": 969.9197783252845,
+              "mass_weighted_total_T_K": 991.9937129943294,
+              "mass_weighted_total_p_Pa": 133245.668392482,
+              "mass_weighted_speed_m_s": 224.6972141510696,
+              "mass_weighted_axial_U_m_s": 224.6972141510696,
+              "convected_total_enthalpy_W": -19178.901933274967,
+              "rho_U_area_vs_phi_relative_difference": 0.0050328577390291035
+            },
+            "outlet": {
+              "sector_mass_flow_kg_s": 0.01681190698257,
+              "mesh_face_area_m2": 0.00011334604344357099,
+              "effective_circle_radius_m": 0.05100000000046971,
+              "full_flow_by_angle_kg_s": 1.2104573027648073,
+              "full_flow_by_face_area_kg_s": 1.2119950287855545,
+              "sector_mass_flow_reconstructed_from_rho_U_area_kg_s": 0.016705528885274264,
+              "mass_weighted_static_p_Pa": 101325.0,
+              "mass_weighted_static_T_K": 926.5674820767207,
+              "mass_weighted_total_T_K": 991.993714205336,
+              "mass_weighted_total_p_Pa": 133183.54626725306,
+              "mass_weighted_speed_m_s": 387.91793484084747,
+              "mass_weighted_axial_U_m_s": 386.8101381294993,
+              "convected_total_enthalpy_W": 19178.901958091374,
+              "rho_U_area_vs_phi_relative_difference": -0.006327544960011009
+            },
+            "wall_mass_flow_kg_s": -8.1359898616e-20,
+            "wedgeLow_mass_flow_kg_s": 5.664811334850002e-15,
+            "wedgeHigh_mass_flow_kg_s": 8.286883926820007e-15,
+            "mass_imbalance_fraction": 7.316235707363067e-11,
+            "convective_total_energy_imbalance_fraction": 1.2939430527975465e-09,
+            "total_T_out_in_difference_K": 1.2110066336390446e-06
+          },
+          {
+            "iteration": 2250.0,
+            "inlet": {
+              "sector_mass_flow_kg_s": -0.01681190698134,
+              "mesh_face_area_m2": 0.0001728738853181032,
+              "effective_circle_radius_m": 0.06298421052671918,
+              "full_flow_by_angle_kg_s": -1.2104573026762475,
+              "full_flow_by_face_area_kg_s": -1.2119950286968821,
+              "sector_mass_flow_reconstructed_from_rho_U_area_kg_s": -0.016896518917498875,
+              "mass_weighted_static_p_Pa": 121764.65334354465,
+              "mass_weighted_static_T_K": 969.9197783252845,
+              "mass_weighted_total_T_K": 991.9937129943294,
+              "mass_weighted_total_p_Pa": 133245.668392482,
+              "mass_weighted_speed_m_s": 224.6972141510696,
+              "mass_weighted_axial_U_m_s": 224.6972141510696,
+              "convected_total_enthalpy_W": -19178.901933274967,
+              "rho_U_area_vs_phi_relative_difference": 0.0050328577390291035
+            },
+            "outlet": {
+              "sector_mass_flow_kg_s": 0.01681190698257,
+              "mesh_face_area_m2": 0.00011334604344357099,
+              "effective_circle_radius_m": 0.05100000000046971,
+              "full_flow_by_angle_kg_s": 1.2104573027648073,
+              "full_flow_by_face_area_kg_s": 1.2119950287855545,
+              "sector_mass_flow_reconstructed_from_rho_U_area_kg_s": 0.016705528885274264,
+              "mass_weighted_static_p_Pa": 101325.0,
+              "mass_weighted_static_T_K": 926.5674820767207,
+              "mass_weighted_total_T_K": 991.993714205336,
+              "mass_weighted_total_p_Pa": 133183.54626725306,
+              "mass_weighted_speed_m_s": 387.91793484084747,
+              "mass_weighted_axial_U_m_s": 386.8101381294993,
+              "convected_total_enthalpy_W": 19178.901958091374,
+              "rho_U_area_vs_phi_relative_difference": -0.006327544960011009
+            },
+            "wall_mass_flow_kg_s": -2.20231773227e-19,
+            "wedgeLow_mass_flow_kg_s": 5.66480701665999e-15,
+            "wedgeHigh_mass_flow_kg_s": 8.286867279970013e-15,
+            "mass_imbalance_fraction": 7.316235707363067e-11,
+            "convective_total_energy_imbalance_fraction": 1.2939430527975465e-09,
+            "total_T_out_in_difference_K": 1.2110066336390446e-06
+          },
+          {
+            "iteration": 2500.0,
+            "inlet": {
+              "sector_mass_flow_kg_s": -0.01681190698134,
+              "mesh_face_area_m2": 0.0001728738853181032,
+              "effective_circle_radius_m": 0.06298421052671918,
+              "full_flow_by_angle_kg_s": -1.2104573026762475,
+              "full_flow_by_face_area_kg_s": -1.2119950286968821,
+              "sector_mass_flow_reconstructed_from_rho_U_area_kg_s": -0.016896518917498875,
+              "mass_weighted_static_p_Pa": 121764.65334354465,
+              "mass_weighted_static_T_K": 969.9197783252845,
+              "mass_weighted_total_T_K": 991.9937129943294,
+              "mass_weighted_total_p_Pa": 133245.668392482,
+              "mass_weighted_speed_m_s": 224.6972141510696,
+              "mass_weighted_axial_U_m_s": 224.6972141510696,
+              "convected_total_enthalpy_W": -19178.901933274967,
+              "rho_U_area_vs_phi_relative_difference": 0.0050328577390291035
+            },
+            "outlet": {
+              "sector_mass_flow_kg_s": 0.01681190698257,
+              "mesh_face_area_m2": 0.00011334604344357099,
+              "effective_circle_radius_m": 0.05100000000046971,
+              "full_flow_by_angle_kg_s": 1.2104573027648073,
+              "full_flow_by_face_area_kg_s": 1.2119950287855545,
+              "sector_mass_flow_reconstructed_from_rho_U_area_kg_s": 0.016705528885274264,
+              "mass_weighted_static_p_Pa": 101325.0,
+              "mass_weighted_static_T_K": 926.5674820767207,
+              "mass_weighted_total_T_K": 991.993714205336,
+              "mass_weighted_total_p_Pa": 133183.54626725306,
+              "mass_weighted_speed_m_s": 387.91793484084747,
+              "mass_weighted_axial_U_m_s": 386.8101381294993,
+              "convected_total_enthalpy_W": 19178.901958091374,
+              "rho_U_area_vs_phi_relative_difference": -0.006327544960011009
+            },
+            "wall_mass_flow_kg_s": -7.727300560999995e-21,
+            "wedgeLow_mass_flow_kg_s": 5.664826036220017e-15,
+            "wedgeHigh_mass_flow_kg_s": 8.286880029130003e-15,
+            "mass_imbalance_fraction": 7.316235707363067e-11,
+            "convective_total_energy_imbalance_fraction": 1.2939430527975465e-09,
+            "total_T_out_in_difference_K": 1.2110066336390446e-06
+          }
+        ],
+        "last_saved_output_relative_change": {
+          "full_flow_by_face_area_kg_s": 0.0,
+          "mass_weighted_total_T_K": 0.0,
+          "mass_weighted_speed_m_s": 0.0
+        },
+        "last_residuals": {
+          "Ux": {
+            "initial": 2.0420284608e-15,
+            "final": 2.0420284608e-15
+          },
+          "Uy": {
+            "initial": 7.5971609293e-16,
+            "final": 7.5971609293e-16
+          },
+          "Uz": {
+            "initial": 5.1470238668e-07,
+            "final": 9.4644452705e-12
+          },
+          "h": {
+            "initial": 3.3222552901e-11,
+            "final": 3.3222552901e-11
+          },
+          "p": {
+            "initial": 7.7983383704e-10,
+            "final": 7.7983383704e-10
+          }
+        },
+        "energy_balance_limit": "Convective h0 flux diagnostic only; molecular open-boundary conductive flux not independently integrated",
+        "interpretation_limit": "Prescribed upstream total state and exit static pressure; output flow is not compressor/turbine map-matched performance. Slip laminar nonreacting downstream duct only."
+      },
+      {
+        "case": "/workspace/rocket-planer/Turbojet/C3_Simulation/02_cfd/cases/C1_downstream_D102/30x9",
+        "mesh_OK": true,
+        "normal_End": true,
+        "cells": 270,
+        "theta_rad": 0.08726646259829136,
+        "angle_scale_360": 72.0000000011758,
+        "mesh_area_scale_360": 72.09146648515895,
+        "chord_to_sector_area_ratio": 0.9987312439537906,
+        "p0_Pa": 133245.65774953272,
+        "T0_K": 991.9936932195413,
+        "Cp_J_kgK": 1150.0,
+        "gamma": 1.3325608342989572,
+        "R_from_eos_internal_min_max": [
+          287.0002570868661,
+          287.0002571191292
+        ],
+        "minimum_T_K": 926.47078373,
+        "minimum_p_Pa": 102124.63486,
+        "history_last_saved": [
+          {
+            "iteration": 1750.0,
+            "inlet": {
+              "sector_mass_flow_kg_s": -0.016777710071,
+              "mesh_face_area_m2": 0.00017287388531844392,
+              "effective_circle_radius_m": 0.06298421052678126,
+              "full_flow_by_angle_kg_s": -1.2079951251317271,
+              "full_flow_by_face_area_kg_s": -1.2095297232812103,
+              "sector_mass_flow_reconstructed_from_rho_U_area_kg_s": -0.016832697547004765,
+              "mass_weighted_static_p_Pa": 121840.38288437294,
+              "mass_weighted_static_T_K": 970.0693097509927,
+              "mass_weighted_total_T_K": 991.9937128612285,
+              "mass_weighted_total_p_Pa": 133245.66832142347,
+              "mass_weighted_speed_m_s": 223.87555307390986,
+              "mass_weighted_axial_U_m_s": 223.87555307390986,
+              "convected_total_enthalpy_W": -19139.89034263659,
+              "rho_U_area_vs_phi_relative_difference": 0.0032774124580809876
+            },
+            "outlet": {
+              "sector_mass_flow_kg_s": 0.01677771007175,
+              "mesh_face_area_m2": 0.00011334604344344742,
+              "effective_circle_radius_m": 0.051000000000441914,
+              "full_flow_by_angle_kg_s": 1.2079951251857273,
+              "full_flow_by_face_area_kg_s": 1.209529723335279,
+              "sector_mass_flow_reconstructed_from_rho_U_area_kg_s": 0.016710151128977252,
+              "mass_weighted_static_p_Pa": 101325.0,
+              "mass_weighted_static_T_K": 926.5152013062153,
+              "mass_weighted_total_T_K": 991.9937141272983,
+              "mass_weighted_total_p_Pa": 133213.66171277827,
+              "mass_weighted_speed_m_s": 388.07289383134093,
+              "mass_weighted_axial_U_m_s": 386.89556705233264,
+              "convected_total_enthalpy_W": 19139.8903679202,
+              "rho_U_area_vs_phi_relative_difference": -0.004026708202956855
+            },
+            "wall_mass_flow_kg_s": -1.3713858211400003e-19,
+            "wedgeLow_mass_flow_kg_s": 1.3643397310660005e-14,
+            "wedgeHigh_mass_flow_kg_s": 1.431680643263e-14,
+            "mass_imbalance_fraction": 4.470221220519874e-11,
+            "convective_total_energy_imbalance_fraction": 1.3209903637513329e-09,
+            "total_T_out_in_difference_K": 1.2660698303079698e-06
+          },
+          {
+            "iteration": 2000.0,
+            "inlet": {
+              "sector_mass_flow_kg_s": -0.016777710071,
+              "mesh_face_area_m2": 0.00017287388531844392,
+              "effective_circle_radius_m": 0.06298421052678126,
+              "full_flow_by_angle_kg_s": -1.2079951251317271,
+              "full_flow_by_face_area_kg_s": -1.2095297232812103,
+              "sector_mass_flow_reconstructed_from_rho_U_area_kg_s": -0.016832697547004765,
+              "mass_weighted_static_p_Pa": 121840.38288437294,
+              "mass_weighted_static_T_K": 970.0693097509927,
+              "mass_weighted_total_T_K": 991.9937128612285,
+              "mass_weighted_total_p_Pa": 133245.66832142347,
+              "mass_weighted_speed_m_s": 223.87555307390986,
+              "mass_weighted_axial_U_m_s": 223.87555307390986,
+              "convected_total_enthalpy_W": -19139.89034263659,
+              "rho_U_area_vs_phi_relative_difference": 0.0032774124580809876
+            },
+            "outlet": {
+              "sector_mass_flow_kg_s": 0.01677771007175,
+              "mesh_face_area_m2": 0.00011334604344344742,
+              "effective_circle_radius_m": 0.051000000000441914,
+              "full_flow_by_angle_kg_s": 1.2079951251857273,
+              "full_flow_by_face_area_kg_s": 1.209529723335279,
+              "sector_mass_flow_reconstructed_from_rho_U_area_kg_s": 0.016710151128977252,
+              "mass_weighted_static_p_Pa": 101325.0,
+              "mass_weighted_static_T_K": 926.5152013062153,
+              "mass_weighted_total_T_K": 991.9937141272983,
+              "mass_weighted_total_p_Pa": 133213.66171277827,
+              "mass_weighted_speed_m_s": 388.07289383134093,
+              "mass_weighted_axial_U_m_s": 386.89556705233264,
+              "convected_total_enthalpy_W": 19139.8903679202,
+              "rho_U_area_vs_phi_relative_difference": -0.004026708202956855
+            },
+            "wall_mass_flow_kg_s": -2.3322714325000023e-20,
+            "wedgeLow_mass_flow_kg_s": 1.3643390155739996e-14,
+            "wedgeHigh_mass_flow_kg_s": 1.4316818837460004e-14,
+            "mass_imbalance_fraction": 4.470221220519874e-11,
+            "convective_total_energy_imbalance_fraction": 1.3209903637513329e-09,
+            "total_T_out_in_difference_K": 1.2660698303079698e-06
+          },
+          {
+            "iteration": 2250.0,
+            "inlet": {
+              "sector_mass_flow_kg_s": -0.016777710071,
+              "mesh_face_area_m2": 0.00017287388531844392,
+              "effective_circle_radius_m": 0.06298421052678126,
+              "full_flow_by_angle_kg_s": -1.2079951251317271,
+              "full_flow_by_face_area_kg_s": -1.2095297232812103,
+              "sector_mass_flow_reconstructed_from_rho_U_area_kg_s": -0.016832697547004765,
+              "mass_weighted_static_p_Pa": 121840.38288437294,
+              "mass_weighted_static_T_K": 970.0693097509927,
+              "mass_weighted_total_T_K": 991.9937128612285,
+              "mass_weighted_total_p_Pa": 133245.66832142347,
+              "mass_weighted_speed_m_s": 223.87555307390986,
+              "mass_weighted_axial_U_m_s": 223.87555307390986,
+              "convected_total_enthalpy_W": -19139.89034263659,
+              "rho_U_area_vs_phi_relative_difference": 0.0032774124580809876
+            },
+            "outlet": {
+              "sector_mass_flow_kg_s": 0.01677771007175,
+              "mesh_face_area_m2": 0.00011334604344344742,
+              "effective_circle_radius_m": 0.051000000000441914,
+              "full_flow_by_angle_kg_s": 1.2079951251857273,
+              "full_flow_by_face_area_kg_s": 1.209529723335279,
+              "sector_mass_flow_reconstructed_from_rho_U_area_kg_s": 0.016710151128977252,
+              "mass_weighted_static_p_Pa": 101325.0,
+              "mass_weighted_static_T_K": 926.5152013062153,
+              "mass_weighted_total_T_K": 991.9937141272983,
+              "mass_weighted_total_p_Pa": 133213.66171277827,
+              "mass_weighted_speed_m_s": 388.07289383134093,
+              "mass_weighted_axial_U_m_s": 386.89556705233264,
+              "convected_total_enthalpy_W": 19139.8903679202,
+              "rho_U_area_vs_phi_relative_difference": -0.004026708202956855
+            },
+            "wall_mass_flow_kg_s": -2.0120468075400005e-19,
+            "wedgeLow_mass_flow_kg_s": 1.3643379439410001e-14,
+            "wedgeHigh_mass_flow_kg_s": 1.4316800046349987e-14,
+            "mass_imbalance_fraction": 4.470221220519874e-11,
+            "convective_total_energy_imbalance_fraction": 1.3209903637513329e-09,
+            "total_T_out_in_difference_K": 1.2660698303079698e-06
+          },
+          {
+            "iteration": 2500.0,
+            "inlet": {
+              "sector_mass_flow_kg_s": -0.016777710071,
+              "mesh_face_area_m2": 0.00017287388531844392,
+              "effective_circle_radius_m": 0.06298421052678126,
+              "full_flow_by_angle_kg_s": -1.2079951251317271,
+              "full_flow_by_face_area_kg_s": -1.2095297232812103,
+              "sector_mass_flow_reconstructed_from_rho_U_area_kg_s": -0.016832697547004765,
+              "mass_weighted_static_p_Pa": 121840.38288437294,
+              "mass_weighted_static_T_K": 970.0693097509927,
+              "mass_weighted_total_T_K": 991.9937128612285,
+              "mass_weighted_total_p_Pa": 133245.66832142347,
+              "mass_weighted_speed_m_s": 223.87555307390986,
+              "mass_weighted_axial_U_m_s": 223.87555307390986,
+              "convected_total_enthalpy_W": -19139.89034263659,
+              "rho_U_area_vs_phi_relative_difference": 0.0032774124580809876
+            },
+            "outlet": {
+              "sector_mass_flow_kg_s": 0.01677771007175,
+              "mesh_face_area_m2": 0.00011334604344344742,
+              "effective_circle_radius_m": 0.051000000000441914,
+              "full_flow_by_angle_kg_s": 1.2079951251857273,
+              "full_flow_by_face_area_kg_s": 1.209529723335279,
+              "sector_mass_flow_reconstructed_from_rho_U_area_kg_s": 0.016710151128977252,
+              "mass_weighted_static_p_Pa": 101325.0,
+              "mass_weighted_static_T_K": 926.5152013062153,
+              "mass_weighted_total_T_K": 991.9937141272983,
+              "mass_weighted_total_p_Pa": 133213.66171277827,
+              "mass_weighted_speed_m_s": 388.07289383134093,
+              "mass_weighted_axial_U_m_s": 386.89556705233264,
+              "convected_total_enthalpy_W": 19139.8903679202,
+              "rho_U_area_vs_phi_relative_difference": -0.004026708202956855
+            },
+            "wall_mass_flow_kg_s": -2.89012636294e-19,
+            "wedgeLow_mass_flow_kg_s": 1.3643358625460025e-14,
+            "wedgeHigh_mass_flow_kg_s": 1.4316819546520034e-14,
+            "mass_imbalance_fraction": 4.470221220519874e-11,
+            "convective_total_energy_imbalance_fraction": 1.3209903637513329e-09,
+            "total_T_out_in_difference_K": 1.2660698303079698e-06
+          }
+        ],
+        "last_saved_output_relative_change": {
+          "full_flow_by_face_area_kg_s": 0.0,
+          "mass_weighted_total_T_K": 0.0,
+          "mass_weighted_speed_m_s": 0.0
+        },
+        "last_residuals": {
+          "Ux": {
+            "initial": 4.730204313e-15,
+            "final": 4.730204313e-15
+          },
+          "Uy": {
+            "initial": 2.107441299e-15,
+            "final": 2.107441299e-15
+          },
+          "Uz": {
+            "initial": 5.2055988407e-07,
+            "final": 1.4404513462e-11
+          },
+          "h": {
+            "initial": 3.7945238873e-11,
+            "final": 3.7945238873e-11
+          },
+          "p": {
+            "initial": 5.583677975e-10,
+            "final": 5.583677975e-10
+          }
+        },
+        "energy_balance_limit": "Convective h0 flux diagnostic only; molecular open-boundary conductive flux not independently integrated",
+        "interpretation_limit": "Prescribed upstream total state and exit static pressure; output flow is not compressor/turbine map-matched performance. Slip laminar nonreacting downstream duct only."
+      },
+      {
+        "case": "/workspace/rocket-planer/Turbojet/C3_Simulation/02_cfd/cases/C1_downstream_D102/40x12",
+        "mesh_OK": true,
+        "normal_End": true,
+        "cells": 480,
+        "theta_rad": 0.08726646259829136,
+        "angle_scale_360": 72.0000000011758,
+        "mesh_area_scale_360": 72.09146648515895,
+        "chord_to_sector_area_ratio": 0.9987312439537906,
+        "p0_Pa": 133245.65774953272,
+        "T0_K": 991.9936932195413,
+        "Cp_J_kgK": 1150.0,
+        "gamma": 1.3325608342989572,
+        "R_from_eos_internal_min_max": [
+          287.00025708690265,
+          287.0002571190375
+        ],
+        "minimum_T_K": 926.45392402,
+        "minimum_p_Pa": 101924.53401,
+        "history_last_saved": [
+          {
+            "iteration": 1750.0,
+            "inlet": {
+              "sector_mass_flow_kg_s": -0.01676122163309,
+              "mesh_face_area_m2": 0.00017287388531786837,
+              "effective_circle_radius_m": 0.06298421052667641,
+              "full_flow_by_angle_kg_s": -1.206807957602188,
+              "full_flow_by_face_area_kg_s": -1.2083410476122292,
+              "sector_mass_flow_reconstructed_from_rho_U_area_kg_s": -0.016801776944937716,
+              "mass_weighted_static_p_Pa": 121876.16767783598,
+              "mass_weighted_static_T_K": 970.1399194595105,
+              "mass_weighted_total_T_K": 991.9937127973255,
+              "mass_weighted_total_p_Pa": 133245.66828734727,
+              "mass_weighted_speed_m_s": 223.48376966856645,
+              "mass_weighted_axial_U_m_s": 223.48376966856645,
+              "convected_total_enthalpy_W": -19121.08045065197,
+              "rho_U_area_vs_phi_relative_difference": 0.0024195916464496343
+            },
+            "outlet": {
+              "sector_mass_flow_kg_s": 0.01676122163294,
+              "mesh_face_area_m2": 0.00011334604344327438,
+              "effective_circle_radius_m": 0.05100000000040298,
+              "full_flow_by_angle_kg_s": 1.206807957591388,
+              "full_flow_by_face_area_kg_s": 1.2083410476014151,
+              "sector_mass_flow_reconstructed_from_rho_U_area_kg_s": 0.016711942929683872,
+              "mass_weighted_static_p_Pa": 101325.00000000001,
+              "mass_weighted_static_T_K": 926.4946711939691,
+              "mass_weighted_total_T_K": 991.9937140736419,
+              "mass_weighted_total_p_Pa": 133225.48988579086,
+              "mass_weighted_speed_m_s": 388.1337288047197,
+              "mass_weighted_axial_U_m_s": 386.92858080182424,
+              "convected_total_enthalpy_W": 19121.080475082366,
+              "rho_U_area_vs_phi_relative_difference": -0.002940042458437622
+            },
+            "wall_mass_flow_kg_s": 2.1809672005e-20,
+            "wedgeLow_mass_flow_kg_s": 1.2287204459818006e-14,
+            "wedgeHigh_mass_flow_kg_s": 1.1535547569633972e-14,
+            "mass_imbalance_fraction": 8.94932017792674e-12,
+            "convective_total_energy_imbalance_fraction": 1.2776681527745667e-09,
+            "total_T_out_in_difference_K": 1.2763163113049814e-06
+          },
+          {
+            "iteration": 2000.0,
+            "inlet": {
+              "sector_mass_flow_kg_s": -0.01676122163309,
+              "mesh_face_area_m2": 0.00017287388531786837,
+              "effective_circle_radius_m": 0.06298421052667641,
+              "full_flow_by_angle_kg_s": -1.206807957602188,
+              "full_flow_by_face_area_kg_s": -1.2083410476122292,
+              "sector_mass_flow_reconstructed_from_rho_U_area_kg_s": -0.016801776944937716,
+              "mass_weighted_static_p_Pa": 121876.16767783598,
+              "mass_weighted_static_T_K": 970.1399194595105,
+              "mass_weighted_total_T_K": 991.9937127973255,
+              "mass_weighted_total_p_Pa": 133245.66828734727,
+              "mass_weighted_speed_m_s": 223.48376966856645,
+              "mass_weighted_axial_U_m_s": 223.48376966856645,
+              "convected_total_enthalpy_W": -19121.08045065197,
+              "rho_U_area_vs_phi_relative_difference": 0.0024195916464496343
+            },
+            "outlet": {
+              "sector_mass_flow_kg_s": 0.01676122163294,
+              "mesh_face_area_m2": 0.00011334604344327438,
+              "effective_circle_radius_m": 0.05100000000040298,
+              "full_flow_by_angle_kg_s": 1.206807957591388,
+              "full_flow_by_face_area_kg_s": 1.2083410476014151,
+              "sector_mass_flow_reconstructed_from_rho_U_area_kg_s": 0.016711942929683872,
+              "mass_weighted_static_p_Pa": 101325.00000000001,
+              "mass_weighted_static_T_K": 926.4946711939691,
+              "mass_weighted_total_T_K": 991.9937140736419,
+              "mass_weighted_total_p_Pa": 133225.48988579086,
+              "mass_weighted_speed_m_s": 388.1337288047197,
+              "mass_weighted_axial_U_m_s": 386.92858080182424,
+              "convected_total_enthalpy_W": 19121.080475082366,
+              "rho_U_area_vs_phi_relative_difference": -0.002940042458437622
+            },
+            "wall_mass_flow_kg_s": 2.71770764075e-19,
+            "wedgeLow_mass_flow_kg_s": 1.228717761822201e-14,
+            "wedgeHigh_mass_flow_kg_s": 1.1535553489305965e-14,
+            "mass_imbalance_fraction": 8.94932017792674e-12,
+            "convective_total_energy_imbalance_fraction": 1.2776681527745667e-09,
+            "total_T_out_in_difference_K": 1.2763163113049814e-06
+          },
+          {
+            "iteration": 2250.0,
+            "inlet": {
+              "sector_mass_flow_kg_s": -0.01676122163309,
+              "mesh_face_area_m2": 0.00017287388531786837,
+              "effective_circle_radius_m": 0.06298421052667641,
+              "full_flow_by_angle_kg_s": -1.206807957602188,
+              "full_flow_by_face_area_kg_s": -1.2083410476122292,
+              "sector_mass_flow_reconstructed_from_rho_U_area_kg_s": -0.016801776944937716,
+              "mass_weighted_static_p_Pa": 121876.16767783598,
+              "mass_weighted_static_T_K": 970.1399194595105,
+              "mass_weighted_total_T_K": 991.9937127973255,
+              "mass_weighted_total_p_Pa": 133245.66828734727,
+              "mass_weighted_speed_m_s": 223.48376966856645,
+              "mass_weighted_axial_U_m_s": 223.48376966856645,
+              "convected_total_enthalpy_W": -19121.08045065197,
+              "rho_U_area_vs_phi_relative_difference": 0.0024195916464496343
+            },
+            "outlet": {
+              "sector_mass_flow_kg_s": 0.01676122163294,
+              "mesh_face_area_m2": 0.00011334604344327438,
+              "effective_circle_radius_m": 0.05100000000040298,
+              "full_flow_by_angle_kg_s": 1.206807957591388,
+              "full_flow_by_face_area_kg_s": 1.2083410476014151,
+              "sector_mass_flow_reconstructed_from_rho_U_area_kg_s": 0.016711942929683872,
+              "mass_weighted_static_p_Pa": 101325.00000000001,
+              "mass_weighted_static_T_K": 926.4946711939691,
+              "mass_weighted_total_T_K": 991.9937140736419,
+              "mass_weighted_total_p_Pa": 133225.48988579086,
+              "mass_weighted_speed_m_s": 388.1337288047197,
+              "mass_weighted_axial_U_m_s": 386.92858080182424,
+              "convected_total_enthalpy_W": 19121.080475082366,
+              "rho_U_area_vs_phi_relative_difference": -0.002940042458437622
+            },
+            "wall_mass_flow_kg_s": 2.596928172999993e-21,
+            "wedgeLow_mass_flow_kg_s": 1.2287207312126023e-14,
+            "wedgeHigh_mass_flow_kg_s": 1.1535544744862991e-14,
+            "mass_imbalance_fraction": 8.94932017792674e-12,
+            "convective_total_energy_imbalance_fraction": 1.2776681527745667e-09,
+            "total_T_out_in_difference_K": 1.2763163113049814e-06
+          },
+          {
+            "iteration": 2500.0,
+            "inlet": {
+              "sector_mass_flow_kg_s": -0.01676122163309,
+              "mesh_face_area_m2": 0.00017287388531786837,
+              "effective_circle_radius_m": 0.06298421052667641,
+              "full_flow_by_angle_kg_s": -1.206807957602188,
+              "full_flow_by_face_area_kg_s": -1.2083410476122292,
+              "sector_mass_flow_reconstructed_from_rho_U_area_kg_s": -0.016801776944937716,
+              "mass_weighted_static_p_Pa": 121876.16767783598,
+              "mass_weighted_static_T_K": 970.1399194595105,
+              "mass_weighted_total_T_K": 991.9937127973255,
+              "mass_weighted_total_p_Pa": 133245.66828734727,
+              "mass_weighted_speed_m_s": 223.48376966856645,
+              "mass_weighted_axial_U_m_s": 223.48376966856645,
+              "convected_total_enthalpy_W": -19121.08045065197,
+              "rho_U_area_vs_phi_relative_difference": 0.0024195916464496343
+            },
+            "outlet": {
+              "sector_mass_flow_kg_s": 0.01676122163294,
+              "mesh_face_area_m2": 0.00011334604344327438,
+              "effective_circle_radius_m": 0.05100000000040298,
+              "full_flow_by_angle_kg_s": 1.206807957591388,
+              "full_flow_by_face_area_kg_s": 1.2083410476014151,
+              "sector_mass_flow_reconstructed_from_rho_U_area_kg_s": 0.016711942929683872,
+              "mass_weighted_static_p_Pa": 101325.00000000001,
+              "mass_weighted_static_T_K": 926.4946711939691,
+              "mass_weighted_total_T_K": 991.9937140736419,
+              "mass_weighted_total_p_Pa": 133225.48988579086,
+              "mass_weighted_speed_m_s": 388.1337288047197,
+              "mass_weighted_axial_U_m_s": 386.92858080182424,
+              "convected_total_enthalpy_W": 19121.080475082366,
+              "rho_U_area_vs_phi_relative_difference": -0.002940042458437622
+            },
+            "wall_mass_flow_kg_s": 2.21661472149e-19,
+            "wedgeLow_mass_flow_kg_s": 1.2287202975815007e-14,
+            "wedgeHigh_mass_flow_kg_s": 1.1535558962410983e-14,
+            "mass_imbalance_fraction": 8.94932017792674e-12,
+            "convective_total_energy_imbalance_fraction": 1.2776681527745667e-09,
+            "total_T_out_in_difference_K": 1.2763163113049814e-06
+          }
+        ],
+        "last_saved_output_relative_change": {
+          "full_flow_by_face_area_kg_s": 0.0,
+          "mass_weighted_total_T_K": 0.0,
+          "mass_weighted_speed_m_s": 0.0
+        },
+        "last_residuals": {
+          "Ux": {
+            "initial": 3.6542731512e-14,
+            "final": 3.6542731512e-14
+          },
+          "Uy": {
+            "initial": 1.2417049936e-14,
+            "final": 1.2417049936e-14
+          },
+          "Uz": {
+            "initial": 9.0947038779e-07,
+            "final": 3.2482099657e-11
+          },
+          "h": {
+            "initial": 5.068535171e-11,
+            "final": 5.068535171e-11
+          },
+          "p": {
+            "initial": 3.9918959511e-10,
+            "final": 3.9918959511e-10
+          }
+        },
+        "energy_balance_limit": "Convective h0 flux diagnostic only; molecular open-boundary conductive flux not independently integrated",
+        "interpretation_limit": "Prescribed upstream total state and exit static pressure; output flow is not compressor/turbine map-matched performance. Slip laminar nonreacting downstream duct only."
+      },
+      {
+        "case": "/workspace/rocket-planer/Turbojet/C3_Simulation/02_cfd/cases/hypothetical_D33/20x6",
+        "mesh_OK": true,
+        "normal_End": true,
+        "cells": 120,
+        "theta_rad": 0.08726646259829136,
+        "angle_scale_360": 72.0000000011758,
+        "mesh_area_scale_360": 72.09146648515895,
+        "chord_to_sector_area_ratio": 0.9987312439537906,
+        "p0_Pa": 133245.65774953272,
+        "T0_K": 991.9936932195413,
+        "Cp_J_kgK": 1150.0,
+        "gamma": 1.3325608342989572,
+        "R_from_eos_internal_min_max": [
+          287.0002570892657,
+          287.0002571176794
+        ],
+        "minimum_T_K": 931.62925518,
+        "minimum_p_Pa": 111700.31727,
+        "history_last_saved": [
+          {
+            "iteration": 1750.0,
+            "inlet": {
+              "sector_mass_flow_kg_s": -0.001802577860727,
+              "mesh_face_area_m2": 0.0001728738853181032,
+              "effective_circle_radius_m": 0.06298421052671918,
+              "full_flow_by_angle_kg_s": -0.12978560597446348,
+              "full_flow_by_face_area_kg_s": -0.12995048143349,
+              "sector_mass_flow_reconstructed_from_rho_U_area_kg_s": -0.0018343328164705656,
+              "mass_weighted_static_p_Pa": 133090.49454271176,
+              "mass_weighted_static_T_K": 991.7052517112155,
+              "mass_weighted_total_T_K": 991.9936934795854,
+              "mass_weighted_total_p_Pa": 133245.65788713944,
+              "mass_weighted_speed_m_s": 24.939355950018367,
+              "mass_weighted_axial_U_m_s": 24.939355950018367,
+              "convected_total_enthalpy_W": -2056.367750324172,
+              "rho_U_area_vs_phi_relative_difference": 0.0176164128248854
+            },
+            "outlet": {
+              "sector_mass_flow_kg_s": 0.001802577860566,
+              "mesh_face_area_m2": 1.1864075481354369e-05,
+              "effective_circle_radius_m": 0.016500000000015756,
+              "full_flow_by_angle_kg_s": 0.12978560596287148,
+              "full_flow_by_face_area_kg_s": 0.1299504814218833,
+              "sector_mass_flow_reconstructed_from_rho_U_area_kg_s": 0.0016150520437142233,
+              "mass_weighted_static_p_Pa": 101325.0,
+              "mass_weighted_static_T_K": 932.4137292463354,
+              "mass_weighted_total_T_K": 991.9936949300588,
+              "mass_weighted_total_p_Pa": 129869.18547631695,
+              "mass_weighted_speed_m_s": 370.17822742986294,
+              "mass_weighted_axial_U_m_s": 359.49765851535136,
+              "convected_total_enthalpy_W": 2056.3677531472845,
+              "rho_U_area_vs_phi_relative_difference": -0.10403202044925518
+            },
+            "wall_mass_flow_kg_s": 7.059662475099728e-20,
+            "wedgeLow_mass_flow_kg_s": -3.6112587498500165e-16,
+            "wedgeHigh_mass_flow_kg_s": 1.8252825316440004e-14,
+            "mass_imbalance_fraction": 8.931647622750059e-11,
+            "convective_total_energy_imbalance_fraction": 1.3728636219100191e-09,
+            "total_T_out_in_difference_K": 1.4504734053844004e-06
+          },
+          {
+            "iteration": 2000.0,
+            "inlet": {
+              "sector_mass_flow_kg_s": -0.001802577860727,
+              "mesh_face_area_m2": 0.0001728738853181032,
+              "effective_circle_radius_m": 0.06298421052671918,
+              "full_flow_by_angle_kg_s": -0.12978560597446348,
+              "full_flow_by_face_area_kg_s": -0.12995048143349,
+              "sector_mass_flow_reconstructed_from_rho_U_area_kg_s": -0.0018343328164705656,
+              "mass_weighted_static_p_Pa": 133090.49454271176,
+              "mass_weighted_static_T_K": 991.7052517112155,
+              "mass_weighted_total_T_K": 991.9936934795854,
+              "mass_weighted_total_p_Pa": 133245.65788713944,
+              "mass_weighted_speed_m_s": 24.939355950018367,
+              "mass_weighted_axial_U_m_s": 24.939355950018367,
+              "convected_total_enthalpy_W": -2056.367750324172,
+              "rho_U_area_vs_phi_relative_difference": 0.0176164128248854
+            },
+            "outlet": {
+              "sector_mass_flow_kg_s": 0.001802577860566,
+              "mesh_face_area_m2": 1.1864075481354369e-05,
+              "effective_circle_radius_m": 0.016500000000015756,
+              "full_flow_by_angle_kg_s": 0.12978560596287148,
+              "full_flow_by_face_area_kg_s": 0.1299504814218833,
+              "sector_mass_flow_reconstructed_from_rho_U_area_kg_s": 0.0016150520437142233,
+              "mass_weighted_static_p_Pa": 101325.0,
+              "mass_weighted_static_T_K": 932.4137292463354,
+              "mass_weighted_total_T_K": 991.9936949300588,
+              "mass_weighted_total_p_Pa": 129869.18547631695,
+              "mass_weighted_speed_m_s": 370.17822742986294,
+              "mass_weighted_axial_U_m_s": 359.49765851535136,
+              "convected_total_enthalpy_W": 2056.3677531472845,
+              "rho_U_area_vs_phi_relative_difference": -0.10403202044925518
+            },
+            "wall_mass_flow_kg_s": -2.3434115808001214e-20,
+            "wedgeLow_mass_flow_kg_s": -3.6109697572500073e-16,
+            "wedgeHigh_mass_flow_kg_s": 1.8252861738307e-14,
+            "mass_imbalance_fraction": 8.931647622750059e-11,
+            "convective_total_energy_imbalance_fraction": 1.3728636219100191e-09,
+            "total_T_out_in_difference_K": 1.4504734053844004e-06
+          },
+          {
+            "iteration": 2250.0,
+            "inlet": {
+              "sector_mass_flow_kg_s": -0.001802577860727,
+              "mesh_face_area_m2": 0.0001728738853181032,
+              "effective_circle_radius_m": 0.06298421052671918,
+              "full_flow_by_angle_kg_s": -0.12978560597446348,
+              "full_flow_by_face_area_kg_s": -0.12995048143349,
+              "sector_mass_flow_reconstructed_from_rho_U_area_kg_s": -0.0018343328164705656,
+              "mass_weighted_static_p_Pa": 133090.49454271176,
+              "mass_weighted_static_T_K": 991.7052517112155,
+              "mass_weighted_total_T_K": 991.9936934795854,
+              "mass_weighted_total_p_Pa": 133245.65788713944,
+              "mass_weighted_speed_m_s": 24.939355950018367,
+              "mass_weighted_axial_U_m_s": 24.939355950018367,
+              "convected_total_enthalpy_W": -2056.367750324172,
+              "rho_U_area_vs_phi_relative_difference": 0.0176164128248854
+            },
+            "outlet": {
+              "sector_mass_flow_kg_s": 0.001802577860566,
+              "mesh_face_area_m2": 1.1864075481354369e-05,
+              "effective_circle_radius_m": 0.016500000000015756,
+              "full_flow_by_angle_kg_s": 0.12978560596287148,
+              "full_flow_by_face_area_kg_s": 0.1299504814218833,
+              "sector_mass_flow_reconstructed_from_rho_U_area_kg_s": 0.0016150520437142233,
+              "mass_weighted_static_p_Pa": 101325.0,
+              "mass_weighted_static_T_K": 932.4137292463354,
+              "mass_weighted_total_T_K": 991.9936949300588,
+              "mass_weighted_total_p_Pa": 129869.18547631695,
+              "mass_weighted_speed_m_s": 370.17822742986294,
+              "mass_weighted_axial_U_m_s": 359.49765851535136,
+              "convected_total_enthalpy_W": 2056.3677531472845,
+              "rho_U_area_vs_phi_relative_difference": -0.10403202044925518
+            },
+            "wall_mass_flow_kg_s": -1.1077605529999943e-19,
+            "wedgeLow_mass_flow_kg_s": -3.611286080779999e-16,
+            "wedgeHigh_mass_flow_kg_s": 1.8252827564392e-14,
+            "mass_imbalance_fraction": 8.931647622750059e-11,
+            "convective_total_energy_imbalance_fraction": 1.3728636219100191e-09,
+            "total_T_out_in_difference_K": 1.4504734053844004e-06
+          },
+          {
+            "iteration": 2500.0,
+            "inlet": {
+              "sector_mass_flow_kg_s": -0.001802577860727,
+              "mesh_face_area_m2": 0.0001728738853181032,
+              "effective_circle_radius_m": 0.06298421052671918,
+              "full_flow_by_angle_kg_s": -0.12978560597446348,
+              "full_flow_by_face_area_kg_s": -0.12995048143349,
+              "sector_mass_flow_reconstructed_from_rho_U_area_kg_s": -0.0018343328164705656,
+              "mass_weighted_static_p_Pa": 133090.49454271176,
+              "mass_weighted_static_T_K": 991.7052517112155,
+              "mass_weighted_total_T_K": 991.9936934795854,
+              "mass_weighted_total_p_Pa": 133245.65788713944,
+              "mass_weighted_speed_m_s": 24.939355950018367,
+              "mass_weighted_axial_U_m_s": 24.939355950018367,
+              "convected_total_enthalpy_W": -2056.367750324172,
+              "rho_U_area_vs_phi_relative_difference": 0.0176164128248854
+            },
+            "outlet": {
+              "sector_mass_flow_kg_s": 0.001802577860566,
+              "mesh_face_area_m2": 1.1864075481354369e-05,
+              "effective_circle_radius_m": 0.016500000000015756,
+              "full_flow_by_angle_kg_s": 0.12978560596287148,
+              "full_flow_by_face_area_kg_s": 0.1299504814218833,
+              "sector_mass_flow_reconstructed_from_rho_U_area_kg_s": 0.0016150520437142233,
+              "mass_weighted_static_p_Pa": 101325.0,
+              "mass_weighted_static_T_K": 932.4137292463354,
+              "mass_weighted_total_T_K": 991.9936949300588,
+              "mass_weighted_total_p_Pa": 129869.18547631695,
+              "mass_weighted_speed_m_s": 370.17822742986294,
+              "mass_weighted_axial_U_m_s": 359.49765851535136,
+              "convected_total_enthalpy_W": 2056.3677531472845,
+              "rho_U_area_vs_phi_relative_difference": -0.10403202044925518
+            },
+            "wall_mass_flow_kg_s": 2.7809399039399904e-19,
+            "wedgeLow_mass_flow_kg_s": -3.6113184089300374e-16,
+            "wedgeHigh_mass_flow_kg_s": 1.8252837325111997e-14,
+            "mass_imbalance_fraction": 8.931647622750059e-11,
+            "convective_total_energy_imbalance_fraction": 1.3728636219100191e-09,
+            "total_T_out_in_difference_K": 1.4504734053844004e-06
+          }
+        ],
+        "last_saved_output_relative_change": {
+          "full_flow_by_face_area_kg_s": 0.0,
+          "mass_weighted_total_T_K": 0.0,
+          "mass_weighted_speed_m_s": 0.0
+        },
+        "last_residuals": {
+          "Ux": {
+            "initial": 2.908290254e-15,
+            "final": 2.908290254e-15
+          },
+          "Uy": {
+            "initial": 7.756222457e-15,
+            "final": 7.756222457e-15
+          },
+          "Uz": {
+            "initial": 2.120804163e-07,
+            "final": 1.3638167076e-11
+          },
+          "h": {
+            "initial": 7.5217683411e-11,
+            "final": 7.5217683411e-11
+          },
+          "p": {
+            "initial": 9.1576819115e-10,
+            "final": 9.1576819115e-10
+          }
+        },
+        "energy_balance_limit": "Convective h0 flux diagnostic only; molecular open-boundary conductive flux not independently integrated",
+        "interpretation_limit": "Prescribed upstream total state and exit static pressure; output flow is not compressor/turbine map-matched performance. Slip laminar nonreacting downstream duct only."
+      },
+      {
+        "case": "/workspace/rocket-planer/Turbojet/C3_Simulation/02_cfd/cases/hypothetical_D33/30x9",
+        "mesh_OK": true,
+        "normal_End": true,
+        "cells": 270,
+        "theta_rad": 0.08726646259829136,
+        "angle_scale_360": 72.0000000011758,
+        "mesh_area_scale_360": 72.09146648515895,
+        "chord_to_sector_area_ratio": 0.9987312439537906,
+        "p0_Pa": 133245.65774953272,
+        "T0_K": 991.9936932195413,
+        "Cp_J_kgK": 1150.0,
+        "gamma": 1.3325608342989572,
+        "R_from_eos_internal_min_max": [
+          287.00025709030655,
+          287.00025711760554
+        ],
+        "minimum_T_K": 929.00895123,
+        "minimum_p_Pa": 108371.58068,
+        "history_last_saved": [
+          {
+            "iteration": 1750.0,
+            "inlet": {
+              "sector_mass_flow_kg_s": -0.001773075427268,
+              "mesh_face_area_m2": 0.00017287388531844392,
+              "effective_circle_radius_m": 0.06298421052678126,
+              "full_flow_by_angle_kg_s": -0.12766143076538078,
+              "full_flow_by_face_area_kg_s": -0.1278236077405499,
+              "sector_mass_flow_reconstructed_from_rho_U_area_kg_s": -0.001792371219832203,
+              "mass_weighted_static_p_Pa": 133095.7595846675,
+              "mass_weighted_static_T_K": 991.7150442506598,
+              "mass_weighted_total_T_K": 991.9936934717025,
+              "mass_weighted_total_p_Pa": 133245.65788521446,
+              "mass_weighted_speed_m_s": 24.501056745757463,
+              "mass_weighted_axial_U_m_s": 24.501056745757463,
+              "convected_total_enthalpy_W": -2022.7115881844256,
+              "rho_U_area_vs_phi_relative_difference": 0.010882668761550895
+            },
+            "outlet": {
+              "sector_mass_flow_kg_s": 0.001773075426783,
+              "mesh_face_area_m2": 1.186407548139015e-05,
+              "effective_circle_radius_m": 0.016500000000040635,
+              "full_flow_by_angle_kg_s": 0.12766143073046077,
+              "full_flow_by_face_area_kg_s": 0.12782360770558554,
+              "sector_mass_flow_reconstructed_from_rho_U_area_kg_s": 0.0016533256362554402,
+              "mass_weighted_static_p_Pa": 101324.99999999999,
+              "mass_weighted_static_T_K": 929.6831856450981,
+              "mass_weighted_total_T_K": 991.9936947472286,
+              "mass_weighted_total_p_Pa": 131404.41554274847,
+              "mass_weighted_speed_m_s": 378.5654921567909,
+              "mass_weighted_axial_U_m_s": 366.9711459976887,
+              "convected_total_enthalpy_W": 2022.7115902319856,
+              "rho_U_area_vs_phi_relative_difference": -0.06753789980882495
+            },
+            "wall_mass_flow_kg_s": 1.6186249559299862e-19,
+            "wedgeLow_mass_flow_kg_s": 1.770905150492499e-15,
+            "wedgeHigh_mass_flow_kg_s": 3.461075177793026e-16,
+            "mass_imbalance_fraction": 2.73536056891309e-10,
+            "convective_total_energy_imbalance_fraction": 1.01228468947557e-09,
+            "total_T_out_in_difference_K": 1.2755260740959784e-06
+          },
+          {
+            "iteration": 2000.0,
+            "inlet": {
+              "sector_mass_flow_kg_s": -0.001773075427268,
+              "mesh_face_area_m2": 0.00017287388531844392,
+              "effective_circle_radius_m": 0.06298421052678126,
+              "full_flow_by_angle_kg_s": -0.12766143076538078,
+              "full_flow_by_face_area_kg_s": -0.1278236077405499,
+              "sector_mass_flow_reconstructed_from_rho_U_area_kg_s": -0.001792371219832203,
+              "mass_weighted_static_p_Pa": 133095.7595846675,
+              "mass_weighted_static_T_K": 991.7150442506598,
+              "mass_weighted_total_T_K": 991.9936934717025,
+              "mass_weighted_total_p_Pa": 133245.65788521446,
+              "mass_weighted_speed_m_s": 24.501056745757463,
+              "mass_weighted_axial_U_m_s": 24.501056745757463,
+              "convected_total_enthalpy_W": -2022.7115881844256,
+              "rho_U_area_vs_phi_relative_difference": 0.010882668761550895
+            },
+            "outlet": {
+              "sector_mass_flow_kg_s": 0.001773075426783,
+              "mesh_face_area_m2": 1.186407548139015e-05,
+              "effective_circle_radius_m": 0.016500000000040635,
+              "full_flow_by_angle_kg_s": 0.12766143073046077,
+              "full_flow_by_face_area_kg_s": 0.12782360770558554,
+              "sector_mass_flow_reconstructed_from_rho_U_area_kg_s": 0.0016533256362554402,
+              "mass_weighted_static_p_Pa": 101324.99999999999,
+              "mass_weighted_static_T_K": 929.6831856450981,
+              "mass_weighted_total_T_K": 991.9936947472286,
+              "mass_weighted_total_p_Pa": 131404.41554274847,
+              "mass_weighted_speed_m_s": 378.5654921567909,
+              "mass_weighted_axial_U_m_s": 366.9711459976887,
+              "convected_total_enthalpy_W": 2022.7115902319856,
+              "rho_U_area_vs_phi_relative_difference": -0.06753789980882495
+            },
+            "wall_mass_flow_kg_s": 9.730077278009769e-20,
+            "wedgeLow_mass_flow_kg_s": 1.7709020907283001e-15,
+            "wedgeHigh_mass_flow_kg_s": 3.460931830373013e-16,
+            "mass_imbalance_fraction": 2.73536056891309e-10,
+            "convective_total_energy_imbalance_fraction": 1.01228468947557e-09,
+            "total_T_out_in_difference_K": 1.2755260740959784e-06
+          },
+          {
+            "iteration": 2250.0,
+            "inlet": {
+              "sector_mass_flow_kg_s": -0.001773075427268,
+              "mesh_face_area_m2": 0.00017287388531844392,
+              "effective_circle_radius_m": 0.06298421052678126,
+              "full_flow_by_angle_kg_s": -0.12766143076538078,
+              "full_flow_by_face_area_kg_s": -0.1278236077405499,
+              "sector_mass_flow_reconstructed_from_rho_U_area_kg_s": -0.001792371219832203,
+              "mass_weighted_static_p_Pa": 133095.7595846675,
+              "mass_weighted_static_T_K": 991.7150442506598,
+              "mass_weighted_total_T_K": 991.9936934717025,
+              "mass_weighted_total_p_Pa": 133245.65788521446,
+              "mass_weighted_speed_m_s": 24.501056745757463,
+              "mass_weighted_axial_U_m_s": 24.501056745757463,
+              "convected_total_enthalpy_W": -2022.7115881844256,
+              "rho_U_area_vs_phi_relative_difference": 0.010882668761550895
+            },
+            "outlet": {
+              "sector_mass_flow_kg_s": 0.001773075426783,
+              "mesh_face_area_m2": 1.186407548139015e-05,
+              "effective_circle_radius_m": 0.016500000000040635,
+              "full_flow_by_angle_kg_s": 0.12766143073046077,
+              "full_flow_by_face_area_kg_s": 0.12782360770558554,
+              "sector_mass_flow_reconstructed_from_rho_U_area_kg_s": 0.0016533256362554402,
+              "mass_weighted_static_p_Pa": 101324.99999999999,
+              "mass_weighted_static_T_K": 929.6831856450981,
+              "mass_weighted_total_T_K": 991.9936947472286,
+              "mass_weighted_total_p_Pa": 131404.41554274847,
+              "mass_weighted_speed_m_s": 378.5654921567909,
+              "mass_weighted_axial_U_m_s": 366.9711459976887,
+              "convected_total_enthalpy_W": 2022.7115902319856,
+              "rho_U_area_vs_phi_relative_difference": -0.06753789980882495
+            },
+            "wall_mass_flow_kg_s": -6.293117072800142e-20,
+            "wedgeLow_mass_flow_kg_s": 1.7708985370838024e-15,
+            "wedgeHigh_mass_flow_kg_s": 3.460968706296988e-16,
+            "mass_imbalance_fraction": 2.73536056891309e-10,
+            "convective_total_energy_imbalance_fraction": 1.01228468947557e-09,
+            "total_T_out_in_difference_K": 1.2755260740959784e-06
+          },
+          {
+            "iteration": 2500.0,
+            "inlet": {
+              "sector_mass_flow_kg_s": -0.001773075427268,
+              "mesh_face_area_m2": 0.00017287388531844392,
+              "effective_circle_radius_m": 0.06298421052678126,
+              "full_flow_by_angle_kg_s": -0.12766143076538078,
+              "full_flow_by_face_area_kg_s": -0.1278236077405499,
+              "sector_mass_flow_reconstructed_from_rho_U_area_kg_s": -0.001792371219832203,
+              "mass_weighted_static_p_Pa": 133095.7595846675,
+              "mass_weighted_static_T_K": 991.7150442506598,
+              "mass_weighted_total_T_K": 991.9936934717025,
+              "mass_weighted_total_p_Pa": 133245.65788521446,
+              "mass_weighted_speed_m_s": 24.501056745757463,
+              "mass_weighted_axial_U_m_s": 24.501056745757463,
+              "convected_total_enthalpy_W": -2022.7115881844256,
+              "rho_U_area_vs_phi_relative_difference": 0.010882668761550895
+            },
+            "outlet": {
+              "sector_mass_flow_kg_s": 0.001773075426783,
+              "mesh_face_area_m2": 1.186407548139015e-05,
+              "effective_circle_radius_m": 0.016500000000040635,
+              "full_flow_by_angle_kg_s": 0.12766143073046077,
+              "full_flow_by_face_area_kg_s": 0.12782360770558554,
+              "sector_mass_flow_reconstructed_from_rho_U_area_kg_s": 0.0016533256362554402,
+              "mass_weighted_static_p_Pa": 101324.99999999999,
+              "mass_weighted_static_T_K": 929.6831856450981,
+              "mass_weighted_total_T_K": 991.9936947472286,
+              "mass_weighted_total_p_Pa": 131404.41554274847,
+              "mass_weighted_speed_m_s": 378.5654921567909,
+              "mass_weighted_axial_U_m_s": 366.9711459976887,
+              "convected_total_enthalpy_W": 2022.7115902319856,
+              "rho_U_area_vs_phi_relative_difference": -0.06753789980882495
+            },
+            "wall_mass_flow_kg_s": 1.093608720160989e-19,
+            "wedgeLow_mass_flow_kg_s": 1.7709018058737024e-15,
+            "wedgeHigh_mass_flow_kg_s": 3.460983096098998e-16,
+            "mass_imbalance_fraction": 2.73536056891309e-10,
+            "convective_total_energy_imbalance_fraction": 1.01228468947557e-09,
+            "total_T_out_in_difference_K": 1.2755260740959784e-06
+          }
+        ],
+        "last_saved_output_relative_change": {
+          "full_flow_by_face_area_kg_s": 0.0,
+          "mass_weighted_total_T_K": 0.0,
+          "mass_weighted_speed_m_s": 0.0
+        },
+        "last_residuals": {
+          "Ux": {
+            "initial": 6.4064033774e-15,
+            "final": 6.4064033774e-15
+          },
+          "Uy": {
+            "initial": 2.0653605855e-14,
+            "final": 2.0653605855e-14
+          },
+          "Uz": {
+            "initial": 3.5476068743e-07,
+            "final": 3.308493759e-11
+          },
+          "h": {
+            "initial": 5.643270784e-11,
+            "final": 5.643270784e-11
+          },
+          "p": {
+            "initial": 8.6441459233e-10,
+            "final": 8.6441459233e-10
+          }
+        },
+        "energy_balance_limit": "Convective h0 flux diagnostic only; molecular open-boundary conductive flux not independently integrated",
+        "interpretation_limit": "Prescribed upstream total state and exit static pressure; output flow is not compressor/turbine map-matched performance. Slip laminar nonreacting downstream duct only."
+      },
+      {
+        "case": "/workspace/rocket-planer/Turbojet/C3_Simulation/02_cfd/cases/hypothetical_D33/40x12",
+        "mesh_OK": true,
+        "normal_End": true,
+        "cells": 480,
+        "theta_rad": 0.08726646259829136,
+        "angle_scale_360": 72.0000000011758,
+        "mesh_area_scale_360": 72.09146648515895,
+        "chord_to_sector_area_ratio": 0.9987312439537906,
+        "p0_Pa": 133245.65774953272,
+        "T0_K": 991.9936932195413,
+        "Cp_J_kgK": 1150.0,
+        "gamma": 1.3325608342989572,
+        "R_from_eos_internal_min_max": [
+          287.00025708861415,
+          287.0002571171895
+        ],
+        "minimum_T_K": 927.95848619,
+        "minimum_p_Pa": 106622.12415,
+        "history_last_saved": [
+          {
+            "iteration": 1750.0,
+            "inlet": {
+              "sector_mass_flow_kg_s": -0.001756025323162,
+              "mesh_face_area_m2": 0.00017287388531786837,
+              "effective_circle_radius_m": 0.06298421052667641,
+              "full_flow_by_angle_kg_s": -0.12643382326972874,
+              "full_flow_by_face_area_kg_s": -0.12659444073182374,
+              "sector_mass_flow_reconstructed_from_rho_U_area_kg_s": -0.0017696664007536512,
+              "mass_weighted_static_p_Pa": 133098.71493466318,
+              "mass_weighted_static_T_K": 991.7205407851607,
+              "mass_weighted_total_T_K": 991.9936934651288,
+              "mass_weighted_total_p_Pa": 133245.65788229805,
+              "mass_weighted_speed_m_s": 24.25356708225007,
+              "mass_weighted_axial_U_m_s": 24.25356708225007,
+              "convected_total_enthalpy_W": -2003.260953063034,
+              "rho_U_area_vs_phi_relative_difference": 0.007768155397148997
+            },
+            "outlet": {
+              "sector_mass_flow_kg_s": 0.001756025321721,
+              "mesh_face_area_m2": 1.1864075481435318e-05,
+              "effective_circle_radius_m": 0.016500000000072044,
+              "full_flow_by_angle_kg_s": 0.12643382316597673,
+              "full_flow_by_face_area_kg_s": 0.1265944406279399,
+              "sector_mass_flow_reconstructed_from_rho_U_area_kg_s": 0.0016700711296711208,
+              "mass_weighted_static_p_Pa": 101325.0,
+              "mass_weighted_static_T_K": 928.4843541302375,
+              "mass_weighted_total_T_K": 991.9936946227613,
+              "mass_weighted_total_p_Pa": 132085.54041514677,
+              "mass_weighted_speed_m_s": 382.19030175342624,
+              "mass_weighted_axial_U_m_s": 370.2464046616291,
+              "convected_total_enthalpy_W": 2003.2609537569083,
+              "rho_U_area_vs_phi_relative_difference": -0.04894815068249662
+            },
+            "wall_mass_flow_kg_s": -9.557839735909877e-20,
+            "wedgeLow_mass_flow_kg_s": 1.3003211037369128e-14,
+            "wedgeHigh_mass_flow_kg_s": -5.527901314260698e-15,
+            "mass_imbalance_fraction": 8.206032555553736e-10,
+            "convective_total_energy_imbalance_fraction": 3.4637234738976126e-10,
+            "total_T_out_in_difference_K": 1.1576324823181494e-06
+          },
+          {
+            "iteration": 2000.0,
+            "inlet": {
+              "sector_mass_flow_kg_s": -0.001756025323162,
+              "mesh_face_area_m2": 0.00017287388531786837,
+              "effective_circle_radius_m": 0.06298421052667641,
+              "full_flow_by_angle_kg_s": -0.12643382326972874,
+              "full_flow_by_face_area_kg_s": -0.12659444073182374,
+              "sector_mass_flow_reconstructed_from_rho_U_area_kg_s": -0.0017696664007536512,
+              "mass_weighted_static_p_Pa": 133098.71493466318,
+              "mass_weighted_static_T_K": 991.7205407851607,
+              "mass_weighted_total_T_K": 991.9936934651288,
+              "mass_weighted_total_p_Pa": 133245.65788229805,
+              "mass_weighted_speed_m_s": 24.25356708225007,
+              "mass_weighted_axial_U_m_s": 24.25356708225007,
+              "convected_total_enthalpy_W": -2003.260953063034,
+              "rho_U_area_vs_phi_relative_difference": 0.007768155397148997
+            },
+            "outlet": {
+              "sector_mass_flow_kg_s": 0.001756025321721,
+              "mesh_face_area_m2": 1.1864075481435318e-05,
+              "effective_circle_radius_m": 0.016500000000072044,
+              "full_flow_by_angle_kg_s": 0.12643382316597673,
+              "full_flow_by_face_area_kg_s": 0.1265944406279399,
+              "sector_mass_flow_reconstructed_from_rho_U_area_kg_s": 0.0016700711296711208,
+              "mass_weighted_static_p_Pa": 101325.0,
+              "mass_weighted_static_T_K": 928.4843541302375,
+              "mass_weighted_total_T_K": 991.9936946227613,
+              "mass_weighted_total_p_Pa": 132085.54041514677,
+              "mass_weighted_speed_m_s": 382.19030175342624,
+              "mass_weighted_axial_U_m_s": 370.2464046616291,
+              "convected_total_enthalpy_W": 2003.2609537569083,
+              "rho_U_area_vs_phi_relative_difference": -0.04894815068249662
+            },
+            "wall_mass_flow_kg_s": -1.8324929401239899e-19,
+            "wedgeLow_mass_flow_kg_s": 1.3003214839544826e-14,
+            "wedgeHigh_mass_flow_kg_s": -5.527898381709899e-15,
+            "mass_imbalance_fraction": 8.206032555553736e-10,
+            "convective_total_energy_imbalance_fraction": 3.4637234738976126e-10,
+            "total_T_out_in_difference_K": 1.1576324823181494e-06
+          },
+          {
+            "iteration": 2250.0,
+            "inlet": {
+              "sector_mass_flow_kg_s": -0.001756025323162,
+              "mesh_face_area_m2": 0.00017287388531786837,
+              "effective_circle_radius_m": 0.06298421052667641,
+              "full_flow_by_angle_kg_s": -0.12643382326972874,
+              "full_flow_by_face_area_kg_s": -0.12659444073182374,
+              "sector_mass_flow_reconstructed_from_rho_U_area_kg_s": -0.0017696664007536512,
+              "mass_weighted_static_p_Pa": 133098.71493466318,
+              "mass_weighted_static_T_K": 991.7205407851607,
+              "mass_weighted_total_T_K": 991.9936934651288,
+              "mass_weighted_total_p_Pa": 133245.65788229805,
+              "mass_weighted_speed_m_s": 24.25356708225007,
+              "mass_weighted_axial_U_m_s": 24.25356708225007,
+              "convected_total_enthalpy_W": -2003.260953063034,
+              "rho_U_area_vs_phi_relative_difference": 0.007768155397148997
+            },
+            "outlet": {
+              "sector_mass_flow_kg_s": 0.001756025321721,
+              "mesh_face_area_m2": 1.1864075481435318e-05,
+              "effective_circle_radius_m": 0.016500000000072044,
+              "full_flow_by_angle_kg_s": 0.12643382316597673,
+              "full_flow_by_face_area_kg_s": 0.1265944406279399,
+              "sector_mass_flow_reconstructed_from_rho_U_area_kg_s": 0.0016700711296711208,
+              "mass_weighted_static_p_Pa": 101325.0,
+              "mass_weighted_static_T_K": 928.4843541302375,
+              "mass_weighted_total_T_K": 991.9936946227613,
+              "mass_weighted_total_p_Pa": 132085.54041514677,
+              "mass_weighted_speed_m_s": 382.19030175342624,
+              "mass_weighted_axial_U_m_s": 370.2464046616291,
+              "convected_total_enthalpy_W": 2003.2609537569083,
+              "rho_U_area_vs_phi_relative_difference": -0.04894815068249662
+            },
+            "wall_mass_flow_kg_s": 7.884283262000057e-20,
+            "wedgeLow_mass_flow_kg_s": 1.300320449654472e-14,
+            "wedgeHigh_mass_flow_kg_s": -5.5278966880205e-15,
+            "mass_imbalance_fraction": 8.206032555553736e-10,
+            "convective_total_energy_imbalance_fraction": 3.4637234738976126e-10,
+            "total_T_out_in_difference_K": 1.1576324823181494e-06
+          },
+          {
+            "iteration": 2500.0,
+            "inlet": {
+              "sector_mass_flow_kg_s": -0.001756025323162,
+              "mesh_face_area_m2": 0.00017287388531786837,
+              "effective_circle_radius_m": 0.06298421052667641,
+              "full_flow_by_angle_kg_s": -0.12643382326972874,
+              "full_flow_by_face_area_kg_s": -0.12659444073182374,
+              "sector_mass_flow_reconstructed_from_rho_U_area_kg_s": -0.0017696664007536512,
+              "mass_weighted_static_p_Pa": 133098.71493466318,
+              "mass_weighted_static_T_K": 991.7205407851607,
+              "mass_weighted_total_T_K": 991.9936934651288,
+              "mass_weighted_total_p_Pa": 133245.65788229805,
+              "mass_weighted_speed_m_s": 24.25356708225007,
+              "mass_weighted_axial_U_m_s": 24.25356708225007,
+              "convected_total_enthalpy_W": -2003.260953063034,
+              "rho_U_area_vs_phi_relative_difference": 0.007768155397148997
+            },
+            "outlet": {
+              "sector_mass_flow_kg_s": 0.001756025321721,
+              "mesh_face_area_m2": 1.1864075481435318e-05,
+              "effective_circle_radius_m": 0.016500000000072044,
+              "full_flow_by_angle_kg_s": 0.12643382316597673,
+              "full_flow_by_face_area_kg_s": 0.1265944406279399,
+              "sector_mass_flow_reconstructed_from_rho_U_area_kg_s": 0.0016700711296711208,
+              "mass_weighted_static_p_Pa": 101325.0,
+              "mass_weighted_static_T_K": 928.4843541302375,
+              "mass_weighted_total_T_K": 991.9936946227682,
+              "mass_weighted_total_p_Pa": 132085.5404151505,
+              "mass_weighted_speed_m_s": 382.1903017534473,
+              "mass_weighted_axial_U_m_s": 370.2464046616291,
+              "convected_total_enthalpy_W": 2003.2609537569224,
+              "rho_U_area_vs_phi_relative_difference": -0.04894815068249662
+            },
+            "wall_mass_flow_kg_s": -2.8182522282859907e-19,
+            "wedgeLow_mass_flow_kg_s": 1.3003197928355219e-14,
+            "wedgeHigh_mass_flow_kg_s": -5.527901045215999e-15,
+            "mass_imbalance_fraction": 8.206032555553736e-10,
+            "convective_total_energy_imbalance_fraction": 3.4637938449985227e-10,
+            "total_T_out_in_difference_K": 1.1576394172152504e-06
+          }
+        ],
+        "last_saved_output_relative_change": {
+          "full_flow_by_face_area_kg_s": 0.0,
+          "mass_weighted_total_T_K": 6.990868126088043e-15,
+          "mass_weighted_speed_m_s": 5.503034713860428e-14
+        },
+        "last_residuals": {
+          "Ux": {
+            "initial": 3.5039170847e-14,
+            "final": 3.5039170847e-14
+          },
+          "Uy": {
+            "initial": 3.0532725504e-13,
+            "final": 3.0532725504e-13
+          },
+          "Uz": {
+            "initial": 2.5639764474e-07,
+            "final": 3.815515118e-11
+          },
+          "h": {
+            "initial": 4.2214535774e-11,
+            "final": 4.2214535774e-11
+          },
+          "p": {
+            "initial": 8.2525962108e-10,
+            "final": 8.2525962108e-10
+          }
+        },
+        "energy_balance_limit": "Convective h0 flux diagnostic only; molecular open-boundary conductive flux not independently integrated",
+        "interpretation_limit": "Prescribed upstream total state and exit static pressure; output flow is not compressor/turbine map-matched performance. Slip laminar nonreacting downstream duct only."
+      }
+    ],
+    "structure": [
+      {
+        "name": "c1_backplate_64gon_3d_n16_60000",
+        "normal_job_finished": true,
+        "error_marker": false,
+        "input_nodes": 3077,
+        "frd_nodes": 3077,
+        "input_elements": 512,
+        "element_type": "C3D20R",
+        "units": "mm,tonne,s,MPa",
+        "rho_kg_m3": 2700.0,
+        "E_Pa": 70000000000.0,
+        "nu": 0.33,
+        "outer_radius_m": 0.07000000000000026,
+        "inner_radius_m": 0.0,
+        "omega_squared_s-2": 39478417.604357,
+        "rpm_from_load": 59999.999999999665,
+        "omega_squared_relative_error": 1.113479926231875e-14,
+        "solver_axis": [
+          0.0,
+          0.0,
+          1.0
+        ],
+        "C1_axis_mapping": "solver z -> C1 x, solver x/y -> C1 y/(z-90), midplane at C1 x146mm",
+        "boundaries": [
+          "XZERO,1,1,0",
+          "YZERO,2,2,0",
+          "ZZERO,3,3,0"
+        ],
+        "load_record": [
+          "ALLE",
+          "CENTRIF",
+          "39478417.604357",
+          "0.0",
+          "0.0",
+          "0.0",
+          "0",
+          "0",
+          "1"
+        ],
+        "free_outer_rim": true,
+        "maximum_nodal_vm_MPa": 217.47558914788905,
+        "maximum_nodal_hoop_MPa": 217.458,
+        "centre_hoop_mean_MPa": 217.23780000000002,
+        "rim_ur_mean_mm": 0.08725098535549627,
+        "maximum_ur_mm": 0.0886095,
+        "plane_stress_reference_peak_hoop_MPa": 217.40715226697552,
+        "sr_st_ur_unweighted_RMSE_MPa_MPa_mm": [
+          0.38869540341489134,
+          0.8202331754312645,
+          0.00021275384853662837
+        ],
+        "sr_st_RMSE_relative_to_peak": [
+          0.0017878685193280773,
+          0.0037727975684259916
+        ],
+        "raw_frd_vs_team_csv_max_abs_numerical_difference": 1.4210854715202004e-13,
+        "symmetry_plane_reaction_checks": {
+          "XZERO": {
+            "observed_N": -48629.9887,
+            "expected_N": -48630.582706011206,
+            "relative_error": 1.22146595444949e-05
+          },
+          "YZERO": {
+            "observed_N": -48629.9887,
+            "expected_N": -48630.582706011206,
+            "relative_error": 1.22146595444949e-05
+          }
+        },
+        "reference_comparison_is_exact_model_benchmark": false,
+        "material_allowable_rpm": null,
+        "scope": "Numerical linear elastic response only; no material strength, temperature, blades, hub, shaft, bore fit, fatigue or rotor-dynamics qualification"
+      },
+      {
+        "name": "c1_backplate_64gon_3d_n32_30000",
+        "normal_job_finished": true,
+        "error_marker": false,
+        "input_nodes": 20361,
+        "frd_nodes": 20361,
+        "input_elements": 4096,
+        "element_type": "C3D20R",
+        "units": "mm,tonne,s,MPa",
+        "rho_kg_m3": 2700.0,
+        "E_Pa": 70000000000.0,
+        "nu": 0.33,
+        "outer_radius_m": 0.07000000000000026,
+        "inner_radius_m": 0.0,
+        "omega_squared_s-2": 9869604.4010894,
+        "rpm_from_load": 30000.000000000062,
+        "omega_squared_relative_error": 4.15195904696625e-15,
+        "solver_axis": [
+          0.0,
+          0.0,
+          1.0
+        ],
+        "C1_axis_mapping": "solver z -> C1 x, solver x/y -> C1 y/(z-90), midplane at C1 x146mm",
+        "boundaries": [
+          "XZERO,1,1,0",
+          "YZERO,2,2,0",
+          "ZZERO,3,3,0"
+        ],
+        "load_record": [
+          "ALLE",
+          "CENTRIF",
+          "9869604.4010894",
+          "0.0",
+          "0.0",
+          "0.0",
+          "0",
+          "0",
+          "1"
+        ],
+        "free_outer_rim": true,
+        "maximum_nodal_vm_MPa": 54.324532688509365,
+        "maximum_nodal_hoop_MPa": 54.3231,
+        "centre_hoop_mean_MPa": 54.27278888888889,
+        "rim_ur_mean_mm": 0.021809136373991587,
+        "maximum_ur_mm": 0.02215294834779335,
+        "plane_stress_reference_peak_hoop_MPa": 54.35178806674471,
+        "sr_st_ur_unweighted_RMSE_MPa_MPa_mm": [
+          0.10631317080091236,
+          0.21918415707285582,
+          4.9451297604612366e-05
+        ],
+        "sr_st_RMSE_relative_to_peak": [
+          0.0019560197480597767,
+          0.004032694504984727
+        ],
+        "raw_frd_vs_team_csv_max_abs_numerical_difference": 3.552713678800501e-14,
+        "symmetry_plane_reaction_checks": {
+          "XZERO": {
+            "observed_N": -12157.62554,
+            "expected_N": -12157.645676502989,
+            "relative_error": 1.6562830934190858e-06
+          },
+          "YZERO": {
+            "observed_N": -12157.62554,
+            "expected_N": -12157.645676502989,
+            "relative_error": 1.6562830934190858e-06
+          }
+        },
+        "reference_comparison_is_exact_model_benchmark": false,
+        "material_allowable_rpm": null,
+        "scope": "Numerical linear elastic response only; no material strength, temperature, blades, hub, shaft, bore fit, fatigue or rotor-dynamics qualification"
+      },
+      {
+        "name": "c1_backplate_64gon_3d_n32_60000",
+        "normal_job_finished": true,
+        "error_marker": false,
+        "input_nodes": 20361,
+        "frd_nodes": 20361,
+        "input_elements": 4096,
+        "element_type": "C3D20R",
+        "units": "mm,tonne,s,MPa",
+        "rho_kg_m3": 2700.0,
+        "E_Pa": 70000000000.0,
+        "nu": 0.33,
+        "outer_radius_m": 0.07000000000000026,
+        "inner_radius_m": 0.0,
+        "omega_squared_s-2": 39478417.604357,
+        "rpm_from_load": 59999.999999999665,
+        "omega_squared_relative_error": 1.113479926231875e-14,
+        "solver_axis": [
+          0.0,
+          0.0,
+          1.0
+        ],
+        "C1_axis_mapping": "solver z -> C1 x, solver x/y -> C1 y/(z-90), midplane at C1 x146mm",
+        "boundaries": [
+          "XZERO,1,1,0",
+          "YZERO,2,2,0",
+          "ZZERO,3,3,0"
+        ],
+        "load_record": [
+          "ALLE",
+          "CENTRIF",
+          "39478417.604357",
+          "0.0",
+          "0.0",
+          "0.0",
+          "0",
+          "0",
+          "1"
+        ],
+        "free_outer_rim": true,
+        "maximum_nodal_vm_MPa": 217.2977307440451,
+        "maximum_nodal_hoop_MPa": 217.292,
+        "centre_hoop_mean_MPa": 217.0912222222222,
+        "rim_ur_mean_mm": 0.08723655613965797,
+        "maximum_ur_mm": 0.08861193481252963,
+        "plane_stress_reference_peak_hoop_MPa": 217.40715226697552,
+        "sr_st_ur_unweighted_RMSE_MPa_MPa_mm": [
+          0.42525204154338897,
+          0.8767360550462386,
+          0.00019780334151723268
+        ],
+        "sr_st_RMSE_relative_to_peak": [
+          0.0019560167966377684,
+          0.004032691868249158
+        ],
+        "raw_frd_vs_team_csv_max_abs_numerical_difference": 1.4210854715202004e-13,
+        "symmetry_plane_reaction_checks": {
+          "XZERO": {
+            "observed_N": -48630.498999999996,
+            "expected_N": -48630.582706011206,
+            "relative_error": 1.721262764131405e-06
+          },
+          "YZERO": {
+            "observed_N": -48630.498999999996,
+            "expected_N": -48630.582706011206,
+            "relative_error": 1.721262764131405e-06
+          }
+        },
+        "reference_comparison_is_exact_model_benchmark": false,
+        "material_allowable_rpm": null,
+        "scope": "Numerical linear elastic response only; no material strength, temperature, blades, hub, shaft, bore fit, fatigue or rotor-dynamics qualification"
+      },
+      {
+        "name": "c1_backplate_64gon_3d_n32_90000",
+        "normal_job_finished": true,
+        "error_marker": false,
+        "input_nodes": 20361,
+        "frd_nodes": 20361,
+        "input_elements": 4096,
+        "element_type": "C3D20R",
+        "units": "mm,tonne,s,MPa",
+        "rho_kg_m3": 2700.0,
+        "E_Pa": 70000000000.0,
+        "nu": 0.33,
+        "outer_radius_m": 0.07000000000000026,
+        "inner_radius_m": 0.0,
+        "omega_squared_s-2": 88826439.609804,
+        "rpm_from_load": 89999.9999999999,
+        "omega_squared_relative_error": 2.348582895253652e-15,
+        "solver_axis": [
+          0.0,
+          0.0,
+          1.0
+        ],
+        "C1_axis_mapping": "solver z -> C1 x, solver x/y -> C1 y/(z-90), midplane at C1 x146mm",
+        "boundaries": [
+          "XZERO,1,1,0",
+          "YZERO,2,2,0",
+          "ZZERO,3,3,0"
+        ],
+        "load_record": [
+          "ALLE",
+          "CENTRIF",
+          "88826439.609804",
+          "0.0",
+          "0.0",
+          "0.0",
+          "0",
+          "0",
+          "1"
+        ],
+        "free_outer_rim": true,
+        "maximum_nodal_vm_MPa": 488.92089417658246,
+        "maximum_nodal_hoop_MPa": 488.908,
+        "centre_hoop_mean_MPa": 488.4552222222222,
+        "rim_ur_mean_mm": 0.19628225905249463,
+        "maximum_ur_mm": 0.19937724223692133,
+        "plane_stress_reference_peak_hoop_MPa": 489.16609260069913,
+        "sr_st_ur_unweighted_RMSE_MPa_MPa_mm": [
+          0.9568207735043606,
+          1.97265999746563,
+          0.0004450569162318417
+        ],
+        "sr_st_RMSE_relative_to_peak": [
+          0.001956024319709753,
+          0.00403269978705554
+        ],
+        "raw_frd_vs_team_csv_max_abs_numerical_difference": 2.8421709430404007e-13,
+        "symmetry_plane_reaction_checks": {
+          "XZERO": {
+            "observed_N": -109418.6353,
+            "expected_N": -109418.81108852616,
+            "relative_error": 1.6065658583981313e-06
+          },
+          "YZERO": {
+            "observed_N": -109418.6353,
+            "expected_N": -109418.81108852616,
+            "relative_error": 1.6065658583981313e-06
+          }
+        },
+        "reference_comparison_is_exact_model_benchmark": false,
+        "material_allowable_rpm": null,
+        "scope": "Numerical linear elastic response only; no material strength, temperature, blades, hub, shaft, bore fit, fatigue or rotor-dynamics qualification"
+      },
+      {
+        "name": "c1_backplate_64gon_3d_n8_60000",
+        "normal_job_finished": true,
+        "error_marker": false,
+        "input_nodes": 531,
+        "frd_nodes": 531,
+        "input_elements": 64,
+        "element_type": "C3D20R",
+        "units": "mm,tonne,s,MPa",
+        "rho_kg_m3": 2700.0,
+        "E_Pa": 70000000000.0,
+        "nu": 0.33,
+        "outer_radius_m": 0.07000000000000026,
+        "inner_radius_m": 0.0,
+        "omega_squared_s-2": 39478417.604357,
+        "rpm_from_load": 59999.999999999665,
+        "omega_squared_relative_error": 1.113479926231875e-14,
+        "solver_axis": [
+          0.0,
+          0.0,
+          1.0
+        ],
+        "C1_axis_mapping": "solver z -> C1 x, solver x/y -> C1 y/(z-90), midplane at C1 x146mm",
+        "boundaries": [
+          "XZERO,1,1,0",
+          "YZERO,2,2,0",
+          "ZZERO,3,3,0"
+        ],
+        "load_record": [
+          "ALLE",
+          "CENTRIF",
+          "39478417.604357",
+          "0.0",
+          "0.0",
+          "0.0",
+          "0",
+          "0",
+          "1"
+        ],
+        "free_outer_rim": true,
+        "maximum_nodal_vm_MPa": 218.14317224123485,
+        "maximum_nodal_hoop_MPa": 218.107,
+        "centre_hoop_mean_MPa": 217.857,
+        "rim_ur_mean_mm": 0.08723394172942886,
+        "maximum_ur_mm": 0.08854085409702092,
+        "plane_stress_reference_peak_hoop_MPa": 217.40715226697552,
+        "sr_st_ur_unweighted_RMSE_MPa_MPa_mm": [
+          0.49487378750946215,
+          0.4067419922042264,
+          0.00023965355090995325
+        ],
+        "sr_st_RMSE_relative_to_peak": [
+          0.0022762534826902023,
+          0.0018708767764215417
+        ],
+        "raw_frd_vs_team_csv_max_abs_numerical_difference": 1.1368683772161603e-13,
+        "symmetry_plane_reaction_checks": {
+          "XZERO": {
+            "observed_N": -48625.906,
+            "expected_N": -48630.582706011206,
+            "relative_error": 9.616800274583724e-05
+          },
+          "YZERO": {
+            "observed_N": -48625.906,
+            "expected_N": -48630.582706011206,
+            "relative_error": 9.616800274583724e-05
+          }
+        },
+        "reference_comparison_is_exact_model_benchmark": false,
+        "material_allowable_rpm": null,
+        "scope": "Numerical linear elastic response only; no material strength, temperature, blades, hub, shaft, bore fit, fatigue or rotor-dynamics qualification"
+      },
+      {
+        "name": "verify_annulus_a8_cps8_n16",
+        "normal_job_finished": true,
+        "error_marker": false,
+        "input_nodes": 1633,
+        "frd_nodes": 1633,
+        "input_elements": 512,
+        "element_type": "CPS8",
+        "units": "mm,tonne,s,MPa",
+        "rho_kg_m3": 2700.0,
+        "E_Pa": 70000000000.0,
+        "nu": 0.33,
+        "outer_radius_m": 0.07000000000000053,
+        "inner_radius_m": 0.00799999999999995,
+        "omega_squared_s-2": 39478417.604357,
+        "rpm_from_load": 59999.999999999665,
+        "omega_squared_relative_error": 1.113479926231875e-14,
+        "solver_axis": [
+          0.0,
+          0.0,
+          1.0
+        ],
+        "C1_axis_mapping": "independent plane-stress benchmark, not C1 thickness",
+        "boundaries": [
+          "XZERO,1,1,0",
+          "YZERO,2,2,0",
+          "ALLN,3,3,0"
+        ],
+        "load_record": [
+          "ALLE",
+          "CENTRIF",
+          "39478417.604357",
+          "0.0",
+          "0.0",
+          "0.0",
+          "0",
+          "0",
+          "1"
+        ],
+        "free_outer_rim": true,
+        "maximum_nodal_vm_MPa": 435.93517325702356,
+        "maximum_nodal_hoop_MPa": 435.96781497475934,
+        "centre_hoop_mean_MPa": null,
+        "rim_ur_mean_mm": 0.09316435204296655,
+        "maximum_ur_mm": 0.09446362719020453,
+        "plane_stress_reference_peak_hoop_MPa": 435.9569678530949,
+        "sr_st_ur_unweighted_RMSE_MPa_MPa_mm": [
+          0.7459345167909364,
+          0.2480080566116055,
+          3.1597170240139755e-07
+        ],
+        "sr_st_RMSE_relative_to_peak": [
+          0.0017110278577822733,
+          0.0005688819651924388
+        ],
+        "raw_frd_vs_team_csv_max_abs_numerical_difference": 2.2737367544323206e-13,
+        "symmetry_plane_reaction_checks": {
+          "XZERO": {
+            "observed_N": -973.50362,
+            "expected_N": -973.5036687706554,
+            "relative_error": 5.0098070509687497e-08
+          },
+          "YZERO": {
+            "observed_N": -973.50362,
+            "expected_N": -973.5036687706554,
+            "relative_error": 5.0098070509687497e-08
+          }
+        },
+        "reference_comparison_is_exact_model_benchmark": true,
+        "material_allowable_rpm": null,
+        "scope": "Numerical linear elastic response only; no material strength, temperature, blades, hub, shaft, bore fit, fatigue or rotor-dynamics qualification"
+      },
+      {
+        "name": "verify_annulus_a8_cps8_n32",
+        "normal_job_finished": true,
+        "error_marker": false,
+        "input_nodes": 6337,
+        "frd_nodes": 6337,
+        "input_elements": 2048,
+        "element_type": "CPS8",
+        "units": "mm,tonne,s,MPa",
+        "rho_kg_m3": 2700.0,
+        "E_Pa": 70000000000.0,
+        "nu": 0.33,
+        "outer_radius_m": 0.07000000000000058,
+        "inner_radius_m": 0.00799999999999995,
+        "omega_squared_s-2": 39478417.604357,
+        "rpm_from_load": 59999.999999999665,
+        "omega_squared_relative_error": 1.113479926231875e-14,
+        "solver_axis": [
+          0.0,
+          0.0,
+          1.0
+        ],
+        "C1_axis_mapping": "independent plane-stress benchmark, not C1 thickness",
+        "boundaries": [
+          "XZERO,1,1,0",
+          "YZERO,2,2,0",
+          "ALLN,3,3,0"
+        ],
+        "load_record": [
+          "ALLE",
+          "CENTRIF",
+          "39478417.604357",
+          "0.0",
+          "0.0",
+          "0.0",
+          "0",
+          "0",
+          "1"
+        ],
+        "free_outer_rim": true,
+        "maximum_nodal_vm_MPa": 435.9717507406729,
+        "maximum_nodal_hoop_MPa": 435.9789739705213,
+        "centre_hoop_mean_MPa": null,
+        "rim_ur_mean_mm": 0.09316436208322824,
+        "maximum_ur_mm": 0.09459705171261935,
+        "plane_stress_reference_peak_hoop_MPa": 435.9569678530955,
+        "sr_st_ur_unweighted_RMSE_MPa_MPa_mm": [
+          0.1841231451793111,
+          0.06320109263226538,
+          3.6949406060884866e-08
+        ],
+        "sr_st_RMSE_relative_to_peak": [
+          0.00042234247587792916,
+          0.00014497094275956675
+        ],
+        "raw_frd_vs_team_csv_max_abs_numerical_difference": 2.8421709430404007e-13,
+        "symmetry_plane_reaction_checks": {
+          "XZERO": {
+            "observed_N": -973.50374,
+            "expected_N": -973.5036687706572,
+            "relative_error": 7.316802705996688e-08
+          },
+          "YZERO": {
+            "observed_N": -973.50374,
+            "expected_N": -973.5036687706572,
+            "relative_error": 7.316802705996688e-08
+          }
+        },
+        "reference_comparison_is_exact_model_benchmark": true,
+        "material_allowable_rpm": null,
+        "scope": "Numerical linear elastic response only; no material strength, temperature, blades, hub, shaft, bore fit, fatigue or rotor-dynamics qualification"
+      },
+      {
+        "name": "verify_annulus_a8_cps8_n8",
+        "normal_job_finished": true,
+        "error_marker": false,
+        "input_nodes": 433,
+        "frd_nodes": 433,
+        "input_elements": 128,
+        "element_type": "CPS8",
+        "units": "mm,tonne,s,MPa",
+        "rho_kg_m3": 2700.0,
+        "E_Pa": 70000000000.0,
+        "nu": 0.33,
+        "outer_radius_m": 0.07000000000000028,
+        "inner_radius_m": 0.007999999999999952,
+        "omega_squared_s-2": 39478417.604357,
+        "rpm_from_load": 59999.999999999665,
+        "omega_squared_relative_error": 1.113479926231875e-14,
+        "solver_axis": [
+          0.0,
+          0.0,
+          1.0
+        ],
+        "C1_axis_mapping": "independent plane-stress benchmark, not C1 thickness",
+        "boundaries": [
+          "XZERO,1,1,0",
+          "YZERO,2,2,0",
+          "ALLN,3,3,0"
+        ],
+        "load_record": [
+          "ALLE",
+          "CENTRIF",
+          "39478417.604357",
+          "0.0",
+          "0.0",
+          "0.0",
+          "0",
+          "0",
+          "1"
+        ],
+        "free_outer_rim": true,
+        "maximum_nodal_vm_MPa": 435.7223804093076,
+        "maximum_nodal_hoop_MPa": 435.86930937462824,
+        "centre_hoop_mean_MPa": null,
+        "rim_ur_mean_mm": 0.09316400253834822,
+        "maximum_ur_mm": 0.09444872503236694,
+        "plane_stress_reference_peak_hoop_MPa": 435.9569678530918,
+        "sr_st_ur_unweighted_RMSE_MPa_MPa_mm": [
+          2.977920046349397,
+          0.9835682112434091,
+          3.769504302684794e-06
+        ],
+        "sr_st_RMSE_relative_to_peak": [
+          0.00683076602953366,
+          0.002256113065670396
+        ],
+        "raw_frd_vs_team_csv_max_abs_numerical_difference": 1.7053025658242404e-13,
+        "symmetry_plane_reaction_checks": {
+          "XZERO": {
+            "observed_N": -973.5028,
+            "expected_N": -973.5036687706453,
+            "relative_error": 8.924164059849324e-07
+          },
+          "YZERO": {
+            "observed_N": -973.5028,
+            "expected_N": -973.5036687706453,
+            "relative_error": 8.924164059849324e-07
+          }
+        },
+        "reference_comparison_is_exact_model_benchmark": true,
+        "material_allowable_rpm": null,
+        "scope": "Numerical linear elastic response only; no material strength, temperature, blades, hub, shaft, bore fit, fatigue or rotor-dynamics qualification"
+      },
+      {
+        "name": "verify_solid_cps8_n16",
+        "normal_job_finished": true,
+        "error_marker": false,
+        "input_nodes": 833,
+        "frd_nodes": 833,
+        "input_elements": 256,
+        "element_type": "CPS8",
+        "units": "mm,tonne,s,MPa",
+        "rho_kg_m3": 2700.0,
+        "E_Pa": 70000000000.0,
+        "nu": 0.33,
+        "outer_radius_m": 0.07000000000000044,
+        "inner_radius_m": 0.0,
+        "omega_squared_s-2": 39478417.604357,
+        "rpm_from_load": 59999.999999999665,
+        "omega_squared_relative_error": 1.113479926231875e-14,
+        "solver_axis": [
+          0.0,
+          0.0,
+          1.0
+        ],
+        "C1_axis_mapping": "independent plane-stress benchmark, not C1 thickness",
+        "boundaries": [
+          "XZERO,1,1,0",
+          "YZERO,2,2,0",
+          "ALLN,3,3,0"
+        ],
+        "load_record": [
+          "ALLE",
+          "CENTRIF",
+          "39478417.604357",
+          "0.0",
+          "0.0",
+          "0.0",
+          "0",
+          "0",
+          "1"
+        ],
+        "free_outer_rim": true,
+        "maximum_nodal_vm_MPa": 217.63906334326492,
+        "maximum_nodal_hoop_MPa": 217.688,
+        "centre_hoop_mean_MPa": 217.688,
+        "rim_ur_mean_mm": 0.08748526590386195,
+        "maximum_ur_mm": 0.08870638299434157,
+        "plane_stress_reference_peak_hoop_MPa": 217.40715226697665,
+        "sr_st_ur_unweighted_RMSE_MPa_MPa_mm": [
+          0.3041472578938094,
+          0.1541449569609931,
+          2.1169665915890854e-06
+        ],
+        "sr_st_RMSE_relative_to_peak": [
+          0.0013989754004059428,
+          0.000709015114515196
+        ],
+        "raw_frd_vs_team_csv_max_abs_numerical_difference": 1.1368683772161603e-13,
+        "symmetry_plane_reaction_checks": {
+          "XZERO": {
+            "observed_N": -974.9519,
+            "expected_N": -974.9590011572187,
+            "relative_error": 7.283544446761678e-06
+          },
+          "YZERO": {
+            "observed_N": -974.9519,
+            "expected_N": -974.9590011572187,
+            "relative_error": 7.283544446761678e-06
+          }
+        },
+        "reference_comparison_is_exact_model_benchmark": true,
+        "material_allowable_rpm": null,
+        "scope": "Numerical linear elastic response only; no material strength, temperature, blades, hub, shaft, bore fit, fatigue or rotor-dynamics qualification"
+      },
+      {
+        "name": "verify_solid_cps8_n32",
+        "normal_job_finished": true,
+        "error_marker": false,
+        "input_nodes": 3201,
+        "frd_nodes": 3201,
+        "input_elements": 1024,
+        "element_type": "CPS8",
+        "units": "mm,tonne,s,MPa",
+        "rho_kg_m3": 2700.0,
+        "E_Pa": 70000000000.0,
+        "nu": 0.33,
+        "outer_radius_m": 0.07000000000000058,
+        "inner_radius_m": 0.0,
+        "omega_squared_s-2": 39478417.604357,
+        "rpm_from_load": 59999.999999999665,
+        "omega_squared_relative_error": 1.113479926231875e-14,
+        "solver_axis": [
+          0.0,
+          0.0,
+          1.0
+        ],
+        "C1_axis_mapping": "independent plane-stress benchmark, not C1 thickness",
+        "boundaries": [
+          "XZERO,1,1,0",
+          "YZERO,2,2,0",
+          "ALLN,3,3,0"
+        ],
+        "load_record": [
+          "ALLE",
+          "CENTRIF",
+          "39478417.604357",
+          "0.0",
+          "0.0",
+          "0.0",
+          "0",
+          "0",
+          "1"
+        ],
+        "free_outer_rim": true,
+        "maximum_nodal_vm_MPa": 217.46867240270274,
+        "maximum_nodal_hoop_MPa": 217.481,
+        "centre_hoop_mean_MPa": 217.481,
+        "rim_ur_mean_mm": 0.08748517100017988,
+        "maximum_ur_mm": 0.08871092976189573,
+        "plane_stress_reference_peak_hoop_MPa": 217.40715226697748,
+        "sr_st_ur_unweighted_RMSE_MPa_MPa_mm": [
+          0.08889918089382316,
+          0.04491425118639742,
+          4.005061686700415e-07
+        ],
+        "sr_st_RMSE_relative_to_peak": [
+          0.0004089064226583234,
+          0.0002065904949219077
+        ],
+        "raw_frd_vs_team_csv_max_abs_numerical_difference": 1.1368683772161603e-13,
+        "symmetry_plane_reaction_checks": {
+          "XZERO": {
+            "observed_N": -974.95834,
+            "expected_N": -974.9590011572242,
+            "relative_error": 6.781384892835509e-07
+          },
+          "YZERO": {
+            "observed_N": -974.95834,
+            "expected_N": -974.9590011572242,
+            "relative_error": 6.781384892835509e-07
+          }
+        },
+        "reference_comparison_is_exact_model_benchmark": true,
+        "material_allowable_rpm": null,
+        "scope": "Numerical linear elastic response only; no material strength, temperature, blades, hub, shaft, bore fit, fatigue or rotor-dynamics qualification"
+      },
+      {
+        "name": "verify_solid_cps8_n8",
+        "normal_job_finished": true,
+        "error_marker": false,
+        "input_nodes": 225,
+        "frd_nodes": 225,
+        "input_elements": 64,
+        "element_type": "CPS8",
+        "units": "mm,tonne,s,MPa",
+        "rho_kg_m3": 2700.0,
+        "E_Pa": 70000000000.0,
+        "nu": 0.33,
+        "outer_radius_m": 0.07000000000000028,
+        "inner_radius_m": 0.0,
+        "omega_squared_s-2": 39478417.604357,
+        "rpm_from_load": 59999.999999999665,
+        "omega_squared_relative_error": 1.113479926231875e-14,
+        "solver_axis": [
+          0.0,
+          0.0,
+          1.0
+        ],
+        "C1_axis_mapping": "independent plane-stress benchmark, not C1 thickness",
+        "boundaries": [
+          "XZERO,1,1,0",
+          "YZERO,2,2,0",
+          "ALLN,3,3,0"
+        ],
+        "load_record": [
+          "ALLE",
+          "CENTRIF",
+          "39478417.604357",
+          "0.0",
+          "0.0",
+          "0.0",
+          "0",
+          "0",
+          "1"
+        ],
+        "free_outer_rim": true,
+        "maximum_nodal_vm_MPa": 218.32061468930456,
+        "maximum_nodal_hoop_MPa": 218.516,
+        "centre_hoop_mean_MPa": 218.516,
+        "rim_ur_mean_mm": 0.08748599045952164,
+        "maximum_ur_mm": 0.08862801671348522,
+        "plane_stress_reference_peak_hoop_MPa": 217.40715226697571,
+        "sr_st_ur_unweighted_RMSE_MPa_MPa_mm": [
+          1.0099527142072382,
+          0.5152327905776367,
+          1.042182682025596e-05
+        ],
+        "sr_st_RMSE_relative_to_peak": [
+          0.004645443830509391,
+          0.002369898070073295
+        ],
+        "raw_frd_vs_team_csv_max_abs_numerical_difference": 8.526512829121202e-14,
+        "symmetry_plane_reaction_checks": {
+          "XZERO": {
+            "observed_N": -974.9037,
+            "expected_N": -974.9590011572122,
+            "relative_error": 5.672152074768814e-05
+          },
+          "YZERO": {
+            "observed_N": -974.9037,
+            "expected_N": -974.9590011572122,
+            "relative_error": 5.672152074768814e-05
+          }
+        },
+        "reference_comparison_is_exact_model_benchmark": true,
+        "material_allowable_rpm": null,
+        "scope": "Numerical linear elastic response only; no material strength, temperature, blades, hub, shaft, bore fit, fatigue or rotor-dynamics qualification"
+      }
+    ],
+    "structure_regressions": {
+      "source": "Independent original deck/log/FRD comparison, no team CSV imports",
+      "cases": {
+        "DISP": {
+          "axis_reversal_max_abs_difference": 0.0,
+          "SI_vs_mm_max_abs_difference": 1.0000000000287557e-07,
+          "SI_vs_mm_difference_normalized_by_peak": 1.1283918047484485e-06,
+          "zero_rotation_max_abs_response": 0.0,
+          "C1_world_X_vs_local_Z_max_abs_difference": 0.0
+        },
+        "STRESS": {
+          "axis_reversal_max_abs_difference": 0.0,
+          "SI_vs_mm_max_abs_difference": 0.0010000000000331966,
+          "SI_vs_mm_difference_normalized_by_peak": 4.576323930665016e-06,
+          "zero_rotation_max_abs_response": 0.0,
+          "C1_world_X_vs_local_Z_max_abs_difference": 0.0
+        }
+      },
+      "limit": "Unit and coordinate regressions validate implementation mappings; no material or engine qualification"
+    },
+    "dynamics": {
+      "scope": "Demand model only, no available-engine thrust or real control verification",
+      "original_requirements": "UNPROVEN",
+      "constant_force": {
+        "fixed_47": {
+          "assumed_force_N": 47.22975,
+          "terminal_speed_m_s": 15.0,
+          "tau_s": 10.884353741496598,
+          "analytic_exact_t15_s": null,
+          "analytic_exact_x15_m": null,
+          "max_raw_csv_speed_error_m_s": 5.649235745863734e-09,
+          "max_raw_csv_distance_error_m": 3.410343651921721e-08,
+          "max_raw_csv_thrust_work_error_J": 1.6106969269458205e-06,
+          "max_raw_csv_energy_balance_error_J": 8.037541761041211e-07,
+          "five_point_F_equals_ma_residual_max_N": 8.783675243817513e-07,
+          "exact_equilibrium_arrival_is_infinite": true
+        },
+        "force_cap_calm": {
+          "assumed_force_N": 62.22975,
+          "terminal_speed_m_s": 17.51092953161609,
+          "tau_s": 9.323623045120048,
+          "analytic_exact_t15_s": 11.938541795757752,
+          "analytic_exact_x15_m": 108.034377085827,
+          "max_raw_csv_speed_error_m_s": 1.156731599394334e-09,
+          "max_raw_csv_distance_error_m": 8.054840350268933e-09,
+          "max_raw_csv_thrust_work_error_J": 5.012498149881139e-07,
+          "max_raw_csv_energy_balance_error_J": 1.8957890688398038e-06,
+          "five_point_F_equals_ma_residual_max_N": 4.218873783656818e-07,
+          "exact_equilibrium_arrival_is_infinite": false
+        }
+      },
+      "independent_hold": {
+        "mdot_assumed_kg_s": 0.0024672,
+        "fuel_600s_kg": 1.48032,
+        "end_mass_kg": 28.51968,
+        "end_required_force_N": 46.939311216,
+        "total_work_J": 423760.77547200007,
+        "mass_kinetic_energy_term_J": -166.53599999999997,
+        "distance_m": 9000.0,
+        "max_raw_csv_analytic_errors": {
+          "mass_kg": 2.4868995751603507e-14,
+          "force_N": 7.105427357601002e-15,
+          "distance_m": 2.2737367544323206e-13,
+          "work_J": 2.3283064365386963e-10,
+          "mass_energy_J": 1.9895196601282805e-12,
+          "kinetic_energy_J": 3.183231456205249e-12,
+          "momentum_Ns": 7.815970093361102e-14,
+          "balance_J": 2.32574848268996e-10
+        },
+        "scope_limit": "Starts at target speed with30kg at hold start; acceleration/start fuel is unknown and not propagated. Ideal algebraic force cancels assumed load; no engine/RPM/fuel loop."
+      },
+      "scipy_provenance": {
+        "wheel": "/workspace/rocket-planer/Turbojet/C3_Simulation/04_dynamics/wheels/scipy-1.17.0-cp312-cp312-manylinux_2_27_x86_64.manylinux_2_28_x86_64.whl",
+        "sha256_recomputed": "9eeb9b5f5997f75507814ed9d298ab23f62cf79f5a3ef90031b1ee2506abdb5b",
+        "matches_saved_pypi_record": true,
+        "version": "1.17.0"
+      },
+      "team_numeric_checks": {
+        "rows": 30,
+        "status_limit": "Numerical check labels do not establish original hardware requirements"
+      },
+      "convergence_rows": [
+        {
+          "varied": "rtol",
+          "method": "RK45",
+          "rtol": "0.0001",
+          "atol": "1.0000000000000002e-06",
+          "max_step_s": "100.0",
+          "output_comparison_grid_s": "0.05",
+          "max_speed_error_m_s": "0.000570573921681472",
+          "max_distance_error_m": "0.007928256113814314",
+          "nfev": "104",
+          "accepted_steps": "16"
+        },
+        {
+          "varied": "rtol",
+          "method": "RK45",
+          "rtol": "1e-07",
+          "atol": "1e-09",
+          "max_step_s": "100.0",
+          "output_comparison_grid_s": "0.05",
+          "max_speed_error_m_s": "7.863933610963159e-07",
+          "max_distance_error_m": "5.470141104524373e-06",
+          "nfev": "266",
+          "accepted_steps": "42"
+        },
+        {
+          "varied": "rtol",
+          "method": "RK45",
+          "rtol": "1e-10",
+          "atol": "1e-12",
+          "max_step_s": "100.0",
+          "output_comparison_grid_s": "0.05",
+          "max_speed_error_m_s": "9.13345843400748e-10",
+          "max_distance_error_m": "5.134438652021345e-09",
+          "nfev": "860",
+          "accepted_steps": "143"
+        },
+        {
+          "varied": "max_step",
+          "method": "RK45",
+          "rtol": "0.001",
+          "atol": "1e-05",
+          "max_step_s": "5.0",
+          "output_comparison_grid_s": "0.05",
+          "max_speed_error_m_s": "0.0007167127887459657",
+          "max_distance_error_m": "0.007832461742339092",
+          "nfev": "110",
+          "accepted_steps": "18"
+        },
+        {
+          "varied": "max_step",
+          "method": "RK45",
+          "rtol": "0.001",
+          "atol": "1e-05",
+          "max_step_s": "1.0",
+          "output_comparison_grid_s": "0.05",
+          "max_speed_error_m_s": "1.314081288228408e-07",
+          "max_distance_error_m": "5.616467433355865e-07",
+          "nfev": "386",
+          "accepted_steps": "64"
+        },
+        {
+          "varied": "max_step",
+          "method": "RK45",
+          "rtol": "0.001",
+          "atol": "1e-05",
+          "max_step_s": "0.2",
+          "output_comparison_grid_s": "0.05",
+          "max_speed_error_m_s": "3.479780352755313e-11",
+          "max_distance_error_m": "1.60291335760121e-10",
+          "nfev": "1826",
+          "accepted_steps": "304"
+        }
+      ],
+      "independent_scipy_replay": {
+        "engine": "SciPy 1.17.0",
+        "script_imports_team_model": false,
+        "normal_success": true,
+        "time_s": 11.938541795801136,
+        "distance_m": 108.03437708656185,
+        "time_error_to_independent_exact_s": 4.338396308867232e-11,
+        "distance_error_to_independent_exact_m": 7.348432973230956e-10,
+        "nfev": 470
+      }
+    },
+    "solver_replay": {
+      "scope": "Independent solver replay of identical team inputs in isolated audit copies, confirming reproducibility only",
+      "cases": [
+        {
+          "command": [
+            "/workspace/work/turbojet_c3/03_structure/tools/root/usr/bin/ccx",
+            "-i",
+            "model"
+          ],
+          "cwd": "/workspace/work/turbojet_c3/05_validation/solver_replay/verify_solid_cps8_n32",
+          "returncode": 0,
+          "elapsed_s": 0.4673431530000016,
+          "log": "/workspace/work/turbojet_c3/05_validation/solver_replay/verify_solid_cps8_n32/solver.log",
+          "solver": "CalculiX",
+          "input_sha256": "b5e3425792aa190bc94f2ebc2e98fed0360e997124879625e7d55745cda10476",
+          "input_identical_to_team": true,
+          "job_finished": true,
+          "raw_frd_max_abs_field_difference": {
+            "DISP": 0.0,
+            "STRESS": 0.0,
+            "FORC": 0.0
+          }
+        },
+        {
+          "command": [
+            "/workspace/work/turbojet_c3/03_structure/tools/root/usr/bin/ccx",
+            "-i",
+            "model"
+          ],
+          "cwd": "/workspace/work/turbojet_c3/05_validation/solver_replay/c1_backplate_64gon_3d_n16_60000",
+          "returncode": 0,
+          "elapsed_s": 0.4180488990000413,
+          "log": "/workspace/work/turbojet_c3/05_validation/solver_replay/c1_backplate_64gon_3d_n16_60000/solver.log",
+          "solver": "CalculiX",
+          "input_sha256": "274a9025fc00751cebfa610e783c5c654e29ae3e59d6685ed55ea5f1b2e5f223",
+          "input_identical_to_team": true,
+          "job_finished": true,
+          "raw_frd_max_abs_field_difference": {
+            "DISP": 0.0,
+            "STRESS": 0.0,
+            "FORC": 0.0
+          }
+        },
+        {
+          "solver": "OpenFOAM1912",
+          "source": "/workspace/work/turbojet_c3/02_cfd/cases/C1_downstream_D102/40x12",
+          "replay": "/workspace/work/turbojet_c3/05_validation/solver_replay/cfd_C1_40x12",
+          "commands": [
+            {
+              "command": [
+                "/workspace/work/turbojet_c3/02_cfd/tools/openfoam/usr/bin/blockMesh",
+                "-case",
+                "/workspace/work/turbojet_c3/05_validation/solver_replay/cfd_C1_40x12"
+              ],
+              "cwd": "/workspace/work/turbojet_c3/05_validation/solver_replay/cfd_C1_40x12",
+              "returncode": 0,
+              "elapsed_s": 0.21561509599996498,
+              "log": "/workspace/work/turbojet_c3/05_validation/solver_replay/cfd_C1_40x12/log.blockMesh"
+            },
+            {
+              "command": [
+                "/workspace/work/turbojet_c3/02_cfd/tools/openfoam/usr/bin/checkMesh",
+                "-case",
+                "/workspace/work/turbojet_c3/05_validation/solver_replay/cfd_C1_40x12"
+              ],
+              "cwd": "/workspace/work/turbojet_c3/05_validation/solver_replay/cfd_C1_40x12",
+              "returncode": 0,
+              "elapsed_s": 0.21443577300010475,
+              "log": "/workspace/work/turbojet_c3/05_validation/solver_replay/cfd_C1_40x12/log.checkMesh"
+            },
+            {
+              "command": [
+                "/workspace/work/turbojet_c3/02_cfd/tools/openfoam/usr/bin/rhoSimpleFoam",
+                "-case",
+                "/workspace/work/turbojet_c3/05_validation/solver_replay/cfd_C1_40x12"
+              ],
+              "cwd": "/workspace/work/turbojet_c3/05_validation/solver_replay/cfd_C1_40x12",
+              "returncode": 0,
+              "elapsed_s": 3.4253380299999208,
+              "log": "/workspace/work/turbojet_c3/05_validation/solver_replay/cfd_C1_40x12/log.rhoSimpleFoam"
+            }
+          ],
+          "normal_End": true,
+          "mesh_OK": true,
+          "outlet_difference_from_team": {
+            "sector_mass_flow_kg_s": 0.0,
+            "mass_weighted_static_T_K": 0.0,
+            "mass_weighted_speed_m_s": 0.0,
+            "mass_weighted_total_p_Pa": 0.0
+          }
+        }
+      ]
+    },
+    "local_geometry_variant": {
+      "scope": "Local derived geometry clearance only, not compressor/combustion/fuel performance or original requirements verification",
+      "original": "/workspace/rocket-planer/Turbojet/03_turbojet_concept.blend",
+      "variant": "/workspace/work/turbojet_c3/01_geometry/corrected_variant/C3_local_fuel_clearance.blend",
+      "original_sha256": "20171bf2b3982580f6c5fe375a4c48379092454b7496aa902ffa1aa78c0937fc",
+      "variant_sha256": "bdf6aa250309b77f3f68e3e2fbf6dc84f057f31976bced4c83e860defb4cb900",
+      "changed_geometry_objects": [
+        "Radial_diffuser_return_path_outer"
+      ],
+      "checks": {
+        "same_68_object_names": true,
+        "only_return_shroud_geometry_changed": true,
+        "original_off_seam_wall_two_hits": true,
+        "variant_off_seam_wall_clear": true,
+        "fuel_bore_segment_remains_clear_of_own_wall": true,
+        "original_blend_unmodified": true
+      },
+      "all_local_checks_true": true,
+      "original_snapshot": {
+        "object_fingerprints": {
+          "CAMERA_3D_CUTAWAY": "7771ac7ae2fcb8879f6ad122849a10aeccb23723a0985b0ed94434b5450d5bf4",
+          "KEY": "1a59ad9997cc43915faad4149d645e7777c6949a9f5fd2649a3bb38e977b5285",
+          "FILL": "0df8dd0b6754d822e9e18c087b5883a9cfc7381dc2bd25de529a77cd09aadc90",
+          "Inlet_outer_shell_cutaway": "95c671b08e2cee8787e2a55eeee25af5193c5d7323c8cedec96ba51debf1d061",
+          "Compressor_outer_shell_cutaway": "d5f43e67601e2a0801800fe739a9136f5eed48779bc043895f10d41bce0bcc81",
+          "Diffuser_outer_shell_cutaway": "dabd9545f035fd05c05b80a1054e112efb7b20eea2ab8735d53dc59694fe661a",
+          "Annular_combustor_outer_shell_cutaway": "147684744e5e0edcc9f6ccc0988d1bf61f6ee2578662e2cd7c2358ce6cc346d0",
+          "Turbine_outer_shell_cutaway": "c13a02169e1ebfd136f5198feb4cad1a80256345df922177be4996827a2cae6a",
+          "Exhaust_outer_shell_cutaway": "75437c6b576b08da8f82b872da2b4fd3d96e0a3f46cf23b3b251051d0b7bbfd6",
+          "Front_full_envelope_rim": "8bf42ac0af9c9372551cacffae226def34f2a09d032f2ef4625f530570399994",
+          "Rear_full_envelope_rim": "019dc7f5a3b1fc0477eba9c6a9f2ef49c76a4bbf3a82e22b51126d7a89b34f76",
+          "Blue_inlet_lip": "ef8e925c5987db9fe00055b9847d7bfff5db18621f4a9d07bc342185669b232f",
+          "Central_axial_intake_eye": "f53629e6f432c41df6206b50de894eb9180b5c65e71dd7a9b53a4a12e74f89bb",
+          "Radial_diffuser_front_shroud": "1eccc1e80a518758b2550e50044a0fb0981845423da3bba42180acf9f2ac0b88",
+          "Radial_diffuser_back_shroud": "043461a8bdddf96e449574f492563297b31c724cf794df3c0b5151ccbef1f796",
+          "Radial_diffuser_return_path_outer": "1c5aa23d816eb39389952fb1cd74a0cc6b31f6aaa7dc3d630ec1d73f23b1162e",
+          "Radial_diffuser_return_path_inner": "e4d09d8bb3cdc2e7e0da58aa96283d67bf004cb5189c25e4d24723cb06a87e07",
+          "Turbine_tip_review_ring_D120": "bd972a8620fa3e24b64649694236df61157d9ea78ac8d74ef5cb881e99148878",
+          "Common_shaft_LINKS_COMPRESSOR_TO_TURBINE": "35794405c8537ef4bd74a2df76e3b00c033ddd1fde8f2a7707ae04e12e522cf1",
+          "Centrifugal_impeller_backplate_D140": "4edcd70e33a00ac3c6697c08999af79a8e7027b1d544a30f86bbff2f48d238c6",
+          "Centrifugal_impeller_central_eye_hub": "cda7e202840e21753dffd9be8fc34870ea7bf80bf67a8365c24b47fe80ee590b",
+          "Centrifugal_radial_swept_symbolic_blade_01": "5e2dea0652d76e194cb36b09b8e156b6e6f0873e37d9325ecfe8cc3a45c72ffb",
+          "Centrifugal_radial_swept_symbolic_blade_02": "d8f7854c796b50a9f1347a8b4d55092d947b90bea224801f8fefe999b1631e30",
+          "Centrifugal_radial_swept_symbolic_blade_03": "5bcdeaa6ebf815f0ff3d10e9d6019080965aab07fae0861243f43d18fd90ab76",
+          "Centrifugal_radial_swept_symbolic_blade_04": "5df2ecbed150efa9ea66ad35eb097ec1dc77d1e9f535083b799dac1740f61023",
+          "Centrifugal_radial_swept_symbolic_blade_05": "688c61751c7b5897303c531b17821204fb7da58c06713b2c1becd729fe7418c1",
+          "Centrifugal_radial_swept_symbolic_blade_06": "30878b9809a474f6a20ba804cbbbb2d14e9eecac8a727158b7e7d099c3b5dca1",
+          "Centrifugal_radial_swept_symbolic_blade_07": "8569edb54f5288f3acdf363622fd27bf6780fa2adb3bd821670e34bda4373880",
+          "Centrifugal_radial_swept_symbolic_blade_08": "89115d7061f297f8efd6d6b12de9e7ac66fd379fef1c9773aa5580d0ac0da58f",
+          "Centrifugal_radial_swept_symbolic_blade_09": "e9c12c0b220fbd3432831684b7a8cb2c698133425f3923b94a2a5acdeba1ee8a",
+          "Centrifugal_radial_swept_symbolic_blade_10": "3e73201bcfcabada80590aad0db91bc411c1fa06cf1a4bb9c367387f433b7ebe",
+          "Centrifugal_radial_swept_symbolic_blade_11": "a8a1cc19be48cad40858c6aa93a9f37eb08572cb465c03111046df0c58adf3e0",
+          "Centrifugal_radial_swept_symbolic_blade_12": "5c9df214e6e2da0d6b0ce09829e1c365f52aeba0b919215d64a8514a5d9848ec",
+          "Turbine_hub_COUPLED_TO_COMMON_SHAFT": "d3f6e5f015f38076129117c5bb1f7282729ebc115885af123f31ac9392243ef4",
+          "Turbine_symbolic_non-aerodynamic_01": "d1bc67313b16bf1668a7eb39b536a1042da99eec9308c4daacd4c2f71a3c3bc0",
+          "Turbine_symbolic_non-aerodynamic_02": "674505be9aa4b82db8d34f22dd50e6de1148f9eaebd0ff3a1fa040c5055d1432",
+          "Turbine_symbolic_non-aerodynamic_03": "9970ec0b5b109a49dc3a5fe2548e2946ebcc51cd9c940da4bb0de73e9581d3ca",
+          "Turbine_symbolic_non-aerodynamic_04": "2ce9b4b0cb64e8ada79f4a1cb090b4aca65ddc7c9323eeec2b16334a41e44292",
+          "Turbine_symbolic_non-aerodynamic_05": "5be95507b4f8cc131ceb8cd34dcea3cc9abe223397e8dad60aa954dd0dc93902",
+          "Turbine_symbolic_non-aerodynamic_06": "1da5d31999500235c2071676e7d47858af03dc0107999746131952a056cbed9a",
+          "Turbine_symbolic_non-aerodynamic_07": "203c6926b35236a9f0e03052324fcd7edfb63d26915a5ba4ea2398bceed86dd3",
+          "Turbine_symbolic_non-aerodynamic_08": "a71dd995db4f45904551cd2e89d8e3e44e1ff0ca25263cc8e4f1cfd0cc2533c5",
+          "Turbine_symbolic_non-aerodynamic_09": "57884d92065e6712abd67ae6b33584343484c5a85e527d5d45560599de1f40c9",
+          "Turbine_symbolic_non-aerodynamic_10": "3b01d09118ec4fb87e027cfe0e90f56ea0215038d9aaca94b514beeae9f230a6",
+          "Turbine_symbolic_non-aerodynamic_11": "ef45c0a8553263a602e6044d9a1e341a38d7e74995cf96a206cde803bdd1e1f4",
+          "Turbine_symbolic_non-aerodynamic_12": "ef7457cbb2ed6116a6f1910eeae034971a745382dfa908299760aef559e8748e",
+          "Annular_combustor_outer_liner_cutaway": "5195befc3e0d9d13e7e8d8330e13e56baeb0b9e4dd635d890e03e6811c4849ee",
+          "Annular_combustor_inner_liner_cutaway": "99cc5f279d64a0ed7d4f7d0d6c9730091a4632805a9c43237024a01afedd0d8f",
+          "Annular_combustor_perforated_dome": "094b024c91613b81e232ee0ab141dd65c7157a5dc0c85ed53d9cc77a6c983de7",
+          "Exhaust_duct_illustrative": "52ad057171f7f20a20796018807d7a4a5e864b1c93705255759efb1a710b199f",
+          "Exhaust_central_cone": "1217f87ff187fb7cf82b82dc6af4b66bb409028162de3fccf0a739ed3a39cb1c",
+          "Fuel_connected_manifold_branches_and_inlet": "b79d0c30be112b3562714147afe9b6573ebf0d239536ea9daf0760688ab80ada",
+          "AIR_1_line": "aa918db36c60cf9c7f81cc78415541f3518d0e5e2bd70947f6eada538370ae31",
+          "AIR_1_direction": "21114eec607a31d6f4ade548d68524dc50050a8989a7b41267dc4e3fa4245e9d",
+          "AIR_2_line": "62b429bef3ce983083669135d3232e54dce4680fc85cd166ab06e822da6a0921",
+          "AIR_2_direction": "66aa7659935cf2a07dbaeefbf609adf0cec3854beba6fbf44124816b7565987c",
+          "AIR_3_line": "5f259e7bf2f2a02b43024109da98bea1d7ee15eda2d4c882c786ca31cef6bef1",
+          "AIR_3_direction": "4e5eac9c45c8e3ce18f4b517206071836307e34e1f749bde02f9a6bcbe3ba36c",
+          "AIR_4_line": "6c231e5ac38f05416dec620804905c65d88633c34e83d7f1355a853e94e74cf4",
+          "AIR_4_direction": "464c01a0d47310acd1dd63da98c7e7c44923a51fb479ab1997075b81b9906cad",
+          "AIR_5_line": "aded76dae5cd48ded48b955719cdcb92c4c75361a2e0453ff2dd4c9e87d1f328",
+          "AIR_5_direction": "12ca0e494a31758b871a008949f3e646fd66e4df58c0dab45160f05a754dc06e",
+          "HOT_GAS_line": "3c409c681fc8f04a18d33de6dea2473caeac83a8f42b84484d16be372ce14bf8",
+          "HOT_GAS_direction": "40b53cea96b29e128850544f2465821fffda814092dad493e7ae536397fcb6ff",
+          "Common_comparison_rail_-1": "025fb08ea4f9bcf423ab6af4cd2704cdd40b9b26cc95dc9bda012a11994375a0",
+          "Common_comparison_rail_1": "025fb08ea4f9bcf423ab6af4cd2704cdd40b9b26cc95dc9bda012a11994375a0",
+          "Common_comparison_end_12": "c099efb635f97e3dceef13da4a6632f9717cfd2305c749c4c1a64b00cf0c2180",
+          "Common_comparison_end_1488": "c099efb635f97e3dceef13da4a6632f9717cfd2305c749c4c1a64b00cf0c2180"
+        },
+        "probes": [
+          {
+            "y_mm": 0.5,
+            "segment_start_mm": [
+              214.0,
+              0.5,
+              172.0
+            ],
+            "segment_end_mm": [
+              214,
+              0.5,
+              180
+            ],
+            "hits": {
+              "Radial_diffuser_return_path_outer": [
+                [
+                  214.0,
+                  0.5,
+                  173.98690795898438
+                ],
+                [
+                  214.0,
+                  0.5,
+                  176.98690795898438
+                ]
+              ],
+              "Fuel_connected_manifold_branches_and_inlet": []
+            }
+          },
+          {
+            "y_mm": 0.0,
+            "segment_start_mm": [
+              214.0,
+              0.0,
+              172.0
+            ],
+            "segment_end_mm": [
+              214,
+              0.0,
+              180
+            ],
+            "hits": {
+              "Radial_diffuser_return_path_outer": [],
+              "Fuel_connected_manifold_branches_and_inlet": []
+            }
+          },
+          {
+            "y_mm": -0.5,
+            "segment_start_mm": [
+              214.0,
+              -0.5,
+              172.0
+            ],
+            "segment_end_mm": [
+              214,
+              -0.5,
+              180
+            ],
+            "hits": {
+              "Radial_diffuser_return_path_outer": [],
+              "Fuel_connected_manifold_branches_and_inlet": []
+            }
+          }
+        ],
+        "scene_scope": "CONCEPT ONLY / NOT FOR FABRICATION"
+      },
+      "variant_snapshot": {
+        "object_fingerprints": {
+          "CAMERA_3D_CUTAWAY": "7771ac7ae2fcb8879f6ad122849a10aeccb23723a0985b0ed94434b5450d5bf4",
+          "KEY": "1a59ad9997cc43915faad4149d645e7777c6949a9f5fd2649a3bb38e977b5285",
+          "FILL": "0df8dd0b6754d822e9e18c087b5883a9cfc7381dc2bd25de529a77cd09aadc90",
+          "Inlet_outer_shell_cutaway": "95c671b08e2cee8787e2a55eeee25af5193c5d7323c8cedec96ba51debf1d061",
+          "Compressor_outer_shell_cutaway": "d5f43e67601e2a0801800fe739a9136f5eed48779bc043895f10d41bce0bcc81",
+          "Diffuser_outer_shell_cutaway": "dabd9545f035fd05c05b80a1054e112efb7b20eea2ab8735d53dc59694fe661a",
+          "Annular_combustor_outer_shell_cutaway": "147684744e5e0edcc9f6ccc0988d1bf61f6ee2578662e2cd7c2358ce6cc346d0",
+          "Turbine_outer_shell_cutaway": "c13a02169e1ebfd136f5198feb4cad1a80256345df922177be4996827a2cae6a",
+          "Exhaust_outer_shell_cutaway": "75437c6b576b08da8f82b872da2b4fd3d96e0a3f46cf23b3b251051d0b7bbfd6",
+          "Front_full_envelope_rim": "8bf42ac0af9c9372551cacffae226def34f2a09d032f2ef4625f530570399994",
+          "Rear_full_envelope_rim": "019dc7f5a3b1fc0477eba9c6a9f2ef49c76a4bbf3a82e22b51126d7a89b34f76",
+          "Blue_inlet_lip": "ef8e925c5987db9fe00055b9847d7bfff5db18621f4a9d07bc342185669b232f",
+          "Central_axial_intake_eye": "f53629e6f432c41df6206b50de894eb9180b5c65e71dd7a9b53a4a12e74f89bb",
+          "Radial_diffuser_front_shroud": "1eccc1e80a518758b2550e50044a0fb0981845423da3bba42180acf9f2ac0b88",
+          "Radial_diffuser_back_shroud": "043461a8bdddf96e449574f492563297b31c724cf794df3c0b5151ccbef1f796",
+          "Radial_diffuser_return_path_outer": "8650c9b19cadaa3cd8ef2b25eb66eeeb343d8b049d39d78f81361314af7be47c",
+          "Radial_diffuser_return_path_inner": "e4d09d8bb3cdc2e7e0da58aa96283d67bf004cb5189c25e4d24723cb06a87e07",
+          "Turbine_tip_review_ring_D120": "bd972a8620fa3e24b64649694236df61157d9ea78ac8d74ef5cb881e99148878",
+          "Common_shaft_LINKS_COMPRESSOR_TO_TURBINE": "35794405c8537ef4bd74a2df76e3b00c033ddd1fde8f2a7707ae04e12e522cf1",
+          "Centrifugal_impeller_backplate_D140": "4edcd70e33a00ac3c6697c08999af79a8e7027b1d544a30f86bbff2f48d238c6",
+          "Centrifugal_impeller_central_eye_hub": "cda7e202840e21753dffd9be8fc34870ea7bf80bf67a8365c24b47fe80ee590b",
+          "Centrifugal_radial_swept_symbolic_blade_01": "5e2dea0652d76e194cb36b09b8e156b6e6f0873e37d9325ecfe8cc3a45c72ffb",
+          "Centrifugal_radial_swept_symbolic_blade_02": "d8f7854c796b50a9f1347a8b4d55092d947b90bea224801f8fefe999b1631e30",
+          "Centrifugal_radial_swept_symbolic_blade_03": "5bcdeaa6ebf815f0ff3d10e9d6019080965aab07fae0861243f43d18fd90ab76",
+          "Centrifugal_radial_swept_symbolic_blade_04": "5df2ecbed150efa9ea66ad35eb097ec1dc77d1e9f535083b799dac1740f61023",
+          "Centrifugal_radial_swept_symbolic_blade_05": "688c61751c7b5897303c531b17821204fb7da58c06713b2c1becd729fe7418c1",
+          "Centrifugal_radial_swept_symbolic_blade_06": "30878b9809a474f6a20ba804cbbbb2d14e9eecac8a727158b7e7d099c3b5dca1",
+          "Centrifugal_radial_swept_symbolic_blade_07": "8569edb54f5288f3acdf363622fd27bf6780fa2adb3bd821670e34bda4373880",
+          "Centrifugal_radial_swept_symbolic_blade_08": "89115d7061f297f8efd6d6b12de9e7ac66fd379fef1c9773aa5580d0ac0da58f",
+          "Centrifugal_radial_swept_symbolic_blade_09": "e9c12c0b220fbd3432831684b7a8cb2c698133425f3923b94a2a5acdeba1ee8a",
+          "Centrifugal_radial_swept_symbolic_blade_10": "3e73201bcfcabada80590aad0db91bc411c1fa06cf1a4bb9c367387f433b7ebe",
+          "Centrifugal_radial_swept_symbolic_blade_11": "a8a1cc19be48cad40858c6aa93a9f37eb08572cb465c03111046df0c58adf3e0",
+          "Centrifugal_radial_swept_symbolic_blade_12": "5c9df214e6e2da0d6b0ce09829e1c365f52aeba0b919215d64a8514a5d9848ec",
+          "Turbine_hub_COUPLED_TO_COMMON_SHAFT": "d3f6e5f015f38076129117c5bb1f7282729ebc115885af123f31ac9392243ef4",
+          "Turbine_symbolic_non-aerodynamic_01": "d1bc67313b16bf1668a7eb39b536a1042da99eec9308c4daacd4c2f71a3c3bc0",
+          "Turbine_symbolic_non-aerodynamic_02": "674505be9aa4b82db8d34f22dd50e6de1148f9eaebd0ff3a1fa040c5055d1432",
+          "Turbine_symbolic_non-aerodynamic_03": "9970ec0b5b109a49dc3a5fe2548e2946ebcc51cd9c940da4bb0de73e9581d3ca",
+          "Turbine_symbolic_non-aerodynamic_04": "2ce9b4b0cb64e8ada79f4a1cb090b4aca65ddc7c9323eeec2b16334a41e44292",
+          "Turbine_symbolic_non-aerodynamic_05": "5be95507b4f8cc131ceb8cd34dcea3cc9abe223397e8dad60aa954dd0dc93902",
+          "Turbine_symbolic_non-aerodynamic_06": "1da5d31999500235c2071676e7d47858af03dc0107999746131952a056cbed9a",
+          "Turbine_symbolic_non-aerodynamic_07": "203c6926b35236a9f0e03052324fcd7edfb63d26915a5ba4ea2398bceed86dd3",
+          "Turbine_symbolic_non-aerodynamic_08": "a71dd995db4f45904551cd2e89d8e3e44e1ff0ca25263cc8e4f1cfd0cc2533c5",
+          "Turbine_symbolic_non-aerodynamic_09": "57884d92065e6712abd67ae6b33584343484c5a85e527d5d45560599de1f40c9",
+          "Turbine_symbolic_non-aerodynamic_10": "3b01d09118ec4fb87e027cfe0e90f56ea0215038d9aaca94b514beeae9f230a6",
+          "Turbine_symbolic_non-aerodynamic_11": "ef45c0a8553263a602e6044d9a1e341a38d7e74995cf96a206cde803bdd1e1f4",
+          "Turbine_symbolic_non-aerodynamic_12": "ef7457cbb2ed6116a6f1910eeae034971a745382dfa908299760aef559e8748e",
+          "Annular_combustor_outer_liner_cutaway": "5195befc3e0d9d13e7e8d8330e13e56baeb0b9e4dd635d890e03e6811c4849ee",
+          "Annular_combustor_inner_liner_cutaway": "99cc5f279d64a0ed7d4f7d0d6c9730091a4632805a9c43237024a01afedd0d8f",
+          "Annular_combustor_perforated_dome": "094b024c91613b81e232ee0ab141dd65c7157a5dc0c85ed53d9cc77a6c983de7",
+          "Exhaust_duct_illustrative": "52ad057171f7f20a20796018807d7a4a5e864b1c93705255759efb1a710b199f",
+          "Exhaust_central_cone": "1217f87ff187fb7cf82b82dc6af4b66bb409028162de3fccf0a739ed3a39cb1c",
+          "Fuel_connected_manifold_branches_and_inlet": "b79d0c30be112b3562714147afe9b6573ebf0d239536ea9daf0760688ab80ada",
+          "AIR_1_line": "aa918db36c60cf9c7f81cc78415541f3518d0e5e2bd70947f6eada538370ae31",
+          "AIR_1_direction": "21114eec607a31d6f4ade548d68524dc50050a8989a7b41267dc4e3fa4245e9d",
+          "AIR_2_line": "62b429bef3ce983083669135d3232e54dce4680fc85cd166ab06e822da6a0921",
+          "AIR_2_direction": "66aa7659935cf2a07dbaeefbf609adf0cec3854beba6fbf44124816b7565987c",
+          "AIR_3_line": "5f259e7bf2f2a02b43024109da98bea1d7ee15eda2d4c882c786ca31cef6bef1",
+          "AIR_3_direction": "4e5eac9c45c8e3ce18f4b517206071836307e34e1f749bde02f9a6bcbe3ba36c",
+          "AIR_4_line": "6c231e5ac38f05416dec620804905c65d88633c34e83d7f1355a853e94e74cf4",
+          "AIR_4_direction": "464c01a0d47310acd1dd63da98c7e7c44923a51fb479ab1997075b81b9906cad",
+          "AIR_5_line": "aded76dae5cd48ded48b955719cdcb92c4c75361a2e0453ff2dd4c9e87d1f328",
+          "AIR_5_direction": "12ca0e494a31758b871a008949f3e646fd66e4df58c0dab45160f05a754dc06e",
+          "HOT_GAS_line": "3c409c681fc8f04a18d33de6dea2473caeac83a8f42b84484d16be372ce14bf8",
+          "HOT_GAS_direction": "40b53cea96b29e128850544f2465821fffda814092dad493e7ae536397fcb6ff",
+          "Common_comparison_rail_-1": "025fb08ea4f9bcf423ab6af4cd2704cdd40b9b26cc95dc9bda012a11994375a0",
+          "Common_comparison_rail_1": "025fb08ea4f9bcf423ab6af4cd2704cdd40b9b26cc95dc9bda012a11994375a0",
+          "Common_comparison_end_12": "c099efb635f97e3dceef13da4a6632f9717cfd2305c749c4c1a64b00cf0c2180",
+          "Common_comparison_end_1488": "c099efb635f97e3dceef13da4a6632f9717cfd2305c749c4c1a64b00cf0c2180"
+        },
+        "probes": [
+          {
+            "y_mm": 0.5,
+            "segment_start_mm": [
+              214.0,
+              0.5,
+              172.0
+            ],
+            "segment_end_mm": [
+              214,
+              0.5,
+              180
+            ],
+            "hits": {
+              "Radial_diffuser_return_path_outer": [],
+              "Fuel_connected_manifold_branches_and_inlet": []
+            }
+          },
+          {
+            "y_mm": 0.0,
+            "segment_start_mm": [
+              214.0,
+              0.0,
+              172.0
+            ],
+            "segment_end_mm": [
+              214,
+              0.0,
+              180
+            ],
+            "hits": {
+              "Radial_diffuser_return_path_outer": [],
+              "Fuel_connected_manifold_branches_and_inlet": []
+            }
+          },
+          {
+            "y_mm": -0.5,
+            "segment_start_mm": [
+              214.0,
+              -0.5,
+              172.0
+            ],
+            "segment_end_mm": [
+              214,
+              -0.5,
+              180
+            ],
+            "hits": {
+              "Radial_diffuser_return_path_outer": [],
+              "Fuel_connected_manifold_branches_and_inlet": []
+            }
+          }
+        ],
+        "scene_scope": "CONCEPT ONLY / NOT FOR FABRICATION"
+      },
+      "seam_limit": "Original y=0 ray is coplanar with cutaway seam; a zero count there is a false-negative for off-seam clearance"
+    }
+  },
+  "portability": {
+    "tests": [
+      {
+        "case": "C3_inside_repo",
+        "passed": true,
+        "returncode": 0
+      },
+      {
+        "case": "C3_scratch_from_repo_cwd",
+        "passed": true,
+        "returncode": 0
+      },
+      {
+        "case": "explicit_REPO_environment",
+        "passed": true,
+        "returncode": 0
+      }
+    ],
+    "all_passed": true,
+    "scope": "Executable path lookup only; old absolute paths in prior logs remain provenance"
+  },
+  "C2_requirements": [
+    {
+      "ID": "REQ01",
+      "requirement": "total_departure_mass_kg<=30",
+      "status": "UNPROVEN",
+      "evidence": "01_load/mass_budget_template.csv",
+      "remaining_input": "All mounted hardware and departure fuel measured"
+    },
+    {
+      "ID": "REQ02",
+      "requirement": "ground_speed_m_s~=15",
+      "status": "UNPROVEN",
+      "evidence": "01_load/report_KO.md",
+      "remaining_input": "Declared tolerance and calibrated speed trace"
+    },
+    {
+      "ID": "REQ03",
+      "requirement": "hold_target_speed_s>=600",
+      "status": "UNPROVEN",
+      "evidence": "06_controls_tests/report_KO.md",
+      "remaining_input": "Installed cart endurance and thermal logs"
+    },
+    {
+      "ID": "REQ04",
+      "requirement": "all_in_cost_KRW<=500000",
+      "status": "UNPROVEN",
+      "evidence": "05_cost_sourcing/BOM.csv",
+      "remaining_input": "Compatible required items and outsourcing including tax/shipping quoted"
+    },
+    {
+      "ID": "REQ05",
+      "requirement": "DIY_compressor",
+      "status": "UNPROVEN",
+      "evidence": "03_rotor/report_KO.md",
+      "remaining_input": "One qualified compressor design plus actual DIY manufacturing inspection and traceability evidence"
+    },
+    {
+      "ID": "REQ06",
+      "requirement": "common_shaft_aero_match",
+      "status": "UNPROVEN",
+      "evidence": "02_cycle/interfaces.json",
+      "remaining_input": "Compressor and NGV-turbine maps plus actual RPM losses cooling leakage"
+    },
+    {
+      "ID": "REQ07",
+      "requirement": "qualified_rotor_bearings_hot_clearances",
+      "status": "UNPROVEN",
+      "evidence": "03_rotor/bearing_interface_KO.md",
+      "remaining_input": "Material state stress life dynamics support lubrication sealing evidence"
+    },
+    {
+      "ID": "REQ08",
+      "requirement": "stable_atomization_combustion_and_fuel_supply",
+      "status": "UNPROVEN",
+      "evidence": "04_combustion_fuel/results.json",
+      "remaining_input": "Actual fuel pump Q-P spray map flame stability liner temperature traverse"
+    },
+    {
+      "ID": "REQ09",
+      "requirement": "power_and_control_actual_hardware",
+      "status": "UNPROVEN",
+      "evidence": "06_controls_tests/state_contract.py",
+      "remaining_input": "Validated limits sensors wiring actuation power/start/cooldown hardware tests"
+    },
+    {
+      "ID": "REQ10",
+      "requirement": "cart_wheels_braking_mounts",
+      "status": "UNPROVEN",
+      "evidence": "01_load/report_KO.md",
+      "remaining_input": "Rated wheels actual CG force paths and stopping verification"
+    },
+    {
+      "ID": "CALC01",
+      "requirement": "scalar_load_and_conservation_arithmetic",
+      "status": "PASS_CALCULATION_ONLY",
+      "evidence": "integration/independent_consistency.json",
+      "remaining_input": "Not engine performance evidence"
+    },
+    {
+      "ID": "CALC02",
+      "requirement": "C1_nominal_geometry_audit",
+      "status": "PASS_GEOMETRY_ONLY",
+      "evidence": "integration/C1_geometry_interface_audit.json",
+      "remaining_input": "Not fluid pressure rotor or strength evidence"
+    },
+    {
+      "ID": "CALC03",
+      "requirement": "offline_control_contract_tests",
+      "status": "PASS_OFFLINE_ONLY",
+      "evidence": "06_controls_tests/test_state_contract.py",
+      "remaining_input": "Not physical valve or ECU verification"
+    }
+  ],
+  "unresolved_cost": {
+    "confirmed_new_purchase_or_outsource_price_rows": 0,
+    "full_cash_total_krw": null,
+    "unquoted_required_count": 83,
+    "unquoted_conditional_count": 7
+  },
+  "unresolved_control": {
+    "actual_physical_evidence": {
+      "cold_system_test_performed": false,
+      "rotor_test_performed": false,
+      "heated_powered_test_performed": false,
+      "endurance_test_performed": false,
+      "moving_test_performed": false,
+      "physical_ECU_test_performed": false,
+      "all_user_requirements_simultaneously_proven": false
+    },
+    "qualification_evidence_status": "UNPROVEN"
+  },
+  "cfd_grid_diagnostics": [
+    {
+      "shape": "C1_downstream_D102",
+      "cells": [
+        120,
+        270,
+        480
+      ],
+      "directional_refinement_ratios": [
+        1.5,
+        1.3333333333333333
+      ],
+      "full_circle_mdot_kg_s": [
+        1.2119950287855545,
+        1.209529723335279,
+        1.2083410476014151
+      ],
+      "last_grid_change_fraction": -0.0009827585969414132,
+      "last_rho_U_A_vs_phi_fraction": -0.002940042458437622,
+      "formal_GCI_or_discretization_uncertainty_established": false
+    },
+    {
+      "shape": "hypothetical_D33",
+      "cells": [
+        120,
+        270,
+        480
+      ],
+      "directional_refinement_ratios": [
+        1.5,
+        1.3333333333333333
+      ],
+      "full_circle_mdot_kg_s": [
+        0.1299504814218833,
+        0.12782360770558554,
+        0.1265944406279399
+      ],
+      "last_grid_change_fraction": -0.009616119429806447,
+      "last_rho_U_A_vs_phi_fraction": -0.04894815068249662,
+      "formal_GCI_or_discretization_uncertainty_established": false
+    }
+  ],
+  "structure_grid_diagnostics": [
+    {
+      "group": "verify_solid_cps8_n",
+      "elements": [
+        64,
+        256,
+        1024
+      ],
+      "nodes": [
+        225,
+        833,
+        3201
+      ],
+      "vm_max_MPa": [
+        218.32061468930456,
+        217.63906334326492,
+        217.46867240270274
+      ],
+      "rim_ur_mm": [
+        0.08748599045952164,
+        0.08748526590386195,
+        0.08748517100017988
+      ],
+      "sr_st_RMSE_relative_to_peak": [
+        [
+          0.004645443830509391,
+          0.002369898070073295
+        ],
+        [
+          0.0013989754004059428,
+          0.000709015114515196
+        ],
+        [
+          0.0004089064226583234,
+          0.0002065904949219077
+        ]
+      ],
+      "maximum_stress_last_change_fraction": -0.0007829060553042888
+    },
+    {
+      "group": "verify_annulus_a8_cps8_n",
+      "elements": [
+        128,
+        512,
+        2048
+      ],
+      "nodes": [
+        433,
+        1633,
+        6337
+      ],
+      "vm_max_MPa": [
+        435.7223804093076,
+        435.93517325702356,
+        435.9717507406729
+      ],
+      "rim_ur_mm": [
+        0.09316400253834822,
+        0.09316435204296655,
+        0.09316436208322824
+      ],
+      "sr_st_RMSE_relative_to_peak": [
+        [
+          0.00683076602953366,
+          0.002256113065670396
+        ],
+        [
+          0.0017110278577822733,
+          0.0005688819651924388
+        ],
+        [
+          0.00042234247587792916,
+          0.00014497094275956675
+        ]
+      ],
+      "maximum_stress_last_change_fraction": 8.390578667016868e-05
+    },
+    {
+      "group": "c1_backplate_64gon_3d_n",
+      "elements": [
+        64,
+        512,
+        4096
+      ],
+      "nodes": [
+        531,
+        3077,
+        20361
+      ],
+      "vm_max_MPa": [
+        218.14317224123485,
+        217.47558914788905,
+        217.2977307440451
+      ],
+      "rim_ur_mm": [
+        0.08723394172942886,
+        0.08725098535549627,
+        0.08723655613965797
+      ],
+      "sr_st_RMSE_relative_to_peak": [
+        [
+          0.0022762534826902023,
+          0.0018708767764215417
+        ],
+        [
+          0.0017878685193280773,
+          0.0037727975684259916
+        ],
+        [
+          0.0019560167966377684,
+          0.004032691868249158
+        ]
+      ],
+      "maximum_stress_last_change_fraction": -0.0008178315761361299
+    }
+  ],
+  "package_provenance": {
+    "recomputed_packages": [
+      {
+        "package": "libopenfoam",
+        "sha256_recomputed": "3ee623d08b2eb38caa06aa1bf608f7df83ef858d79fe010a70be70089a046ce6",
+        "matches_saved_official_index": true
+      },
+      {
+        "package": "openfoam",
+        "sha256_recomputed": "79959979587cae196dc92024e97501dc244768e1a36d75858776cb1fd49d386c",
+        "matches_saved_official_index": true
+      },
+      {
+        "package": "calculix-ccx",
+        "sha256_recomputed": "a448239f3caf5a324f9589a636e595e3e676153489f75843e509decb6809f346",
+        "matches_saved_official_index": true
+      },
+      {
+        "package": "libspooles2.2",
+        "sha256_recomputed": "51faa6a5aad9aba20beadffba5d4d9e28fa7a5ef426a1d4fa16c825fd80034a0",
+        "matches_saved_official_index": true
+      }
+    ],
+    "CalculiX_index_hash_matches_signed_Release": true,
+    "independent_signature_log": "independent_debian_signature.log",
+    "signature_scope": "gpg --verify against installed Debian archive keyring returned0; Good signatures observed; no personal web-of-trust certification asserted",
+    "independent_signature_record_matches_current_sources": true
+  },
+  "implementation_diagnostic_assertions": {
+    "geometry_source_hash_unchanged": true,
+    "six_CFD_cases_normal_and_mesh_OK": true,
+    "CFD_phi_mass_closure_below_1e-6": true,
+    "CFD_convective_h0_closure_below_1e-6": true,
+    "FEA_main_cases_raw_csv_match_below_1e-8": true,
+    "FEA_main_cases_reaction_error_below_1e-3": true,
+    "dynamics_raw_csv_speed_error_below_1e-7": true,
+    "dynamics_raw_csv_distance_error_below_1e-6": true,
+    "dynamics_wheel_hash_matches_record": true,
+    "scipy_independent_rhs_replay_normal": true,
+    "downloaded_package_hashes_match_official_records": true,
+    "CalculiX_index_matches_signed_Release": true,
+    "Debian_signature_verified_and_matches_current_sources": true,
+    "derived_local_geometry_checks_true": true,
+    "relocated_path_lookup_checks_true": true
+  },
+  "implementation_diagnostic_assertions_all_true": true,
+  "diagnostic_criteria_limit": "These are numerical implementation checks, not original requirement or hardware acceptance criteria. No CFD grid-independence assertion is made."
+}

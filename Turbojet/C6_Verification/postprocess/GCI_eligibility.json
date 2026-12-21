@@ -1,0 +1,53 @@
+{
+  "run_id": "C6_T_CFD_REFINEMENT",
+  "scope": "Completed eligibility audit only; no GCI estimate and no new spatial-refinement run",
+  "execution": "COMPLETED",
+  "numerical": "INSUFFICIENT",
+  "model_applicability": "CONDITIONAL",
+  "experimental_validation": "NOT_AVAILABLE",
+  "eligibility_status": "GCI_INELIGIBLE",
+  "GCI_estimate": null,
+  "observed_order": null,
+  "dependency_results": [
+    {
+      "run_id": "C6_T_NEGT_EXACT",
+      "execution": "FAILED",
+      "numerical": "FAIL"
+    },
+    {
+      "run_id": "C6_T_NEGT_DT_HALF",
+      "execution": "FAILED",
+      "numerical": "FAIL"
+    },
+    {
+      "run_id": "C6_T_NEGT_OUTER4",
+      "execution": "FAILED",
+      "numerical": "FAIL"
+    }
+  ],
+  "historical_spatial_levels": "Three original levels for each of3 geometries all failed;9failed solves do not supply a qualified3-level sequence.",
+  "preconditions": {
+    "complete_finite_positive_solution": "FAIL",
+    "conservation_and_stationarity_qualified": "NOT_ASSESSED",
+    "separated_time_and_iterative_errors": "NOT_ASSESSED",
+    "valid_systematic_spatial_levels": "INSUFFICIENT"
+  },
+  "typed_blocker": {
+    "type": "FAILED_GENERATED_NUMERICAL_PREREQUISITES",
+    "blocked_action": "GCI/Richardson estimate and a new qualified systematic-grid refinement campaign",
+    "missing_generated_artifacts": [
+      "Accepted finite-positive conservative cold solution",
+      "Separated iterative and temporal error qualification",
+      "At least3 valid systematic spatial levels with eligible observed order"
+    ],
+    "hardware_or_user_geometry_missing": false,
+    "resource_admission_denied": false,
+    "budget_exhaustion_claimed": false,
+    "owner": "analysis team; generated numerical prerequisites, not user hardware input"
+  },
+  "source_evidence": {
+    "retry_execution_summary.json": "cf6a07bc5dc06261247278a422942e70bb39d3d9a87be5014f240a27a7758088",
+    "historical_gates.json": "7bd443754ee6427d00d2d2acc033c0a74670cd8f3bbc2636b7ee563acdc6bf27"
+  },
+  "reason": "Failed upstream generated solutions make GCI ineligible. This completed audit does not claim missing supplied CAD, an admission denial, or exhausted campaign budget."
+}

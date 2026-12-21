@@ -1,0 +1,58 @@
+{
+  "old_sha256": "6c29cfcbf52b03ddb4881b30b0d0ec9cc74b0cda4262ce26e58118ce5b95461d",
+  "new_sha256": "4efaf0a9392704611e7d11cc54700beeff8bbe1e4c341bf5e0fe0059f56ce2da",
+  "purpose": "Complete single-source CFD physical inlet/transport assumptions; no value of actual old case boundary or geometry changed",
+  "unchanged_design_variants": true,
+  "unchanged_all_geometry_variants": true,
+  "previous_actual_case_values": {
+    "Pt_cosine_amplitude_fraction": 0.01,
+    "k_m2_s2": 340.0,
+    "omega_s_inv": 10000.0,
+    "Pr": 0.71
+  },
+  "changes": [
+    {
+      "path": "frozen_utc",
+      "change": "MODIFIED",
+      "old": "2026-10-21T11:33:20.942345+00:00",
+      "new": "2026-10-21T12:07:46.747837+00:00"
+    },
+    {
+      "path": "geometry.status",
+      "change": "MODIFIED",
+      "old": "frozen_conditional_reference_C5_R1.2_with_explicit_backface_cavity_and_unresolved_seal_port",
+      "new": "frozen_conditional_reference_C5_R1.3_with_explicit_backface_cavity_and_unresolved_seal_port"
+    },
+    {
+      "path": "revision",
+      "change": "MODIFIED",
+      "old": "C5-R1.2",
+      "new": "C5-R1.3"
+    },
+    {
+      "path": "system.cold_CFD_common_comparison.inlet_total_pressure_amplitude_fraction",
+      "change": "ADDED",
+      "new": 0.01
+    },
+    {
+      "path": "system.cold_CFD_common_comparison.inlet_turbulent_k_m2_s2",
+      "change": "ADDED",
+      "new": 340.0
+    },
+    {
+      "path": "system.cold_CFD_common_comparison.inlet_turbulent_omega_s_inv",
+      "change": "ADDED",
+      "new": 10000.0
+    },
+    {
+      "path": "system.cold_CFD_common_comparison.profile_source_status",
+      "change": "ADDED",
+      "new": "Explicit conditional cosine profiles and SST inlet values, not measured rotor wakes; values unchanged from prior actual cases, now single-source in this shared file."
+    },
+    {
+      "path": "system.properties.cfd_air_viscosity.Prandtl_number",
+      "change": "ADDED",
+      "new": 0.71
+    }
+  ]
+}

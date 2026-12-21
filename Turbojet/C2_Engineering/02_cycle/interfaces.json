@@ -1,0 +1,40 @@
+{
+  "scope": "Required inputs to close a one-shaft real-engine operating point; no supplied item is a measured map",
+  "map_reference_convention_example_only": {"temperature_K": 288.15, "pressure_Pa": 101325.0},
+  "corrected_flow_convention": "mdot_corrected = mdot * sqrt(Tt/Tref) / (Pt/Pref)",
+  "corrected_speed_convention": "N_corrected = N / sqrt(Tt/Tref)",
+  "do_not_mix": ["total and static pressures", "total-to-total and total-to-static efficiencies", "dimensional map conventions", "EGT and TIT", "uncorrected and corrected shaft speeds", "bare engine and installed system mass"],
+  "required_inputs": [
+    {"component": "compressor_impeller_plus_diffuser_plus_return", "required": "Measured PR_tt, eta_c_tt and corrected air mass flow versus corrected RPM; stable speed lines, surge line, choke line, clearances and actual geometry/material revision", "units": "PR [-], eta [-], mdot_c [kg/s per declared correction], N_c [rpm]", "missing_consequence": "Cannot determine N, delivered mdot, required power, surge margin or whether A is attainable", "current_status": "missing"},
+    {"component": "compressor_station_boundary", "required": "Station 2 and 3 pressure/temperature probe definitions, radial profiles, calibration/uncertainty and heat-transfer correction", "units": "Pa absolute, K, kg/s", "missing_consequence": "Efficiency from temperature rise can be biased; a bare impeller map does not establish diffuser-return pressure recovery", "current_status": "missing"},
+    {"component": "turbine_with_actual_NGV_and_shroud", "required": "Corrected hot-gas flow and eta_t_tt versus expansion ratio Pt4/Pt5 and corrected speed; turbine torque or enthalpy drop; throat/effective areas and leakage", "units": "kg/s per declared correction, eta [-], rpm, N m or J/kg", "missing_consequence": "Shaft work equality alone does not prove that the turbine passes the compressor mass flow or makes torque at the same physical N", "current_status": "missing"},
+    {"component": "shaft_bearings_auxiliaries", "required": "Same physical N for compressor and turbine; measured drag/loss power versus N and temperature, bearing lubrication/cooling flow; any generator/pump power; rotor inertia for starts", "units": "rpm, W, kg/s, kg m2", "missing_consequence": "Unknown self-sustaining threshold, acceleration torque and auxiliary power", "current_status": "missing"},
+    {"component": "combustor", "required": "Total-pressure loss and combustion efficiency versus inlet Pt3/Tt3, air mass flow, fuel type/flow; lean blowout/relight map; outlet temperature traverse/pattern factor; liner cooling split", "units": "Pa, K, kg/s, dimensionless loss/efficiency", "missing_consequence": "TIT and loss cannot be independent desired numbers; mean TIT does not bound local blade temperature", "current_status": "missing"},
+    {"component": "fuel_injection", "required": "Calibrated fuel flow versus injector differential pressure and temperature; atomization limits; manifold/injector distribution; pump curve at combustor backpressure", "units": "kg/s, Pa differential, K", "missing_consequence": "Cannot deliver the assumed f or sustain combustion; fuel supply pressure is not simply the cycle total pressure", "current_status": "missing"},
+    {"component": "exhaust_nozzle", "required": "Actual minimum/exit area, centerbody blockage, nozzle type, discharge/effective-area coefficient and total-pressure loss versus flow/temperature; measured pressure thrust as needed", "units": "m2, Pa, K, dimensionless coefficient", "missing_consequence": "Ae sets backpressure and turbine/compressor operating point; C1 area and conditional A area conflict", "current_status": "missing"},
+    {"component": "bleed_cooling_leakage", "required": "All mass fractions, extraction/re-entry stations and enthalpy mixing; turbine bypass sealing", "units": "kg/s, K, Pa", "missing_consequence": "Assumption mdot_t=(1+f)mdot_air fails and matching/power changes", "current_status": "assumed_zero_in_calculation_only"},
+    {"component": "cart_and_ambient", "required": "Coast-down/tow force versus speed, Crr, CdA, inlet capture loss/installation interference, ambient Pt/T, actual total starting mass including fuel/start hardware", "units": "N, m/s, kg, Pa, K", "missing_consequence": "47.22975 N is an example force, not a measured requirement", "current_status": "example_only"},
+    {"component": "hardware_limits", "required": "Allowable rotor speed versus hot material condition; turbine inlet temperature/local hot spot limit; hot clearances; declared duty and accepted 600 s endurance evidence", "units": "rpm, K, mm, s", "missing_consequence": "A thermodynamic solution may exceed the allowable rotor or hot-section envelope", "current_status": "missing"}
+  ],
+  "matching_unknowns": ["physical N", "air mdot", "compressor PR", "compressor eta", "turbine expansion ratio", "turbine eta", "fuel flow/TIT", "nozzle effective area or its resulting backpressure"],
+  "matching_equalities": [
+    "Compressor map PR and eta at mdot_corrected_c,N_corrected_c",
+    "Combustor energy balance and measured loss relation",
+    "Turbine map corrected hot-flow and eta at Pt4/Pt5,N_corrected_t",
+    "eta_m * mdot_hot * Delta_h_t = mdot_air * Delta_h_c + P_aux",
+    "Same uncorrected N, not same numerical corrected RPM, on the common shaft",
+    "Nozzle continuity mdot_hot = G(Pt7,Tt5,Pa,Ae)",
+    "Correct mass conservation including any extracted/reintroduced cooling or leakage"
+  ],
+  "conditional_A_cross_team_interface": {
+    "authoritative_values_file": "conditional_case_A.json",
+    "mean_total_TIT_K": 1100.0,
+    "TIT_is_not_EGT": true,
+    "actual_RPM": null,
+    "no_cooling_no_bleed_no_leakage_assumption": true,
+    "compressor_corrected_flow_hold_kg_s_at_example_reference": 0.12508074771197533,
+    "turbine_corrected_flow_hold_kg_s_at_example_reference": 0.10492707498599581,
+    "compressor_corrected_speed": "N / sqrt(288.26194029850745 / 288.15)",
+    "turbine_corrected_speed": "N / sqrt(1100 / 288.15)"
+  }
+}

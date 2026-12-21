@@ -1,0 +1,14 @@
+ID,requirement,status,evidence,remaining_input
+REQ01,total_departure_mass_kg<=30,UNPROVEN,01_load/mass_budget_template.csv,All mounted hardware and departure fuel measured
+REQ02,ground_speed_m_s~=15,UNPROVEN,01_load/report_KO.md,Declared tolerance and calibrated speed trace
+REQ03,hold_target_speed_s>=600,UNPROVEN,06_controls_tests/report_KO.md,Installed cart endurance and thermal logs
+REQ04,all_in_cost_KRW<=500000,UNPROVEN,05_cost_sourcing/BOM.csv,Compatible required items and outsourcing including tax/shipping quoted
+REQ05,DIY_compressor,UNPROVEN,03_rotor/report_KO.md,One qualified compressor design plus actual DIY manufacturing inspection and traceability evidence
+REQ06,common_shaft_aero_match,UNPROVEN,02_cycle/interfaces.json,Compressor and NGV-turbine maps plus actual RPM losses cooling leakage
+REQ07,qualified_rotor_bearings_hot_clearances,UNPROVEN,03_rotor/bearing_interface_KO.md,Material state stress life dynamics support lubrication sealing evidence
+REQ08,stable_atomization_combustion_and_fuel_supply,UNPROVEN,04_combustion_fuel/results.json,Actual fuel pump Q-P spray map flame stability liner temperature traverse
+REQ09,power_and_control_actual_hardware,UNPROVEN,06_controls_tests/state_contract.py,Validated limits sensors wiring actuation power/start/cooldown hardware tests
+REQ10,cart_wheels_braking_mounts,UNPROVEN,01_load/report_KO.md,Rated wheels actual CG force paths and stopping verification
+CALC01,scalar_load_and_conservation_arithmetic,PASS_CALCULATION_ONLY,integration/independent_consistency.json,Not engine performance evidence
+CALC02,C1_nominal_geometry_audit,PASS_GEOMETRY_ONLY,integration/C1_geometry_interface_audit.json,Not fluid pressure rotor or strength evidence
+CALC03,offline_control_contract_tests,PASS_OFFLINE_ONLY,06_controls_tests/test_state_contract.py,Not physical valve or ECU verification

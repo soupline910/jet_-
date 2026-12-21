@@ -1,0 +1,371 @@
+{
+  "schema": "c6.turbojet.branch_execution_manifest.v1",
+  "generated_utc": "2026-10-23T15:30:42.908356+00:00",
+  "baseline_commit": "4074f119b0a5ab248ac49bd7eab3a0234c9f9a41",
+  "owner": "c6_turbojet",
+  "nodes": [
+    {
+      "run_id": "C6_T_IDENTITY",
+      "dependencies": [],
+      "input_hashes": {
+        "Turbojet/C6_Verification/qoi_contracts.json": "ca67fd66d7365b7c8ae471f73eededb9db831f795537214d46c87aac0265ff55",
+        "Turbojet/C6_Verification/input_ledger.json": "9d4702e9d363be4bb6a2c73b348bf513ae0e8e304258271fb9f28bef436b81bd"
+      },
+      "command": "git rev-parse HEAD; read-only SHA256 audit",
+      "expected_outputs": [
+        "input_ledger.json",
+        "postprocess/input_preservation.json"
+      ],
+      "resource_deadline_s": 180,
+      "execution": "COMPLETED",
+      "numerical": "PASS",
+      "model_applicability": "APPLICABLE",
+      "experimental_validation": "NOT_APPLICABLE",
+      "evidence_paths": [
+        "input_ledger.json",
+        "postprocess/input_preservation.json"
+      ],
+      "terminal_or_pause_reason": "Specified baseline and frozen input fingerprint match; source files preserved."
+    },
+    {
+      "run_id": "C6_T_RAW_FORENSIC",
+      "dependencies": [
+        "C6_T_IDENTITY"
+      ],
+      "input_hashes": {
+        "Turbojet/C6_Verification/qoi_contracts.json": "ca67fd66d7365b7c8ae471f73eededb9db831f795537214d46c87aac0265ff55",
+        "Turbojet/C6_Verification/input_ledger.json": "9d4702e9d363be4bb6a2c73b348bf513ae0e8e304258271fb9f28bef436b81bd"
+      },
+      "command": "env OMP_NUM_THREADS=1 OPENBLAS_NUM_THREADS=1 MKL_NUM_THREADS=1 python Turbojet/C6_Verification/reproduce/forensic_negative_T.py",
+      "expected_outputs": [
+        "postprocess/raw_source_hash_checks.json",
+        "postprocess/negative_T_forensics.json"
+      ],
+      "resource_deadline_s": 180,
+      "execution": "COMPLETED",
+      "numerical": "FAIL",
+      "model_applicability": "CONDITIONAL",
+      "experimental_validation": "NOT_AVAILABLE",
+      "evidence_paths": [
+        "postprocess/raw_source_hash_checks.json",
+        "postprocess/negative_T_forensics.json"
+      ],
+      "terminal_or_pause_reason": "Historical negative-T failure and transient deterioration retained; initial negative field and exact offending cell not established."
+    },
+    {
+      "run_id": "C6_T_MATCH_EXACT",
+      "dependencies": [
+        "C6_T_IDENTITY"
+      ],
+      "input_hashes": {
+        "Turbojet/C6_Verification/qoi_contracts.json": "ca67fd66d7365b7c8ae471f73eededb9db831f795537214d46c87aac0265ff55",
+        "Turbojet/C6_Verification/input_ledger.json": "9d4702e9d363be4bb6a2c73b348bf513ae0e8e304258271fb9f28bef436b81bd"
+      },
+      "command": "env OMP_NUM_THREADS=1 OPENBLAS_NUM_THREADS=1 MKL_NUM_THREADS=1 timeout 180s python Turbojet/C5_Integrated_Core/02_system/integrated_solver.py --parameters Turbojet/C5_Integrated_Core/shared/parameters.json --out Turbojet/C6_Verification/raw/matching",
+      "expected_outputs": [
+        "raw/matching/results.json",
+        "postprocess/matching_replay_comparison.json",
+        "logs/matching_execution.json"
+      ],
+      "resource_deadline_s": 180,
+      "execution": "COMPLETED",
+      "numerical": "PASS",
+      "model_applicability": "CONDITIONAL",
+      "experimental_validation": "NOT_AVAILABLE",
+      "evidence_paths": [
+        "raw/matching/results.json",
+        "postprocess/matching_replay_comparison.json",
+        "logs/matching_execution.json"
+      ],
+      "terminal_or_pause_reason": "Exact numeric-block replay; original no-zero-shaft domain outcome retained, no measured maps."
+    },
+    {
+      "run_id": "C6_T_NOZZLE_ALGEBRA",
+      "dependencies": [
+        "C6_T_IDENTITY"
+      ],
+      "input_hashes": {
+        "Turbojet/C6_Verification/qoi_contracts.json": "ca67fd66d7365b7c8ae471f73eededb9db831f795537214d46c87aac0265ff55",
+        "Turbojet/C6_Verification/input_ledger.json": "9d4702e9d363be4bb6a2c73b348bf513ae0e8e304258271fb9f28bef436b81bd"
+      },
+      "command": "env OMP_NUM_THREADS=1 OPENBLAS_NUM_THREADS=1 MKL_NUM_THREADS=1 python Turbojet/C5_Integrated_Core/02_system/verify_equations.py --out Turbojet/C6_Verification/postprocess/nozzle_algebra_check.json",
+      "expected_outputs": [
+        "postprocess/nozzle_algebra_check.json"
+      ],
+      "resource_deadline_s": 180,
+      "execution": "COMPLETED",
+      "numerical": "PASS",
+      "model_applicability": "APPLICABLE",
+      "experimental_validation": "NOT_APPLICABLE",
+      "evidence_paths": [
+        "postprocess/nozzle_algebra_check.json"
+      ],
+      "terminal_or_pause_reason": "Original predeclared1e-12 analytic algebra/branch checks passed; not CFD or engine validation."
+    },
+    {
+      "run_id": "C6_T_ROOT_COORDINATES",
+      "dependencies": [
+        "C6_T_MATCH_EXACT"
+      ],
+      "input_hashes": {
+        "Turbojet/C6_Verification/qoi_contracts.json": "ca67fd66d7365b7c8ae471f73eededb9db831f795537214d46c87aac0265ff55",
+        "Turbojet/C6_Verification/input_ledger.json": "9d4702e9d363be4bb6a2c73b348bf513ae0e8e304258271fb9f28bef436b81bd"
+      },
+      "command": "env OMP_NUM_THREADS=1 OPENBLAS_NUM_THREADS=1 MKL_NUM_THREADS=1 python Turbojet/C6_Verification/reproduce/root_diagnostics.py",
+      "expected_outputs": [
+        "postprocess/root_diagnostics.json",
+        "root_diagnostic_contract.json"
+      ],
+      "resource_deadline_s": 180,
+      "execution": "COMPLETED",
+      "numerical": "FAIL",
+      "model_applicability": "CONDITIONAL",
+      "experimental_validation": "NOT_AVAILABLE",
+      "evidence_paths": [
+        "postprocess/root_diagnostics.json",
+        "root_diagnostic_contract.json"
+      ],
+      "terminal_or_pause_reason": "Historical13/27 strict coordinate FAIL persists; local one-cluster nonsingular conditioning and JSON roundtrip distinguish stopping error from serialization; global uniqueness not proven."
+    },
+    {
+      "run_id": "C6_T_S3_S4",
+      "dependencies": [
+        "C6_T_MATCH_EXACT"
+      ],
+      "input_hashes": {
+        "Turbojet/C6_Verification/qoi_contracts.json": "ca67fd66d7365b7c8ae471f73eededb9db831f795537214d46c87aac0265ff55",
+        "Turbojet/C6_Verification/input_ledger.json": "9d4702e9d363be4bb6a2c73b348bf513ae0e8e304258271fb9f28bef436b81bd"
+      },
+      "command": "env OMP_NUM_THREADS=1 OPENBLAS_NUM_THREADS=1 MKL_NUM_THREADS=1 python Turbojet/C6_Verification/reproduce/feed_diagnostics.py",
+      "expected_outputs": [
+        "postprocess/S3_to_S4_feed_diagnostics.json",
+        "raw/matching/common_interface_state_packet.json"
+      ],
+      "resource_deadline_s": 180,
+      "execution": "COMPLETED",
+      "numerical": "INSUFFICIENT",
+      "model_applicability": "CONDITIONAL",
+      "experimental_validation": "NOT_AVAILABLE",
+      "evidence_paths": [
+        "postprocess/S3_to_S4_feed_diagnostics.json",
+        "raw/matching/common_interface_state_packet.json"
+      ],
+      "terminal_or_pause_reason": "Actual saved S3 static/swirl exposed. No validated recovery, local distribution, angular-momentum or wall-torque closure; no new operating point."
+    },
+    {
+      "run_id": "C6_T_NEGT_EXACT",
+      "dependencies": [
+        "C6_T_RAW_FORENSIC",
+        "C6_T_NOZZLE_ALGEBRA"
+      ],
+      "input_hashes": {
+        "Turbojet/C6_Verification/qoi_contracts.json": "ca67fd66d7365b7c8ae471f73eededb9db831f795537214d46c87aac0265ff55",
+        "Turbojet/C6_Verification/input_ledger.json": "9d4702e9d363be4bb6a2c73b348bf513ae0e8e304258271fb9f28bef436b81bd"
+      },
+      "command": "Root queue: python Shared/C6_Verification/tools/run_job.py ... -- bash Turbojet/C6_Verification/reproduce/run_selected_case.sh Turbojet/C6_Verification/cases/C6_T_NEGT_EXACT",
+      "expected_outputs": [
+        "postprocess/reproduction_cases_manifest.json",
+        "postprocess/retry_execution_summary.json",
+        "Shared/C6_Verification/resource_pilot/jobs/C6_T_NEGT_EXACT.json",
+        "Shared/C6_Verification/resource_pilot/jobs/C6_T_NEGT_EXACT_RUN1.json"
+      ],
+      "resource_deadline_s": 1800,
+      "execution": "FAILED",
+      "numerical": "FAIL",
+      "model_applicability": "CONDITIONAL",
+      "experimental_validation": "NOT_AVAILABLE",
+      "evidence_paths": [
+        "postprocess/reproduction_cases_manifest.json",
+        "postprocess/retry_execution_summary.json",
+        "Shared/C6_Verification/resource_pilot/jobs/C6_T_NEGT_EXACT.json",
+        "Shared/C6_Verification/resource_pilot/jobs/C6_T_NEGT_EXACT_RUN1.json"
+      ],
+      "terminal_or_pause_reason": "Solver fatal is numerical failure. Exit0 alone or later failure would not qualify steady pressure recovery/conservation/GCI."
+    },
+    {
+      "run_id": "C6_T_NEGT_DT_HALF",
+      "dependencies": [
+        "C6_T_RAW_FORENSIC",
+        "C6_T_NOZZLE_ALGEBRA",
+        "C6_T_NEGT_EXACT"
+      ],
+      "input_hashes": {
+        "Turbojet/C6_Verification/qoi_contracts.json": "ca67fd66d7365b7c8ae471f73eededb9db831f795537214d46c87aac0265ff55",
+        "Turbojet/C6_Verification/input_ledger.json": "9d4702e9d363be4bb6a2c73b348bf513ae0e8e304258271fb9f28bef436b81bd"
+      },
+      "command": "Root queue: python Shared/C6_Verification/tools/run_job.py ... -- bash Turbojet/C6_Verification/reproduce/run_selected_case.sh Turbojet/C6_Verification/cases/C6_T_NEGT_DT_HALF",
+      "expected_outputs": [
+        "postprocess/reproduction_cases_manifest.json",
+        "postprocess/retry_execution_summary.json",
+        "Shared/C6_Verification/resource_pilot/jobs/C6_T_NEGT_DT_HALF.json"
+      ],
+      "resource_deadline_s": 1800,
+      "execution": "FAILED",
+      "numerical": "FAIL",
+      "model_applicability": "CONDITIONAL",
+      "experimental_validation": "NOT_AVAILABLE",
+      "evidence_paths": [
+        "postprocess/reproduction_cases_manifest.json",
+        "postprocess/retry_execution_summary.json",
+        "Shared/C6_Verification/resource_pilot/jobs/C6_T_NEGT_DT_HALF.json"
+      ],
+      "terminal_or_pause_reason": "Solver fatal is numerical failure. Exit0 alone or later failure would not qualify steady pressure recovery/conservation/GCI."
+    },
+    {
+      "run_id": "C6_T_NEGT_OUTER4",
+      "dependencies": [
+        "C6_T_RAW_FORENSIC",
+        "C6_T_NOZZLE_ALGEBRA",
+        "C6_T_NEGT_EXACT"
+      ],
+      "input_hashes": {
+        "Turbojet/C6_Verification/qoi_contracts.json": "ca67fd66d7365b7c8ae471f73eededb9db831f795537214d46c87aac0265ff55",
+        "Turbojet/C6_Verification/input_ledger.json": "9d4702e9d363be4bb6a2c73b348bf513ae0e8e304258271fb9f28bef436b81bd"
+      },
+      "command": "Root queue: python Shared/C6_Verification/tools/run_job.py ... -- bash Turbojet/C6_Verification/reproduce/run_selected_case.sh Turbojet/C6_Verification/cases/C6_T_NEGT_OUTER4",
+      "expected_outputs": [
+        "postprocess/reproduction_cases_manifest.json",
+        "postprocess/retry_execution_summary.json",
+        "Shared/C6_Verification/resource_pilot/jobs/C6_T_NEGT_OUTER4.json"
+      ],
+      "resource_deadline_s": 1800,
+      "execution": "FAILED",
+      "numerical": "FAIL",
+      "model_applicability": "CONDITIONAL",
+      "experimental_validation": "NOT_AVAILABLE",
+      "evidence_paths": [
+        "postprocess/reproduction_cases_manifest.json",
+        "postprocess/retry_execution_summary.json",
+        "Shared/C6_Verification/resource_pilot/jobs/C6_T_NEGT_OUTER4.json"
+      ],
+      "terminal_or_pause_reason": "Solver fatal is numerical failure. Exit0 alone or later failure would not qualify steady pressure recovery/conservation/GCI."
+    },
+    {
+      "run_id": "C6_T_CFD_REFINEMENT",
+      "dependencies": [
+        "C6_T_NEGT_EXACT",
+        "C6_T_NEGT_DT_HALF",
+        "C6_T_NEGT_OUTER4"
+      ],
+      "input_hashes": {
+        "Turbojet/C6_Verification/qoi_contracts.json": "ca67fd66d7365b7c8ae471f73eededb9db831f795537214d46c87aac0265ff55",
+        "Turbojet/C6_Verification/input_ledger.json": "9d4702e9d363be4bb6a2c73b348bf513ae0e8e304258271fb9f28bef436b81bd"
+      },
+      "command": "Not executed: requires accepted positive/conservative iterative/time-qualified cold fields before systematic3-grid refinement.",
+      "expected_outputs": [
+        "REPORT_KO.md",
+        "historical_gates.json"
+      ],
+      "resource_deadline_s": 1800,
+      "execution": "MISSING_INPUT",
+      "numerical": "INSUFFICIENT",
+      "model_applicability": "CONDITIONAL",
+      "experimental_validation": "NOT_AVAILABLE",
+      "evidence_paths": [
+        "REPORT_KO.md",
+        "historical_gates.json"
+      ],
+      "terminal_or_pause_reason": "No eligible CFD result; no observed order or GCI is computed."
+    },
+    {
+      "run_id": "C6_T_ROTATING_TARGET",
+      "dependencies": [
+        "C6_T_S3_S4"
+      ],
+      "input_hashes": {
+        "Turbojet/C6_Verification/qoi_contracts.json": "ca67fd66d7365b7c8ae471f73eededb9db831f795537214d46c87aac0265ff55",
+        "Turbojet/C6_Verification/input_ledger.json": "9d4702e9d363be4bb6a2c73b348bf513ae0e8e304258271fb9f28bef436b81bd"
+      },
+      "command": "Not executed: require actual map/load/interface periodicity and geometry audit; sliding target additionally requires GCL_ALE_VERIFY.",
+      "expected_outputs": [
+        "MISSING_INPUT_KO.md",
+        "geometry/"
+      ],
+      "resource_deadline_s": 1800,
+      "execution": "MISSING_INPUT",
+      "numerical": "NOT_ASSESSED",
+      "model_applicability": "UNDETERMINED",
+      "experimental_validation": "NOT_AVAILABLE",
+      "evidence_paths": [
+        "MISSING_INPUT_KO.md",
+        "geometry/"
+      ],
+      "terminal_or_pause_reason": "Actual rotating-stage target/deck and measured maps not supplied; stationary wedge is not rotor CFD."
+    },
+    {
+      "run_id": "C6_T_HOT_TARGET",
+      "dependencies": [
+        "C6_T_MATCH_EXACT",
+        "C6_T_S3_S4"
+      ],
+      "input_hashes": {
+        "Turbojet/C6_Verification/qoi_contracts.json": "ca67fd66d7365b7c8ae471f73eededb9db831f795537214d46c87aac0265ff55",
+        "Turbojet/C6_Verification/input_ledger.json": "9d4702e9d363be4bb6a2c73b348bf513ae0e8e304258271fb9f28bef436b81bd"
+      },
+      "command": "Not executed: require actual fuel/injector/mechanism validity/heat/material/flow boundaries.",
+      "expected_outputs": [
+        "MISSING_INPUT_KO.md"
+      ],
+      "resource_deadline_s": 1800,
+      "execution": "MISSING_INPUT",
+      "numerical": "NOT_ASSESSED",
+      "model_applicability": "UNDETERMINED",
+      "experimental_validation": "NOT_AVAILABLE",
+      "evidence_paths": [
+        "MISSING_INPUT_KO.md"
+      ],
+      "terminal_or_pause_reason": "Missing actual fuel/atomization/flame/metal heat input, no premixed-gas replacement or life claim."
+    },
+    {
+      "run_id": "C6_T_GCL_ALE_VERIFY",
+      "dependencies": [
+        "C6_T_IDENTITY"
+      ],
+      "input_hashes": {
+        "Turbojet/C6_Verification/qoi_contracts.json": "ca67fd66d7365b7c8ae471f73eededb9db831f795537214d46c87aac0265ff55",
+        "Turbojet/C6_Verification/input_ledger.json": "9d4702e9d363be4bb6a2c73b348bf513ae0e8e304258271fb9f28bef436b81bd"
+      },
+      "command": "Not executed for a moving target: no admissible actual sliding/deforming Turbojet target has been selected.",
+      "expected_outputs": [
+        "qoi_contracts.json",
+        "REPORT_KO.md"
+      ],
+      "resource_deadline_s": 1800,
+      "execution": "MISSING_INPUT",
+      "numerical": "NOT_ASSESSED",
+      "model_applicability": "UNDETERMINED",
+      "experimental_validation": "NOT_APPLICABLE",
+      "evidence_paths": [
+        "qoi_contracts.json",
+        "REPORT_KO.md"
+      ],
+      "terminal_or_pause_reason": "Stationary branch uses w=0; no moving-mesh claim. A future moving target must first pass the explicit GCL/uniform-state contract."
+    }
+  ],
+  "status_string_counts": {
+    "execution": {
+      "COMPLETED": 6,
+      "FAILED": 3,
+      "MISSING_INPUT": 4
+    },
+    "numerical": {
+      "PASS": 3,
+      "FAIL": 5,
+      "INSUFFICIENT": 2,
+      "NOT_ASSESSED": 3
+    },
+    "model_applicability": {
+      "APPLICABLE": 2,
+      "CONDITIONAL": 8,
+      "UNDETERMINED": 3
+    },
+    "experimental_validation": {
+      "NOT_APPLICABLE": 3,
+      "NOT_AVAILABLE": 10
+    }
+  },
+  "historical_gates": "historical_gates.json",
+  "independent_checker": "independent_checks/ owned by separate V&V agent",
+  "review_owner": "root requested separate gpt-6-astra/high review; no review PASS inferred here",
+  "completion_definition": "All producer branches terminal or explicitly blocked with scoped reason; COMPLETED is not physical PASS."
+}

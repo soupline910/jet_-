@@ -1,0 +1,41 @@
+{
+  "platform": "Linux amd64; glibc >=2.34",
+  "solver": "CalculiX CrunchiX",
+  "version": "2.20",
+  "upstream_homepage": "http://www.calculix.de",
+  "official_binary_distribution": "Debian archive (bookworm)",
+  "binary_sha256": "81c2328069d346262e6327941d598f9f5746a5a4d71eda378ea300f35ef4ed5f",
+  "packages": [
+    {
+      "name": "calculix-ccx",
+      "version": "2.20-1",
+      "filename": "calculix-ccx_2.20-1_amd64.deb",
+      "url": "https://deb.debian.org/debian/pool/main/c/calculix-ccx/calculix-ccx_2.20-1_amd64.deb",
+      "sha256": "a448239f3caf5a324f9589a636e595e3e676153489f75843e509decb6809f346",
+      "license": "GPL-2-only"
+    },
+    {
+      "name": "libspooles2.2",
+      "version": "2.2-14",
+      "filename": "libspooles2.2_2.2-14_amd64.deb",
+      "url": "https://deb.debian.org/debian/pool/main/s/spooles/libspooles2.2_2.2-14_amd64.deb",
+      "sha256": "51faa6a5aad9aba20beadffba5d4d9e28fa7a5ef426a1d4fa16c825fd80034a0",
+      "license": "public-domain"
+    }
+  ],
+  "source_archive": {
+    "url": "https://deb.debian.org/debian/pool/main/c/calculix-ccx/calculix-ccx_2.20.orig.tar.bz2",
+    "filename": "calculix-ccx_2.20.orig.tar.bz2",
+    "sha256": "b9a6075e181a777bbcfadd3ad21a70749dfdbb439373df3b4895cd2f438343ab",
+    "optional_for_execution": true
+  },
+  "runtime_dependencies": [
+    "libarpack.so.2 (Debian bookworm:libarpack2; trixie:libarpack2t64)",
+    "liblapack.so.3 (liblapack3)",
+    "libblas.so.3 (libblas3)",
+    "libgfortran.so.5 (libgfortran5)",
+    "libm.so.6/libmvec.so.1/libc.so.6 (libc6 >=2.34)",
+    "libgcc_s.so.1 (libgcc-s1)",
+    "libspooles.so.2.2 (downloaded locally)"
+  ]
+}

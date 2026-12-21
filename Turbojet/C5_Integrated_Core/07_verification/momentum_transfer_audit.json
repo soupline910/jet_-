@@ -1,0 +1,1391 @@
+{
+  "shared_sha256": "4efaf0a9392704611e7d11cc54700beeff8bbe1e4c341bf5e0fe0059f56ce2da",
+  "primary_results_sha256": "b6639fa275923b4bb88901ced7218afd1632950f82d46975d99e7249f7c5b88a",
+  "method": "Independent component/plane/orifice equations; no primary modules imported",
+  "cases": [
+    {
+      "case_id": "C5A_0001",
+      "variant": "baseline",
+      "mode": "cold_external_drive",
+      "nominal_numerical_pass_unchanged": true,
+      "source_paths": {
+        "C": "raw_point.up.diffuser.outlet",
+        "D": "raw_point.burner.component_result.network.plenum",
+        "liner": "raw_point.burner.component_result.network.equivalent_liner_static_pressure_Pa"
+      },
+      "C_independent": {
+        "Pt3_Pa": 111221.11893635541,
+        "Tt3_K": 320.50914085744006,
+        "p_static_Pa": 108269.11211992419,
+        "T_static_K": 318.0564232874394,
+        "Cr_m_s": 4.438099881323561,
+        "Ctheta_m_s": 70.07328724374801,
+        "effective_plenum_area_m2": 0.014184290830957916
+      },
+      "D_independent_reservoir": {
+        "p_Pa": 111213.03303144377,
+        "T_K": 320.50248645742886,
+        "rho_kg_m3": 1.2090447769549137,
+        "velocity_m_s": 3.6572317430657715
+      },
+      "D_gross_plenum_area_m2": 0.01688606051304514,
+      "required_static_recovery_Pa": 2943.9209115195845,
+      "required_static_recovery_fraction_of_C_static": 0.027190773562996925,
+      "available_total_minus_static_head_Pa": 2952.006816431225,
+      "required_fraction_of_remaining_total_minus_static_head": 0.9972608786447804,
+      "required_static_enthalpy_recovery_J_kg": 2458.2934858394337,
+      "remaining_swirl_kinetic_head_J_kg": 2455.132792572409,
+      "axial_kinetic_head_difference_J_kg": 3.160693267058152,
+      "nominal_liner_pressure_Pa": 110505.88555772271,
+      "C_static_minus_nominal_liner_Pa": -2236.773437798518,
+      "forward_port_flow_if_nominal_liner_fixed_kg_s": 0.0,
+      "target_port_air_kg_s": 0.07317273410903107,
+      "re_solved_C_static_fed_liner_Pa": 107548.04589459694,
+      "fixed_nominal_S5_static_Pa": 108277.31535087358,
+      "C_static_fed_required_axial_drop_Pa": -729.269456276641,
+      "independent_minus_primary": {
+        "C_p_Pa": 0.0,
+        "C_T_K": 0.0,
+        "C_Ctheta_m_s": 0.0,
+        "D_p_Pa": -7.275957614183426e-11,
+        "D_T_K": -5.684341886080802e-14
+      },
+      "integrated_momentum_static_feed_gate": "INSUFFICIENT / FAIL_model_assumption: implied lossless swirl-to-static recovery is not supplied by the vane-less CAD or a momentum-transfer model",
+      "scope": "C and D currently transfer mdot/Pt/Tt, not resolved velocity, swirl, pressure profiles or calibrated crossflow Cd. Static-feed sensitivity keeps the nominal S5 state fixed and is not a new matched solution."
+    },
+    {
+      "case_id": "C5A_0002",
+      "variant": "baseline",
+      "mode": "cold_external_drive",
+      "nominal_numerical_pass_unchanged": true,
+      "source_paths": {
+        "C": "raw_point.up.diffuser.outlet",
+        "D": "raw_point.burner.component_result.network.plenum",
+        "liner": "raw_point.burner.component_result.network.equivalent_liner_static_pressure_Pa"
+      },
+      "C_independent": {
+        "Pt3_Pa": 128793.3592060514,
+        "Tt3_K": 359.56877653308834,
+        "p_static_Pa": 122245.90902698018,
+        "T_static_K": 354.25105664612687,
+        "Cr_m_s": 7.6240588708744195,
+        "Ctheta_m_s": 103.10427100331988,
+        "effective_plenum_area_m2": 0.014184290830957916
+      },
+      "D_independent_reservoir": {
+        "p_Pa": 128769.5995641867,
+        "T_K": 359.54983248235254,
+        "rho_kg_m3": 1.2478786593884423,
+        "velocity_m_s": 6.170700282703385
+      },
+      "D_gross_plenum_area_m2": 0.01688606051304514,
+      "required_static_recovery_Pa": 6523.690537206523,
+      "required_static_recovery_fraction_of_C_static": 0.05336530759296589,
+      "available_total_minus_static_head_Pa": 6547.450179071224,
+      "required_fraction_of_remaining_total_minus_static_head": 0.9963711611062505,
+      "required_static_enthalpy_recovery_J_kg": 5325.269715406801,
+      "remaining_swirl_kinetic_head_J_kg": 5315.245349563014,
+      "axial_kinetic_head_difference_J_kg": 10.024365843801647,
+      "nominal_liner_pressure_Pa": 126669.24395638893,
+      "C_static_minus_nominal_liner_Pa": -4423.334929408753,
+      "forward_port_flow_if_nominal_liner_fixed_kg_s": 0.0,
+      "target_port_air_kg_s": 0.1274269321560456,
+      "re_solved_C_static_fed_liner_Pa": 120062.37923568586,
+      "fixed_nominal_S5_static_Pa": 120140.73818615646,
+      "C_static_fed_required_axial_drop_Pa": -78.3589504706033,
+      "independent_minus_primary": {
+        "C_p_Pa": 0.0,
+        "C_T_K": 0.0,
+        "C_Ctheta_m_s": 0.0,
+        "D_p_Pa": 4.3655745685100555e-11,
+        "D_T_K": 5.684341886080802e-14
+      },
+      "integrated_momentum_static_feed_gate": "INSUFFICIENT / FAIL_model_assumption: implied lossless swirl-to-static recovery is not supplied by the vane-less CAD or a momentum-transfer model",
+      "scope": "C and D currently transfer mdot/Pt/Tt, not resolved velocity, swirl, pressure profiles or calibrated crossflow Cd. Static-feed sensitivity keeps the nominal S5 state fixed and is not a new matched solution."
+    },
+    {
+      "case_id": "C5A_0003",
+      "variant": "baseline",
+      "mode": "cold_external_drive",
+      "nominal_numerical_pass_unchanged": true,
+      "source_paths": {
+        "C": "raw_point.up.diffuser.outlet",
+        "D": "raw_point.burner.component_result.network.plenum",
+        "liner": "raw_point.burner.component_result.network.equivalent_liner_static_pressure_Pa"
+      },
+      "C_independent": {
+        "Pt3_Pa": 140932.7850582206,
+        "Tt3_K": 383.16518677940866,
+        "p_static_Pa": 132059.4956994618,
+        "T_static_K": 376.1151272414216,
+        "Cr_m_s": 8.939191902444412,
+        "Ctheta_m_s": 118.70429865630489,
+        "effective_plenum_area_m2": 0.014184290830957916
+      },
+      "D_independent_reservoir": {
+        "p_Pa": 140899.8526382719,
+        "T_K": 383.13961565979946,
+        "rho_kg_m3": 1.2813612402089576,
+        "velocity_m_s": 7.169236389915665
+      },
+      "D_gross_plenum_area_m2": 0.01688606051304514,
+      "required_static_recovery_Pa": 8840.356938810088,
+      "required_static_recovery_fraction_of_C_static": 0.06694222851591668,
+      "available_total_minus_static_head_Pa": 8873.289358758775,
+      "required_fraction_of_remaining_total_minus_static_head": 0.9962885894264025,
+      "required_static_enthalpy_recovery_J_kg": 7059.61086046976,
+      "remaining_swirl_kinetic_head_J_kg": 7045.355259742613,
+      "axial_kinetic_head_difference_J_kg": 14.255600727118377,
+      "nominal_liner_pressure_Pa": 137974.47111120506,
+      "C_static_minus_nominal_liner_Pa": -5914.975411743246,
+      "forward_port_flow_if_nominal_liner_fixed_kg_s": 0.0,
+      "target_port_air_kg_s": 0.15201936021010035,
+      "re_solved_C_static_fed_liner_Pa": 128987.07753217508,
+      "fixed_nominal_S5_static_Pa": 128937.99416932998,
+      "C_static_fed_required_axial_drop_Pa": 49.08336284510733,
+      "independent_minus_primary": {
+        "C_p_Pa": 0.0,
+        "C_T_K": 0.0,
+        "C_Ctheta_m_s": 0.0,
+        "D_p_Pa": 2.9103830456733704e-11,
+        "D_T_K": 0.0
+      },
+      "integrated_momentum_static_feed_gate": "INSUFFICIENT / FAIL_model_assumption: implied lossless swirl-to-static recovery is not supplied by the vane-less CAD or a momentum-transfer model",
+      "scope": "C and D currently transfer mdot/Pt/Tt, not resolved velocity, swirl, pressure profiles or calibrated crossflow Cd. Static-feed sensitivity keeps the nominal S5 state fixed and is not a new matched solution."
+    },
+    {
+      "case_id": "C5A_0004",
+      "variant": "minimal_change",
+      "mode": "cold_external_drive",
+      "nominal_numerical_pass_unchanged": true,
+      "source_paths": {
+        "C": "raw_point.up.diffuser.outlet",
+        "D": "raw_point.burner.component_result.network.plenum",
+        "liner": "raw_point.burner.component_result.network.equivalent_liner_static_pressure_Pa"
+      },
+      "C_independent": {
+        "Pt3_Pa": 127110.98665509382,
+        "Tt3_K": 325.4295000953822,
+        "p_static_Pa": 122705.86168722443,
+        "T_static_K": 322.1681385434879,
+        "Cr_m_s": 6.187474980634519,
+        "Ctheta_m_s": 80.72825944284685,
+        "effective_plenum_area_m2": 0.015535175672001529
+      },
+      "D_independent_reservoir": {
+        "p_Pa": 127090.01625409,
+        "T_K": 325.41416727687255,
+        "rho_kg_m3": 1.3607961816525977,
+        "velocity_m_s": 5.551483153571495
+      },
+      "D_gross_plenum_area_m2": 0.01688606051304514,
+      "required_static_recovery_Pa": 4384.154566865574,
+      "required_static_recovery_fraction_of_C_static": 0.035728974203699616,
+      "available_total_minus_static_head_Pa": 4405.124967869386,
+      "required_fraction_of_remaining_total_minus_static_head": 0.9952395445857342,
+      "required_static_enthalpy_recovery_J_kg": 3262.2588770515854,
+      "remaining_swirl_kinetic_head_J_kg": 3258.525936335796,
+      "axial_kinetic_head_difference_J_kg": 3.732940715795017,
+      "nominal_liner_pressure_Pa": 124152.7013210007,
+      "C_static_minus_nominal_liner_Pa": -1446.8396337762679,
+      "forward_port_flow_if_nominal_liner_fixed_kg_s": 0.0,
+      "target_port_air_kg_s": 0.12501338800643785,
+      "re_solved_C_static_fed_liner_Pa": 119689.06158257104,
+      "fixed_nominal_S5_static_Pa": 119474.54317536502,
+      "C_static_fed_required_axial_drop_Pa": 214.51840720602195,
+      "independent_minus_primary": {
+        "C_p_Pa": 0.0,
+        "C_T_K": 0.0,
+        "C_Ctheta_m_s": 0.0,
+        "D_p_Pa": 1.4551915228366852e-11,
+        "D_T_K": 0.0
+      },
+      "integrated_momentum_static_feed_gate": "INSUFFICIENT / FAIL_model_assumption: implied lossless swirl-to-static recovery is not supplied by the vane-less CAD or a momentum-transfer model",
+      "scope": "C and D currently transfer mdot/Pt/Tt, not resolved velocity, swirl, pressure profiles or calibrated crossflow Cd. Static-feed sensitivity keeps the nominal S5 state fixed and is not a new matched solution."
+    },
+    {
+      "case_id": "C5A_0005",
+      "variant": "minimal_change",
+      "mode": "hot_conditional",
+      "nominal_numerical_pass_unchanged": true,
+      "source_paths": {
+        "C": "raw_point.up.diffuser.outlet",
+        "D": "raw_point.burner.component_result.network.plenum",
+        "liner": "raw_point.burner.component_result.network.equivalent_liner_static_pressure_Pa"
+      },
+      "C_independent": {
+        "Pt3_Pa": 126706.04933487759,
+        "Tt3_K": 326.4474168096316,
+        "p_static_Pa": 122104.34439044457,
+        "T_static_K": 323.0168425242175,
+        "Cr_m_s": 4.200878267000275,
+        "Ctheta_m_s": 82.93254448929031,
+        "effective_plenum_area_m2": 0.015535175672001529
+      },
+      "D_independent_reservoir": {
+        "p_Pa": 126696.46842108142,
+        "T_K": 326.4403674383477,
+        "rho_kg_m3": 1.3523177692308332,
+        "velocity_m_s": 3.7642046013115933
+      },
+      "D_gross_plenum_area_m2": 0.01688606051304514,
+      "required_static_recovery_Pa": 4592.124030636842,
+      "required_static_recovery_fraction_of_C_static": 0.03760819529854668,
+      "available_total_minus_static_head_Pa": 4601.704944433019,
+      "required_fraction_of_remaining_total_minus_static_head": 0.9979179643388985,
+      "required_static_enthalpy_recovery_J_kg": 3440.642538700863,
+      "remaining_swirl_kinetic_head_J_kg": 3438.9034677340583,
+      "axial_kinetic_head_difference_J_kg": 1.7390709668099307,
+      "nominal_liner_pressure_Pa": 125372.85158523516,
+      "C_static_minus_nominal_liner_Pa": -3268.5071947905817,
+      "forward_port_flow_if_nominal_liner_fixed_kg_s": 0.0,
+      "target_port_air_kg_s": 0.08423767911875707,
+      "re_solved_C_static_fed_liner_Pa": 120744.33370257322,
+      "fixed_nominal_S5_static_Pa": 123162.24072667993,
+      "C_static_fed_required_axial_drop_Pa": -2417.9070241067093,
+      "independent_minus_primary": {
+        "C_p_Pa": 1.4551915228366852e-11,
+        "C_T_K": 0.0,
+        "C_Ctheta_m_s": 0.0,
+        "D_p_Pa": -1.4551915228366852e-11,
+        "D_T_K": 0.0
+      },
+      "integrated_momentum_static_feed_gate": "INSUFFICIENT / FAIL_model_assumption: implied lossless swirl-to-static recovery is not supplied by the vane-less CAD or a momentum-transfer model",
+      "scope": "C and D currently transfer mdot/Pt/Tt, not resolved velocity, swirl, pressure profiles or calibrated crossflow Cd. Static-feed sensitivity keeps the nominal S5 state fixed and is not a new matched solution."
+    },
+    {
+      "case_id": "C5A_0006",
+      "variant": "minimal_change",
+      "mode": "hot_conditional",
+      "nominal_numerical_pass_unchanged": true,
+      "source_paths": {
+        "C": "raw_point.up.diffuser.outlet",
+        "D": "raw_point.burner.component_result.network.plenum",
+        "liner": "raw_point.burner.component_result.network.equivalent_liner_static_pressure_Pa"
+      },
+      "C_independent": {
+        "Pt3_Pa": 126290.36225772707,
+        "Tt3_K": 326.61105884794216,
+        "p_static_Pa": 121669.0736284032,
+        "T_static_K": 323.15246308513565,
+        "Cr_m_s": 3.8817843342420106,
+        "Ctheta_m_s": 83.28690913717166,
+        "effective_plenum_area_m2": 0.015535175672001529
+      },
+      "D_independent_reservoir": {
+        "p_Pa": 126282.21591403558,
+        "T_K": 326.60504227414845,
+        "rho_kg_m3": 1.3472165582351618,
+        "velocity_m_s": 3.4775441514662604
+      },
+      "D_gross_plenum_area_m2": 0.01688606051304514,
+      "required_static_recovery_Pa": 4613.142285632377,
+      "required_static_recovery_fraction_of_C_static": 0.037915487872634344,
+      "available_total_minus_static_head_Pa": 4621.28862932387,
+      "required_fraction_of_remaining_total_minus_static_head": 0.998237213828238,
+      "required_static_enthalpy_recovery_J_kg": 3469.842084957859,
+      "remaining_swirl_kinetic_head_J_kg": 3468.354616811744,
+      "axial_kinetic_head_difference_J_kg": 1.4874681460847476,
+      "nominal_liner_pressure_Pa": 125158.669940664,
+      "C_static_minus_nominal_liner_Pa": -3489.5963122607936,
+      "forward_port_flow_if_nominal_liner_fixed_kg_s": 0.0,
+      "target_port_air_kg_s": 0.07752905341529039,
+      "re_solved_C_static_fed_liner_Pa": 120514.51552525526,
+      "fixed_nominal_S5_static_Pa": 123263.4663376014,
+      "C_static_fed_required_axial_drop_Pa": -2748.950812346142,
+      "independent_minus_primary": {
+        "C_p_Pa": 0.0,
+        "C_T_K": 0.0,
+        "C_Ctheta_m_s": 0.0,
+        "D_p_Pa": -1.4551915228366852e-11,
+        "D_T_K": 0.0
+      },
+      "integrated_momentum_static_feed_gate": "INSUFFICIENT / FAIL_model_assumption: implied lossless swirl-to-static recovery is not supplied by the vane-less CAD or a momentum-transfer model",
+      "scope": "C and D currently transfer mdot/Pt/Tt, not resolved velocity, swirl, pressure profiles or calibrated crossflow Cd. Static-feed sensitivity keeps the nominal S5 state fixed and is not a new matched solution."
+    },
+    {
+      "case_id": "C5A_0007",
+      "variant": "minimal_change",
+      "mode": "hot_conditional",
+      "nominal_numerical_pass_unchanged": true,
+      "source_paths": {
+        "C": "raw_point.up.diffuser.outlet",
+        "D": "raw_point.burner.component_result.network.plenum",
+        "liner": "raw_point.burner.component_result.network.equivalent_liner_static_pressure_Pa"
+      },
+      "C_independent": {
+        "Pt3_Pa": 126002.18980250138,
+        "Tt3_K": 326.7046074480974,
+        "p_static_Pa": 121371.55051208036,
+        "T_static_K": 323.22989093438497,
+        "Cr_m_s": 3.6994174410557363,
+        "Ctheta_m_s": 83.48948738109998,
+        "effective_plenum_area_m2": 0.015535175672001529
+      },
+      "D_independent_reservoir": {
+        "p_Pa": 125994.81168393577,
+        "T_K": 326.69914424034823,
+        "rho_kg_m3": 1.3437632764798735,
+        "velocity_m_s": 3.313766373151321
+      },
+      "D_gross_plenum_area_m2": 0.01688606051304514,
+      "required_static_recovery_Pa": 4623.261171855411,
+      "required_static_recovery_fraction_of_C_static": 0.03809180283476109,
+      "available_total_minus_static_head_Pa": 4630.639290421022,
+      "required_fraction_of_remaining_total_minus_static_head": 0.9984066738731142,
+      "required_static_enthalpy_recovery_J_kg": 3486.59957249308,
+      "remaining_swirl_kinetic_head_J_kg": 3485.247251579426,
+      "axial_kinetic_head_difference_J_kg": 1.3523209136794563,
+      "nominal_liner_pressure_Pa": 124978.128011063,
+      "C_static_minus_nominal_liner_Pa": -3606.577498982646,
+      "forward_port_flow_if_nominal_liner_fixed_kg_s": 0.0,
+      "target_port_air_kg_s": 0.07368839065489301,
+      "re_solved_C_static_fed_liner_Pa": 120326.73814136215,
+      "fixed_nominal_S5_static_Pa": 123252.35724122364,
+      "C_static_fed_required_axial_drop_Pa": -2925.619099861491,
+      "independent_minus_primary": {
+        "C_p_Pa": 0.0,
+        "C_T_K": 0.0,
+        "C_Ctheta_m_s": 0.0,
+        "D_p_Pa": 1.4551915228366852e-11,
+        "D_T_K": 0.0
+      },
+      "integrated_momentum_static_feed_gate": "INSUFFICIENT / FAIL_model_assumption: implied lossless swirl-to-static recovery is not supplied by the vane-less CAD or a momentum-transfer model",
+      "scope": "C and D currently transfer mdot/Pt/Tt, not resolved velocity, swirl, pressure profiles or calibrated crossflow Cd. Static-feed sensitivity keeps the nominal S5 state fixed and is not a new matched solution."
+    },
+    {
+      "case_id": "C5A_0008",
+      "variant": "minimal_change",
+      "mode": "cold_external_drive",
+      "nominal_numerical_pass_unchanged": true,
+      "source_paths": {
+        "C": "raw_point.up.diffuser.outlet",
+        "D": "raw_point.burner.component_result.network.plenum",
+        "liner": "raw_point.burner.component_result.network.equivalent_liner_static_pressure_Pa"
+      },
+      "C_independent": {
+        "Pt3_Pa": 169129.25016498414,
+        "Tt3_K": 372.1004316712216,
+        "p_static_Pa": 157721.38432489923,
+        "T_static_K": 364.75335994513057,
+        "Cr_m_s": 8.900469765418723,
+        "Ctheta_m_s": 121.19569219818757,
+        "effective_plenum_area_m2": 0.015535175672001529
+      },
+      "D_independent_reservoir": {
+        "p_Pa": 169081.18328649548,
+        "T_K": 372.0702288647527,
+        "rho_kg_m3": 1.5833920510319524,
+        "velocity_m_s": 7.791510829254487
+      },
+      "D_gross_plenum_area_m2": 0.01688606051304514,
+      "required_static_recovery_Pa": 11359.798961596243,
+      "required_static_recovery_fraction_of_C_static": 0.07202446903582553,
+      "available_total_minus_static_head_Pa": 11407.865840084909,
+      "required_fraction_of_remaining_total_minus_static_head": 0.9957865143960785,
+      "required_static_enthalpy_recovery_J_kg": 7353.453264220263,
+      "remaining_swirl_kinetic_head_J_kg": 7344.197903698912,
+      "axial_kinetic_head_difference_J_kg": 9.25536052137144,
+      "nominal_liner_pressure_Pa": 162216.87799744745,
+      "C_static_minus_nominal_liner_Pa": -4495.493672548211,
+      "forward_port_flow_if_nominal_liner_fixed_kg_s": 0.0,
+      "target_port_air_kg_s": 0.20415713192440652,
+      "re_solved_C_static_fed_liner_Pa": 150463.31676606732,
+      "fixed_nominal_S5_static_Pa": 151619.44240989618,
+      "C_static_fed_required_axial_drop_Pa": -1156.1256438288547,
+      "independent_minus_primary": {
+        "C_p_Pa": 2.9103830456733704e-11,
+        "C_T_K": 0.0,
+        "C_Ctheta_m_s": -4.263256414560601e-14,
+        "D_p_Pa": -8.731149137020111e-11,
+        "D_T_K": -5.684341886080802e-14
+      },
+      "integrated_momentum_static_feed_gate": "INSUFFICIENT / FAIL_model_assumption: implied lossless swirl-to-static recovery is not supplied by the vane-less CAD or a momentum-transfer model",
+      "scope": "C and D currently transfer mdot/Pt/Tt, not resolved velocity, swirl, pressure profiles or calibrated crossflow Cd. Static-feed sensitivity keeps the nominal S5 state fixed and is not a new matched solution."
+    },
+    {
+      "case_id": "C5A_0009",
+      "variant": "minimal_change",
+      "mode": "hot_conditional",
+      "nominal_numerical_pass_unchanged": true,
+      "source_paths": {
+        "C": "raw_point.up.diffuser.outlet",
+        "D": "raw_point.burner.component_result.network.plenum",
+        "liner": "raw_point.burner.component_result.network.equivalent_liner_static_pressure_Pa"
+      },
+      "C_independent": {
+        "Pt3_Pa": 170543.9118756587,
+        "Tt3_K": 374.15482548450785,
+        "p_static_Pa": 158582.56116244767,
+        "T_static_K": 366.46521378690187,
+        "Cr_m_s": 6.327167137820149,
+        "Ctheta_m_s": 124.16153377031921,
+        "effective_plenum_area_m2": 0.015535175672001529
+      },
+      "D_independent_reservoir": {
+        "p_Pa": 170519.65644184547,
+        "T_K": 374.1396283370657,
+        "rho_kg_m3": 1.588030508923806,
+        "velocity_m_s": 5.526867680588012
+      },
+      "D_gross_plenum_area_m2": 0.01688606051304514,
+      "required_static_recovery_Pa": 11937.095279397792,
+      "required_static_recovery_fraction_of_C_static": 0.07527369460989948,
+      "available_total_minus_static_head_Pa": 11961.350713211024,
+      "required_fraction_of_remaining_total_minus_static_head": 0.9979721827078908,
+      "required_static_enthalpy_recovery_J_kg": 7712.786622914637,
+      "remaining_swirl_kinetic_head_J_kg": 7708.043234099059,
+      "axial_kinetic_head_difference_J_kg": 4.743388815591455,
+      "nominal_liner_pressure_Pa": 167134.303774314,
+      "C_static_minus_nominal_liner_Pa": -8551.742611866328,
+      "forward_port_flow_if_nominal_liner_fixed_kg_s": 0.0,
+      "target_port_air_kg_s": 0.14524203523688667,
+      "re_solved_C_static_fed_liner_Pa": 155006.4881300338,
+      "fixed_nominal_S5_static_Pa": 161596.94463150608,
+      "C_static_fed_required_axial_drop_Pa": -6590.456501472276,
+      "independent_minus_primary": {
+        "C_p_Pa": 0.0,
+        "C_T_K": 0.0,
+        "C_Ctheta_m_s": 0.0,
+        "D_p_Pa": 0.0,
+        "D_T_K": 0.0
+      },
+      "integrated_momentum_static_feed_gate": "INSUFFICIENT / FAIL_model_assumption: implied lossless swirl-to-static recovery is not supplied by the vane-less CAD or a momentum-transfer model",
+      "scope": "C and D currently transfer mdot/Pt/Tt, not resolved velocity, swirl, pressure profiles or calibrated crossflow Cd. Static-feed sensitivity keeps the nominal S5 state fixed and is not a new matched solution."
+    },
+    {
+      "case_id": "C5A_0010",
+      "variant": "minimal_change",
+      "mode": "hot_conditional",
+      "nominal_numerical_pass_unchanged": true,
+      "source_paths": {
+        "C": "raw_point.up.diffuser.outlet",
+        "D": "raw_point.burner.component_result.network.plenum",
+        "liner": "raw_point.burner.component_result.network.equivalent_liner_static_pressure_Pa"
+      },
+      "C_independent": {
+        "Pt3_Pa": 169834.82053040713,
+        "Tt3_K": 374.5215002357473,
+        "p_static_Pa": 157839.97136578496,
+        "T_static_K": 366.769132426278,
+        "Cr_m_s": 5.868738433438839,
+        "Ctheta_m_s": 124.69088662060709,
+        "effective_plenum_area_m2": 0.015535175672001529
+      },
+      "D_independent_reservoir": {
+        "p_Pa": 169814.07576298504,
+        "T_K": 374.5084357183019,
+        "rho_kg_m3": 1.5799021295675366,
+        "velocity_m_s": 5.124419973540991
+      },
+      "D_gross_plenum_area_m2": 0.01688606051304514,
+      "required_static_recovery_Pa": 11974.104397200077,
+      "required_static_recovery_fraction_of_C_static": 0.07586230720639695,
+      "available_total_minus_static_head_Pa": 11994.849164622166,
+      "required_fraction_of_remaining_total_minus_static_head": 0.9982705270289455,
+      "required_static_enthalpy_recovery_J_kg": 7777.999808483982,
+      "remaining_swirl_kinetic_head_J_kg": 7773.908603116546,
+      "axial_kinetic_head_difference_J_kg": 4.091205367448152,
+      "nominal_liner_pressure_Pa": 166927.71497962577,
+      "C_static_minus_nominal_liner_Pa": -9087.743613840808,
+      "forward_port_flow_if_nominal_liner_fixed_kg_s": 0.0,
+      "target_port_air_kg_s": 0.1339767124389968,
+      "re_solved_C_static_fed_liner_Pa": 154791.0994570284,
+      "fixed_nominal_S5_static_Pa": 162152.3618376681,
+      "C_static_fed_required_axial_drop_Pa": -7361.262380639702,
+      "independent_minus_primary": {
+        "C_p_Pa": -2.9103830456733704e-11,
+        "C_T_K": 0.0,
+        "C_Ctheta_m_s": 0.0,
+        "D_p_Pa": 0.0,
+        "D_T_K": 0.0
+      },
+      "integrated_momentum_static_feed_gate": "INSUFFICIENT / FAIL_model_assumption: implied lossless swirl-to-static recovery is not supplied by the vane-less CAD or a momentum-transfer model",
+      "scope": "C and D currently transfer mdot/Pt/Tt, not resolved velocity, swirl, pressure profiles or calibrated crossflow Cd. Static-feed sensitivity keeps the nominal S5 state fixed and is not a new matched solution."
+    },
+    {
+      "case_id": "C5A_0011",
+      "variant": "minimal_change",
+      "mode": "hot_conditional",
+      "nominal_numerical_pass_unchanged": true,
+      "source_paths": {
+        "C": "raw_point.up.diffuser.outlet",
+        "D": "raw_point.burner.component_result.network.plenum",
+        "liner": "raw_point.burner.component_result.network.equivalent_liner_static_pressure_Pa"
+      },
+      "C_independent": {
+        "Pt3_Pa": 169275.3381676301,
+        "Tt3_K": 374.73009783125843,
+        "p_static_Pa": 157272.56782522876,
+        "T_static_K": 366.9418100241522,
+        "Cr_m_s": 5.608109236314414,
+        "Ctheta_m_s": 124.99203015823485,
+        "effective_plenum_area_m2": 0.015535175672001529
+      },
+      "D_independent_reservoir": {
+        "p_Pa": 169256.47628677692,
+        "T_K": 374.71817325361616,
+        "rho_kg_m3": 1.5738329814481782,
+        "velocity_m_s": 4.8957533701148135
+      },
+      "D_gross_plenum_area_m2": 0.01688606051304514,
+      "required_static_recovery_Pa": 11983.908461548155,
+      "required_static_recovery_fraction_of_C_static": 0.07619833914624853,
+      "available_total_minus_static_head_Pa": 12002.770342401345,
+      "required_fraction_of_remaining_total_minus_static_head": 0.9984285393858985,
+      "required_static_enthalpy_recovery_J_kg": 7815.245045611302,
+      "remaining_swirl_kinetic_head_J_kg": 7811.503801538545,
+      "axial_kinetic_head_difference_J_kg": 3.7412440727222425,
+      "nominal_liner_pressure_Pa": 166636.42377223755,
+      "C_static_minus_nominal_liner_Pa": -9363.855947008793,
+      "forward_port_flow_if_nominal_liner_fixed_kg_s": 0.0,
+      "target_port_air_kg_s": 0.1275065780993718,
+      "re_solved_C_static_fed_liner_Pa": 154505.00163501585,
+      "fixed_nominal_S5_static_Pa": 162271.50214240717,
+      "C_static_fed_required_axial_drop_Pa": -7766.50050739132,
+      "independent_minus_primary": {
+        "C_p_Pa": 0.0,
+        "C_T_K": 0.0,
+        "C_Ctheta_m_s": 0.0,
+        "D_p_Pa": 0.0,
+        "D_T_K": 0.0
+      },
+      "integrated_momentum_static_feed_gate": "INSUFFICIENT / FAIL_model_assumption: implied lossless swirl-to-static recovery is not supplied by the vane-less CAD or a momentum-transfer model",
+      "scope": "C and D currently transfer mdot/Pt/Tt, not resolved velocity, swirl, pressure profiles or calibrated crossflow Cd. Static-feed sensitivity keeps the nominal S5 state fixed and is not a new matched solution."
+    },
+    {
+      "case_id": "C5A_0012",
+      "variant": "minimal_change",
+      "mode": "cold_external_drive",
+      "nominal_numerical_pass_unchanged": true,
+      "source_paths": {
+        "C": "raw_point.up.diffuser.outlet",
+        "D": "raw_point.burner.component_result.network.plenum",
+        "liner": "raw_point.burner.component_result.network.equivalent_liner_static_pressure_Pa"
+      },
+      "C_independent": {
+        "Pt3_Pa": 199507.8923037278,
+        "Tt3_K": 400.4739076954744,
+        "p_static_Pa": 182854.7623334648,
+        "T_static_K": 390.6287766141029,
+        "Cr_m_s": 9.831024968190466,
+        "Ctheta_m_s": 140.3284163013019,
+        "effective_plenum_area_m2": 0.015535175672001529
+      },
+      "D_independent_reservoir": {
+        "p_Pa": 199445.18676652465,
+        "T_K": 400.43795887558,
+        "rho_kg_m3": 1.7354272963897843,
+        "velocity_m_s": 8.500419283052425
+      },
+      "D_gross_plenum_area_m2": 0.01688606051304514,
+      "required_static_recovery_Pa": 16590.424433059845,
+      "required_static_recovery_fraction_of_C_static": 0.09073006478663412,
+      "available_total_minus_static_head_Pa": 16653.12997026299,
+      "required_fraction_of_remaining_total_minus_static_head": 0.9962346095109377,
+      "required_static_enthalpy_recovery_J_kg": 9858.228172784518,
+      "remaining_swirl_kinetic_head_J_kg": 9846.032210815747,
+      "axial_kinetic_head_difference_J_kg": 12.195961968747426,
+      "nominal_liner_pressure_Pa": 190444.79888870305,
+      "C_static_minus_nominal_liner_Pa": -7590.036555238243,
+      "forward_port_flow_if_nominal_liner_fixed_kg_s": 0.0,
+      "target_port_air_kg_s": 0.24411877891083,
+      "re_solved_C_static_fed_liner_Pa": 173194.4559934721,
+      "fixed_nominal_S5_static_Pa": 176663.33711208505,
+      "C_static_fed_required_axial_drop_Pa": -3468.881118612946,
+      "independent_minus_primary": {
+        "C_p_Pa": -1.7462298274040222e-10,
+        "C_T_K": -1.7053025658242404e-13,
+        "C_Ctheta_m_s": -2.2737367544323206e-13,
+        "D_p_Pa": -2.0372681319713593e-10,
+        "D_T_K": -1.7053025658242404e-13
+      },
+      "integrated_momentum_static_feed_gate": "INSUFFICIENT / FAIL_model_assumption: implied lossless swirl-to-static recovery is not supplied by the vane-less CAD or a momentum-transfer model",
+      "scope": "C and D currently transfer mdot/Pt/Tt, not resolved velocity, swirl, pressure profiles or calibrated crossflow Cd. Static-feed sensitivity keeps the nominal S5 state fixed and is not a new matched solution."
+    },
+    {
+      "case_id": "C5A_0013",
+      "variant": "minimal_change",
+      "mode": "hot_conditional",
+      "nominal_numerical_pass_unchanged": true,
+      "source_paths": {
+        "C": "raw_point.up.diffuser.outlet",
+        "D": "raw_point.burner.component_result.network.plenum",
+        "liner": "raw_point.burner.component_result.network.equivalent_liner_static_pressure_Pa"
+      },
+      "C_independent": {
+        "Pt3_Pa": 203087.69603928612,
+        "Tt3_K": 403.019987146982,
+        "p_static_Pa": 185533.20415363758,
+        "T_static_K": 392.74843276397706,
+        "Cr_m_s": 7.135138942141163,
+        "Ctheta_m_s": 143.5092822855588,
+        "effective_plenum_area_m2": 0.015535175672001529
+      },
+      "D_independent_reservoir": {
+        "p_Pa": 203054.44523320478,
+        "T_K": 403.0011425702706,
+        "rho_kg_m3": 1.7555949675568918,
+        "velocity_m_s": 6.15447797866365
+      },
+      "D_gross_plenum_area_m2": 0.01688606051304514,
+      "required_static_recovery_Pa": 17521.241079567204,
+      "required_static_recovery_fraction_of_C_static": 0.09443722572191497,
+      "available_total_minus_static_head_Pa": 17554.491885648546,
+      "required_fraction_of_remaining_total_minus_static_head": 0.9981058519780612,
+      "required_static_enthalpy_recovery_J_kg": 10303.973355324992,
+      "remaining_swirl_kinetic_head_J_kg": 10297.457051058102,
+      "axial_kinetic_head_difference_J_kg": 6.516304266901756,
+      "nominal_liner_pressure_Pa": 198397.9370537789,
+      "C_static_minus_nominal_liner_Pa": -12864.73290014133,
+      "forward_port_flow_if_nominal_liner_fixed_kg_s": 0.0,
+      "target_port_air_kg_s": 0.17880100943611263,
+      "re_solved_C_static_fed_liner_Pa": 180544.93408078712,
+      "fixed_nominal_S5_static_Pa": 190840.87198473752,
+      "C_static_fed_required_axial_drop_Pa": -10295.937903950398,
+      "independent_minus_primary": {
+        "C_p_Pa": -2.9103830456733704e-11,
+        "C_T_K": 0.0,
+        "C_Ctheta_m_s": 0.0,
+        "D_p_Pa": -5.820766091346741e-11,
+        "D_T_K": 0.0
+      },
+      "integrated_momentum_static_feed_gate": "INSUFFICIENT / FAIL_model_assumption: implied lossless swirl-to-static recovery is not supplied by the vane-less CAD or a momentum-transfer model",
+      "scope": "C and D currently transfer mdot/Pt/Tt, not resolved velocity, swirl, pressure profiles or calibrated crossflow Cd. Static-feed sensitivity keeps the nominal S5 state fixed and is not a new matched solution."
+    },
+    {
+      "case_id": "C5A_0014",
+      "variant": "minimal_change",
+      "mode": "hot_conditional",
+      "nominal_numerical_pass_unchanged": true,
+      "source_paths": {
+        "C": "raw_point.up.diffuser.outlet",
+        "D": "raw_point.burner.component_result.network.plenum",
+        "liner": "raw_point.burner.component_result.network.equivalent_liner_static_pressure_Pa"
+      },
+      "C_independent": {
+        "Pt3_Pa": 202360.46955394465,
+        "Tt3_K": 403.5051768015988,
+        "p_static_Pa": 184752.19755137348,
+        "T_static_K": 393.1503911359398,
+        "Cr_m_s": 6.622644259743839,
+        "Ctheta_m_s": 144.11543904448092,
+        "effective_plenum_area_m2": 0.015535175672001529
+      },
+      "D_independent_reservoir": {
+        "p_Pa": 202331.98710271798,
+        "T_K": 403.4889572640835,
+        "rho_kg_m3": 1.7472336960107857,
+        "velocity_m_s": 5.709752219290575
+      },
+      "D_gross_plenum_area_m2": 0.01688606051304514,
+      "required_static_recovery_Pa": 17579.789551344496,
+      "required_static_recovery_fraction_of_C_static": 0.09515334477391608,
+      "available_total_minus_static_head_Pa": 17608.272002571175,
+      "required_fraction_of_remaining_total_minus_static_head": 0.9983824391614056,
+      "required_static_enthalpy_recovery_J_kg": 10390.258958784443,
+      "remaining_swirl_kinetic_head_J_kg": 10384.629885491748,
+      "axial_kinetic_head_difference_J_kg": 5.629073292712189,
+      "nominal_liner_pressure_Pa": 198357.57819821272,
+      "C_static_minus_nominal_liner_Pa": -13605.380646839243,
+      "forward_port_flow_if_nominal_liner_fixed_kg_s": 0.0,
+      "target_port_air_kg_s": 0.16509072531878932,
+      "re_solved_C_static_fed_liner_Pa": 180495.3017042358,
+      "fixed_nominal_S5_static_Pa": 191831.14079835475,
+      "C_static_fed_required_axial_drop_Pa": -11335.839094118943,
+      "independent_minus_primary": {
+        "C_p_Pa": -5.820766091346741e-11,
+        "C_T_K": 0.0,
+        "C_Ctheta_m_s": 0.0,
+        "D_p_Pa": -2.9103830456733704e-11,
+        "D_T_K": 0.0
+      },
+      "integrated_momentum_static_feed_gate": "INSUFFICIENT / FAIL_model_assumption: implied lossless swirl-to-static recovery is not supplied by the vane-less CAD or a momentum-transfer model",
+      "scope": "C and D currently transfer mdot/Pt/Tt, not resolved velocity, swirl, pressure profiles or calibrated crossflow Cd. Static-feed sensitivity keeps the nominal S5 state fixed and is not a new matched solution."
+    },
+    {
+      "case_id": "C5A_0015",
+      "variant": "minimal_change",
+      "mode": "hot_conditional",
+      "nominal_numerical_pass_unchanged": true,
+      "source_paths": {
+        "C": "raw_point.up.diffuser.outlet",
+        "D": "raw_point.burner.component_result.network.plenum",
+        "liner": "raw_point.burner.component_result.network.equivalent_liner_static_pressure_Pa"
+      },
+      "C_independent": {
+        "Pt3_Pa": 201695.82657740655,
+        "Tt3_K": 403.78014197255095,
+        "p_static_Pa": 184079.19185954757,
+        "T_static_K": 393.3779078354107,
+        "Cr_m_s": 6.332454328748091,
+        "Ctheta_m_s": 144.4589583162849,
+        "effective_plenum_area_m2": 0.015535175672001529
+      },
+      "D_independent_reservoir": {
+        "p_Pa": 201669.90238546417,
+        "T_K": 403.7653205786838,
+        "rho_kg_m3": 1.740324269805631,
+        "velocity_m_s": 5.45811338036301
+      },
+      "D_gross_plenum_area_m2": 0.01688606051304514,
+      "required_static_recovery_Pa": 17590.7105259166,
+      "required_static_recovery_fraction_of_C_static": 0.09556055928004242,
+      "available_total_minus_static_head_Pa": 17616.63471785898,
+      "required_fraction_of_remaining_total_minus_static_head": 0.9985284254139584,
+      "required_static_enthalpy_recovery_J_kg": 10439.349806989469,
+      "remaining_swirl_kinetic_head_J_kg": 10434.19531891307,
+      "axial_kinetic_head_difference_J_kg": 5.154488076391356,
+      "nominal_liner_pressure_Pa": 198059.3299385268,
+      "C_static_minus_nominal_liner_Pa": -13980.138078979217,
+      "forward_port_flow_if_nominal_liner_fixed_kg_s": 0.0,
+      "target_port_air_kg_s": 0.15719080810640568,
+      "re_solved_C_static_fed_liner_Pa": 180212.24165391328,
+      "fixed_nominal_S5_static_Pa": 192088.43931148184,
+      "C_static_fed_required_axial_drop_Pa": -11876.197657568555,
+      "independent_minus_primary": {
+        "C_p_Pa": -5.820766091346741e-11,
+        "C_T_K": 0.0,
+        "C_Ctheta_m_s": 0.0,
+        "D_p_Pa": 2.9103830456733704e-11,
+        "D_T_K": 0.0
+      },
+      "integrated_momentum_static_feed_gate": "INSUFFICIENT / FAIL_model_assumption: implied lossless swirl-to-static recovery is not supplied by the vane-less CAD or a momentum-transfer model",
+      "scope": "C and D currently transfer mdot/Pt/Tt, not resolved velocity, swirl, pressure profiles or calibrated crossflow Cd. Static-feed sensitivity keeps the nominal S5 state fixed and is not a new matched solution."
+    },
+    {
+      "case_id": "C5A_0016",
+      "variant": "performance_candidate",
+      "mode": "cold_external_drive",
+      "nominal_numerical_pass_unchanged": true,
+      "source_paths": {
+        "C": "raw_point.up.diffuser.outlet",
+        "D": "raw_point.burner.component_result.network.plenum",
+        "liner": "raw_point.burner.component_result.network.equivalent_liner_static_pressure_Pa"
+      },
+      "C_independent": {
+        "Pt3_Pa": 138239.54629056566,
+        "Tt3_K": 336.9443186527693,
+        "p_static_Pa": 134402.30573475454,
+        "T_static_K": 334.2464880521499,
+        "Cr_m_s": 2.754401605707092,
+        "Ctheta_m_s": 73.58704219520897,
+        "effective_plenum_area_m2": 0.0408729058213666
+      },
+      "D_independent_reservoir": {
+        "p_Pa": 138234.84506333576,
+        "T_K": 336.9410463144948,
+        "rho_kg_m3": 1.429491947283372,
+        "velocity_m_s": 2.564644211519284
+      },
+      "D_gross_plenum_area_m2": 0.043024111390912216,
+      "required_static_recovery_Pa": 3832.539328581217,
+      "required_static_recovery_fraction_of_C_static": 0.028515428419396353,
+      "available_total_minus_static_head_Pa": 3837.2405558111204,
+      "required_fraction_of_remaining_total_minus_static_head": 0.9987748416703289,
+      "required_static_enthalpy_recovery_J_kg": 2708.031053656637,
+      "remaining_swirl_kinetic_head_J_kg": 2707.526389519732,
+      "axial_kinetic_head_difference_J_kg": 0.5046641369212193,
+      "nominal_liner_pressure_Pa": 135905.1542626758,
+      "C_static_minus_nominal_liner_Pa": -1502.8485279212473,
+      "forward_port_flow_if_nominal_liner_fixed_kg_s": 0.0,
+      "target_port_air_kg_s": 0.15457769354988596,
+      "re_solved_C_static_fed_liner_Pa": 132023.1413328843,
+      "fixed_nominal_S5_static_Pa": 132093.16848925635,
+      "C_static_fed_required_axial_drop_Pa": -70.02715637205984,
+      "independent_minus_primary": {
+        "C_p_Pa": -2.9103830456733704e-11,
+        "C_T_K": 0.0,
+        "C_Ctheta_m_s": -2.842170943040401e-14,
+        "D_p_Pa": -5.820766091346741e-11,
+        "D_T_K": 0.0
+      },
+      "integrated_momentum_static_feed_gate": "INSUFFICIENT / FAIL_model_assumption: implied lossless swirl-to-static recovery is not supplied by the vane-less CAD or a momentum-transfer model",
+      "scope": "C and D currently transfer mdot/Pt/Tt, not resolved velocity, swirl, pressure profiles or calibrated crossflow Cd. Static-feed sensitivity keeps the nominal S5 state fixed and is not a new matched solution."
+    },
+    {
+      "case_id": "C5A_0017",
+      "variant": "performance_candidate",
+      "mode": "cold_external_drive",
+      "nominal_numerical_pass_unchanged": true,
+      "source_paths": {
+        "C": "raw_point.up.diffuser.outlet",
+        "D": "raw_point.burner.component_result.network.plenum",
+        "liner": "raw_point.burner.component_result.network.equivalent_liner_static_pressure_Pa"
+      },
+      "C_independent": {
+        "Pt3_Pa": 203326.7326505186,
+        "Tt3_K": 398.58622911783823,
+        "p_static_Pa": 192567.58534890073,
+        "T_static_K": 392.44568780554994,
+        "Cr_m_s": 3.760652770348481,
+        "Ctheta_m_s": 111.03308303582459,
+        "effective_plenum_area_m2": 0.0408729058213666
+      },
+      "D_independent_reservoir": {
+        "p_Pa": 203316.23672185725,
+        "T_K": 398.5803532431957,
+        "rho_kg_m3": 1.7773554002785665,
+        "velocity_m_s": 3.4366419702217286
+      },
+      "D_gross_plenum_area_m2": 0.043024111390912216,
+      "required_static_recovery_Pa": 10748.65137295652,
+      "required_static_recovery_fraction_of_C_static": 0.05581755285284247,
+      "available_total_minus_static_head_Pa": 10759.147301617864,
+      "required_fraction_of_remaining_total_minus_static_head": 0.9990244646376608,
+      "required_static_enthalpy_recovery_J_kg": 6165.338764833994,
+      "remaining_swirl_kinetic_head_J_kg": 6164.1727642201595,
+      "axial_kinetic_head_difference_J_kg": 1.1660006138201107,
+      "nominal_liner_pressure_Pa": 198063.52854359418,
+      "C_static_minus_nominal_liner_Pa": -5495.943194693449,
+      "forward_port_flow_if_nominal_liner_fixed_kg_s": 0.0,
+      "target_port_air_kg_s": 0.2575411037945164,
+      "re_solved_C_static_fed_liner_Pa": 187091.3326174565,
+      "fixed_nominal_S5_static_Pa": 189598.70257392232,
+      "C_static_fed_required_axial_drop_Pa": -2507.3699564658164,
+      "independent_minus_primary": {
+        "C_p_Pa": 0.0,
+        "C_T_K": 0.0,
+        "C_Ctheta_m_s": 0.0,
+        "D_p_Pa": 8.731149137020111e-11,
+        "D_T_K": 5.684341886080802e-14
+      },
+      "integrated_momentum_static_feed_gate": "INSUFFICIENT / FAIL_model_assumption: implied lossless swirl-to-static recovery is not supplied by the vane-less CAD or a momentum-transfer model",
+      "scope": "C and D currently transfer mdot/Pt/Tt, not resolved velocity, swirl, pressure profiles or calibrated crossflow Cd. Static-feed sensitivity keeps the nominal S5 state fixed and is not a new matched solution."
+    },
+    {
+      "case_id": "C5A_0018",
+      "variant": "performance_candidate",
+      "mode": "hot_conditional",
+      "nominal_numerical_pass_unchanged": true,
+      "source_paths": {
+        "C": "raw_point.up.diffuser.outlet",
+        "D": "raw_point.burner.component_result.network.plenum",
+        "liner": "raw_point.burner.component_result.network.equivalent_liner_static_pressure_Pa"
+      },
+      "C_independent": {
+        "Pt3_Pa": 195377.9548689166,
+        "Tt3_K": 403.1492172129141,
+        "p_static_Pa": 184316.53837417765,
+        "T_static_K": 396.4949241632647,
+        "Cr_m_s": 2.6410973521886194,
+        "Ctheta_m_s": 115.6207318545056,
+        "effective_plenum_area_m2": 0.0408729058213666
+      },
+      "D_independent_reservoir": {
+        "p_Pa": 195373.06429985398,
+        "T_K": 403.14633537615896,
+        "rho_kg_m3": 1.6885739112197968,
+        "velocity_m_s": 2.4067596219549596
+      },
+      "D_gross_plenum_area_m2": 0.043024111390912216,
+      "required_static_recovery_Pa": 11056.525925676338,
+      "required_static_recovery_fraction_of_C_static": 0.05998661879831253,
+      "available_total_minus_static_head_Pa": 11061.41649473895,
+      "required_fraction_of_remaining_total_minus_static_head": 0.9995578713571686,
+      "required_static_enthalpy_recovery_J_kg": 6684.668268958702,
+      "remaining_swirl_kinetic_head_J_kg": 6684.076817285743,
+      "axial_kinetic_head_difference_J_kg": 0.5914516729324784,
+      "nominal_liner_pressure_Pa": 192961.40559664124,
+      "C_static_minus_nominal_liner_Pa": -8644.867222463596,
+      "forward_port_flow_if_nominal_liner_fixed_kg_s": 0.0,
+      "target_port_air_kg_s": 0.17135263087414485,
+      "re_solved_C_static_fed_liner_Pa": 181798.79017489462,
+      "fixed_nominal_S5_static_Pa": 188856.86024041235,
+      "C_static_fed_required_axial_drop_Pa": -7058.070065517735,
+      "independent_minus_primary": {
+        "C_p_Pa": -2.9103830456733704e-11,
+        "C_T_K": 0.0,
+        "C_Ctheta_m_s": -1.4210854715202004e-14,
+        "D_p_Pa": -8.731149137020111e-11,
+        "D_T_K": 0.0
+      },
+      "integrated_momentum_static_feed_gate": "INSUFFICIENT / FAIL_model_assumption: implied lossless swirl-to-static recovery is not supplied by the vane-less CAD or a momentum-transfer model",
+      "scope": "C and D currently transfer mdot/Pt/Tt, not resolved velocity, swirl, pressure profiles or calibrated crossflow Cd. Static-feed sensitivity keeps the nominal S5 state fixed and is not a new matched solution."
+    },
+    {
+      "case_id": "C5A_0019",
+      "variant": "performance_candidate",
+      "mode": "hot_conditional",
+      "nominal_numerical_pass_unchanged": true,
+      "source_paths": {
+        "C": "raw_point.up.diffuser.outlet",
+        "D": "raw_point.burner.component_result.network.plenum",
+        "liner": "raw_point.burner.component_result.network.equivalent_liner_static_pressure_Pa"
+      },
+      "C_independent": {
+        "Pt3_Pa": 191415.48883801623,
+        "Tt3_K": 404.006224848329,
+        "p_static_Pa": 180443.44487052396,
+        "T_static_K": 397.25295708176833,
+        "Cr_m_s": 2.434216691015628,
+        "Ctheta_m_s": 116.48237119791185,
+        "effective_plenum_area_m2": 0.0408729058213666
+      },
+      "D_independent_reservoir": {
+        "p_Pa": 191411.43167389085,
+        "T_K": 404.00377943272133,
+        "rho_kg_m3": 1.6508231364980148,
+        "velocity_m_s": 2.217044287192959
+      },
+      "D_gross_plenum_area_m2": 0.043024111390912216,
+      "required_static_recovery_Pa": 10967.98680336689,
+      "required_static_recovery_fraction_of_C_static": 0.06078351480840381,
+      "available_total_minus_static_head_Pa": 10972.043967492267,
+      "required_fraction_of_remaining_total_minus_static_head": 0.9996302271356734,
+      "required_static_enthalpy_recovery_J_kg": 6784.576462707766,
+      "remaining_swirl_kinetic_head_J_kg": 6784.071399944061,
+      "axial_kinetic_head_difference_J_kg": 0.5050627637220684,
+      "nominal_liner_pressure_Pa": 189414.89086624706,
+      "C_static_minus_nominal_liner_Pa": -8971.445995723101,
+      "forward_port_flow_if_nominal_liner_fixed_kg_s": 0.0,
+      "target_port_air_kg_s": 0.1543166903942852,
+      "re_solved_C_static_fed_liner_Pa": 178358.39591354533,
+      "fixed_nominal_S5_static_Pa": 185970.38625664148,
+      "C_static_fed_required_axial_drop_Pa": -7611.990343096142,
+      "independent_minus_primary": {
+        "C_p_Pa": -2.9103830456733704e-11,
+        "C_T_K": 0.0,
+        "C_Ctheta_m_s": 0.0,
+        "D_p_Pa": -8.731149137020111e-11,
+        "D_T_K": 0.0
+      },
+      "integrated_momentum_static_feed_gate": "INSUFFICIENT / FAIL_model_assumption: implied lossless swirl-to-static recovery is not supplied by the vane-less CAD or a momentum-transfer model",
+      "scope": "C and D currently transfer mdot/Pt/Tt, not resolved velocity, swirl, pressure profiles or calibrated crossflow Cd. Static-feed sensitivity keeps the nominal S5 state fixed and is not a new matched solution."
+    },
+    {
+      "case_id": "C5A_0020",
+      "variant": "performance_candidate",
+      "mode": "cold_external_drive",
+      "nominal_numerical_pass_unchanged": true,
+      "source_paths": {
+        "C": "raw_point.up.diffuser.outlet",
+        "D": "raw_point.burner.component_result.network.plenum",
+        "liner": "raw_point.burner.component_result.network.equivalent_liner_static_pressure_Pa"
+      },
+      "C_independent": {
+        "Pt3_Pa": 222759.80930788102,
+        "Tt3_K": 414.0262370270454,
+        "p_static_Pa": 209827.94434700365,
+        "T_static_K": 407.0151286863917,
+        "Cr_m_s": 3.908419229136711,
+        "Ctheta_m_s": 118.64675311125599,
+        "effective_plenum_area_m2": 0.0408729058213666
+      },
+      "D_independent_reservoir": {
+        "p_Pa": 222747.94454771455,
+        "T_K": 414.0199394413213,
+        "rho_kg_m3": 1.8746083663840811,
+        "velocity_m_s": 3.5578290157624313
+      },
+      "D_gross_plenum_area_m2": 0.043024111390912216,
+      "required_static_recovery_Pa": 12920.0002007109,
+      "required_static_recovery_fraction_of_C_static": 0.061574259047900724,
+      "available_total_minus_static_head_Pa": 12931.86496087737,
+      "required_fraction_of_remaining_total_minus_static_head": 0.999082517471195,
+      "required_static_enthalpy_recovery_J_kg": 7039.8348087042705,
+      "remaining_swirl_kinetic_head_J_kg": 7038.526011921666,
+      "axial_kinetic_head_difference_J_kg": 1.3087967826422648,
+      "nominal_liner_pressure_Pa": 216804.66074104776,
+      "C_static_minus_nominal_liner_Pa": -6976.71639404411,
+      "forward_port_flow_if_nominal_liner_fixed_kg_s": 0.0,
+      "target_port_air_kg_s": 0.2812118442430213,
+      "re_solved_C_static_fed_liner_Pa": 203605.02667332362,
+      "fixed_nominal_S5_static_Pa": 207240.81728060593,
+      "C_static_fed_required_axial_drop_Pa": -3635.79060728231,
+      "independent_minus_primary": {
+        "C_p_Pa": 0.0,
+        "C_T_K": 0.0,
+        "C_Ctheta_m_s": 0.0,
+        "D_p_Pa": 8.731149137020111e-11,
+        "D_T_K": 0.0
+      },
+      "integrated_momentum_static_feed_gate": "INSUFFICIENT / FAIL_model_assumption: implied lossless swirl-to-static recovery is not supplied by the vane-less CAD or a momentum-transfer model",
+      "scope": "C and D currently transfer mdot/Pt/Tt, not resolved velocity, swirl, pressure profiles or calibrated crossflow Cd. Static-feed sensitivity keeps the nominal S5 state fixed and is not a new matched solution."
+    },
+    {
+      "case_id": "C5A_0021",
+      "variant": "performance_candidate",
+      "mode": "hot_conditional",
+      "nominal_numerical_pass_unchanged": true,
+      "source_paths": {
+        "C": "raw_point.up.diffuser.outlet",
+        "D": "raw_point.burner.component_result.network.plenum",
+        "liner": "raw_point.burner.component_result.network.equivalent_liner_static_pressure_Pa"
+      },
+      "C_independent": {
+        "Pt3_Pa": 214750.4876635435,
+        "Tt3_K": 418.949669178396,
+        "p_static_Pa": 201473.82613880583,
+        "T_static_K": 411.3836907539064,
+        "Cr_m_s": 2.798138178944112,
+        "Ctheta_m_s": 123.28741645421727,
+        "effective_plenum_area_m2": 0.0408729058213666
+      },
+      "D_independent_reservoir": {
+        "p_Pa": 214744.72720656023,
+        "T_K": 418.9464599204341,
+        "rho_kg_m3": 1.7860026022436892,
+        "velocity_m_s": 2.539804816005911
+      },
+      "D_gross_plenum_area_m2": 0.043024111390912216,
+      "required_static_recovery_Pa": 13270.9010677544,
+      "required_static_recovery_fraction_of_C_static": 0.06586910727853743,
+      "available_total_minus_static_head_Pa": 13276.661524737661,
+      "required_fraction_of_remaining_total_minus_static_head": 0.9995661215756289,
+      "required_static_enthalpy_recovery_J_kg": 7600.5830123603255,
+      "remaining_swirl_kinetic_head_J_kg": 7599.893527977801,
+      "axial_kinetic_head_difference_J_kg": 0.6894843825289265,
+      "nominal_liner_pressure_Pa": 211901.33778378117,
+      "C_static_minus_nominal_liner_Pa": -10427.51164497534,
+      "forward_port_flow_if_nominal_liner_fixed_kg_s": 0.0,
+      "target_port_air_kg_s": 0.1912583543654427,
+      "re_solved_C_static_fed_liner_Pa": 198492.81489748898,
+      "fixed_nominal_S5_static_Pa": 207079.65131975716,
+      "C_static_fed_required_axial_drop_Pa": -8586.836422268185,
+      "independent_minus_primary": {
+        "C_p_Pa": 5.820766091346741e-11,
+        "C_T_K": -5.684341886080802e-14,
+        "C_Ctheta_m_s": -4.263256414560601e-14,
+        "D_p_Pa": 5.820766091346741e-11,
+        "D_T_K": -5.684341886080802e-14
+      },
+      "integrated_momentum_static_feed_gate": "INSUFFICIENT / FAIL_model_assumption: implied lossless swirl-to-static recovery is not supplied by the vane-less CAD or a momentum-transfer model",
+      "scope": "C and D currently transfer mdot/Pt/Tt, not resolved velocity, swirl, pressure profiles or calibrated crossflow Cd. Static-feed sensitivity keeps the nominal S5 state fixed and is not a new matched solution."
+    },
+    {
+      "case_id": "C5A_0022",
+      "variant": "performance_candidate",
+      "mode": "hot_conditional",
+      "nominal_numerical_pass_unchanged": true,
+      "source_paths": {
+        "C": "raw_point.up.diffuser.outlet",
+        "D": "raw_point.burner.component_result.network.plenum",
+        "liner": "raw_point.burner.component_result.network.equivalent_liner_static_pressure_Pa"
+      },
+      "C_independent": {
+        "Pt3_Pa": 210249.36923555055,
+        "Tt3_K": 419.9174363565315,
+        "p_static_Pa": 197093.12195308137,
+        "T_static_K": 412.23971663726655,
+        "Cr_m_s": 2.5837179526116985,
+        "Ctheta_m_s": 124.19960159865198,
+        "effective_plenum_area_m2": 0.0408729058213666
+      },
+      "D_independent_reservoir": {
+        "p_Pa": 210244.57732597875,
+        "T_K": 419.91470324602614,
+        "rho_kg_m3": 1.744543587578955,
+        "velocity_m_s": 2.3438327832310977
+      },
+      "D_gross_plenum_area_m2": 0.043024111390912216,
+      "required_static_recovery_Pa": 13151.455372897384,
+      "required_static_recovery_fraction_of_C_static": 0.06672711479007436,
+      "available_total_minus_static_head_Pa": 13156.24728246918,
+      "required_fraction_of_remaining_total_minus_static_head": 0.9996357692684767,
+      "required_static_enthalpy_recovery_J_kg": 7713.36154180338,
+      "remaining_swirl_kinetic_head_J_kg": 7712.770518631938,
+      "axial_kinetic_head_difference_J_kg": 0.5910231714495766,
+      "nominal_liner_pressure_Pa": 207884.43410349794,
+      "C_static_minus_nominal_liner_Pa": -10791.312150416576,
+      "forward_port_flow_if_nominal_liner_fixed_kg_s": 0.0,
+      "target_port_air_kg_s": 0.17240364130272853,
+      "re_solved_C_static_fed_liner_Pa": 194617.93087168373,
+      "fixed_nominal_S5_static_Pa": 203828.25104097548,
+      "C_static_fed_required_axial_drop_Pa": -9210.32016929175,
+      "independent_minus_primary": {
+        "C_p_Pa": 0.0,
+        "C_T_K": 5.684341886080802e-14,
+        "C_Ctheta_m_s": 1.4210854715202004e-14,
+        "D_p_Pa": 2.9103830456733704e-11,
+        "D_T_K": 1.1368683772161603e-13
+      },
+      "integrated_momentum_static_feed_gate": "INSUFFICIENT / FAIL_model_assumption: implied lossless swirl-to-static recovery is not supplied by the vane-less CAD or a momentum-transfer model",
+      "scope": "C and D currently transfer mdot/Pt/Tt, not resolved velocity, swirl, pressure profiles or calibrated crossflow Cd. Static-feed sensitivity keeps the nominal S5 state fixed and is not a new matched solution."
+    },
+    {
+      "case_id": "C5A_0023",
+      "variant": "performance_candidate",
+      "mode": "hot_conditional",
+      "nominal_numerical_pass_unchanged": true,
+      "source_paths": {
+        "C": "raw_point.up.diffuser.outlet",
+        "D": "raw_point.burner.component_result.network.plenum",
+        "liner": "raw_point.burner.component_result.network.equivalent_liner_static_pressure_Pa"
+      },
+      "C_independent": {
+        "Pt3_Pa": 207126.3384580085,
+        "Tt3_K": 420.468994114871,
+        "p_static_Pa": 194076.5923938929,
+        "T_static_K": 412.72719667923434,
+        "Cr_m_s": 2.46246974129181,
+        "Ctheta_m_s": 124.71948159130103,
+        "effective_plenum_area_m2": 0.0408729058213666
+      },
+      "D_independent_reservoir": {
+        "p_Pa": 207122.05883485085,
+        "T_K": 420.4665131351335,
+        "rho_kg_m3": 1.7163784153156827,
+        "velocity_m_s": 2.2331075371422733
+      },
+      "D_gross_plenum_area_m2": 0.043024111390912216,
+      "required_static_recovery_Pa": 13045.466440957942,
+      "required_static_recovery_fraction_of_C_static": 0.06721813424300647,
+      "available_total_minus_static_head_Pa": 13049.746064115607,
+      "required_fraction_of_remaining_total_minus_static_head": 0.9996720531467327,
+      "required_static_enthalpy_recovery_J_kg": 7778.013038178638,
+      "remaining_swirl_kinetic_head_J_kg": 7777.474544201438,
+      "axial_kinetic_head_difference_J_kg": 0.5384939771680628,
+      "nominal_liner_pressure_Pa": 205016.65091922088,
+      "C_static_minus_nominal_liner_Pa": -10940.058525327971,
+      "forward_port_flow_if_nominal_liner_fixed_kg_s": 0.0,
+      "target_port_air_kg_s": 0.16160718546224143,
+      "re_solved_C_static_fed_liner_Pa": 191868.11536158714,
+      "fixed_nominal_S5_static_Pa": 201367.5497575756,
+      "C_static_fed_required_axial_drop_Pa": -9499.434395988443,
+      "independent_minus_primary": {
+        "C_p_Pa": 0.0,
+        "C_T_K": -5.684341886080802e-14,
+        "C_Ctheta_m_s": -1.4210854715202004e-14,
+        "D_p_Pa": -2.9103830456733704e-11,
+        "D_T_K": -5.684341886080802e-14
+      },
+      "integrated_momentum_static_feed_gate": "INSUFFICIENT / FAIL_model_assumption: implied lossless swirl-to-static recovery is not supplied by the vane-less CAD or a momentum-transfer model",
+      "scope": "C and D currently transfer mdot/Pt/Tt, not resolved velocity, swirl, pressure profiles or calibrated crossflow Cd. Static-feed sensitivity keeps the nominal S5 state fixed and is not a new matched solution."
+    },
+    {
+      "case_id": "C5A_0024",
+      "variant": "performance_candidate",
+      "mode": "cold_external_drive",
+      "nominal_numerical_pass_unchanged": true,
+      "source_paths": {
+        "C": "raw_point.up.diffuser.outlet",
+        "D": "raw_point.burner.component_result.network.plenum",
+        "liner": "raw_point.burner.component_result.network.equivalent_liner_static_pressure_Pa"
+      },
+      "C_independent": {
+        "Pt3_Pa": 252994.52330437972,
+        "Tt3_K": 436.23177146522306,
+        "p_static_Pa": 236599.86750881726,
+        "T_static_K": 427.9648572312592,
+        "Cr_m_s": 4.0846489391709975,
+        "Ctheta_m_s": 128.84026254750896,
+        "effective_plenum_area_m2": 0.0408729058213666
+      },
+      "D_independent_reservoir": {
+        "p_Pa": 252980.6975391886,
+        "T_K": 436.2249634634093,
+        "rho_kg_m3": 2.020668047252226,
+        "velocity_m_s": 3.6992004062509607
+      },
+      "D_gross_plenum_area_m2": 0.043024111390912216,
+      "required_static_recovery_Pa": 16380.830030371348,
+      "required_static_recovery_fraction_of_C_static": 0.06923431615937355,
+      "available_total_minus_static_head_Pa": 16394.65579556246,
+      "required_fraction_of_remaining_total_minus_static_head": 0.9991566907312044,
+      "required_static_enthalpy_recovery_J_kg": 8301.406763310872,
+      "remaining_swirl_kinetic_head_J_kg": 8299.90662665552,
+      "axial_kinetic_head_difference_J_kg": 1.5001366553317412,
+      "nominal_liner_pressure_Pa": 246049.63854800718,
+      "C_static_minus_nominal_liner_Pa": -9449.771039189916,
+      "forward_port_flow_if_nominal_liner_fixed_kg_s": 0.0,
+      "target_port_air_kg_s": 0.31516705901589565,
+      "re_solved_C_static_fed_liner_Pa": 229301.4769408326,
+      "fixed_nominal_S5_static_Pa": 234909.94838892794,
+      "C_static_fed_required_axial_drop_Pa": -5608.471448095341,
+      "independent_minus_primary": {
+        "C_p_Pa": -5.820766091346741e-11,
+        "C_T_K": 0.0,
+        "C_Ctheta_m_s": 0.0,
+        "D_p_Pa": -1.1641532182693481e-10,
+        "D_T_K": 0.0
+      },
+      "integrated_momentum_static_feed_gate": "INSUFFICIENT / FAIL_model_assumption: implied lossless swirl-to-static recovery is not supplied by the vane-less CAD or a momentum-transfer model",
+      "scope": "C and D currently transfer mdot/Pt/Tt, not resolved velocity, swirl, pressure profiles or calibrated crossflow Cd. Static-feed sensitivity keeps the nominal S5 state fixed and is not a new matched solution."
+    },
+    {
+      "case_id": "C5A_0025",
+      "variant": "performance_candidate",
+      "mode": "hot_conditional",
+      "nominal_numerical_pass_unchanged": true,
+      "source_paths": {
+        "C": "raw_point.up.diffuser.outlet",
+        "D": "raw_point.burner.component_result.network.plenum",
+        "liner": "raw_point.burner.component_result.network.equivalent_liner_static_pressure_Pa"
+      },
+      "C_independent": {
+        "Pt3_Pa": 245572.35742632952,
+        "Tt3_K": 441.5923683306986,
+        "p_static_Pa": 228725.67852785427,
+        "T_static_K": 432.7205319487728,
+        "Cr_m_s": 2.9982996332217406,
+        "Ctheta_m_s": 133.5043120164297,
+        "effective_plenum_area_m2": 0.0408729058213666
+      },
+      "D_independent_reservoir": {
+        "p_Pa": 245565.25583355376,
+        "T_K": 441.58872147846705,
+        "rho_kg_m3": 1.9376130491778913,
+        "velocity_m_s": 2.707429220765387
+      },
+      "D_gross_plenum_area_m2": 0.043024111390912216,
+      "required_static_recovery_Pa": 16839.577305699495,
+      "required_static_recovery_fraction_of_C_static": 0.07362346639032384,
+      "available_total_minus_static_head_Pa": 16846.67889847525,
+      "required_fraction_of_remaining_total_minus_static_head": 0.9995784574028773,
+      "required_static_enthalpy_recovery_J_kg": 8912.530477342705,
+      "remaining_swirl_kinetic_head_J_kg": 8911.700663490108,
+      "axial_kinetic_head_difference_J_kg": 0.8298138525616765,
+      "nominal_liner_pressure_Pa": 242055.87129704864,
+      "C_static_minus_nominal_liner_Pa": -13330.192769194371,
+      "forward_port_flow_if_nominal_liner_fixed_kg_s": 0.0,
+      "target_port_air_kg_s": 0.22118829832985842,
+      "re_solved_C_static_fed_liner_Pa": 225026.00065044677,
+      "fixed_nominal_S5_static_Pa": 236132.2200271253,
+      "C_static_fed_required_axial_drop_Pa": -11106.21937667852,
+      "independent_minus_primary": {
+        "C_p_Pa": 3.2014213502407074e-10,
+        "C_T_K": -1.1368683772161603e-13,
+        "C_Ctheta_m_s": -1.4210854715202004e-13,
+        "D_p_Pa": 2.9103830456733704e-10,
+        "D_T_K": -1.1368683772161603e-13
+      },
+      "integrated_momentum_static_feed_gate": "INSUFFICIENT / FAIL_model_assumption: implied lossless swirl-to-static recovery is not supplied by the vane-less CAD or a momentum-transfer model",
+      "scope": "C and D currently transfer mdot/Pt/Tt, not resolved velocity, swirl, pressure profiles or calibrated crossflow Cd. Static-feed sensitivity keeps the nominal S5 state fixed and is not a new matched solution."
+    },
+    {
+      "case_id": "C5A_0026",
+      "variant": "performance_candidate",
+      "mode": "hot_conditional",
+      "nominal_numerical_pass_unchanged": true,
+      "source_paths": {
+        "C": "raw_point.up.diffuser.outlet",
+        "D": "raw_point.burner.component_result.network.plenum",
+        "liner": "raw_point.burner.component_result.network.equivalent_liner_static_pressure_Pa"
+      },
+      "C_independent": {
+        "Pt3_Pa": 240355.52443875655,
+        "Tt3_K": 442.72123163591436,
+        "p_static_Pa": 223672.30420355944,
+        "T_static_K": 433.71908677904736,
+        "Cr_m_s": 2.7738895706145357,
+        "Ctheta_m_s": 134.48649262640714,
+        "effective_plenum_area_m2": 0.0408729058213666
+      },
+      "D_independent_reservoir": {
+        "p_Pa": 240349.5977963362,
+        "T_K": 442.71811414908825,
+        "rho_kg_m3": 1.8916213676870668,
+        "velocity_m_s": 2.503227620586039
+      },
+      "D_gross_plenum_area_m2": 0.043024111390912216,
+      "required_static_recovery_Pa": 16677.293592776754,
+      "required_static_recovery_fraction_of_C_static": 0.07456128130016089,
+      "available_total_minus_static_head_Pa": 16683.220235197106,
+      "required_fraction_of_remaining_total_minus_static_head": 0.9996447542898313,
+      "required_static_enthalpy_recovery_J_kg": 9044.022506891097,
+      "remaining_swirl_kinetic_head_J_kg": 9043.30834947633,
+      "axial_kinetic_head_difference_J_kg": 0.7141574147496255,
+      "nominal_liner_pressure_Pa": 237427.61801445566,
+      "C_static_minus_nominal_liner_Pa": -13755.313810896216,
+      "forward_port_flow_if_nominal_liner_fixed_kg_s": 0.0,
+      "target_port_air_kg_s": 0.19965148200257754,
+      "re_solved_C_static_fed_liner_Pa": 220590.86272437146,
+      "fixed_nominal_S5_static_Pa": 232430.3632437003,
+      "C_static_fed_required_axial_drop_Pa": -11839.500519328838,
+      "independent_minus_primary": {
+        "C_p_Pa": 1.4551915228366852e-10,
+        "C_T_K": 0.0,
+        "C_Ctheta_m_s": -2.842170943040401e-14,
+        "D_p_Pa": 0.0,
+        "D_T_K": -5.684341886080802e-14
+      },
+      "integrated_momentum_static_feed_gate": "INSUFFICIENT / FAIL_model_assumption: implied lossless swirl-to-static recovery is not supplied by the vane-less CAD or a momentum-transfer model",
+      "scope": "C and D currently transfer mdot/Pt/Tt, not resolved velocity, swirl, pressure profiles or calibrated crossflow Cd. Static-feed sensitivity keeps the nominal S5 state fixed and is not a new matched solution."
+    },
+    {
+      "case_id": "C5A_0027",
+      "variant": "performance_candidate",
+      "mode": "hot_conditional",
+      "nominal_numerical_pass_unchanged": true,
+      "source_paths": {
+        "C": "raw_point.up.diffuser.outlet",
+        "D": "raw_point.burner.component_result.network.plenum",
+        "liner": "raw_point.burner.component_result.network.equivalent_liner_static_pressure_Pa"
+      },
+      "C_independent": {
+        "Pt3_Pa": 236653.8145546325,
+        "Tt3_K": 443.36358218490864,
+        "p_static_Pa": 220118.2859657338,
+        "T_static_K": 434.2868347949662,
+        "Cr_m_s": 2.6473304624636045,
+        "Ctheta_m_s": 135.04537717081175,
+        "effective_plenum_area_m2": 0.0408729058213666
+      },
+      "D_independent_reservoir": {
+        "p_Pa": 236648.5109946238,
+        "T_K": 443.36074470165477,
+        "rho_kg_m3": 1.8597931404890875,
+        "velocity_m_s": 2.3881669414569084
+      },
+      "D_gross_plenum_area_m2": 0.043024111390912216,
+      "required_static_recovery_Pa": 16530.22502888998,
+      "required_static_recovery_fraction_of_C_static": 0.07509700957540288,
+      "available_total_minus_static_head_Pa": 16535.528588898684,
+      "required_fraction_of_remaining_total_minus_static_head": 0.999679262747472,
+      "required_static_enthalpy_recovery_J_kg": 9119.279456222028,
+      "remaining_swirl_kinetic_head_J_kg": 9118.626947603401,
+      "axial_kinetic_head_difference_J_kg": 0.6525086186100584,
+      "nominal_liner_pressure_Pa": 234036.9038683604,
+      "C_static_minus_nominal_liner_Pa": -13918.617902626575,
+      "forward_port_flow_if_nominal_liner_fixed_kg_s": 0.0,
+      "target_port_air_kg_s": 0.187269611189239,
+      "re_solved_C_static_fed_liner_Pa": 217363.60097915563,
+      "fixed_nominal_S5_static_Pa": 229533.53338679153,
+      "C_static_fed_required_axial_drop_Pa": -12169.932407635904,
+      "independent_minus_primary": {
+        "C_p_Pa": 8.731149137020111e-11,
+        "C_T_K": -5.684341886080802e-14,
+        "C_Ctheta_m_s": -2.842170943040401e-14,
+        "D_p_Pa": 2.9103830456733704e-11,
+        "D_T_K": -1.1368683772161603e-13
+      },
+      "integrated_momentum_static_feed_gate": "INSUFFICIENT / FAIL_model_assumption: implied lossless swirl-to-static recovery is not supplied by the vane-less CAD or a momentum-transfer model",
+      "scope": "C and D currently transfer mdot/Pt/Tt, not resolved velocity, swirl, pressure profiles or calibrated crossflow Cd. Static-feed sensitivity keeps the nominal S5 state fixed and is not a new matched solution."
+    }
+  ],
+  "representative_case_id": "C5A_0015",
+  "numerical_arithmetic_gate": "UNCHANGED: use system_replay.json",
+  "momentum_static_feed_model_gate": "INSUFFICIENT",
+  "limitations": [
+    "The kinetic-energy inventory under the no-work assumption is not a realized pressure recovery, physical momentum bound, deswirler performance or added recovery row.",
+    "No nominal input, root, geometry or component code is modified.",
+    "D's internal component_compatible gate cannot certify the upstream C-to-D momentum/static-feed interface.",
+    "The alternative liner-pressure calculation is a fixed-state sensitivity, not an actual cold/hot flow prediction."
+  ],
+  "A_diagnostic_comparison": {
+    "source_sha256": "6a24210aed708b4da16fccdfa5c656dbc240eda4b878bebafe537c29bef2a727",
+    "shared_input_matches_current": true,
+    "source_results_matches_current": true,
+    "reported_nominal_rows": 27,
+    "max_absolute_difference": {
+      "required_static_recovery_Pa": 1.4551915228366852e-10,
+      "required_static_enthalpy_recovery_J_kg": 3.8198777474462986e-11,
+      "remaining_swirl_kinetic_head_J_kg": 3.092281986027956e-11
+    },
+    "limit": "Only common nominal state/head fields are compared. A fixed-static zero-swirl energy/continuity scenario is a different diagnostic from the D orifice-reservoir sensitivity."
+  },
+  "D_diagnostic_comparison": {
+    "source_sha256": "5123ea3b7224c49534cb57a7c81df2a39e63a2292a8b63e55dbd7195e0e6ddbe",
+    "shared_input_matches_current": true,
+    "source_results_matches_current": true,
+    "independent_minus_primary": {
+      "required_static_recovery_Pa": 8.731149137020111e-11,
+      "required_static_enthalpy_recovery_J_kg": 0.0,
+      "re_solved_C_static_fed_liner_Pa": 2.2118911147117615e-09,
+      "fixed_nominal_S5_static_Pa": -1.1641532182693481e-10,
+      "C_static_fed_required_axial_drop_Pa": 2.3283064365386963e-09
+    },
+    "limit": "Agreement checks this deliberately limited fixed-state proxy, not physical compatibility."
+  }
+}
