@@ -1,0 +1,943 @@
+{
+  "baseline_commit": "4074f119b0a5ab248ac49bd7eab3a0234c9f9a41",
+  "historical_separate": "historical_gates.json",
+  "aggregation": "No pass count or percentage; nodes retain four independent status strings.",
+  "gates": [
+    {
+      "run_id": "C6_BASELINE",
+      "execution": "COMPLETED",
+      "numerical": "PASS",
+      "model_applicability": "APPLICABLE",
+      "experimental_validation": "NOT_APPLICABLE",
+      "evidence_paths": [
+        "Shared/C6_Verification/BASELINE.json",
+        "Shared/C6_Verification/input_ledger.json"
+      ],
+      "terminal_or_pause_reason": "HEAD and three parameter fingerprints match; historical targets remain inactive/null."
+    },
+    {
+      "run_id": "C6_RESOURCES",
+      "execution": "COMPLETED",
+      "numerical": "PASS",
+      "model_applicability": "APPLICABLE",
+      "experimental_validation": "NOT_APPLICABLE",
+      "evidence_paths": [
+        "Shared/C6_Verification/resource_probe/initial.json",
+        "Shared/C6_Verification/resource_pilot/summary.json"
+      ],
+      "terminal_or_pause_reason": "Visible cgroup and disk admission measured; sampled control paths only, not fault-injection certification."
+    },
+    {
+      "run_id": "C6_PRODUCTION_TOOL",
+      "execution": "TOOL_BLOCKED",
+      "numerical": "NOT_ASSESSED",
+      "model_applicability": "UNDETERMINED",
+      "experimental_validation": "NOT_APPLICABLE",
+      "evidence_paths": [
+        "Shared/C6_Verification/tool_lock.json",
+        "Shared/C6_Verification/resource_probe/v2512_distribution_access.json"
+      ],
+      "terminal_or_pause_reason": "v2512 catalogue accessed, attempted distribution request proxy403. No production install/build; other routes not disproven."
+    },
+    {
+      "run_id": "C6_HISTORICAL_TOOL",
+      "execution": "COMPLETED",
+      "numerical": "PASS",
+      "model_applicability": "CONDITIONAL",
+      "experimental_validation": "NOT_APPLICABLE",
+      "evidence_paths": [
+        "Shared/C6_Verification/tool_lock.json",
+        "Shared/C6_Verification/sources/OpenFOAM_v1912/source_manifest.json"
+      ],
+      "terminal_or_pause_reason": "Native v1912 patch200626 executed for historical reproduction and isolated mathematical fixtures only."
+    },
+    {
+      "run_id": "C6_CONTRACTS",
+      "execution": "COMPLETED",
+      "numerical": "NOT_APPLICABLE",
+      "model_applicability": "APPLICABLE",
+      "experimental_validation": "NOT_APPLICABLE",
+      "evidence_paths": [
+        "Shared/C6_Verification/qoi_contracts.json",
+        "Shared/C6_Verification/predeclared_gates.json"
+      ],
+      "terminal_or_pause_reason": "Postassembled index points to per-branch frozen contracts/addenda; this index is not a pre-execution timestamp."
+    },
+    {
+      "run_id": "C6_GEOMETRY_Turbojet_actual_candidate_geometry_audit",
+      "execution": "COMPLETED",
+      "numerical": "INSUFFICIENT",
+      "model_applicability": "CONDITIONAL",
+      "experimental_validation": "NOT_AVAILABLE",
+      "evidence_paths": [
+        "Turbojet/C6_Verification/geometry/mesh_readiness.json",
+        "Turbojet/C6_Verification/geometry/REPORT_KO.md"
+      ],
+      "terminal_or_pause_reason": "Candidate exported oriented-triangle correspondence and readback incidence only; not physical solids/engine readiness"
+    },
+    {
+      "run_id": "C6_GEOMETRY_Turbojet_actual_3D_CFD_mesh",
+      "execution": "TOOL_BLOCKED",
+      "numerical": "NOT_ASSESSED",
+      "model_applicability": "UNDETERMINED",
+      "experimental_validation": "NOT_AVAILABLE",
+      "evidence_paths": [
+        "Turbojet/C6_Verification/geometry/mesh_readiness.json",
+        "Turbojet/C6_Verification/geometry/REPORT_KO.md"
+      ],
+      "terminal_or_pause_reason": "Original fluid/metal coordinate-degenerate triangles, nonmanifold coordinate incidence and classified crossings must be diagnosed without healing away features; Independent complete fluid-metal complement/overlap/pocket/leak verification not performed; input geometry is supplied; Complete source-face boundary/material partition not yet computed and verified; target-domain BC mapping not prepared; Native mesher/checkMesh execution for these specific actual CAD domains not performed; no actual target mesh/startup pilot; No positive-cell/skewness/nonorthogonality/layer/y+ readback exists for these actual domains"
+    },
+    {
+      "run_id": "C6_GEOMETRY_Turbojet_actual_native_FE",
+      "execution": "MISSING_INPUT",
+      "numerical": "NOT_ASSESSED",
+      "model_applicability": "UNDETERMINED",
+      "experimental_validation": "NOT_AVAILABLE",
+      "evidence_paths": [
+        "Turbojet/C6_Verification/geometry/mesh_readiness.json",
+        "Turbojet/C6_Verification/geometry/REPORT_KO.md"
+      ],
+      "terminal_or_pause_reason": ""
+    },
+    {
+      "run_id": "C6_GEOMETRY_Turbojet_complete_gas_metal_partition",
+      "execution": "COMPLETED",
+      "numerical": "INSUFFICIENT",
+      "model_applicability": "CONDITIONAL",
+      "experimental_validation": "NOT_AVAILABLE",
+      "evidence_paths": [
+        "Turbojet/C6_Verification/geometry/mesh_readiness.json",
+        "Turbojet/C6_Verification/geometry/REPORT_KO.md"
+      ],
+      "terminal_or_pause_reason": "Bounded audit completed and its findings/coverage recorded. Full volumetric/complement and all-face semantic partition proof remains unestablished; no resource-cap exhaustion or admission denial is claimed."
+    },
+    {
+      "run_id": "C6_GEOMETRY_Turbojet_completed_fluid_domain_audit",
+      "execution": "COMPLETED",
+      "numerical": "INSUFFICIENT",
+      "model_applicability": "CONDITIONAL",
+      "experimental_validation": "NOT_AVAILABLE",
+      "evidence_paths": [
+        "Turbojet/C6_Verification/geometry/mesh_readiness.json",
+        "Turbojet/C6_Verification/geometry/REPORT_KO.md"
+      ],
+      "terminal_or_pause_reason": ""
+    },
+    {
+      "run_id": "C6_T_IDENTITY",
+      "execution": "COMPLETED",
+      "numerical": "PASS",
+      "model_applicability": "APPLICABLE",
+      "experimental_validation": "NOT_APPLICABLE",
+      "evidence_paths": [
+        "Turbojet/C6_Verification/input_ledger.json",
+        "Turbojet/C6_Verification/postprocess/input_preservation.json"
+      ],
+      "terminal_or_pause_reason": "Specified baseline and frozen input fingerprint match; source files preserved."
+    },
+    {
+      "run_id": "C6_T_RAW_FORENSIC",
+      "execution": "COMPLETED",
+      "numerical": "FAIL",
+      "model_applicability": "CONDITIONAL",
+      "experimental_validation": "NOT_AVAILABLE",
+      "evidence_paths": [
+        "Turbojet/C6_Verification/postprocess/raw_source_hash_checks.json",
+        "Turbojet/C6_Verification/postprocess/negative_T_forensics.json"
+      ],
+      "terminal_or_pause_reason": "Historical negative-T failure and transient deterioration retained; initial negative field and exact offending cell not established."
+    },
+    {
+      "run_id": "C6_T_MATCH_EXACT",
+      "execution": "COMPLETED",
+      "numerical": "PASS",
+      "model_applicability": "CONDITIONAL",
+      "experimental_validation": "NOT_AVAILABLE",
+      "evidence_paths": [
+        "Turbojet/C6_Verification/raw/matching/results.json",
+        "Turbojet/C6_Verification/postprocess/matching_replay_comparison.json",
+        "Turbojet/C6_Verification/logs/matching_execution.json"
+      ],
+      "terminal_or_pause_reason": "Exact numeric-block replay; original no-zero-shaft domain outcome retained, no measured maps."
+    },
+    {
+      "run_id": "C6_T_NOZZLE_ALGEBRA",
+      "execution": "COMPLETED",
+      "numerical": "PASS",
+      "model_applicability": "APPLICABLE",
+      "experimental_validation": "NOT_APPLICABLE",
+      "evidence_paths": [
+        "Turbojet/C6_Verification/postprocess/nozzle_algebra_check.json"
+      ],
+      "terminal_or_pause_reason": "Original predeclared1e-12 analytic algebra/branch checks passed; not CFD or engine validation."
+    },
+    {
+      "run_id": "C6_T_ROOT_COORDINATES",
+      "execution": "COMPLETED",
+      "numerical": "FAIL",
+      "model_applicability": "CONDITIONAL",
+      "experimental_validation": "NOT_AVAILABLE",
+      "evidence_paths": [
+        "Turbojet/C6_Verification/postprocess/root_diagnostics.json",
+        "Turbojet/C6_Verification/root_diagnostic_contract.json"
+      ],
+      "terminal_or_pause_reason": "Historical13/27 strict coordinate FAIL persists; local one-cluster nonsingular conditioning and JSON roundtrip distinguish stopping error from serialization; global uniqueness not proven."
+    },
+    {
+      "run_id": "C6_T_S3_S4",
+      "execution": "COMPLETED",
+      "numerical": "INSUFFICIENT",
+      "model_applicability": "CONDITIONAL",
+      "experimental_validation": "NOT_AVAILABLE",
+      "evidence_paths": [
+        "Turbojet/C6_Verification/postprocess/S3_to_S4_feed_diagnostics.json",
+        "Turbojet/C6_Verification/raw/matching/common_interface_state_packet.json"
+      ],
+      "terminal_or_pause_reason": "Actual saved S3 static/swirl exposed. No validated recovery, local distribution, angular-momentum or wall-torque closure; no new operating point."
+    },
+    {
+      "run_id": "C6_T_NEGT_EXACT",
+      "execution": "FAILED",
+      "numerical": "FAIL",
+      "model_applicability": "CONDITIONAL",
+      "experimental_validation": "NOT_AVAILABLE",
+      "evidence_paths": [
+        "Turbojet/C6_Verification/postprocess/reproduction_cases_manifest.json",
+        "Turbojet/C6_Verification/postprocess/retry_execution_summary.json",
+        "Shared/C6_Verification/resource_pilot/jobs/C6_T_NEGT_EXACT.json",
+        "Shared/C6_Verification/resource_pilot/jobs/C6_T_NEGT_EXACT_RUN1.json"
+      ],
+      "terminal_or_pause_reason": "Solver fatal is numerical failure. Exit0 alone or later failure would not qualify steady pressure recovery/conservation/GCI."
+    },
+    {
+      "run_id": "C6_T_NEGT_DT_HALF",
+      "execution": "FAILED",
+      "numerical": "FAIL",
+      "model_applicability": "CONDITIONAL",
+      "experimental_validation": "NOT_AVAILABLE",
+      "evidence_paths": [
+        "Turbojet/C6_Verification/postprocess/reproduction_cases_manifest.json",
+        "Turbojet/C6_Verification/postprocess/retry_execution_summary.json",
+        "Shared/C6_Verification/resource_pilot/jobs/C6_T_NEGT_DT_HALF.json"
+      ],
+      "terminal_or_pause_reason": "Solver fatal is numerical failure. Exit0 alone or later failure would not qualify steady pressure recovery/conservation/GCI."
+    },
+    {
+      "run_id": "C6_T_NEGT_OUTER4",
+      "execution": "FAILED",
+      "numerical": "FAIL",
+      "model_applicability": "CONDITIONAL",
+      "experimental_validation": "NOT_AVAILABLE",
+      "evidence_paths": [
+        "Turbojet/C6_Verification/postprocess/reproduction_cases_manifest.json",
+        "Turbojet/C6_Verification/postprocess/retry_execution_summary.json",
+        "Shared/C6_Verification/resource_pilot/jobs/C6_T_NEGT_OUTER4.json"
+      ],
+      "terminal_or_pause_reason": "Solver fatal is numerical failure. Exit0 alone or later failure would not qualify steady pressure recovery/conservation/GCI."
+    },
+    {
+      "run_id": "C6_T_CFD_REFINEMENT",
+      "execution": "COMPLETED",
+      "numerical": "INSUFFICIENT",
+      "model_applicability": "CONDITIONAL",
+      "experimental_validation": "NOT_AVAILABLE",
+      "evidence_paths": [
+        "Turbojet/C6_Verification/postprocess/GCI_eligibility.json",
+        "Turbojet/C6_Verification/postprocess/retry_execution_summary.json",
+        "Turbojet/C6_Verification/historical_gates.json"
+      ],
+      "terminal_or_pause_reason": "Eligibility audit completed: GCI_INELIGIBLE because generated positive/conservative, iterative/time-qualified and systematic-grid prerequisites are not established."
+    },
+    {
+      "run_id": "C6_T_ROTATING_TARGET",
+      "execution": "MISSING_INPUT",
+      "numerical": "NOT_ASSESSED",
+      "model_applicability": "UNDETERMINED",
+      "experimental_validation": "NOT_AVAILABLE",
+      "evidence_paths": [
+        "Turbojet/C6_Verification/MISSING_INPUT_KO.md",
+        "Turbojet/C6_Verification/geometry"
+      ],
+      "terminal_or_pause_reason": "Actual measured maps/load/NGV/seal data are absent; supplied CAD is not missing. A separate unprepared production/mesh pipeline also remains; stationary wedge is not rotor CFD."
+    },
+    {
+      "run_id": "C6_T_HOT_TARGET",
+      "execution": "MISSING_INPUT",
+      "numerical": "NOT_ASSESSED",
+      "model_applicability": "UNDETERMINED",
+      "experimental_validation": "NOT_AVAILABLE",
+      "evidence_paths": [
+        "Turbojet/C6_Verification/MISSING_INPUT_KO.md"
+      ],
+      "terminal_or_pause_reason": "Missing actual fuel/atomization/flame/metal heat input, no premixed-gas replacement or life claim."
+    },
+    {
+      "run_id": "C6_T_GCL_ALE_VERIFY",
+      "execution": "TOOL_BLOCKED",
+      "numerical": "NOT_ASSESSED",
+      "model_applicability": "UNDETERMINED",
+      "experimental_validation": "NOT_APPLICABLE",
+      "evidence_paths": [
+        "Turbojet/C6_Verification/qoi_contracts.json",
+        "Turbojet/C6_Verification/REPORT_KO.md",
+        "Shared/C6_Verification/tool_lock.json",
+        "Shared/C6_Verification/resource_probe/v2512_distribution_access.json"
+      ],
+      "terminal_or_pause_reason": "Moving-mesh GCL/uniform verification was not executed. The adopted production path and prescribed-motion fixture are unprepared; supplied CAD or hardware input is not the blocker, and no resource-budget denial is claimed. Future sliding/deforming claims remain blocked."
+    },
+    {
+      "run_id": "C6_GEOMETRY_Valveless_actual_candidate_geometry_audit",
+      "execution": "COMPLETED",
+      "numerical": "PASS",
+      "model_applicability": "CONDITIONAL",
+      "experimental_validation": "NOT_AVAILABLE",
+      "evidence_paths": [
+        "Valveless/C6_Verification/geometry/mesh_readiness.json",
+        "Valveless/C6_Verification/geometry/REPORT_KO.md"
+      ],
+      "terminal_or_pause_reason": "Candidate exported oriented-triangle correspondence and readback incidence only; not physical solids/engine readiness"
+    },
+    {
+      "run_id": "C6_GEOMETRY_Valveless_actual_3D_CFD_mesh",
+      "execution": "TOOL_BLOCKED",
+      "numerical": "NOT_ASSESSED",
+      "model_applicability": "UNDETERMINED",
+      "experimental_validation": "NOT_AVAILABLE",
+      "evidence_paths": [
+        "Valveless/C6_Verification/geometry/mesh_readiness.json",
+        "Valveless/C6_Verification/geometry/REPORT_KO.md"
+      ],
+      "terminal_or_pause_reason": "Independent complete fluid-metal complement/overlap/pocket/leak verification not performed; input geometry is supplied; Complete source-face boundary/material partition not yet computed and verified; target-domain BC mapping not prepared; Native mesher/checkMesh execution for these specific actual CAD domains not performed; no actual target mesh/startup pilot; No positive-cell/skewness/nonorthogonality/layer/y+ readback exists for these actual domains"
+    },
+    {
+      "run_id": "C6_GEOMETRY_Valveless_actual_native_FE",
+      "execution": "MISSING_INPUT",
+      "numerical": "NOT_ASSESSED",
+      "model_applicability": "UNDETERMINED",
+      "experimental_validation": "NOT_AVAILABLE",
+      "evidence_paths": [
+        "Valveless/C6_Verification/geometry/mesh_readiness.json",
+        "Valveless/C6_Verification/geometry/REPORT_KO.md"
+      ],
+      "terminal_or_pause_reason": ""
+    },
+    {
+      "run_id": "C6_GEOMETRY_Valveless_complete_gas_metal_partition",
+      "execution": "COMPLETED",
+      "numerical": "INSUFFICIENT",
+      "model_applicability": "CONDITIONAL",
+      "experimental_validation": "NOT_AVAILABLE",
+      "evidence_paths": [
+        "Valveless/C6_Verification/geometry/mesh_readiness.json",
+        "Valveless/C6_Verification/geometry/REPORT_KO.md"
+      ],
+      "terminal_or_pause_reason": "Bounded audit completed and its findings/coverage recorded. Full volumetric/complement and all-face semantic partition proof remains unestablished; no resource-cap exhaustion or admission denial is claimed."
+    },
+    {
+      "run_id": "C6_GEOMETRY_Valveless_completed_fluid_domain_audit",
+      "execution": "COMPLETED",
+      "numerical": "INSUFFICIENT",
+      "model_applicability": "CONDITIONAL",
+      "experimental_validation": "NOT_AVAILABLE",
+      "evidence_paths": [
+        "Valveless/C6_Verification/geometry/mesh_readiness.json",
+        "Valveless/C6_Verification/geometry/REPORT_KO.md"
+      ],
+      "terminal_or_pause_reason": ""
+    },
+    {
+      "run_id": "C6_GEOMETRY_Valveless_moving_valve_FSI",
+      "execution": "COMPLETED",
+      "numerical": "NOT_APPLICABLE",
+      "model_applicability": "NOT_APPLICABLE",
+      "experimental_validation": "NOT_APPLICABLE",
+      "evidence_paths": [
+        "Valveless/C6_Verification/geometry/mesh_readiness.json",
+        "Valveless/C6_Verification/geometry/REPORT_KO.md"
+      ],
+      "terminal_or_pause_reason": "Valveless physical topology has no reed/valve"
+    },
+    {
+      "run_id": "VALVELESS_SAVED_COARSE_REPLAY",
+      "execution": "COMPLETED",
+      "numerical": "FAIL",
+      "model_applicability": "CONDITIONAL",
+      "experimental_validation": "NOT_AVAILABLE",
+      "evidence_paths": [
+        "Valveless/C6_Verification/postprocess/coarse_raw_replay_summary.json"
+      ],
+      "terminal_or_pause_reason": "401 saved snapshots; primary producer parser; historical 1% FAIL preserved"
+    },
+    {
+      "run_id": "VALVELESS_SOURCE_H_FORM_REPLAY",
+      "execution": "COMPLETED",
+      "numerical": "FAIL",
+      "model_applicability": "CONDITIONAL",
+      "experimental_validation": "NOT_AVAILABLE",
+      "evidence_paths": [
+        "Valveless/C6_Verification/postprocess/source_h_form_v2/coarse_raw_replay_summary.json"
+      ],
+      "terminal_or_pause_reason": "h-form G and source-matched flux; no historical replacement"
+    },
+    {
+      "run_id": "VALVELESS_IDEAL_GAUSSIAN_STRICT",
+      "execution": "COMPLETED",
+      "numerical": "FAIL",
+      "model_applicability": "APPLICABLE",
+      "experimental_validation": "NOT_APPLICABLE",
+      "evidence_paths": [
+        "Valveless/C6_Verification/postprocess/initialization_serialization_replay.json"
+      ],
+      "terminal_or_pause_reason": "ideal pprime versus .14g absolute p; original 1e-9Pa floor"
+    },
+    {
+      "run_id": "VALVELESS_EXACT_14G_READBACK",
+      "execution": "COMPLETED",
+      "numerical": "PASS",
+      "model_applicability": "APPLICABLE",
+      "experimental_validation": "NOT_APPLICABLE",
+      "evidence_paths": [
+        "Valveless/C6_Verification/postprocess/initialization_serialization_replay.json"
+      ],
+      "terminal_or_pause_reason": ""
+    },
+    {
+      "run_id": "VALVELESS_LOW_ORDER_REEXECUTION",
+      "execution": "COMPLETED",
+      "numerical": "PASS",
+      "model_applicability": "CONDITIONAL",
+      "experimental_validation": "NOT_AVAILABLE",
+      "evidence_paths": [
+        "Valveless/C6_Verification/postprocess/low_order"
+      ],
+      "terminal_or_pause_reason": "original frozen model functions actually executed; zero-mean acoustic volume flow, not mean gas transport"
+    },
+    {
+      "run_id": "VALVELESS_THERMAL_SCENARIOS_REEXECUTION",
+      "execution": "COMPLETED",
+      "numerical": "PASS",
+      "model_applicability": "CONDITIONAL",
+      "experimental_validation": "NOT_AVAILABLE",
+      "evidence_paths": [
+        "Valveless/C6_Verification/postprocess/thermal_full_p5_recomputed"
+      ],
+      "terminal_or_pause_reason": "243 chemical +729 wall scenarios; baseline_proxy explicitly included as nominal chamber proxy"
+    },
+    {
+      "run_id": "VALVELESS_MATCHED_COLD_1D",
+      "execution": "COMPLETED",
+      "numerical": "INSUFFICIENT",
+      "model_applicability": "CONDITIONAL",
+      "experimental_validation": "NOT_AVAILABLE",
+      "evidence_paths": [
+        "Valveless/C6_Verification/postprocess/matched_cold_1d/execution_manifest.json"
+      ],
+      "terminal_or_pause_reason": "differences combine nonlinear/transverse/viscous/discretization/model terms; CFD acoustic energy gate fails; threshold null"
+    },
+    {
+      "run_id": "VALVELESS_ACTUAL_FLUID_DOMAIN_AUDIT",
+      "execution": "COMPLETED",
+      "numerical": "INSUFFICIENT",
+      "model_applicability": "UNDETERMINED",
+      "experimental_validation": "NOT_AVAILABLE",
+      "evidence_paths": [
+        "Valveless/C6_Verification/geometry/mesh_readiness.json"
+      ],
+      "terminal_or_pause_reason": "supplied CAD exists and was audited; complete independent gas-metal complement/source-face partition and target-mesh quality proof remain incomplete"
+    },
+    {
+      "run_id": "VALVELESS_ACTUAL_TARGET_MESH",
+      "execution": "TOOL_BLOCKED",
+      "numerical": "NOT_ASSESSED",
+      "model_applicability": "UNDETERMINED",
+      "experimental_validation": "NOT_AVAILABLE",
+      "evidence_paths": [
+        "Valveless/C6_Verification/geometry/mesh_readiness.json"
+      ],
+      "terminal_or_pause_reason": "production native tool path not adopted; completed domain audit has unresolved prerequisite verification, not absent supplied CAD"
+    },
+    {
+      "run_id": "VALVELESS_ACTUAL_3D_COLD",
+      "execution": "TOOL_BLOCKED",
+      "numerical": "NOT_ASSESSED",
+      "model_applicability": "UNDETERMINED",
+      "experimental_validation": "NOT_AVAILABLE",
+      "evidence_paths": [
+        "Shared/C6_Verification/tool_lock.json"
+      ],
+      "terminal_or_pause_reason": "v2512 production path not adopted; actual full gas topology/mesh approval separately unresolved. v1912 only historical/analytic diagnosis"
+    },
+    {
+      "run_id": "VALVELESS_HOT_AUTONOMOUS",
+      "execution": "MISSING_INPUT",
+      "numerical": "NOT_ASSESSED",
+      "model_applicability": "UNDETERMINED",
+      "experimental_validation": "NOT_AVAILABLE",
+      "evidence_paths": [
+        "Valveless/C6_Verification/input_ledger.json"
+      ],
+      "terminal_or_pause_reason": "actual fuel/injector/flame response/heat boundary absent; no autonomous combustion calculation"
+    },
+    {
+      "run_id": "VALVELESS_THRUST_LIFE",
+      "execution": "MISSING_INPUT",
+      "numerical": "NOT_ASSESSED",
+      "model_applicability": "UNDETERMINED",
+      "experimental_validation": "NOT_AVAILABLE",
+      "evidence_paths": [
+        "Valveless/C6_Verification/input_ledger.json"
+      ],
+      "terminal_or_pause_reason": "no actual hot full-CV momentum or metal load/temperature/fatigue measurements; historical mission not current gate"
+    },
+    {
+      "run_id": "VALVELESS_REED_FSI_APPLICABILITY",
+      "execution": "COMPLETED",
+      "numerical": "NOT_APPLICABLE",
+      "model_applicability": "NOT_APPLICABLE",
+      "experimental_validation": "NOT_APPLICABLE",
+      "evidence_paths": [
+        "Valveless/C6_Verification/input_ledger.json"
+      ],
+      "terminal_or_pause_reason": "Valveless has no reed; C5 boilerplate excluded without editing original"
+    },
+    {
+      "run_id": "VALVELESS_EXACT_COARSE",
+      "execution": "COMPLETED",
+      "numerical": "FAIL",
+      "model_applicability": "CONDITIONAL",
+      "experimental_validation": "NOT_AVAILABLE",
+      "evidence_paths": [
+        "Valveless/C6_Verification/postprocess/exact_coarse"
+      ],
+      "terminal_or_pause_reason": "source-h saved-endpoint energy gate only; strict ideal14g initialization FAIL remains separate; exact unchanged original coarse input"
+    },
+    {
+      "run_id": "VALVELESS_DT_HALF",
+      "execution": "COMPLETED",
+      "numerical": "FAIL",
+      "model_applicability": "CONDITIONAL",
+      "experimental_validation": "NOT_AVAILABLE",
+      "evidence_paths": [
+        "Valveless/C6_Verification/postprocess/dt_half"
+      ],
+      "terminal_or_pause_reason": "source-h saved-endpoint energy gate only; strict ideal14g initialization FAIL remains separate; only declared one-change variant"
+    },
+    {
+      "run_id": "VALVELESS_OUTER8",
+      "execution": "COMPLETED",
+      "numerical": "PASS",
+      "model_applicability": "CONDITIONAL",
+      "experimental_validation": "NOT_AVAILABLE",
+      "evidence_paths": [
+        "Valveless/C6_Verification/postprocess/outer8"
+      ],
+      "terminal_or_pause_reason": "source-h saved-endpoint energy gate only; strict ideal14g initialization FAIL remains separate; only declared one-change variant"
+    },
+    {
+      "run_id": "VALVELESS_REFINEMENT_SUMMARY",
+      "execution": "COMPLETED",
+      "numerical": "PASS",
+      "model_applicability": "APPLICABLE",
+      "experimental_validation": "NOT_APPLICABLE",
+      "evidence_paths": [
+        "Valveless/C6_Verification/postprocess/native_tube/refinement_summary.json"
+      ],
+      "terminal_or_pause_reason": "uniform1m periodic simplewave; axial refinement dimension1, h=1/N, not N^(-1/3)"
+    },
+    {
+      "run_id": "VALVELESS_TUBE_SIMPLEWAVE_N100_HALF_DT_SUMMARY",
+      "execution": "COMPLETED",
+      "numerical": "PASS",
+      "model_applicability": "APPLICABLE",
+      "experimental_validation": "NOT_APPLICABLE",
+      "evidence_paths": [
+        "Valveless/C6_Verification/postprocess/native_tube/tube_simplewave_n100_half_dt_summary.json"
+      ],
+      "terminal_or_pause_reason": "0.4ms fixed-mesh mathematical verification; no modal/decay/engine validation"
+    },
+    {
+      "run_id": "VALVELESS_TUBE_SIMPLEWAVE_N100_SEGMENT1_WAVEFORM",
+      "execution": "COMPLETED",
+      "numerical": "PASS",
+      "model_applicability": "APPLICABLE",
+      "experimental_validation": "NOT_APPLICABLE",
+      "evidence_paths": [
+        "Valveless/C6_Verification/postprocess/native_tube/tube_simplewave_n100_segment1_waveform_summary.json"
+      ],
+      "terminal_or_pause_reason": "0–0.2 ms SEGMENT1_WAVEFORM and sampled storage only; no restart-equivalence/modal/decay/engine validation"
+    },
+    {
+      "run_id": "VALVELESS_TUBE_SIMPLEWAVE_N100_SUMMARY",
+      "execution": "COMPLETED",
+      "numerical": "PASS",
+      "model_applicability": "APPLICABLE",
+      "experimental_validation": "NOT_APPLICABLE",
+      "evidence_paths": [
+        "Valveless/C6_Verification/postprocess/native_tube/tube_simplewave_n100_summary.json"
+      ],
+      "terminal_or_pause_reason": "0.4ms fixed-mesh mathematical verification; no modal/decay/engine validation"
+    },
+    {
+      "run_id": "VALVELESS_TUBE_SIMPLEWAVE_N200_SUMMARY",
+      "execution": "COMPLETED",
+      "numerical": "PASS",
+      "model_applicability": "APPLICABLE",
+      "experimental_validation": "NOT_APPLICABLE",
+      "evidence_paths": [
+        "Valveless/C6_Verification/postprocess/native_tube/tube_simplewave_n200_summary.json"
+      ],
+      "terminal_or_pause_reason": "0.4ms fixed-mesh mathematical verification; no modal/decay/engine validation"
+    },
+    {
+      "run_id": "VALVELESS_TUBE_SIMPLEWAVE_N50_SUMMARY",
+      "execution": "COMPLETED",
+      "numerical": "PASS",
+      "model_applicability": "APPLICABLE",
+      "experimental_validation": "NOT_APPLICABLE",
+      "evidence_paths": [
+        "Valveless/C6_Verification/postprocess/native_tube/tube_simplewave_n50_summary.json"
+      ],
+      "terminal_or_pause_reason": "0.4ms fixed-mesh mathematical verification; no modal/decay/engine validation"
+    },
+    {
+      "run_id": "VALVELESS_TUBE_UNIFORM_N50_SUMMARY",
+      "execution": "COMPLETED",
+      "numerical": "PASS",
+      "model_applicability": "APPLICABLE",
+      "experimental_validation": "NOT_APPLICABLE",
+      "evidence_paths": [
+        "Valveless/C6_Verification/postprocess/native_tube/tube_uniform_n50_summary.json"
+      ],
+      "terminal_or_pause_reason": "0.4ms fixed-mesh mathematical verification; no modal/decay/engine validation"
+    },
+    {
+      "run_id": "VALVELESS_NATIVE_RESTART",
+      "execution": "COMPLETED",
+      "numerical": "FAIL",
+      "model_applicability": "APPLICABLE",
+      "experimental_validation": "NOT_APPLICABLE",
+      "evidence_paths": [
+        "Valveless/C6_Verification/postprocess/native_tube/restart_comparison.json"
+      ],
+      "terminal_or_pause_reason": "this fixed-mesh nonreacting periodic case only; no coupled/moving-valve restart claim"
+    },
+    {
+      "run_id": "C6_GEOMETRY_Valved_actual_candidate_geometry_audit",
+      "execution": "COMPLETED",
+      "numerical": "PASS",
+      "model_applicability": "CONDITIONAL",
+      "experimental_validation": "NOT_AVAILABLE",
+      "evidence_paths": [
+        "Valved/C6_Verification/geometry/mesh_readiness.json",
+        "Valved/C6_Verification/geometry/REPORT_KO.md"
+      ],
+      "terminal_or_pause_reason": "Candidate exported oriented-triangle correspondence and readback incidence only; not physical solids/engine readiness"
+    },
+    {
+      "run_id": "C6_GEOMETRY_Valved_actual_3D_CFD_mesh",
+      "execution": "TOOL_BLOCKED",
+      "numerical": "NOT_ASSESSED",
+      "model_applicability": "UNDETERMINED",
+      "experimental_validation": "NOT_AVAILABLE",
+      "evidence_paths": [
+        "Valved/C6_Verification/geometry/mesh_readiness.json",
+        "Valved/C6_Verification/geometry/REPORT_KO.md"
+      ],
+      "terminal_or_pause_reason": "Independent complete fluid-metal complement/overlap/pocket/leak verification not performed; input geometry is supplied; Complete source-face boundary/material partition not yet computed and verified; target-domain BC mapping not prepared; Native mesher/checkMesh execution for these specific actual CAD domains not performed; no actual target mesh/startup pilot; No positive-cell/skewness/nonorthogonality/layer/y+ readback exists for these actual domains"
+    },
+    {
+      "run_id": "C6_GEOMETRY_Valved_actual_native_FE",
+      "execution": "MISSING_INPUT",
+      "numerical": "NOT_ASSESSED",
+      "model_applicability": "UNDETERMINED",
+      "experimental_validation": "NOT_AVAILABLE",
+      "evidence_paths": [
+        "Valved/C6_Verification/geometry/mesh_readiness.json",
+        "Valved/C6_Verification/geometry/REPORT_KO.md"
+      ],
+      "terminal_or_pause_reason": ""
+    },
+    {
+      "run_id": "C6_GEOMETRY_Valved_complete_gas_metal_partition",
+      "execution": "COMPLETED",
+      "numerical": "INSUFFICIENT",
+      "model_applicability": "CONDITIONAL",
+      "experimental_validation": "NOT_AVAILABLE",
+      "evidence_paths": [
+        "Valved/C6_Verification/geometry/mesh_readiness.json",
+        "Valved/C6_Verification/geometry/REPORT_KO.md"
+      ],
+      "terminal_or_pause_reason": "Bounded audit completed and its findings/coverage recorded. Full volumetric/complement and all-face semantic partition proof remains unestablished; no resource-cap exhaustion or admission denial is claimed."
+    },
+    {
+      "run_id": "C6_GEOMETRY_Valved_completed_fluid_domain_audit",
+      "execution": "COMPLETED",
+      "numerical": "INSUFFICIENT",
+      "model_applicability": "CONDITIONAL",
+      "experimental_validation": "NOT_AVAILABLE",
+      "evidence_paths": [
+        "Valved/C6_Verification/geometry/mesh_readiness.json",
+        "Valved/C6_Verification/geometry/REPORT_KO.md"
+      ],
+      "terminal_or_pause_reason": ""
+    },
+    {
+      "run_id": "C6_GEOMETRY_Valved_moving_valve_FSI",
+      "execution": "MISSING_INPUT",
+      "numerical": "NOT_ASSESSED",
+      "model_applicability": "UNDETERMINED",
+      "experimental_validation": "NOT_AVAILABLE",
+      "evidence_paths": [
+        "Valved/C6_Verification/geometry/mesh_readiness.json",
+        "Valved/C6_Verification/geometry/REPORT_KO.md"
+      ],
+      "terminal_or_pause_reason": ""
+    },
+    {
+      "run_id": "C6_GEOMETRY_Valved_disjoint_named_stop_assembly_claim",
+      "execution": "COMPLETED",
+      "numerical": "NOT_ASSESSED",
+      "model_applicability": "FAIL",
+      "experimental_validation": "NOT_AVAILABLE",
+      "evidence_paths": [
+        "Valved/C6_Verification/geometry/mesh_readiness.json",
+        "Valved/C6_Verification/geometry/REPORT_KO.md"
+      ],
+      "terminal_or_pause_reason": "Four original named stop pairs overlap by positive volume in every candidate/state. This invalidates disjoint-part interpretation; a common-part/weld/tie interpretation remains undefined, not automatically an operating failure."
+    },
+    {
+      "run_id": "VALVED_SAVED_COARSE_REPLAY",
+      "execution": "COMPLETED",
+      "numerical": "FAIL",
+      "model_applicability": "CONDITIONAL",
+      "experimental_validation": "NOT_AVAILABLE",
+      "evidence_paths": [
+        "Valved/C6_Verification/postprocess/coarse_raw_replay_summary.json"
+      ],
+      "terminal_or_pause_reason": "401 saved snapshots; primary producer parser; historical 1% FAIL preserved"
+    },
+    {
+      "run_id": "VALVED_SOURCE_H_FORM_REPLAY",
+      "execution": "COMPLETED",
+      "numerical": "FAIL",
+      "model_applicability": "CONDITIONAL",
+      "experimental_validation": "NOT_AVAILABLE",
+      "evidence_paths": [
+        "Valved/C6_Verification/postprocess/source_h_form_v2/coarse_raw_replay_summary.json"
+      ],
+      "terminal_or_pause_reason": "h-form G and source-matched flux; no historical replacement"
+    },
+    {
+      "run_id": "VALVED_IDEAL_GAUSSIAN_STRICT",
+      "execution": "COMPLETED",
+      "numerical": "FAIL",
+      "model_applicability": "APPLICABLE",
+      "experimental_validation": "NOT_APPLICABLE",
+      "evidence_paths": [
+        "Valved/C6_Verification/postprocess/initialization_serialization_replay.json"
+      ],
+      "terminal_or_pause_reason": "ideal pprime versus .14g absolute p; original 1e-9Pa floor"
+    },
+    {
+      "run_id": "VALVED_EXACT_14G_READBACK",
+      "execution": "COMPLETED",
+      "numerical": "PASS",
+      "model_applicability": "APPLICABLE",
+      "experimental_validation": "NOT_APPLICABLE",
+      "evidence_paths": [
+        "Valved/C6_Verification/postprocess/initialization_serialization_replay.json"
+      ],
+      "terminal_or_pause_reason": ""
+    },
+    {
+      "run_id": "VALVED_LOW_ORDER_REEXECUTION",
+      "execution": "COMPLETED",
+      "numerical": "PASS",
+      "model_applicability": "CONDITIONAL",
+      "experimental_validation": "NOT_AVAILABLE",
+      "evidence_paths": [
+        "Valved/C6_Verification/postprocess/low_order"
+      ],
+      "terminal_or_pause_reason": "original frozen model functions actually executed; zero-mean acoustic volume flow, not mean gas transport"
+    },
+    {
+      "run_id": "VALVED_THERMAL_SCENARIOS_REEXECUTION",
+      "execution": "COMPLETED",
+      "numerical": "PASS",
+      "model_applicability": "CONDITIONAL",
+      "experimental_validation": "NOT_AVAILABLE",
+      "evidence_paths": [
+        "Valved/C6_Verification/postprocess/thermal_full_p5_recomputed"
+      ],
+      "terminal_or_pause_reason": "243 chemical +729 wall scenarios; baseline_proxy explicitly included as nominal chamber proxy"
+    },
+    {
+      "run_id": "VALVED_MATCHED_COLD_1D",
+      "execution": "COMPLETED",
+      "numerical": "INSUFFICIENT",
+      "model_applicability": "CONDITIONAL",
+      "experimental_validation": "NOT_AVAILABLE",
+      "evidence_paths": [
+        "Valved/C6_Verification/postprocess/matched_cold_1d/execution_manifest.json"
+      ],
+      "terminal_or_pause_reason": "differences combine nonlinear/transverse/viscous/discretization/model terms; CFD acoustic energy gate fails; threshold null"
+    },
+    {
+      "run_id": "VALVED_ACTUAL_FLUID_DOMAIN_AUDIT",
+      "execution": "COMPLETED",
+      "numerical": "INSUFFICIENT",
+      "model_applicability": "UNDETERMINED",
+      "experimental_validation": "NOT_AVAILABLE",
+      "evidence_paths": [
+        "Valved/C6_Verification/geometry/mesh_readiness.json"
+      ],
+      "terminal_or_pause_reason": "supplied CAD exists and was audited; complete independent gas-metal complement/source-face partition and target-mesh quality proof remain incomplete"
+    },
+    {
+      "run_id": "VALVED_ACTUAL_TARGET_MESH",
+      "execution": "TOOL_BLOCKED",
+      "numerical": "NOT_ASSESSED",
+      "model_applicability": "UNDETERMINED",
+      "experimental_validation": "NOT_AVAILABLE",
+      "evidence_paths": [
+        "Valved/C6_Verification/geometry/mesh_readiness.json"
+      ],
+      "terminal_or_pause_reason": "production native tool path not adopted; completed domain audit has unresolved prerequisite verification, not absent supplied CAD"
+    },
+    {
+      "run_id": "VALVED_ACTUAL_3D_COLD",
+      "execution": "TOOL_BLOCKED",
+      "numerical": "NOT_ASSESSED",
+      "model_applicability": "UNDETERMINED",
+      "experimental_validation": "NOT_AVAILABLE",
+      "evidence_paths": [
+        "Shared/C6_Verification/tool_lock.json"
+      ],
+      "terminal_or_pause_reason": "v2512 production path not adopted; actual full gas topology/mesh approval separately unresolved. v1912 only historical/analytic diagnosis"
+    },
+    {
+      "run_id": "VALVED_HOT_AUTONOMOUS",
+      "execution": "MISSING_INPUT",
+      "numerical": "NOT_ASSESSED",
+      "model_applicability": "UNDETERMINED",
+      "experimental_validation": "NOT_AVAILABLE",
+      "evidence_paths": [
+        "Valved/C6_Verification/input_ledger.json"
+      ],
+      "terminal_or_pause_reason": "actual fuel/injector/flame response/heat boundary absent; no autonomous combustion calculation"
+    },
+    {
+      "run_id": "VALVED_THRUST_LIFE",
+      "execution": "MISSING_INPUT",
+      "numerical": "NOT_ASSESSED",
+      "model_applicability": "UNDETERMINED",
+      "experimental_validation": "NOT_AVAILABLE",
+      "evidence_paths": [
+        "Valved/C6_Verification/input_ledger.json"
+      ],
+      "terminal_or_pause_reason": "no actual hot full-CV momentum or metal/reed load/temperature/fatigue measurements; historical mission not current gate"
+    },
+    {
+      "run_id": "VALVED_LINEAR_REED_AT_STOP",
+      "execution": "COMPLETED",
+      "numerical": "PASS",
+      "model_applicability": "FAIL",
+      "experimental_validation": "NOT_AVAILABLE",
+      "evidence_paths": [
+        "Valved/C6_Verification/postprocess/valve_modal_recomputed.json"
+      ],
+      "terminal_or_pause_reason": "beam coefficients recomputed; stop tip/L0.10 exceeds model0.05 limit"
+    },
+    {
+      "run_id": "VALVED_ONEWAY_HANDOFF",
+      "execution": "COMPLETED",
+      "numerical": "INSUFFICIENT",
+      "model_applicability": "CONDITIONAL",
+      "experimental_validation": "NOT_AVAILABLE",
+      "evidence_paths": [
+        "Valved/C6_Verification/postprocess/handoff_and_bank_storage_replay.json"
+      ],
+      "terminal_or_pause_reason": "matched pressure input is one-way; gross throughput ratio0.0004738465 does not close coupling"
+    },
+    {
+      "run_id": "VALVED_ACTUAL_TWOWAY_FSI",
+      "execution": "MISSING_INPUT",
+      "numerical": "NOT_ASSESSED",
+      "model_applicability": "UNDETERMINED",
+      "experimental_validation": "NOT_AVAILABLE",
+      "evidence_paths": [
+        "Valved/C6_Verification/ENERGY_AND_COUPLING_AUDIT_KO.md"
+      ],
+      "terminal_or_pause_reason": "physical reed/contact calibration absent; actual moving-surface adapter/GCL/coupled restart verification not performed"
+    },
+    {
+      "run_id": "VALVED_EXACT_COARSE",
+      "execution": "COMPLETED",
+      "numerical": "FAIL",
+      "model_applicability": "CONDITIONAL",
+      "experimental_validation": "NOT_AVAILABLE",
+      "evidence_paths": [
+        "Valved/C6_Verification/postprocess/exact_coarse"
+      ],
+      "terminal_or_pause_reason": "source-h saved-endpoint energy gate only; strict ideal14g initialization FAIL remains separate; exact unchanged original coarse input"
+    },
+    {
+      "run_id": "VALVED_DT_HALF",
+      "execution": "COMPLETED",
+      "numerical": "FAIL",
+      "model_applicability": "CONDITIONAL",
+      "experimental_validation": "NOT_AVAILABLE",
+      "evidence_paths": [
+        "Valved/C6_Verification/postprocess/dt_half"
+      ],
+      "terminal_or_pause_reason": "source-h saved-endpoint energy gate only; strict ideal14g initialization FAIL remains separate; only declared one-change variant"
+    },
+    {
+      "run_id": "VALVED_OUTER8",
+      "execution": "COMPLETED",
+      "numerical": "PASS",
+      "model_applicability": "CONDITIONAL",
+      "experimental_validation": "NOT_AVAILABLE",
+      "evidence_paths": [
+        "Valved/C6_Verification/postprocess/outer8"
+      ],
+      "terminal_or_pause_reason": "source-h saved-endpoint energy gate only; strict ideal14g initialization FAIL remains separate; only declared one-change variant"
+    },
+    {
+      "run_id": "GCL_ALE_VERIFY",
+      "execution": "TOOL_BLOCKED",
+      "numerical": "NOT_ASSESSED",
+      "model_applicability": "UNDETERMINED",
+      "experimental_validation": "NOT_APPLICABLE",
+      "evidence_paths": [
+        "Shared/C6_Verification/predeclared_gates.json",
+        "Shared/C6_Verification/common_interfaces.json"
+      ],
+      "terminal_or_pause_reason": "No eligible production moving-mesh/adapter setup. Fixed-mesh tube result does not prove GCL/ALE. Sliding rotor and deforming-reed claims blocked."
+    },
+    {
+      "run_id": "C6_SYNTHETIC_THERMAL",
+      "execution": "COMPLETED",
+      "numerical": "PASS",
+      "model_applicability": "APPLICABLE",
+      "experimental_validation": "NOT_APPLICABLE",
+      "evidence_paths": [
+        "Turbojet/C6_Verification/geometry/structure/REPORT_KO.md",
+        "Turbojet/C6_Verification/independent_checks/thermal_coupon_replay.json"
+      ],
+      "terminal_or_pause_reason": "Six native CalculiX2.20 conduction/expansion mathematical coupons; no actual engine materials/loads or lifetime claim."
+    },
+    {
+      "run_id": "C6_INDEPENDENT_REPLAY",
+      "execution": "COMPLETED",
+      "numerical": "INSUFFICIENT",
+      "model_applicability": "CONDITIONAL",
+      "experimental_validation": "NOT_AVAILABLE",
+      "evidence_paths": [
+        "Shared/C6_Verification/independent_checks/independent_summary.json",
+        "Shared/C6_Verification/independent_checks/REPORT_KO.md"
+      ],
+      "terminal_or_pause_reason": "Independent parsers/equations confirm scoped PASS and FAIL separately. Overall engine accuracy is not established."
+    }
+  ]
+}

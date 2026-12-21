@@ -1,0 +1,419 @@
+{
+  "schema": "C6-independent-summary-v1",
+  "utc": "2026-10-23T15:58:57.050687+00:00",
+  "baseline_commit": "4074f119b0a5ab248ac49bd7eab3a0234c9f9a41",
+  "identity_evidence": "Shared/C6_Verification/independent_checks/identity_provenance.json",
+  "selected_identity_files_match_baseline": true,
+  "nodes": [
+    {
+      "run_id": "C6_IND_Valveless_coarse",
+      "dependencies": [
+        "identity",
+        "raw recovery",
+        "frozen CHECK_CONTRACTS"
+      ],
+      "execution": "COMPLETED",
+      "numerical": "FAIL",
+      "model_applicability": "CONDITIONAL",
+      "experimental_validation": "NOT_AVAILABLE",
+      "evidence": "Valveless/C6_Verification/independent_checks/coarse_replay.json",
+      "scope": "all401 saved snapshots, historical conservation definitions; no substep or actual engine claim"
+    },
+    {
+      "run_id": "C6_IND_Valveless_medium",
+      "dependencies": [
+        "identity",
+        "raw recovery",
+        "frozen CHECK_CONTRACTS"
+      ],
+      "execution": "COMPLETED",
+      "numerical": "FAIL",
+      "model_applicability": "CONDITIONAL",
+      "experimental_validation": "NOT_AVAILABLE",
+      "evidence": "Valveless/C6_Verification/independent_checks/medium_replay.json",
+      "scope": "all401 saved snapshots, historical conservation definitions; no substep or actual engine claim"
+    },
+    {
+      "run_id": "C6_IND_Valveless_fine",
+      "dependencies": [
+        "identity",
+        "raw recovery",
+        "frozen CHECK_CONTRACTS"
+      ],
+      "execution": "COMPLETED",
+      "numerical": "FAIL",
+      "model_applicability": "CONDITIONAL",
+      "experimental_validation": "NOT_AVAILABLE",
+      "evidence": "Valveless/C6_Verification/independent_checks/fine_replay.json",
+      "scope": "all401 saved snapshots, historical conservation definitions; no substep or actual engine claim"
+    },
+    {
+      "run_id": "C6_IND_Valveless_medium_half_dt",
+      "dependencies": [
+        "identity",
+        "raw recovery",
+        "frozen CHECK_CONTRACTS"
+      ],
+      "execution": "COMPLETED",
+      "numerical": "FAIL",
+      "model_applicability": "CONDITIONAL",
+      "experimental_validation": "NOT_AVAILABLE",
+      "evidence": "Valveless/C6_Verification/independent_checks/medium_half_dt_replay.json",
+      "scope": "all401 saved snapshots, historical conservation definitions; no substep or actual engine claim"
+    },
+    {
+      "run_id": "C6_IND_Valved_coarse",
+      "dependencies": [
+        "identity",
+        "raw recovery",
+        "frozen CHECK_CONTRACTS"
+      ],
+      "execution": "COMPLETED",
+      "numerical": "FAIL",
+      "model_applicability": "CONDITIONAL",
+      "experimental_validation": "NOT_AVAILABLE",
+      "evidence": "Valved/C6_Verification/independent_checks/coarse_replay.json",
+      "scope": "all401 saved snapshots, historical conservation definitions; no substep or actual engine claim"
+    },
+    {
+      "run_id": "C6_IND_Valved_medium",
+      "dependencies": [
+        "identity",
+        "raw recovery",
+        "frozen CHECK_CONTRACTS"
+      ],
+      "execution": "COMPLETED",
+      "numerical": "FAIL",
+      "model_applicability": "CONDITIONAL",
+      "experimental_validation": "NOT_AVAILABLE",
+      "evidence": "Valved/C6_Verification/independent_checks/medium_replay.json",
+      "scope": "all401 saved snapshots, historical conservation definitions; no substep or actual engine claim"
+    },
+    {
+      "run_id": "C6_IND_Valved_fine",
+      "dependencies": [
+        "identity",
+        "raw recovery",
+        "frozen CHECK_CONTRACTS"
+      ],
+      "execution": "COMPLETED",
+      "numerical": "FAIL",
+      "model_applicability": "CONDITIONAL",
+      "experimental_validation": "NOT_AVAILABLE",
+      "evidence": "Valved/C6_Verification/independent_checks/fine_replay.json",
+      "scope": "all401 saved snapshots, historical conservation definitions; no substep or actual engine claim"
+    },
+    {
+      "run_id": "C6_IND_Valved_medium_half_dt",
+      "dependencies": [
+        "identity",
+        "raw recovery",
+        "frozen CHECK_CONTRACTS"
+      ],
+      "execution": "COMPLETED",
+      "numerical": "FAIL",
+      "model_applicability": "CONDITIONAL",
+      "experimental_validation": "NOT_AVAILABLE",
+      "evidence": "Valved/C6_Verification/independent_checks/medium_half_dt_replay.json",
+      "scope": "all401 saved snapshots, historical conservation definitions; no substep or actual engine claim"
+    },
+    {
+      "run_id": "C6_IND_T_SAVED_ARITHMETIC",
+      "execution": "COMPLETED",
+      "numerical": "PASS",
+      "model_applicability": "CONDITIONAL",
+      "experimental_validation": "NOT_AVAILABLE",
+      "evidence": "Turbojet/C6_Verification/independent_checks/saved_state_replay.json"
+    },
+    {
+      "run_id": "C6_IND_T_LOCAL_ROOT_RESIDUAL",
+      "execution": "COMPLETED",
+      "numerical": "PASS",
+      "model_applicability": "CONDITIONAL",
+      "experimental_validation": "NOT_AVAILABLE",
+      "evidence": "Turbojet/C6_Verification/independent_checks/saved_state_replay.json"
+    },
+    {
+      "run_id": "C6_IND_T_LOCAL_ROOT_COORDINATE",
+      "execution": "COMPLETED",
+      "numerical": "FAIL",
+      "model_applicability": "CONDITIONAL",
+      "experimental_validation": "NOT_AVAILABLE",
+      "evidence": "Turbojet/C6_Verification/independent_checks/saved_state_replay.json"
+    },
+    {
+      "run_id": "C6_IND_tube_simplewave_n100_half_dt",
+      "execution": "COMPLETED",
+      "numerical": "PASS",
+      "model_applicability": "APPLICABLE",
+      "experimental_validation": "NOT_APPLICABLE",
+      "evidence": "Valveless/C6_Verification/independent_checks/tube_simplewave_n100_half_dt_native_replay.json",
+      "source_h_storage_evidence": "Valveless/C6_Verification/independent_checks/tube_simplewave_n100_half_dt_source_h_storage.json",
+      "prior_nominal_R_form_numerical": "FAIL"
+    },
+    {
+      "run_id": "C6_IND_tube_simplewave_n100",
+      "execution": "COMPLETED",
+      "numerical": "PASS",
+      "model_applicability": "APPLICABLE",
+      "experimental_validation": "NOT_APPLICABLE",
+      "evidence": "Valveless/C6_Verification/independent_checks/tube_simplewave_n100_native_replay.json",
+      "source_h_storage_evidence": "Valveless/C6_Verification/independent_checks/tube_simplewave_n100_source_h_storage.json",
+      "prior_nominal_R_form_numerical": "PASS"
+    },
+    {
+      "run_id": "C6_IND_tube_simplewave_n200",
+      "execution": "COMPLETED",
+      "numerical": "PASS",
+      "model_applicability": "APPLICABLE",
+      "experimental_validation": "NOT_APPLICABLE",
+      "evidence": "Valveless/C6_Verification/independent_checks/tube_simplewave_n200_native_replay.json",
+      "source_h_storage_evidence": "Valveless/C6_Verification/independent_checks/tube_simplewave_n200_source_h_storage.json",
+      "prior_nominal_R_form_numerical": "PASS"
+    },
+    {
+      "run_id": "C6_IND_tube_simplewave_n50",
+      "execution": "COMPLETED",
+      "numerical": "PASS",
+      "model_applicability": "APPLICABLE",
+      "experimental_validation": "NOT_APPLICABLE",
+      "evidence": "Valveless/C6_Verification/independent_checks/tube_simplewave_n50_native_replay.json",
+      "source_h_storage_evidence": "Valveless/C6_Verification/independent_checks/tube_simplewave_n50_source_h_storage.json",
+      "prior_nominal_R_form_numerical": "PASS"
+    },
+    {
+      "run_id": "C6_IND_tube_uniform_n50",
+      "execution": "COMPLETED",
+      "numerical": "PASS",
+      "model_applicability": "APPLICABLE",
+      "experimental_validation": "NOT_APPLICABLE",
+      "evidence": "Valveless/C6_Verification/independent_checks/tube_uniform_n50_native_replay.json",
+      "source_h_storage_evidence": null,
+      "prior_nominal_R_form_numerical": "PASS"
+    },
+    {
+      "run_id": "C6_IND_C6_conduction_n16",
+      "execution": "COMPLETED",
+      "numerical": "PASS",
+      "model_applicability": "APPLICABLE",
+      "experimental_validation": "NOT_APPLICABLE",
+      "evidence": "Turbojet/C6_Verification/independent_checks/thermal_coupon_replay.json"
+    },
+    {
+      "run_id": "C6_IND_C6_conduction_n4",
+      "execution": "COMPLETED",
+      "numerical": "PASS",
+      "model_applicability": "APPLICABLE",
+      "experimental_validation": "NOT_APPLICABLE",
+      "evidence": "Turbojet/C6_Verification/independent_checks/thermal_coupon_replay.json"
+    },
+    {
+      "run_id": "C6_IND_C6_conduction_n8",
+      "execution": "COMPLETED",
+      "numerical": "PASS",
+      "model_applicability": "APPLICABLE",
+      "experimental_validation": "NOT_APPLICABLE",
+      "evidence": "Turbojet/C6_Verification/independent_checks/thermal_coupon_replay.json"
+    },
+    {
+      "run_id": "C6_IND_C6_expansion_n16",
+      "execution": "COMPLETED",
+      "numerical": "PASS",
+      "model_applicability": "APPLICABLE",
+      "experimental_validation": "NOT_APPLICABLE",
+      "evidence": "Turbojet/C6_Verification/independent_checks/thermal_coupon_replay.json"
+    },
+    {
+      "run_id": "C6_IND_C6_expansion_n4",
+      "execution": "COMPLETED",
+      "numerical": "PASS",
+      "model_applicability": "APPLICABLE",
+      "experimental_validation": "NOT_APPLICABLE",
+      "evidence": "Turbojet/C6_Verification/independent_checks/thermal_coupon_replay.json"
+    },
+    {
+      "run_id": "C6_IND_C6_expansion_n8",
+      "execution": "COMPLETED",
+      "numerical": "PASS",
+      "model_applicability": "APPLICABLE",
+      "experimental_validation": "NOT_APPLICABLE",
+      "evidence": "Turbojet/C6_Verification/independent_checks/thermal_coupon_replay.json"
+    },
+    {
+      "run_id": "C6_IND_Valveless_restart_replay",
+      "execution": "COMPLETED",
+      "numerical": "FAIL",
+      "model_applicability": "APPLICABLE",
+      "experimental_validation": "NOT_APPLICABLE",
+      "evidence": "Valveless/C6_Verification/independent_checks/restart_replay.json"
+    },
+    {
+      "run_id": "C6_IND_Valveless_exact_execution_replay",
+      "execution": "COMPLETED",
+      "numerical": "FAIL",
+      "model_applicability": "CONDITIONAL",
+      "experimental_validation": "NOT_AVAILABLE",
+      "evidence": "Valveless/C6_Verification/independent_checks/exact_execution_replay.json"
+    },
+    {
+      "run_id": "C6_IND_Valved_oneway_storage_replay",
+      "execution": "COMPLETED",
+      "numerical": "INSUFFICIENT",
+      "model_applicability": "CONDITIONAL",
+      "experimental_validation": "NOT_AVAILABLE",
+      "evidence": "Valved/C6_Verification/independent_checks/oneway_storage_replay.json"
+    },
+    {
+      "run_id": "C6_IND_Valved_exact_execution_replay",
+      "execution": "COMPLETED",
+      "numerical": "FAIL",
+      "model_applicability": "CONDITIONAL",
+      "experimental_validation": "NOT_AVAILABLE",
+      "evidence": "Valved/C6_Verification/independent_checks/exact_execution_replay.json"
+    },
+    {
+      "run_id": "C6_IND_VALVELESS_REED_APPLICABILITY",
+      "execution": "COMPLETED",
+      "numerical": "NOT_APPLICABLE",
+      "model_applicability": "NOT_APPLICABLE",
+      "experimental_validation": "NOT_APPLICABLE",
+      "evidence": "Shared/C6_Verification/input/EXECUTION_PROMPT_KO.txt item26"
+    }
+  ],
+  "native_tubes": [
+    {
+      "case": "Valveless/C6_Verification/cases/tube_simplewave_n100_half_dt",
+      "maximum_relative_errors": {
+        "p_relative": 0.0005278032078378376,
+        "U_relative": 0.0006682755569558599
+      },
+      "four_statuses": {
+        "execution": "COMPLETED",
+        "numerical": "PASS",
+        "model_applicability": "APPLICABLE",
+        "experimental_validation": "NOT_APPLICABLE"
+      },
+      "prior_nominal_R_form_four_statuses_preserved": {
+        "execution": "COMPLETED",
+        "numerical": "FAIL",
+        "model_applicability": "APPLICABLE",
+        "experimental_validation": "NOT_APPLICABLE"
+      },
+      "source_h_storage_evidence": "Valveless/C6_Verification/independent_checks/tube_simplewave_n100_half_dt_source_h_storage.json"
+    },
+    {
+      "case": "Valveless/C6_Verification/cases/tube_simplewave_n100",
+      "maximum_relative_errors": {
+        "p_relative": 0.0005478054634763168,
+        "U_relative": 0.0006847008319539702
+      },
+      "four_statuses": {
+        "execution": "COMPLETED",
+        "numerical": "PASS",
+        "model_applicability": "APPLICABLE",
+        "experimental_validation": "NOT_APPLICABLE"
+      },
+      "prior_nominal_R_form_four_statuses_preserved": {
+        "execution": "COMPLETED",
+        "numerical": "PASS",
+        "model_applicability": "APPLICABLE",
+        "experimental_validation": "NOT_APPLICABLE"
+      },
+      "source_h_storage_evidence": "Valveless/C6_Verification/independent_checks/tube_simplewave_n100_source_h_storage.json"
+    },
+    {
+      "case": "Valveless/C6_Verification/cases/tube_simplewave_n200",
+      "maximum_relative_errors": {
+        "p_relative": 0.00016029216828324831,
+        "U_relative": 0.00018760694827018765
+      },
+      "four_statuses": {
+        "execution": "COMPLETED",
+        "numerical": "PASS",
+        "model_applicability": "APPLICABLE",
+        "experimental_validation": "NOT_APPLICABLE"
+      },
+      "prior_nominal_R_form_four_statuses_preserved": {
+        "execution": "COMPLETED",
+        "numerical": "PASS",
+        "model_applicability": "APPLICABLE",
+        "experimental_validation": "NOT_APPLICABLE"
+      },
+      "source_h_storage_evidence": "Valveless/C6_Verification/independent_checks/tube_simplewave_n200_source_h_storage.json"
+    },
+    {
+      "case": "Valveless/C6_Verification/cases/tube_simplewave_n50",
+      "maximum_relative_errors": {
+        "p_relative": 0.0020504538191335616,
+        "U_relative": 0.0025994743515406604
+      },
+      "four_statuses": {
+        "execution": "COMPLETED",
+        "numerical": "PASS",
+        "model_applicability": "APPLICABLE",
+        "experimental_validation": "NOT_APPLICABLE"
+      },
+      "prior_nominal_R_form_four_statuses_preserved": {
+        "execution": "COMPLETED",
+        "numerical": "PASS",
+        "model_applicability": "APPLICABLE",
+        "experimental_validation": "NOT_APPLICABLE"
+      },
+      "source_h_storage_evidence": "Valveless/C6_Verification/independent_checks/tube_simplewave_n50_source_h_storage.json"
+    },
+    {
+      "case": "Valveless/C6_Verification/cases/tube_uniform_n50",
+      "maximum_relative_errors": {
+        "p_relative": 7.180811857077153e-15,
+        "U_relative": 1.7517041285041504e-10,
+        "T_relative": 3.800549239883463e-14,
+        "rho_relative": 6.985235188419314e-13
+      },
+      "four_statuses": {
+        "execution": "COMPLETED",
+        "numerical": "PASS",
+        "model_applicability": "APPLICABLE",
+        "experimental_validation": "NOT_APPLICABLE"
+      },
+      "prior_nominal_R_form_four_statuses_preserved": {
+        "execution": "COMPLETED",
+        "numerical": "PASS",
+        "model_applicability": "APPLICABLE",
+        "experimental_validation": "NOT_APPLICABLE"
+      },
+      "source_h_storage_evidence": null
+    }
+  ],
+  "source_h_rehash_consistency": [
+    {
+      "engine": "Valveless",
+      "earlier_consumed_files": 8049,
+      "source_h_common_raw_files_rehashed": 1648,
+      "mismatches": [],
+      "status": "PASS"
+    },
+    {
+      "engine": "Valved",
+      "earlier_consumed_files": 8049,
+      "source_h_common_raw_files_rehashed": 1648,
+      "mismatches": [],
+      "status": "PASS"
+    }
+  ],
+  "resource_evidence": "Shared/C6_Verification/independent_checks/resource_audit.json",
+  "code_hashes": {
+    "Shared/C6_Verification/independent_checks/turbojet_saved_state_replay.py": "6fce532e486179da4b83a8c9127d9b141c390ccdeb1cef910f9f2d801e273ec0",
+    "Shared/C6_Verification/independent_checks/valved_storage_replay.py": "6f6c4ae0952569d0d8a69dee970d65b4f9293d8da5b1f93c8e76662042ad6f2c",
+    "Shared/C6_Verification/independent_checks/exact_execution_replay.py": "41a3eaec6855262cae1e08e63917b74213c8ddf478a0ec21e0cfa5e7c1f0b21f",
+    "Shared/C6_Verification/independent_checks/raw_field_replay.py": "dcce53c370f23f6e551fe0afcf7476d7a41462731eace740a710b1fbf105a654",
+    "Shared/C6_Verification/independent_checks/source_h_storage.py": "9ec663a3bed75b516d3380f55a08a7fbad3bb2b5cf6bb08d5c4e33e6c7045658",
+    "Shared/C6_Verification/independent_checks/summarize_independent.py": "287adfaa61bbe5cf4297845ea36de63de10301f9590e9c853e700994c78f03af",
+    "Shared/C6_Verification/independent_checks/native_tube_replay.py": "0eea201fea075f13cc92673fe97c6dd24e931a332c06257be29d40168fce35c5",
+    "Shared/C6_Verification/independent_checks/restart_replay.py": "2a862290769899ec7e2ff6be9b6b6dbdea9434e69e42d98ee7f52d3dd55b338b",
+    "Shared/C6_Verification/independent_checks/thermal_coupon_replay.py": "f447abb01405b31e98344b44951daded6143ac15b3fb1e19bb23da22a303a937",
+    "Shared/C6_Verification/independent_checks/new_case_replay.py": "e87a70dabcd0accac6bd5ebfdbf594628320b5624a95436d0e0049b3a086a1cd",
+    "Shared/C6_Verification/independent_checks/source_matched_energy.py": "b19e0489194278690b4cb22efd8e9c7878e4fc4e7b637e8c3dbd4ac731568dbb"
+  },
+  "four_status_policy": "String status axes only; bool/numeric residuals not counted as PASS nodes",
+  "experimental_limit": "No shared-model comparison, analytic solution, geometry viewer or reviewer agreement is experimental engine validation."
+}

@@ -1,0 +1,15 @@
+{
+  "schema": "C6-independent-restart-contract-v1",
+  "frozen_before_restart_raw_inspection": true,
+  "source_contracts": ["Valveless/C6_Verification/qoi_contracts/native_refinement_restart_v1.json", "Valveless/C6_Verification/qoi_contracts/restart_phi_addendum_v1.json"],
+  "case": "continuous tube_simplewave_n100 versus tube_simplewave_n100_restart, same dt2e-6, final4e-4, 200 versus100+100 accepted steps",
+  "required": "Exact same mesh/index/frame/field units; actual checkpoint oldTime field files and complete segment logs; no double counting the shared split endpoint",
+  "scales": {"p_Pa": 1.0, "U_m_s": "1/(rho0*c0)", "rho_kg_m3": "1/c0^2", "T_K": "T0*(gamma-1)/(gamma*p0)", "phi_kg_s": "actual inlet area * 1Pa/c0"},
+  "maximum_normalized_difference": 1e-6,
+  "absolute_floors": {"p_Pa": 1e-9, "U_m_s": 1e-12, "rho_kg_m3": 1e-12, "T_K": 1e-9, "phi_kg_s": 1e-15},
+  "rule": "Each field max absolute difference <= max(1e-6*nonzero physical scale, declared absolute floor); all cells, vector components and saved explicit phi boundary patches with identical indices. Missing cyclic phi values are MISSING_INPUT/INSUFFICIENT, never synthesized from owner values",
+  "budget": "Compare direct h-storage G_h at final time, |difference|/same independent analytic A0 <=1%. Compare cumulative mass/storage source aggregates and oldTime provenance; insufficient cumulative state evidence blocks long continuation claim",
+  "coverage": "Restart split is exactly100+100; verify final time and logs. Restart success applies only to this stationary inviscid native fixture; no FSI/rollback/engine restart transfer",
+  "independence": "Own ASCII parser, mesh integration and direct h-storage; no producer/checker imports",
+  "four_statuses": {"model_applicability": "APPLICABLE", "experimental_validation": "NOT_APPLICABLE"}
+}

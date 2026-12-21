@@ -1,0 +1,14 @@
+{
+  "schema": "C6-independent-turbo-native-failure-contract-v1",
+  "frozen_before_independent_saved-field_calculation": true,
+  "prior_disclosure": "Historical failures and producer results were disclosed. The exact new solver log has already been inspected for a negative-temperature fatal. Positivity and target-time requirements follow existing user/CHECK_CONTRACTS physical-state gates, not observed residual values.",
+  "scope": "Selected original baseline100x10 stationary S2-S3 cold wedge, one exact input reproduction plus deltaT/2 and outer4 numerical changes only",
+  "identity": "Hash every source0/constant/system/case_metadata file against actual restored C5 input and original raw manifest; exact must differ in zero inputs, dt_half only controlDict deltaT, outer4 only fvSolution nOuterCorrectors. Validate other bytes unchanged and actual effective dictionaries; source metadata is not effective retry state.",
+  "parser": "Independent existing raw_field_replay ASCII mesh/field parser, no producer imports; parse every saved p/T/rho/U internal array and explicit available boundary values separately. Recompute mesh volume via cell-local polyhedra. Missing initial rho is not a saved field and is not silently reconstructed here.",
+  "physical_state": "Require finite p/rho/T and strictly positive absolute scalar values for saved fields and positive mesh cell volumes. U must be finite. Negative thermo-iteration fatal reported in unsaved state is separate from positive prior saved output.",
+  "execution": "Compare actual native full log hash, last Time marker, completed ExecutionTime markers, native returncode and planned endTime. A nonzero negative-temperature abort before planned endTime is execution FAILED and numerical FAIL even if all previous saved fields remain positive; exact failure reproduction is not numerical PASS.",
+  "causality": "Record fatal T0, time and last completed/saved states without asserting unavailable spatial location, exact first invalid full field, or unique physical/root cause. Time/outer changes are two bounded hypotheses only; no clipping or tolerance relaxation.",
+  "normalization": "No relative numerical error acceptance invented; dimensional minima, native times and fatal values retained. Positive finite physical state and completion are necessary gates, not actual-engine validation.",
+  "four_statuses": {"model_applicability": "CONDITIONAL", "experimental_validation": "NOT_AVAILABLE"},
+  "limits": "No actual rotating compressor, supported production CFD, combustion, complete boundary budget, mesh independence, GCI, convergence or proof all possible designs impossible. Read-only streaming, no new solver job."
+}

@@ -1,0 +1,2833 @@
+{
+  "generated_at_utc": "2026-10-23T16:38:51.583528+00:00",
+  "baseline_commit": "4074f119b0a5ab248ac49bd7eab3a0234c9f9a41",
+  "schema": "c6.status.v1",
+  "nodes": [
+    {
+      "run_id": "C6_BASELINE",
+      "dependencies": [],
+      "execution": "COMPLETED",
+      "numerical": "PASS",
+      "model_applicability": "APPLICABLE",
+      "experimental_validation": "NOT_APPLICABLE",
+      "terminal_or_pause_reason": "HEAD and three parameter fingerprints match; historical targets remain inactive/null.",
+      "evidence_paths": [
+        "Shared/C6_Verification/BASELINE.json",
+        "Shared/C6_Verification/input_ledger.json"
+      ],
+      "input_hashes": {
+        "Shared/C6_Verification/BASELINE.json": "f6c6693fdbc4aafa4c483e4e8b4dbb6c1ff8d20d6433d82ca525a4aa1be90153",
+        "Shared/C6_Verification/input_ledger.json": "30b4b999702923aa582cdeb62556ea9d27a170d09479261164f7623097660a03"
+      },
+      "command": "git rev-parse HEAD; SHA256 of frozen parameter files",
+      "command_state": "RECORDED",
+      "expected_outputs": [
+        "Shared/C6_Verification/BASELINE.json",
+        "Shared/C6_Verification/input_ledger.json"
+      ],
+      "resource_deadline_s": null,
+      "numerical_gate": "Source contracts listed in qoi_contracts.json; no new thresholds from this index",
+      "model_validity_gate": "Scope and limitations in linked evidence; engine validation requires separate inputs"
+    },
+    {
+      "run_id": "C6_RESOURCES",
+      "dependencies": [
+        "C6_BASELINE"
+      ],
+      "execution": "COMPLETED",
+      "numerical": "PASS",
+      "model_applicability": "APPLICABLE",
+      "experimental_validation": "NOT_APPLICABLE",
+      "terminal_or_pause_reason": "Visible cgroup and disk admission measured; sampled control paths only, not fault-injection certification.",
+      "evidence_paths": [
+        "Shared/C6_Verification/resource_probe/initial.json",
+        "Shared/C6_Verification/resource_pilot/summary.json"
+      ],
+      "input_hashes": {
+        "Shared/C6_Verification/resource_probe/initial.json": "eb373eb8b977d41a757c095ae4b003aba6640ae90e2afbc1e171852e42ea2f2f",
+        "Shared/C6_Verification/resource_pilot/summary.json": "07c559ef862ea7119aa8d51c6b71ca865dd1f3f696eaf309eeb574e0c7180016"
+      },
+      "command": "python Shared/C6_Verification/tools/resource_probe.py",
+      "command_state": "RECORDED",
+      "expected_outputs": [
+        "Shared/C6_Verification/resource_probe/initial.json",
+        "Shared/C6_Verification/resource_pilot/summary.json"
+      ],
+      "resource_deadline_s": 180,
+      "numerical_gate": "Source contracts listed in qoi_contracts.json; no new thresholds from this index",
+      "model_validity_gate": "Scope and limitations in linked evidence; engine validation requires separate inputs"
+    },
+    {
+      "run_id": "C6_PRODUCTION_TOOL",
+      "dependencies": [
+        "C6_RESOURCES"
+      ],
+      "execution": "TOOL_BLOCKED",
+      "numerical": "NOT_ASSESSED",
+      "model_applicability": "UNDETERMINED",
+      "experimental_validation": "NOT_APPLICABLE",
+      "terminal_or_pause_reason": "v2512 catalogue accessed, attempted distribution request proxy403. No production install/build; other routes not disproven.",
+      "evidence_paths": [
+        "Shared/C6_Verification/tool_lock.json",
+        "Shared/C6_Verification/resource_probe/v2512_distribution_access.json"
+      ],
+      "input_hashes": {
+        "Shared/C6_Verification/tool_lock.json": "35cfe91e437a67428f0877fa418c536bcc5e3bdb5124d011c9cde814af31c340",
+        "Shared/C6_Verification/resource_probe/v2512_distribution_access.json": "30f8f5a324aff08212d8f3574ac13b70bf2c0bf81aeb30a9b889803ce8fd830d"
+      },
+      "command": null,
+      "command_state": "NOT_EXECUTED",
+      "expected_outputs": [
+        "Shared/C6_Verification/tool_lock.json",
+        "Shared/C6_Verification/resource_probe/v2512_distribution_access.json"
+      ],
+      "resource_deadline_s": null,
+      "numerical_gate": "Source contracts listed in qoi_contracts.json; no new thresholds from this index",
+      "model_validity_gate": "Scope and limitations in linked evidence; engine validation requires separate inputs"
+    },
+    {
+      "run_id": "C6_HISTORICAL_TOOL",
+      "dependencies": [
+        "C6_RESOURCES"
+      ],
+      "execution": "COMPLETED",
+      "numerical": "PASS",
+      "model_applicability": "CONDITIONAL",
+      "experimental_validation": "NOT_APPLICABLE",
+      "terminal_or_pause_reason": "Native v1912 patch200626 executed for historical reproduction and isolated mathematical fixtures only.",
+      "evidence_paths": [
+        "Shared/C6_Verification/tool_lock.json",
+        "Shared/C6_Verification/sources/OpenFOAM_v1912/source_manifest.json"
+      ],
+      "input_hashes": {
+        "Shared/C6_Verification/tool_lock.json": "35cfe91e437a67428f0877fa418c536bcc5e3bdb5124d011c9cde814af31c340",
+        "Shared/C6_Verification/sources/OpenFOAM_v1912/source_manifest.json": "bedd0e85b5b1fff84046bac98a4f7aa0953f3669d0ec0996a6cb335c9ed5145a"
+      },
+      "command": "source /workspace/work/turbojet_c3/02_cfd/tools/foam_env.sh; rhoPimpleFoam -help",
+      "command_state": "RECORDED",
+      "expected_outputs": [
+        "Shared/C6_Verification/tool_lock.json",
+        "Shared/C6_Verification/sources/OpenFOAM_v1912/source_manifest.json"
+      ],
+      "resource_deadline_s": null,
+      "numerical_gate": "Source contracts listed in qoi_contracts.json; no new thresholds from this index",
+      "model_validity_gate": "Scope and limitations in linked evidence; engine validation requires separate inputs"
+    },
+    {
+      "run_id": "C6_CONTRACTS",
+      "dependencies": [
+        "C6_BASELINE"
+      ],
+      "execution": "COMPLETED",
+      "numerical": "NOT_APPLICABLE",
+      "model_applicability": "APPLICABLE",
+      "experimental_validation": "NOT_APPLICABLE",
+      "terminal_or_pause_reason": "Postassembled index points to per-branch frozen contracts/addenda; this index is not a pre-execution timestamp.",
+      "evidence_paths": [
+        "Shared/C6_Verification/qoi_contracts.json",
+        "Shared/C6_Verification/predeclared_gates.json"
+      ],
+      "input_hashes": {
+        "Shared/C6_Verification/qoi_contracts.json": "2697fbf25535d53cd93d03e3ead3c388d3b5eee6d7b33554c1523cbd371d1b45",
+        "Shared/C6_Verification/predeclared_gates.json": "65da38f883b69f5ad03477af7d00181bc2ea18451adc7dcfbafc5da382dcbfb6"
+      },
+      "command": "python Shared/C6_Verification/tools/build_common_ledgers.py",
+      "command_state": "RECORDED",
+      "expected_outputs": [
+        "Shared/C6_Verification/qoi_contracts.json",
+        "Shared/C6_Verification/predeclared_gates.json"
+      ],
+      "resource_deadline_s": null,
+      "numerical_gate": "Source contracts listed in qoi_contracts.json; no new thresholds from this index",
+      "model_validity_gate": "Scope and limitations in linked evidence; engine validation requires separate inputs"
+    },
+    {
+      "run_id": "C6_GEOMETRY_Turbojet_actual_candidate_geometry_audit",
+      "dependencies": [
+        "C6_BASELINE",
+        "C6_CONTRACTS"
+      ],
+      "execution": "COMPLETED",
+      "numerical": "INSUFFICIENT",
+      "model_applicability": "CONDITIONAL",
+      "experimental_validation": "NOT_AVAILABLE",
+      "terminal_or_pause_reason": "Candidate exported oriented-triangle correspondence and readback incidence only; not physical solids/engine readiness",
+      "evidence_paths": [
+        "Turbojet/C6_Verification/geometry/mesh_readiness.json",
+        "Turbojet/C6_Verification/geometry/REPORT_KO.md"
+      ],
+      "input_hashes": {
+        "Turbojet/C6_Verification/geometry/mesh_readiness.json": "6203c1dddace6a7b69a2ad0d71b38ffc49e326a66457832014157bb9c1e4d4d9",
+        "Turbojet/C6_Verification/geometry/REPORT_KO.md": "22669caeb86de1c469fd648b75186719f591d52cc33b562f2722f8d3e050e817"
+      },
+      "command": "See geometry/run_fresh_blender.py and root resource_pilot/jobs manifests",
+      "command_state": "RECORDED",
+      "expected_outputs": [
+        "Turbojet/C6_Verification/geometry/mesh_readiness.json",
+        "Turbojet/C6_Verification/geometry/REPORT_KO.md"
+      ],
+      "resource_deadline_s": 300,
+      "numerical_gate": "Source contracts listed in qoi_contracts.json; no new thresholds from this index",
+      "model_validity_gate": "Scope and limitations in linked evidence; engine validation requires separate inputs"
+    },
+    {
+      "run_id": "C6_GEOMETRY_Turbojet_actual_3D_CFD_mesh",
+      "dependencies": [
+        "C6_BASELINE",
+        "C6_CONTRACTS"
+      ],
+      "execution": "TOOL_BLOCKED",
+      "numerical": "NOT_ASSESSED",
+      "model_applicability": "UNDETERMINED",
+      "experimental_validation": "NOT_AVAILABLE",
+      "terminal_or_pause_reason": "Original fluid/metal coordinate-degenerate triangles, nonmanifold coordinate incidence and classified crossings must be diagnosed without healing away features; Independent complete fluid-metal complement/overlap/pocket/leak verification not performed; input geometry is supplied; Complete source-face boundary/material partition not yet computed and verified; target-domain BC mapping not prepared; Native mesher/checkMesh execution for these specific actual CAD domains not performed; no actual target mesh/startup pilot; No positive-cell/skewness/nonorthogonality/layer/y+ readback exists for these actual domains",
+      "evidence_paths": [
+        "Turbojet/C6_Verification/geometry/mesh_readiness.json",
+        "Turbojet/C6_Verification/geometry/REPORT_KO.md"
+      ],
+      "input_hashes": {
+        "Turbojet/C6_Verification/geometry/mesh_readiness.json": "6203c1dddace6a7b69a2ad0d71b38ffc49e326a66457832014157bb9c1e4d4d9",
+        "Turbojet/C6_Verification/geometry/REPORT_KO.md": "22669caeb86de1c469fd648b75186719f591d52cc33b562f2722f8d3e050e817"
+      },
+      "command": null,
+      "command_state": "NOT_EXECUTED",
+      "expected_outputs": [
+        "Turbojet/C6_Verification/geometry/mesh_readiness.json",
+        "Turbojet/C6_Verification/geometry/REPORT_KO.md"
+      ],
+      "resource_deadline_s": 300,
+      "numerical_gate": "Source contracts listed in qoi_contracts.json; no new thresholds from this index",
+      "model_validity_gate": "Scope and limitations in linked evidence; engine validation requires separate inputs"
+    },
+    {
+      "run_id": "C6_GEOMETRY_Turbojet_actual_native_FE",
+      "dependencies": [
+        "C6_BASELINE",
+        "C6_CONTRACTS"
+      ],
+      "execution": "MISSING_INPUT",
+      "numerical": "NOT_ASSESSED",
+      "model_applicability": "UNDETERMINED",
+      "experimental_validation": "NOT_AVAILABLE",
+      "terminal_or_pause_reason": "Turbojet: actual hardware material/temperature-dependent properties, support/clamp/contact conditions and validated mechanical/thermal loads are missing. Synthetic thermal coupons do not supply those inputs. No actual hardware FE was executed; no measured resource denial is claimed.",
+      "evidence_paths": [
+        "Turbojet/C6_Verification/geometry/mesh_readiness.json",
+        "Turbojet/C6_Verification/geometry/REPORT_KO.md",
+        "Turbojet/C6_Verification/geometry/structure/material_support_load_ledger.json"
+      ],
+      "input_hashes": {
+        "Turbojet/C6_Verification/geometry/mesh_readiness.json": "6203c1dddace6a7b69a2ad0d71b38ffc49e326a66457832014157bb9c1e4d4d9",
+        "Turbojet/C6_Verification/geometry/REPORT_KO.md": "22669caeb86de1c469fd648b75186719f591d52cc33b562f2722f8d3e050e817",
+        "Turbojet/C6_Verification/geometry/structure/material_support_load_ledger.json": "f5007b84440999c478f84657155a672ebdd3a1c8f93c2c526441ec8f6ff56f51"
+      },
+      "command": null,
+      "command_state": "NOT_EXECUTED",
+      "expected_outputs": [
+        "Turbojet/C6_Verification/geometry/mesh_readiness.json",
+        "Turbojet/C6_Verification/geometry/REPORT_KO.md",
+        "Turbojet/C6_Verification/geometry/structure/material_support_load_ledger.json"
+      ],
+      "resource_deadline_s": 300,
+      "numerical_gate": "Source contracts listed in qoi_contracts.json; no new thresholds from this index",
+      "model_validity_gate": "Scope and limitations in linked evidence; engine validation requires separate inputs"
+    },
+    {
+      "run_id": "C6_GEOMETRY_Turbojet_complete_gas_metal_partition",
+      "dependencies": [
+        "C6_BASELINE",
+        "C6_CONTRACTS"
+      ],
+      "execution": "COMPLETED",
+      "numerical": "INSUFFICIENT",
+      "model_applicability": "CONDITIONAL",
+      "experimental_validation": "NOT_AVAILABLE",
+      "terminal_or_pause_reason": "Bounded audit completed and its findings/coverage recorded. Full volumetric/complement and all-face semantic partition proof remains unestablished; no resource-cap exhaustion or admission denial is claimed.",
+      "evidence_paths": [
+        "Turbojet/C6_Verification/geometry/mesh_readiness.json",
+        "Turbojet/C6_Verification/geometry/REPORT_KO.md"
+      ],
+      "input_hashes": {
+        "Turbojet/C6_Verification/geometry/mesh_readiness.json": "6203c1dddace6a7b69a2ad0d71b38ffc49e326a66457832014157bb9c1e4d4d9",
+        "Turbojet/C6_Verification/geometry/REPORT_KO.md": "22669caeb86de1c469fd648b75186719f591d52cc33b562f2722f8d3e050e817"
+      },
+      "command": "See geometry/run_fresh_blender.py and root resource_pilot/jobs manifests",
+      "command_state": "RECORDED",
+      "expected_outputs": [
+        "Turbojet/C6_Verification/geometry/mesh_readiness.json",
+        "Turbojet/C6_Verification/geometry/REPORT_KO.md"
+      ],
+      "resource_deadline_s": 300,
+      "numerical_gate": "Source contracts listed in qoi_contracts.json; no new thresholds from this index",
+      "model_validity_gate": "Scope and limitations in linked evidence; engine validation requires separate inputs"
+    },
+    {
+      "run_id": "C6_GEOMETRY_Turbojet_completed_fluid_domain_audit",
+      "dependencies": [
+        "C6_BASELINE",
+        "C6_CONTRACTS"
+      ],
+      "execution": "COMPLETED",
+      "numerical": "INSUFFICIENT",
+      "model_applicability": "CONDITIONAL",
+      "experimental_validation": "NOT_AVAILABLE",
+      "terminal_or_pause_reason": "Exact complete volume/complement/solid-overlap, unresolved contact intent, source-face semantic partition and actual target mesh quality are unfinished verification, separate from absent hardware material/load inputs.",
+      "evidence_paths": [
+        "Turbojet/C6_Verification/geometry/mesh_readiness.json",
+        "Turbojet/C6_Verification/geometry/REPORT_KO.md"
+      ],
+      "input_hashes": {
+        "Turbojet/C6_Verification/geometry/mesh_readiness.json": "6203c1dddace6a7b69a2ad0d71b38ffc49e326a66457832014157bb9c1e4d4d9",
+        "Turbojet/C6_Verification/geometry/REPORT_KO.md": "22669caeb86de1c469fd648b75186719f591d52cc33b562f2722f8d3e050e817"
+      },
+      "command": "See geometry/run_fresh_blender.py and root resource_pilot/jobs manifests",
+      "command_state": "RECORDED",
+      "expected_outputs": [
+        "Turbojet/C6_Verification/geometry/mesh_readiness.json",
+        "Turbojet/C6_Verification/geometry/REPORT_KO.md"
+      ],
+      "resource_deadline_s": 300,
+      "numerical_gate": "Source contracts listed in qoi_contracts.json; no new thresholds from this index",
+      "model_validity_gate": "Scope and limitations in linked evidence; engine validation requires separate inputs"
+    },
+    {
+      "run_id": "C6_T_IDENTITY",
+      "dependencies": [
+        "C6_BASELINE",
+        "C6_CONTRACTS"
+      ],
+      "input_hashes": {
+        "Turbojet/C6_Verification/qoi_contracts.json": "ca67fd66d7365b7c8ae471f73eededb9db831f795537214d46c87aac0265ff55",
+        "Turbojet/C6_Verification/input_ledger.json": "9d4702e9d363be4bb6a2c73b348bf513ae0e8e304258271fb9f28bef436b81bd"
+      },
+      "command": "git rev-parse HEAD; read-only SHA256 audit",
+      "expected_outputs": [
+        "Turbojet/C6_Verification/input_ledger.json",
+        "Turbojet/C6_Verification/postprocess/input_preservation.json"
+      ],
+      "resource_deadline_s": 180,
+      "execution": "COMPLETED",
+      "numerical": "PASS",
+      "model_applicability": "APPLICABLE",
+      "experimental_validation": "NOT_APPLICABLE",
+      "evidence_paths": [
+        "Turbojet/C6_Verification/input_ledger.json",
+        "Turbojet/C6_Verification/postprocess/input_preservation.json"
+      ],
+      "terminal_or_pause_reason": "Specified baseline and frozen input fingerprint match; source files preserved.",
+      "typed_blocker": null,
+      "dependency_evidence": {},
+      "engine": "Turbojet",
+      "source_status_table": "Turbojet/C6_Verification/completion_manifest.json",
+      "source_status_table_sha256": "f483427277cc7e3b919d989ccd8e1a8ec5d2696dbb4a790718c6825968b9f817",
+      "source_dependencies": []
+    },
+    {
+      "run_id": "C6_T_RAW_FORENSIC",
+      "dependencies": [
+        "C6_T_IDENTITY"
+      ],
+      "input_hashes": {
+        "Turbojet/C6_Verification/qoi_contracts.json": "ca67fd66d7365b7c8ae471f73eededb9db831f795537214d46c87aac0265ff55",
+        "Turbojet/C6_Verification/input_ledger.json": "9d4702e9d363be4bb6a2c73b348bf513ae0e8e304258271fb9f28bef436b81bd"
+      },
+      "command": "env OMP_NUM_THREADS=1 OPENBLAS_NUM_THREADS=1 MKL_NUM_THREADS=1 python Turbojet/C6_Verification/reproduce/forensic_negative_T.py",
+      "expected_outputs": [
+        "Turbojet/C6_Verification/postprocess/raw_source_hash_checks.json",
+        "Turbojet/C6_Verification/postprocess/negative_T_forensics.json"
+      ],
+      "resource_deadline_s": 180,
+      "execution": "COMPLETED",
+      "numerical": "FAIL",
+      "model_applicability": "CONDITIONAL",
+      "experimental_validation": "NOT_AVAILABLE",
+      "evidence_paths": [
+        "Turbojet/C6_Verification/postprocess/raw_source_hash_checks.json",
+        "Turbojet/C6_Verification/postprocess/negative_T_forensics.json"
+      ],
+      "terminal_or_pause_reason": "Historical negative-T failure and transient deterioration retained; initial negative field and exact offending cell not established.",
+      "typed_blocker": null,
+      "dependency_evidence": {},
+      "engine": "Turbojet",
+      "source_status_table": "Turbojet/C6_Verification/completion_manifest.json",
+      "source_status_table_sha256": "f483427277cc7e3b919d989ccd8e1a8ec5d2696dbb4a790718c6825968b9f817",
+      "source_dependencies": [
+        "C6_T_IDENTITY"
+      ]
+    },
+    {
+      "run_id": "C6_T_MATCH_EXACT",
+      "dependencies": [
+        "C6_T_IDENTITY"
+      ],
+      "input_hashes": {
+        "Turbojet/C6_Verification/qoi_contracts.json": "ca67fd66d7365b7c8ae471f73eededb9db831f795537214d46c87aac0265ff55",
+        "Turbojet/C6_Verification/input_ledger.json": "9d4702e9d363be4bb6a2c73b348bf513ae0e8e304258271fb9f28bef436b81bd"
+      },
+      "command": "env OMP_NUM_THREADS=1 OPENBLAS_NUM_THREADS=1 MKL_NUM_THREADS=1 timeout 180s python Turbojet/C5_Integrated_Core/02_system/integrated_solver.py --parameters Turbojet/C5_Integrated_Core/shared/parameters.json --out Turbojet/C6_Verification/raw/matching",
+      "expected_outputs": [
+        "Turbojet/C6_Verification/raw/matching/results.json",
+        "Turbojet/C6_Verification/postprocess/matching_replay_comparison.json",
+        "Turbojet/C6_Verification/logs/matching_execution.json"
+      ],
+      "resource_deadline_s": 180,
+      "execution": "COMPLETED",
+      "numerical": "PASS",
+      "model_applicability": "CONDITIONAL",
+      "experimental_validation": "NOT_AVAILABLE",
+      "evidence_paths": [
+        "Turbojet/C6_Verification/raw/matching/results.json",
+        "Turbojet/C6_Verification/postprocess/matching_replay_comparison.json",
+        "Turbojet/C6_Verification/logs/matching_execution.json"
+      ],
+      "terminal_or_pause_reason": "Exact numeric-block replay; original no-zero-shaft domain outcome retained, no measured maps.",
+      "typed_blocker": null,
+      "dependency_evidence": {},
+      "engine": "Turbojet",
+      "source_status_table": "Turbojet/C6_Verification/completion_manifest.json",
+      "source_status_table_sha256": "f483427277cc7e3b919d989ccd8e1a8ec5d2696dbb4a790718c6825968b9f817",
+      "source_dependencies": [
+        "C6_T_IDENTITY"
+      ]
+    },
+    {
+      "run_id": "C6_T_NOZZLE_ALGEBRA",
+      "dependencies": [
+        "C6_T_IDENTITY"
+      ],
+      "input_hashes": {
+        "Turbojet/C6_Verification/qoi_contracts.json": "ca67fd66d7365b7c8ae471f73eededb9db831f795537214d46c87aac0265ff55",
+        "Turbojet/C6_Verification/input_ledger.json": "9d4702e9d363be4bb6a2c73b348bf513ae0e8e304258271fb9f28bef436b81bd"
+      },
+      "command": "env OMP_NUM_THREADS=1 OPENBLAS_NUM_THREADS=1 MKL_NUM_THREADS=1 python Turbojet/C5_Integrated_Core/02_system/verify_equations.py --out Turbojet/C6_Verification/postprocess/nozzle_algebra_check.json",
+      "expected_outputs": [
+        "Turbojet/C6_Verification/postprocess/nozzle_algebra_check.json"
+      ],
+      "resource_deadline_s": 180,
+      "execution": "COMPLETED",
+      "numerical": "PASS",
+      "model_applicability": "APPLICABLE",
+      "experimental_validation": "NOT_APPLICABLE",
+      "evidence_paths": [
+        "Turbojet/C6_Verification/postprocess/nozzle_algebra_check.json"
+      ],
+      "terminal_or_pause_reason": "Original predeclared1e-12 analytic algebra/branch checks passed; not CFD or engine validation.",
+      "typed_blocker": null,
+      "dependency_evidence": {},
+      "engine": "Turbojet",
+      "source_status_table": "Turbojet/C6_Verification/completion_manifest.json",
+      "source_status_table_sha256": "f483427277cc7e3b919d989ccd8e1a8ec5d2696dbb4a790718c6825968b9f817",
+      "source_dependencies": [
+        "C6_T_IDENTITY"
+      ]
+    },
+    {
+      "run_id": "C6_T_ROOT_COORDINATES",
+      "dependencies": [
+        "C6_T_MATCH_EXACT"
+      ],
+      "input_hashes": {
+        "Turbojet/C6_Verification/qoi_contracts.json": "ca67fd66d7365b7c8ae471f73eededb9db831f795537214d46c87aac0265ff55",
+        "Turbojet/C6_Verification/input_ledger.json": "9d4702e9d363be4bb6a2c73b348bf513ae0e8e304258271fb9f28bef436b81bd"
+      },
+      "command": "env OMP_NUM_THREADS=1 OPENBLAS_NUM_THREADS=1 MKL_NUM_THREADS=1 python Turbojet/C6_Verification/reproduce/root_diagnostics.py",
+      "expected_outputs": [
+        "Turbojet/C6_Verification/postprocess/root_diagnostics.json",
+        "Turbojet/C6_Verification/root_diagnostic_contract.json"
+      ],
+      "resource_deadline_s": 180,
+      "execution": "COMPLETED",
+      "numerical": "FAIL",
+      "model_applicability": "CONDITIONAL",
+      "experimental_validation": "NOT_AVAILABLE",
+      "evidence_paths": [
+        "Turbojet/C6_Verification/postprocess/root_diagnostics.json",
+        "Turbojet/C6_Verification/root_diagnostic_contract.json"
+      ],
+      "terminal_or_pause_reason": "Historical13/27 strict coordinate FAIL persists; local one-cluster nonsingular conditioning and JSON roundtrip distinguish stopping error from serialization; global uniqueness not proven.",
+      "typed_blocker": null,
+      "dependency_evidence": {},
+      "engine": "Turbojet",
+      "source_status_table": "Turbojet/C6_Verification/completion_manifest.json",
+      "source_status_table_sha256": "f483427277cc7e3b919d989ccd8e1a8ec5d2696dbb4a790718c6825968b9f817",
+      "source_dependencies": [
+        "C6_T_MATCH_EXACT"
+      ]
+    },
+    {
+      "run_id": "C6_T_S3_S4",
+      "dependencies": [
+        "C6_T_MATCH_EXACT"
+      ],
+      "input_hashes": {
+        "Turbojet/C6_Verification/qoi_contracts.json": "ca67fd66d7365b7c8ae471f73eededb9db831f795537214d46c87aac0265ff55",
+        "Turbojet/C6_Verification/input_ledger.json": "9d4702e9d363be4bb6a2c73b348bf513ae0e8e304258271fb9f28bef436b81bd"
+      },
+      "command": "env OMP_NUM_THREADS=1 OPENBLAS_NUM_THREADS=1 MKL_NUM_THREADS=1 python Turbojet/C6_Verification/reproduce/feed_diagnostics.py",
+      "expected_outputs": [
+        "Turbojet/C6_Verification/postprocess/S3_to_S4_feed_diagnostics.json",
+        "Turbojet/C6_Verification/raw/matching/common_interface_state_packet.json"
+      ],
+      "resource_deadline_s": 180,
+      "execution": "COMPLETED",
+      "numerical": "INSUFFICIENT",
+      "model_applicability": "CONDITIONAL",
+      "experimental_validation": "NOT_AVAILABLE",
+      "evidence_paths": [
+        "Turbojet/C6_Verification/postprocess/S3_to_S4_feed_diagnostics.json",
+        "Turbojet/C6_Verification/raw/matching/common_interface_state_packet.json"
+      ],
+      "terminal_or_pause_reason": "Actual saved S3 static/swirl exposed. No validated recovery, local distribution, angular-momentum or wall-torque closure; no new operating point.",
+      "typed_blocker": null,
+      "dependency_evidence": {},
+      "engine": "Turbojet",
+      "source_status_table": "Turbojet/C6_Verification/completion_manifest.json",
+      "source_status_table_sha256": "f483427277cc7e3b919d989ccd8e1a8ec5d2696dbb4a790718c6825968b9f817",
+      "source_dependencies": [
+        "C6_T_MATCH_EXACT"
+      ]
+    },
+    {
+      "run_id": "C6_T_NEGT_EXACT",
+      "dependencies": [
+        "C6_T_RAW_FORENSIC",
+        "C6_T_NOZZLE_ALGEBRA"
+      ],
+      "input_hashes": {
+        "Turbojet/C6_Verification/qoi_contracts.json": "ca67fd66d7365b7c8ae471f73eededb9db831f795537214d46c87aac0265ff55",
+        "Turbojet/C6_Verification/input_ledger.json": "9d4702e9d363be4bb6a2c73b348bf513ae0e8e304258271fb9f28bef436b81bd"
+      },
+      "command": "Root queue: python Shared/C6_Verification/tools/run_job.py ... -- bash Turbojet/C6_Verification/reproduce/run_selected_case.sh Turbojet/C6_Verification/cases/C6_T_NEGT_EXACT",
+      "expected_outputs": [
+        "Turbojet/C6_Verification/postprocess/reproduction_cases_manifest.json",
+        "Turbojet/C6_Verification/postprocess/retry_execution_summary.json",
+        "Shared/C6_Verification/resource_pilot/jobs/C6_T_NEGT_EXACT.json",
+        "Shared/C6_Verification/resource_pilot/jobs/C6_T_NEGT_EXACT_RUN1.json"
+      ],
+      "resource_deadline_s": 1800,
+      "execution": "FAILED",
+      "numerical": "FAIL",
+      "model_applicability": "CONDITIONAL",
+      "experimental_validation": "NOT_AVAILABLE",
+      "evidence_paths": [
+        "Turbojet/C6_Verification/postprocess/reproduction_cases_manifest.json",
+        "Turbojet/C6_Verification/postprocess/retry_execution_summary.json",
+        "Shared/C6_Verification/resource_pilot/jobs/C6_T_NEGT_EXACT.json",
+        "Shared/C6_Verification/resource_pilot/jobs/C6_T_NEGT_EXACT_RUN1.json"
+      ],
+      "terminal_or_pause_reason": "Solver fatal is numerical failure. Exit0 alone or later failure would not qualify steady pressure recovery/conservation/GCI.",
+      "typed_blocker": null,
+      "dependency_evidence": {},
+      "engine": "Turbojet",
+      "source_status_table": "Turbojet/C6_Verification/completion_manifest.json",
+      "source_status_table_sha256": "f483427277cc7e3b919d989ccd8e1a8ec5d2696dbb4a790718c6825968b9f817",
+      "source_dependencies": [
+        "C6_T_RAW_FORENSIC",
+        "C6_T_NOZZLE_ALGEBRA"
+      ]
+    },
+    {
+      "run_id": "C6_T_NEGT_DT_HALF",
+      "dependencies": [
+        "C6_T_RAW_FORENSIC",
+        "C6_T_NOZZLE_ALGEBRA",
+        "C6_T_NEGT_EXACT"
+      ],
+      "input_hashes": {
+        "Turbojet/C6_Verification/qoi_contracts.json": "ca67fd66d7365b7c8ae471f73eededb9db831f795537214d46c87aac0265ff55",
+        "Turbojet/C6_Verification/input_ledger.json": "9d4702e9d363be4bb6a2c73b348bf513ae0e8e304258271fb9f28bef436b81bd"
+      },
+      "command": "Root queue: python Shared/C6_Verification/tools/run_job.py ... -- bash Turbojet/C6_Verification/reproduce/run_selected_case.sh Turbojet/C6_Verification/cases/C6_T_NEGT_DT_HALF",
+      "expected_outputs": [
+        "Turbojet/C6_Verification/postprocess/reproduction_cases_manifest.json",
+        "Turbojet/C6_Verification/postprocess/retry_execution_summary.json",
+        "Shared/C6_Verification/resource_pilot/jobs/C6_T_NEGT_DT_HALF.json"
+      ],
+      "resource_deadline_s": 1800,
+      "execution": "FAILED",
+      "numerical": "FAIL",
+      "model_applicability": "CONDITIONAL",
+      "experimental_validation": "NOT_AVAILABLE",
+      "evidence_paths": [
+        "Turbojet/C6_Verification/postprocess/reproduction_cases_manifest.json",
+        "Turbojet/C6_Verification/postprocess/retry_execution_summary.json",
+        "Shared/C6_Verification/resource_pilot/jobs/C6_T_NEGT_DT_HALF.json"
+      ],
+      "terminal_or_pause_reason": "Solver fatal is numerical failure. Exit0 alone or later failure would not qualify steady pressure recovery/conservation/GCI.",
+      "typed_blocker": null,
+      "dependency_evidence": {},
+      "engine": "Turbojet",
+      "source_status_table": "Turbojet/C6_Verification/completion_manifest.json",
+      "source_status_table_sha256": "f483427277cc7e3b919d989ccd8e1a8ec5d2696dbb4a790718c6825968b9f817",
+      "source_dependencies": [
+        "C6_T_RAW_FORENSIC",
+        "C6_T_NOZZLE_ALGEBRA",
+        "C6_T_NEGT_EXACT"
+      ]
+    },
+    {
+      "run_id": "C6_T_NEGT_OUTER4",
+      "dependencies": [
+        "C6_T_RAW_FORENSIC",
+        "C6_T_NOZZLE_ALGEBRA",
+        "C6_T_NEGT_EXACT"
+      ],
+      "input_hashes": {
+        "Turbojet/C6_Verification/qoi_contracts.json": "ca67fd66d7365b7c8ae471f73eededb9db831f795537214d46c87aac0265ff55",
+        "Turbojet/C6_Verification/input_ledger.json": "9d4702e9d363be4bb6a2c73b348bf513ae0e8e304258271fb9f28bef436b81bd"
+      },
+      "command": "Root queue: python Shared/C6_Verification/tools/run_job.py ... -- bash Turbojet/C6_Verification/reproduce/run_selected_case.sh Turbojet/C6_Verification/cases/C6_T_NEGT_OUTER4",
+      "expected_outputs": [
+        "Turbojet/C6_Verification/postprocess/reproduction_cases_manifest.json",
+        "Turbojet/C6_Verification/postprocess/retry_execution_summary.json",
+        "Shared/C6_Verification/resource_pilot/jobs/C6_T_NEGT_OUTER4.json"
+      ],
+      "resource_deadline_s": 1800,
+      "execution": "FAILED",
+      "numerical": "FAIL",
+      "model_applicability": "CONDITIONAL",
+      "experimental_validation": "NOT_AVAILABLE",
+      "evidence_paths": [
+        "Turbojet/C6_Verification/postprocess/reproduction_cases_manifest.json",
+        "Turbojet/C6_Verification/postprocess/retry_execution_summary.json",
+        "Shared/C6_Verification/resource_pilot/jobs/C6_T_NEGT_OUTER4.json"
+      ],
+      "terminal_or_pause_reason": "Solver fatal is numerical failure. Exit0 alone or later failure would not qualify steady pressure recovery/conservation/GCI.",
+      "typed_blocker": null,
+      "dependency_evidence": {},
+      "engine": "Turbojet",
+      "source_status_table": "Turbojet/C6_Verification/completion_manifest.json",
+      "source_status_table_sha256": "f483427277cc7e3b919d989ccd8e1a8ec5d2696dbb4a790718c6825968b9f817",
+      "source_dependencies": [
+        "C6_T_RAW_FORENSIC",
+        "C6_T_NOZZLE_ALGEBRA",
+        "C6_T_NEGT_EXACT"
+      ]
+    },
+    {
+      "run_id": "C6_T_CFD_REFINEMENT",
+      "dependencies": [
+        "C6_T_NEGT_EXACT",
+        "C6_T_NEGT_DT_HALF",
+        "C6_T_NEGT_OUTER4"
+      ],
+      "input_hashes": {
+        "Turbojet/C6_Verification/qoi_contracts.json": "ca67fd66d7365b7c8ae471f73eededb9db831f795537214d46c87aac0265ff55",
+        "Turbojet/C6_Verification/input_ledger.json": "9d4702e9d363be4bb6a2c73b348bf513ae0e8e304258271fb9f28bef436b81bd"
+      },
+      "command": "Read-only eligibility audit of existing failed solutions; no solver or GCI/Richardson estimate is executed.",
+      "expected_outputs": [
+        "Turbojet/C6_Verification/postprocess/GCI_eligibility.json",
+        "Turbojet/C6_Verification/postprocess/retry_execution_summary.json",
+        "Turbojet/C6_Verification/historical_gates.json"
+      ],
+      "resource_deadline_s": 180,
+      "execution": "COMPLETED",
+      "numerical": "INSUFFICIENT",
+      "model_applicability": "CONDITIONAL",
+      "experimental_validation": "NOT_AVAILABLE",
+      "evidence_paths": [
+        "Turbojet/C6_Verification/postprocess/GCI_eligibility.json",
+        "Turbojet/C6_Verification/postprocess/retry_execution_summary.json",
+        "Turbojet/C6_Verification/historical_gates.json"
+      ],
+      "terminal_or_pause_reason": "Eligibility audit completed: GCI_INELIGIBLE because generated positive/conservative, iterative/time-qualified and systematic-grid prerequisites are not established.",
+      "typed_blocker": {
+        "type": "FAILED_GENERATED_NUMERICAL_PREREQUISITES",
+        "blocked_action": "GCI/Richardson estimate and a new qualified systematic-grid refinement campaign",
+        "missing_generated_artifacts": [
+          "Accepted finite-positive conservative cold solution",
+          "Separated iterative and temporal error qualification",
+          "At least3 valid systematic spatial levels with eligible observed order"
+        ],
+        "hardware_or_user_geometry_missing": false,
+        "resource_admission_denied": false,
+        "budget_exhaustion_claimed": false,
+        "owner": "analysis team; generated numerical prerequisites, not user hardware input"
+      },
+      "dependency_evidence": {
+        "C6_T_NEGT_EXACT": "postprocess/retry_execution_summary.json",
+        "C6_T_NEGT_DT_HALF": "postprocess/retry_execution_summary.json",
+        "C6_T_NEGT_OUTER4": "postprocess/retry_execution_summary.json"
+      },
+      "engine": "Turbojet",
+      "source_status_table": "Turbojet/C6_Verification/completion_manifest.json",
+      "source_status_table_sha256": "f483427277cc7e3b919d989ccd8e1a8ec5d2696dbb4a790718c6825968b9f817",
+      "source_dependencies": [
+        "C6_T_NEGT_EXACT",
+        "C6_T_NEGT_DT_HALF",
+        "C6_T_NEGT_OUTER4"
+      ]
+    },
+    {
+      "run_id": "C6_T_ROTATING_TARGET",
+      "dependencies": [
+        "C6_T_S3_S4",
+        "C6_PRODUCTION_TOOL"
+      ],
+      "input_hashes": {
+        "Turbojet/C6_Verification/qoi_contracts.json": "ca67fd66d7365b7c8ae471f73eededb9db831f795537214d46c87aac0265ff55",
+        "Turbojet/C6_Verification/input_ledger.json": "9d4702e9d363be4bb6a2c73b348bf513ae0e8e304258271fb9f28bef436b81bd"
+      },
+      "command": "Not executed: require actual map/load/interface periodicity and geometry audit; sliding target additionally requires GCL_ALE_VERIFY.",
+      "expected_outputs": [
+        "Turbojet/C6_Verification/MISSING_INPUT_KO.md",
+        "Turbojet/C6_Verification/geometry"
+      ],
+      "resource_deadline_s": 1800,
+      "execution": "MISSING_INPUT",
+      "numerical": "NOT_ASSESSED",
+      "model_applicability": "UNDETERMINED",
+      "experimental_validation": "NOT_AVAILABLE",
+      "evidence_paths": [
+        "Turbojet/C6_Verification/MISSING_INPUT_KO.md",
+        "Turbojet/C6_Verification/geometry"
+      ],
+      "terminal_or_pause_reason": "Actual measured maps/load/NGV/seal data are absent; supplied CAD is not missing. A separate unprepared production/mesh pipeline also remains; stationary wedge is not rotor CFD.",
+      "typed_blocker": {
+        "type": "MISSING_HARDWARE_AND_MODEL_DATA",
+        "missing_data": [
+          "Actual compressor/turbine maps",
+          "NGV/seal/support/load data"
+        ],
+        "secondary_generated_prerequisites": [
+          "Verified actual-domain interface/periodicity and mesh/deck pipeline"
+        ],
+        "additional_dependency_if_sliding": "C6_T_GCL_ALE_VERIFY",
+        "input_geometry_missing": false,
+        "resource_admission_denied": false,
+        "budget_exhaustion_claimed": false
+      },
+      "dependency_evidence": {
+        "C6_T_S3_S4": "postprocess/S3_to_S4_feed_diagnostics.json",
+        "C6_PRODUCTION_TOOL": "Shared/C6_Verification/tool_lock.json"
+      },
+      "engine": "Turbojet",
+      "source_status_table": "Turbojet/C6_Verification/completion_manifest.json",
+      "source_status_table_sha256": "f483427277cc7e3b919d989ccd8e1a8ec5d2696dbb4a790718c6825968b9f817",
+      "source_dependencies": [
+        "C6_T_S3_S4",
+        "C6_PRODUCTION_TOOL"
+      ]
+    },
+    {
+      "run_id": "C6_T_HOT_TARGET",
+      "dependencies": [
+        "C6_T_MATCH_EXACT",
+        "C6_T_S3_S4",
+        "C6_PRODUCTION_TOOL"
+      ],
+      "input_hashes": {
+        "Turbojet/C6_Verification/qoi_contracts.json": "ca67fd66d7365b7c8ae471f73eededb9db831f795537214d46c87aac0265ff55",
+        "Turbojet/C6_Verification/input_ledger.json": "9d4702e9d363be4bb6a2c73b348bf513ae0e8e304258271fb9f28bef436b81bd"
+      },
+      "command": "Not executed: require actual fuel/injector/mechanism validity/heat/material/flow boundaries.",
+      "expected_outputs": [
+        "Turbojet/C6_Verification/MISSING_INPUT_KO.md"
+      ],
+      "resource_deadline_s": 1800,
+      "execution": "MISSING_INPUT",
+      "numerical": "NOT_ASSESSED",
+      "model_applicability": "UNDETERMINED",
+      "experimental_validation": "NOT_AVAILABLE",
+      "evidence_paths": [
+        "Turbojet/C6_Verification/MISSING_INPUT_KO.md"
+      ],
+      "terminal_or_pause_reason": "Missing actual fuel/atomization/flame/metal heat input, no premixed-gas replacement or life claim.",
+      "typed_blocker": {
+        "type": "MISSING_HARDWARE_AND_MODEL_DATA",
+        "missing_data": [
+          "Actual fuel/injector and operating composition",
+          "Mechanism validity and flame response",
+          "Gas/metal heat and material boundaries"
+        ],
+        "input_geometry_missing": false,
+        "resource_admission_denied": false,
+        "budget_exhaustion_claimed": false
+      },
+      "dependency_evidence": {
+        "C6_T_MATCH_EXACT": "raw/matching/results.json",
+        "C6_T_S3_S4": "postprocess/S3_to_S4_feed_diagnostics.json",
+        "C6_PRODUCTION_TOOL": "Shared/C6_Verification/tool_lock.json"
+      },
+      "engine": "Turbojet",
+      "source_status_table": "Turbojet/C6_Verification/completion_manifest.json",
+      "source_status_table_sha256": "f483427277cc7e3b919d989ccd8e1a8ec5d2696dbb4a790718c6825968b9f817",
+      "source_dependencies": [
+        "C6_T_MATCH_EXACT",
+        "C6_T_S3_S4",
+        "C6_PRODUCTION_TOOL"
+      ]
+    },
+    {
+      "run_id": "C6_T_GCL_ALE_VERIFY",
+      "dependencies": [
+        "C6_T_IDENTITY",
+        "C6_PRODUCTION_TOOL"
+      ],
+      "input_hashes": {
+        "Turbojet/C6_Verification/qoi_contracts.json": "ca67fd66d7365b7c8ae471f73eededb9db831f795537214d46c87aac0265ff55",
+        "Turbojet/C6_Verification/input_ledger.json": "9d4702e9d363be4bb6a2c73b348bf513ae0e8e304258271fb9f28bef436b81bd"
+      },
+      "command": "NOT_EXECUTED: adopted native moving-mesh verification tool/deck path and generated discrete GCL/uniform-state evidence remain unprepared.",
+      "expected_outputs": [
+        "Turbojet/C6_Verification/qoi_contracts.json",
+        "Turbojet/C6_Verification/REPORT_KO.md",
+        "Shared/C6_Verification/tool_lock.json",
+        "Shared/C6_Verification/resource_probe/v2512_distribution_access.json"
+      ],
+      "resource_deadline_s": 1800,
+      "execution": "TOOL_BLOCKED",
+      "numerical": "NOT_ASSESSED",
+      "model_applicability": "UNDETERMINED",
+      "experimental_validation": "NOT_APPLICABLE",
+      "evidence_paths": [
+        "Turbojet/C6_Verification/qoi_contracts.json",
+        "Turbojet/C6_Verification/REPORT_KO.md",
+        "Shared/C6_Verification/tool_lock.json",
+        "Shared/C6_Verification/resource_probe/v2512_distribution_access.json"
+      ],
+      "terminal_or_pause_reason": "Moving-mesh GCL/uniform verification was not executed. The adopted production path and prescribed-motion fixture are unprepared; supplied CAD or hardware input is not the blocker, and no resource-budget denial is claimed. Future sliding/deforming claims remain blocked.",
+      "typed_blocker": {
+        "type": "UNPREPARED_ADOPTED_MOVING_MESH_VERIFICATION_PATH",
+        "tool": "OpenCFD v2512 production candidate or a separately prepared and regression-qualified supported alternative",
+        "attempted_tool_route": "The common v2512 catalogue was accessed; the recorded distribution request returned proxy403. No production installation/build or supported-alternative adoption/regression path was completed.",
+        "missing_generated_artifacts": [
+          "Admissible prescribed-motion native verification deck",
+          "Actual solver discrete mesh/swept-face flux outputs and cell GCL audit",
+          "Uniform-state drift result with frozen nonzero references and time scheme"
+        ],
+        "owner": "analysis team; moving verification fixture/tool/deck preparation",
+        "campaign_scope_decision": "Moving verification was not prepared or executed in this bounded stationary/history campaign; this is unfinished analyst verification, not a measured resource denial.",
+        "input_geometry_missing": false,
+        "hardware_input_missing_for_this_fixture": false,
+        "resource_admission_denied": false,
+        "budget_exhaustion_claimed": false
+      },
+      "dependency_evidence": {
+        "C6_T_IDENTITY": "input_ledger.json",
+        "C6_PRODUCTION_TOOL": "Shared/C6_Verification/resource_probe/v2512_distribution_access.json"
+      },
+      "engine": "Turbojet",
+      "source_status_table": "Turbojet/C6_Verification/completion_manifest.json",
+      "source_status_table_sha256": "f483427277cc7e3b919d989ccd8e1a8ec5d2696dbb4a790718c6825968b9f817",
+      "source_dependencies": [
+        "C6_T_IDENTITY",
+        "C6_PRODUCTION_TOOL"
+      ]
+    },
+    {
+      "run_id": "C6_GEOMETRY_Valveless_actual_candidate_geometry_audit",
+      "dependencies": [
+        "C6_BASELINE",
+        "C6_CONTRACTS"
+      ],
+      "execution": "COMPLETED",
+      "numerical": "PASS",
+      "model_applicability": "CONDITIONAL",
+      "experimental_validation": "NOT_AVAILABLE",
+      "terminal_or_pause_reason": "Candidate exported oriented-triangle correspondence and readback incidence only; not physical solids/engine readiness",
+      "evidence_paths": [
+        "Valveless/C6_Verification/geometry/mesh_readiness.json",
+        "Valveless/C6_Verification/geometry/REPORT_KO.md"
+      ],
+      "input_hashes": {
+        "Valveless/C6_Verification/geometry/mesh_readiness.json": "fdddd8c0d4b5deda8010a4ea17505ccb7b346b2e66bf03fc38d93a5716f0749e",
+        "Valveless/C6_Verification/geometry/REPORT_KO.md": "2e6e05089cda4757cfa23b8e8bb96c7bab2c370cfeee4491c0f2936b3c69f8b0"
+      },
+      "command": "See geometry/run_fresh_blender.py and root resource_pilot/jobs manifests",
+      "command_state": "RECORDED",
+      "expected_outputs": [
+        "Valveless/C6_Verification/geometry/mesh_readiness.json",
+        "Valveless/C6_Verification/geometry/REPORT_KO.md"
+      ],
+      "resource_deadline_s": 300,
+      "numerical_gate": "Source contracts listed in qoi_contracts.json; no new thresholds from this index",
+      "model_validity_gate": "Scope and limitations in linked evidence; engine validation requires separate inputs"
+    },
+    {
+      "run_id": "C6_GEOMETRY_Valveless_actual_3D_CFD_mesh",
+      "dependencies": [
+        "C6_BASELINE",
+        "C6_CONTRACTS"
+      ],
+      "execution": "TOOL_BLOCKED",
+      "numerical": "NOT_ASSESSED",
+      "model_applicability": "UNDETERMINED",
+      "experimental_validation": "NOT_AVAILABLE",
+      "terminal_or_pause_reason": "Independent complete fluid-metal complement/overlap/pocket/leak verification not performed; input geometry is supplied; Complete source-face boundary/material partition not yet computed and verified; target-domain BC mapping not prepared; Native mesher/checkMesh execution for these specific actual CAD domains not performed; no actual target mesh/startup pilot; No positive-cell/skewness/nonorthogonality/layer/y+ readback exists for these actual domains",
+      "evidence_paths": [
+        "Valveless/C6_Verification/geometry/mesh_readiness.json",
+        "Valveless/C6_Verification/geometry/REPORT_KO.md"
+      ],
+      "input_hashes": {
+        "Valveless/C6_Verification/geometry/mesh_readiness.json": "fdddd8c0d4b5deda8010a4ea17505ccb7b346b2e66bf03fc38d93a5716f0749e",
+        "Valveless/C6_Verification/geometry/REPORT_KO.md": "2e6e05089cda4757cfa23b8e8bb96c7bab2c370cfeee4491c0f2936b3c69f8b0"
+      },
+      "command": null,
+      "command_state": "NOT_EXECUTED",
+      "expected_outputs": [
+        "Valveless/C6_Verification/geometry/mesh_readiness.json",
+        "Valveless/C6_Verification/geometry/REPORT_KO.md"
+      ],
+      "resource_deadline_s": 300,
+      "numerical_gate": "Source contracts listed in qoi_contracts.json; no new thresholds from this index",
+      "model_validity_gate": "Scope and limitations in linked evidence; engine validation requires separate inputs"
+    },
+    {
+      "run_id": "C6_GEOMETRY_Valveless_actual_native_FE",
+      "dependencies": [
+        "C6_BASELINE",
+        "C6_CONTRACTS"
+      ],
+      "execution": "MISSING_INPUT",
+      "numerical": "NOT_ASSESSED",
+      "model_applicability": "UNDETERMINED",
+      "experimental_validation": "NOT_AVAILABLE",
+      "terminal_or_pause_reason": "Valveless: actual hardware material/temperature-dependent properties, support/clamp/contact conditions and validated mechanical/thermal loads are missing. Synthetic thermal coupons do not supply those inputs. No actual hardware FE was executed; no measured resource denial is claimed.",
+      "evidence_paths": [
+        "Valveless/C6_Verification/geometry/mesh_readiness.json",
+        "Valveless/C6_Verification/geometry/REPORT_KO.md",
+        "Valveless/C6_Verification/geometry/structure/material_support_load_ledger.json"
+      ],
+      "input_hashes": {
+        "Valveless/C6_Verification/geometry/mesh_readiness.json": "fdddd8c0d4b5deda8010a4ea17505ccb7b346b2e66bf03fc38d93a5716f0749e",
+        "Valveless/C6_Verification/geometry/REPORT_KO.md": "2e6e05089cda4757cfa23b8e8bb96c7bab2c370cfeee4491c0f2936b3c69f8b0",
+        "Valveless/C6_Verification/geometry/structure/material_support_load_ledger.json": "d3c7915228d5e62be786a2538dda8d5aac13c0a93b542ba981e1a3e58b0173cd"
+      },
+      "command": null,
+      "command_state": "NOT_EXECUTED",
+      "expected_outputs": [
+        "Valveless/C6_Verification/geometry/mesh_readiness.json",
+        "Valveless/C6_Verification/geometry/REPORT_KO.md",
+        "Valveless/C6_Verification/geometry/structure/material_support_load_ledger.json"
+      ],
+      "resource_deadline_s": 300,
+      "numerical_gate": "Source contracts listed in qoi_contracts.json; no new thresholds from this index",
+      "model_validity_gate": "Scope and limitations in linked evidence; engine validation requires separate inputs"
+    },
+    {
+      "run_id": "C6_GEOMETRY_Valveless_complete_gas_metal_partition",
+      "dependencies": [
+        "C6_BASELINE",
+        "C6_CONTRACTS"
+      ],
+      "execution": "COMPLETED",
+      "numerical": "INSUFFICIENT",
+      "model_applicability": "CONDITIONAL",
+      "experimental_validation": "NOT_AVAILABLE",
+      "terminal_or_pause_reason": "Bounded audit completed and its findings/coverage recorded. Full volumetric/complement and all-face semantic partition proof remains unestablished; no resource-cap exhaustion or admission denial is claimed.",
+      "evidence_paths": [
+        "Valveless/C6_Verification/geometry/mesh_readiness.json",
+        "Valveless/C6_Verification/geometry/REPORT_KO.md"
+      ],
+      "input_hashes": {
+        "Valveless/C6_Verification/geometry/mesh_readiness.json": "fdddd8c0d4b5deda8010a4ea17505ccb7b346b2e66bf03fc38d93a5716f0749e",
+        "Valveless/C6_Verification/geometry/REPORT_KO.md": "2e6e05089cda4757cfa23b8e8bb96c7bab2c370cfeee4491c0f2936b3c69f8b0"
+      },
+      "command": "See geometry/run_fresh_blender.py and root resource_pilot/jobs manifests",
+      "command_state": "RECORDED",
+      "expected_outputs": [
+        "Valveless/C6_Verification/geometry/mesh_readiness.json",
+        "Valveless/C6_Verification/geometry/REPORT_KO.md"
+      ],
+      "resource_deadline_s": 300,
+      "numerical_gate": "Source contracts listed in qoi_contracts.json; no new thresholds from this index",
+      "model_validity_gate": "Scope and limitations in linked evidence; engine validation requires separate inputs"
+    },
+    {
+      "run_id": "C6_GEOMETRY_Valveless_completed_fluid_domain_audit",
+      "dependencies": [
+        "C6_BASELINE",
+        "C6_CONTRACTS"
+      ],
+      "execution": "COMPLETED",
+      "numerical": "INSUFFICIENT",
+      "model_applicability": "CONDITIONAL",
+      "experimental_validation": "NOT_AVAILABLE",
+      "terminal_or_pause_reason": "Exact complete volume/complement/solid-overlap, unresolved contact intent, source-face semantic partition and actual target mesh quality are unfinished verification, separate from absent hardware material/load inputs.",
+      "evidence_paths": [
+        "Valveless/C6_Verification/geometry/mesh_readiness.json",
+        "Valveless/C6_Verification/geometry/REPORT_KO.md"
+      ],
+      "input_hashes": {
+        "Valveless/C6_Verification/geometry/mesh_readiness.json": "fdddd8c0d4b5deda8010a4ea17505ccb7b346b2e66bf03fc38d93a5716f0749e",
+        "Valveless/C6_Verification/geometry/REPORT_KO.md": "2e6e05089cda4757cfa23b8e8bb96c7bab2c370cfeee4491c0f2936b3c69f8b0"
+      },
+      "command": "See geometry/run_fresh_blender.py and root resource_pilot/jobs manifests",
+      "command_state": "RECORDED",
+      "expected_outputs": [
+        "Valveless/C6_Verification/geometry/mesh_readiness.json",
+        "Valveless/C6_Verification/geometry/REPORT_KO.md"
+      ],
+      "resource_deadline_s": 300,
+      "numerical_gate": "Source contracts listed in qoi_contracts.json; no new thresholds from this index",
+      "model_validity_gate": "Scope and limitations in linked evidence; engine validation requires separate inputs"
+    },
+    {
+      "run_id": "C6_GEOMETRY_Valveless_moving_valve_FSI",
+      "dependencies": [
+        "C6_BASELINE",
+        "C6_CONTRACTS"
+      ],
+      "execution": "COMPLETED",
+      "numerical": "NOT_APPLICABLE",
+      "model_applicability": "NOT_APPLICABLE",
+      "experimental_validation": "NOT_APPLICABLE",
+      "terminal_or_pause_reason": "Valveless physical topology has no reed/valve",
+      "evidence_paths": [
+        "Valveless/C6_Verification/geometry/mesh_readiness.json",
+        "Valveless/C6_Verification/geometry/REPORT_KO.md"
+      ],
+      "input_hashes": {
+        "Valveless/C6_Verification/geometry/mesh_readiness.json": "fdddd8c0d4b5deda8010a4ea17505ccb7b346b2e66bf03fc38d93a5716f0749e",
+        "Valveless/C6_Verification/geometry/REPORT_KO.md": "2e6e05089cda4757cfa23b8e8bb96c7bab2c370cfeee4491c0f2936b3c69f8b0"
+      },
+      "command": "See geometry/run_fresh_blender.py and root resource_pilot/jobs manifests",
+      "command_state": "RECORDED",
+      "expected_outputs": [
+        "Valveless/C6_Verification/geometry/mesh_readiness.json",
+        "Valveless/C6_Verification/geometry/REPORT_KO.md"
+      ],
+      "resource_deadline_s": 300,
+      "numerical_gate": "Source contracts listed in qoi_contracts.json; no new thresholds from this index",
+      "model_validity_gate": "Scope and limitations in linked evidence; engine validation requires separate inputs"
+    },
+    {
+      "run_id": "VALVELESS_SAVED_COARSE_REPLAY",
+      "execution": "COMPLETED",
+      "numerical": "FAIL",
+      "model_applicability": "CONDITIONAL",
+      "experimental_validation": "NOT_AVAILABLE",
+      "reason": "401 saved snapshots; primary producer parser; historical 1% FAIL preserved",
+      "dependencies": [
+        "C6_BASELINE",
+        "C6_CONTRACTS"
+      ],
+      "input_hashes": {
+        "parameters": "abb802ff587a17f38d548d365171625064bcc04f59b475b85d60a0306cccaafa"
+      },
+      "command_source": "reproduce/COMMANDS_KO.md",
+      "expected_outputs": [
+        "Valveless/C6_Verification/postprocess/coarse_raw_replay_summary.json"
+      ],
+      "resource_deadline_s": null,
+      "resource_scope": "root sequential supervisor records native heavy job costs; light replay process costs in execution_manifest",
+      "numerical_gate": "qoi_contracts/pulse_contract_v1.json and declared addenda; threshold null gives no engineering PASS",
+      "model_validity_gate": "CONDITIONAL",
+      "reason_type": null,
+      "engine": "Valveless",
+      "source_status_table": "Valveless/C6_Verification/status_table.json",
+      "source_status_table_sha256": "d6a2f7d9cf2213bb51b5c2e58c6f3d5c1c57b6a37420cdc88882ff97dc182f86",
+      "source_dependencies": [
+        "baseline_4074f119",
+        "pulse_contract_v1"
+      ],
+      "evidence_paths": [
+        "Valveless/C6_Verification/postprocess/coarse_raw_replay_summary.json"
+      ],
+      "terminal_or_pause_reason": "401 saved snapshots; primary producer parser; historical 1% FAIL preserved",
+      "command": "See Valveless/C6_Verification/reproduce/COMMANDS_KO.md"
+    },
+    {
+      "run_id": "VALVELESS_SOURCE_H_FORM_REPLAY",
+      "execution": "COMPLETED",
+      "numerical": "FAIL",
+      "model_applicability": "CONDITIONAL",
+      "experimental_validation": "NOT_AVAILABLE",
+      "reason": "h-form G and source-matched flux; no historical replacement",
+      "dependencies": [
+        "C6_BASELINE",
+        "C6_CONTRACTS"
+      ],
+      "input_hashes": {
+        "parameters": "abb802ff587a17f38d548d365171625064bcc04f59b475b85d60a0306cccaafa"
+      },
+      "command_source": "reproduce/COMMANDS_KO.md",
+      "expected_outputs": [
+        "Valveless/C6_Verification/postprocess/source_h_form_v2/coarse_raw_replay_summary.json"
+      ],
+      "resource_deadline_s": null,
+      "resource_scope": "root sequential supervisor records native heavy job costs; light replay process costs in execution_manifest",
+      "numerical_gate": "qoi_contracts/pulse_contract_v1.json and declared addenda; threshold null gives no engineering PASS",
+      "model_validity_gate": "CONDITIONAL",
+      "reason_type": null,
+      "engine": "Valveless",
+      "source_status_table": "Valveless/C6_Verification/status_table.json",
+      "source_status_table_sha256": "d6a2f7d9cf2213bb51b5c2e58c6f3d5c1c57b6a37420cdc88882ff97dc182f86",
+      "source_dependencies": [
+        "baseline_4074f119",
+        "pulse_contract_v1"
+      ],
+      "evidence_paths": [
+        "Valveless/C6_Verification/postprocess/source_h_form_v2/coarse_raw_replay_summary.json"
+      ],
+      "terminal_or_pause_reason": "h-form G and source-matched flux; no historical replacement",
+      "command": "See Valveless/C6_Verification/reproduce/COMMANDS_KO.md"
+    },
+    {
+      "run_id": "VALVELESS_IDEAL_GAUSSIAN_STRICT",
+      "execution": "COMPLETED",
+      "numerical": "FAIL",
+      "model_applicability": "APPLICABLE",
+      "experimental_validation": "NOT_APPLICABLE",
+      "reason": "ideal pprime versus .14g absolute p; original 1e-9Pa floor",
+      "dependencies": [
+        "C6_BASELINE",
+        "C6_CONTRACTS"
+      ],
+      "input_hashes": {
+        "parameters": "abb802ff587a17f38d548d365171625064bcc04f59b475b85d60a0306cccaafa"
+      },
+      "command_source": "reproduce/COMMANDS_KO.md",
+      "expected_outputs": [
+        "Valveless/C6_Verification/postprocess/initialization_serialization_replay.json"
+      ],
+      "resource_deadline_s": null,
+      "resource_scope": "root sequential supervisor records native heavy job costs; light replay process costs in execution_manifest",
+      "numerical_gate": "qoi_contracts/pulse_contract_v1.json and declared addenda; threshold null gives no engineering PASS",
+      "model_validity_gate": "APPLICABLE",
+      "reason_type": null,
+      "engine": "Valveless",
+      "source_status_table": "Valveless/C6_Verification/status_table.json",
+      "source_status_table_sha256": "d6a2f7d9cf2213bb51b5c2e58c6f3d5c1c57b6a37420cdc88882ff97dc182f86",
+      "source_dependencies": [
+        "baseline_4074f119",
+        "pulse_contract_v1"
+      ],
+      "evidence_paths": [
+        "Valveless/C6_Verification/postprocess/initialization_serialization_replay.json"
+      ],
+      "terminal_or_pause_reason": "ideal pprime versus .14g absolute p; original 1e-9Pa floor",
+      "command": "See Valveless/C6_Verification/reproduce/COMMANDS_KO.md"
+    },
+    {
+      "run_id": "VALVELESS_EXACT_14G_READBACK",
+      "execution": "COMPLETED",
+      "numerical": "PASS",
+      "model_applicability": "APPLICABLE",
+      "experimental_validation": "NOT_APPLICABLE",
+      "reason": "",
+      "dependencies": [
+        "C6_BASELINE",
+        "C6_CONTRACTS"
+      ],
+      "input_hashes": {
+        "parameters": "abb802ff587a17f38d548d365171625064bcc04f59b475b85d60a0306cccaafa"
+      },
+      "command_source": "reproduce/COMMANDS_KO.md",
+      "expected_outputs": [
+        "Valveless/C6_Verification/postprocess/initialization_serialization_replay.json"
+      ],
+      "resource_deadline_s": null,
+      "resource_scope": "root sequential supervisor records native heavy job costs; light replay process costs in execution_manifest",
+      "numerical_gate": "qoi_contracts/pulse_contract_v1.json and declared addenda; threshold null gives no engineering PASS",
+      "model_validity_gate": "APPLICABLE",
+      "reason_type": null,
+      "engine": "Valveless",
+      "source_status_table": "Valveless/C6_Verification/status_table.json",
+      "source_status_table_sha256": "d6a2f7d9cf2213bb51b5c2e58c6f3d5c1c57b6a37420cdc88882ff97dc182f86",
+      "source_dependencies": [
+        "baseline_4074f119",
+        "pulse_contract_v1"
+      ],
+      "evidence_paths": [
+        "Valveless/C6_Verification/postprocess/initialization_serialization_replay.json"
+      ],
+      "terminal_or_pause_reason": "Completed comparison against the actually serialized .14g initial p/T fields meets the executed-input readback contract. The separate ideal unrounded Gaussian strict initialization FAIL is preserved; this PASS is not that ideal-input gate.",
+      "command": "See Valveless/C6_Verification/reproduce/COMMANDS_KO.md"
+    },
+    {
+      "run_id": "VALVELESS_LOW_ORDER_REEXECUTION",
+      "execution": "COMPLETED",
+      "numerical": "PASS",
+      "model_applicability": "CONDITIONAL",
+      "experimental_validation": "NOT_AVAILABLE",
+      "reason": "original frozen model functions actually executed; zero-mean acoustic volume flow, not mean gas transport",
+      "dependencies": [
+        "C6_BASELINE",
+        "C6_CONTRACTS"
+      ],
+      "input_hashes": {
+        "parameters": "abb802ff587a17f38d548d365171625064bcc04f59b475b85d60a0306cccaafa"
+      },
+      "command_source": "reproduce/COMMANDS_KO.md",
+      "expected_outputs": [
+        "Valveless/C6_Verification/postprocess/low_order"
+      ],
+      "resource_deadline_s": null,
+      "resource_scope": "root sequential supervisor records native heavy job costs; light replay process costs in execution_manifest",
+      "numerical_gate": "qoi_contracts/pulse_contract_v1.json and declared addenda; threshold null gives no engineering PASS",
+      "model_validity_gate": "CONDITIONAL",
+      "reason_type": null,
+      "engine": "Valveless",
+      "source_status_table": "Valveless/C6_Verification/status_table.json",
+      "source_status_table_sha256": "d6a2f7d9cf2213bb51b5c2e58c6f3d5c1c57b6a37420cdc88882ff97dc182f86",
+      "source_dependencies": [
+        "baseline_4074f119",
+        "pulse_contract_v1"
+      ],
+      "evidence_paths": [
+        "Valveless/C6_Verification/postprocess/low_order"
+      ],
+      "terminal_or_pause_reason": "original frozen model functions actually executed; zero-mean acoustic volume flow, not mean gas transport",
+      "command": "See Valveless/C6_Verification/reproduce/COMMANDS_KO.md"
+    },
+    {
+      "run_id": "VALVELESS_THERMAL_SCENARIOS_REEXECUTION",
+      "execution": "COMPLETED",
+      "numerical": "PASS",
+      "model_applicability": "CONDITIONAL",
+      "experimental_validation": "NOT_AVAILABLE",
+      "reason": "243 chemical +729 wall scenarios; baseline_proxy explicitly included as nominal chamber proxy",
+      "dependencies": [
+        "C6_BASELINE",
+        "C6_CONTRACTS"
+      ],
+      "input_hashes": {
+        "parameters": "abb802ff587a17f38d548d365171625064bcc04f59b475b85d60a0306cccaafa"
+      },
+      "command_source": "reproduce/COMMANDS_KO.md",
+      "expected_outputs": [
+        "Valveless/C6_Verification/postprocess/thermal_full_p5_recomputed"
+      ],
+      "resource_deadline_s": null,
+      "resource_scope": "root sequential supervisor records native heavy job costs; light replay process costs in execution_manifest",
+      "numerical_gate": "qoi_contracts/pulse_contract_v1.json and declared addenda; threshold null gives no engineering PASS",
+      "model_validity_gate": "CONDITIONAL",
+      "reason_type": null,
+      "engine": "Valveless",
+      "source_status_table": "Valveless/C6_Verification/status_table.json",
+      "source_status_table_sha256": "d6a2f7d9cf2213bb51b5c2e58c6f3d5c1c57b6a37420cdc88882ff97dc182f86",
+      "source_dependencies": [
+        "baseline_4074f119",
+        "pulse_contract_v1"
+      ],
+      "evidence_paths": [
+        "Valveless/C6_Verification/postprocess/thermal_full_p5_recomputed"
+      ],
+      "terminal_or_pause_reason": "243 chemical +729 wall scenarios; baseline_proxy explicitly included as nominal chamber proxy",
+      "command": "See Valveless/C6_Verification/reproduce/COMMANDS_KO.md"
+    },
+    {
+      "run_id": "VALVELESS_MATCHED_COLD_1D",
+      "execution": "COMPLETED",
+      "numerical": "INSUFFICIENT",
+      "model_applicability": "CONDITIONAL",
+      "experimental_validation": "NOT_AVAILABLE",
+      "reason": "differences combine nonlinear/transverse/viscous/discretization/model terms; CFD acoustic energy gate fails; threshold null",
+      "dependencies": [
+        "C6_BASELINE",
+        "C6_CONTRACTS"
+      ],
+      "input_hashes": {
+        "parameters": "abb802ff587a17f38d548d365171625064bcc04f59b475b85d60a0306cccaafa"
+      },
+      "command_source": "reproduce/COMMANDS_KO.md",
+      "expected_outputs": [
+        "Valveless/C6_Verification/postprocess/matched_cold_1d/execution_manifest.json"
+      ],
+      "resource_deadline_s": null,
+      "resource_scope": "root sequential supervisor records native heavy job costs; light replay process costs in execution_manifest",
+      "numerical_gate": "qoi_contracts/pulse_contract_v1.json and declared addenda; threshold null gives no engineering PASS",
+      "model_validity_gate": "CONDITIONAL",
+      "reason_type": null,
+      "engine": "Valveless",
+      "source_status_table": "Valveless/C6_Verification/status_table.json",
+      "source_status_table_sha256": "d6a2f7d9cf2213bb51b5c2e58c6f3d5c1c57b6a37420cdc88882ff97dc182f86",
+      "source_dependencies": [
+        "baseline_4074f119",
+        "pulse_contract_v1"
+      ],
+      "evidence_paths": [
+        "Valveless/C6_Verification/postprocess/matched_cold_1d/execution_manifest.json"
+      ],
+      "terminal_or_pause_reason": "differences combine nonlinear/transverse/viscous/discretization/model terms; CFD acoustic energy gate fails; threshold null",
+      "command": "See Valveless/C6_Verification/reproduce/COMMANDS_KO.md"
+    },
+    {
+      "run_id": "VALVELESS_ACTUAL_FLUID_DOMAIN_AUDIT",
+      "execution": "COMPLETED",
+      "numerical": "INSUFFICIENT",
+      "model_applicability": "UNDETERMINED",
+      "experimental_validation": "NOT_AVAILABLE",
+      "reason": "supplied CAD exists and was audited; complete independent gas-metal complement/source-face partition and target-mesh quality proof remain incomplete",
+      "dependencies": [
+        "C6_BASELINE",
+        "C6_CONTRACTS"
+      ],
+      "input_hashes": {
+        "parameters": "abb802ff587a17f38d548d365171625064bcc04f59b475b85d60a0306cccaafa"
+      },
+      "command_source": "reproduce/COMMANDS_KO.md",
+      "expected_outputs": [
+        "Valveless/C6_Verification/geometry/mesh_readiness.json"
+      ],
+      "resource_deadline_s": null,
+      "resource_scope": "root sequential supervisor records native heavy job costs; light replay process costs in execution_manifest",
+      "numerical_gate": "qoi_contracts/pulse_contract_v1.json and declared addenda; threshold null gives no engineering PASS",
+      "model_validity_gate": "UNDETERMINED",
+      "reason_type": "prerequisite_verification_missing",
+      "engine": "Valveless",
+      "source_status_table": "Valveless/C6_Verification/status_table.json",
+      "source_status_table_sha256": "d6a2f7d9cf2213bb51b5c2e58c6f3d5c1c57b6a37420cdc88882ff97dc182f86",
+      "source_dependencies": [
+        "baseline_4074f119",
+        "pulse_contract_v1"
+      ],
+      "evidence_paths": [
+        "Valveless/C6_Verification/geometry/mesh_readiness.json"
+      ],
+      "terminal_or_pause_reason": "supplied CAD exists and was audited; complete independent gas-metal complement/source-face partition and target-mesh quality proof remain incomplete",
+      "command": "See Valveless/C6_Verification/reproduce/COMMANDS_KO.md"
+    },
+    {
+      "run_id": "VALVELESS_ACTUAL_TARGET_MESH",
+      "execution": "TOOL_BLOCKED",
+      "numerical": "NOT_ASSESSED",
+      "model_applicability": "UNDETERMINED",
+      "experimental_validation": "NOT_AVAILABLE",
+      "reason": "production native tool path not adopted; completed domain audit has unresolved prerequisite verification, not absent supplied CAD",
+      "dependencies": [
+        "C6_BASELINE",
+        "C6_CONTRACTS",
+        "C6_PRODUCTION_TOOL",
+        "C6_GEOMETRY_Valveless_complete_gas_metal_partition"
+      ],
+      "input_hashes": {
+        "parameters": "abb802ff587a17f38d548d365171625064bcc04f59b475b85d60a0306cccaafa"
+      },
+      "command_source": "reproduce/COMMANDS_KO.md",
+      "expected_outputs": [
+        "Valveless/C6_Verification/geometry/mesh_readiness.json"
+      ],
+      "resource_deadline_s": null,
+      "resource_scope": "root sequential supervisor records native heavy job costs; light replay process costs in execution_manifest",
+      "numerical_gate": "qoi_contracts/pulse_contract_v1.json and declared addenda; threshold null gives no engineering PASS",
+      "model_validity_gate": "UNDETERMINED",
+      "reason_type": [
+        "production_tool_blocked",
+        "prerequisite_verification_missing"
+      ],
+      "engine": "Valveless",
+      "source_status_table": "Valveless/C6_Verification/status_table.json",
+      "source_status_table_sha256": "d6a2f7d9cf2213bb51b5c2e58c6f3d5c1c57b6a37420cdc88882ff97dc182f86",
+      "source_dependencies": [
+        "baseline_4074f119",
+        "pulse_contract_v1"
+      ],
+      "evidence_paths": [
+        "Valveless/C6_Verification/geometry/mesh_readiness.json"
+      ],
+      "terminal_or_pause_reason": "production native tool path not adopted; completed domain audit has unresolved prerequisite verification, not absent supplied CAD",
+      "command": "See Valveless/C6_Verification/reproduce/COMMANDS_KO.md"
+    },
+    {
+      "run_id": "VALVELESS_ACTUAL_3D_COLD",
+      "execution": "TOOL_BLOCKED",
+      "numerical": "NOT_ASSESSED",
+      "model_applicability": "UNDETERMINED",
+      "experimental_validation": "NOT_AVAILABLE",
+      "reason": "v2512 production path not adopted; actual full gas topology/mesh approval separately unresolved. v1912 only historical/analytic diagnosis",
+      "dependencies": [
+        "C6_BASELINE",
+        "C6_CONTRACTS",
+        "VALVELESS_ACTUAL_TARGET_MESH",
+        "C6_PRODUCTION_TOOL"
+      ],
+      "input_hashes": {
+        "parameters": "abb802ff587a17f38d548d365171625064bcc04f59b475b85d60a0306cccaafa"
+      },
+      "command_source": "reproduce/COMMANDS_KO.md",
+      "expected_outputs": [
+        "Shared/C6_Verification/tool_lock.json"
+      ],
+      "resource_deadline_s": null,
+      "resource_scope": "root sequential supervisor records native heavy job costs; light replay process costs in execution_manifest",
+      "numerical_gate": "qoi_contracts/pulse_contract_v1.json and declared addenda; threshold null gives no engineering PASS",
+      "model_validity_gate": "UNDETERMINED",
+      "reason_type": null,
+      "engine": "Valveless",
+      "source_status_table": "Valveless/C6_Verification/status_table.json",
+      "source_status_table_sha256": "d6a2f7d9cf2213bb51b5c2e58c6f3d5c1c57b6a37420cdc88882ff97dc182f86",
+      "source_dependencies": [
+        "baseline_4074f119",
+        "pulse_contract_v1"
+      ],
+      "evidence_paths": [
+        "Shared/C6_Verification/tool_lock.json"
+      ],
+      "terminal_or_pause_reason": "v2512 production path not adopted; actual full gas topology/mesh approval separately unresolved. v1912 only historical/analytic diagnosis",
+      "command": "See Valveless/C6_Verification/reproduce/COMMANDS_KO.md"
+    },
+    {
+      "run_id": "VALVELESS_HOT_AUTONOMOUS",
+      "execution": "MISSING_INPUT",
+      "numerical": "NOT_ASSESSED",
+      "model_applicability": "UNDETERMINED",
+      "experimental_validation": "NOT_AVAILABLE",
+      "reason": "actual fuel/injector/flame response/heat boundary absent; no autonomous combustion calculation",
+      "dependencies": [
+        "C6_BASELINE",
+        "C6_CONTRACTS",
+        "VALVELESS_ACTUAL_3D_COLD"
+      ],
+      "input_hashes": {
+        "parameters": "abb802ff587a17f38d548d365171625064bcc04f59b475b85d60a0306cccaafa"
+      },
+      "command_source": "reproduce/COMMANDS_KO.md",
+      "expected_outputs": [
+        "Valveless/C6_Verification/input_ledger.json"
+      ],
+      "resource_deadline_s": null,
+      "resource_scope": "root sequential supervisor records native heavy job costs; light replay process costs in execution_manifest",
+      "numerical_gate": "qoi_contracts/pulse_contract_v1.json and declared addenda; threshold null gives no engineering PASS",
+      "model_validity_gate": "UNDETERMINED",
+      "reason_type": "physical_input_missing",
+      "engine": "Valveless",
+      "source_status_table": "Valveless/C6_Verification/status_table.json",
+      "source_status_table_sha256": "d6a2f7d9cf2213bb51b5c2e58c6f3d5c1c57b6a37420cdc88882ff97dc182f86",
+      "source_dependencies": [
+        "baseline_4074f119",
+        "pulse_contract_v1"
+      ],
+      "evidence_paths": [
+        "Valveless/C6_Verification/input_ledger.json"
+      ],
+      "terminal_or_pause_reason": "actual fuel/injector/flame response/heat boundary absent; no autonomous combustion calculation",
+      "command": "See Valveless/C6_Verification/reproduce/COMMANDS_KO.md"
+    },
+    {
+      "run_id": "VALVELESS_THRUST_LIFE",
+      "execution": "MISSING_INPUT",
+      "numerical": "NOT_ASSESSED",
+      "model_applicability": "UNDETERMINED",
+      "experimental_validation": "NOT_AVAILABLE",
+      "reason": "no actual hot full-CV momentum or metal load/temperature/fatigue measurements; historical mission not current gate",
+      "dependencies": [
+        "C6_BASELINE",
+        "C6_CONTRACTS",
+        "VALVELESS_HOT_AUTONOMOUS"
+      ],
+      "input_hashes": {
+        "parameters": "abb802ff587a17f38d548d365171625064bcc04f59b475b85d60a0306cccaafa"
+      },
+      "command_source": "reproduce/COMMANDS_KO.md",
+      "expected_outputs": [
+        "Valveless/C6_Verification/input_ledger.json"
+      ],
+      "resource_deadline_s": null,
+      "resource_scope": "root sequential supervisor records native heavy job costs; light replay process costs in execution_manifest",
+      "numerical_gate": "qoi_contracts/pulse_contract_v1.json and declared addenda; threshold null gives no engineering PASS",
+      "model_validity_gate": "UNDETERMINED",
+      "reason_type": "physical_measurement_missing",
+      "engine": "Valveless",
+      "source_status_table": "Valveless/C6_Verification/status_table.json",
+      "source_status_table_sha256": "d6a2f7d9cf2213bb51b5c2e58c6f3d5c1c57b6a37420cdc88882ff97dc182f86",
+      "source_dependencies": [
+        "baseline_4074f119",
+        "pulse_contract_v1"
+      ],
+      "evidence_paths": [
+        "Valveless/C6_Verification/input_ledger.json"
+      ],
+      "terminal_or_pause_reason": "no actual hot full-CV momentum or metal load/temperature/fatigue measurements; historical mission not current gate",
+      "command": "See Valveless/C6_Verification/reproduce/COMMANDS_KO.md"
+    },
+    {
+      "run_id": "VALVELESS_REED_FSI_APPLICABILITY",
+      "execution": "COMPLETED",
+      "numerical": "NOT_APPLICABLE",
+      "model_applicability": "NOT_APPLICABLE",
+      "experimental_validation": "NOT_APPLICABLE",
+      "reason": "Valveless has no reed; C5 boilerplate excluded without editing original",
+      "dependencies": [
+        "C6_BASELINE",
+        "C6_CONTRACTS"
+      ],
+      "input_hashes": {
+        "parameters": "abb802ff587a17f38d548d365171625064bcc04f59b475b85d60a0306cccaafa"
+      },
+      "command_source": "reproduce/COMMANDS_KO.md",
+      "expected_outputs": [
+        "Valveless/C6_Verification/input_ledger.json"
+      ],
+      "resource_deadline_s": null,
+      "resource_scope": "root sequential supervisor records native heavy job costs; light replay process costs in execution_manifest",
+      "numerical_gate": "qoi_contracts/pulse_contract_v1.json and declared addenda; threshold null gives no engineering PASS",
+      "model_validity_gate": "NOT_APPLICABLE",
+      "reason_type": null,
+      "engine": "Valveless",
+      "source_status_table": "Valveless/C6_Verification/status_table.json",
+      "source_status_table_sha256": "d6a2f7d9cf2213bb51b5c2e58c6f3d5c1c57b6a37420cdc88882ff97dc182f86",
+      "source_dependencies": [
+        "baseline_4074f119",
+        "pulse_contract_v1"
+      ],
+      "evidence_paths": [
+        "Valveless/C6_Verification/input_ledger.json"
+      ],
+      "terminal_or_pause_reason": "Valveless has no reed; C5 boilerplate excluded without editing original",
+      "command": "See Valveless/C6_Verification/reproduce/COMMANDS_KO.md"
+    },
+    {
+      "run_id": "VALVELESS_EXACT_COARSE",
+      "execution": "COMPLETED",
+      "numerical": "FAIL",
+      "model_applicability": "CONDITIONAL",
+      "experimental_validation": "NOT_AVAILABLE",
+      "reason": "source-h saved-endpoint energy gate only; strict ideal14g initialization FAIL remains separate; exact unchanged original coarse input",
+      "dependencies": [
+        "C6_BASELINE",
+        "C6_CONTRACTS"
+      ],
+      "input_hashes": {
+        "parameters": "abb802ff587a17f38d548d365171625064bcc04f59b475b85d60a0306cccaafa"
+      },
+      "command_source": "reproduce/COMMANDS_KO.md",
+      "expected_outputs": [
+        "Valveless/C6_Verification/postprocess/exact_coarse"
+      ],
+      "resource_deadline_s": 1800,
+      "resource_scope": "root sequential supervisor records native heavy job costs; light replay process costs in execution_manifest",
+      "numerical_gate": "qoi_contracts/pulse_contract_v1.json and declared addenda; threshold null gives no engineering PASS",
+      "model_validity_gate": "CONDITIONAL",
+      "reason_type": null,
+      "engine": "Valveless",
+      "source_status_table": "Valveless/C6_Verification/status_table.json",
+      "source_status_table_sha256": "d6a2f7d9cf2213bb51b5c2e58c6f3d5c1c57b6a37420cdc88882ff97dc182f86",
+      "source_dependencies": [
+        "baseline_4074f119",
+        "pulse_contract_v1"
+      ],
+      "evidence_paths": [
+        "Valveless/C6_Verification/postprocess/exact_coarse"
+      ],
+      "terminal_or_pause_reason": "source-h saved-endpoint energy gate only; strict ideal14g initialization FAIL remains separate; exact unchanged original coarse input",
+      "command": "See Valveless/C6_Verification/reproduce/COMMANDS_KO.md"
+    },
+    {
+      "run_id": "VALVELESS_DT_HALF",
+      "execution": "COMPLETED",
+      "numerical": "FAIL",
+      "model_applicability": "CONDITIONAL",
+      "experimental_validation": "NOT_AVAILABLE",
+      "reason": "source-h saved-endpoint energy gate only; strict ideal14g initialization FAIL remains separate; only declared one-change variant",
+      "dependencies": [
+        "C6_BASELINE",
+        "C6_CONTRACTS"
+      ],
+      "input_hashes": {
+        "parameters": "abb802ff587a17f38d548d365171625064bcc04f59b475b85d60a0306cccaafa"
+      },
+      "command_source": "reproduce/COMMANDS_KO.md",
+      "expected_outputs": [
+        "Valveless/C6_Verification/postprocess/dt_half"
+      ],
+      "resource_deadline_s": 1800,
+      "resource_scope": "root sequential supervisor records native heavy job costs; light replay process costs in execution_manifest",
+      "numerical_gate": "qoi_contracts/pulse_contract_v1.json and declared addenda; threshold null gives no engineering PASS",
+      "model_validity_gate": "CONDITIONAL",
+      "reason_type": null,
+      "engine": "Valveless",
+      "source_status_table": "Valveless/C6_Verification/status_table.json",
+      "source_status_table_sha256": "d6a2f7d9cf2213bb51b5c2e58c6f3d5c1c57b6a37420cdc88882ff97dc182f86",
+      "source_dependencies": [
+        "baseline_4074f119",
+        "pulse_contract_v1"
+      ],
+      "evidence_paths": [
+        "Valveless/C6_Verification/postprocess/dt_half"
+      ],
+      "terminal_or_pause_reason": "source-h saved-endpoint energy gate only; strict ideal14g initialization FAIL remains separate; only declared one-change variant",
+      "command": "See Valveless/C6_Verification/reproduce/COMMANDS_KO.md"
+    },
+    {
+      "run_id": "VALVELESS_OUTER8",
+      "execution": "COMPLETED",
+      "numerical": "PASS",
+      "model_applicability": "CONDITIONAL",
+      "experimental_validation": "NOT_AVAILABLE",
+      "reason": "source-h saved-endpoint energy gate only; strict ideal14g initialization FAIL remains separate; only declared one-change variant",
+      "dependencies": [
+        "C6_BASELINE",
+        "C6_CONTRACTS"
+      ],
+      "input_hashes": {
+        "parameters": "abb802ff587a17f38d548d365171625064bcc04f59b475b85d60a0306cccaafa"
+      },
+      "command_source": "reproduce/COMMANDS_KO.md",
+      "expected_outputs": [
+        "Valveless/C6_Verification/postprocess/outer8"
+      ],
+      "resource_deadline_s": 1800,
+      "resource_scope": "root sequential supervisor records native heavy job costs; light replay process costs in execution_manifest",
+      "numerical_gate": "qoi_contracts/pulse_contract_v1.json and declared addenda; threshold null gives no engineering PASS",
+      "model_validity_gate": "CONDITIONAL",
+      "reason_type": null,
+      "engine": "Valveless",
+      "source_status_table": "Valveless/C6_Verification/status_table.json",
+      "source_status_table_sha256": "d6a2f7d9cf2213bb51b5c2e58c6f3d5c1c57b6a37420cdc88882ff97dc182f86",
+      "source_dependencies": [
+        "baseline_4074f119",
+        "pulse_contract_v1"
+      ],
+      "evidence_paths": [
+        "Valveless/C6_Verification/postprocess/outer8"
+      ],
+      "terminal_or_pause_reason": "source-h saved-endpoint energy gate only; strict ideal14g initialization FAIL remains separate; only declared one-change variant",
+      "command": "See Valveless/C6_Verification/reproduce/COMMANDS_KO.md"
+    },
+    {
+      "run_id": "VALVELESS_REFINEMENT_SUMMARY",
+      "execution": "COMPLETED",
+      "numerical": "PASS",
+      "model_applicability": "APPLICABLE",
+      "experimental_validation": "NOT_APPLICABLE",
+      "reason": "uniform1m periodic simplewave; axial refinement dimension1, h=1/N, not N^(-1/3)",
+      "dependencies": [
+        "C6_BASELINE",
+        "C6_CONTRACTS"
+      ],
+      "input_hashes": {
+        "parameters": "abb802ff587a17f38d548d365171625064bcc04f59b475b85d60a0306cccaafa"
+      },
+      "command_source": "reproduce/COMMANDS_KO.md",
+      "expected_outputs": [
+        "Valveless/C6_Verification/postprocess/native_tube/refinement_summary.json"
+      ],
+      "resource_deadline_s": null,
+      "resource_scope": "root sequential supervisor records native heavy job costs; light replay process costs in execution_manifest",
+      "numerical_gate": "qoi_contracts/pulse_contract_v1.json and declared addenda; threshold null gives no engineering PASS",
+      "model_validity_gate": "APPLICABLE",
+      "reason_type": null,
+      "engine": "Valveless",
+      "source_status_table": "Valveless/C6_Verification/status_table.json",
+      "source_status_table_sha256": "d6a2f7d9cf2213bb51b5c2e58c6f3d5c1c57b6a37420cdc88882ff97dc182f86",
+      "source_dependencies": [
+        "baseline_4074f119",
+        "pulse_contract_v1"
+      ],
+      "evidence_paths": [
+        "Valveless/C6_Verification/postprocess/native_tube/refinement_summary.json"
+      ],
+      "terminal_or_pause_reason": "uniform1m periodic simplewave; axial refinement dimension1, h=1/N, not N^(-1/3)",
+      "command": "See Valveless/C6_Verification/reproduce/COMMANDS_KO.md"
+    },
+    {
+      "run_id": "VALVELESS_TUBE_SIMPLEWAVE_N100_HALF_DT_SUMMARY",
+      "execution": "COMPLETED",
+      "numerical": "PASS",
+      "model_applicability": "APPLICABLE",
+      "experimental_validation": "NOT_APPLICABLE",
+      "reason": "0.4ms fixed-mesh mathematical verification; no modal/decay/engine validation",
+      "dependencies": [
+        "C6_BASELINE",
+        "C6_CONTRACTS"
+      ],
+      "input_hashes": {
+        "parameters": "abb802ff587a17f38d548d365171625064bcc04f59b475b85d60a0306cccaafa"
+      },
+      "command_source": "reproduce/COMMANDS_KO.md",
+      "expected_outputs": [
+        "Valveless/C6_Verification/postprocess/native_tube/tube_simplewave_n100_half_dt_summary.json"
+      ],
+      "resource_deadline_s": null,
+      "resource_scope": "root sequential supervisor records native heavy job costs; light replay process costs in execution_manifest",
+      "numerical_gate": "qoi_contracts/pulse_contract_v1.json and declared addenda; threshold null gives no engineering PASS",
+      "model_validity_gate": "APPLICABLE",
+      "reason_type": null,
+      "engine": "Valveless",
+      "source_status_table": "Valveless/C6_Verification/status_table.json",
+      "source_status_table_sha256": "d6a2f7d9cf2213bb51b5c2e58c6f3d5c1c57b6a37420cdc88882ff97dc182f86",
+      "source_dependencies": [
+        "baseline_4074f119",
+        "pulse_contract_v1"
+      ],
+      "evidence_paths": [
+        "Valveless/C6_Verification/postprocess/native_tube/tube_simplewave_n100_half_dt_summary.json"
+      ],
+      "terminal_or_pause_reason": "0.4ms fixed-mesh mathematical verification; no modal/decay/engine validation",
+      "command": "See Valveless/C6_Verification/reproduce/COMMANDS_KO.md"
+    },
+    {
+      "run_id": "VALVELESS_TUBE_SIMPLEWAVE_N100_SEGMENT1_WAVEFORM",
+      "execution": "COMPLETED",
+      "numerical": "PASS",
+      "model_applicability": "APPLICABLE",
+      "experimental_validation": "NOT_APPLICABLE",
+      "reason": "0–0.2 ms SEGMENT1_WAVEFORM and sampled storage only; no restart-equivalence/modal/decay/engine validation",
+      "dependencies": [
+        "C6_BASELINE",
+        "C6_CONTRACTS"
+      ],
+      "input_hashes": {
+        "parameters": "abb802ff587a17f38d548d365171625064bcc04f59b475b85d60a0306cccaafa"
+      },
+      "command_source": "reproduce/COMMANDS_KO.md",
+      "expected_outputs": [
+        "Valveless/C6_Verification/postprocess/native_tube/tube_simplewave_n100_segment1_waveform_summary.json"
+      ],
+      "resource_deadline_s": null,
+      "resource_scope": "root sequential supervisor records native heavy job costs; light replay process costs in execution_manifest",
+      "numerical_gate": "qoi_contracts/pulse_contract_v1.json and declared addenda; threshold null gives no engineering PASS",
+      "model_validity_gate": "APPLICABLE",
+      "reason_type": null,
+      "engine": "Valveless",
+      "source_status_table": "Valveless/C6_Verification/status_table.json",
+      "source_status_table_sha256": "d6a2f7d9cf2213bb51b5c2e58c6f3d5c1c57b6a37420cdc88882ff97dc182f86",
+      "source_dependencies": [
+        "baseline_4074f119",
+        "pulse_contract_v1"
+      ],
+      "evidence_paths": [
+        "Valveless/C6_Verification/postprocess/native_tube/tube_simplewave_n100_segment1_waveform_summary.json"
+      ],
+      "terminal_or_pause_reason": "0–0.2 ms SEGMENT1_WAVEFORM and sampled storage only; no restart-equivalence/modal/decay/engine validation",
+      "command": "See Valveless/C6_Verification/reproduce/COMMANDS_KO.md"
+    },
+    {
+      "run_id": "VALVELESS_TUBE_SIMPLEWAVE_N100_SUMMARY",
+      "execution": "COMPLETED",
+      "numerical": "PASS",
+      "model_applicability": "APPLICABLE",
+      "experimental_validation": "NOT_APPLICABLE",
+      "reason": "0.4ms fixed-mesh mathematical verification; no modal/decay/engine validation",
+      "dependencies": [
+        "C6_BASELINE",
+        "C6_CONTRACTS"
+      ],
+      "input_hashes": {
+        "parameters": "abb802ff587a17f38d548d365171625064bcc04f59b475b85d60a0306cccaafa"
+      },
+      "command_source": "reproduce/COMMANDS_KO.md",
+      "expected_outputs": [
+        "Valveless/C6_Verification/postprocess/native_tube/tube_simplewave_n100_summary.json"
+      ],
+      "resource_deadline_s": null,
+      "resource_scope": "root sequential supervisor records native heavy job costs; light replay process costs in execution_manifest",
+      "numerical_gate": "qoi_contracts/pulse_contract_v1.json and declared addenda; threshold null gives no engineering PASS",
+      "model_validity_gate": "APPLICABLE",
+      "reason_type": null,
+      "engine": "Valveless",
+      "source_status_table": "Valveless/C6_Verification/status_table.json",
+      "source_status_table_sha256": "d6a2f7d9cf2213bb51b5c2e58c6f3d5c1c57b6a37420cdc88882ff97dc182f86",
+      "source_dependencies": [
+        "baseline_4074f119",
+        "pulse_contract_v1"
+      ],
+      "evidence_paths": [
+        "Valveless/C6_Verification/postprocess/native_tube/tube_simplewave_n100_summary.json"
+      ],
+      "terminal_or_pause_reason": "0.4ms fixed-mesh mathematical verification; no modal/decay/engine validation",
+      "command": "See Valveless/C6_Verification/reproduce/COMMANDS_KO.md"
+    },
+    {
+      "run_id": "VALVELESS_TUBE_SIMPLEWAVE_N200_SUMMARY",
+      "execution": "COMPLETED",
+      "numerical": "PASS",
+      "model_applicability": "APPLICABLE",
+      "experimental_validation": "NOT_APPLICABLE",
+      "reason": "0.4ms fixed-mesh mathematical verification; no modal/decay/engine validation",
+      "dependencies": [
+        "C6_BASELINE",
+        "C6_CONTRACTS"
+      ],
+      "input_hashes": {
+        "parameters": "abb802ff587a17f38d548d365171625064bcc04f59b475b85d60a0306cccaafa"
+      },
+      "command_source": "reproduce/COMMANDS_KO.md",
+      "expected_outputs": [
+        "Valveless/C6_Verification/postprocess/native_tube/tube_simplewave_n200_summary.json"
+      ],
+      "resource_deadline_s": null,
+      "resource_scope": "root sequential supervisor records native heavy job costs; light replay process costs in execution_manifest",
+      "numerical_gate": "qoi_contracts/pulse_contract_v1.json and declared addenda; threshold null gives no engineering PASS",
+      "model_validity_gate": "APPLICABLE",
+      "reason_type": null,
+      "engine": "Valveless",
+      "source_status_table": "Valveless/C6_Verification/status_table.json",
+      "source_status_table_sha256": "d6a2f7d9cf2213bb51b5c2e58c6f3d5c1c57b6a37420cdc88882ff97dc182f86",
+      "source_dependencies": [
+        "baseline_4074f119",
+        "pulse_contract_v1"
+      ],
+      "evidence_paths": [
+        "Valveless/C6_Verification/postprocess/native_tube/tube_simplewave_n200_summary.json"
+      ],
+      "terminal_or_pause_reason": "0.4ms fixed-mesh mathematical verification; no modal/decay/engine validation",
+      "command": "See Valveless/C6_Verification/reproduce/COMMANDS_KO.md"
+    },
+    {
+      "run_id": "VALVELESS_TUBE_SIMPLEWAVE_N50_SUMMARY",
+      "execution": "COMPLETED",
+      "numerical": "PASS",
+      "model_applicability": "APPLICABLE",
+      "experimental_validation": "NOT_APPLICABLE",
+      "reason": "0.4ms fixed-mesh mathematical verification; no modal/decay/engine validation",
+      "dependencies": [
+        "C6_BASELINE",
+        "C6_CONTRACTS"
+      ],
+      "input_hashes": {
+        "parameters": "abb802ff587a17f38d548d365171625064bcc04f59b475b85d60a0306cccaafa"
+      },
+      "command_source": "reproduce/COMMANDS_KO.md",
+      "expected_outputs": [
+        "Valveless/C6_Verification/postprocess/native_tube/tube_simplewave_n50_summary.json"
+      ],
+      "resource_deadline_s": null,
+      "resource_scope": "root sequential supervisor records native heavy job costs; light replay process costs in execution_manifest",
+      "numerical_gate": "qoi_contracts/pulse_contract_v1.json and declared addenda; threshold null gives no engineering PASS",
+      "model_validity_gate": "APPLICABLE",
+      "reason_type": null,
+      "engine": "Valveless",
+      "source_status_table": "Valveless/C6_Verification/status_table.json",
+      "source_status_table_sha256": "d6a2f7d9cf2213bb51b5c2e58c6f3d5c1c57b6a37420cdc88882ff97dc182f86",
+      "source_dependencies": [
+        "baseline_4074f119",
+        "pulse_contract_v1"
+      ],
+      "evidence_paths": [
+        "Valveless/C6_Verification/postprocess/native_tube/tube_simplewave_n50_summary.json"
+      ],
+      "terminal_or_pause_reason": "0.4ms fixed-mesh mathematical verification; no modal/decay/engine validation",
+      "command": "See Valveless/C6_Verification/reproduce/COMMANDS_KO.md"
+    },
+    {
+      "run_id": "VALVELESS_TUBE_UNIFORM_N50_SUMMARY",
+      "execution": "COMPLETED",
+      "numerical": "PASS",
+      "model_applicability": "APPLICABLE",
+      "experimental_validation": "NOT_APPLICABLE",
+      "reason": "0.4ms fixed-mesh mathematical verification; no modal/decay/engine validation",
+      "dependencies": [
+        "C6_BASELINE",
+        "C6_CONTRACTS"
+      ],
+      "input_hashes": {
+        "parameters": "abb802ff587a17f38d548d365171625064bcc04f59b475b85d60a0306cccaafa"
+      },
+      "command_source": "reproduce/COMMANDS_KO.md",
+      "expected_outputs": [
+        "Valveless/C6_Verification/postprocess/native_tube/tube_uniform_n50_summary.json"
+      ],
+      "resource_deadline_s": null,
+      "resource_scope": "root sequential supervisor records native heavy job costs; light replay process costs in execution_manifest",
+      "numerical_gate": "qoi_contracts/pulse_contract_v1.json and declared addenda; threshold null gives no engineering PASS",
+      "model_validity_gate": "APPLICABLE",
+      "reason_type": null,
+      "engine": "Valveless",
+      "source_status_table": "Valveless/C6_Verification/status_table.json",
+      "source_status_table_sha256": "d6a2f7d9cf2213bb51b5c2e58c6f3d5c1c57b6a37420cdc88882ff97dc182f86",
+      "source_dependencies": [
+        "baseline_4074f119",
+        "pulse_contract_v1"
+      ],
+      "evidence_paths": [
+        "Valveless/C6_Verification/postprocess/native_tube/tube_uniform_n50_summary.json"
+      ],
+      "terminal_or_pause_reason": "0.4ms fixed-mesh mathematical verification; no modal/decay/engine validation",
+      "command": "See Valveless/C6_Verification/reproduce/COMMANDS_KO.md"
+    },
+    {
+      "run_id": "VALVELESS_NATIVE_RESTART",
+      "execution": "COMPLETED",
+      "numerical": "FAIL",
+      "model_applicability": "APPLICABLE",
+      "experimental_validation": "NOT_APPLICABLE",
+      "reason": "this fixed-mesh nonreacting periodic case only; no coupled/moving-valve restart claim",
+      "dependencies": [
+        "C6_BASELINE",
+        "C6_CONTRACTS"
+      ],
+      "input_hashes": {
+        "parameters": "abb802ff587a17f38d548d365171625064bcc04f59b475b85d60a0306cccaafa"
+      },
+      "command_source": "reproduce/COMMANDS_KO.md",
+      "expected_outputs": [
+        "Valveless/C6_Verification/postprocess/native_tube/restart_comparison.json"
+      ],
+      "resource_deadline_s": null,
+      "resource_scope": "root sequential supervisor records native heavy job costs; light replay process costs in execution_manifest",
+      "numerical_gate": "qoi_contracts/pulse_contract_v1.json and declared addenda; threshold null gives no engineering PASS",
+      "model_validity_gate": "APPLICABLE",
+      "reason_type": null,
+      "engine": "Valveless",
+      "source_status_table": "Valveless/C6_Verification/status_table.json",
+      "source_status_table_sha256": "d6a2f7d9cf2213bb51b5c2e58c6f3d5c1c57b6a37420cdc88882ff97dc182f86",
+      "source_dependencies": [
+        "baseline_4074f119",
+        "pulse_contract_v1"
+      ],
+      "evidence_paths": [
+        "Valveless/C6_Verification/postprocess/native_tube/restart_comparison.json"
+      ],
+      "terminal_or_pause_reason": "this fixed-mesh nonreacting periodic case only; no coupled/moving-valve restart claim",
+      "command": "See Valveless/C6_Verification/reproduce/COMMANDS_KO.md"
+    },
+    {
+      "run_id": "C6_GEOMETRY_Valved_actual_candidate_geometry_audit",
+      "dependencies": [
+        "C6_BASELINE",
+        "C6_CONTRACTS"
+      ],
+      "execution": "COMPLETED",
+      "numerical": "PASS",
+      "model_applicability": "CONDITIONAL",
+      "experimental_validation": "NOT_AVAILABLE",
+      "terminal_or_pause_reason": "Candidate exported oriented-triangle correspondence and readback incidence only; not physical solids/engine readiness",
+      "evidence_paths": [
+        "Valved/C6_Verification/geometry/mesh_readiness.json",
+        "Valved/C6_Verification/geometry/REPORT_KO.md"
+      ],
+      "input_hashes": {
+        "Valved/C6_Verification/geometry/mesh_readiness.json": "a41eab5d35b271ed7e7b0d13294e5278de59c43ef8913946724f35024e6bfed8",
+        "Valved/C6_Verification/geometry/REPORT_KO.md": "6b0904d92cdfaac359f35ebaf5c8aa85941e12c84d57f8522e00ffa0a4ddf399"
+      },
+      "command": "See geometry/run_fresh_blender.py and root resource_pilot/jobs manifests",
+      "command_state": "RECORDED",
+      "expected_outputs": [
+        "Valved/C6_Verification/geometry/mesh_readiness.json",
+        "Valved/C6_Verification/geometry/REPORT_KO.md"
+      ],
+      "resource_deadline_s": 300,
+      "numerical_gate": "Source contracts listed in qoi_contracts.json; no new thresholds from this index",
+      "model_validity_gate": "Scope and limitations in linked evidence; engine validation requires separate inputs"
+    },
+    {
+      "run_id": "C6_GEOMETRY_Valved_actual_3D_CFD_mesh",
+      "dependencies": [
+        "C6_BASELINE",
+        "C6_CONTRACTS"
+      ],
+      "execution": "TOOL_BLOCKED",
+      "numerical": "NOT_ASSESSED",
+      "model_applicability": "UNDETERMINED",
+      "experimental_validation": "NOT_AVAILABLE",
+      "terminal_or_pause_reason": "Independent complete fluid-metal complement/overlap/pocket/leak verification not performed; input geometry is supplied; Complete source-face boundary/material partition not yet computed and verified; target-domain BC mapping not prepared; Native mesher/checkMesh execution for these specific actual CAD domains not performed; no actual target mesh/startup pilot; No positive-cell/skewness/nonorthogonality/layer/y+ readback exists for these actual domains",
+      "evidence_paths": [
+        "Valved/C6_Verification/geometry/mesh_readiness.json",
+        "Valved/C6_Verification/geometry/REPORT_KO.md"
+      ],
+      "input_hashes": {
+        "Valved/C6_Verification/geometry/mesh_readiness.json": "a41eab5d35b271ed7e7b0d13294e5278de59c43ef8913946724f35024e6bfed8",
+        "Valved/C6_Verification/geometry/REPORT_KO.md": "6b0904d92cdfaac359f35ebaf5c8aa85941e12c84d57f8522e00ffa0a4ddf399"
+      },
+      "command": null,
+      "command_state": "NOT_EXECUTED",
+      "expected_outputs": [
+        "Valved/C6_Verification/geometry/mesh_readiness.json",
+        "Valved/C6_Verification/geometry/REPORT_KO.md"
+      ],
+      "resource_deadline_s": 300,
+      "numerical_gate": "Source contracts listed in qoi_contracts.json; no new thresholds from this index",
+      "model_validity_gate": "Scope and limitations in linked evidence; engine validation requires separate inputs"
+    },
+    {
+      "run_id": "C6_GEOMETRY_Valved_actual_native_FE",
+      "dependencies": [
+        "C6_BASELINE",
+        "C6_CONTRACTS"
+      ],
+      "execution": "MISSING_INPUT",
+      "numerical": "NOT_ASSESSED",
+      "model_applicability": "UNDETERMINED",
+      "experimental_validation": "NOT_AVAILABLE",
+      "terminal_or_pause_reason": "Valved: actual hardware material/temperature-dependent properties, support/clamp/contact conditions and validated mechanical/thermal loads are missing. Synthetic thermal coupons do not supply those inputs. No actual hardware FE was executed; no measured resource denial is claimed.",
+      "evidence_paths": [
+        "Valved/C6_Verification/geometry/mesh_readiness.json",
+        "Valved/C6_Verification/geometry/REPORT_KO.md",
+        "Valved/C6_Verification/geometry/structure/material_support_load_ledger.json"
+      ],
+      "input_hashes": {
+        "Valved/C6_Verification/geometry/mesh_readiness.json": "a41eab5d35b271ed7e7b0d13294e5278de59c43ef8913946724f35024e6bfed8",
+        "Valved/C6_Verification/geometry/REPORT_KO.md": "6b0904d92cdfaac359f35ebaf5c8aa85941e12c84d57f8522e00ffa0a4ddf399",
+        "Valved/C6_Verification/geometry/structure/material_support_load_ledger.json": "235fce63f2929fcba73025ea272516633df68719f341289dd2f2db72562d3ff3"
+      },
+      "command": null,
+      "command_state": "NOT_EXECUTED",
+      "expected_outputs": [
+        "Valved/C6_Verification/geometry/mesh_readiness.json",
+        "Valved/C6_Verification/geometry/REPORT_KO.md",
+        "Valved/C6_Verification/geometry/structure/material_support_load_ledger.json"
+      ],
+      "resource_deadline_s": 300,
+      "numerical_gate": "Source contracts listed in qoi_contracts.json; no new thresholds from this index",
+      "model_validity_gate": "Scope and limitations in linked evidence; engine validation requires separate inputs"
+    },
+    {
+      "run_id": "C6_GEOMETRY_Valved_complete_gas_metal_partition",
+      "dependencies": [
+        "C6_BASELINE",
+        "C6_CONTRACTS"
+      ],
+      "execution": "COMPLETED",
+      "numerical": "INSUFFICIENT",
+      "model_applicability": "CONDITIONAL",
+      "experimental_validation": "NOT_AVAILABLE",
+      "terminal_or_pause_reason": "Bounded audit completed and its findings/coverage recorded. Full volumetric/complement and all-face semantic partition proof remains unestablished; no resource-cap exhaustion or admission denial is claimed.",
+      "evidence_paths": [
+        "Valved/C6_Verification/geometry/mesh_readiness.json",
+        "Valved/C6_Verification/geometry/REPORT_KO.md"
+      ],
+      "input_hashes": {
+        "Valved/C6_Verification/geometry/mesh_readiness.json": "a41eab5d35b271ed7e7b0d13294e5278de59c43ef8913946724f35024e6bfed8",
+        "Valved/C6_Verification/geometry/REPORT_KO.md": "6b0904d92cdfaac359f35ebaf5c8aa85941e12c84d57f8522e00ffa0a4ddf399"
+      },
+      "command": "See geometry/run_fresh_blender.py and root resource_pilot/jobs manifests",
+      "command_state": "RECORDED",
+      "expected_outputs": [
+        "Valved/C6_Verification/geometry/mesh_readiness.json",
+        "Valved/C6_Verification/geometry/REPORT_KO.md"
+      ],
+      "resource_deadline_s": 300,
+      "numerical_gate": "Source contracts listed in qoi_contracts.json; no new thresholds from this index",
+      "model_validity_gate": "Scope and limitations in linked evidence; engine validation requires separate inputs"
+    },
+    {
+      "run_id": "C6_GEOMETRY_Valved_completed_fluid_domain_audit",
+      "dependencies": [
+        "C6_BASELINE",
+        "C6_CONTRACTS"
+      ],
+      "execution": "COMPLETED",
+      "numerical": "INSUFFICIENT",
+      "model_applicability": "CONDITIONAL",
+      "experimental_validation": "NOT_AVAILABLE",
+      "terminal_or_pause_reason": "Exact complete volume/complement/solid-overlap, unresolved contact intent, source-face semantic partition and actual target mesh quality are unfinished verification, separate from absent hardware material/load inputs.",
+      "evidence_paths": [
+        "Valved/C6_Verification/geometry/mesh_readiness.json",
+        "Valved/C6_Verification/geometry/REPORT_KO.md"
+      ],
+      "input_hashes": {
+        "Valved/C6_Verification/geometry/mesh_readiness.json": "a41eab5d35b271ed7e7b0d13294e5278de59c43ef8913946724f35024e6bfed8",
+        "Valved/C6_Verification/geometry/REPORT_KO.md": "6b0904d92cdfaac359f35ebaf5c8aa85941e12c84d57f8522e00ffa0a4ddf399"
+      },
+      "command": "See geometry/run_fresh_blender.py and root resource_pilot/jobs manifests",
+      "command_state": "RECORDED",
+      "expected_outputs": [
+        "Valved/C6_Verification/geometry/mesh_readiness.json",
+        "Valved/C6_Verification/geometry/REPORT_KO.md"
+      ],
+      "resource_deadline_s": 300,
+      "numerical_gate": "Source contracts listed in qoi_contracts.json; no new thresholds from this index",
+      "model_validity_gate": "Scope and limitations in linked evidence; engine validation requires separate inputs"
+    },
+    {
+      "run_id": "C6_GEOMETRY_Valved_moving_valve_FSI",
+      "dependencies": [
+        "C6_BASELINE",
+        "C6_CONTRACTS"
+      ],
+      "execution": "MISSING_INPUT",
+      "numerical": "NOT_ASSESSED",
+      "model_applicability": "UNDETERMINED",
+      "experimental_validation": "NOT_AVAILABLE",
+      "terminal_or_pause_reason": "Actual reed/contact/leakage/damping inputs and verification artifacts are missing. Nonlinear leaf/contact, conservative mapping, installed adapter, actual-port cold coupon, GCL/ALE and closure/rollback/restart prerequisites are unpassed. No two-way moving-valve run was executed.",
+      "evidence_paths": [
+        "Valved/C6_Verification/geometry/mesh_readiness.json",
+        "Valved/C6_Verification/geometry/REPORT_KO.md",
+        "Valved/C6_Verification/ENERGY_AND_COUPLING_AUDIT_KO.md"
+      ],
+      "input_hashes": {
+        "Valved/C6_Verification/geometry/mesh_readiness.json": "a41eab5d35b271ed7e7b0d13294e5278de59c43ef8913946724f35024e6bfed8",
+        "Valved/C6_Verification/geometry/REPORT_KO.md": "6b0904d92cdfaac359f35ebaf5c8aa85941e12c84d57f8522e00ffa0a4ddf399",
+        "Valved/C6_Verification/ENERGY_AND_COUPLING_AUDIT_KO.md": "3925bf9540dec9f4500ec00f68e70a39140f605a95f500235a7b05dbd72631b3"
+      },
+      "command": null,
+      "command_state": "NOT_EXECUTED",
+      "expected_outputs": [
+        "Valved/C6_Verification/geometry/mesh_readiness.json",
+        "Valved/C6_Verification/geometry/REPORT_KO.md",
+        "Valved/C6_Verification/ENERGY_AND_COUPLING_AUDIT_KO.md"
+      ],
+      "resource_deadline_s": 300,
+      "numerical_gate": "Source contracts listed in qoi_contracts.json; no new thresholds from this index",
+      "model_validity_gate": "Scope and limitations in linked evidence; engine validation requires separate inputs"
+    },
+    {
+      "run_id": "C6_GEOMETRY_Valved_disjoint_named_stop_assembly_claim",
+      "dependencies": [
+        "C6_BASELINE",
+        "C6_CONTRACTS"
+      ],
+      "execution": "COMPLETED",
+      "numerical": "NOT_ASSESSED",
+      "model_applicability": "FAIL",
+      "experimental_validation": "NOT_AVAILABLE",
+      "terminal_or_pause_reason": "Four original named stop pairs overlap by positive volume in every candidate/state. This invalidates disjoint-part interpretation; a common-part/weld/tie interpretation remains undefined, not automatically an operating failure.",
+      "evidence_paths": [
+        "Valved/C6_Verification/geometry/mesh_readiness.json",
+        "Valved/C6_Verification/geometry/REPORT_KO.md"
+      ],
+      "input_hashes": {
+        "Valved/C6_Verification/geometry/mesh_readiness.json": "a41eab5d35b271ed7e7b0d13294e5278de59c43ef8913946724f35024e6bfed8",
+        "Valved/C6_Verification/geometry/REPORT_KO.md": "6b0904d92cdfaac359f35ebaf5c8aa85941e12c84d57f8522e00ffa0a4ddf399"
+      },
+      "command": "See geometry/run_fresh_blender.py and root resource_pilot/jobs manifests",
+      "command_state": "RECORDED",
+      "expected_outputs": [
+        "Valved/C6_Verification/geometry/mesh_readiness.json",
+        "Valved/C6_Verification/geometry/REPORT_KO.md"
+      ],
+      "resource_deadline_s": 300,
+      "numerical_gate": "Source contracts listed in qoi_contracts.json; no new thresholds from this index",
+      "model_validity_gate": "Scope and limitations in linked evidence; engine validation requires separate inputs"
+    },
+    {
+      "run_id": "VALVED_SAVED_COARSE_REPLAY",
+      "execution": "COMPLETED",
+      "numerical": "FAIL",
+      "model_applicability": "CONDITIONAL",
+      "experimental_validation": "NOT_AVAILABLE",
+      "reason": "401 saved snapshots; primary producer parser; historical 1% FAIL preserved",
+      "dependencies": [
+        "C6_BASELINE",
+        "C6_CONTRACTS"
+      ],
+      "input_hashes": {
+        "parameters": "d630e9327610a5fa5f3f35a21a99c85a76565dac515d06cd6e14ccb84904b959"
+      },
+      "command_source": "reproduce/COMMANDS_KO.md",
+      "expected_outputs": [
+        "Valved/C6_Verification/postprocess/coarse_raw_replay_summary.json"
+      ],
+      "resource_deadline_s": null,
+      "resource_scope": "root sequential supervisor records native heavy job costs; light replay process costs in execution_manifest",
+      "numerical_gate": "qoi_contracts/pulse_contract_v1.json and declared addenda; threshold null gives no engineering PASS",
+      "model_validity_gate": "CONDITIONAL",
+      "reason_type": null,
+      "engine": "Valved",
+      "source_status_table": "Valved/C6_Verification/status_table.json",
+      "source_status_table_sha256": "39a583c4fd2dc1e49c6960930ba78210eee69bb8d77ecd323dddf51e4369a549",
+      "source_dependencies": [
+        "baseline_4074f119",
+        "pulse_contract_v1"
+      ],
+      "evidence_paths": [
+        "Valved/C6_Verification/postprocess/coarse_raw_replay_summary.json"
+      ],
+      "terminal_or_pause_reason": "401 saved snapshots; primary producer parser; historical 1% FAIL preserved",
+      "command": "See Valved/C6_Verification/reproduce/COMMANDS_KO.md"
+    },
+    {
+      "run_id": "VALVED_SOURCE_H_FORM_REPLAY",
+      "execution": "COMPLETED",
+      "numerical": "FAIL",
+      "model_applicability": "CONDITIONAL",
+      "experimental_validation": "NOT_AVAILABLE",
+      "reason": "h-form G and source-matched flux; no historical replacement",
+      "dependencies": [
+        "C6_BASELINE",
+        "C6_CONTRACTS"
+      ],
+      "input_hashes": {
+        "parameters": "d630e9327610a5fa5f3f35a21a99c85a76565dac515d06cd6e14ccb84904b959"
+      },
+      "command_source": "reproduce/COMMANDS_KO.md",
+      "expected_outputs": [
+        "Valved/C6_Verification/postprocess/source_h_form_v2/coarse_raw_replay_summary.json"
+      ],
+      "resource_deadline_s": null,
+      "resource_scope": "root sequential supervisor records native heavy job costs; light replay process costs in execution_manifest",
+      "numerical_gate": "qoi_contracts/pulse_contract_v1.json and declared addenda; threshold null gives no engineering PASS",
+      "model_validity_gate": "CONDITIONAL",
+      "reason_type": null,
+      "engine": "Valved",
+      "source_status_table": "Valved/C6_Verification/status_table.json",
+      "source_status_table_sha256": "39a583c4fd2dc1e49c6960930ba78210eee69bb8d77ecd323dddf51e4369a549",
+      "source_dependencies": [
+        "baseline_4074f119",
+        "pulse_contract_v1"
+      ],
+      "evidence_paths": [
+        "Valved/C6_Verification/postprocess/source_h_form_v2/coarse_raw_replay_summary.json"
+      ],
+      "terminal_or_pause_reason": "h-form G and source-matched flux; no historical replacement",
+      "command": "See Valved/C6_Verification/reproduce/COMMANDS_KO.md"
+    },
+    {
+      "run_id": "VALVED_IDEAL_GAUSSIAN_STRICT",
+      "execution": "COMPLETED",
+      "numerical": "FAIL",
+      "model_applicability": "APPLICABLE",
+      "experimental_validation": "NOT_APPLICABLE",
+      "reason": "ideal pprime versus .14g absolute p; original 1e-9Pa floor",
+      "dependencies": [
+        "C6_BASELINE",
+        "C6_CONTRACTS"
+      ],
+      "input_hashes": {
+        "parameters": "d630e9327610a5fa5f3f35a21a99c85a76565dac515d06cd6e14ccb84904b959"
+      },
+      "command_source": "reproduce/COMMANDS_KO.md",
+      "expected_outputs": [
+        "Valved/C6_Verification/postprocess/initialization_serialization_replay.json"
+      ],
+      "resource_deadline_s": null,
+      "resource_scope": "root sequential supervisor records native heavy job costs; light replay process costs in execution_manifest",
+      "numerical_gate": "qoi_contracts/pulse_contract_v1.json and declared addenda; threshold null gives no engineering PASS",
+      "model_validity_gate": "APPLICABLE",
+      "reason_type": null,
+      "engine": "Valved",
+      "source_status_table": "Valved/C6_Verification/status_table.json",
+      "source_status_table_sha256": "39a583c4fd2dc1e49c6960930ba78210eee69bb8d77ecd323dddf51e4369a549",
+      "source_dependencies": [
+        "baseline_4074f119",
+        "pulse_contract_v1"
+      ],
+      "evidence_paths": [
+        "Valved/C6_Verification/postprocess/initialization_serialization_replay.json"
+      ],
+      "terminal_or_pause_reason": "ideal pprime versus .14g absolute p; original 1e-9Pa floor",
+      "command": "See Valved/C6_Verification/reproduce/COMMANDS_KO.md"
+    },
+    {
+      "run_id": "VALVED_EXACT_14G_READBACK",
+      "execution": "COMPLETED",
+      "numerical": "PASS",
+      "model_applicability": "APPLICABLE",
+      "experimental_validation": "NOT_APPLICABLE",
+      "reason": "",
+      "dependencies": [
+        "C6_BASELINE",
+        "C6_CONTRACTS"
+      ],
+      "input_hashes": {
+        "parameters": "d630e9327610a5fa5f3f35a21a99c85a76565dac515d06cd6e14ccb84904b959"
+      },
+      "command_source": "reproduce/COMMANDS_KO.md",
+      "expected_outputs": [
+        "Valved/C6_Verification/postprocess/initialization_serialization_replay.json"
+      ],
+      "resource_deadline_s": null,
+      "resource_scope": "root sequential supervisor records native heavy job costs; light replay process costs in execution_manifest",
+      "numerical_gate": "qoi_contracts/pulse_contract_v1.json and declared addenda; threshold null gives no engineering PASS",
+      "model_validity_gate": "APPLICABLE",
+      "reason_type": null,
+      "engine": "Valved",
+      "source_status_table": "Valved/C6_Verification/status_table.json",
+      "source_status_table_sha256": "39a583c4fd2dc1e49c6960930ba78210eee69bb8d77ecd323dddf51e4369a549",
+      "source_dependencies": [
+        "baseline_4074f119",
+        "pulse_contract_v1"
+      ],
+      "evidence_paths": [
+        "Valved/C6_Verification/postprocess/initialization_serialization_replay.json"
+      ],
+      "terminal_or_pause_reason": "Completed comparison against the actually serialized .14g initial p/T fields meets the executed-input readback contract. The separate ideal unrounded Gaussian strict initialization FAIL is preserved; this PASS is not that ideal-input gate.",
+      "command": "See Valved/C6_Verification/reproduce/COMMANDS_KO.md"
+    },
+    {
+      "run_id": "VALVED_LOW_ORDER_REEXECUTION",
+      "execution": "COMPLETED",
+      "numerical": "PASS",
+      "model_applicability": "CONDITIONAL",
+      "experimental_validation": "NOT_AVAILABLE",
+      "reason": "original frozen model functions actually executed; zero-mean acoustic volume flow, not mean gas transport",
+      "dependencies": [
+        "C6_BASELINE",
+        "C6_CONTRACTS"
+      ],
+      "input_hashes": {
+        "parameters": "d630e9327610a5fa5f3f35a21a99c85a76565dac515d06cd6e14ccb84904b959"
+      },
+      "command_source": "reproduce/COMMANDS_KO.md",
+      "expected_outputs": [
+        "Valved/C6_Verification/postprocess/low_order"
+      ],
+      "resource_deadline_s": null,
+      "resource_scope": "root sequential supervisor records native heavy job costs; light replay process costs in execution_manifest",
+      "numerical_gate": "qoi_contracts/pulse_contract_v1.json and declared addenda; threshold null gives no engineering PASS",
+      "model_validity_gate": "CONDITIONAL",
+      "reason_type": null,
+      "engine": "Valved",
+      "source_status_table": "Valved/C6_Verification/status_table.json",
+      "source_status_table_sha256": "39a583c4fd2dc1e49c6960930ba78210eee69bb8d77ecd323dddf51e4369a549",
+      "source_dependencies": [
+        "baseline_4074f119",
+        "pulse_contract_v1"
+      ],
+      "evidence_paths": [
+        "Valved/C6_Verification/postprocess/low_order"
+      ],
+      "terminal_or_pause_reason": "original frozen model functions actually executed; zero-mean acoustic volume flow, not mean gas transport",
+      "command": "See Valved/C6_Verification/reproduce/COMMANDS_KO.md"
+    },
+    {
+      "run_id": "VALVED_THERMAL_SCENARIOS_REEXECUTION",
+      "execution": "COMPLETED",
+      "numerical": "PASS",
+      "model_applicability": "CONDITIONAL",
+      "experimental_validation": "NOT_AVAILABLE",
+      "reason": "243 chemical +729 wall scenarios; baseline_proxy explicitly included as nominal chamber proxy",
+      "dependencies": [
+        "C6_BASELINE",
+        "C6_CONTRACTS"
+      ],
+      "input_hashes": {
+        "parameters": "d630e9327610a5fa5f3f35a21a99c85a76565dac515d06cd6e14ccb84904b959"
+      },
+      "command_source": "reproduce/COMMANDS_KO.md",
+      "expected_outputs": [
+        "Valved/C6_Verification/postprocess/thermal_full_p5_recomputed"
+      ],
+      "resource_deadline_s": null,
+      "resource_scope": "root sequential supervisor records native heavy job costs; light replay process costs in execution_manifest",
+      "numerical_gate": "qoi_contracts/pulse_contract_v1.json and declared addenda; threshold null gives no engineering PASS",
+      "model_validity_gate": "CONDITIONAL",
+      "reason_type": null,
+      "engine": "Valved",
+      "source_status_table": "Valved/C6_Verification/status_table.json",
+      "source_status_table_sha256": "39a583c4fd2dc1e49c6960930ba78210eee69bb8d77ecd323dddf51e4369a549",
+      "source_dependencies": [
+        "baseline_4074f119",
+        "pulse_contract_v1"
+      ],
+      "evidence_paths": [
+        "Valved/C6_Verification/postprocess/thermal_full_p5_recomputed"
+      ],
+      "terminal_or_pause_reason": "243 chemical +729 wall scenarios; baseline_proxy explicitly included as nominal chamber proxy",
+      "command": "See Valved/C6_Verification/reproduce/COMMANDS_KO.md"
+    },
+    {
+      "run_id": "VALVED_MATCHED_COLD_1D",
+      "execution": "COMPLETED",
+      "numerical": "INSUFFICIENT",
+      "model_applicability": "CONDITIONAL",
+      "experimental_validation": "NOT_AVAILABLE",
+      "reason": "differences combine nonlinear/transverse/viscous/discretization/model terms; CFD acoustic energy gate fails; threshold null",
+      "dependencies": [
+        "C6_BASELINE",
+        "C6_CONTRACTS"
+      ],
+      "input_hashes": {
+        "parameters": "d630e9327610a5fa5f3f35a21a99c85a76565dac515d06cd6e14ccb84904b959"
+      },
+      "command_source": "reproduce/COMMANDS_KO.md",
+      "expected_outputs": [
+        "Valved/C6_Verification/postprocess/matched_cold_1d/execution_manifest.json"
+      ],
+      "resource_deadline_s": null,
+      "resource_scope": "root sequential supervisor records native heavy job costs; light replay process costs in execution_manifest",
+      "numerical_gate": "qoi_contracts/pulse_contract_v1.json and declared addenda; threshold null gives no engineering PASS",
+      "model_validity_gate": "CONDITIONAL",
+      "reason_type": null,
+      "engine": "Valved",
+      "source_status_table": "Valved/C6_Verification/status_table.json",
+      "source_status_table_sha256": "39a583c4fd2dc1e49c6960930ba78210eee69bb8d77ecd323dddf51e4369a549",
+      "source_dependencies": [
+        "baseline_4074f119",
+        "pulse_contract_v1"
+      ],
+      "evidence_paths": [
+        "Valved/C6_Verification/postprocess/matched_cold_1d/execution_manifest.json"
+      ],
+      "terminal_or_pause_reason": "differences combine nonlinear/transverse/viscous/discretization/model terms; CFD acoustic energy gate fails; threshold null",
+      "command": "See Valved/C6_Verification/reproduce/COMMANDS_KO.md"
+    },
+    {
+      "run_id": "VALVED_ACTUAL_FLUID_DOMAIN_AUDIT",
+      "execution": "COMPLETED",
+      "numerical": "INSUFFICIENT",
+      "model_applicability": "UNDETERMINED",
+      "experimental_validation": "NOT_AVAILABLE",
+      "reason": "supplied CAD exists and was audited; complete independent gas-metal complement/source-face partition and target-mesh quality proof remain incomplete",
+      "dependencies": [
+        "C6_BASELINE",
+        "C6_CONTRACTS"
+      ],
+      "input_hashes": {
+        "parameters": "d630e9327610a5fa5f3f35a21a99c85a76565dac515d06cd6e14ccb84904b959"
+      },
+      "command_source": "reproduce/COMMANDS_KO.md",
+      "expected_outputs": [
+        "Valved/C6_Verification/geometry/mesh_readiness.json"
+      ],
+      "resource_deadline_s": null,
+      "resource_scope": "root sequential supervisor records native heavy job costs; light replay process costs in execution_manifest",
+      "numerical_gate": "qoi_contracts/pulse_contract_v1.json and declared addenda; threshold null gives no engineering PASS",
+      "model_validity_gate": "UNDETERMINED",
+      "reason_type": "prerequisite_verification_missing",
+      "engine": "Valved",
+      "source_status_table": "Valved/C6_Verification/status_table.json",
+      "source_status_table_sha256": "39a583c4fd2dc1e49c6960930ba78210eee69bb8d77ecd323dddf51e4369a549",
+      "source_dependencies": [
+        "baseline_4074f119",
+        "pulse_contract_v1"
+      ],
+      "evidence_paths": [
+        "Valved/C6_Verification/geometry/mesh_readiness.json"
+      ],
+      "terminal_or_pause_reason": "supplied CAD exists and was audited; complete independent gas-metal complement/source-face partition and target-mesh quality proof remain incomplete",
+      "command": "See Valved/C6_Verification/reproduce/COMMANDS_KO.md"
+    },
+    {
+      "run_id": "VALVED_ACTUAL_TARGET_MESH",
+      "execution": "TOOL_BLOCKED",
+      "numerical": "NOT_ASSESSED",
+      "model_applicability": "UNDETERMINED",
+      "experimental_validation": "NOT_AVAILABLE",
+      "reason": "production native tool path not adopted; completed domain audit has unresolved prerequisite verification, not absent supplied CAD",
+      "dependencies": [
+        "C6_BASELINE",
+        "C6_CONTRACTS",
+        "C6_PRODUCTION_TOOL",
+        "C6_GEOMETRY_Valved_complete_gas_metal_partition"
+      ],
+      "input_hashes": {
+        "parameters": "d630e9327610a5fa5f3f35a21a99c85a76565dac515d06cd6e14ccb84904b959"
+      },
+      "command_source": "reproduce/COMMANDS_KO.md",
+      "expected_outputs": [
+        "Valved/C6_Verification/geometry/mesh_readiness.json"
+      ],
+      "resource_deadline_s": null,
+      "resource_scope": "root sequential supervisor records native heavy job costs; light replay process costs in execution_manifest",
+      "numerical_gate": "qoi_contracts/pulse_contract_v1.json and declared addenda; threshold null gives no engineering PASS",
+      "model_validity_gate": "UNDETERMINED",
+      "reason_type": [
+        "production_tool_blocked",
+        "prerequisite_verification_missing"
+      ],
+      "engine": "Valved",
+      "source_status_table": "Valved/C6_Verification/status_table.json",
+      "source_status_table_sha256": "39a583c4fd2dc1e49c6960930ba78210eee69bb8d77ecd323dddf51e4369a549",
+      "source_dependencies": [
+        "baseline_4074f119",
+        "pulse_contract_v1"
+      ],
+      "evidence_paths": [
+        "Valved/C6_Verification/geometry/mesh_readiness.json"
+      ],
+      "terminal_or_pause_reason": "production native tool path not adopted; completed domain audit has unresolved prerequisite verification, not absent supplied CAD",
+      "command": "See Valved/C6_Verification/reproduce/COMMANDS_KO.md"
+    },
+    {
+      "run_id": "VALVED_ACTUAL_3D_COLD",
+      "execution": "TOOL_BLOCKED",
+      "numerical": "NOT_ASSESSED",
+      "model_applicability": "UNDETERMINED",
+      "experimental_validation": "NOT_AVAILABLE",
+      "reason": "v2512 production path not adopted; actual full gas topology/mesh approval separately unresolved. v1912 only historical/analytic diagnosis",
+      "dependencies": [
+        "C6_BASELINE",
+        "C6_CONTRACTS",
+        "VALVED_ACTUAL_TARGET_MESH",
+        "C6_PRODUCTION_TOOL"
+      ],
+      "input_hashes": {
+        "parameters": "d630e9327610a5fa5f3f35a21a99c85a76565dac515d06cd6e14ccb84904b959"
+      },
+      "command_source": "reproduce/COMMANDS_KO.md",
+      "expected_outputs": [
+        "Shared/C6_Verification/tool_lock.json"
+      ],
+      "resource_deadline_s": null,
+      "resource_scope": "root sequential supervisor records native heavy job costs; light replay process costs in execution_manifest",
+      "numerical_gate": "qoi_contracts/pulse_contract_v1.json and declared addenda; threshold null gives no engineering PASS",
+      "model_validity_gate": "UNDETERMINED",
+      "reason_type": null,
+      "engine": "Valved",
+      "source_status_table": "Valved/C6_Verification/status_table.json",
+      "source_status_table_sha256": "39a583c4fd2dc1e49c6960930ba78210eee69bb8d77ecd323dddf51e4369a549",
+      "source_dependencies": [
+        "baseline_4074f119",
+        "pulse_contract_v1"
+      ],
+      "evidence_paths": [
+        "Shared/C6_Verification/tool_lock.json"
+      ],
+      "terminal_or_pause_reason": "v2512 production path not adopted; actual full gas topology/mesh approval separately unresolved. v1912 only historical/analytic diagnosis",
+      "command": "See Valved/C6_Verification/reproduce/COMMANDS_KO.md"
+    },
+    {
+      "run_id": "VALVED_HOT_AUTONOMOUS",
+      "execution": "MISSING_INPUT",
+      "numerical": "NOT_ASSESSED",
+      "model_applicability": "UNDETERMINED",
+      "experimental_validation": "NOT_AVAILABLE",
+      "reason": "actual fuel/injector/flame response/heat boundary absent; no autonomous combustion calculation",
+      "dependencies": [
+        "C6_BASELINE",
+        "C6_CONTRACTS",
+        "VALVED_ACTUAL_3D_COLD"
+      ],
+      "input_hashes": {
+        "parameters": "d630e9327610a5fa5f3f35a21a99c85a76565dac515d06cd6e14ccb84904b959"
+      },
+      "command_source": "reproduce/COMMANDS_KO.md",
+      "expected_outputs": [
+        "Valved/C6_Verification/input_ledger.json"
+      ],
+      "resource_deadline_s": null,
+      "resource_scope": "root sequential supervisor records native heavy job costs; light replay process costs in execution_manifest",
+      "numerical_gate": "qoi_contracts/pulse_contract_v1.json and declared addenda; threshold null gives no engineering PASS",
+      "model_validity_gate": "UNDETERMINED",
+      "reason_type": "physical_input_missing",
+      "engine": "Valved",
+      "source_status_table": "Valved/C6_Verification/status_table.json",
+      "source_status_table_sha256": "39a583c4fd2dc1e49c6960930ba78210eee69bb8d77ecd323dddf51e4369a549",
+      "source_dependencies": [
+        "baseline_4074f119",
+        "pulse_contract_v1"
+      ],
+      "evidence_paths": [
+        "Valved/C6_Verification/input_ledger.json"
+      ],
+      "terminal_or_pause_reason": "actual fuel/injector/flame response/heat boundary absent; no autonomous combustion calculation",
+      "command": "See Valved/C6_Verification/reproduce/COMMANDS_KO.md"
+    },
+    {
+      "run_id": "VALVED_THRUST_LIFE",
+      "execution": "MISSING_INPUT",
+      "numerical": "NOT_ASSESSED",
+      "model_applicability": "UNDETERMINED",
+      "experimental_validation": "NOT_AVAILABLE",
+      "reason": "no actual hot full-CV momentum or metal/reed load/temperature/fatigue measurements; historical mission not current gate",
+      "dependencies": [
+        "C6_BASELINE",
+        "C6_CONTRACTS",
+        "VALVED_HOT_AUTONOMOUS"
+      ],
+      "input_hashes": {
+        "parameters": "d630e9327610a5fa5f3f35a21a99c85a76565dac515d06cd6e14ccb84904b959"
+      },
+      "command_source": "reproduce/COMMANDS_KO.md",
+      "expected_outputs": [
+        "Valved/C6_Verification/input_ledger.json"
+      ],
+      "resource_deadline_s": null,
+      "resource_scope": "root sequential supervisor records native heavy job costs; light replay process costs in execution_manifest",
+      "numerical_gate": "qoi_contracts/pulse_contract_v1.json and declared addenda; threshold null gives no engineering PASS",
+      "model_validity_gate": "UNDETERMINED",
+      "reason_type": "physical_measurement_missing",
+      "engine": "Valved",
+      "source_status_table": "Valved/C6_Verification/status_table.json",
+      "source_status_table_sha256": "39a583c4fd2dc1e49c6960930ba78210eee69bb8d77ecd323dddf51e4369a549",
+      "source_dependencies": [
+        "baseline_4074f119",
+        "pulse_contract_v1"
+      ],
+      "evidence_paths": [
+        "Valved/C6_Verification/input_ledger.json"
+      ],
+      "terminal_or_pause_reason": "no actual hot full-CV momentum or metal/reed load/temperature/fatigue measurements; historical mission not current gate",
+      "command": "See Valved/C6_Verification/reproduce/COMMANDS_KO.md"
+    },
+    {
+      "run_id": "VALVED_LINEAR_REED_AT_STOP",
+      "execution": "COMPLETED",
+      "numerical": "PASS",
+      "model_applicability": "FAIL",
+      "experimental_validation": "NOT_AVAILABLE",
+      "reason": "beam coefficients recomputed; stop tip/L0.10 exceeds model0.05 limit",
+      "dependencies": [
+        "C6_BASELINE",
+        "C6_CONTRACTS"
+      ],
+      "input_hashes": {
+        "parameters": "d630e9327610a5fa5f3f35a21a99c85a76565dac515d06cd6e14ccb84904b959"
+      },
+      "command_source": "reproduce/COMMANDS_KO.md",
+      "expected_outputs": [
+        "Valved/C6_Verification/postprocess/valve_modal_recomputed.json"
+      ],
+      "resource_deadline_s": null,
+      "resource_scope": "root sequential supervisor records native heavy job costs; light replay process costs in execution_manifest",
+      "numerical_gate": "qoi_contracts/pulse_contract_v1.json and declared addenda; threshold null gives no engineering PASS",
+      "model_validity_gate": "FAIL",
+      "reason_type": null,
+      "engine": "Valved",
+      "source_status_table": "Valved/C6_Verification/status_table.json",
+      "source_status_table_sha256": "39a583c4fd2dc1e49c6960930ba78210eee69bb8d77ecd323dddf51e4369a549",
+      "source_dependencies": [
+        "baseline_4074f119",
+        "pulse_contract_v1"
+      ],
+      "evidence_paths": [
+        "Valved/C6_Verification/postprocess/valve_modal_recomputed.json"
+      ],
+      "terminal_or_pause_reason": "beam coefficients recomputed; stop tip/L0.10 exceeds model0.05 limit",
+      "command": "See Valved/C6_Verification/reproduce/COMMANDS_KO.md"
+    },
+    {
+      "run_id": "VALVED_ONEWAY_HANDOFF",
+      "execution": "COMPLETED",
+      "numerical": "INSUFFICIENT",
+      "model_applicability": "CONDITIONAL",
+      "experimental_validation": "NOT_AVAILABLE",
+      "reason": "matched pressure input is one-way; gross throughput ratio0.0004738465 does not close coupling",
+      "dependencies": [
+        "C6_BASELINE",
+        "C6_CONTRACTS"
+      ],
+      "input_hashes": {
+        "parameters": "d630e9327610a5fa5f3f35a21a99c85a76565dac515d06cd6e14ccb84904b959"
+      },
+      "command_source": "reproduce/COMMANDS_KO.md",
+      "expected_outputs": [
+        "Valved/C6_Verification/postprocess/handoff_and_bank_storage_replay.json"
+      ],
+      "resource_deadline_s": null,
+      "resource_scope": "root sequential supervisor records native heavy job costs; light replay process costs in execution_manifest",
+      "numerical_gate": "qoi_contracts/pulse_contract_v1.json and declared addenda; threshold null gives no engineering PASS",
+      "model_validity_gate": "CONDITIONAL",
+      "reason_type": null,
+      "engine": "Valved",
+      "source_status_table": "Valved/C6_Verification/status_table.json",
+      "source_status_table_sha256": "39a583c4fd2dc1e49c6960930ba78210eee69bb8d77ecd323dddf51e4369a549",
+      "source_dependencies": [
+        "baseline_4074f119",
+        "pulse_contract_v1"
+      ],
+      "evidence_paths": [
+        "Valved/C6_Verification/postprocess/handoff_and_bank_storage_replay.json"
+      ],
+      "terminal_or_pause_reason": "matched pressure input is one-way; gross throughput ratio0.0004738465 does not close coupling",
+      "command": "See Valved/C6_Verification/reproduce/COMMANDS_KO.md"
+    },
+    {
+      "run_id": "VALVED_ACTUAL_TWOWAY_FSI",
+      "execution": "MISSING_INPUT",
+      "numerical": "NOT_ASSESSED",
+      "model_applicability": "UNDETERMINED",
+      "experimental_validation": "NOT_AVAILABLE",
+      "reason": "physical reed/contact calibration absent; actual moving-surface adapter/GCL/coupled restart verification not performed",
+      "dependencies": [
+        "C6_BASELINE",
+        "C6_CONTRACTS",
+        "GCL_ALE_VERIFY",
+        "VALVED_ACTUAL_3D_COLD"
+      ],
+      "input_hashes": {
+        "parameters": "d630e9327610a5fa5f3f35a21a99c85a76565dac515d06cd6e14ccb84904b959"
+      },
+      "command_source": "reproduce/COMMANDS_KO.md",
+      "expected_outputs": [
+        "Valved/C6_Verification/ENERGY_AND_COUPLING_AUDIT_KO.md"
+      ],
+      "resource_deadline_s": null,
+      "resource_scope": "root sequential supervisor records native heavy job costs; light replay process costs in execution_manifest",
+      "numerical_gate": "qoi_contracts/pulse_contract_v1.json and declared addenda; threshold null gives no engineering PASS",
+      "model_validity_gate": "UNDETERMINED",
+      "reason_type": [
+        "physical_calibration_missing",
+        "prerequisite_verification_missing"
+      ],
+      "engine": "Valved",
+      "source_status_table": "Valved/C6_Verification/status_table.json",
+      "source_status_table_sha256": "39a583c4fd2dc1e49c6960930ba78210eee69bb8d77ecd323dddf51e4369a549",
+      "source_dependencies": [
+        "baseline_4074f119",
+        "pulse_contract_v1"
+      ],
+      "evidence_paths": [
+        "Valved/C6_Verification/ENERGY_AND_COUPLING_AUDIT_KO.md"
+      ],
+      "terminal_or_pause_reason": "physical reed/contact calibration absent; actual moving-surface adapter/GCL/coupled restart verification not performed",
+      "command": "See Valved/C6_Verification/reproduce/COMMANDS_KO.md"
+    },
+    {
+      "run_id": "VALVED_EXACT_COARSE",
+      "execution": "COMPLETED",
+      "numerical": "FAIL",
+      "model_applicability": "CONDITIONAL",
+      "experimental_validation": "NOT_AVAILABLE",
+      "reason": "source-h saved-endpoint energy gate only; strict ideal14g initialization FAIL remains separate; exact unchanged original coarse input",
+      "dependencies": [
+        "C6_BASELINE",
+        "C6_CONTRACTS"
+      ],
+      "input_hashes": {
+        "parameters": "d630e9327610a5fa5f3f35a21a99c85a76565dac515d06cd6e14ccb84904b959"
+      },
+      "command_source": "reproduce/COMMANDS_KO.md",
+      "expected_outputs": [
+        "Valved/C6_Verification/postprocess/exact_coarse"
+      ],
+      "resource_deadline_s": 1800,
+      "resource_scope": "root sequential supervisor records native heavy job costs; light replay process costs in execution_manifest",
+      "numerical_gate": "qoi_contracts/pulse_contract_v1.json and declared addenda; threshold null gives no engineering PASS",
+      "model_validity_gate": "CONDITIONAL",
+      "reason_type": null,
+      "engine": "Valved",
+      "source_status_table": "Valved/C6_Verification/status_table.json",
+      "source_status_table_sha256": "39a583c4fd2dc1e49c6960930ba78210eee69bb8d77ecd323dddf51e4369a549",
+      "source_dependencies": [
+        "baseline_4074f119",
+        "pulse_contract_v1"
+      ],
+      "evidence_paths": [
+        "Valved/C6_Verification/postprocess/exact_coarse"
+      ],
+      "terminal_or_pause_reason": "source-h saved-endpoint energy gate only; strict ideal14g initialization FAIL remains separate; exact unchanged original coarse input",
+      "command": "See Valved/C6_Verification/reproduce/COMMANDS_KO.md"
+    },
+    {
+      "run_id": "VALVED_DT_HALF",
+      "execution": "COMPLETED",
+      "numerical": "FAIL",
+      "model_applicability": "CONDITIONAL",
+      "experimental_validation": "NOT_AVAILABLE",
+      "reason": "source-h saved-endpoint energy gate only; strict ideal14g initialization FAIL remains separate; only declared one-change variant",
+      "dependencies": [
+        "C6_BASELINE",
+        "C6_CONTRACTS"
+      ],
+      "input_hashes": {
+        "parameters": "d630e9327610a5fa5f3f35a21a99c85a76565dac515d06cd6e14ccb84904b959"
+      },
+      "command_source": "reproduce/COMMANDS_KO.md",
+      "expected_outputs": [
+        "Valved/C6_Verification/postprocess/dt_half"
+      ],
+      "resource_deadline_s": 1800,
+      "resource_scope": "root sequential supervisor records native heavy job costs; light replay process costs in execution_manifest",
+      "numerical_gate": "qoi_contracts/pulse_contract_v1.json and declared addenda; threshold null gives no engineering PASS",
+      "model_validity_gate": "CONDITIONAL",
+      "reason_type": null,
+      "engine": "Valved",
+      "source_status_table": "Valved/C6_Verification/status_table.json",
+      "source_status_table_sha256": "39a583c4fd2dc1e49c6960930ba78210eee69bb8d77ecd323dddf51e4369a549",
+      "source_dependencies": [
+        "baseline_4074f119",
+        "pulse_contract_v1"
+      ],
+      "evidence_paths": [
+        "Valved/C6_Verification/postprocess/dt_half"
+      ],
+      "terminal_or_pause_reason": "source-h saved-endpoint energy gate only; strict ideal14g initialization FAIL remains separate; only declared one-change variant",
+      "command": "See Valved/C6_Verification/reproduce/COMMANDS_KO.md"
+    },
+    {
+      "run_id": "VALVED_OUTER8",
+      "execution": "COMPLETED",
+      "numerical": "PASS",
+      "model_applicability": "CONDITIONAL",
+      "experimental_validation": "NOT_AVAILABLE",
+      "reason": "source-h saved-endpoint energy gate only; strict ideal14g initialization FAIL remains separate; only declared one-change variant",
+      "dependencies": [
+        "C6_BASELINE",
+        "C6_CONTRACTS"
+      ],
+      "input_hashes": {
+        "parameters": "d630e9327610a5fa5f3f35a21a99c85a76565dac515d06cd6e14ccb84904b959"
+      },
+      "command_source": "reproduce/COMMANDS_KO.md",
+      "expected_outputs": [
+        "Valved/C6_Verification/postprocess/outer8"
+      ],
+      "resource_deadline_s": 1800,
+      "resource_scope": "root sequential supervisor records native heavy job costs; light replay process costs in execution_manifest",
+      "numerical_gate": "qoi_contracts/pulse_contract_v1.json and declared addenda; threshold null gives no engineering PASS",
+      "model_validity_gate": "CONDITIONAL",
+      "reason_type": null,
+      "engine": "Valved",
+      "source_status_table": "Valved/C6_Verification/status_table.json",
+      "source_status_table_sha256": "39a583c4fd2dc1e49c6960930ba78210eee69bb8d77ecd323dddf51e4369a549",
+      "source_dependencies": [
+        "baseline_4074f119",
+        "pulse_contract_v1"
+      ],
+      "evidence_paths": [
+        "Valved/C6_Verification/postprocess/outer8"
+      ],
+      "terminal_or_pause_reason": "source-h saved-endpoint energy gate only; strict ideal14g initialization FAIL remains separate; only declared one-change variant",
+      "command": "See Valved/C6_Verification/reproduce/COMMANDS_KO.md"
+    },
+    {
+      "run_id": "GCL_ALE_VERIFY",
+      "dependencies": [
+        "C6_PRODUCTION_TOOL",
+        "C6_CONTRACTS"
+      ],
+      "execution": "TOOL_BLOCKED",
+      "numerical": "NOT_ASSESSED",
+      "model_applicability": "UNDETERMINED",
+      "experimental_validation": "NOT_APPLICABLE",
+      "terminal_or_pause_reason": "No eligible production moving-mesh/adapter setup. Fixed-mesh tube result does not prove GCL/ALE. Sliding rotor and deforming-reed claims blocked.",
+      "evidence_paths": [
+        "Shared/C6_Verification/predeclared_gates.json",
+        "Shared/C6_Verification/common_interfaces.json"
+      ],
+      "input_hashes": {
+        "Shared/C6_Verification/predeclared_gates.json": "65da38f883b69f5ad03477af7d00181bc2ea18451adc7dcfbafc5da382dcbfb6",
+        "Shared/C6_Verification/common_interfaces.json": "709259f9c54bbd41c9fb7d3d02bf07b05c1c52fee88abdb4b60a19e4cf9e9514"
+      },
+      "command": null,
+      "command_state": "NOT_EXECUTED",
+      "expected_outputs": [
+        "Shared/C6_Verification/predeclared_gates.json",
+        "Shared/C6_Verification/common_interfaces.json"
+      ],
+      "resource_deadline_s": null,
+      "numerical_gate": "Source contracts listed in qoi_contracts.json; no new thresholds from this index",
+      "model_validity_gate": "Scope and limitations in linked evidence; engine validation requires separate inputs"
+    },
+    {
+      "run_id": "C6_SYNTHETIC_THERMAL",
+      "dependencies": [
+        "C6_RESOURCES",
+        "C6_CONTRACTS"
+      ],
+      "execution": "COMPLETED",
+      "numerical": "PASS",
+      "model_applicability": "APPLICABLE",
+      "experimental_validation": "NOT_APPLICABLE",
+      "terminal_or_pause_reason": "Six native CalculiX2.20 conduction/expansion mathematical coupons; no actual engine materials/loads or lifetime claim.",
+      "evidence_paths": [
+        "Turbojet/C6_Verification/geometry/structure/REPORT_KO.md",
+        "Turbojet/C6_Verification/independent_checks/thermal_coupon_replay.json"
+      ],
+      "input_hashes": {
+        "Turbojet/C6_Verification/geometry/structure/REPORT_KO.md": "331e3ee307b29537d2a3cc2ca4d360bc65746e09fe555aa067d0d2e3dbc5eb1c",
+        "Turbojet/C6_Verification/independent_checks/thermal_coupon_replay.json": "d48625894fd628f80f50a3d11a2e39605dfc2fd5a8673c878e1acf0c14f03c36"
+      },
+      "command": "See resource_pilot/jobs/C6_STRUCT_THERMAL_SYNTAX_FIX.json",
+      "command_state": "RECORDED",
+      "expected_outputs": [
+        "Turbojet/C6_Verification/geometry/structure/REPORT_KO.md",
+        "Turbojet/C6_Verification/independent_checks/thermal_coupon_replay.json"
+      ],
+      "resource_deadline_s": 1800,
+      "numerical_gate": "Source contracts listed in qoi_contracts.json; no new thresholds from this index",
+      "model_validity_gate": "Scope and limitations in linked evidence; engine validation requires separate inputs"
+    },
+    {
+      "run_id": "C6_INDEPENDENT_REPLAY",
+      "dependencies": [
+        "C6_BASELINE",
+        "C6_HISTORICAL_TOOL",
+        "C6_SYNTHETIC_THERMAL"
+      ],
+      "execution": "COMPLETED",
+      "numerical": "INSUFFICIENT",
+      "model_applicability": "CONDITIONAL",
+      "experimental_validation": "NOT_AVAILABLE",
+      "terminal_or_pause_reason": "Independent parsers/equations confirm scoped PASS and FAIL separately. Overall engine accuracy is not established.",
+      "evidence_paths": [
+        "Shared/C6_Verification/independent_checks/independent_summary.json",
+        "Shared/C6_Verification/independent_checks/REPORT_KO.md"
+      ],
+      "input_hashes": {
+        "Shared/C6_Verification/independent_checks/independent_summary.json": "00a350365ac6e5cd56c2524124a0fea5bf48a93e86392d6550f4b683927557dc",
+        "Shared/C6_Verification/independent_checks/REPORT_KO.md": "f2c306e196c2749ebceeabe9c93dc99de67e0dd5c99178638b7fa485a71c8322"
+      },
+      "command": "See engine independent_checks/REPORT_KO.md commands",
+      "command_state": "RECORDED",
+      "expected_outputs": [
+        "Shared/C6_Verification/independent_checks/independent_summary.json",
+        "Shared/C6_Verification/independent_checks/REPORT_KO.md"
+      ],
+      "resource_deadline_s": null,
+      "numerical_gate": "Source contracts listed in qoi_contracts.json; no new thresholds from this index",
+      "model_validity_gate": "Scope and limitations in linked evidence; engine validation requires separate inputs"
+    }
+  ],
+  "active_nodes": [],
+  "missing_evidence_paths": [],
+  "empty_terminal_or_pause_reasons": [],
+  "initial_campaign_execution_inventory_terminal": true,
+  "note": "Terminal inventory does not mean numerical/model PASS. Astra final acceptance is separately recorded in review_log. No completion percentage."
+}

@@ -1,0 +1,25 @@
+{
+  "schema": "C6-independent-source-h-storage-addendum-v1",
+  "frozen_before_independent_source_h_calculation": true,
+  "trigger": "Native raw EOS quotient reportedly differs from nominal R at about 1e-12 relative; deriving h-equation storage by substituting nominal cv and R can contaminate a 1Pa acoustic-energy scale. New method follows the written h equation directly. Peer findings were disclosed before this independent addendum; no acceptance threshold is changed.",
+  "prior_contracts": ["CHECK_CONTRACTS.json", "SOURCE_ENERGY_ADDENDUM.json", "NATIVE_TUBE_CONTRACT.json"],
+  "historical_policy": "Preserve all original nominal-cv/R ledgers and results. Source-matched no-visc result in the prior addendum remains an approximate-EOS reconstruction, not exact h-storage. New h-form is separately labelled.",
+  "cp": "Parse literal Cp from each constant/thermophysicalProperties, expected 1004.675 J/(kg K); do not infer cp from nominal gamma and R",
+  "G_h_J": "sum([Cp_literal*rho*(T-T0)-(p-p0)+rho*|U|^2/2]*V), directly from d(rho*h+rho*K)/dt-dp/dt with h=Cp*T, Hf=0; no EOS substitution",
+  "pulse": {
+    "numerator": "G_h(tf)-G_h(t0)+integral(FG+Fq)dt, no viscous-work term as absent in source",
+    "flux": "Existing independent boundary-FG history uses cp=gamma_nominal*R_nominal/(gamma_nominal-1); quantify its floating-point difference from Cp_literal and a conservative bound |dCp|*integral(sum|phi|)*max_saved|T-T0|. Rescale heat flux by Cp_literal/cp_nominal. This is source-term-consistent endpoint reconstruction with bounded roundoff-level flux coefficient error, not exact solver-stage residual",
+    "initial_rho": "rho absent at time0; preserve explicitly derived p/(R_nominal*T), not pretend directly saved or exact runtime-R reconstruction",
+    "denominator": "same independent initial quadratic acoustic A0",
+    "threshold": 0.01
+  },
+  "native": {
+    "numerator": "G_h(N)-G_h(0)+0.5*[(G_h(N)-G_h(N-1))-(G_h(1)-G_h(0))], Euler first step plus constant-dt BDF2 aggregate",
+    "flux": "Periodic paired internal interfaces cancel; inviscid rigid adiabatic wall",
+    "denominator": "same independent analytic conservative-cell-mean quadratic A0",
+    "threshold": 0.01,
+    "initial_rho": "Nominal-R-derived p/(RT), clearly assumed. If runtime RR/molWeight source is verified later, exact runtime initial reconstruction is a separate addendum, not silently substituted"
+  },
+  "diagnostics": ["Runtime p/(rho*T) quotient from saved fields, not an independently verified universal constant", "Integral p-rho*R_nominal*T", "Difference between prior G_R and direct h-form G_h", "source-form storage remains distinct from positive quadratic acoustic energy"],
+  "limits": "No assertion of exact nonlinear PIMPLE-stage conservation, GCL, combustion, actual hardware applicability or experimental validation"
+}

@@ -1,0 +1,225 @@
+{
+  "run_id": "C6_STRUCT_THERMAL_LOADER_FIX",
+  "kind": "solver",
+  "command": [
+    "python",
+    "Turbojet/C6_Verification/geometry/structure/run_thermal_coupons.py",
+    "--ccx",
+    "/workspace/work/turbojet_c3/03_structure/tools/root/usr/bin/ccx",
+    "--library-path",
+    "/workspace/work/turbojet_c3/03_structure/tools/root/usr/lib/x86_64-linux-gnu",
+    "--attempt",
+    "loader_fix"
+  ],
+  "cwd": "/workspace/rocket-planer",
+  "requested_at_utc": "2026-10-23T15:30:35.919808+00:00",
+  "admission": {
+    "before": {
+      "timestamp_utc": "2026-10-23T15:30:35.810683+00:00",
+      "os_release": "PRETTY_NAME=\"Debian GNU/Linux 13 (trixie)\"\nNAME=\"Debian GNU/Linux\"\nVERSION_ID=\"13\"\nVERSION=\"13 (trixie)\"\nVERSION_CODENAME=trixie\nDEBIAN_VERSION_FULL=13.6\nID=debian\nHOME_URL=\"https://www.debian.org/\"\nSUPPORT_URL=\"https://www.debian.org/support\"\nBUG_REPORT_URL=\"https://bugs.debian.org/\"\n",
+      "kernel": "6.18.55",
+      "architecture": "x86_64",
+      "affinity": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      "cpu_quota_equivalent": 4.0,
+      "effective_cpu_upper_bound": 4.0,
+      "cgroup_membership": "0::/\n",
+      "cgroup": {
+        "cpu.max": "400000 100000",
+        "cpuset.cpus.effective": "0-4",
+        "memory.max": "17179869184",
+        "memory.current": "4227178496",
+        "memory.high": "max",
+        "memory.events": "low 0\nhigh 0\nmax 31442\noom 0\noom_kill 0\noom_group_kill 0",
+        "memory.stat": "anon 44421120\nfile 3840176128\nkernel 341278720\nkernel_stack 540672\npagetables 1433600\nsec_pagetables 0\npercpu 13664\nsock 0\nvmalloc 0\nshmem 2867200\nfile_mapped 24576\nfile_dirty 2502656\nfile_writeback 0\nswapcached 0\nanon_thp 0\nfile_thp 56623104\nshmem_thp 0\ninactive_anon 44367872\nactive_anon 2875392\ninactive_file 1032830976\nactive_file 2804477952\nunevictable 0\nslab_reclaimable 333995888\nslab_unreclaimable 1709200\nslab 335705088\nworkingset_refault_anon 0\nworkingset_refault_file 172506\nworkingset_activate_anon 0\nworkingset_activate_file 172429\nworkingset_restore_anon 0\nworkingset_restore_file 1097\nworkingset_nodereclaim 0\npgdemote_kswapd 0\npgdemote_direct 0\npgdemote_khugepaged 0\npgdemote_proactive 0\npgscan 2332565\npgsteal 2332557\npswpin 0\npswpout 0\npgscan_kswapd 82641\npgscan_direct 2249924\npgscan_khugepaged 0\npgscan_proactive 0\npgsteal_kswapd 82641\npgsteal_direct 2249916\npgsteal_khugepaged 0\npgsteal_proactive 0\npgfault 503585590\npgmajfault 3960\npgrefill 2517\npgactivate 3748084\npgdeactivate 2517\npglazyfree 2\npglazyfreed 0\nswpin_zero 0\nswpout_zero 0\nthp_fault_alloc 31880\nthp_collapse_alloc 103\nthp_swpout 0\nthp_swpout_fallback 0",
+        "memory.swap.max": "max",
+        "memory.swap.current": "0",
+        "pids.max": "max"
+      },
+      "ancestor_scope": "Only namespace-visible cgroup root is accessible; host ancestors are not inferred.",
+      "memory_limit_bytes": 17179869184,
+      "memory_total_admission_ceiling_bytes": 12884901888.0,
+      "disk": {
+        "total_bytes": 33770192896,
+        "used_bytes": 18611195904,
+        "free_bytes": 13424234496
+      },
+      "inodes_free": 2000665,
+      "swap": "Filename\t\t\t\tType\t\tSize\t\tUsed\t\tPriority\n",
+      "rlimits": {
+        "RLIMIT_CPU": [
+          -1,
+          -1
+        ],
+        "RLIMIT_AS": [
+          -1,
+          -1
+        ],
+        "RLIMIT_FSIZE": [
+          -1,
+          -1
+        ],
+        "RLIMIT_NOFILE": [
+          16384,
+          16384
+        ]
+      },
+      "platform_process_deadline": "Not exposed; campaign supervisor supplies bounded deadlines.",
+      "tools": {
+        "blender": "/usr/bin/blender",
+        "rhoPimpleFoam": null,
+        "rhoCentralFoam": null,
+        "blockMesh": null,
+        "surfaceCheck": null,
+        "checkMesh": null,
+        "ccx": null,
+        "gmsh": null,
+        "mpirun": "/usr/bin/mpirun",
+        "apt-get": "/usr/local/bin/apt-get"
+      }
+    },
+    "incremental_memory_bytes": 268435456.0,
+    "conservative_output_peak_bytes": 10485760.0,
+    "future_extra_D_bytes": 0,
+    "remaining_output_allowance_B_bytes": 8450280017,
+    "already_generated_C6_bytes": 139654575,
+    "solver_wall_used_s": 108.09908810700124
+  },
+  "deadline_s": 180.0,
+  "accepted_step_limit": 0,
+  "notes": [
+    "Process-group RSS is diagnostic only; admission and live limit use total cgroup memory.current including cache.",
+    "Job wall time is counted once; participant CPU and RSS must be recorded separately for a future coupled run.",
+    "Execution completion does not imply numerical or model PASS."
+  ],
+  "supervisor_sha256": "7b5631da6b6bc6f873e856156af7ccc2d5bde3c192ff0964ea9fef820669f38c",
+  "resource_probe_sha256": "9a4d695bd88fe49ec9cf1dac5d61d654b24930021678c147922ac5055362a41b",
+  "field_monitor": {
+    "enabled": false,
+    "case": null,
+    "fields": [
+      "p",
+      "rho",
+      "T"
+    ],
+    "scope": "completed-looking latest ASCII internal fields; partial writes skipped; not every unsaved solver substep"
+  },
+  "command_file_hashes": {
+    "/workspace/rocket-planer/Turbojet/C6_Verification/geometry/structure/run_thermal_coupons.py": "6aa5e4ada188dd3ab1ad0cceb348cf7b4bf5ead0e74c8485dd4b4d3156c9e86b",
+    "/workspace/work/turbojet_c3/03_structure/tools/root/usr/bin/ccx": "81c2328069d346262e6327941d598f9f5746a5a4d71eda378ea300f35ef4ed5f"
+  },
+  "input_manifest": {
+    "path": "Turbojet/C6_Verification/geometry/structure/coupon_manifest.json",
+    "sha256": "f3513a15d02ae4e3d4abf18c606c0c742a85c9ed87f0468e705f64f5d3aa24dc"
+  },
+  "execution": "FAILED",
+  "returncode": 1,
+  "stop_reason": null,
+  "wall_s": 0.4058583650039509,
+  "completed_step_log_markers": 0,
+  "last_logged_time": null,
+  "process_group_peak_rss_sampled_bytes": 1966080,
+  "sampling_interval_s": 0.2,
+  "resource_samples": [
+    {
+      "elapsed_s": 0.0004957540004397742,
+      "memory_current_bytes": 4227604480,
+      "process_group_rss_bytes": 1966080,
+      "disk_free_bytes": 13424226304,
+      "inodes_free": 2000663,
+      "pids": [
+        34733
+      ]
+    },
+    {
+      "elapsed_s": 0.20313382500171429,
+      "memory_current_bytes": 4235149312,
+      "process_group_rss_bytes": 0,
+      "disk_free_bytes": 13424185344,
+      "inodes_free": 2000653,
+      "pids": [
+        34733
+      ]
+    }
+  ],
+  "after": {
+    "timestamp_utc": "2026-10-23T15:30:36.440847+00:00",
+    "os_release": "PRETTY_NAME=\"Debian GNU/Linux 13 (trixie)\"\nNAME=\"Debian GNU/Linux\"\nVERSION_ID=\"13\"\nVERSION=\"13 (trixie)\"\nVERSION_CODENAME=trixie\nDEBIAN_VERSION_FULL=13.6\nID=debian\nHOME_URL=\"https://www.debian.org/\"\nSUPPORT_URL=\"https://www.debian.org/support\"\nBUG_REPORT_URL=\"https://bugs.debian.org/\"\n",
+    "kernel": "6.18.55",
+    "architecture": "x86_64",
+    "affinity": [
+      0,
+      1,
+      2,
+      3,
+      4
+    ],
+    "cpu_quota_equivalent": 4.0,
+    "effective_cpu_upper_bound": 4.0,
+    "cgroup_membership": "0::/\n",
+    "cgroup": {
+      "cpu.max": "400000 100000",
+      "cpuset.cpus.effective": "0-4",
+      "memory.max": "17179869184",
+      "memory.current": "4227878912",
+      "memory.high": "max",
+      "memory.events": "low 0\nhigh 0\nmax 31442\noom 0\noom_kill 0\noom_group_kill 0",
+      "memory.stat": "anon 44867584\nfile 3840212992\nkernel 341291008\nkernel_stack 540672\npagetables 1433600\nsec_pagetables 0\npercpu 13552\nsock 0\nvmalloc 0\nshmem 2867200\nfile_mapped 24576\nfile_dirty 2564096\nfile_writeback 0\nswapcached 0\nanon_thp 0\nfile_thp 56623104\nshmem_thp 0\ninactive_anon 44765184\nactive_anon 2875392\ninactive_file 1032708096\nactive_file 2804609024\nunevictable 0\nslab_reclaimable 334033520\nslab_unreclaimable 1696616\nslab 335730136\nworkingset_refault_anon 0\nworkingset_refault_file 172506\nworkingset_activate_anon 0\nworkingset_activate_file 172429\nworkingset_restore_anon 0\nworkingset_restore_file 1097\nworkingset_nodereclaim 0\npgdemote_kswapd 0\npgdemote_direct 0\npgdemote_khugepaged 0\npgdemote_proactive 0\npgscan 2332565\npgsteal 2332557\npswpin 0\npswpout 0\npgscan_kswapd 82641\npgscan_direct 2249924\npgscan_khugepaged 0\npgscan_proactive 0\npgsteal_kswapd 82641\npgsteal_direct 2249916\npgsteal_khugepaged 0\npgsteal_proactive 0\npgfault 503591641\npgmajfault 3960\npgrefill 2517\npgactivate 3748117\npgdeactivate 2517\npglazyfree 2\npglazyfreed 0\nswpin_zero 0\nswpout_zero 0\nthp_fault_alloc 31880\nthp_collapse_alloc 103\nthp_swpout 0\nthp_swpout_fallback 0",
+      "memory.swap.max": "max",
+      "memory.swap.current": "0",
+      "pids.max": "max"
+    },
+    "ancestor_scope": "Only namespace-visible cgroup root is accessible; host ancestors are not inferred.",
+    "memory_limit_bytes": 17179869184,
+    "memory_total_admission_ceiling_bytes": 12884901888.0,
+    "disk": {
+      "total_bytes": 33770192896,
+      "used_bytes": 18611245056,
+      "free_bytes": 13424185344
+    },
+    "inodes_free": 2000653,
+    "swap": "Filename\t\t\t\tType\t\tSize\t\tUsed\t\tPriority\n",
+    "rlimits": {
+      "RLIMIT_CPU": [
+        -1,
+        -1
+      ],
+      "RLIMIT_AS": [
+        -1,
+        -1
+      ],
+      "RLIMIT_FSIZE": [
+        -1,
+        -1
+      ],
+      "RLIMIT_NOFILE": [
+        16384,
+        16384
+      ]
+    },
+    "platform_process_deadline": "Not exposed; campaign supervisor supplies bounded deadlines.",
+    "tools": {
+      "blender": "/usr/bin/blender",
+      "rhoPimpleFoam": null,
+      "rhoCentralFoam": null,
+      "blockMesh": null,
+      "surfaceCheck": null,
+      "checkMesh": null,
+      "ccx": null,
+      "gmsh": null,
+      "mpirun": "/usr/bin/mpirun",
+      "apt-get": "/usr/local/bin/apt-get"
+    }
+  },
+  "output_growth_bytes": 11430,
+  "nonphysical_saved_fields": [],
+  "final_log_reparsed": true,
+  "log": "Shared/C6_Verification/resource_pilot/jobs/C6_STRUCT_THERMAL_LOADER_FIX.log",
+  "log_sha256": "72103c04eee64350689725accb481200f99c7f3be588a86e2ce1ddbb3d53523b",
+  "checkpoint_status": "Not inferred; engine-specific checker must verify actual fields and cumulative integrals."
+}

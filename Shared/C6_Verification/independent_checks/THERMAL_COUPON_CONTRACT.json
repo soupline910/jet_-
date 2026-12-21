@@ -1,0 +1,21 @@
+{
+  "schema": "C6-independent-thermal-coupon-contract-v1",
+  "frozen_before_independent_dat_read": true,
+  "scope": "CalculiX native synthetic straight-brick thermal mathematical verification, n=4/8/16; not engine load/material/support/strength validation",
+  "source": "Turbojet/C6_Verification/geometry/structure/coupon_attempts/syntax_nset_wrap/C6_{conduction,expansion}_n*/model.inp and model.dat",
+  "parser": "Own keyword-state input deck and labelled output .dat parser; no producer checker imports",
+  "conduction": {
+    "analytic": "Steady 1D uniform-k bar, length0.1m, T(0)=300K,T(L)=400K, insulated lateral faces: T(x)=300+100*x/L, q_x=-k*100/L, q_y=q_z=0; k literal30 W/(m K)",
+    "temperature_metric": "max nodal |T-T_exact|/100K <=1e-6",
+    "flux_metric": "max integration-point vector component error /30000 W/m2 <=1e-6"
+  },
+  "expansion": {
+    "analytic": "Uniform isotropic deltaT100K, alpha=1.2e-5/K, stress-free reference293.15K, final393.15K; roller planes x=0 Ux=0,y=0 Uy=0,z=0 Uz=0 permit u=alpha*deltaT*(x,y,z) and zero stress",
+    "displacement_metric": "max component |u-u_exact|/(alpha*deltaT*0.1m) <=1e-6",
+    "stress_metric": "max integration-point |stress_component|/(E*alpha*deltaT) <=1e-6, E literal200GPa"
+  },
+  "tolerance_provenance": "Independent project analytic-check tolerance1e-6 selected before reading .dat. Preserved primary predeclaration, if different, is reported separately; no post-result relaxation",
+  "precision": "Record dimensional errors and .dat print precision; linear exact solutions can be roundoff/print-precision dominated, not useful observed-order/GCI examples",
+  "provenance": "Hash each deck,dat,execution log and compare readback node/element connectivity against frozen mesh_contract; preserve both prior loader and nset-line setup failures",
+  "four_statuses": {"model_applicability": "APPLICABLE", "experimental_validation": "NOT_APPLICABLE"}
+}

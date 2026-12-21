@@ -1,0 +1,458 @@
+[
+  {
+    "run_id": "VALVED_SAVED_COARSE_REPLAY",
+    "execution": "COMPLETED",
+    "numerical": "FAIL",
+    "model_applicability": "CONDITIONAL",
+    "experimental_validation": "NOT_AVAILABLE",
+    "evidence": "postprocess/coarse_raw_replay_summary.json",
+    "reason": "401 saved snapshots; primary producer parser; historical 1% FAIL preserved",
+    "dependencies": [
+      "baseline_4074f119",
+      "pulse_contract_v1"
+    ],
+    "input_hashes": {
+      "parameters": "d630e9327610a5fa5f3f35a21a99c85a76565dac515d06cd6e14ccb84904b959"
+    },
+    "command_source": "reproduce/COMMANDS_KO.md",
+    "expected_outputs": [
+      "postprocess/coarse_raw_replay_summary.json"
+    ],
+    "resource_deadline_s": null,
+    "resource_scope": "root sequential supervisor records native heavy job costs; light replay process costs in execution_manifest",
+    "numerical_gate": "qoi_contracts/pulse_contract_v1.json and declared addenda; threshold null gives no engineering PASS",
+    "model_validity_gate": "CONDITIONAL",
+    "reason_type": null
+  },
+  {
+    "run_id": "VALVED_SOURCE_H_FORM_REPLAY",
+    "execution": "COMPLETED",
+    "numerical": "FAIL",
+    "model_applicability": "CONDITIONAL",
+    "experimental_validation": "NOT_AVAILABLE",
+    "evidence": "postprocess/source_h_form_v2/coarse_raw_replay_summary.json",
+    "reason": "h-form G and source-matched flux; no historical replacement",
+    "dependencies": [
+      "baseline_4074f119",
+      "pulse_contract_v1"
+    ],
+    "input_hashes": {
+      "parameters": "d630e9327610a5fa5f3f35a21a99c85a76565dac515d06cd6e14ccb84904b959"
+    },
+    "command_source": "reproduce/COMMANDS_KO.md",
+    "expected_outputs": [
+      "postprocess/source_h_form_v2/coarse_raw_replay_summary.json"
+    ],
+    "resource_deadline_s": null,
+    "resource_scope": "root sequential supervisor records native heavy job costs; light replay process costs in execution_manifest",
+    "numerical_gate": "qoi_contracts/pulse_contract_v1.json and declared addenda; threshold null gives no engineering PASS",
+    "model_validity_gate": "CONDITIONAL",
+    "reason_type": null
+  },
+  {
+    "run_id": "VALVED_IDEAL_GAUSSIAN_STRICT",
+    "execution": "COMPLETED",
+    "numerical": "FAIL",
+    "model_applicability": "APPLICABLE",
+    "experimental_validation": "NOT_APPLICABLE",
+    "evidence": "postprocess/initialization_serialization_replay.json",
+    "reason": "ideal pprime versus .14g absolute p; original 1e-9Pa floor",
+    "dependencies": [
+      "baseline_4074f119",
+      "pulse_contract_v1"
+    ],
+    "input_hashes": {
+      "parameters": "d630e9327610a5fa5f3f35a21a99c85a76565dac515d06cd6e14ccb84904b959"
+    },
+    "command_source": "reproduce/COMMANDS_KO.md",
+    "expected_outputs": [
+      "postprocess/initialization_serialization_replay.json"
+    ],
+    "resource_deadline_s": null,
+    "resource_scope": "root sequential supervisor records native heavy job costs; light replay process costs in execution_manifest",
+    "numerical_gate": "qoi_contracts/pulse_contract_v1.json and declared addenda; threshold null gives no engineering PASS",
+    "model_validity_gate": "APPLICABLE",
+    "reason_type": null
+  },
+  {
+    "run_id": "VALVED_EXACT_14G_READBACK",
+    "execution": "COMPLETED",
+    "numerical": "PASS",
+    "model_applicability": "APPLICABLE",
+    "experimental_validation": "NOT_APPLICABLE",
+    "evidence": "postprocess/initialization_serialization_replay.json",
+    "reason": "",
+    "dependencies": [
+      "baseline_4074f119",
+      "pulse_contract_v1"
+    ],
+    "input_hashes": {
+      "parameters": "d630e9327610a5fa5f3f35a21a99c85a76565dac515d06cd6e14ccb84904b959"
+    },
+    "command_source": "reproduce/COMMANDS_KO.md",
+    "expected_outputs": [
+      "postprocess/initialization_serialization_replay.json"
+    ],
+    "resource_deadline_s": null,
+    "resource_scope": "root sequential supervisor records native heavy job costs; light replay process costs in execution_manifest",
+    "numerical_gate": "qoi_contracts/pulse_contract_v1.json and declared addenda; threshold null gives no engineering PASS",
+    "model_validity_gate": "APPLICABLE",
+    "reason_type": null
+  },
+  {
+    "run_id": "VALVED_LOW_ORDER_REEXECUTION",
+    "execution": "COMPLETED",
+    "numerical": "PASS",
+    "model_applicability": "CONDITIONAL",
+    "experimental_validation": "NOT_AVAILABLE",
+    "evidence": "postprocess/low_order/",
+    "reason": "original frozen model functions actually executed; zero-mean acoustic volume flow, not mean gas transport",
+    "dependencies": [
+      "baseline_4074f119",
+      "pulse_contract_v1"
+    ],
+    "input_hashes": {
+      "parameters": "d630e9327610a5fa5f3f35a21a99c85a76565dac515d06cd6e14ccb84904b959"
+    },
+    "command_source": "reproduce/COMMANDS_KO.md",
+    "expected_outputs": [
+      "postprocess/low_order/"
+    ],
+    "resource_deadline_s": null,
+    "resource_scope": "root sequential supervisor records native heavy job costs; light replay process costs in execution_manifest",
+    "numerical_gate": "qoi_contracts/pulse_contract_v1.json and declared addenda; threshold null gives no engineering PASS",
+    "model_validity_gate": "CONDITIONAL",
+    "reason_type": null
+  },
+  {
+    "run_id": "VALVED_THERMAL_SCENARIOS_REEXECUTION",
+    "execution": "COMPLETED",
+    "numerical": "PASS",
+    "model_applicability": "CONDITIONAL",
+    "experimental_validation": "NOT_AVAILABLE",
+    "evidence": "postprocess/thermal_full_p5_recomputed/",
+    "reason": "243 chemical +729 wall scenarios; baseline_proxy explicitly included as nominal chamber proxy",
+    "dependencies": [
+      "baseline_4074f119",
+      "pulse_contract_v1"
+    ],
+    "input_hashes": {
+      "parameters": "d630e9327610a5fa5f3f35a21a99c85a76565dac515d06cd6e14ccb84904b959"
+    },
+    "command_source": "reproduce/COMMANDS_KO.md",
+    "expected_outputs": [
+      "postprocess/thermal_full_p5_recomputed/"
+    ],
+    "resource_deadline_s": null,
+    "resource_scope": "root sequential supervisor records native heavy job costs; light replay process costs in execution_manifest",
+    "numerical_gate": "qoi_contracts/pulse_contract_v1.json and declared addenda; threshold null gives no engineering PASS",
+    "model_validity_gate": "CONDITIONAL",
+    "reason_type": null
+  },
+  {
+    "run_id": "VALVED_MATCHED_COLD_1D",
+    "execution": "COMPLETED",
+    "numerical": "INSUFFICIENT",
+    "model_applicability": "CONDITIONAL",
+    "experimental_validation": "NOT_AVAILABLE",
+    "evidence": "postprocess/matched_cold_1d/execution_manifest.json",
+    "reason": "differences combine nonlinear/transverse/viscous/discretization/model terms; CFD acoustic energy gate fails; threshold null",
+    "dependencies": [
+      "baseline_4074f119",
+      "pulse_contract_v1"
+    ],
+    "input_hashes": {
+      "parameters": "d630e9327610a5fa5f3f35a21a99c85a76565dac515d06cd6e14ccb84904b959"
+    },
+    "command_source": "reproduce/COMMANDS_KO.md",
+    "expected_outputs": [
+      "postprocess/matched_cold_1d/execution_manifest.json"
+    ],
+    "resource_deadline_s": null,
+    "resource_scope": "root sequential supervisor records native heavy job costs; light replay process costs in execution_manifest",
+    "numerical_gate": "qoi_contracts/pulse_contract_v1.json and declared addenda; threshold null gives no engineering PASS",
+    "model_validity_gate": "CONDITIONAL",
+    "reason_type": null
+  },
+  {
+    "run_id": "VALVED_ACTUAL_FLUID_DOMAIN_AUDIT",
+    "execution": "COMPLETED",
+    "numerical": "INSUFFICIENT",
+    "model_applicability": "UNDETERMINED",
+    "experimental_validation": "NOT_AVAILABLE",
+    "evidence": "geometry/mesh_readiness.json",
+    "reason": "supplied CAD exists and was audited; complete independent gas-metal complement/source-face partition and target-mesh quality proof remain incomplete",
+    "dependencies": [
+      "baseline_4074f119",
+      "pulse_contract_v1"
+    ],
+    "input_hashes": {
+      "parameters": "d630e9327610a5fa5f3f35a21a99c85a76565dac515d06cd6e14ccb84904b959"
+    },
+    "command_source": "reproduce/COMMANDS_KO.md",
+    "expected_outputs": [
+      "geometry/mesh_readiness.json"
+    ],
+    "resource_deadline_s": null,
+    "resource_scope": "root sequential supervisor records native heavy job costs; light replay process costs in execution_manifest",
+    "numerical_gate": "qoi_contracts/pulse_contract_v1.json and declared addenda; threshold null gives no engineering PASS",
+    "model_validity_gate": "UNDETERMINED",
+    "reason_type": "prerequisite_verification_missing"
+  },
+  {
+    "run_id": "VALVED_ACTUAL_TARGET_MESH",
+    "execution": "TOOL_BLOCKED",
+    "numerical": "NOT_ASSESSED",
+    "model_applicability": "UNDETERMINED",
+    "experimental_validation": "NOT_AVAILABLE",
+    "evidence": "geometry/mesh_readiness.json",
+    "reason": "production native tool path not adopted; completed domain audit has unresolved prerequisite verification, not absent supplied CAD",
+    "dependencies": [
+      "baseline_4074f119",
+      "pulse_contract_v1"
+    ],
+    "input_hashes": {
+      "parameters": "d630e9327610a5fa5f3f35a21a99c85a76565dac515d06cd6e14ccb84904b959"
+    },
+    "command_source": "reproduce/COMMANDS_KO.md",
+    "expected_outputs": [
+      "geometry/mesh_readiness.json"
+    ],
+    "resource_deadline_s": null,
+    "resource_scope": "root sequential supervisor records native heavy job costs; light replay process costs in execution_manifest",
+    "numerical_gate": "qoi_contracts/pulse_contract_v1.json and declared addenda; threshold null gives no engineering PASS",
+    "model_validity_gate": "UNDETERMINED",
+    "reason_type": [
+      "production_tool_blocked",
+      "prerequisite_verification_missing"
+    ]
+  },
+  {
+    "run_id": "VALVED_ACTUAL_3D_COLD",
+    "execution": "TOOL_BLOCKED",
+    "numerical": "NOT_ASSESSED",
+    "model_applicability": "UNDETERMINED",
+    "experimental_validation": "NOT_AVAILABLE",
+    "evidence": "../../Shared/C6_Verification/tool_lock.json",
+    "reason": "v2512 production path not adopted; actual full gas topology/mesh approval separately unresolved. v1912 only historical/analytic diagnosis",
+    "dependencies": [
+      "baseline_4074f119",
+      "pulse_contract_v1"
+    ],
+    "input_hashes": {
+      "parameters": "d630e9327610a5fa5f3f35a21a99c85a76565dac515d06cd6e14ccb84904b959"
+    },
+    "command_source": "reproduce/COMMANDS_KO.md",
+    "expected_outputs": [
+      "../../Shared/C6_Verification/tool_lock.json"
+    ],
+    "resource_deadline_s": null,
+    "resource_scope": "root sequential supervisor records native heavy job costs; light replay process costs in execution_manifest",
+    "numerical_gate": "qoi_contracts/pulse_contract_v1.json and declared addenda; threshold null gives no engineering PASS",
+    "model_validity_gate": "UNDETERMINED",
+    "reason_type": null
+  },
+  {
+    "run_id": "VALVED_HOT_AUTONOMOUS",
+    "execution": "MISSING_INPUT",
+    "numerical": "NOT_ASSESSED",
+    "model_applicability": "UNDETERMINED",
+    "experimental_validation": "NOT_AVAILABLE",
+    "evidence": "input_ledger.json",
+    "reason": "actual fuel/injector/flame response/heat boundary absent; no autonomous combustion calculation",
+    "dependencies": [
+      "baseline_4074f119",
+      "pulse_contract_v1"
+    ],
+    "input_hashes": {
+      "parameters": "d630e9327610a5fa5f3f35a21a99c85a76565dac515d06cd6e14ccb84904b959"
+    },
+    "command_source": "reproduce/COMMANDS_KO.md",
+    "expected_outputs": [
+      "input_ledger.json"
+    ],
+    "resource_deadline_s": null,
+    "resource_scope": "root sequential supervisor records native heavy job costs; light replay process costs in execution_manifest",
+    "numerical_gate": "qoi_contracts/pulse_contract_v1.json and declared addenda; threshold null gives no engineering PASS",
+    "model_validity_gate": "UNDETERMINED",
+    "reason_type": "physical_input_missing"
+  },
+  {
+    "run_id": "VALVED_THRUST_LIFE",
+    "execution": "MISSING_INPUT",
+    "numerical": "NOT_ASSESSED",
+    "model_applicability": "UNDETERMINED",
+    "experimental_validation": "NOT_AVAILABLE",
+    "evidence": "input_ledger.json",
+    "reason": "no actual hot full-CV momentum or metal/reed load/temperature/fatigue measurements; historical mission not current gate",
+    "dependencies": [
+      "baseline_4074f119",
+      "pulse_contract_v1"
+    ],
+    "input_hashes": {
+      "parameters": "d630e9327610a5fa5f3f35a21a99c85a76565dac515d06cd6e14ccb84904b959"
+    },
+    "command_source": "reproduce/COMMANDS_KO.md",
+    "expected_outputs": [
+      "input_ledger.json"
+    ],
+    "resource_deadline_s": null,
+    "resource_scope": "root sequential supervisor records native heavy job costs; light replay process costs in execution_manifest",
+    "numerical_gate": "qoi_contracts/pulse_contract_v1.json and declared addenda; threshold null gives no engineering PASS",
+    "model_validity_gate": "UNDETERMINED",
+    "reason_type": "physical_measurement_missing"
+  },
+  {
+    "run_id": "VALVED_LINEAR_REED_AT_STOP",
+    "execution": "COMPLETED",
+    "numerical": "PASS",
+    "model_applicability": "FAIL",
+    "experimental_validation": "NOT_AVAILABLE",
+    "evidence": "postprocess/valve_modal_recomputed.json",
+    "reason": "beam coefficients recomputed; stop tip/L0.10 exceeds model0.05 limit",
+    "dependencies": [
+      "baseline_4074f119",
+      "pulse_contract_v1"
+    ],
+    "input_hashes": {
+      "parameters": "d630e9327610a5fa5f3f35a21a99c85a76565dac515d06cd6e14ccb84904b959"
+    },
+    "command_source": "reproduce/COMMANDS_KO.md",
+    "expected_outputs": [
+      "postprocess/valve_modal_recomputed.json"
+    ],
+    "resource_deadline_s": null,
+    "resource_scope": "root sequential supervisor records native heavy job costs; light replay process costs in execution_manifest",
+    "numerical_gate": "qoi_contracts/pulse_contract_v1.json and declared addenda; threshold null gives no engineering PASS",
+    "model_validity_gate": "FAIL",
+    "reason_type": null
+  },
+  {
+    "run_id": "VALVED_ONEWAY_HANDOFF",
+    "execution": "COMPLETED",
+    "numerical": "INSUFFICIENT",
+    "model_applicability": "CONDITIONAL",
+    "experimental_validation": "NOT_AVAILABLE",
+    "evidence": "postprocess/handoff_and_bank_storage_replay.json",
+    "reason": "matched pressure input is one-way; gross throughput ratio0.0004738465 does not close coupling",
+    "dependencies": [
+      "baseline_4074f119",
+      "pulse_contract_v1"
+    ],
+    "input_hashes": {
+      "parameters": "d630e9327610a5fa5f3f35a21a99c85a76565dac515d06cd6e14ccb84904b959"
+    },
+    "command_source": "reproduce/COMMANDS_KO.md",
+    "expected_outputs": [
+      "postprocess/handoff_and_bank_storage_replay.json"
+    ],
+    "resource_deadline_s": null,
+    "resource_scope": "root sequential supervisor records native heavy job costs; light replay process costs in execution_manifest",
+    "numerical_gate": "qoi_contracts/pulse_contract_v1.json and declared addenda; threshold null gives no engineering PASS",
+    "model_validity_gate": "CONDITIONAL",
+    "reason_type": null
+  },
+  {
+    "run_id": "VALVED_ACTUAL_TWOWAY_FSI",
+    "execution": "MISSING_INPUT",
+    "numerical": "NOT_ASSESSED",
+    "model_applicability": "UNDETERMINED",
+    "experimental_validation": "NOT_AVAILABLE",
+    "evidence": "ENERGY_AND_COUPLING_AUDIT_KO.md",
+    "reason": "physical reed/contact calibration absent; actual moving-surface adapter/GCL/coupled restart verification not performed",
+    "dependencies": [
+      "baseline_4074f119",
+      "pulse_contract_v1"
+    ],
+    "input_hashes": {
+      "parameters": "d630e9327610a5fa5f3f35a21a99c85a76565dac515d06cd6e14ccb84904b959"
+    },
+    "command_source": "reproduce/COMMANDS_KO.md",
+    "expected_outputs": [
+      "ENERGY_AND_COUPLING_AUDIT_KO.md"
+    ],
+    "resource_deadline_s": null,
+    "resource_scope": "root sequential supervisor records native heavy job costs; light replay process costs in execution_manifest",
+    "numerical_gate": "qoi_contracts/pulse_contract_v1.json and declared addenda; threshold null gives no engineering PASS",
+    "model_validity_gate": "UNDETERMINED",
+    "reason_type": [
+      "physical_calibration_missing",
+      "prerequisite_verification_missing"
+    ]
+  },
+  {
+    "run_id": "VALVED_EXACT_COARSE",
+    "execution": "COMPLETED",
+    "numerical": "FAIL",
+    "model_applicability": "CONDITIONAL",
+    "experimental_validation": "NOT_AVAILABLE",
+    "evidence": "postprocess/exact_coarse/",
+    "reason": "source-h saved-endpoint energy gate only; strict ideal14g initialization FAIL remains separate; exact unchanged original coarse input",
+    "dependencies": [
+      "baseline_4074f119",
+      "pulse_contract_v1"
+    ],
+    "input_hashes": {
+      "parameters": "d630e9327610a5fa5f3f35a21a99c85a76565dac515d06cd6e14ccb84904b959"
+    },
+    "command_source": "reproduce/COMMANDS_KO.md",
+    "expected_outputs": [
+      "postprocess/exact_coarse/"
+    ],
+    "resource_deadline_s": 1800,
+    "resource_scope": "root sequential supervisor records native heavy job costs; light replay process costs in execution_manifest",
+    "numerical_gate": "qoi_contracts/pulse_contract_v1.json and declared addenda; threshold null gives no engineering PASS",
+    "model_validity_gate": "CONDITIONAL",
+    "reason_type": null
+  },
+  {
+    "run_id": "VALVED_DT_HALF",
+    "execution": "COMPLETED",
+    "numerical": "FAIL",
+    "model_applicability": "CONDITIONAL",
+    "experimental_validation": "NOT_AVAILABLE",
+    "evidence": "postprocess/dt_half/",
+    "reason": "source-h saved-endpoint energy gate only; strict ideal14g initialization FAIL remains separate; only declared one-change variant",
+    "dependencies": [
+      "baseline_4074f119",
+      "pulse_contract_v1"
+    ],
+    "input_hashes": {
+      "parameters": "d630e9327610a5fa5f3f35a21a99c85a76565dac515d06cd6e14ccb84904b959"
+    },
+    "command_source": "reproduce/COMMANDS_KO.md",
+    "expected_outputs": [
+      "postprocess/dt_half/"
+    ],
+    "resource_deadline_s": 1800,
+    "resource_scope": "root sequential supervisor records native heavy job costs; light replay process costs in execution_manifest",
+    "numerical_gate": "qoi_contracts/pulse_contract_v1.json and declared addenda; threshold null gives no engineering PASS",
+    "model_validity_gate": "CONDITIONAL",
+    "reason_type": null
+  },
+  {
+    "run_id": "VALVED_OUTER8",
+    "execution": "COMPLETED",
+    "numerical": "PASS",
+    "model_applicability": "CONDITIONAL",
+    "experimental_validation": "NOT_AVAILABLE",
+    "evidence": "postprocess/outer8/",
+    "reason": "source-h saved-endpoint energy gate only; strict ideal14g initialization FAIL remains separate; only declared one-change variant",
+    "dependencies": [
+      "baseline_4074f119",
+      "pulse_contract_v1"
+    ],
+    "input_hashes": {
+      "parameters": "d630e9327610a5fa5f3f35a21a99c85a76565dac515d06cd6e14ccb84904b959"
+    },
+    "command_source": "reproduce/COMMANDS_KO.md",
+    "expected_outputs": [
+      "postprocess/outer8/"
+    ],
+    "resource_deadline_s": 1800,
+    "resource_scope": "root sequential supervisor records native heavy job costs; light replay process costs in execution_manifest",
+    "numerical_gate": "qoi_contracts/pulse_contract_v1.json and declared addenda; threshold null gives no engineering PASS",
+    "model_validity_gate": "CONDITIONAL",
+    "reason_type": null
+  }
+]

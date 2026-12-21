@@ -1,0 +1,19 @@
+{
+  "schema": "C6-independent-Valved-storage-contract-v1",
+  "frozen_before_independent_raw_calculation": true,
+  "scope": "Original fixed-open acoustic network versus one-way reed transfer and one acoustic seat-cell storage illustration; no thermodynamic finite-storage valve, actual six-port FSI, calibration or experimental validation",
+  "raw": ["Valved/C5_Integrated_Pulsejet/02_system/results/minimum_change__fixed_open.npz", "Valved/C5_Integrated_Pulsejet/02_system/results/minimum_change__fixed_open__mesh.json", "Valved/C5_Integrated_Pulsejet/04_valve_structure/results/network_oneway_baseline_dt10us.csv"],
+  "parser": "Stream NPY rows directly from ZIP entries, select required columns only; do not np.load full pressure/flow arrays or import producer/checker functions",
+  "orientation": "Network face q positive source→target. Seat down-face runs downstream plenum→seat, up-face seat→upstream plenum. Positive into chamber is -rho0*q_down. Cell outward mass is rho0*(q_up-q_down)",
+  "throughput": "integral(abs(mdot))dt for both signals on saved network times using linear interpolation of original reed CSV, relative L2=sqrt(integral((mdot_network-mdot_reed)^2)/integral(mdot_network^2))",
+  "mass_storage": "delta Mprime=rho0*C_seat*(pprime_final-pprime_initial), add integral(rho0*(q_up-q_down))dt",
+  "energy_storage": "Ecell=0.5*C_seat*pprime^2+0.5*L_down,target*q_down^2+0.5*L_up,source*q_up^2",
+  "energy_flux": "midpoint interface pressure pface=p_source-L_face,source*dq/dt-decay*L_face,source*q_mid; outward work=p_upface*q_up-p_downface*q_down; loss=decay*(L_down,target*q_down^2+L_up,source*q_up^2)",
+  "numerator_energy": "delta Ecell+integral(midpoint outward work+local loss)dt",
+  "normalization": "Record dimensional changes/fluxes/losses, gross |interface work| scale and initial nonzero cell energy. No nearly-zero net-flow normalization",
+  "threshold": null,
+  "numerical": "INSUFFICIENT: no engineering acceptance threshold declared for this added storage illustration; preserve historical one-way coupling FAIL separately",
+  "applicability": "CONDITIONAL",
+  "experimental_validation": "NOT_AVAILABLE",
+  "limits": "Linear acoustic mass perturbation and compliance/inertance energy are not the full thermodynamic mass/total-energy valve state required for an actual reduced valve. Shared midpoint model arithmetic is not experimental validation. Up/down port fluxes need not cancel when storage remains; an identical shared interface still has equal opposite exchange signs"
+}

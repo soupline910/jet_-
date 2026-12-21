@@ -1,0 +1,65 @@
+{
+  "engine": "Turbojet",
+  "actual_candidate_geometry_audit": {
+    "execution": "COMPLETED",
+    "numerical": "INSUFFICIENT",
+    "model_applicability": "CONDITIONAL",
+    "experimental_validation": "NOT_AVAILABLE",
+    "PASS_scope_if_any": "Candidate exported oriented-triangle correspondence and readback incidence only; not physical solids/engine readiness"
+  },
+  "actual_3D_CFD_mesh": {
+    "execution": "NOT_RUN_RESOURCE",
+    "numerical": "NOT_ASSESSED",
+    "model_applicability": "UNDETERMINED",
+    "experimental_validation": "NOT_AVAILABLE",
+    "blockers": [
+      "Original fluid/metal coordinate-degenerate triangles, nonmanifold coordinate incidence and classified crossings must be diagnosed without healing away features",
+      "Independent complete fluid-metal complement/overlap/pocket/leak verification not performed; input geometry is supplied",
+      "Complete source-face boundary/material partition not yet computed and verified; target-domain BC mapping not prepared",
+      "Native mesher/checkMesh execution for these specific actual CAD domains not performed; no actual target mesh/startup pilot",
+      "No positive-cell/skewness/nonorthogonality/layer/y+ readback exists for these actual domains"
+    ]
+  },
+  "actual_native_FE": {
+    "execution": "MISSING_INPUT",
+    "numerical": "NOT_ASSESSED",
+    "model_applicability": "UNDETERMINED",
+    "experimental_validation": "NOT_AVAILABLE"
+  },
+  "self_intersection_audit": {
+    "execution": "COMPLETED",
+    "numerical": "NOT_ASSESSED",
+    "evidence": "intersection_classification.json",
+    "scope": "All154/145 Turbo fluid BVH pairs classified after separate complete-pair readback; contact ambiguities retained. Other saved candidates also classified. No comprehensive solid-overlap PASS"
+  },
+  "complete_gas_metal_partition": {
+    "execution": "NOT_RUN_RESOURCE",
+    "numerical": "NOT_ASSESSED",
+    "model_applicability": "UNDETERMINED",
+    "experimental_validation": "NOT_AVAILABLE",
+    "reason": "Full volumetric/complement and all-face semantic partition not performed in this bounded campaign; supplied geometry is present. Bounded normal-offset samples are a separate completed/partial diagnostic.",
+    "bounded_sampling_evidence": []
+  },
+  "completed_fluid_domain_audit": {
+    "execution": "COMPLETED",
+    "numerical": "INSUFFICIENT",
+    "model_applicability": "CONDITIONAL",
+    "experimental_validation": "NOT_AVAILABLE",
+    "input_geometry_missing": false,
+    "bounded_region_sampling": [],
+    "remaining_work": "Exact complete volume/complement/solid-overlap, unresolved contact intent, source-face semantic partition and actual target mesh quality are unfinished verification, separate from absent hardware material/load inputs."
+  },
+  "minimum_gap_audit": {
+    "execution": "COMPLETED",
+    "numerical": "NOT_ASSESSED",
+    "evidence": "feature_gap_checks.json",
+    "scope": "Targeted plane/feature measurements; global surface minimum/contact remains unassessed"
+  },
+  "thermal_coupons": "Turbojet/C6_Verification/geometry/structure/coupon_manifest.json (separate synthetic verification; no actual engine FE claim)",
+  "eligible_next_steps": [
+    "Diagnose source coordinate degeneracies and classifier findings; create any reconstruction as separate hash/version with all features preserved",
+    "Independent gas-solid complement, opening/deadleg connectivity and per-face patch/material assignment",
+    "Resource-admitted tiny actual mesh and quality readback before solver startup/refinement"
+  ],
+  "all_source_files_preserved": true
+}

@@ -1,0 +1,161 @@
+{
+  "review_item": "Astra preliminary execution-status inconsistency",
+  "reason": "No actual measured operational denial/exhaustion supports NOT_RUN_RESOURCE for unfinished target-mesh/partition work. Production-tool/geometry-to-mesh prerequisites remain unready.",
+  "before": [
+    {
+      "path": "Turbojet/C6_Verification/geometry/REPORT_KO.md",
+      "sha256": "9bb8846f1448bdff0ae75c20c8f186703e8c3658de9d2d1793cd71613f90020a"
+    },
+    {
+      "path": "Turbojet/C6_Verification/geometry/mesh_readiness.json",
+      "sha256": "fa66df50d857857eb1466aa558a0db0ee1ae428c671b38936b1d9c319d61febe"
+    },
+    {
+      "path": "Turbojet/C6_Verification/geometry/geometry_completion_manifest.json",
+      "sha256": "6dc969d2223f555baadf83edcc37bb75f8983087f4f023d6eadb1331a38f5429"
+    },
+    {
+      "path": "Turbojet/C6_Verification/geometry/region_sampling_summary.json",
+      "sha256": "4b9cda35a8ac125e3049366b4904fe304727ad27d922b55651fe317283244c3a"
+    },
+    {
+      "path": "Turbojet/C6_Verification/geometry/ARTIFACTS.sha256",
+      "sha256": "0cc316135394b57e303b4012f08aebe35ff3e233d4748a23a5a8999d2e6bfcbb"
+    },
+    {
+      "path": "Valveless/C6_Verification/geometry/REPORT_KO.md",
+      "sha256": "f9a46e905a5067468cb520102ee1d948c514abbf3edd01dd59ff62ef58bd3847"
+    },
+    {
+      "path": "Valveless/C6_Verification/geometry/mesh_readiness.json",
+      "sha256": "f7e5f6a6f55711ea27f3a6922d4e7b9ac86f281b8cc44c682dd8224fcb56723c"
+    },
+    {
+      "path": "Valveless/C6_Verification/geometry/geometry_completion_manifest.json",
+      "sha256": "87f42cd41cfacf904b6a4f774a72eecf721850ab3d6b357e3391c7a5829adc9d"
+    },
+    {
+      "path": "Valveless/C6_Verification/geometry/region_sampling_summary.json",
+      "sha256": "b786f076e9d7d7634dccda51fa16f5dd8191cae710581098bda9ec4095cf0cdb"
+    },
+    {
+      "path": "Valveless/C6_Verification/geometry/ARTIFACTS.sha256",
+      "sha256": "96e6c3d3419c8ff757a20beddc8fdfe0075eb4c1ff64e59ccd08c90424da52bd"
+    },
+    {
+      "path": "Valved/C6_Verification/geometry/REPORT_KO.md",
+      "sha256": "be8cdf8dbfda34e651853ae4fe96cffd3fd24cb5f5b73ca87d602f8d7da5fa39"
+    },
+    {
+      "path": "Valved/C6_Verification/geometry/mesh_readiness.json",
+      "sha256": "429c5dac0c9eda4cb86b5745bfb2f55fb7e3d70ce38fba142ade83885b494285"
+    },
+    {
+      "path": "Valved/C6_Verification/geometry/geometry_completion_manifest.json",
+      "sha256": "fc360dc25dc6a23b8f868eff0807a6bd06cc9c706b70ca667134f2248d230049"
+    },
+    {
+      "path": "Valved/C6_Verification/geometry/region_sampling_summary.json",
+      "sha256": "d815bada7a405e30e2f3efd1a47eef7bcb372c4e3cc8323046d4682193355a2c"
+    },
+    {
+      "path": "Valved/C6_Verification/geometry/ARTIFACTS.sha256",
+      "sha256": "4bca2fc4f573164289acd2be0adbf7c3e0f10f2c19593319945d19f5a4a1a0f7"
+    }
+  ],
+  "changes_pending": false,
+  "original_physical_geometry_changed": false,
+  "changes": [
+    {
+      "scope": "All3engine mesh_readiness.actual_3D_CFD_mesh + completion ACTUAL_VOLUME_MESH",
+      "before_execution": "NOT_RUN_RESOURCE",
+      "after_execution": "TOOL_BLOCKED",
+      "reason": "Unready production-tool/geometry-to-mesh pipeline and explicit prerequisite verification; no actual measured admission/resource denial"
+    },
+    {
+      "scope": "All3engine complete_gas_metal_partition bounded audit",
+      "before_execution": "NOT_RUN_RESOURCE",
+      "before_numerical": "NOT_ASSESSED",
+      "after_execution": "COMPLETED",
+      "after_numerical": "INSUFFICIENT",
+      "global_partition_proof_established": false
+    },
+    {
+      "scope": "Turbojet region_sampling_summary (no native region sampling of pathological source surfaces)",
+      "before_execution": "NOT_RUN_RESOURCE",
+      "after_execution": "TOOL_BLOCKED",
+      "reason": "Reliable containment interpretation prerequisite is missing; no resource denial"
+    },
+    {
+      "scope": "Reports/status reasons",
+      "change": "Distinguish completed bounded audit from unready actual target mesh; preserve absent actual hardware material/load inputs as MISSING_INPUT"
+    }
+  ],
+  "after": [
+    {
+      "path": "Turbojet/C6_Verification/geometry/REPORT_KO.md",
+      "sha256": "22669caeb86de1c469fd648b75186719f591d52cc33b562f2722f8d3e050e817"
+    },
+    {
+      "path": "Turbojet/C6_Verification/geometry/mesh_readiness.json",
+      "sha256": "0b3580cd2409fcbb2a1c62bd95377b336249c0ab73c4a647d308ea98f1dedeed"
+    },
+    {
+      "path": "Turbojet/C6_Verification/geometry/geometry_completion_manifest.json",
+      "sha256": "dd382cb934d052afa1ddd95bb8e4d60e58a049cc04b98a5c68b33f62bb96e52e"
+    },
+    {
+      "path": "Turbojet/C6_Verification/geometry/region_sampling_summary.json",
+      "sha256": "b91f2d8925306fd6a3946e1cb02db79e032b10622c17288722588653d3f25d84"
+    },
+    {
+      "path": "Valveless/C6_Verification/geometry/REPORT_KO.md",
+      "sha256": "2e6e05089cda4757cfa23b8e8bb96c7bab2c370cfeee4491c0f2936b3c69f8b0"
+    },
+    {
+      "path": "Valveless/C6_Verification/geometry/mesh_readiness.json",
+      "sha256": "e8e030c6c69f5643c0b20b66b28073372c6a5beed89a4b40cbf8e01f65b275f6"
+    },
+    {
+      "path": "Valveless/C6_Verification/geometry/geometry_completion_manifest.json",
+      "sha256": "eef7f11875c910967fb99d358a5dee1885472fc8ff63b89879b10a009608e558"
+    },
+    {
+      "path": "Valveless/C6_Verification/geometry/region_sampling_summary.json",
+      "sha256": "1a191abf2325149628ef1c37587de2132f545f07e4cb481cab02c9fd7199647d"
+    },
+    {
+      "path": "Valved/C6_Verification/geometry/REPORT_KO.md",
+      "sha256": "6b0904d92cdfaac359f35ebaf5c8aa85941e12c84d57f8522e00ffa0a4ddf399"
+    },
+    {
+      "path": "Valved/C6_Verification/geometry/mesh_readiness.json",
+      "sha256": "e9c4fecd561a3e0eb336d68b0aacd057d2610d5411a8b3c1323b1dc1c1a9999a"
+    },
+    {
+      "path": "Valved/C6_Verification/geometry/geometry_completion_manifest.json",
+      "sha256": "381d73d812cc4ecacbd9594fb20bb4f28d8142441c95770ef6067f8087a2236f"
+    },
+    {
+      "path": "Valved/C6_Verification/geometry/region_sampling_summary.json",
+      "sha256": "aed2a67340a6cbfc4ae66f4edf9debcdde12a5746bb18a425f189b13cc577568"
+    }
+  ],
+  "changed_generators": [
+    {
+      "path": "Turbojet/C6_Verification/geometry/build_geometry_reports.py",
+      "sha256": "c51784bc0a8bf2fb6c1f2b00e6bcdc5a4518ec6293a3cb8090854a07a4cfa89f"
+    },
+    {
+      "path": "Turbojet/C6_Verification/geometry/finalize_geometry_manifest.py",
+      "sha256": "5322a9b2a006c76a060bad67234ce98910de3abe1296c0b2337d55e608e77fdd"
+    }
+  ],
+  "source_findings_unchanged": {
+    "candidate_mesh_object_correspondence_pass_count": 360,
+    "Turbojet_minimal_fluid_crossing_segment_m": 0.0019626900781951327,
+    "Valved_stop_positive_pairs_per_candidate_state": 4,
+    "Valved_stop_pairwise_overlap_volume_sum_m3": 2.7912066922567368e-08
+  },
+  "artifact_hash_update": "ARTIFACTS.sha256 regenerated after this correction record; its final hash is recorded by root review snapshot to avoid self-reference"
+}

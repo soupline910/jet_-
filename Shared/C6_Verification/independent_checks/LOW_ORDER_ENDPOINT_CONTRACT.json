@@ -1,0 +1,17 @@
+{
+  "schema": "C6-independent-low-order-endpoint-contract-v1",
+  "frozen_before_independent_calculation": true,
+  "scope": "Only newly executed selected minimum_change fixed_open acoustic networks in each pulse engine; frozen graph and endpoint coefficients, not all candidates, all closed states, full per-step state validation, thermodynamic valve, FSI or experiment",
+  "prior_disclosure": "Producer disclosed fresh scalar mode/transfer comparisons passing; independent endpoint/eigen values have not yet been calculated. Acceptance below is not chosen from independent results.",
+  "raw_inputs": ["C6_Verification/postprocess/low_order/minimum_change_fixed_open_recomputed.npz", "C6_Verification/postprocess/low_order/minimum_change_fixed_open_mesh.json", "C6_Verification/postprocess/low_order/minimum_change_fixed_open_recomputed.csv", "C6_Verification/postprocess/low_order/mode_transfer_recomputed.csv"],
+  "parser": "Independent ZIP+NPY1D parser with explicit dtype/shape validation; CSV stdlib and JSON; no producer/checker imports",
+  "coefficients": "Rebuild B with -1 at source,+1 at internal target. C=V/(rho*c^2), M=source_half+target_half+end_inertance, R=internal+radiation. Compare coefficient archive with geometry ledger and actual incidence.",
+  "operator": "A=diag(C^-1/2)*B*diag(M^-1/2), J=[[0,A],[-A^T,-diag(R/M)]], z=[sqrt(C)*p,sqrt(M)*q]. C,M positive and R nonnegative required. Symmetric part of J must be negative semidefinite.",
+  "eigen": "Dense symmetric eigvalsh(A*A^T) fundamental; dense full eigvals(J), positive-imaginary eigenvalue nearest undamped fundamental; compare selected producer and historical rows without changing rtol1e-8/atol1e-9.",
+  "harmonic": "100Hz continuous-time solve (i*omega*I-J)z=g, g on chamber proportional volume/sqrt(C); tail/inlet junction pressure uses source-side half-inertance acceleration and source fraction of internal loss. Transfer ratio independent of common forcing normalization. Phase principal degrees and amplitude compared at rtol1e-8/atol1e-9.",
+  "endpoint": "Passive zero-forcing raw initial state, dt from raw time,12000 steps. Form dense Cayley T=solve(I-dt*J/2,I+dt*J/2) then binary matrix_power(T,12000)*z0; producer instead performs12000 sparse LU applications. Compare final raw z normalized L2 norm to norm(z0) <=1e-8, dimensional p/q maxima at rtol1e-8/atol1e-9, E=0.5*z^T*z and chamber pressure/mouth q to final CSV at same historical tolerance.",
+  "time_and_forcing": "Raw NPZ/CSV12001 times must agree and be uniformly spaced through0.12s; every saved forcing and Rayleigh work term must be zero; full_fields_every_timestep is not inferred from endpoint archive",
+  "scalar_history": "Recompute saved scalar energy/mass ledger arithmetic and cumulative step-term sums only; this is not independent reconstruction of unsaved intermediate pressure/flow states",
+  "four_statuses": {"execution": "COMPLETED only if raw coverage and parent job evidence show the new run", "numerical": "PASS only if all scoped checks pass; preserve prior historical failures elsewhere", "model_applicability": "CONDITIONAL", "experimental_validation": "NOT_AVAILABLE"},
+  "limits": "Shared acoustic assumptions and NumPy/SciPy linear algebra are not independent physical validation or independent software-library verification. No measured response, self-oscillation, mean transport, reed FSI, six-port thermal storage, thrust or actual operating-engine claim. No all-candidate independence claim."
+}

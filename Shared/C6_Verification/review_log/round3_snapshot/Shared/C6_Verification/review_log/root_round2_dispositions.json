@@ -1,0 +1,96 @@
+{
+  "finding": "ASTRA-R2-001",
+  "severity": "LOW",
+  "root_validity": "VALID",
+  "root_disposition": "CORRECTED_PENDING_REVIEWER_CONFIRMATION",
+  "timestamp_utc": "2026-10-23T16:38:51.613512+00:00",
+  "changes": [
+    {
+      "run_id": "C6_GEOMETRY_Turbojet_actual_native_FE",
+      "before": "",
+      "after": "Turbojet: actual hardware material/temperature-dependent properties, support/clamp/contact conditions and validated mechanical/thermal loads are missing. Synthetic thermal coupons do not supply those inputs. No actual hardware FE was executed; no measured resource denial is claimed.",
+      "evidence": [
+        "Turbojet/C6_Verification/geometry/mesh_readiness.json",
+        "Turbojet/C6_Verification/geometry/REPORT_KO.md",
+        "Turbojet/C6_Verification/geometry/structure/material_support_load_ledger.json"
+      ]
+    },
+    {
+      "run_id": "C6_GEOMETRY_Turbojet_completed_fluid_domain_audit",
+      "before": "",
+      "after": "Exact complete volume/complement/solid-overlap, unresolved contact intent, source-face semantic partition and actual target mesh quality are unfinished verification, separate from absent hardware material/load inputs.",
+      "evidence": [
+        "Turbojet/C6_Verification/geometry/mesh_readiness.json",
+        "Turbojet/C6_Verification/geometry/REPORT_KO.md"
+      ]
+    },
+    {
+      "run_id": "C6_GEOMETRY_Valveless_actual_native_FE",
+      "before": "",
+      "after": "Valveless: actual hardware material/temperature-dependent properties, support/clamp/contact conditions and validated mechanical/thermal loads are missing. Synthetic thermal coupons do not supply those inputs. No actual hardware FE was executed; no measured resource denial is claimed.",
+      "evidence": [
+        "Valveless/C6_Verification/geometry/mesh_readiness.json",
+        "Valveless/C6_Verification/geometry/REPORT_KO.md",
+        "Valveless/C6_Verification/geometry/structure/material_support_load_ledger.json"
+      ]
+    },
+    {
+      "run_id": "C6_GEOMETRY_Valveless_completed_fluid_domain_audit",
+      "before": "",
+      "after": "Exact complete volume/complement/solid-overlap, unresolved contact intent, source-face semantic partition and actual target mesh quality are unfinished verification, separate from absent hardware material/load inputs.",
+      "evidence": [
+        "Valveless/C6_Verification/geometry/mesh_readiness.json",
+        "Valveless/C6_Verification/geometry/REPORT_KO.md"
+      ]
+    },
+    {
+      "run_id": "VALVELESS_EXACT_14G_READBACK",
+      "before": "",
+      "after": "Completed comparison against the actually serialized .14g initial p/T fields meets the executed-input readback contract. The separate ideal unrounded Gaussian strict initialization FAIL is preserved; this PASS is not that ideal-input gate.",
+      "evidence": [
+        "Valveless/C6_Verification/postprocess/initialization_serialization_replay.json"
+      ]
+    },
+    {
+      "run_id": "C6_GEOMETRY_Valved_actual_native_FE",
+      "before": "",
+      "after": "Valved: actual hardware material/temperature-dependent properties, support/clamp/contact conditions and validated mechanical/thermal loads are missing. Synthetic thermal coupons do not supply those inputs. No actual hardware FE was executed; no measured resource denial is claimed.",
+      "evidence": [
+        "Valved/C6_Verification/geometry/mesh_readiness.json",
+        "Valved/C6_Verification/geometry/REPORT_KO.md",
+        "Valved/C6_Verification/geometry/structure/material_support_load_ledger.json"
+      ]
+    },
+    {
+      "run_id": "C6_GEOMETRY_Valved_completed_fluid_domain_audit",
+      "before": "",
+      "after": "Exact complete volume/complement/solid-overlap, unresolved contact intent, source-face semantic partition and actual target mesh quality are unfinished verification, separate from absent hardware material/load inputs.",
+      "evidence": [
+        "Valved/C6_Verification/geometry/mesh_readiness.json",
+        "Valved/C6_Verification/geometry/REPORT_KO.md"
+      ]
+    },
+    {
+      "run_id": "C6_GEOMETRY_Valved_moving_valve_FSI",
+      "before": "",
+      "after": "Actual reed/contact/leakage/damping inputs and verification artifacts are missing. Nonlinear leaf/contact, conservative mapping, installed adapter, actual-port cold coupon, GCL/ALE and closure/rollback/restart prerequisites are unpassed. No two-way moving-valve run was executed.",
+      "evidence": [
+        "Valved/C6_Verification/geometry/mesh_readiness.json",
+        "Valved/C6_Verification/geometry/REPORT_KO.md",
+        "Valved/C6_Verification/ENERGY_AND_COUPLING_AUDIT_KO.md"
+      ]
+    },
+    {
+      "run_id": "VALVED_EXACT_14G_READBACK",
+      "before": "",
+      "after": "Completed comparison against the actually serialized .14g initial p/T fields meets the executed-input readback contract. The separate ideal unrounded Gaussian strict initialization FAIL is preserved; this PASS is not that ideal-input gate.",
+      "evidence": [
+        "Valved/C6_Verification/postprocess/initialization_serialization_replay.json"
+      ]
+    }
+  ],
+  "all_81_four_status_values_unchanged": true,
+  "raw_or_solver_changes": false,
+  "prevention": "assemble_campaign.py rejects empty terminal_or_pause_reason before writing and includes empty-reason validation field",
+  "reviewer_closure": null
+}

@@ -1,0 +1,170 @@
+{
+  "01_valveless_concept": {
+    "min_mm": [
+      0.0,
+      -210.0,
+      0.0
+    ],
+    "max_mm": [
+      1400.0,
+      210.0,
+      260.0
+    ],
+    "size_mm": [
+      1400.0,
+      420.0,
+      260.0
+    ],
+    "target_envelope_mm": [
+      1400,
+      420,
+      260
+    ],
+    "envelope_pass": true,
+    "component_checks": {
+      "chamber_OD_mm": 120,
+      "chamber_axial_mm": 300,
+      "inlet_OD_mm": 45,
+      "tail_OD_mm": 65,
+      "both_open_ends_direction": "+X"
+    },
+    "unit_scale_metres_per_blender_unit": 0.0010000000474974513,
+    "scope": "CONCEPT ONLY / NOT FOR FABRICATION",
+    "dimension_origin": "Designer-selected packaging assumptions, not thrust or operating design",
+    "fresh_saved_file_verification": {
+      "saved_mesh_envelope_mm": [
+        1400.0,
+        420.0,
+        260.0
+      ],
+      "all_engine_components_scope_tagged": true,
+      "unit_scale_pass": true,
+      "chamber_OD_mm": 120.00002731501377,
+      "chamber_axial_mm": 300.0,
+      "inlet_OD_mm": 45.00001052386108,
+      "tail_OD_mm": 65.00001120066639,
+      "pass": true
+    }
+  },
+  "02_valved_concept": {
+    "min_mm": [
+      0.0,
+      -100.0,
+      0.0
+    ],
+    "max_mm": [
+      1100.0,
+      100.0,
+      240.0
+    ],
+    "size_mm": [
+      1100.0,
+      200.0,
+      240.0
+    ],
+    "target_envelope_mm": [
+      1100,
+      200,
+      240
+    ],
+    "envelope_pass": true,
+    "component_checks": {
+      "chamber_OD_mm": 110,
+      "chamber_axial_mm": 260,
+      "tail_OD_mm": 65,
+      "symbolic_cassette_face_mm": [
+        120,
+        120
+      ]
+    },
+    "unit_scale_metres_per_blender_unit": 0.0010000000474974513,
+    "scope": "CONCEPT ONLY / NOT FOR FABRICATION",
+    "dimension_origin": "Designer-selected packaging assumptions, not thrust or operating design",
+    "fresh_saved_file_verification": {
+      "saved_mesh_envelope_mm": [
+        1100.0,
+        200.0,
+        240.0
+      ],
+      "all_engine_components_scope_tagged": true,
+      "unit_scale_pass": true,
+      "chamber_OD_mm": 110.00001161581886,
+      "chamber_axial_mm": 260.0,
+      "tail_OD_mm": 65.00001076279892,
+      "cassette_face_mm": [
+        120.0,
+        120.0
+      ],
+      "pass": true
+    }
+  },
+  "03_turbojet_concept": {
+    "min_mm": [
+      0.0,
+      -90.0,
+      0.0
+    ],
+    "max_mm": [
+      650.0,
+      90.0,
+      198.0
+    ],
+    "size_mm": [
+      650.0,
+      180.0,
+      198.0
+    ],
+    "target_envelope_mm": [
+      650,
+      180,
+      198
+    ],
+    "envelope_pass": true,
+    "component_checks": {
+      "compressor_architecture": "single centrifugal / solid rotor backplate / open radial outlet / hollow diffuser return path",
+      "compressor_rotor_tip_diameter_mm": 140,
+      "turbine_rotor_tip_diameter_mm": 120,
+      "common_shaft_links": [
+        "compressor",
+        "turbine"
+      ],
+      "segment_lengths_mm": {
+        "Inlet": 80,
+        "Compressor": 80,
+        "Diffuser": 60,
+        "Annular_combustor": 170,
+        "Turbine": 70,
+        "Exhaust": 190
+      },
+      "sum_axial_lengths_mm": 650,
+      "body_outer_diameter_mm": 180,
+      "external_fuel_inlet_included_height_mm": 198,
+      "fuel_route": "external inlet -> hollow annular manifold -> eight injector placeholders",
+      "port_sizing": "Illustrative only; no combustion/fabrication sizing",
+      "revision": "C1"
+    },
+    "unit_scale_metres_per_blender_unit": 0.0010000000474974513,
+    "scope": "CONCEPT ONLY / NOT FOR FABRICATION",
+    "dimension_origin": "Designer-selected packaging assumptions, not thrust or operating design",
+    "fresh_saved_file_verification": {
+      "saved_mesh_envelope_mm": [
+        650.0,
+        180.0,
+        198.0
+      ],
+      "all_engine_components_scope_tagged": true,
+      "unit_scale_pass": true,
+      "centrifugal_backplate_OD_mm": 140.0000123615313,
+      "turbine_tip_OD_mm": 120.00001311661667,
+      "common_shaft_axial_extent_mm": [
+        80.0,
+        485.0
+      ],
+      "radial_swept_impeller_blade_count": 12,
+      "radial_diffuser_and_return_path_present": true,
+      "perforated_dome_present": true,
+      "connected_hollow_fuel_network_present": true,
+      "pass": true
+    }
+  }
+}

@@ -1,0 +1,161 @@
+{
+  "engine": "Valved",
+  "actual_candidate_geometry_audit": {
+    "execution": "COMPLETED",
+    "numerical": "PASS",
+    "model_applicability": "CONDITIONAL",
+    "experimental_validation": "NOT_AVAILABLE",
+    "PASS_scope_if_any": "Candidate exported oriented-triangle correspondence and readback incidence only; not physical solids/engine readiness"
+  },
+  "actual_3D_CFD_mesh": {
+    "execution": "NOT_RUN_RESOURCE",
+    "numerical": "NOT_ASSESSED",
+    "model_applicability": "UNDETERMINED",
+    "experimental_validation": "NOT_AVAILABLE",
+    "blockers": [
+      "Independent complete fluid-metal complement/overlap/pocket/leak verification not performed; input geometry is supplied",
+      "Complete source-face boundary/material partition not yet computed and verified; target-domain BC mapping not prepared",
+      "Native mesher/checkMesh execution for these specific actual CAD domains not performed; no actual target mesh/startup pilot",
+      "No positive-cell/skewness/nonorthogonality/layer/y+ readback exists for these actual domains"
+    ]
+  },
+  "actual_native_FE": {
+    "execution": "MISSING_INPUT",
+    "numerical": "NOT_ASSESSED",
+    "model_applicability": "UNDETERMINED",
+    "experimental_validation": "NOT_AVAILABLE"
+  },
+  "self_intersection_audit": {
+    "execution": "COMPLETED",
+    "numerical": "NOT_ASSESSED",
+    "evidence": "intersection_classification.json",
+    "scope": "All154/145 Turbo fluid BVH pairs classified after separate complete-pair readback; contact ambiguities retained. Other saved candidates also classified. No comprehensive solid-overlap PASS"
+  },
+  "complete_gas_metal_partition": {
+    "execution": "NOT_RUN_RESOURCE",
+    "numerical": "NOT_ASSESSED",
+    "model_applicability": "UNDETERMINED",
+    "experimental_validation": "NOT_AVAILABLE",
+    "reason": "Full volumetric/complement and all-face semantic partition not performed in this bounded campaign; supplied geometry is present. Bounded normal-offset samples are a separate completed/partial diagnostic.",
+    "bounded_sampling_evidence": [
+      "Valved/C6_Verification/geometry/region_sampling/acoustic_layout_closed/results.json",
+      "Valved/C6_Verification/geometry/region_sampling/acoustic_layout_lifted/results.json",
+      "Valved/C6_Verification/geometry/region_sampling/minimum_change_closed/results.json",
+      "Valved/C6_Verification/geometry/region_sampling/minimum_change_lifted/results.json"
+    ]
+  },
+  "completed_fluid_domain_audit": {
+    "execution": "COMPLETED",
+    "numerical": "INSUFFICIENT",
+    "model_applicability": "CONDITIONAL",
+    "experimental_validation": "NOT_AVAILABLE",
+    "input_geometry_missing": false,
+    "bounded_region_sampling": [
+      {
+        "id": "Valved_acoustic_layout_closed",
+        "evidence": "Valved/C6_Verification/geometry/region_sampling/acoustic_layout_closed/results.json",
+        "evidence_sha256": "deede0473e78dbc1051918f3529dd90a33c6d21346d9f9e37519940bc198f809",
+        "execution": "COMPLETED",
+        "numerical": "INSUFFICIENT",
+        "model_applicability": "CONDITIONAL",
+        "experimental_validation": "NOT_AVAILABLE",
+        "gas_face_offset_samples": 13494,
+        "jointly_confirmed_gas_metal_overlap_points": 0,
+        "ambiguous_gas_samples": 544,
+        "wall_plus_not_confirmed_metal_samples": 235,
+        "physical_inward_samples": 22092,
+        "sampled_solid_overlap_points": 210,
+        "physical_parts": 20,
+        "scope": "All face centroids/3 offsets against all parts, finite sample diagnostic only. Uncertain tangencies and full volumetric complement are not PASS."
+      },
+      {
+        "id": "Valved_acoustic_layout_lifted",
+        "evidence": "Valved/C6_Verification/geometry/region_sampling/acoustic_layout_lifted/results.json",
+        "evidence_sha256": "d45e48eaa9ef2c7faed4bd4c554c5bbbe371e5f2c2295447cf9f4b3209dc42b9",
+        "execution": "COMPLETED",
+        "numerical": "INSUFFICIENT",
+        "model_applicability": "CONDITIONAL",
+        "experimental_validation": "NOT_AVAILABLE",
+        "gas_face_offset_samples": 16944,
+        "jointly_confirmed_gas_metal_overlap_points": 0,
+        "ambiguous_gas_samples": 564,
+        "wall_plus_not_confirmed_metal_samples": 235,
+        "physical_inward_samples": 22092,
+        "sampled_solid_overlap_points": 210,
+        "physical_parts": 20,
+        "scope": "All face centroids/3 offsets against all parts, finite sample diagnostic only. Uncertain tangencies and full volumetric complement are not PASS."
+      },
+      {
+        "id": "Valved_minimum_change_closed",
+        "evidence": "Valved/C6_Verification/geometry/region_sampling/minimum_change_closed/results.json",
+        "evidence_sha256": "019abbe9a9c0ebbe74df37f1bf11dcbfed99a5720ada857edd3e1b56325676b9",
+        "execution": "COMPLETED",
+        "numerical": "INSUFFICIENT",
+        "model_applicability": "CONDITIONAL",
+        "experimental_validation": "NOT_AVAILABLE",
+        "gas_face_offset_samples": 13494,
+        "jointly_confirmed_gas_metal_overlap_points": 0,
+        "ambiguous_gas_samples": 481,
+        "wall_plus_not_confirmed_metal_samples": 216,
+        "physical_inward_samples": 22092,
+        "sampled_solid_overlap_points": 210,
+        "physical_parts": 20,
+        "scope": "All face centroids/3 offsets against all parts, finite sample diagnostic only. Uncertain tangencies and full volumetric complement are not PASS."
+      },
+      {
+        "id": "Valved_minimum_change_lifted",
+        "evidence": "Valved/C6_Verification/geometry/region_sampling/minimum_change_lifted/results.json",
+        "evidence_sha256": "e14f4a541caa6f05b44656629c5859cf992d6c072f864caa743490d70cffa3b4",
+        "execution": "COMPLETED",
+        "numerical": "INSUFFICIENT",
+        "model_applicability": "CONDITIONAL",
+        "experimental_validation": "NOT_AVAILABLE",
+        "gas_face_offset_samples": 16944,
+        "jointly_confirmed_gas_metal_overlap_points": 0,
+        "ambiguous_gas_samples": 501,
+        "wall_plus_not_confirmed_metal_samples": 216,
+        "physical_inward_samples": 22092,
+        "sampled_solid_overlap_points": 210,
+        "physical_parts": 20,
+        "scope": "All face centroids/3 offsets against all parts, finite sample diagnostic only. Uncertain tangencies and full volumetric complement are not PASS."
+      }
+    ],
+    "remaining_work": "Exact complete volume/complement/solid-overlap, unresolved contact intent, source-face semantic partition and actual target mesh quality are unfinished verification, separate from absent hardware material/load inputs."
+  },
+  "minimum_gap_audit": {
+    "execution": "COMPLETED",
+    "numerical": "NOT_ASSESSED",
+    "evidence": "feature_gap_checks.json",
+    "scope": "Targeted plane/feature measurements; global surface minimum/contact remains unassessed"
+  },
+  "thermal_coupons": "Turbojet/C6_Verification/geometry/structure/coupon_manifest.json (separate synthetic verification; no actual engine FE claim)",
+  "eligible_next_steps": [
+    "Diagnose source coordinate degeneracies and classifier findings; create any reconstruction as separate hash/version with all features preserved",
+    "Independent gas-solid complement, opening/deadleg connectivity and per-face patch/material assignment",
+    "Resource-admitted tiny actual mesh and quality readback before solver startup/refinement"
+  ],
+  "all_source_files_preserved": true,
+  "moving_valve_FSI": {
+    "execution": "MISSING_INPUT",
+    "numerical": "NOT_ASSESSED",
+    "model_applicability": "UNDETERMINED",
+    "experimental_validation": "NOT_AVAILABLE",
+    "dependencies": [
+      "Small-load beam/modal verification",
+      "Nonlinear actual leaf/clamp/seat/stop FE",
+      "Force/moment/work-conserving mapping",
+      "Native adapter element/connectivity compatibility",
+      "Cold actual single-reed/port two-way coupon",
+      "GCL/ALE uniform-state verification",
+      "Closure/rollback/restart/gap positivity and calibrated leakage"
+    ]
+  },
+  "disjoint_named_stop_assembly_claim": {
+    "execution": "COMPLETED",
+    "numerical": "NOT_ASSESSED",
+    "model_applicability": "FAIL",
+    "experimental_validation": "NOT_AVAILABLE",
+    "evidence": "stop_overlap_exact.json",
+    "reason": "Four original named stop pairs overlap by positive volume in every candidate/state. This invalidates disjoint-part interpretation; a common-part/weld/tie interpretation remains undefined, not automatically an operating failure."
+  }
+}

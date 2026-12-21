@@ -1,0 +1,44 @@
+{
+  "root": "shared input, resource admission and heavy queue, integration",
+  "agents": [
+    {
+      "name": "c6_turbojet",
+      "model": "gpt-6.1-sol",
+      "reasoning_effort": "max",
+      "ownership": "Turbojet/C6_Verification except geometry/independent_checks",
+      "scope": "aero/matching producer"
+    },
+    {
+      "name": "c6_pulse",
+      "model": "gpt-6.1-sol",
+      "reasoning_effort": "max",
+      "ownership": "Valveless and Valved C6 except geometry/independent_checks",
+      "scope": "pulse/combustion/coupling producer"
+    },
+    {
+      "name": "c6_geometry_structure",
+      "model": "gpt-6.1-sol",
+      "reasoning_effort": "max",
+      "ownership": "each C6/geometry",
+      "scope": "geometry/mesh/structure audit"
+    },
+    {
+      "name": "c6_independent_vv",
+      "model": "gpt-6.1-sol",
+      "reasoning_effort": "max",
+      "ownership": "Shared and each C6/independent_checks",
+      "scope": "independent raw replay/checking"
+    }
+  ],
+  "separate_service_used": false,
+  "final_requested_review": {
+    "name": "c6_astra_review",
+    "model": "gpt-6-astra",
+    "reasoning_effort": "high",
+    "fork_turns": "none",
+    "actual_tool_call_confirmed": true,
+    "state": "REVIEW_IN_PROGRESS; preliminary round1 requested; final acceptance only in review_log",
+    "independent_of_producers": true
+  },
+  "configuration_provenance": "Actual spawn_agent requests acknowledged; model and reasoning_effort are submitted tool settings, not an independent measurement of backend internals."
+}

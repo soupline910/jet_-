@@ -1,0 +1,39 @@
+{
+  "blender": {
+    "command": [
+      "/usr/bin/blender",
+      "--version"
+    ],
+    "returncode": 0,
+    "stdout": "Blender 4.3.2\n",
+    "stderr": ""
+  },
+  "mpi": {
+    "command": [
+      "/usr/bin/mpirun",
+      "--version"
+    ],
+    "returncode": 0,
+    "stdout": "mpirun (Open MPI) 5.0.7\n\nReport bugs to https://www.open-mpi.org/community/help/\n",
+    "stderr": ""
+  },
+  "foam": {
+    "command": [
+      "bash",
+      "-c",
+      "source /workspace/work/turbojet_c3/02_cfd/tools/foam_env.sh\nrhoPimpleFoam -help"
+    ],
+    "returncode": 0,
+    "stdout": "\nUsage: rhoPimpleFoam [OPTIONS]\nOptions:\n  -case <dir>       Specify case directory to use (instead of the cwd)\n  -decomposeParDict <file>\n                    Use specified file for decomposePar dictionary\n  -dry-run          Check case set-up only using a single time step\n  -dry-run-write    Check case set-up and write only using a single time step\n  -parallel         Run in parallel\n  -postProcess      Execute functionObjects only\n  -doc              Display documentation in browser\n  -help             Display short help and exit\n  -help-full        Display full help and exit\n\nTransient solver for compressible turbulent flow.\nWith optional mesh motion and mesh topology changes.\n\nUsing: OpenFOAM- (1912) - visit www.openfoam.com\nBuild:  (patch=200626)\nArch:  LSB;label=32;scalar=64\n\n",
+    "stderr": ""
+  },
+  "ccx": {
+    "command": [
+      "/workspace/work/turbojet_c3/03_structure/tools/root/usr/bin/ccx",
+      "-v"
+    ],
+    "returncode": 201,
+    "stdout": "\nThis is Version 2.20\n\n",
+    "stderr": ""
+  }
+}

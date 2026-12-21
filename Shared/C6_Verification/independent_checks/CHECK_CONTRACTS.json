@@ -1,0 +1,88 @@
+{
+  "schema": "C6-independent-contracts-v1",
+  "frozen_before_calculated_results": true,
+  "scope": "Independent saved-field/state replay; no producer or historical checker module imports; C1-C5 and archives unchanged",
+  "baseline_commit": "4074f119b0a5ab248ac49bd7eab3a0234c9f9a41",
+  "status_axes": {
+    "execution": ["COMPLETED", "FAILED", "MISSING_INPUT", "TOOL_BLOCKED", "NOT_RUN_RESOURCE"],
+    "numerical": ["PASS", "FAIL", "INSUFFICIENT", "NOT_APPLICABLE"],
+    "model_applicability": ["APPLICABLE", "CONDITIONAL", "FAIL", "UNDETERMINED", "NOT_APPLICABLE"],
+    "experimental_validation": ["NOT_AVAILABLE", "VALIDATED_IN_STATED_DOMAIN", "FAIL", "NOT_APPLICABLE"]
+  },
+  "historical_scalar_arithmetic": {
+    "rule": "abs(independent-saved)<=max(1e-9 SI,1e-8*max(abs(independent),abs(saved)))",
+    "relative_tolerance": 1e-8,
+    "absolute_tolerance_SI": 1e-9,
+    "provenance": "Each C5/07_verification/ACCEPTANCE_KO.md; preserved, not relaxed"
+  },
+  "pulse": {
+    "inputs": "C5_Integrated_Pulsejet/03_gas_exchange/cfd/cases/{coarse,medium,fine,medium_half_dt}",
+    "identity": "cold_cfd.selected_candidate must equal saved manifest selected_candidate; straightened_axisymmetric_fixed_open surrogate; actual U bend/six-port/reed/combustion absent",
+    "frame": "stationary absolute, fixed CV; outward patch normal and phi positive outwards; all pressure absolute Pa, temperature K, velocity m/s, phi kg/s",
+    "volume": "Independently triangulate original polyMesh faces, integrate signed tetrahedra about each cell's local point; use exact wedge factor 2*pi/sin(wedge_angle), not 360/angle",
+    "saved_field_requirements": ["p", "T", "U", "rho", "phi"],
+    "initial_exceptions": "At t=0 only, missing rho=p/(RT), phi=0 after checking U=0; label as derived, not saved",
+    "sampling": "All saved snapshots, t=0..0.02 s, nominal 50 us; trapezoidal integration; this cannot establish substep conservation of backward-time solver",
+    "mass": {
+      "numerator_kg": "M(tf)-M(t0)+integral(sum_out(phi))dt; M=sum(rho*V)",
+      "denominator_kg": "integral(sum_all_open_faces(abs(phi)))dt, no net-flow normalization",
+      "threshold": 0.005,
+      "final_half_window_threshold": 0.01
+    },
+    "conventional_energy": {
+      "numerator_J": "E(tf)-E(t0)+integral(FH+Fq+Fvisc)dt; E=sum(rho*(cv*T+|U|^2/2)*V)",
+      "FH_W": "sum_out(phi*(cp*T_boundary+|U_boundary|^2/2))",
+      "Fq_W": "sum(-mu*cp/Pr*(T_boundary-T_owner)/dn*area)",
+      "Fvisc_W": "sum(-n_x*(4mu/3)*dUx/dx*Ux_boundary*area); explicitly historical one-dimensional mouth normal-stress approximation, not complete reconstructed 3D traction",
+      "denominator_J": "integral(sum_open_faces(abs(phi*(cp*T_boundary+|U_boundary|^2/2))))dt",
+      "threshold": 0.01
+    },
+    "ambient_subtracted_acoustic_scale": {
+      "storage_J": "G=sum([cv*rho*(T-T0)-R*T0*(rho-rho0)+rho*|U|^2/2]*V), algebraically E-h0*M plus constant; h0=cp*T0",
+      "numerator_J": "G(tf)-G(t0)+integral(sum(phi*(cp*(T_boundary-T0)+|U_boundary|^2/2))+Fq+Fvisc)dt",
+      "denominator_J": "A0=sum([(p-p0)^2/(2*gamma*p0)+rho0*|U|^2/2]*V) at t=0, nonzero",
+      "threshold": 0.01,
+      "interpretation": "Residual of ambient-subtracted total-energy ledger scaled by initial positive quadratic acoustic norm; G is not generally the quadratic acoustic energy. Mean, entropy and nonlinear terms remain; conventional total enthalpy PASS cannot replace this gate"
+    },
+    "primitive_flux": "Diagnostic only: compare saved phi to (p_boundary/(R*T_boundary))*U_boundary dot Sf; retain saved phi in conservation ledger",
+    "initialization": {
+      "ideal": "p_ideal=p0+100*exp(-0.5*((C_x-center)/0.05)^2); T_ideal=T0*(p_ideal/p0)^((gamma-1)/gamma)",
+      "historical_strict": "Compare p-p0 to ideal p-p0 using historical scalar tolerance, including 1e-9 Pa floor; retain FAIL if exceeded",
+      "executed_serialization": "Compare saved p and T to float(format(ideal,'.14g')) exactly; reconstruct centers from saved producer centroid CSV as an additional executed-coordinate contract, separately from independent mesh-centroid reconstruction",
+      "quantization": "At p approximately 1e5 Pa, .14g quantum=1e-8 Pa, half quantum approximately 5e-9 Pa; diagnostic not tolerance change"
+    },
+    "chamber_pressure": "Volume-weighted gauge p on original constant maximum-radius chamber cells; compare full saved finite window without phase/amplitude fitting",
+    "refinement": "No GCI if acoustic-scale energy gate fails; fixed azimuth is not 3D isotropic refinement; 20 ms record is insufficient for precise modal/decay validation",
+    "Valveless_reed_contact_FSI": "NOT_APPLICABLE"
+  },
+  "turbojet": {
+    "raw": "C5_Integrated_Core/02_system/results/results.json raw_point and stations plus frozen shared/parameters.json",
+    "frame": "stationary absolute total p/T at stations; mass kg/s, shaft W, torque Nm, omega=N_rpm*pi/30",
+    "reimplementation": "Independent algebraic compressor Euler/slip/efficiency, diffuser K, burner heat/mass, turbine/nozzle capacity; root solver from SciPy only, no primary/checker imports",
+    "whole_mass": "m_air+m_fuel-m_nozzle-m_leak, normalize by gross sum of absolute input and output flows",
+    "whole_energy": "m_air*cp_air*(Tt0-Tref)+m_fuel*LHV+P_external minus nozzle sensible+kinetic flux, leak sensible, wall heat, unreleased chemical heat, mechanical loss and shaft auxiliary load; retain gross abs term sum and historical max(abs(input),abs(output),1 W) normalization separately",
+    "capacity": "turbine_capacity-minus-hot_flow and nozzle_capacity-minus-mixed_flow; both dimensional and /actual positive throughflow",
+    "root": {
+      "coordinates": ["m_air/0.1kg_s", "Pt6_core/1e5Pa"],
+      "equations": ["(turbine_capacity-hot_flow)/0.1kg_s", "(nozzle_capacity-mixed_flow)/0.1kg_s"],
+      "convergence_max_scaled_residual": 1e-7,
+      "historical_coordinate_relative_tolerance": 1e-8,
+      "historical_coordinate_absolute_tolerance_SI": 1e-9,
+      "conditioning": "Centered finite-difference dimensionless Jacobians at h=1e-5,1e-6,1e-7; singular values, kappa2, inverse-J residual correction. Diagnostic no arbitrary new engineering PASS threshold",
+      "identity": "Local re-solves from three declared nearby perturbed seeds, same variant/N/mode/TIT; compare cluster and physical branch. Local simple-root evidence does not establish global uniqueness or no roots outside declared search domain",
+      "historical": "Read preserved root replay; retain 13/27 historical strict coordinate FAIL even when residual convergence passes"
+    },
+    "limitation": "Shared uncalibrated physics and standard math/SciPy are not experimental validation; actual turbine/NGV and measured compressor/turbine maps missing; no thrust/speed/lifetime approval"
+  },
+  "provenance": {
+    "require": "For each consumed source/raw/mesh/input file record SHA256, bytes, source path and match to available original manifest or baseline git blob; do not merely trust reported hash",
+    "archives": "Already restored originals are read in place. No duplicate restoration. Consumed decoded files are hashed during parsing against Shared/ReviewData/ENGINE/manifest.json; archive part verification, if done, is a distinct claim",
+    "comparison": "Historical FAIL and new independent replay separated; scalar bool/numeric values never counted as gate statuses"
+  },
+  "resource_audit": {
+    "memory_total_cap": "min(0.75*L,L-2GiB), total measured memory.current, including cache; no cache subtraction",
+    "cache_eviction": "Per-file POSIX_FADV_DONTNEED on ordinary project regular files is permissible non-destructive advisory clean-cache eviction; no platform limit or cgroup changes; remeasure actual memory.current after operation and before job admission",
+    "heavy_jobs": "Root queue only, no independent heavy launch",
+    "independent_replay": "One saved field/time at a time, limited arrays and streaming hashes; OMP/BLAS=1; no full raw archive in RAM"
+  }
+}

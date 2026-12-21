@@ -1,0 +1,334 @@
+{
+  "run_id": "C6_TUBE_WAVE100_SOLVER",
+  "kind": "solver",
+  "command": [
+    "bash",
+    "-c",
+    "source /workspace/work/turbojet_c3/02_cfd/tools/foam_env.sh\nrhoPimpleFoam -case Valveless/C6_Verification/cases/tube_simplewave_n100"
+  ],
+  "cwd": "/workspace/rocket-planer",
+  "requested_at_utc": "2026-10-23T15:18:58.532179+00:00",
+  "admission": {
+    "before": {
+      "timestamp_utc": "2026-10-23T15:18:58.463366+00:00",
+      "os_release": "PRETTY_NAME=\"Debian GNU/Linux 13 (trixie)\"\nNAME=\"Debian GNU/Linux\"\nVERSION_ID=\"13\"\nVERSION=\"13 (trixie)\"\nVERSION_CODENAME=trixie\nDEBIAN_VERSION_FULL=13.6\nID=debian\nHOME_URL=\"https://www.debian.org/\"\nSUPPORT_URL=\"https://www.debian.org/support\"\nBUG_REPORT_URL=\"https://bugs.debian.org/\"\n",
+      "kernel": "6.18.55",
+      "architecture": "x86_64",
+      "affinity": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      "cpu_quota_equivalent": 4.0,
+      "effective_cpu_upper_bound": 4.0,
+      "cgroup_membership": "0::/\n",
+      "cgroup": {
+        "cpu.max": "400000 100000",
+        "cpuset.cpus.effective": "0-4",
+        "memory.max": "17179869184",
+        "memory.current": "3866370048",
+        "memory.high": "max",
+        "memory.events": "low 0\nhigh 0\nmax 31442\noom 0\noom_kill 0\noom_group_kill 0",
+        "memory.stat": "anon 46010368\nfile 3492360192\nkernel 326537216\nkernel_stack 540672\npagetables 1433600\nsec_pagetables 0\npercpu 13664\nsock 4096\nvmalloc 0\nshmem 2867200\nfile_mapped 24576\nfile_dirty 25288704\nfile_writeback 0\nswapcached 0\nanon_thp 0\nfile_thp 56623104\nshmem_thp 0\ninactive_anon 45912064\nactive_anon 2875392\ninactive_file 856453120\nactive_file 2633039872\nunevictable 0\nslab_reclaimable 319254432\nslab_unreclaimable 1704328\nslab 320958760\nworkingset_refault_anon 0\nworkingset_refault_file 172506\nworkingset_activate_anon 0\nworkingset_activate_file 172429\nworkingset_restore_anon 0\nworkingset_restore_file 1097\nworkingset_nodereclaim 0\npgdemote_kswapd 0\npgdemote_direct 0\npgdemote_khugepaged 0\npgdemote_proactive 0\npgscan 2332565\npgsteal 2332557\npswpin 0\npswpout 0\npgscan_kswapd 82641\npgscan_direct 2249924\npgscan_khugepaged 0\npgscan_proactive 0\npgsteal_kswapd 82641\npgsteal_direct 2249916\npgsteal_khugepaged 0\npgsteal_proactive 0\npgfault 500568055\npgmajfault 3960\npgrefill 2517\npgactivate 3711830\npgdeactivate 2517\npglazyfree 2\npglazyfreed 0\nswpin_zero 0\nswpout_zero 0\nthp_fault_alloc 31730\nthp_collapse_alloc 103\nthp_swpout 0\nthp_swpout_fallback 0",
+        "memory.swap.max": "max",
+        "memory.swap.current": "0",
+        "pids.max": "max"
+      },
+      "ancestor_scope": "Only namespace-visible cgroup root is accessible; host ancestors are not inferred.",
+      "memory_limit_bytes": 17179869184,
+      "memory_total_admission_ceiling_bytes": 12884901888.0,
+      "disk": {
+        "total_bytes": 33770192896,
+        "used_bytes": 18528022528,
+        "free_bytes": 13507407872
+      },
+      "inodes_free": 2004447,
+      "swap": "Filename\t\t\t\tType\t\tSize\t\tUsed\t\tPriority\n",
+      "rlimits": {
+        "RLIMIT_CPU": [
+          -1,
+          -1
+        ],
+        "RLIMIT_AS": [
+          -1,
+          -1
+        ],
+        "RLIMIT_FSIZE": [
+          -1,
+          -1
+        ],
+        "RLIMIT_NOFILE": [
+          16384,
+          16384
+        ]
+      },
+      "platform_process_deadline": "Not exposed; campaign supervisor supplies bounded deadlines.",
+      "tools": {
+        "blender": "/usr/bin/blender",
+        "rhoPimpleFoam": null,
+        "rhoCentralFoam": null,
+        "blockMesh": null,
+        "surfaceCheck": null,
+        "checkMesh": null,
+        "ccx": null,
+        "gmsh": null,
+        "mpirun": "/usr/bin/mpirun",
+        "apt-get": "/usr/local/bin/apt-get"
+      }
+    },
+    "incremental_memory_bytes": 268435456.0,
+    "conservative_output_peak_bytes": 25165824.0,
+    "future_extra_D_bytes": 0,
+    "remaining_output_allowance_B_bytes": 8522662756,
+    "already_generated_C6_bytes": 67271836,
+    "solver_wall_used_s": 30.905896068003283
+  },
+  "deadline_s": 180.0,
+  "accepted_step_limit": 0,
+  "notes": [
+    "Process-group RSS is diagnostic only; admission and live limit use total cgroup memory.current including cache.",
+    "Job wall time is counted once; participant CPU and RSS must be recorded separately for a future coupled run.",
+    "Execution completion does not imply numerical or model PASS."
+  ],
+  "input_manifest": {
+    "path": "Valveless/C6_Verification/cases/tube_simplewave_n100/fixture_manifest.json",
+    "sha256": "7ee6d824f7fc676377ca5cc7b82cdd29a0c4819d86cf466a17619ffc9e900115"
+  },
+  "execution": "COMPLETED",
+  "returncode": 0,
+  "stop_reason": null,
+  "wall_s": 3.155461442998785,
+  "completed_step_log_markers": 200,
+  "last_logged_time": "0.0004",
+  "process_group_peak_rss_sampled_bytes": 98070528,
+  "sampling_interval_s": 0.2,
+  "resource_samples": [
+    {
+      "elapsed_s": 0.000583416003792081,
+      "memory_current_bytes": 3866382336,
+      "process_group_rss_bytes": 1703936,
+      "disk_free_bytes": 13507399680,
+      "inodes_free": 2004445,
+      "pids": [
+        34162
+      ]
+    },
+    {
+      "elapsed_s": 0.2032748060009908,
+      "memory_current_bytes": 3871821824,
+      "process_group_rss_bytes": 78295040,
+      "disk_free_bytes": 13507399680,
+      "inodes_free": 2004445,
+      "pids": [
+        34162
+      ]
+    },
+    {
+      "elapsed_s": 0.4059980540041579,
+      "memory_current_bytes": 3875229696,
+      "process_group_rss_bytes": 98070528,
+      "disk_free_bytes": 13505986560,
+      "inodes_free": 2004250,
+      "pids": [
+        34162
+      ]
+    },
+    {
+      "elapsed_s": 0.6105646319992957,
+      "memory_current_bytes": 3877310464,
+      "process_group_rss_bytes": 98070528,
+      "disk_free_bytes": 13504356352,
+      "inodes_free": 2004025,
+      "pids": [
+        34162
+      ]
+    },
+    {
+      "elapsed_s": 0.8152203889985685,
+      "memory_current_bytes": 3879669760,
+      "process_group_rss_bytes": 98070528,
+      "disk_free_bytes": 13502730240,
+      "inodes_free": 2003800,
+      "pids": [
+        34162
+      ]
+    },
+    {
+      "elapsed_s": 1.0198030410028878,
+      "memory_current_bytes": 3881766912,
+      "process_group_rss_bytes": 98070528,
+      "disk_free_bytes": 13501206528,
+      "inodes_free": 2003590,
+      "pids": [
+        34162
+      ]
+    },
+    {
+      "elapsed_s": 1.224739358003717,
+      "memory_current_bytes": 3883597824,
+      "process_group_rss_bytes": 98070528,
+      "disk_free_bytes": 13499580416,
+      "inodes_free": 2003365,
+      "pids": [
+        34162
+      ]
+    },
+    {
+      "elapsed_s": 1.429662055998051,
+      "memory_current_bytes": 3885953024,
+      "process_group_rss_bytes": 98070528,
+      "disk_free_bytes": 13497954304,
+      "inodes_free": 2003140,
+      "pids": [
+        34162
+      ]
+    },
+    {
+      "elapsed_s": 1.6344466060036211,
+      "memory_current_bytes": 3888046080,
+      "process_group_rss_bytes": 98070528,
+      "disk_free_bytes": 13496430592,
+      "inodes_free": 2002930,
+      "pids": [
+        34162
+      ]
+    },
+    {
+      "elapsed_s": 1.8392074799994589,
+      "memory_current_bytes": 3890135040,
+      "process_group_rss_bytes": 98070528,
+      "disk_free_bytes": 13494804480,
+      "inodes_free": 2002705,
+      "pids": [
+        34162
+      ]
+    },
+    {
+      "elapsed_s": 2.0438066170027014,
+      "memory_current_bytes": 3892232192,
+      "process_group_rss_bytes": 98070528,
+      "disk_free_bytes": 13493178368,
+      "inodes_free": 2002480,
+      "pids": [
+        34162
+      ]
+    },
+    {
+      "elapsed_s": 2.3357554620015435,
+      "memory_current_bytes": 3895111680,
+      "process_group_rss_bytes": 98070528,
+      "disk_free_bytes": 13490896896,
+      "inodes_free": 2002165,
+      "pids": [
+        34162
+      ]
+    },
+    {
+      "elapsed_s": 2.5415601909990073,
+      "memory_current_bytes": 3896946688,
+      "process_group_rss_bytes": 98070528,
+      "disk_free_bytes": 13489373184,
+      "inodes_free": 2001955,
+      "pids": [
+        34162
+      ]
+    },
+    {
+      "elapsed_s": 2.746136439003749,
+      "memory_current_bytes": 3899039744,
+      "process_group_rss_bytes": 98070528,
+      "disk_free_bytes": 13487747072,
+      "inodes_free": 2001730,
+      "pids": [
+        34162
+      ]
+    },
+    {
+      "elapsed_s": 2.950777994003147,
+      "memory_current_bytes": 3900870656,
+      "process_group_rss_bytes": 98070528,
+      "disk_free_bytes": 13486223360,
+      "inodes_free": 2001520,
+      "pids": [
+        34162
+      ]
+    }
+  ],
+  "after": {
+    "timestamp_utc": "2026-10-23T15:19:01.795637+00:00",
+    "os_release": "PRETTY_NAME=\"Debian GNU/Linux 13 (trixie)\"\nNAME=\"Debian GNU/Linux\"\nVERSION_ID=\"13\"\nVERSION=\"13 (trixie)\"\nVERSION_CODENAME=trixie\nDEBIAN_VERSION_FULL=13.6\nID=debian\nHOME_URL=\"https://www.debian.org/\"\nSUPPORT_URL=\"https://www.debian.org/support\"\nBUG_REPORT_URL=\"https://bugs.debian.org/\"\n",
+    "kernel": "6.18.55",
+    "architecture": "x86_64",
+    "affinity": [
+      0,
+      1,
+      2,
+      3,
+      4
+    ],
+    "cpu_quota_equivalent": 4.0,
+    "effective_cpu_upper_bound": 4.0,
+    "cgroup_membership": "0::/\n",
+    "cgroup": {
+      "cpu.max": "400000 100000",
+      "cpuset.cpus.effective": "0-4",
+      "memory.max": "17179869184",
+      "memory.current": "3895726080",
+      "memory.high": "max",
+      "memory.events": "low 0\nhigh 0\nmax 31442\noom 0\noom_kill 0\noom_group_kill 0",
+      "memory.stat": "anon 48152576\nfile 3511623680\nkernel 334835712\nkernel_stack 540672\npagetables 1437696\nsec_pagetables 0\npercpu 13664\nsock 0\nvmalloc 0\nshmem 2867200\nfile_mapped 24576\nfile_dirty 47816704\nfile_writeback 0\nswapcached 0\nanon_thp 0\nfile_thp 56623104\nshmem_thp 0\ninactive_anon 48082944\nactive_anon 2875392\ninactive_file 873406464\nactive_file 2635321344\nunevictable 0\nslab_reclaimable 327566072\nslab_unreclaimable 1696536\nslab 329262608\nworkingset_refault_anon 0\nworkingset_refault_file 172506\nworkingset_activate_anon 0\nworkingset_activate_file 172429\nworkingset_restore_anon 0\nworkingset_restore_file 1097\nworkingset_nodereclaim 0\npgdemote_kswapd 0\npgdemote_direct 0\npgdemote_khugepaged 0\npgdemote_proactive 0\npgscan 2332565\npgsteal 2332557\npswpin 0\npswpout 0\npgscan_kswapd 82641\npgscan_direct 2249924\npgscan_khugepaged 0\npgscan_proactive 0\npgsteal_kswapd 82641\npgsteal_direct 2249916\npgsteal_khugepaged 0\npgsteal_proactive 0\npgfault 500574395\npgmajfault 3960\npgrefill 2517\npgactivate 3712387\npgdeactivate 2517\npglazyfree 2\npglazyfreed 0\nswpin_zero 0\nswpout_zero 0\nthp_fault_alloc 31730\nthp_collapse_alloc 103\nthp_swpout 0\nthp_swpout_fallback 0",
+      "memory.swap.max": "max",
+      "memory.swap.current": "0",
+      "pids.max": "max"
+    },
+    "ancestor_scope": "Only namespace-visible cgroup root is accessible; host ancestors are not inferred.",
+    "memory_limit_bytes": 17179869184,
+    "memory_total_admission_ceiling_bytes": 12884901888.0,
+    "disk": {
+      "total_bytes": 33770192896,
+      "used_bytes": 18549743616,
+      "free_bytes": 13485686784
+    },
+    "inodes_free": 2001445,
+    "swap": "Filename\t\t\t\tType\t\tSize\t\tUsed\t\tPriority\n",
+    "rlimits": {
+      "RLIMIT_CPU": [
+        -1,
+        -1
+      ],
+      "RLIMIT_AS": [
+        -1,
+        -1
+      ],
+      "RLIMIT_FSIZE": [
+        -1,
+        -1
+      ],
+      "RLIMIT_NOFILE": [
+        16384,
+        16384
+      ]
+    },
+    "platform_process_deadline": "Not exposed; campaign supervisor supplies bounded deadlines.",
+    "tools": {
+      "blender": "/usr/bin/blender",
+      "rhoPimpleFoam": null,
+      "rhoCentralFoam": null,
+      "blockMesh": null,
+      "surfaceCheck": null,
+      "checkMesh": null,
+      "ccx": null,
+      "gmsh": null,
+      "mpirun": "/usr/bin/mpirun",
+      "apt-get": "/usr/local/bin/apt-get"
+    }
+  },
+  "output_growth_bytes": 13117635,
+  "nonphysical_saved_fields": [],
+  "final_log_reparsed": true,
+  "log": "Shared/C6_Verification/resource_pilot/jobs/C6_TUBE_WAVE100_SOLVER.log",
+  "log_sha256": "1daf4f4c88cdde55a5dc0c6755527aa2c3a87059e939320e475708f5cd5565c0",
+  "checkpoint_status": "Not inferred; engine-specific checker must verify actual fields and cumulative integrals."
+}

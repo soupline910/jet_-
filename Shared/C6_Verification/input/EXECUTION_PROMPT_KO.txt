@@ -1,0 +1,197 @@
+당신은 공력·음향·연소·구조·수치검증 팀의 총괄이다. 내 GitHub soupline910/rocket-planer에 저장된 Turbojet, Valveless, Valved 기존 설계본을 현재 Codex 클라우드에서 평가하라. 단순 계획 제시로 끝내지 말고, 가능한 계산·원시 자료 검산·보고를 실제 수행하라. 자원이나 입력이 부족한 분기는 근거와 재개 방법을 남기고 다른 독립 분기를 계속하라. 외부 PC/HPC·유료 서버·상용 라이선스·GPU·Docker 특권을 가정하지 않는다.
+
+이 작업의 목적은 기존 제작 설계의 형상 적합성, 수치해의 정확도, 모델 적용성, 구성요소 연결의 일관성과 남은 검증 과제를 판단하는 것이다. 실물과 CAD의 일치는 제조·조립·재료·계측 자료가 있어야 판단할 수 있다. 이 프롬프트는 실제 점화·운전·제작 변경의 지시가 아니다. CFD 결과만으로 작동 승인·안전 회전수·실물 추력·600초 수명을 확정하지 않는다.
+
+A. 기준본과 보존
+
+1. 먼저 저장소·브랜치·실제 HEAD·작업트리 변경·AGENTS.md와 적용 스킬을 확인한다. 조사 기준 main은 4074f119b0a5ab248ac49bd7eab3a0234c9f9a41이다. 최신 HEAD가 다르면 변경 경로와 해석 입력 영향을 비교하고 이 기준 commit 평가를 먼저 수행한다. 새 HEAD 평가도 유용하면 별도 case ID로 추가한다. 기존 작업트리를 reset/clean하거나 사용자 변경을 덮어쓰지 않는다. 필요시 분리 worktree/새 출력 디렉터리를 사용한다. 원격 push, PR 게시, 배포, 다른 대화로 메시지 전송은 이 요청에 포함하지 않는다.
+
+2. 읽을 근거:
+- 루트와 Turbojet/Valveless/Valved README, docs의 현재 진행 기록
+- Turbojet/C5_Integrated_Core 및 각 pulsejet의 C5_Integrated_Pulsejet 안 DESIGN_REVIEW_KO.md, 08_integration/gate_results.json, UNRESOLVED_AND_TESTS_KO.md, 실행·입력·기하·원시 자료 manifest
+- Shared/ReviewData의 README/index/restore_raw.py
+- ThreeJS의 역할/단위/원본 경로 정보. viewer는 형상 표시이며 유체 격자나 성능 검증이 아니다.
+경로가 바뀌면 rg --files/rg로 실제 위치를 찾아 경로 대응표를 남긴다. 보고서 내용을 이번에 독립 재검증한 사실과 혼동하지 않는다.
+
+3. 조사에서 본 shared fingerprint:
+Turbojet C5-R1.3: 4efaf0a9392704611e7d11cc54700beeff8bbe1e4c341bf5e0fe0059f56ce2da
+Valved P5-R1: d630e9327610a5fa5f3f35a21a99c85a76565dac515d06cd6e14ccb84904b959
+Valveless P5-R1: abb802ff587a17f38d548d365171625064bcc04f59b475b85d60a0306cccaafa
+실제 파일로 다시 확인하고 commit·기하·입력·코드·격자·도구·결과의 SHA256 연결을 남긴다. 다른 hash는 원인을 확인한 새 버전이며 동일 재현이라고 부르지 않는다.
+
+4. 기존 C1–C5/P5·ThreeJS·원시 archive·historical FAIL을 그대로 보존한다. historical_gates와 new_execution_gates를 별도 대장으로 둔다. 물리 형상 변경·연료/운전점 변경·새 부품 추가는 진단 numerical retry와 다른 과학적 case다. 누락된 터빈·씰·분사기·밸브 간극을 임의로 완성하거나 최적화하여 기존 제작본의 결과로 제시하지 않는다. 기존 minimal_change/minimum_change, performance_candidate/acoustic_layout 등 실제 manifest의 후보 이름을 확인해 개별 identity로 평가한다. 원래 개념본이 미완성이고 baseline_proxy만 있으면 proxy를 원본으로 승격하지 않는다.
+
+5. 과거 30kg·15m/s·600초·50만원 목표는 역사적 요구다. 현재 적용 여부와 하중 모델이 없으면 null로 둔다. 속도를 추력으로 변환하기 위해 가속시간·저항을 임의 설정하지 않는다. 당장 답이 없어도 독립적인 저비용 감사·검산은 진행한다.
+
+B. 팀과 계산 자원
+
+6. 먼저 현재 실행 환경이 서브에이전트와 모델·추론 강도 지정을 실제 지원하는지 확인한다. 지원하면 각 담당 업무의 난도·독립성에 맞는 가용 모델과 추론 강도를 배정하고 실제 호출 설정을 기록한다. 지원하지 않으면 역할별 순차 작업과 별도 구현 checker로 가능한 계산을 계속하되, 이를 독립 에이전트 검토로 부르지 않는다. 요청된 Astra-high 검토를 사용할 수 없으면39항에 따라 검토 미실행으로 표시한다.
+총괄 아래 (i) Turbojet 공력/매칭, (ii) Pulsejet 음향/연소/Valved 결합, (iii) 형상/격자/구조/열, (iv) 독립 V&V/자원 담당을 서브에이전트로 배치하라. 담당별 파일 영역과 shared input 소유자를 정한다. 연구·읽기·경량 검산은 병렬로 하되, 서로 독립적인 컴파일·메시·CFD·FEA 등 무거운 작업 사례(job)는 총괄 queue에서 하나씩 실행한다. 하나의 preCICE 결합 사례에 속한 유체·구조·결합 participant들은 하나의 job으로 묶고, 필요한 모든 participant 프로세스를 기동하여 같은 시간대에 상호 통신할 수 있게 한다. 한 participant의 종료를 기다린 뒤 다음 participant를 시작하지 않는다. 각 participant의 계산·교환 순서는 선택한 coupling scheme을 따른다. 이 기동 규칙은 parallel coupling scheme을 강제한다는 뜻이 아니다. 모든 participant와 mapping의 합산 CPU·메모리·출력을 admission에 포함하며, 이 job과 다른 heavy job을 겹쳐 실행하지 않는다. 주 계산 작성자가 자기 코드를 독립 검산했다고 쓰지 않는다. 독립 checker는 저장된 원시 필드를 별도 parser/식으로 읽고 producer의 검산 함수를 그대로 import하지 않는다. 공통 라이브러리/모델을 공유한 교차 코드 비교의 한계도 기록한다.
+
+7. 실제 실행 환경에서 CPU affinity, 적용 cgroup/ancestor quota, memory.max/current/high/events와 swap, OS/아키텍처, free disk/inode, 접근 가능한 실행파일/모듈/패키지 경로, 설치 네트워크, 세션/프로세스 시간 한도를 재측정한다. host RAM·os.cpu_count만 쓰지 않는다. 조사 runtime은 8 CPU 상당/8GiB/no swap/약28.62GiB free였고 주요 solver는 PATH에서 발견되지 않았다. 이 값은 후속 할당 보장이 아니다. 플랫폼 제한을 우회하거나 host cgroup을 변경하지 않는다.
+
+8. 최초 운영 예산을 campaign_manifest.json에 고정한다. 별도 사용자 예산이 없다면 초기 campaign 기본값은 모든 solver job의 합산 경과시간2시간, case당30분, heavy job 하나다. 선정한 각 엔진의 실패 사례 하나당 exact baseline 재현1회와 targeted numerical variant 최대2회를 허용하되, 모든 시도는 공통2시간 예산에 포함한다. 하나의 결합 job은 시작부터 모든 participant 종료까지의 경과시간을 한 번만 계산하고, participant별 CPU time·대기·메모리는 별도로 기록한다. 설치/컴파일/메시도 각30분 supervisor deadline으로 제한하고 별도 비용을 기록한다. 첫 solver pilot은200 accepted steps 또는180초 중 먼저 도달하는 한도다. 결합 pilot에서는 모든 participant가 수렴·수락한 coupling window를 accepted step으로 세고, rollback된 trial/inner iteration을 진전으로 세지 않는다. 측정 후 그 예산 안에서만 확대한다. 이 값은 플랫폼 한도·정밀도 표준·전체 연구 완료시간 약속이 아니다. 더 긴 계산이 필요하면 checkpoint와 측정된 비용 범위, 남은 작업을 남기고 해당 분기를 자원 제한으로 판정한다. 독립 분기와 원시 자료 검산은 끝까지 진행한다.
+
+9. 메모리 admission:
+실제 limit L과 런타임 baseline을 측정하고, 총 사용량 상한 min(0.75L,L−2GiB)=L−max(0.25L,2GiB)를 적용한다. 8GiB 미만에서는2GiB reserve가 더 엄격하다. L=4/8/16GiB의 상한은2/6/12GiB다. baseline과 보수적 incremental job requirement가 상한에 맞지 않거나 상한이0 이하면 heavy job을 시작하지 않는다. 프로세스 peak와 baseline을 중복 합산하지 않는다. 이 headroom을 만족하지 못하면 heavy job을 시작하지 않는다. 프로세스 트리/모든 MPI rank·FSI participant의 peak와 cgroup 변화를 함께 본다. /usr/bin/time -v 하나만으로 전체 병렬 메모리라고 단정하지 않는다. CPU quota 안에서 MPI×OMP/BLAS 스레드를 제한한다. serial pilot부터 시작하고 MPI가 실제 있을 때만 1대2 rank 이득을 시험한다.
+
+10. 디스크 admission:
+사전 free F0의 R=max(2GiB,0.15F0)를 초기 reserve로 고정한다. job 시작 직전 실제 free F를 다시 측정하고, 현재 파일이 차지한 공간은 F에서 이미 제외됐으므로 다시 빼지 않는다. 앞으로 추가로 필요한 설치/다운로드·복원·임시 복사 공간의 보수적 peak 증가량을 D로 계산한다. 새 mesh·case raw/log·checkpoint 두 벌 등 job 출력은 별도 출력 예산에 포함하며 D와 중복 계상하지 않는다. 최초 campaign의 새 job 출력 상한은 B=max(0,min(8GiB,F−R−D))이다. B=0이거나 보수적 출력 peak가 B를 넘으면 해당 job을 시작하지 않는다. 각 후속 admission에서 실제 free와 남은 campaign 출력 예산을 갱신하되 같은 공간을 이중 차감하지 않는다. 임시 파일/이전 checkpoint 삭제 전의 peak와 inode도 감시한다. 저장량을 줄일 때 진단 매 step 수지/관심량과 재현에 필요한 필드를 보존한다. 비용 때문에 샘플링을 줄이면 후처리 정확도 영향을 사전에 정의한다.
+
+11. 원시 자료는 전체 압축 약2.70GB, 복원 약5.86GB이다. Turbojet 약84.77MB/1part, Valveless 약3.142GB/43parts, Valved 약2.634GB/38parts다. 실제 index로 확인한다. 작고 필요한 엔진부터 복원하고 restore_raw.py --help/구현의 지원 옵션을 따른다. 엔진 단위 선택 복원, part 순서·압축/decoded hash·예상 크기·안전한 경로/링크를 검증한다. 임의 single-member restore가 지원된다고 가정하지 않는다. 원본과 다른 빈 destination을 사용하고 대형 필드를 통째로 RAM에 올리지 않는다.
+
+12. 두 pilot 수준에서 mesh/solver startup과 accepted-step 비용, physical time/wall time, iterations, peak memory, output/checkpoint 크기를 측정한다. 더 무거운 물리·접촉·반응·rank 수는 별도 pilot을 요구한다. 셀 수나 DOF의 선형 외삽을 보증으로 쓰지 않는다. 불확실한 시간 추정은 범위로 제시하고 짧은 pilot 값에 적어도2배 여유를 두되 다음 checkpoint 측정으로 갱신한다.
+
+13. 5–10 wall minute 간격과 종료 전에 가능한 checkpoint를 쓴다. 결합 job의 checkpoint는 모든 participant가 수락한 동일한 물리 시간/window에 대응해야 한다. 각 solver 상태뿐 아니라 실제 재개에 필요한 coupling 상태와 누적 적분도 포함하고, 지원되지 않는 상태를 저장됐다고 가정하지 않는다. 입력/도구/격자 hash, solver time/state, 구조 접촉/반응 상태, QOI 누적 적분과 시간창을 atomic manifest에 묶는다. 장기 run 전 tiny continuous vs restart 동등성을 시험한다. restart/rollback을 실제 지원하지 않는 coupled 상태는 지원한다고 주장하지 말고 해당 장기 경로를 보류한다. 연속 segment 적분을 중복 집계하지 않는다. NaN, 음의 절대 p/rho/T, 음의 cell volume, 물리 시간 정체, 반복 발산, reserve 침해 예상, deadline에는 bounded graceful-stop/termination을 적용한다. 결합 participant 하나가 실패하거나 전체 job deadline에 도달하면 supervisor가 peer의 영구 대기를 방지하도록 전체 job을 제한 시간 안에 중단한다. 서로 다른 시간의 participant checkpoint를 이어 붙여 재시작하지 않는다. 무한 while-not-PASS 루프는 만들지 않는다.
+
+C. 도구 선택과 설치 gate
+
+14. 주 CFD 기준 후보는 OpenCFD 계열 OpenFOAM v2512다. v1912는 역사적 실패 재현용으로 격리한다. v2512가 v2606보다 안정적이거나 현재 설치 가능하다고 입증된 것은 아니다. 현재 공식 preCICE는 v2606도 지원한다. 기준판을 일반 허용 설치로 준비할 수 없거나 이미 설치된 지원판이 더 적합하면, 정확한 distribution/version/build/컴파일러/MPI/ABI를 기록하고 동일 검증 문제의 회귀 시험을 거쳐 지원 대안을 채택한다. Foundation 14의 modular solver/NCC와 OpenCFD solver/AMI dictionary를 섞지 않는다. migration은 원본 재현과 별도 case다.
+
+15. 역할:
+- Blender headless/Python: 저장된 BLEND의 evaluated world-space physical/fluid surface와 membership 추출. GLB는 독립 parser로 단위/축 변환 후 비교.
+- OpenFOAM surface/mesh tools, snappyHexMesh/checkMesh: 실제 유로 CFD mesh. analytic geometry는 blockMesh/Gmsh도 사용 가능.
+- Gmsh: 분석 BRep/FE mesh. arbitrary STL이 제조 CAD/STEP으로 자동 복원된다고 가정하지 않는다.
+- CalculiX: 독립 구조/열·비선형 contact 해석. 실제 설치판과 요소/하중 keyword를 확인한다.
+- Python/NumPy/SciPy: 기존 저차 모델, 원시 수지, 독립 checker, 자원/상태 관리.
+- Cantera: 실제 연료/기구가 있을 때 homogeneous reactor/steady quasi-1D flame/물성 점검. 3D spray/화염 유지 해석이 아니다.
+- ParaView/VTK: 선택적 정량 후처리. 작은 pilot에 필요 없으면 설치를 뒤로 미룬다.
+- preCICE: 조건부 Valved 양방향 결합. 공식 CalculiX adapter 지원 baseline2.20, preCICE3 호환은 adapter2.20.1부터다. 최신 standalone CalculiX2.23과 자동 호환으로 쓰지 않는다. 별도 pinned 환경을 허용한다.
+- SU2: 필요한 회전단의 독립 비교에만 선택적으로 사용. Aachen tutorial의 버전·형상·mixing-plane 정의를 본 원심 압축기의 직접 검증으로 쓰지 않는다.
+상용 tool이나 모든 대안 solver를 동시에 설치하지 않는다. 정확한 native solver/모델/경계 구현을 설치판 source/tutorial에서 확인한다. 문서상 기능, 설치 성공, tutorial 통과, 실제 engine 실행/검증을 구분한다.
+
+16. 작은 수학적 검증 문제를 해당 분기에 먼저 적용한다: 균일 유동 유지, 압축성 관 음향/등엔트로피 관로, 1D 열전도/열팽창, cantilever/진동, Lamé thick cylinder, 단순 회전 원판, 비선형 contact/FSI coupon 등. 검증할 관심량과 분석해/정확해, 허용 오차/근거, refinement를 결과 전에 고정한다. analytic 비교는 수치 검증이다. 공개 실험 benchmark는 동일 Re/Mach/기하/재료/BC/불확실성에서만 그 범위의 실험 검증이다. 필요 없는 대형 전체 benchmark를 추가하지 않는다. 새 custom PDE discretization이 생기면 MMS/observed-order 시험을 요구한다.
+
+D. 형상·경계·하중 감사
+
+17. 모든 후보에서 full physical/full360, presentation cutaway, fluid domain을 분리한다. 화면 visibility나 display cap으로 역할을 추정하지 않는다. 최신 m 좌표와 옛 mm 좌표, Blender/GLB 축·world transform·modifier·instance·negative scale을 명시한다. 새 Blender process에서 저장 파일을 다시 열고 독립 GLB 좌표/치수와 비교한다. 원본 역할을 확인하지 못한 경우 performance branch를 막는다.
+
+18. 부품·유로별 bbox, 주요 치수, 양방향 surface distance, section area, volume, minimum gap, outward normals, 연결 component, boundary/nonmanifold/degenerate/duplicate faces, self-intersection, solid overlap, trapped pocket/leak를 검사한다. 닫힌 manifold만으로 물리 solids PASS를 주지 않는다. export/reconstruction 공차는 최소 보존 feature와 관심량에 맞춰 사전에 정한다. 일반0.1mm 공차를0.152mm reed나0.3mm gap에 적용하지 않는다. global union/healing으로 gap/seat/seal/접촉면을 지우지 않는다. 자동 수정이 동일 hardware를 보존하는지 입증하지 못하면 원본 결함/미정과 별도 모델을 기록한다.
+
+19. 유로 opening의 계산용 cap은 실제 벽이 아니다. metal complement/partition과 연결성으로 gas region을 검증한다. patch/interface/solid table에는 source faces/hash, area/centroid/normal, 이웃 region, 역할, BC type/unit/frame, absolute/gauge pressure, rotating axis/sign, solid material/support/contact/weld를 둔다. 유체–고체 겹침과 예상 mouth→chamber→tail 연결, service dead legs, Valved closed/open topology를 확인한다. 실제 seat downstream pocket도 보존한다.
+
+20. CFD mesh의 patch 수/면적, hole/gap 소실, connectivity, positive volume, skewness/nonorthogonality, layer coverage와 선택 wall model의 y+를 확인한다. FE는 solver read-back connectivity/order, material/elset/normal, Jacobian, shell offset/thickness, contact/tie/clamp, disconnected parts를 확인한다. 작은 pressure test로 force/moment 방향을 검증한다. 유체/고체/시각 격자는 별도 hash로 관리한다.
+
+21. FE에는 양면 ambient와 gauge convention을 적용해 가짜 absolute-pressure 하중을 피한다. 원시 유동→FE mapping 전후 힘·모멘트·일을 독립 적분한다. source에 없는 fillet을 만들어 sharp-corner point stress를 낮추지 않는다. singular peak 대신 적법한 section/structural stress와 unresolved radius를 보고한다. temperature field와 stress-free reference, α(T)의 tangent/secant 정의·재료 범위를 명시한다. gas T를 metal T로 바로 대입하지 않는다.
+
+E. 기존 실패의 우선 진단
+
+22. 아래는 저장 보고서의 시작점이며 실제 읽어 확인해야 한다.
+Turbojet: S2→S3 cold CFD9개가2–34μs 내 negative T로 종료, accepted CFD0개/GCI없음. nominal1100K 매칭에서 자립근이 탐색 범위에 없었고 최소/확대 후보 외부 축동력 부족 약4.486/9.715kW. S3의 잔류 선회 약125–144m/s가 S4 reservoir에 전달되지 않아13–18kPa 미입증 정압 회복이 끼어 있다. 독립 root-coordinate strict비교13/27 FAIL, 최대 상대차 약2.32e-8.
+Pulsejets:4개 cold wedge run은20ms/401saved times로 끝났지만 acoustic-scale energy1% gate FAIL. Valveless coarse/medium/fine 약4.97/3.10/1.76%, half-dt1.68%; Valved 약12.36/11.22/11.48%, half-dt5.52%. conventional mass/total enthalpy PASS가 이를 대체하지 않는다.
+Valved: 3mm/30mm=0.10이 선형 한계0.05를 위반한다. one-way handoff throughput ratio 약0.0004738/L2~1, pressure-force area와 swept-volume area가 다르다. 정적 lift view는 FSI가 아니다.
+Valveless에는 reed/contact/FSI 요구를 적용하지 않는다. 공유 문서의 잘못된 boilerplate는 applicability로 제외하고 원문은 보존한다.
+
+23. 실패 로그·처음 비물리 상태·실제 initial/boundary/thermophysical dictionaries·단위·absolute/gauge·EOS/energy consistency·과도 구속·mesh·압력-에너지 결합·dt·iteration을 분리해 조사한다. 원본 가장 작은 실패 case 하나를 새 디렉터리에서 bounded 재현하고 원인 가설별 한 가지 변경을 시험한다. 근거 없이9개 모두 재실행하지 않는다. 음의 T clipping, 역류 제거, 실패 후 tolerance 완화로 합격시키지 않는다.
+
+24. root 좌표 차이는 residual scaling·root identity/multiplicity·conditioning을 추가 조사한다. 작은 residual과 정확한 root coordinate는 별개다. .14g absolute pressure 저장의 약5e-9Pa 양자화 차이는 역사적1e-9Pa strict FAIL로 보존하고 exact saved-field reconstruction을 별도 검사한다. binary/double round-trip 또는 p′ 직접 저장은 새 버전이다. 물리/모델 실패와 직렬화·산술 불일치를 구분한다.
+
+F. 엔진별 실행
+
+25. Turbojet:
+- 비싼 CFD 전에 기존 저차 compressor–combustor–turbine/nozzle matching과 capacity/shaft power 수지를 독립 재계산한다. 탐색 범위 내 자립근 부재와 모든 가능한 설계 불가능을 구분한다. 실제 map 부재는 모델 한계다.
+- S2→S3 negative-T 진단을 uniform/duct→radial diffuser→return 부분으로 분해한다. 압축성 cold 실제 형상의 최소 pilot부터 수행한다.
+- rotor geometry와 loading의 주기성이 입증된 경우만 MRF/RANS passage/sector를 쓴다. 그렇지 않으면 실제3D 경로다. mixing-plane의 평균/보존/좌표계, rotating/stationary interface mass/enthalpy/angular momentum/torque를 검사한다. MRF로 rotor–stator 과도·서지·stall을 입증하지 않는다. sliding mesh는 추가 시간/mesh/cost 검증 후 조건부다.
+- S3의 local static/total state·velocity/swirl·angular momentum을 실제 S4 feed holes/liner network로 전달한다. 무근거 무손실 회복 reservoir를 만들지 않는다. C2 compressor+diffuser와 C5 분리 station을 혼동해 손실을 두 번 빼지 않는다.
+- QOI: 유량, station의 mass-weighted 전압/전온과 정압/정온/속도 분포, diffuser recovery/total-pressure loss, torque·Ωτ·엔탈피 일, shaft margin, capacity, feed distribution/backflow.
+- 구조는 실제 rotor load path/material/support audit→centrifugal verification→조건부 static/prestressed modal/thermal expansion 순이다. rpm을 rad/s로 변환하고 CENTRIF keyword 의미를 검증한다. nominal0.3mm gap은 stator/shaft/bearing/runout/tolerance/temperature와 함께 다룬다. bearing/gyro/support/damping·불평형 없이 Campbell·rotor stability·허용 rpm을 확정하지 않는다.
+- 실제 turbine/NGV·bearing/seal·atomizer/map 등 미정은 남겨 두고 전체 자립운전/추력/수명을 조건부 부품 결과로 승격하지 않는다.
+
+26. Valveless:
+- 기존 straight5°wedge는 numerical/acoustic surrogate다. actual U-bend·전이·두 mouth 방향·dead leg의 full gas path를 별도로 평가한다.
+- low-amplitude periodic/rigid tube와 travelling/standing pulse를 검증한다. travelling pulse의 p/rho/T/U를 일관되게 구성하고 기존100Pa Gaussian/zeroU 재현과 구분한다. amplitude scaling, dt/solver tolerance, field read-back을 확인한다.
+- actual cold compressible transient와 양방향 mass/enthalpy exchange를 해석한다. incompressible/acoustically filtered solver는 이 음향 질문의 대안이 아니다.
+- physical mouth radiation과 artificial far-field 반사를 구분한다. 가능하면 두 mouth의 공유 외부 영역을 쓰고 domain extent·termination·reflection을 시험한다. impedance 대안은 calibration/model-form 한계를 기록한다. waveTransmissive 이름만으로 무반사라 하지 않는다. sponge sink를 에너지 장부에 넣는다.
+- reversed oscillatory wall layer에 steady wall function이 자동 적합하다고 가정하지 않는다. 실제 wall treatment, loss와 spatial/time sensitivity를 기록한다.
+- QOI: p′/U′, finite-window waveform/위상, signed mass, energy/impulse, 충분한 기록이 있을 때만 mode/decay.20ms의1–2cycle은 정밀 주파수·감쇠·통계 평균 근거가 아니다.
+- 구조는 실제 곡관/support/압력 끝 힘·열팽창과 weld/ovalization을 다룬다. straight Lamé의 적용 범위를 넘겨 전체 곡관 강도로 부르지 않는다. reed/valve FSI는 NOT_APPLICABLE이다.
+
+27. Valved:
+- 실제6port·seat/pocket·reed/clamp/stop·leakage geometry를 보존한다. closed/고정 lift CFD는 한계 상태 진단이며 moving-valve 결과가 아니다.
+- small-load beam/modal 검증→nonlinear leaf/contact FE→단방향 pressure mapping→단일 actual reed/port의 cold two-way coupon→통과하고 자원이 허용하면6port cold FSI 순이다.0.10 tip/L에 선형 모델을 그대로 쓰지 않는다. room-temperature material로 hot impact fatigue를 주장하지 않는다.
+- gas와 solid에 같은 deformed surface/kinematics를 쓴다. pressure-force 적분과 swept volume derivative를 임의 같은 piston area로 치환하지 않는다. signed flow·upwind enthalpy/species·moving-volume mass·equal/opposite interface work·contact/damping/friction energy를 기록한다.
+- preCICE 초기 경로는 synchronized fluid/coupling windows, no fluid-side FSI subcycling이다. compressible pressure/force 단위·motion BC·absolute/delta displacement·implicit iterations·moment/work mapping을 작은 tutorial/coupon에서 검증한다.
+- standalone shell/beam FE 적합성과 official adapter 요소/연결 지원은 다르다. nodal FSI 및 tetra connectivity 기반 nearest-projection 등 실제 제한을 확인한다. 잘못 지원된다고 가정한 shell adapter를 약속하지 않는다.
+- preCICE3.2 remeshing은 실험적이며 contact/topology/완전 gap closure를 자동 해결하지 않는다. repeated opening/contact·rollback/restart·leakage·mesh quality를 검증한다. artificial minimum gap에 결과가 지배되면 실제 sealing 성능은 미확정이다. reverse flow를 잘라 수렴시키지 않는다.
+- closure pilot이 실패/자원 제한이면 보존적인 nonlinear reed/contact reduced model과 bidirectional port law를 별도 조건부 경로로 검토한다. eliminated fluid의 inertance/compliance/momentum/energy와 pressure work를 선언한다. 각 공유 interface에서는 동일하게 정의한 질량·종·에너지 교환을 인접 두 계산영역에 같은 크기, 반대 부호로 전달한다. 이는 서로 다른 upstream/downstream port의 유량·에너지 흐름이 항상 같다는 뜻이 아니다. 축약 밸브가 질량 저장과 내부 mass source를 모두 무시하는 connector일 때만 두 port의 signed 유량이 선택한 부호 규약에 따라 상쇄된다. 에너지 흐름의 상쇄에는 추가로 에너지 저장·열교환·리드에 대한 기계적 일·내부 에너지 source가 없다는 조건이 필요하다.
+유한 체적/저장 상태 또는 inertance/compliance를 유지하면 그 상태에 대응하는 질량 M_v와 총에너지 E_v를 정의한다. 각 port의 outward flux를 양으로 두고 dM_v/dt+Σ m_dot_out=S_m, dE_v/dt+Σ F_E,out=Q_ext−W_v→solid+S_E를 검산한다. F_E,out은 열린 port를 통과하는 총에너지 flux이며30/30a항과 같은 변수·frame·부호로 유도한다. Q_ext는 이 port flux에 포함하지 않은 외부 열 유입, W_v→solid는 기체가 고체에 전달한 기계적 일률, S_m/S_E는 별도로 정의한 내부 source다. 저장 항에는 유지한 내부/운동·inertance 에너지를 일관되게 포함하고 열·압력 일·점성 일·source를 중복 계산하지 않는다. 입출 flux의 차이가 저장량 변화와 열/일로 닫히는지, 저장/열/일을 제거한 극한이 connector 장부로 돌아가는지 독립 검사한다. moving boundary와 piston work를 이중 계상하지 않는다. Cd/leakage/damping/phase calibration이 없으면 가정 민감도이며 resolved3D FSI나 검증된 valve 성능이 아니다.
+
+28. 공통 연소/열간 gate:
+- 실제 fuel/composition, mechanism validity range, injector/flow law/압력차, spray/evaporation/wall-wetting, operating p/T/유량, flame response, gas/metal heat boundary와 재료 범위를 input ledger로 확인한다. capped service tube는 atomizer 증거가 아니다. 없으면 MISSING_INPUT과 조건부 민감도로 남긴다.
+- Cantera0D/1D로 물성·ignition/flame time scale·기구 보존과 적용 범위를 확인한다. 실제 liquid-fuel 설계를 편의상 premixed gas로 대체하고 동일 제작본 검증이라 하지 않는다.
+- 공통 gate는 화학·분무·벽 열 및 질량/종/에너지 보존이다. 그 다음 아래 엔진별 주장 gate를 분리한다.
+- Valveless/Valved의 autonomous oscillation은 외부에서 계속 지정한 주기 heat/pressure forcing을 제거하되 실제 평균 연료 공급과 명시한 초기 ignition/외란을 유지한 모델에서 평가한다. 여러 초기조건, 성장/포화, 평균 유동, 열방출–압력/소산/벽 열 drift, 충분한 cycle/record-window 민감도를 검사한다. Rayleigh correlation만으로 자기여진을 확정하지 않는다.
+- Turbojet은 주어진 실제/조건부 fueling에서 화염 고정·소염과 정상 또는 통계적 정상 반응유동, pressure loss/exit profile/wall heat를 평가한다. 자립 축운전은 별도 compressor–turbine–nozzle의 mass/state/shaft-power matching gate다. 정상 화염에 pulse limit-cycle을 요구하지 않고, 안정된 화염만으로 축동력 부족이 해결됐다고 쓰지 않는다. thermoacoustic instability는 별도 optional 질문이다.
+- 외부 지정 heat/pressure/n–τ waveform은 강제응답·수치 진단이다. 상태에 의존하는 닫힌 delayed heat-release law는 해당 reduced model의 자기여진을 예측할 수 있으나 resolved3D 화염이나 실험 검증은 아니다. 평균 연료 공급을 끊는 것으로 artificial forcing 제거 조건을 만족시키지 않는다.
+- liquid spray가 필요하면 nonreacting injection/evaporation pilot 후 parcel 수·분포·dt, gas–liquid mass/species/momentum/latent heat 수지를 분리 검증한다. species enthalpy의 화학 에너지와 reaction heat를 두 번 더하지 않는다.
+- 열전도/CHT와 exterior convection/radiation을 조건부로 연결하고 E(T)/k/cp/α/yield/fatigue/creep의 실제 범위를 명시한다. N=f×600은 cycle count이며 life가 아니다.
+- 이 단계의 입력·자원 gate가 통과하지 않아도 앞선 cold/geometry/conditional structure 결과는 보고한다.
+
+G. 정밀도·관심량·독립 검산
+
+29. 각 QOI contract에 단위, 기준/부호/frame, 실제 surface/volume/hash, averaging/phase/window/sampling, 차원 있는 numerator/denominator, uncertainty source, 사전 threshold/근거, dependency와 invalidity를 저장한다. threshold가 없으면 숫자 차이를 제시하고 engineering PASS를 주지 않는다. 기존 gate와 새 gate의 분모/시간창을 명확히 구분한다. JSON gate는 status 문자열로 집계하고 bool/numeric 잔차를 pass 개수로 세지 않는다.
+
+30. mass ledger는 ΔM+∫(outward mass flux−source)dt, energy는 선택 방정식에 맞는 storage/enthalpy/heat/viscous/shaft/source work로 구성한다. 모든 항의 sign과 중복 여부를 유도한다. nearly zero net flow로 normalize하지 않는다. gross scale과 물리적으로 의미 있는 reference를 함께 저장한다.
+기존 pulse acoustic<=1%, conventional mass/energy 및 frequency/amplitude/phase 기준은 원문 정의 그대로 보존한다. 새 무유량 관 검증은 analytic nonzero scale을 사전 정의한다. ambient-subtracted E−h0M ledger와 positive quadratic acoustic norm은 일반적으로 동일하지 않다. mean-flow/entropy/nonlinear terms와 flux를 따로 유도하고 큰 total enthalpy로 acoustic error를 숨기지 않는다. substep budget을 output endpoint만으로 검증했다고 주장하지 않는다.
+
+30a. GCL_ALE_VERIFY node: sliding rotor 또는 deforming reed target run 전에 반드시 수행한다. mesh velocity w, absolute fluid velocity u, outward normal n, control-volume motion/frame과 solver가 저장한 absolute/mesh-relative face flux를 QOI contract에 명시한다. 물리 경계와 양립하는 prescribed mesh motion에서 각 cell의 ΔV와 설치 solver의 실제 시간차분으로 적분한 outward mesh/swept-volume flux를 비교한다. 물리적으로 admissible한 uniform-state preservation 시험도 수행한다. 예를 들어 fixed physical boundary에서 interior mesh만 움직이는 적합한 검증 문제를 쓸 수 있다. 초기 프로젝트 기준은 max_cell |ΔV−∫Σ w·n dA dt|/max(V_old,V_new)≤1e-8, uniform-state normalized drift≤1e-6이다. 각 field의 nonzero reference/absolute floor·시험창·정확한 discrete flux/time scheme을 결과 전에 고정하며, 이 기준을 통과해도 실제 엔진 정확도는 별도다.
+이동 CV mass transport는 ρ(u−w)·n, momentum advection은 absolute momentum ρu를 relative transport velocity(u−w)로 운반하는 식이다. 압력·점성 traction과 rotating-frame source는 실제 방정식대로 별도 둔다. total specific energy E와 h_total=E+p/ρ에 대해 advective/pressure flux는 ρE(u−w)·n+p u·n, 또는 동치인 ρh_total(u−w)·n+p w·n이다. 설치 solver의 h/e/total/relative energy 변수와 frame에 맞는 동치 장부를 source에서 유도하고 열·점성·source 항을 일관되게 더한다. 이 예시 항을 기존 energy equation에 중복 삽입하지 않는다.
+실제 face/mesh flux와 cell/global GCL defect를 저장하거나 reconstruction을 독립 검증한다. w=0이면 fixed-CV 장부로 돌아가는지, impermeable moving wall에서는 relative mass flux가0이면서 physical pressure work가 남는지 검사한다. mesh positivity나 interface force 합계만으로 GCL/ALE gate를 대체하지 않는다. 이 node가 실패하면 sliding/deforming claim을 막고 stationary/다른 독립 분기는 계속한다.
+
+31. thrust가 eligible이면 실제 모든 opening 방향의 압력/gauge·점성 traction·운동량 flux와 transient storage를 포함한 완전 vector control-volume balance를 쓰고 wall-force 적분과 독립 비교한다. straightened tube나 finite cold pulse의 impulse/20ms평균을 hot sustained thrust로 쓰지 않는다. closed/open surrogate에서 mean acoustic volume flow를 mean transported mass로 바꾸지 않는다.
+
+32. algebraic/iterative, space, time, coupling, periodic/statistical convergence를 분리한다. 적어도3개 systematic spatial levels는 동일 physical geometry/BC/model/time window에서 비교하고 dt refinement를 별도 수행한다. 실제 refinement dimension을 사용한다. fixed wedge azimuth에서 무조건 N^(-1/3)을 쓰지 않는다.
+GCI/Richardson은 relevant conservation·iterative·time gate, observed order와 asymptotic eligibility를 확인한 QOI에만 적용한다. 비단조/oscillatory/roundoff-dominated/near-zero/미분리 시간오차는 GCI_INELIGIBLE로 보고한다. observed p를 formal order로 잘라 통과시키지 않는다. 등비가 아닐 때 constant-r 공식을 쓰지 않는다.
+
+33. modal/decay 분석은 여러 resolvable cycles와 fit/record-window sensitivity·multimode/noise를 요구한다.10–20cycle은 planning heuristic이며 자동 PASS가 아니다. finite-window comparison은 free phase shift/fitted amplitude로 오차를 지우지 않는다. zero-padding은 관측 시간을 늘리지 않는다.
+autonomous hot cycle이 실제 수치상 형성될 때만 사전 burn-in 규칙을 적용하고 successive cycle blocks의 mean/RMS/frequency/energy/thrust와 slow thermal drift를 비교한다. correlated timesteps를 독립 표본으로 세어 sqrt(N) 신뢰도를 만들지 않는다.
+
+34. numerical error, uncertain measured inputs, assumed scenarios, model-form discrepancy, geometry idealization, calibration/measurement error를 분리한다. unknown map/flame/material에 임의 normal distribution을 부여하지 않는다. cheap0D/1D sensitivity로 influential parameters를 고르고 검증 가능한 범위만 확장한다. OAT sweep은 probability coverage나 전체 error bound가 아니다. calibration dataset과 검증 dataset을 분리한다.
+실물 검증 입력 요청서는 필요한 계측량·동일 제작본/조건·불확실성·연결할 QOI를 적는다. 이번 작업에서 실제 점화/운전 시험을 실행하지 않는다.
+
+H. 상태·산출물·종료와 Astra-high 검토
+
+35. 분기 DAG로 관리한다. identity→geometry/model audit, raw recovery→saved-result independent replay, tool/analytic verification→cold pilot→eligible target/refinement, material/load audit→conditional structure, actual fuel/valve/heat inputs→coupled/hot 경로로 나눈다. 한 엔진/한 coupled 단계가 막혀도 다른 독립 분기는 계속한다.
+
+36. 각 node에 run_id/dependencies/input hashes/command/expected outputs/resource deadline/numerical gate/model-validity gate/evidence path를 둔다.
+execution: PENDING/READY/RUNNING/PAUSED_CHECKPOINTED/COMPLETED/FAILED/MISSING_INPUT/TOOL_BLOCKED/NOT_RUN_RESOURCE
+numerical: NOT_ASSESSED/PASS/FAIL/INSUFFICIENT/NOT_APPLICABLE
+model_applicability: APPLICABLE/CONDITIONAL/FAIL/UNDETERMINED/NOT_APPLICABLE
+experimental_validation: NOT_AVAILABLE/VALIDATED_IN_STATED_DOMAIN/FAIL/NOT_APPLICABLE
+COMPLETED는 solver exit/coverage 상태일 뿐 numerical/physical PASS가 아니다. not-run/unknown을 PASS나 physical failure로 세지 않는다. 유효한 모든 계획 node에 terminal/paused 사유와 scoped evidence가 있으면 초기 campaign 보고를 완료할 수 있다.
+
+37. 새 출력 기본 위치:
+Shared/C6_Verification/: BASELINE.json, input_ledger, tool_lock, resource_probe/pilot, campaign_manifest, geometry/boundary/model correspondence, qoi_contracts, predeclared_gates, historical_gates, progress_state, source_ledger, review_log
+Turbojet/C6_Verification/, Valveless/C6_Verification/, Valved/C6_Verification/: geometry/mesh/decks/cases/logs/raw/checkpoints/postprocess/independent_checks/refinement/reproduce 명령과 REPORT_KO
+원본 보존·저장 공간을 확인해 실제 경로를 조정하고 manifest로 연결한다. 거대한 solver raw를 무조건 git에 넣지 않는다. 현재 저장소의 추적/ignore 정책을 지키고 독립 검산에 필요한 raw evidence와 해시·접근 경로를 남긴다. 소스/결과를 stage/commit/push하는 행동은 별도 사용자 지시가 없으면 하지 않는다.
+
+38. 최종 최소 보고:
+- 엔진/후보/분기별 실제 계산 범위·각4종 상태·지배 오차·근거 링크의 표
+- geometry→mesh→equation/BC→raw→independentQOI provenance
+- 원본 historical FAIL과 새 결과의 비교, 구분된 원인과 수정 근거
+- 설치/실행/실패 command·tool/build/source hashes·재현/재개 방법
+- 수지/공간/시간/경계/접촉/통계/모델 민감도와 GCI eligible 여부
+- MISSING_INPUT/자원 한계/실험 필요 항목과 다음 우선순위
+각 그림은 실제 계산인지 설명도인지, scale/unit/time/candidate를 표시한다. 형상 viewer 성공이나 residual plot만으로 엔진 검증 완료라고 쓰지 않는다.
+
+39. 최종 결과 보고서와 완료 주장을 별도 gpt-6-astra 모델, reasoning_effort high 서브에이전트에게 검증시킨다. 실제 모델/설정을 확인할 수 없거나 호출이 막히면 요청 검토 미실행이라고 밝히고 통과로 쓰지 않는다. reviewer에게 frozen inputs, 방법, 실행 manifest, raw/독립 수지, gate/status table, resource/missing-input ledger를 제공한다.
+지적마다 ID/심각도/정확한 위치/근거/영향/수정안을 요청한다. 타당성을 총괄과 담당이 평가하여 수정하거나 증거를 갖춘 반론을 남기고, reviewer가 해소 여부를 다시 확인하게 한다. 방법 또는 결과 주장을 바꿨으면 관련 부분과 보고서를 재검토한다. 타당한 미해결 지적이 없을 때까지 반복하고 review_log에 round·대상 hash·평가·수정·재판정을 기록한다. 명백히 보존된 입력/실험 한계 자체를 해결된 물리로 포장하지 않는다. 검토 종료의 뜻은 알려진 작업/해석/보고 결함이 해소됐다는 것이며 실험 검증이나 무오류 보장이 아니다. 검토 장애/자원 종료로 해소할 수 없다면 미채택 주장과 미해결 지적을 정확히 남긴다.
+
+40. 시작하라. 첫 사용자 업데이트는 실제 기준본·측정 자원·설치 가능성·기존 실패 우선순위·사전 실행 예산을 짧게 알리고, 이후 가능한 계산과 검산을 수행하라. 불확실한 routine 선택마다 승인을 다시 묻지 말고 명시된 범위 안에서 판단하라. 필수 물리 입력만 누락된 경우 affected branch를 보류하고 요청 목록을 정리한다. 최종 한국어 답변은 실제 얻은 결과와 한계, 파일/재현 경로 중심으로 간결하게 작성한다.
+
+I. 방법 근거 및 문서 사용 범위
+
+아래는2026-10-23 조사 기준의 공식/1차 자료다. 실행 시 실제 버전 문서/source를 확인한다. 기능 문서만으로 본 엔진의 성능이 검증됐다고 쓰지 않는다. 수치 예산과 일부 오차 gate는 프로젝트 선택이며 NASA 등이 정한 보편 필수값이 아니다. 공개 검색에는 비공개 코드/설계 내용을 보내지 않는다.
+- NASA Verification Assessment: https://www.grc.nasa.gov/www/wind/valid/tutorial/verassess.html
+- NASA Validation Assessment: https://www.grc.nasa.gov/www/wind/valid/tutorial/valassess.html
+- NASA Spatial/Temporal Convergence: https://www.grc.nasa.gov/www/wind/valid/tutorial/spatconv.html ; https://www.grc.nasa.gov/www/wind/valid/tutorial/tempconv.html
+- NASA-STD-7009B: https://standards.nasa.gov/standard/NASA/NASA-STD-7009
+- Gmsh geometry/discrete/STL/STEP: https://gmsh.info/doc/texinfo/
+- CalculiX standalone capabilities: https://www.dhondt.de/ov_calcu.htm
+- preCICE coupled participant launch: https://precice.org/tutorials/perpendicular-flap/ (Running the Simulation)
+- preCICE OpenFOAM support: https://precice.org/docs/adapters/openfoam/openfoam-support/
+- preCICE OpenFOAM compressible FSI/config/subcycling: https://precice.org/docs/adapters/openfoam/config/
+- preCICE CalculiX version/config/element support: https://precice.org/docs/adapters/calculix/overview/ ; https://precice.org/docs/adapters/calculix/configure/
+- preCICE moving mesh/experimental remeshing: https://precice.org/docs/couple-your-code/advanced/moving-or-changing-meshes/
+- Cantera homogeneous reactors: https://www.cantera.org/3.2/reference/reactors/index.html
+- Linux cgroup v2: https://www.kernel.org/doc/html/latest/admin-guide/cgroup-v2.html

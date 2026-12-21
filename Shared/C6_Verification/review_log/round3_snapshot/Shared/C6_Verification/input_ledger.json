@@ -1,0 +1,161 @@
+{
+  "baseline_commit": "4074f119b0a5ab248ac49bd7eab3a0234c9f9a41",
+  "owner": "root",
+  "active_task": "기존 설계의 형상·수치·모델 적용성 평가; 로컬 초기 캠페인",
+  "historical_targets": [
+    {
+      "name": "total_mass",
+      "historical_value": 30,
+      "unit": "kg",
+      "currently_effective_requirement": null,
+      "source": "Earlier user request; current execution prompt clauses4–5 preserves historical status"
+    },
+    {
+      "name": "speed",
+      "historical_value": 15,
+      "unit": "m/s",
+      "currently_effective_requirement": null,
+      "source": "Earlier user request; current execution prompt clauses4–5 preserves historical status"
+    },
+    {
+      "name": "duration",
+      "historical_value": 600,
+      "unit": "s",
+      "currently_effective_requirement": null,
+      "source": "Earlier user request; current execution prompt clauses4–5 preserves historical status"
+    },
+    {
+      "name": "budget",
+      "historical_value": 500000,
+      "unit": "KRW",
+      "currently_effective_requirement": null,
+      "source": "Earlier user request; current execution prompt clauses4–5 preserves historical status"
+    }
+  ],
+  "current_force_requirement_N": null,
+  "acceleration_time_s": null,
+  "rolling_aero_resistance_model": null,
+  "missing_inputs": [
+    {
+      "engine": "ALL",
+      "key": "same_hardware_metrology",
+      "value": null,
+      "provenance": "MISSING_INPUT",
+      "impact": "CAD–실물 치수/재료/조립 대응",
+      "acquisition": "치수·평면도·간극·조립 측정과 추적 가능한 제작본 ID",
+      "claim": "geometry_model_applicability",
+      "measurement_uncertainty_required": true,
+      "assigned_probability_distribution": null
+    },
+    {
+      "engine": "ALL",
+      "key": "current_load_requirement",
+      "value": null,
+      "provenance": "MISSING_INPUT",
+      "impact": "필요 추력 및 과거 목표 적용 여부",
+      "acquisition": "목표 가속시간, 바퀴/노면 저항·항력, 질량 및 예산 범위",
+      "claim": "thrust_requirement",
+      "measurement_uncertainty_required": true,
+      "assigned_probability_distribution": null
+    },
+    {
+      "engine": "Turbojet",
+      "key": "compressor_turbine_maps",
+      "value": null,
+      "provenance": "MISSING_INPUT",
+      "impact": "실제 운전점·축동력·서지·통과 유량",
+      "acquisition": "같은 회전체의 보정 회전수/유량별 전압비·효율·토크 맵과 오차",
+      "claim": "self_sustained_matching",
+      "measurement_uncertainty_required": true,
+      "assigned_probability_distribution": null
+    },
+    {
+      "engine": "Turbojet",
+      "key": "S3_distribution",
+      "value": null,
+      "provenance": "MISSING_INPUT",
+      "impact": "미입증 정압 회복·각운동량/연소기 공급",
+      "acquisition": "S3 단면의 p/Pt/T/Tt와 축/반경/선회 속도 및 난류, 질량 가중 평균",
+      "claim": "S3_to_S4_feed",
+      "measurement_uncertainty_required": true,
+      "assigned_probability_distribution": null
+    },
+    {
+      "engine": "Turbojet",
+      "key": "rotor_support_material",
+      "value": null,
+      "provenance": "MISSING_INPUT",
+      "impact": "회전 강도·간극·안정성",
+      "acquisition": "실재료 로트 E/rho/yield/fatigue(T), 베어링·축 지지·씰·열팽창·공차",
+      "claim": "rotor_FE_and_clearance",
+      "measurement_uncertainty_required": true,
+      "assigned_probability_distribution": null
+    },
+    {
+      "engine": "ALL",
+      "key": "fuel_and_injector",
+      "value": null,
+      "provenance": "MISSING_INPUT",
+      "impact": "분무·증발·화염 안정·평균 열수지",
+      "acquisition": "실제 연료 조성/물성, 분사기 유량–차압·SMD/Dv90·분사각·온도",
+      "claim": "hot_combustion",
+      "measurement_uncertainty_required": true,
+      "assigned_probability_distribution": null
+    },
+    {
+      "engine": "ALL",
+      "key": "wall_thermal_material",
+      "value": null,
+      "provenance": "MISSING_INPUT",
+      "impact": "가스–금속 온도·열응력·고온 수명",
+      "acquisition": "벽 온도/외부 대류·복사, stress-free 온도, k/cp/E/alpha(T), 용접·피로/크리프",
+      "claim": "thermal_life",
+      "measurement_uncertainty_required": true,
+      "assigned_probability_distribution": null
+    },
+    {
+      "engine": "Valveless",
+      "key": "mouth_radiation_and_loss",
+      "value": null,
+      "provenance": "MISSING_INPUT",
+      "impact": "실제 U곡관의 반사·손실·유량",
+      "acquisition": "두 실제 개구의 압력/부호 유량과 공유 외부 영역·경계거리 민감도",
+      "claim": "actual_U_cold_acoustics",
+      "measurement_uncertainty_required": true,
+      "assigned_probability_distribution": null
+    },
+    {
+      "engine": "Valved",
+      "key": "reed_contact_and_flow",
+      "value": null,
+      "provenance": "MISSING_INPUT",
+      "impact": "비선형 접촉·누설·양방향 교환",
+      "acquisition": "동시 상하류 차압/유량/리드 변위·위상, Cd·누설·감쇠·클램프/스토퍼 접촉",
+      "claim": "two_way_reed_coupling",
+      "measurement_uncertainty_required": true,
+      "assigned_probability_distribution": null
+    },
+    {
+      "engine": "Pulsejets",
+      "key": "flame_response",
+      "value": null,
+      "provenance": "MISSING_INPUT",
+      "impact": "자기여진 성장·포화·평균 유동",
+      "acquisition": "평균 연료 및 동기화한 열방출/압력 이력, 벽 열과 초기상태",
+      "claim": "autonomous_hot_cycle",
+      "measurement_uncertainty_required": true,
+      "assigned_probability_distribution": null
+    },
+    {
+      "engine": "ALL",
+      "key": "same_design_experiment",
+      "value": null,
+      "provenance": "MISSING_INPUT",
+      "impact": "모델 예측과 실험 검증 연결",
+      "acquisition": "동일 제작본/조건/센서 교정·대역폭·동기화·반복성·불확실성",
+      "claim": "experimental_validation",
+      "measurement_uncertainty_required": true,
+      "assigned_probability_distribution": null
+    }
+  ]
+}

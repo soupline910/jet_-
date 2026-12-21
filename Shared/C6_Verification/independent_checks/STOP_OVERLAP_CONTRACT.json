@@ -1,0 +1,14 @@
+{
+  "schema": "C6-independent-stop-overlap-contract-v1",
+  "frozen_before_independent_glb_coordinates_read": true,
+  "scope": "Bounded original minimum_change closed physical GLB sample, six named Conditional_stop_bridge solids; no all-assembly or physical join interpretation",
+  "source": "Valved/C5_Integrated_Pulsejet/06_geometry/candidate/minimum_change/minimum_change_closed_physical_full360.glb",
+  "parser": "Own GLB binary/JSON accessor, node hierarchy and transform parser; no geometry producer/checker imports. Apply world transform and fixed glTF-to-Blender axis rotation [x,-z,y], SI metres",
+  "partition": "Require every nondegenerate triangle normal to be exactly coordinate-aligned within relative1e-10. Retain every vertex coordinate plane without healing, merging or geometry modification. Cell midpoints are classified by total oriented solid angle (winding), not producer +X ray parity. Orthogonal boundaries make each resulting open cell uniformly interior/exterior",
+  "inside": "abs(sum solid angles)/(4*pi)>0.5; report separation from0.5. No query on original vertex/edge/face planes",
+  "validation": "Sum occupied box volume versus independent oriented source triangle volume; relative difference<=1e-8 or absolute1e-15m3, whichever larger. This is reconstruction arithmetic only",
+  "intersection": "For each of15 stop pairs, partition their bbox intersection with all source coordinate planes and sum volumes of cells inside both. Record every positive-volume pair and total pairwise sum; no automatic union/healing",
+  "identity": "Hash GLB and compare baseline git blob plus root model inventory identity; root result is comparison material, not truth",
+  "interpretation": "Positive overlap of separately named objects is a source geometric fact. Common-part/weld/tie/contact/support intent is unknown; do not label it an operating failure or a manufactured interference without that evidence",
+  "four_statuses": {"model_applicability": "UNDETERMINED", "experimental_validation": "NOT_AVAILABLE"}
+}

@@ -1,0 +1,35 @@
+{
+  "baseline_commit": "4074f119b0a5ab248ac49bd7eab3a0234c9f9a41",
+  "units": "SI; CAD dimension labels mm; current C5/P5 model coordinates m, legacy concept numeric coordinates mm",
+  "frozen_inputs": {
+    "Turbojet": {
+      "path": "Turbojet/C5_Integrated_Core/shared/parameters.json",
+      "sha256": "4efaf0a9392704611e7d11cc54700beeff8bbe1e4c341bf5e0fe0059f56ce2da",
+      "expected": "4efaf0a9392704611e7d11cc54700beeff8bbe1e4c341bf5e0fe0059f56ce2da",
+      "match": true
+    },
+    "Valveless": {
+      "path": "Valveless/C5_Integrated_Pulsejet/shared/parameters.json",
+      "sha256": "abb802ff587a17f38d548d365171625064bcc04f59b475b85d60a0306cccaafa",
+      "expected": "abb802ff587a17f38d548d365171625064bcc04f59b475b85d60a0306cccaafa",
+      "match": true
+    },
+    "Valved": {
+      "path": "Valved/C5_Integrated_Pulsejet/shared/parameters.json",
+      "sha256": "d630e9327610a5fa5f3f35a21a99c85a76565dac515d06cd6e14ccb84904b959",
+      "expected": "d630e9327610a5fa5f3f35a21a99c85a76565dac515d06cd6e14ccb84904b959",
+      "match": true
+    }
+  },
+  "coordinate_frame": "absolute inertial +X along nominal engine axis; rotor-relative fields must be separately identified",
+  "outward_flux_convention": "positive outward; fixed CV mass rho*u.n; moving CV mass rho*(u-w).n",
+  "fixed_CV_energy": "Use installed equation. rhoPimpleFoam sensible-h branch: storage rho*h+rho*K-p; flux phi*(h+K) and conduction, plus declared sources. Do not append a nonexistent viscous-work term.",
+  "moving_CV_energy_identity": "rho*E*(u-w).n+p*u.n = rho*h_total*(u-w).n+p*w.n; installation-specific equation/GCL proof required before use.",
+  "reduced_valve_interface": "Same shared interface exchanges equal-and-opposite quantities; distinct finite-storage valve ports may differ by dM/dt and dE/dt, external heat/work/sources. Zero-storage connector is a separate limit.",
+  "experimental_inputs": null,
+  "C5_station_source": "Turbojet/C5_Integrated_Core/shared/INTERFACES_KO.md",
+  "pulse_definitions": [
+    "Valveless/C5_Integrated_Pulsejet/shared/SCHEMA_KO.md",
+    "Valved/C5_Integrated_Pulsejet/shared/SCHEMA_KO.md"
+  ]
+}

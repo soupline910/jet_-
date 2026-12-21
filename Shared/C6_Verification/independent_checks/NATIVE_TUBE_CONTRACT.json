@@ -1,0 +1,42 @@
+{
+  "schema": "C6-independent-native-tube-contract-v1",
+  "frozen_before_native_raw_inspection": true,
+  "scope": "Fixed mesh uniform and periodic inviscid right-going simple-wave mathematical verification; no GCL/ALE or engine performance claim",
+  "source_inputs": "Each C6/cases/tube_*/fixture_manifest.json, original polyMesh and every saved p,T,U,rho,phi; recorded hashes",
+  "parser": "Own raw_field_replay.py parser and cell-local face-centroid tetrahedron integration; no producer module imports",
+  "reference_independence": "Re-derive right-going ideal-gas Riemann invariant and solve characteristic foot independently with scalar Brent bracket; 16-point Gauss conservative cell averages instead of producer 12-step Newton plus 8-point Gauss. Producer analytic CSV is comparison material, not truth",
+  "reference": {
+    "p0_Pa": 101325,
+    "T0_K": 293.15,
+    "R_J_kgK": 287.05,
+    "gamma": 1.4,
+    "length_m": 1,
+    "simplewave_amplitude_Pa": 1,
+    "initial": "p_i(xi)=p0+A*cos(2*pi*xi/L), rho_i=rho0*(p_i/p0)^(1/gamma), c_i=c0*(p_i/p0)^((gamma-1)/(2*gamma)), u_i=2*(c_i-c0)/(gamma-1)",
+    "characteristic": "x=xi+[u_i(xi)+c_i(xi)]*t, before characteristic crossing; Brent bracket [x-lambda_max*t,x-lambda_min*t], residual in m",
+    "conservative_average": "Integrate rho, rho*u and p/(gamma-1)+rho*u^2/2 over actual axial cell bounds; recover u=mean(rho*u)/mean(rho), p=(gamma-1)*(mean(E)-mean(rho)*u^2/2), T=p/(R*mean(rho)). Never compare a point primitive to a finite-volume conservative cell mean",
+    "quadrature": "16-point Gauss-Legendre; compare with 24 points only if needed to resolve numerical uncertainty",
+    "uniform": "p0,T0,rho0=p0/(RT0),U=(0.05,0,0)"
+  },
+  "native_uniform": {
+    "metric": "maximum over all cells and saved times of absolute drift divided by references p0,T0,rho0,0.05m/s; velocity vector norm includes transverse components",
+    "threshold": 1e-8,
+    "basis": "Preserved producer uniform_native_v1.json declared before native run; independently applied"
+  },
+  "native_wave": {
+    "pressure_metric": "volume-weighted L2(p-p_exact_cellmean)/L2(p_exact_cellmean-p0), no phase or amplitude fitting",
+    "velocity_metric": "volume-weighted L2(Ux-Ux_exact_cellmean)/L2(Ux_exact_cellmean), plus separate transverse velocity",
+    "thresholds": {"pressure_relative_L2": 0.01, "velocity_relative_L2": 0.01},
+    "mass_numerator_kg": "M_N-M_0 + 0.5*[(M_N-M_(N-1))-(M_1-M_0)] for Euler first step then constant-step backward/BDF2 aggregate",
+    "mass_denominator_kg": "integral(abs(rho_initial_exact_cellmean-rho0))*V, nonzero perturbation scale; also record gross initial storage denominator separately",
+    "mass_threshold": 0.005,
+    "energy_numerator_J": "G_N-G_0+0.5*[(G_N-G_(N-1))-(G_1-G_0)], G=E-h0M+constant using stable ambient-subtracted form",
+    "energy_denominator_J": "A0=sum([(p_initial_exact_cellmean-p0)^2/(2*gamma*p0)+rho0*u_initial_exact_cellmean^2/2]*V)",
+    "energy_threshold": 0.01,
+    "periodic_flux": "Paired cyclic faces are internal interfaces and cancel globally, rigid slip adiabatic wall; no owner-value fallback for unrecorded cyclic values",
+    "limitations": "Final corrected cell fields do not contain all implicit PIMPLE nonlinear stage values/face interpolation; sampled BDF storage consistency is not exact native-stage conservation proof"
+  },
+  "refinement": "Use actual axial h=L/N, one fixed radial/azimuth cell. GCI only after at least three levels, monotonic asymptotic eligibility and separated temporal/iterative gates. No automatic GCI from two levels. dt variants and restart are separate checks",
+  "statuses": {"model_applicability": "APPLICABLE", "experimental_validation": "NOT_APPLICABLE"},
+  "resource": "Light independent checker only; one snapshot at a time; no solver launches"
+}

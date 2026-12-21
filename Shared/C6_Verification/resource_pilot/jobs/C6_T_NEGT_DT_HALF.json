@@ -1,0 +1,1834 @@
+{
+  "run_id": "C6_T_NEGT_DT_HALF",
+  "kind": "solver",
+  "command": [
+    "bash",
+    "Turbojet/C6_Verification/reproduce/run_selected_case.sh",
+    "Turbojet/C6_Verification/cases/C6_T_NEGT_DT_HALF"
+  ],
+  "cwd": "/workspace/rocket-planer",
+  "requested_at_utc": "2026-10-23T15:23:44.783136+00:00",
+  "admission": {
+    "before": {
+      "timestamp_utc": "2026-10-23T15:23:44.685327+00:00",
+      "os_release": "PRETTY_NAME=\"Debian GNU/Linux 13 (trixie)\"\nNAME=\"Debian GNU/Linux\"\nVERSION_ID=\"13\"\nVERSION=\"13 (trixie)\"\nVERSION_CODENAME=trixie\nDEBIAN_VERSION_FULL=13.6\nID=debian\nHOME_URL=\"https://www.debian.org/\"\nSUPPORT_URL=\"https://www.debian.org/support\"\nBUG_REPORT_URL=\"https://bugs.debian.org/\"\n",
+      "kernel": "6.18.55",
+      "architecture": "x86_64",
+      "affinity": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      "cpu_quota_equivalent": 4.0,
+      "effective_cpu_upper_bound": 4.0,
+      "cgroup_membership": "0::/\n",
+      "cgroup": {
+        "cpu.max": "400000 100000",
+        "cpuset.cpus.effective": "0-4",
+        "memory.max": "17179869184",
+        "memory.current": "4011466752",
+        "memory.high": "max",
+        "memory.events": "low 0\nhigh 0\nmax 31442\noom 0\noom_kill 0\noom_group_kill 0",
+        "memory.stat": "anon 43646976\nfile 3629228032\nkernel 337305600\nkernel_stack 540672\npagetables 1433600\nsec_pagetables 0\npercpu 13552\nsock 0\nvmalloc 0\nshmem 2867200\nfile_mapped 24576\nfile_dirty 9904128\nfile_writeback 0\nswapcached 0\nanon_thp 0\nfile_thp 56623104\nshmem_thp 0\ninactive_anon 43528192\nactive_anon 2875392\ninactive_file 866787328\nactive_file 2759573504\nunevictable 0\nslab_reclaimable 330033464\nslab_unreclaimable 1708952\nslab 331742416\nworkingset_refault_anon 0\nworkingset_refault_file 172506\nworkingset_activate_anon 0\nworkingset_activate_file 172429\nworkingset_restore_anon 0\nworkingset_restore_file 1097\nworkingset_nodereclaim 0\npgdemote_kswapd 0\npgdemote_direct 0\npgdemote_khugepaged 0\npgdemote_proactive 0\npgscan 2332565\npgsteal 2332557\npswpin 0\npswpout 0\npgscan_kswapd 82641\npgscan_direct 2249924\npgscan_khugepaged 0\npgscan_proactive 0\npgsteal_kswapd 82641\npgsteal_direct 2249916\npgsteal_khugepaged 0\npgsteal_proactive 0\npgfault 501134114\npgmajfault 3960\npgrefill 2517\npgactivate 3737012\npgdeactivate 2517\npglazyfree 2\npglazyfreed 0\nswpin_zero 0\nswpout_zero 0\nthp_fault_alloc 31730\nthp_collapse_alloc 103\nthp_swpout 0\nthp_swpout_fallback 0",
+        "memory.swap.max": "max",
+        "memory.swap.current": "0",
+        "pids.max": "max"
+      },
+      "ancestor_scope": "Only namespace-visible cgroup root is accessible; host ancestors are not inferred.",
+      "memory_limit_bytes": 17179869184,
+      "memory_total_admission_ceiling_bytes": 12884901888.0,
+      "disk": {
+        "total_bytes": 33770192896,
+        "used_bytes": 18571853824,
+        "free_bytes": 13463576576
+      },
+      "inodes_free": 2001203,
+      "swap": "Filename\t\t\t\tType\t\tSize\t\tUsed\t\tPriority\n",
+      "rlimits": {
+        "RLIMIT_CPU": [
+          -1,
+          -1
+        ],
+        "RLIMIT_AS": [
+          -1,
+          -1
+        ],
+        "RLIMIT_FSIZE": [
+          -1,
+          -1
+        ],
+        "RLIMIT_NOFILE": [
+          16384,
+          16384
+        ]
+      },
+      "platform_process_deadline": "Not exposed; campaign supervisor supplies bounded deadlines.",
+      "tools": {
+        "blender": "/usr/bin/blender",
+        "rhoPimpleFoam": null,
+        "rhoCentralFoam": null,
+        "blockMesh": null,
+        "surfaceCheck": null,
+        "checkMesh": null,
+        "ccx": null,
+        "gmsh": null,
+        "mpirun": "/usr/bin/mpirun",
+        "apt-get": "/usr/local/bin/apt-get"
+      }
+    },
+    "incremental_memory_bytes": 268435456.0,
+    "conservative_output_peak_bytes": 209715200.0,
+    "future_extra_D_bytes": 0,
+    "remaining_output_allowance_B_bytes": 8488153374,
+    "already_generated_C6_bytes": 101781218,
+    "solver_wall_used_s": 48.247907082999674
+  },
+  "deadline_s": 180.0,
+  "accepted_step_limit": 0,
+  "notes": [
+    "Process-group RSS is diagnostic only; admission and live limit use total cgroup memory.current including cache.",
+    "Job wall time is counted once; participant CPU and RSS must be recorded separately for a future coupled run.",
+    "Execution completion does not imply numerical or model PASS."
+  ],
+  "input_manifest": {
+    "path": "Turbojet/C6_Verification/postprocess/reproduction_cases_manifest.json",
+    "sha256": "391fce095dc7489b9f60e0a9095e42427750850a4cc5ce66cf03e661108ec8fd"
+  },
+  "execution": "FAILED",
+  "returncode": -6,
+  "stop_reason": "SOLVER_FATAL_REPORTED",
+  "wall_s": 35.52188453700364,
+  "completed_step_log_markers": 5639,
+  "last_logged_time": "1.41878050945e-05",
+  "process_group_peak_rss_sampled_bytes": 101203968,
+  "sampling_interval_s": 0.2,
+  "resource_samples": [
+    {
+      "elapsed_s": 0.0005260090038063936,
+      "memory_current_bytes": 4011745280,
+      "process_group_rss_bytes": 2248704,
+      "disk_free_bytes": 13463560192,
+      "inodes_free": 2001200,
+      "pids": [
+        34388
+      ]
+    },
+    {
+      "elapsed_s": 0.2031328660013969,
+      "memory_current_bytes": 4016459776,
+      "process_group_rss_bytes": 65859584,
+      "disk_free_bytes": 13463560192,
+      "inodes_free": 2001200,
+      "pids": [
+        34388
+      ]
+    },
+    {
+      "elapsed_s": 0.4059475760004716,
+      "memory_current_bytes": 4044431360,
+      "process_group_rss_bytes": 101203968,
+      "disk_free_bytes": 13463433216,
+      "inodes_free": 2001197,
+      "pids": [
+        34388
+      ]
+    },
+    {
+      "elapsed_s": 0.6108219149973593,
+      "memory_current_bytes": 4022046720,
+      "process_group_rss_bytes": 101203968,
+      "disk_free_bytes": 13463285760,
+      "inodes_free": 2001196,
+      "pids": [
+        34388
+      ]
+    },
+    {
+      "elapsed_s": 0.8159671600005822,
+      "memory_current_bytes": 4022489088,
+      "process_group_rss_bytes": 101072896,
+      "disk_free_bytes": 13463175168,
+      "inodes_free": 2001196,
+      "pids": [
+        34388
+      ]
+    },
+    {
+      "elapsed_s": 1.021004364003602,
+      "memory_current_bytes": 4022640640,
+      "process_group_rss_bytes": 101072896,
+      "disk_free_bytes": 13463064576,
+      "inodes_free": 2001196,
+      "pids": [
+        34388
+      ]
+    },
+    {
+      "elapsed_s": 1.2263518719992135,
+      "memory_current_bytes": 4022853632,
+      "process_group_rss_bytes": 101072896,
+      "disk_free_bytes": 13462953984,
+      "inodes_free": 2001196,
+      "pids": [
+        34388
+      ]
+    },
+    {
+      "elapsed_s": 1.4316777179992641,
+      "memory_current_bytes": 4028792832,
+      "process_group_rss_bytes": 101072896,
+      "disk_free_bytes": 13462847488,
+      "inodes_free": 2001196,
+      "pids": [
+        34388
+      ]
+    },
+    {
+      "elapsed_s": 1.6369388980019721,
+      "memory_current_bytes": 4023029760,
+      "process_group_rss_bytes": 101072896,
+      "disk_free_bytes": 13462736896,
+      "inodes_free": 2001196,
+      "pids": [
+        34388
+      ]
+    },
+    {
+      "elapsed_s": 1.84213656099746,
+      "memory_current_bytes": 4023263232,
+      "process_group_rss_bytes": 101203968,
+      "disk_free_bytes": 13462630400,
+      "inodes_free": 2001196,
+      "pids": [
+        34388
+      ]
+    },
+    {
+      "elapsed_s": 2.047264852000808,
+      "memory_current_bytes": 4023406592,
+      "process_group_rss_bytes": 101072896,
+      "disk_free_bytes": 13462519808,
+      "inodes_free": 2001196,
+      "pids": [
+        34388
+      ]
+    },
+    {
+      "elapsed_s": 2.349964817003638,
+      "memory_current_bytes": 4023525376,
+      "process_group_rss_bytes": 101072896,
+      "disk_free_bytes": 13462360064,
+      "inodes_free": 2001196,
+      "pids": [
+        34388
+      ]
+    },
+    {
+      "elapsed_s": 2.5562981850016513,
+      "memory_current_bytes": 4023689216,
+      "process_group_rss_bytes": 101072896,
+      "disk_free_bytes": 13462249472,
+      "inodes_free": 2001196,
+      "pids": [
+        34388
+      ]
+    },
+    {
+      "elapsed_s": 2.7613919130017166,
+      "memory_current_bytes": 4024262656,
+      "process_group_rss_bytes": 101072896,
+      "disk_free_bytes": 13462138880,
+      "inodes_free": 2001196,
+      "pids": [
+        34388
+      ]
+    },
+    {
+      "elapsed_s": 2.966714394002338,
+      "memory_current_bytes": 4024385536,
+      "process_group_rss_bytes": 101072896,
+      "disk_free_bytes": 13462028288,
+      "inodes_free": 2001196,
+      "pids": [
+        34388
+      ]
+    },
+    {
+      "elapsed_s": 3.1718022339991876,
+      "memory_current_bytes": 4024463360,
+      "process_group_rss_bytes": 101072896,
+      "disk_free_bytes": 13461921792,
+      "inodes_free": 2001196,
+      "pids": [
+        34388
+      ]
+    },
+    {
+      "elapsed_s": 3.3767689509986667,
+      "memory_current_bytes": 4024520704,
+      "process_group_rss_bytes": 101072896,
+      "disk_free_bytes": 13461819392,
+      "inodes_free": 2001196,
+      "pids": [
+        34388
+      ]
+    },
+    {
+      "elapsed_s": 3.5823328440019395,
+      "memory_current_bytes": 4024717312,
+      "process_group_rss_bytes": 101203968,
+      "disk_free_bytes": 13461716992,
+      "inodes_free": 2001196,
+      "pids": [
+        34388
+      ]
+    },
+    {
+      "elapsed_s": 3.7885058110041427,
+      "memory_current_bytes": 4024721408,
+      "process_group_rss_bytes": 101203968,
+      "disk_free_bytes": 13461614592,
+      "inodes_free": 2001196,
+      "pids": [
+        34388
+      ]
+    },
+    {
+      "elapsed_s": 3.9938686629975564,
+      "memory_current_bytes": 4024922112,
+      "process_group_rss_bytes": 101072896,
+      "disk_free_bytes": 13461508096,
+      "inodes_free": 2001196,
+      "pids": [
+        34388
+      ]
+    },
+    {
+      "elapsed_s": 4.198910002000048,
+      "memory_current_bytes": 4025036800,
+      "process_group_rss_bytes": 101072896,
+      "disk_free_bytes": 13461405696,
+      "inodes_free": 2001196,
+      "pids": [
+        34388
+      ]
+    },
+    {
+      "elapsed_s": 4.504054024000652,
+      "memory_current_bytes": 4025200640,
+      "process_group_rss_bytes": 101203968,
+      "disk_free_bytes": 13461245952,
+      "inodes_free": 2001196,
+      "pids": [
+        34388
+      ]
+    },
+    {
+      "elapsed_s": 4.7101433420029934,
+      "memory_current_bytes": 4025298944,
+      "process_group_rss_bytes": 101072896,
+      "disk_free_bytes": 13461139456,
+      "inodes_free": 2001196,
+      "pids": [
+        34388
+      ]
+    },
+    {
+      "elapsed_s": 4.915222834002634,
+      "memory_current_bytes": 4025397248,
+      "process_group_rss_bytes": 101072896,
+      "disk_free_bytes": 13461037056,
+      "inodes_free": 2001196,
+      "pids": [
+        34388
+      ]
+    },
+    {
+      "elapsed_s": 5.120328195000184,
+      "memory_current_bytes": 4025860096,
+      "process_group_rss_bytes": 101072896,
+      "disk_free_bytes": 13460639744,
+      "inodes_free": 2001181,
+      "pids": [
+        34388
+      ]
+    },
+    {
+      "elapsed_s": 5.3253318420029245,
+      "memory_current_bytes": 4025970688,
+      "process_group_rss_bytes": 101203968,
+      "disk_free_bytes": 13460541440,
+      "inodes_free": 2001181,
+      "pids": [
+        34388
+      ]
+    },
+    {
+      "elapsed_s": 5.530347457999596,
+      "memory_current_bytes": 4026089472,
+      "process_group_rss_bytes": 101203968,
+      "disk_free_bytes": 13460434944,
+      "inodes_free": 2001181,
+      "pids": [
+        34388
+      ]
+    },
+    {
+      "elapsed_s": 5.735224647003633,
+      "memory_current_bytes": 4026036224,
+      "process_group_rss_bytes": 101072896,
+      "disk_free_bytes": 13460332544,
+      "inodes_free": 2001181,
+      "pids": [
+        34388
+      ]
+    },
+    {
+      "elapsed_s": 5.940318770000886,
+      "memory_current_bytes": 4026331136,
+      "process_group_rss_bytes": 101072896,
+      "disk_free_bytes": 13460226048,
+      "inodes_free": 2001181,
+      "pids": [
+        34388
+      ]
+    },
+    {
+      "elapsed_s": 6.14525106200017,
+      "memory_current_bytes": 4026281984,
+      "process_group_rss_bytes": 101072896,
+      "disk_free_bytes": 13460119552,
+      "inodes_free": 2001181,
+      "pids": [
+        34388
+      ]
+    },
+    {
+      "elapsed_s": 6.350329232001968,
+      "memory_current_bytes": 4026368000,
+      "process_group_rss_bytes": 101203968,
+      "disk_free_bytes": 13460013056,
+      "inodes_free": 2001181,
+      "pids": [
+        34388
+      ]
+    },
+    {
+      "elapsed_s": 6.654517487004341,
+      "memory_current_bytes": 4026728448,
+      "process_group_rss_bytes": 101072896,
+      "disk_free_bytes": 13459853312,
+      "inodes_free": 2001181,
+      "pids": [
+        34388
+      ]
+    },
+    {
+      "elapsed_s": 6.860663459003263,
+      "memory_current_bytes": 4026834944,
+      "process_group_rss_bytes": 101072896,
+      "disk_free_bytes": 13459742720,
+      "inodes_free": 2001181,
+      "pids": [
+        34388
+      ]
+    },
+    {
+      "elapsed_s": 7.065765765000833,
+      "memory_current_bytes": 4026863616,
+      "process_group_rss_bytes": 101072896,
+      "disk_free_bytes": 13459632128,
+      "inodes_free": 2001181,
+      "pids": [
+        34388
+      ]
+    },
+    {
+      "elapsed_s": 7.27082890800375,
+      "memory_current_bytes": 4041666560,
+      "process_group_rss_bytes": 101072896,
+      "disk_free_bytes": 13459529728,
+      "inodes_free": 2001181,
+      "pids": [
+        34388
+      ]
+    },
+    {
+      "elapsed_s": 7.477469580997422,
+      "memory_current_bytes": 4043661312,
+      "process_group_rss_bytes": 101072896,
+      "disk_free_bytes": 13459423232,
+      "inodes_free": 2001181,
+      "pids": [
+        34388
+      ]
+    },
+    {
+      "elapsed_s": 7.690742129998398,
+      "memory_current_bytes": 4044001280,
+      "process_group_rss_bytes": 101203968,
+      "disk_free_bytes": 13459324928,
+      "inodes_free": 2001181,
+      "pids": [
+        34388
+      ]
+    },
+    {
+      "elapsed_s": 7.89832053900318,
+      "memory_current_bytes": 4044300288,
+      "process_group_rss_bytes": 101072896,
+      "disk_free_bytes": 13459218432,
+      "inodes_free": 2001181,
+      "pids": [
+        34388
+      ]
+    },
+    {
+      "elapsed_s": 8.106636869997601,
+      "memory_current_bytes": 4051107840,
+      "process_group_rss_bytes": 101072896,
+      "disk_free_bytes": 13459103744,
+      "inodes_free": 2001181,
+      "pids": [
+        34388
+      ]
+    },
+    {
+      "elapsed_s": 8.31392977500218,
+      "memory_current_bytes": 4045561856,
+      "process_group_rss_bytes": 101072896,
+      "disk_free_bytes": 13458993152,
+      "inodes_free": 2001181,
+      "pids": [
+        34388
+      ]
+    },
+    {
+      "elapsed_s": 8.519010727999557,
+      "memory_current_bytes": 4045561856,
+      "process_group_rss_bytes": 101203968,
+      "disk_free_bytes": 13458882560,
+      "inodes_free": 2001181,
+      "pids": [
+        34388
+      ]
+    },
+    {
+      "elapsed_s": 8.822574716999952,
+      "memory_current_bytes": 4045787136,
+      "process_group_rss_bytes": 101072896,
+      "disk_free_bytes": 13458722816,
+      "inodes_free": 2001181,
+      "pids": [
+        34388
+      ]
+    },
+    {
+      "elapsed_s": 9.02874059700116,
+      "memory_current_bytes": 4046331904,
+      "process_group_rss_bytes": 101072896,
+      "disk_free_bytes": 13458604032,
+      "inodes_free": 2001181,
+      "pids": [
+        34388
+      ]
+    },
+    {
+      "elapsed_s": 9.23460579100356,
+      "memory_current_bytes": 4046475264,
+      "process_group_rss_bytes": 101203968,
+      "disk_free_bytes": 13458509824,
+      "inodes_free": 2001181,
+      "pids": [
+        34388
+      ]
+    },
+    {
+      "elapsed_s": 9.439306344000215,
+      "memory_current_bytes": 4046426112,
+      "process_group_rss_bytes": 101203968,
+      "disk_free_bytes": 13458403328,
+      "inodes_free": 2001181,
+      "pids": [
+        34388
+      ]
+    },
+    {
+      "elapsed_s": 9.644300646999909,
+      "memory_current_bytes": 4046725120,
+      "process_group_rss_bytes": 101072896,
+      "disk_free_bytes": 13458296832,
+      "inodes_free": 2001181,
+      "pids": [
+        34388
+      ]
+    },
+    {
+      "elapsed_s": 9.849210323001898,
+      "memory_current_bytes": 4046688256,
+      "process_group_rss_bytes": 101072896,
+      "disk_free_bytes": 13458194432,
+      "inodes_free": 2001181,
+      "pids": [
+        34388
+      ]
+    },
+    {
+      "elapsed_s": 10.05428314400342,
+      "memory_current_bytes": 4047130624,
+      "process_group_rss_bytes": 101072896,
+      "disk_free_bytes": 13457846272,
+      "inodes_free": 2001169,
+      "pids": [
+        34388
+      ]
+    },
+    {
+      "elapsed_s": 10.25929240899859,
+      "memory_current_bytes": 4047208448,
+      "process_group_rss_bytes": 101072896,
+      "disk_free_bytes": 13457698816,
+      "inodes_free": 2001166,
+      "pids": [
+        34388
+      ]
+    },
+    {
+      "elapsed_s": 10.464260653003294,
+      "memory_current_bytes": 4029145088,
+      "process_group_rss_bytes": 101072896,
+      "disk_free_bytes": 13457588224,
+      "inodes_free": 2001166,
+      "pids": [
+        34388
+      ]
+    },
+    {
+      "elapsed_s": 10.669226119003724,
+      "memory_current_bytes": 4029280256,
+      "process_group_rss_bytes": 101072896,
+      "disk_free_bytes": 13457481728,
+      "inodes_free": 2001166,
+      "pids": [
+        34388
+      ]
+    },
+    {
+      "elapsed_s": 10.976908137003193,
+      "memory_current_bytes": 4029370368,
+      "process_group_rss_bytes": 101203968,
+      "disk_free_bytes": 13457330176,
+      "inodes_free": 2001166,
+      "pids": [
+        34388
+      ]
+    },
+    {
+      "elapsed_s": 11.182865057999152,
+      "memory_current_bytes": 4029628416,
+      "process_group_rss_bytes": 101072896,
+      "disk_free_bytes": 13457227776,
+      "inodes_free": 2001166,
+      "pids": [
+        34388
+      ]
+    },
+    {
+      "elapsed_s": 11.387908028998936,
+      "memory_current_bytes": 4029599744,
+      "process_group_rss_bytes": 101203968,
+      "disk_free_bytes": 13457121280,
+      "inodes_free": 2001166,
+      "pids": [
+        34388
+      ]
+    },
+    {
+      "elapsed_s": 11.59287711900106,
+      "memory_current_bytes": 4029759488,
+      "process_group_rss_bytes": 101203968,
+      "disk_free_bytes": 13457018880,
+      "inodes_free": 2001166,
+      "pids": [
+        34388
+      ]
+    },
+    {
+      "elapsed_s": 11.797770274999493,
+      "memory_current_bytes": 4029992960,
+      "process_group_rss_bytes": 101072896,
+      "disk_free_bytes": 13456916480,
+      "inodes_free": 2001166,
+      "pids": [
+        34388
+      ]
+    },
+    {
+      "elapsed_s": 12.002658308003447,
+      "memory_current_bytes": 4030099456,
+      "process_group_rss_bytes": 101203968,
+      "disk_free_bytes": 13456814080,
+      "inodes_free": 2001166,
+      "pids": [
+        34388
+      ]
+    },
+    {
+      "elapsed_s": 12.20773797899892,
+      "memory_current_bytes": 4030136320,
+      "process_group_rss_bytes": 101203968,
+      "disk_free_bytes": 13456719872,
+      "inodes_free": 2001166,
+      "pids": [
+        34388
+      ]
+    },
+    {
+      "elapsed_s": 12.413055401004385,
+      "memory_current_bytes": 4030033920,
+      "process_group_rss_bytes": 101072896,
+      "disk_free_bytes": 13456621568,
+      "inodes_free": 2001166,
+      "pids": [
+        34388
+      ]
+    },
+    {
+      "elapsed_s": 12.61787119100336,
+      "memory_current_bytes": 4030242816,
+      "process_group_rss_bytes": 101203968,
+      "disk_free_bytes": 13456519168,
+      "inodes_free": 2001166,
+      "pids": [
+        34388
+      ]
+    },
+    {
+      "elapsed_s": 12.822839599997678,
+      "memory_current_bytes": 4030349312,
+      "process_group_rss_bytes": 101203968,
+      "disk_free_bytes": 13456416768,
+      "inodes_free": 2001166,
+      "pids": [
+        34388
+      ]
+    },
+    {
+      "elapsed_s": 13.127074741998513,
+      "memory_current_bytes": 4030480384,
+      "process_group_rss_bytes": 101072896,
+      "disk_free_bytes": 13456261120,
+      "inodes_free": 2001166,
+      "pids": [
+        34388
+      ]
+    },
+    {
+      "elapsed_s": 13.333467066004232,
+      "memory_current_bytes": 4030529536,
+      "process_group_rss_bytes": 101072896,
+      "disk_free_bytes": 13456154624,
+      "inodes_free": 2001166,
+      "pids": [
+        34388
+      ]
+    },
+    {
+      "elapsed_s": 13.538488395002787,
+      "memory_current_bytes": 4030803968,
+      "process_group_rss_bytes": 101072896,
+      "disk_free_bytes": 13456048128,
+      "inodes_free": 2001166,
+      "pids": [
+        34388
+      ]
+    },
+    {
+      "elapsed_s": 13.743502302000707,
+      "memory_current_bytes": 4030717952,
+      "process_group_rss_bytes": 101072896,
+      "disk_free_bytes": 13455941632,
+      "inodes_free": 2001166,
+      "pids": [
+        34388
+      ]
+    },
+    {
+      "elapsed_s": 13.948493745003361,
+      "memory_current_bytes": 4030791680,
+      "process_group_rss_bytes": 101072896,
+      "disk_free_bytes": 13455835136,
+      "inodes_free": 2001166,
+      "pids": [
+        34388
+      ]
+    },
+    {
+      "elapsed_s": 14.153927792001923,
+      "memory_current_bytes": 4030914560,
+      "process_group_rss_bytes": 101203968,
+      "disk_free_bytes": 13455728640,
+      "inodes_free": 2001166,
+      "pids": [
+        34388
+      ]
+    },
+    {
+      "elapsed_s": 14.360042250002152,
+      "memory_current_bytes": 4030947328,
+      "process_group_rss_bytes": 101072896,
+      "disk_free_bytes": 13455622144,
+      "inodes_free": 2001166,
+      "pids": [
+        34388
+      ]
+    },
+    {
+      "elapsed_s": 14.565085602000181,
+      "memory_current_bytes": 4031037440,
+      "process_group_rss_bytes": 101203968,
+      "disk_free_bytes": 13455515648,
+      "inodes_free": 2001166,
+      "pids": [
+        34388
+      ]
+    },
+    {
+      "elapsed_s": 14.770181451000099,
+      "memory_current_bytes": 4031066112,
+      "process_group_rss_bytes": 101203968,
+      "disk_free_bytes": 13455409152,
+      "inodes_free": 2001166,
+      "pids": [
+        34388
+      ]
+    },
+    {
+      "elapsed_s": 14.97526362100325,
+      "memory_current_bytes": 4031193088,
+      "process_group_rss_bytes": 101072896,
+      "disk_free_bytes": 13455302656,
+      "inodes_free": 2001166,
+      "pids": [
+        34388
+      ]
+    },
+    {
+      "elapsed_s": 15.282508575000975,
+      "memory_current_bytes": 4031688704,
+      "process_group_rss_bytes": 101072896,
+      "disk_free_bytes": 13454864384,
+      "inodes_free": 2001151,
+      "pids": [
+        34388
+      ]
+    },
+    {
+      "elapsed_s": 15.488411488004203,
+      "memory_current_bytes": 4031815680,
+      "process_group_rss_bytes": 101072896,
+      "disk_free_bytes": 13454757888,
+      "inodes_free": 2001151,
+      "pids": [
+        34388
+      ]
+    },
+    {
+      "elapsed_s": 15.693287440000859,
+      "memory_current_bytes": 4031963136,
+      "process_group_rss_bytes": 101072896,
+      "disk_free_bytes": 13454655488,
+      "inodes_free": 2001151,
+      "pids": [
+        34388
+      ]
+    },
+    {
+      "elapsed_s": 15.898286616000405,
+      "memory_current_bytes": 4032204800,
+      "process_group_rss_bytes": 101072896,
+      "disk_free_bytes": 13454548992,
+      "inodes_free": 2001151,
+      "pids": [
+        34388
+      ]
+    },
+    {
+      "elapsed_s": 16.103379993997805,
+      "memory_current_bytes": 4032139264,
+      "process_group_rss_bytes": 101203968,
+      "disk_free_bytes": 13454442496,
+      "inodes_free": 2001151,
+      "pids": [
+        34388
+      ]
+    },
+    {
+      "elapsed_s": 16.308369466998556,
+      "memory_current_bytes": 4032221184,
+      "process_group_rss_bytes": 101072896,
+      "disk_free_bytes": 13454340096,
+      "inodes_free": 2001151,
+      "pids": [
+        34388
+      ]
+    },
+    {
+      "elapsed_s": 16.5132342920042,
+      "memory_current_bytes": 4032393216,
+      "process_group_rss_bytes": 101203968,
+      "disk_free_bytes": 13454233600,
+      "inodes_free": 2001151,
+      "pids": [
+        34388
+      ]
+    },
+    {
+      "elapsed_s": 16.71869997400063,
+      "memory_current_bytes": 4032491520,
+      "process_group_rss_bytes": 101072896,
+      "disk_free_bytes": 13454131200,
+      "inodes_free": 2001151,
+      "pids": [
+        34388
+      ]
+    },
+    {
+      "elapsed_s": 16.923719320999226,
+      "memory_current_bytes": 4032647168,
+      "process_group_rss_bytes": 101072896,
+      "disk_free_bytes": 13454024704,
+      "inodes_free": 2001151,
+      "pids": [
+        34388
+      ]
+    },
+    {
+      "elapsed_s": 17.128813340001216,
+      "memory_current_bytes": 4032806912,
+      "process_group_rss_bytes": 101203968,
+      "disk_free_bytes": 13453926400,
+      "inodes_free": 2001151,
+      "pids": [
+        34388
+      ]
+    },
+    {
+      "elapsed_s": 17.436848680001276,
+      "memory_current_bytes": 4032835584,
+      "process_group_rss_bytes": 101072896,
+      "disk_free_bytes": 13453770752,
+      "inodes_free": 2001151,
+      "pids": [
+        34388
+      ]
+    },
+    {
+      "elapsed_s": 17.643688627998927,
+      "memory_current_bytes": 4032925696,
+      "process_group_rss_bytes": 101072896,
+      "disk_free_bytes": 13453660160,
+      "inodes_free": 2001151,
+      "pids": [
+        34388
+      ]
+    },
+    {
+      "elapsed_s": 17.848844448999444,
+      "memory_current_bytes": 4033171456,
+      "process_group_rss_bytes": 101203968,
+      "disk_free_bytes": 13453553664,
+      "inodes_free": 2001151,
+      "pids": [
+        34388
+      ]
+    },
+    {
+      "elapsed_s": 18.053868743998464,
+      "memory_current_bytes": 4033404928,
+      "process_group_rss_bytes": 101072896,
+      "disk_free_bytes": 13453447168,
+      "inodes_free": 2001151,
+      "pids": [
+        34388
+      ]
+    },
+    {
+      "elapsed_s": 18.259002042002976,
+      "memory_current_bytes": 4033249280,
+      "process_group_rss_bytes": 101072896,
+      "disk_free_bytes": 13453336576,
+      "inodes_free": 2001151,
+      "pids": [
+        34388
+      ]
+    },
+    {
+      "elapsed_s": 18.468488899001386,
+      "memory_current_bytes": 4033433600,
+      "process_group_rss_bytes": 101072896,
+      "disk_free_bytes": 13453234176,
+      "inodes_free": 2001151,
+      "pids": [
+        34388
+      ]
+    },
+    {
+      "elapsed_s": 18.673522217002755,
+      "memory_current_bytes": 4033548288,
+      "process_group_rss_bytes": 101203968,
+      "disk_free_bytes": 13453127680,
+      "inodes_free": 2001151,
+      "pids": [
+        34388
+      ]
+    },
+    {
+      "elapsed_s": 18.878612581000198,
+      "memory_current_bytes": 4033675264,
+      "process_group_rss_bytes": 101203968,
+      "disk_free_bytes": 13453017088,
+      "inodes_free": 2001151,
+      "pids": [
+        34388
+      ]
+    },
+    {
+      "elapsed_s": 19.08371133000037,
+      "memory_current_bytes": 4034027520,
+      "process_group_rss_bytes": 101072896,
+      "disk_free_bytes": 13452910592,
+      "inodes_free": 2001151,
+      "pids": [
+        34388
+      ]
+    },
+    {
+      "elapsed_s": 19.288721035998606,
+      "memory_current_bytes": 4034117632,
+      "process_group_rss_bytes": 101072896,
+      "disk_free_bytes": 13452804096,
+      "inodes_free": 2001151,
+      "pids": [
+        34388
+      ]
+    },
+    {
+      "elapsed_s": 19.596465702001296,
+      "memory_current_bytes": 4034359296,
+      "process_group_rss_bytes": 101072896,
+      "disk_free_bytes": 13452644352,
+      "inodes_free": 2001151,
+      "pids": [
+        34388
+      ]
+    },
+    {
+      "elapsed_s": 19.802598492999095,
+      "memory_current_bytes": 4034482176,
+      "process_group_rss_bytes": 101203968,
+      "disk_free_bytes": 13452537856,
+      "inodes_free": 2001151,
+      "pids": [
+        34388
+      ]
+    },
+    {
+      "elapsed_s": 20.00769512000261,
+      "memory_current_bytes": 4034498560,
+      "process_group_rss_bytes": 101072896,
+      "disk_free_bytes": 13452427264,
+      "inodes_free": 2001151,
+      "pids": [
+        34388
+      ]
+    },
+    {
+      "elapsed_s": 20.21274144200288,
+      "memory_current_bytes": 4034961408,
+      "process_group_rss_bytes": 101072896,
+      "disk_free_bytes": 13452034048,
+      "inodes_free": 2001136,
+      "pids": [
+        34388
+      ]
+    },
+    {
+      "elapsed_s": 20.417689656998846,
+      "memory_current_bytes": 4035276800,
+      "process_group_rss_bytes": 101072896,
+      "disk_free_bytes": 13451927552,
+      "inodes_free": 2001136,
+      "pids": [
+        34388
+      ]
+    },
+    {
+      "elapsed_s": 20.62279269300052,
+      "memory_current_bytes": 4035223552,
+      "process_group_rss_bytes": 101072896,
+      "disk_free_bytes": 13451825152,
+      "inodes_free": 2001136,
+      "pids": [
+        34388
+      ]
+    },
+    {
+      "elapsed_s": 20.827696170999843,
+      "memory_current_bytes": 4035321856,
+      "process_group_rss_bytes": 101072896,
+      "disk_free_bytes": 13451718656,
+      "inodes_free": 2001136,
+      "pids": [
+        34388
+      ]
+    },
+    {
+      "elapsed_s": 21.03271711400157,
+      "memory_current_bytes": 4035518464,
+      "process_group_rss_bytes": 101072896,
+      "disk_free_bytes": 13451616256,
+      "inodes_free": 2001136,
+      "pids": [
+        34388
+      ]
+    },
+    {
+      "elapsed_s": 21.23781245000282,
+      "memory_current_bytes": 4035510272,
+      "process_group_rss_bytes": 101203968,
+      "disk_free_bytes": 13451517952,
+      "inodes_free": 2001136,
+      "pids": [
+        34388
+      ]
+    },
+    {
+      "elapsed_s": 21.443009016998985,
+      "memory_current_bytes": 4035727360,
+      "process_group_rss_bytes": 101203968,
+      "disk_free_bytes": 13451415552,
+      "inodes_free": 2001136,
+      "pids": [
+        34388
+      ]
+    },
+    {
+      "elapsed_s": 21.749515545001486,
+      "memory_current_bytes": 4035813376,
+      "process_group_rss_bytes": 101072896,
+      "disk_free_bytes": 13451259904,
+      "inodes_free": 2001136,
+      "pids": [
+        34388
+      ]
+    },
+    {
+      "elapsed_s": 21.95577282299928,
+      "memory_current_bytes": 4036120576,
+      "process_group_rss_bytes": 101072896,
+      "disk_free_bytes": 13451153408,
+      "inodes_free": 2001136,
+      "pids": [
+        34388
+      ]
+    },
+    {
+      "elapsed_s": 22.161044042004505,
+      "memory_current_bytes": 4036341760,
+      "process_group_rss_bytes": 101072896,
+      "disk_free_bytes": 13451046912,
+      "inodes_free": 2001136,
+      "pids": [
+        34388
+      ]
+    },
+    {
+      "elapsed_s": 22.36613527100417,
+      "memory_current_bytes": 4036464640,
+      "process_group_rss_bytes": 101072896,
+      "disk_free_bytes": 13450940416,
+      "inodes_free": 2001136,
+      "pids": [
+        34388
+      ]
+    },
+    {
+      "elapsed_s": 22.57159748599952,
+      "memory_current_bytes": 4036739072,
+      "process_group_rss_bytes": 101203968,
+      "disk_free_bytes": 13450833920,
+      "inodes_free": 2001136,
+      "pids": [
+        34388
+      ]
+    },
+    {
+      "elapsed_s": 22.776953963999404,
+      "memory_current_bytes": 4036575232,
+      "process_group_rss_bytes": 101072896,
+      "disk_free_bytes": 13450727424,
+      "inodes_free": 2001136,
+      "pids": [
+        34388
+      ]
+    },
+    {
+      "elapsed_s": 22.98225344400271,
+      "memory_current_bytes": 4036874240,
+      "process_group_rss_bytes": 101203968,
+      "disk_free_bytes": 13450620928,
+      "inodes_free": 2001136,
+      "pids": [
+        34388
+      ]
+    },
+    {
+      "elapsed_s": 23.187443531001918,
+      "memory_current_bytes": 4036980736,
+      "process_group_rss_bytes": 101072896,
+      "disk_free_bytes": 13450510336,
+      "inodes_free": 2001136,
+      "pids": [
+        34388
+      ]
+    },
+    {
+      "elapsed_s": 23.392642493003223,
+      "memory_current_bytes": 4036755456,
+      "process_group_rss_bytes": 101072896,
+      "disk_free_bytes": 13450403840,
+      "inodes_free": 2001136,
+      "pids": [
+        34388
+      ]
+    },
+    {
+      "elapsed_s": 23.59780584299733,
+      "memory_current_bytes": 4036923392,
+      "process_group_rss_bytes": 101072896,
+      "disk_free_bytes": 13450297344,
+      "inodes_free": 2001136,
+      "pids": [
+        34388
+      ]
+    },
+    {
+      "elapsed_s": 23.905935029004468,
+      "memory_current_bytes": 4037074944,
+      "process_group_rss_bytes": 101072896,
+      "disk_free_bytes": 13450153984,
+      "inodes_free": 2001136,
+      "pids": [
+        34388
+      ]
+    },
+    {
+      "elapsed_s": 24.11199061699881,
+      "memory_current_bytes": 4037222400,
+      "process_group_rss_bytes": 101203968,
+      "disk_free_bytes": 13450043392,
+      "inodes_free": 2001136,
+      "pids": [
+        34388
+      ]
+    },
+    {
+      "elapsed_s": 24.317164943000535,
+      "memory_current_bytes": 4037431296,
+      "process_group_rss_bytes": 101072896,
+      "disk_free_bytes": 13449936896,
+      "inodes_free": 2001136,
+      "pids": [
+        34388
+      ]
+    },
+    {
+      "elapsed_s": 24.522255233998294,
+      "memory_current_bytes": 4037451776,
+      "process_group_rss_bytes": 101072896,
+      "disk_free_bytes": 13449826304,
+      "inodes_free": 2001136,
+      "pids": [
+        34388
+      ]
+    },
+    {
+      "elapsed_s": 24.727429750004376,
+      "memory_current_bytes": 4037464064,
+      "process_group_rss_bytes": 101072896,
+      "disk_free_bytes": 13449719808,
+      "inodes_free": 2001136,
+      "pids": [
+        34388
+      ]
+    },
+    {
+      "elapsed_s": 24.934334782003134,
+      "memory_current_bytes": 4037697536,
+      "process_group_rss_bytes": 101072896,
+      "disk_free_bytes": 13449613312,
+      "inodes_free": 2001136,
+      "pids": [
+        34388
+      ]
+    },
+    {
+      "elapsed_s": 25.14050756600045,
+      "memory_current_bytes": 4038049792,
+      "process_group_rss_bytes": 101072896,
+      "disk_free_bytes": 13449216000,
+      "inodes_free": 2001121,
+      "pids": [
+        34388
+      ]
+    },
+    {
+      "elapsed_s": 25.346737163999933,
+      "memory_current_bytes": 4038115328,
+      "process_group_rss_bytes": 101203968,
+      "disk_free_bytes": 13449105408,
+      "inodes_free": 2001121,
+      "pids": [
+        34388
+      ]
+    },
+    {
+      "elapsed_s": 25.552248305997637,
+      "memory_current_bytes": 4038139904,
+      "process_group_rss_bytes": 101203968,
+      "disk_free_bytes": 13448998912,
+      "inodes_free": 2001121,
+      "pids": [
+        34388
+      ]
+    },
+    {
+      "elapsed_s": 25.757477935003408,
+      "memory_current_bytes": 4038324224,
+      "process_group_rss_bytes": 101072896,
+      "disk_free_bytes": 13448892416,
+      "inodes_free": 2001121,
+      "pids": [
+        34388
+      ]
+    },
+    {
+      "elapsed_s": 26.065428914000222,
+      "memory_current_bytes": 4038660096,
+      "process_group_rss_bytes": 101203968,
+      "disk_free_bytes": 13448728576,
+      "inodes_free": 2001121,
+      "pids": [
+        34388
+      ]
+    },
+    {
+      "elapsed_s": 26.271804292002344,
+      "memory_current_bytes": 4038516736,
+      "process_group_rss_bytes": 101072896,
+      "disk_free_bytes": 13448622080,
+      "inodes_free": 2001121,
+      "pids": [
+        34388
+      ]
+    },
+    {
+      "elapsed_s": 26.477009554000688,
+      "memory_current_bytes": 4038803456,
+      "process_group_rss_bytes": 101072896,
+      "disk_free_bytes": 13448515584,
+      "inodes_free": 2001121,
+      "pids": [
+        34388
+      ]
+    },
+    {
+      "elapsed_s": 26.68234860800294,
+      "memory_current_bytes": 4038795264,
+      "process_group_rss_bytes": 101072896,
+      "disk_free_bytes": 13448409088,
+      "inodes_free": 2001121,
+      "pids": [
+        34388
+      ]
+    },
+    {
+      "elapsed_s": 26.887810063999495,
+      "memory_current_bytes": 4038967296,
+      "process_group_rss_bytes": 101203968,
+      "disk_free_bytes": 13448302592,
+      "inodes_free": 2001121,
+      "pids": [
+        34388
+      ]
+    },
+    {
+      "elapsed_s": 27.092819283003337,
+      "memory_current_bytes": 4039131136,
+      "process_group_rss_bytes": 101203968,
+      "disk_free_bytes": 13448200192,
+      "inodes_free": 2001121,
+      "pids": [
+        34388
+      ]
+    },
+    {
+      "elapsed_s": 27.298126517998753,
+      "memory_current_bytes": 4039102464,
+      "process_group_rss_bytes": 101203968,
+      "disk_free_bytes": 13448089600,
+      "inodes_free": 2001121,
+      "pids": [
+        34388
+      ]
+    },
+    {
+      "elapsed_s": 27.50327812100295,
+      "memory_current_bytes": 4039254016,
+      "process_group_rss_bytes": 101072896,
+      "disk_free_bytes": 13447983104,
+      "inodes_free": 2001121,
+      "pids": [
+        34388
+      ]
+    },
+    {
+      "elapsed_s": 27.708459487002983,
+      "memory_current_bytes": 4039278592,
+      "process_group_rss_bytes": 101203968,
+      "disk_free_bytes": 13447872512,
+      "inodes_free": 2001121,
+      "pids": [
+        34388
+      ]
+    },
+    {
+      "elapsed_s": 27.91366444400046,
+      "memory_current_bytes": 4039401472,
+      "process_group_rss_bytes": 101072896,
+      "disk_free_bytes": 13447766016,
+      "inodes_free": 2001121,
+      "pids": [
+        34388
+      ]
+    },
+    {
+      "elapsed_s": 28.219161419998272,
+      "memory_current_bytes": 4039692288,
+      "process_group_rss_bytes": 101072896,
+      "disk_free_bytes": 13447606272,
+      "inodes_free": 2001121,
+      "pids": [
+        34388
+      ]
+    },
+    {
+      "elapsed_s": 28.425640505003685,
+      "memory_current_bytes": 4039790592,
+      "process_group_rss_bytes": 101072896,
+      "disk_free_bytes": 13447495680,
+      "inodes_free": 2001121,
+      "pids": [
+        34388
+      ]
+    },
+    {
+      "elapsed_s": 28.631091037997976,
+      "memory_current_bytes": 4039827456,
+      "process_group_rss_bytes": 101072896,
+      "disk_free_bytes": 13447389184,
+      "inodes_free": 2001121,
+      "pids": [
+        34388
+      ]
+    },
+    {
+      "elapsed_s": 28.83650833000138,
+      "memory_current_bytes": 4039970816,
+      "process_group_rss_bytes": 101072896,
+      "disk_free_bytes": 13447282688,
+      "inodes_free": 2001121,
+      "pids": [
+        34388
+      ]
+    },
+    {
+      "elapsed_s": 29.04634040500241,
+      "memory_current_bytes": 4040060928,
+      "process_group_rss_bytes": 101072896,
+      "disk_free_bytes": 13447176192,
+      "inodes_free": 2001121,
+      "pids": [
+        34388
+      ]
+    },
+    {
+      "elapsed_s": 29.25138312600029,
+      "memory_current_bytes": 4040187904,
+      "process_group_rss_bytes": 101203968,
+      "disk_free_bytes": 13447073792,
+      "inodes_free": 2001121,
+      "pids": [
+        34388
+      ]
+    },
+    {
+      "elapsed_s": 29.456443052004033,
+      "memory_current_bytes": 4040065024,
+      "process_group_rss_bytes": 101203968,
+      "disk_free_bytes": 13446975488,
+      "inodes_free": 2001121,
+      "pids": [
+        34388
+      ]
+    },
+    {
+      "elapsed_s": 29.66138792700076,
+      "memory_current_bytes": 4040163328,
+      "process_group_rss_bytes": 101072896,
+      "disk_free_bytes": 13446877184,
+      "inodes_free": 2001121,
+      "pids": [
+        34388
+      ]
+    },
+    {
+      "elapsed_s": 29.866416926997772,
+      "memory_current_bytes": 4040024064,
+      "process_group_rss_bytes": 101072896,
+      "disk_free_bytes": 13446766592,
+      "inodes_free": 2001120,
+      "pids": [
+        34388
+      ]
+    },
+    {
+      "elapsed_s": 30.071483193001768,
+      "memory_current_bytes": 4041039872,
+      "process_group_rss_bytes": 101072896,
+      "disk_free_bytes": 13446373376,
+      "inodes_free": 2001105,
+      "pids": [
+        34388
+      ]
+    },
+    {
+      "elapsed_s": 30.377687189000426,
+      "memory_current_bytes": 4040679424,
+      "process_group_rss_bytes": 101072896,
+      "disk_free_bytes": 13446209536,
+      "inodes_free": 2001104,
+      "pids": [
+        34388
+      ]
+    },
+    {
+      "elapsed_s": 30.58401315499941,
+      "memory_current_bytes": 4040998912,
+      "process_group_rss_bytes": 101072896,
+      "disk_free_bytes": 13446098944,
+      "inodes_free": 2001103,
+      "pids": [
+        34388
+      ]
+    },
+    {
+      "elapsed_s": 30.789060132003215,
+      "memory_current_bytes": 4041019392,
+      "process_group_rss_bytes": 101072896,
+      "disk_free_bytes": 13445992448,
+      "inodes_free": 2001103,
+      "pids": [
+        34388
+      ]
+    },
+    {
+      "elapsed_s": 30.994080199001473,
+      "memory_current_bytes": 4041064448,
+      "process_group_rss_bytes": 101072896,
+      "disk_free_bytes": 13445885952,
+      "inodes_free": 2001103,
+      "pids": [
+        34388
+      ]
+    },
+    {
+      "elapsed_s": 31.199135025999567,
+      "memory_current_bytes": 4041216000,
+      "process_group_rss_bytes": 101072896,
+      "disk_free_bytes": 13445779456,
+      "inodes_free": 2001103,
+      "pids": [
+        34388
+      ]
+    },
+    {
+      "elapsed_s": 31.404421655999613,
+      "memory_current_bytes": 4041318400,
+      "process_group_rss_bytes": 101072896,
+      "disk_free_bytes": 13445672960,
+      "inodes_free": 2001103,
+      "pids": [
+        34388
+      ]
+    },
+    {
+      "elapsed_s": 31.610189723003714,
+      "memory_current_bytes": 4041322496,
+      "process_group_rss_bytes": 101072896,
+      "disk_free_bytes": 13445574656,
+      "inodes_free": 2001103,
+      "pids": [
+        34388
+      ]
+    },
+    {
+      "elapsed_s": 31.81767549700453,
+      "memory_current_bytes": 4041412608,
+      "process_group_rss_bytes": 101203968,
+      "disk_free_bytes": 13445468160,
+      "inodes_free": 2001103,
+      "pids": [
+        34388
+      ]
+    },
+    {
+      "elapsed_s": 32.022963695002545,
+      "memory_current_bytes": 4041633792,
+      "process_group_rss_bytes": 101072896,
+      "disk_free_bytes": 13445361664,
+      "inodes_free": 2001103,
+      "pids": [
+        34388
+      ]
+    },
+    {
+      "elapsed_s": 32.2280235290018,
+      "memory_current_bytes": 4041625600,
+      "process_group_rss_bytes": 101072896,
+      "disk_free_bytes": 13445255168,
+      "inodes_free": 2001103,
+      "pids": [
+        34388
+      ]
+    },
+    {
+      "elapsed_s": 32.5355343370029,
+      "memory_current_bytes": 4041908224,
+      "process_group_rss_bytes": 101072896,
+      "disk_free_bytes": 13445099520,
+      "inodes_free": 2001103,
+      "pids": [
+        34388
+      ]
+    },
+    {
+      "elapsed_s": 32.74187410200102,
+      "memory_current_bytes": 4042084352,
+      "process_group_rss_bytes": 101203968,
+      "disk_free_bytes": 13445001216,
+      "inodes_free": 2001103,
+      "pids": [
+        34388
+      ]
+    },
+    {
+      "elapsed_s": 32.95326010500139,
+      "memory_current_bytes": 4042055680,
+      "process_group_rss_bytes": 101072896,
+      "disk_free_bytes": 13444894720,
+      "inodes_free": 2001103,
+      "pids": [
+        34388
+      ]
+    },
+    {
+      "elapsed_s": 33.158284842000285,
+      "memory_current_bytes": 4042113024,
+      "process_group_rss_bytes": 101072896,
+      "disk_free_bytes": 13444792320,
+      "inodes_free": 2001103,
+      "pids": [
+        34388
+      ]
+    },
+    {
+      "elapsed_s": 33.363179279003816,
+      "memory_current_bytes": 4042424320,
+      "process_group_rss_bytes": 101203968,
+      "disk_free_bytes": 13444689920,
+      "inodes_free": 2001103,
+      "pids": [
+        34388
+      ]
+    },
+    {
+      "elapsed_s": 33.56842939899798,
+      "memory_current_bytes": 4042280960,
+      "process_group_rss_bytes": 101203968,
+      "disk_free_bytes": 13444587520,
+      "inodes_free": 2001103,
+      "pids": [
+        34388
+      ]
+    },
+    {
+      "elapsed_s": 33.773454059999494,
+      "memory_current_bytes": 4042682368,
+      "process_group_rss_bytes": 101072896,
+      "disk_free_bytes": 13444485120,
+      "inodes_free": 2001103,
+      "pids": [
+        34388
+      ]
+    },
+    {
+      "elapsed_s": 33.97841475599853,
+      "memory_current_bytes": 4042690560,
+      "process_group_rss_bytes": 101072896,
+      "disk_free_bytes": 13444386816,
+      "inodes_free": 2001103,
+      "pids": [
+        34388
+      ]
+    },
+    {
+      "elapsed_s": 34.183264630999474,
+      "memory_current_bytes": 4042895360,
+      "process_group_rss_bytes": 101203968,
+      "disk_free_bytes": 13444280320,
+      "inodes_free": 2001103,
+      "pids": [
+        34388
+      ]
+    },
+    {
+      "elapsed_s": 34.392094139999244,
+      "memory_current_bytes": 4042760192,
+      "process_group_rss_bytes": 101072896,
+      "disk_free_bytes": 13444173824,
+      "inodes_free": 2001103,
+      "pids": [
+        34388
+      ]
+    },
+    {
+      "elapsed_s": 34.70014459799859,
+      "memory_current_bytes": 4043046912,
+      "process_group_rss_bytes": 101072896,
+      "disk_free_bytes": 13444018176,
+      "inodes_free": 2001103,
+      "pids": [
+        34388
+      ]
+    },
+    {
+      "elapsed_s": 34.90655133299879,
+      "memory_current_bytes": 4043079680,
+      "process_group_rss_bytes": 101203968,
+      "disk_free_bytes": 13443911680,
+      "inodes_free": 2001103,
+      "pids": [
+        34388
+      ]
+    },
+    {
+      "elapsed_s": 35.111682053997356,
+      "memory_current_bytes": 4043501568,
+      "process_group_rss_bytes": 101072896,
+      "disk_free_bytes": 13443518464,
+      "inodes_free": 2001088,
+      "pids": [
+        34388
+      ]
+    },
+    {
+      "elapsed_s": 35.31666043600126,
+      "memory_current_bytes": 4043456512,
+      "process_group_rss_bytes": 101203968,
+      "disk_free_bytes": 13443411968,
+      "inodes_free": 2001088,
+      "pids": [
+        34388
+      ]
+    }
+  ],
+  "after": {
+    "timestamp_utc": "2026-10-23T15:24:20.534525+00:00",
+    "os_release": "PRETTY_NAME=\"Debian GNU/Linux 13 (trixie)\"\nNAME=\"Debian GNU/Linux\"\nVERSION_ID=\"13\"\nVERSION=\"13 (trixie)\"\nVERSION_CODENAME=trixie\nDEBIAN_VERSION_FULL=13.6\nID=debian\nHOME_URL=\"https://www.debian.org/\"\nSUPPORT_URL=\"https://www.debian.org/support\"\nBUG_REPORT_URL=\"https://bugs.debian.org/\"\n",
+    "kernel": "6.18.55",
+    "architecture": "x86_64",
+    "affinity": [
+      0,
+      1,
+      2,
+      3,
+      4
+    ],
+    "cpu_quota_equivalent": 4.0,
+    "effective_cpu_upper_bound": 4.0,
+    "cgroup_membership": "0::/\n",
+    "cgroup": {
+      "cpu.max": "400000 100000",
+      "cpuset.cpus.effective": "0-4",
+      "memory.max": "17179869184",
+      "memory.current": "4052156416",
+      "memory.high": "max",
+      "memory.events": "low 0\nhigh 0\nmax 31442\noom 0\noom_kill 0\noom_group_kill 0",
+      "memory.stat": "anon 63594496\nfile 3649351680\nkernel 338247680\nkernel_stack 540672\npagetables 1478656\nsec_pagetables 0\npercpu 13664\nsock 0\nvmalloc 0\nshmem 2867200\nfile_mapped 24576\nfile_dirty 20537344\nfile_writeback 0\nswapcached 0\nanon_thp 0\nfile_thp 56623104\nshmem_thp 0\ninactive_anon 63533056\nactive_anon 2875392\ninactive_file 867532800\nactive_file 2778951680\nunevictable 0\nslab_reclaimable 330942200\nslab_unreclaimable 1707768\nslab 332649968\nworkingset_refault_anon 0\nworkingset_refault_file 172506\nworkingset_activate_anon 0\nworkingset_activate_file 172429\nworkingset_restore_anon 0\nworkingset_restore_file 1097\nworkingset_nodereclaim 0\npgdemote_kswapd 0\npgdemote_direct 0\npgdemote_khugepaged 0\npgdemote_proactive 0\npgscan 2332565\npgsteal 2332557\npswpin 0\npswpout 0\npgscan_kswapd 82641\npgscan_direct 2249924\npgscan_khugepaged 0\npgscan_proactive 0\npgsteal_kswapd 82641\npgsteal_direct 2249916\npgsteal_khugepaged 0\npgsteal_proactive 0\npgfault 502197450\npgmajfault 3960\npgrefill 2517\npgactivate 3741762\npgdeactivate 2517\npglazyfree 2\npglazyfreed 0\nswpin_zero 0\nswpout_zero 0\nthp_fault_alloc 31730\nthp_collapse_alloc 103\nthp_swpout 0\nthp_swpout_fallback 0",
+      "memory.swap.max": "max",
+      "memory.swap.current": "0",
+      "pids.max": "max"
+    },
+    "ancestor_scope": "Only namespace-visible cgroup root is accessible; host ancestors are not inferred.",
+    "memory_limit_bytes": 17179869184,
+    "memory_total_admission_ceiling_bytes": 12884901888.0,
+    "disk": {
+      "total_bytes": 33770192896,
+      "used_bytes": 18592071680,
+      "free_bytes": 13443358720
+    },
+    "inodes_free": 2001088,
+    "swap": "Filename\t\t\t\tType\t\tSize\t\tUsed\t\tPriority\n",
+    "rlimits": {
+      "RLIMIT_CPU": [
+        -1,
+        -1
+      ],
+      "RLIMIT_AS": [
+        -1,
+        -1
+      ],
+      "RLIMIT_FSIZE": [
+        -1,
+        -1
+      ],
+      "RLIMIT_NOFILE": [
+        16384,
+        16384
+      ]
+    },
+    "platform_process_deadline": "Not exposed; campaign supervisor supplies bounded deadlines.",
+    "tools": {
+      "blender": "/usr/bin/blender",
+      "rhoPimpleFoam": null,
+      "rhoCentralFoam": null,
+      "blockMesh": null,
+      "surfaceCheck": null,
+      "checkMesh": null,
+      "ccx": null,
+      "gmsh": null,
+      "mpirun": "/usr/bin/mpirun",
+      "apt-get": "/usr/local/bin/apt-get"
+    }
+  },
+  "output_growth_bytes": 19924273,
+  "nonphysical_saved_fields": [],
+  "final_log_reparsed": true,
+  "log": "Shared/C6_Verification/resource_pilot/jobs/C6_T_NEGT_DT_HALF.log",
+  "log_sha256": "69a0e38d99ff51089dda29bfc0ff2647b84eb8d5ac4980a5b61d64a3629de569",
+  "checkpoint_status": "Not inferred; engine-specific checker must verify actual fields and cumulative integrals."
+}

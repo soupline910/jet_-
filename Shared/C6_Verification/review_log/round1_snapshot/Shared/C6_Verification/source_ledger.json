@@ -1,0 +1,63 @@
+{
+  "sources": [
+    {
+      "id": "SOURCE_NATIVE_FOAM",
+      "type": "local original distribution source, archive read/hashchecked",
+      "url": "https://deb.debian.org/debian/pool/main/o/openfoam/openfoam_1912.200626.orig.tar.bz2",
+      "locator": "applications/solvers/compressible/rhoPimpleFoam/EEqn.H,pEqn.H; backwardDdtScheme; global/constants",
+      "evidence": "sources/OpenFOAM_v1912/source_manifest.json",
+      "applies": "performedv1912isolateddiagnostics",
+      "limit": "Doesnotverifycurrentv2512/AMI/FSI/enginephysics"
+    },
+    {
+      "id": "SOURCE_PROMPT",
+      "type": "user executioncontract",
+      "evidence": "input/EXECUTION_PROMPT_KO.txt",
+      "sha256": "1a50c51ec74865320e7192e8c20d733537f0e827bb5be730238a8a926ea6d3a3",
+      "applies": "resourcebudgets,gateobligations,scopecategories",
+      "limit": "Not a physicalvalidationstandard"
+    },
+    {
+      "id": "SOURCE_CURRENT_WEB",
+      "type": "attemptedcurrentdocumentretrieval",
+      "evidence": [
+        "sources/official_document_extracts.json",
+        "sources/precice_openfoam_support_fetch.json"
+      ],
+      "result": "Tavilyrequiresreauthentication;Firecrawlcreditsunavailable;neitherreturnedpagecontent",
+      "limit": "No currentpreCICEcompatibilityreadclaim"
+    },
+    {
+      "id": "SOURCE_V2512_ACCESS",
+      "type": "officialdistributionrouteprobe",
+      "evidence": "resource_probe/v2512_distribution_access.json",
+      "limit": "Catalogueaccessisnotinstalledbinary orverification"
+    },
+    {
+      "id": "SOURCE_Turbojet",
+      "type": "engine-specificprimary/local citations",
+      "evidence": "Turbojet/C6_Verification/geometry/source_ledger.json",
+      "limit": "Sourceconditionsdo not validate samehardware"
+    },
+    {
+      "id": "SOURCE_Valveless",
+      "type": "engine-specificprimary/local citations",
+      "evidence": "Valveless/C6_Verification/geometry/source_ledger.json",
+      "limit": "Sourceconditionsdo not validate samehardware"
+    },
+    {
+      "id": "SOURCE_Valved",
+      "type": "engine-specificprimary/local citations",
+      "evidence": "Valved/C6_Verification/geometry/source_ledger.json",
+      "limit": "Sourceconditionsdo not validate samehardware"
+    }
+  ],
+  "public_search_privacy": "No private repository code/design sent to external search",
+  "unread_reference_urls": [
+    "https://www.grc.nasa.gov/www/wind/valid/tutorial/verassess.html",
+    "https://www.grc.nasa.gov/www/wind/valid/tutorial/spatconv.html",
+    "https://standards.nasa.gov/standard/NASA/NASA-STD-7009",
+    "https://precice.org/docs/adapters/openfoam/openfoam-support/"
+  ],
+  "unread_note": "User-suppliedmethodreferences; not independentlyre-fetchedsuccessfullyinthiscampaign"
+}

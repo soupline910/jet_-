@@ -1,0 +1,41 @@
+{
+  "round": 1,
+  "root_evaluation_utc": "2026-10-23T16:25:38.183928+00:00",
+  "findings": [
+    {
+      "id": "ASTRA-R1-001",
+      "severity": "MEDIUM",
+      "root_validity": "VALID",
+      "action": "미실행 사유를 실제 도구/분석 선행 조건/실물 입력으로 구분. 미측정 자원 한계 주장 제거. GCI는 적격성 감사 결과, GCL은 미준비 분기로 구분.",
+      "evidence": [
+        "Turbojet/C6_Verification/review/ASTRA-R1-001_response.json",
+        "Turbojet/C6_Verification/geometry/review_status_correction.json",
+        "Shared/C6_Verification/progress_state.json"
+      ],
+      "root_disposition": "CORRECTED_PENDING_REVIEWER_CONFIRMATION",
+      "reviewer_closure": null
+    },
+    {
+      "id": "ASTRA-R1-002",
+      "severity": "MEDIUM",
+      "root_validity": "VALID",
+      "action": "원문 보존 후0–0.2ms SEGMENT1_WAVEFORM으로 정정. 별도0.4ms 재시작 동등성 FAIL 유지.",
+      "evidence": [
+        "Valveless/C6_Verification/logs/astra_r1_002_disposition.json"
+      ],
+      "root_disposition": "CORRECTED_PENDING_REVIEWER_CONFIRMATION",
+      "reviewer_closure": null
+    },
+    {
+      "id": "ASTRA-R1-003",
+      "severity": "LOW",
+      "root_validity": "VALID",
+      "action": "엔진별 실제 BVH 후보/검사수/한계로 scope 재생성; Turbojet 수치를 pulse 설명에서 제거.",
+      "evidence": [
+        "Turbojet/C6_Verification/geometry/review_scope_correction_ASTRA_R1_003.json"
+      ],
+      "root_disposition": "CORRECTED_PENDING_REVIEWER_CONFIRMATION",
+      "reviewer_closure": null
+    }
+  ]
+}

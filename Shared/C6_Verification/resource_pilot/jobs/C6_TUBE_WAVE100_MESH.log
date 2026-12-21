@@ -1,0 +1,202 @@
+/*---------------------------------------------------------------------------*\
+| =========                 |                                                 |
+| \\      /  F ield         | OpenFOAM: The Open Source CFD Toolbox           |
+|  \\    /   O peration     | Version:                                        |
+|   \\  /    A nd           | Website:  www.openfoam.com                      |
+|    \\/     M anipulation  |                                                 |
+\*---------------------------------------------------------------------------*/
+Build  : OPENFOAM=1912 patch=200626
+Arch   : "LSB;label=32;scalar=64"
+Exec   : blockMesh -case Valveless/C6_Verification/cases/tube_simplewave_n100
+Date   : Oct 23 2026
+Time   : 15:12:37
+Host   : e710ef1f0475
+PID    : 33589
+I/O    : uncollated
+Case   : /workspace/rocket-planer/Valveless/C6_Verification/cases/tube_simplewave_n100
+nProcs : 1
+trapFpe: Floating point exception trapping enabled (FOAM_SIGFPE).
+fileModificationChecking : Monitoring run-time modified files using timeStampMaster (fileModificationSkew 10)
+allowSystemOperations : Allowing user-supplied system call operations
+
+// * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * //
+Create time
+
+Creating block mesh from "system/blockMeshDict"
+--> FOAM IOWarning :
+    Found [v1012] 'convertToMeters' entry instead of 'scale' in dictionary "/workspace/rocket-planer/Valveless/C6_Verification/cases/tube_simplewave_n100/system/blockMeshDict" 
+
+    This keyword is deemed to be 108 months old.
+
+Creating block edges
+No non-planar block faces defined
+Creating topology blocks
+Creating topology patches
+
+Creating block mesh topology
+
+Check topology
+
+	Basic statistics
+		Number of internal faces : 0
+		Number of boundary faces : 6
+		Number of defined boundary faces : 6
+		Number of undefined boundary faces : 0
+	Checking patch -> block consistency
+
+Creating block offsets
+Creating merge list...
+
+Creating polyMesh from blockMesh
+Creating patches
+Creating cells
+Creating points with scale 1
+    Block 0 cell size :
+        i : 0.01 .. 0.01000000000000012
+        j : 0.024999999999999956 .. 0.024999999999999956
+        k : 0 .. 0
+
+
+There are no merge patch pairs
+
+Detected cyclic patches; ordering boundary faces
+
+Writing polyMesh with 0 cellZones
+----------------
+Mesh Information
+----------------
+  boundingBox: (0 0 -0.0010904846841334002) (1 0.024976205539546405 0.0010904846841334002)
+  nPoints: 303
+  nCells: 100
+  nFaces: 401
+  nInternalFaces: 99
+----------------
+Patches
+----------------
+  patch 0 (start: 99 size: 1) name: inlet
+  patch 1 (start: 100 size: 1) name: outlet
+  patch 2 (start: 101 size: 100) name: wall
+  patch 3 (start: 201 size: 100) name: wedgeLow
+  patch 4 (start: 301 size: 100) name: wedgeHigh
+  patch 5 (start: 401 size: 0) name: axis
+
+End
+
+/*---------------------------------------------------------------------------*\
+| =========                 |                                                 |
+| \\      /  F ield         | OpenFOAM: The Open Source CFD Toolbox           |
+|  \\    /   O peration     | Version:                                        |
+|   \\  /    A nd           | Website:  www.openfoam.com                      |
+|    \\/     M anipulation  |                                                 |
+\*---------------------------------------------------------------------------*/
+Build  : OPENFOAM=1912 patch=200626
+Arch   : "LSB;label=32;scalar=64"
+Exec   : checkMesh -case Valveless/C6_Verification/cases/tube_simplewave_n100 -allGeometry -allTopology
+Date   : Oct 23 2026
+Time   : 15:12:37
+Host   : e710ef1f0475
+PID    : 33586
+I/O    : uncollated
+Case   : /workspace/rocket-planer/Valveless/C6_Verification/cases/tube_simplewave_n100
+nProcs : 1
+trapFpe: Floating point exception trapping enabled (FOAM_SIGFPE).
+fileModificationChecking : Monitoring run-time modified files using timeStampMaster (fileModificationSkew 10)
+allowSystemOperations : Allowing user-supplied system call operations
+
+// * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * //
+Create time
+
+Create mesh for time = 0
+
+Enabling all (cell, face, edge, point) topology checks.
+
+Enabling all geometry checks.
+
+Time = 0
+
+Mesh stats
+    points:           303
+    internal points:  0
+    edges:            603
+    internal edges:   0
+    internal edges using one boundary point:   0
+    internal edges using two boundary points:  0
+    faces:            401
+    internal faces:   99
+    cells:            100
+    faces per cell:   5
+    boundary patches: 6
+    point zones:      0
+    face zones:       0
+    cell zones:       0
+
+Overall number of cells of each type:
+    hexahedra:     0
+    prisms:        100
+    wedges:        0
+    pyramids:      0
+    tet wedges:    0
+    tetrahedra:    0
+    polyhedra:     0
+
+Checking topology...
+    Boundary definition OK.
+    Cell to face addressing OK.
+    Point usage OK.
+    Upper triangular ordering OK.
+    Face vertices OK.
+    Topological cell zip-up check OK.
+    Face-face connectivity OK.
+  <<Writing 100 cells with two non-boundary faces to set twoInternalFacesCells
+    Number of regions: 1 (OK).
+
+Checking patch topology for multiply connected surfaces...
+    Patch               Faces    Points   Surface topology                   Bounding box
+    inlet               1        3        ok (non-closed singly connected)   (0 0 -0.0010904846841334) (0 0.024976205539546398 0.0010904846841334)
+    outlet              1        3        ok (non-closed singly connected)   (1 0 -0.0010904846841334) (1 0.024976205539546398 0.0010904846841334)
+    wall                100      202      ok (non-closed singly connected)   (0 0.024976205539546395 -0.0010904846841334002) (1 0.024976205539546405 0.0010904846841334002)
+    wedgeLow            100      202      ok (non-closed singly connected)   (0 0 -0.0010904846841334002) (1 0.024976205539546405 0)
+    wedgeHigh           100      202      ok (non-closed singly connected)   (0 0 0) (1 0.024976205539546405 0.0010904846841334002)
+    axis                0        0        ok (empty)                        
+
+Checking faceZone topology for multiply connected surfaces...
+    No faceZones found.
+
+Checking basic cellZone addressing...
+    No cellZones found.
+
+Checking geometry...
+    Overall domain bounding box (0 0 -0.0010904846841334002) (1 0.024976205539546405 0.0010904846841334002)
+    Mesh has 2 geometric (non-empty/wedge) directions (1 1 0)
+    Mesh has 3 solution (non-empty) directions (1 1 1)
+    Wedge wedgeLow with angle 2.4999999999987863 degrees
+    Wedge wedgeHigh with angle 2.4999999999987863 degrees
+    All edges aligned with or perpendicular to non-empty directions.
+    Boundary openness (3.2431350039984067e-20 -2.0139868374830124e-17 -5.1682599423718658e-16) OK.
+    Max cell openness = 1.085235075809284e-16 OK.
+    Max aspect ratio = 1.248810276977333 OK.
+    Minimum face area = 2.1809693682667772e-05. Maximum face area = 0.00025000000000000261.  Face area magnitudes OK.
+    Min volume = 2.7236169608642838e-07. Max volume = 2.7236169608643452e-07.  Total volume = 2.7236169608643145e-05.  Cell volumes OK.
+    Mesh non-orthogonality Max: 0 average: 0
+    Non-orthogonality check OK.
+    Face pyramids OK.
+    Max skewness = 0.33079646539449747 OK.
+    Coupled point location match (average 0) OK.
+    Face tets OK.
+    Min/max edge length = 0.0021809693682667995 0.02499999999999996 OK.
+    All angles in faces OK.
+    Face flatness (1 = flat, 0 = butterfly) : min = 0.99999999999999978  average = 1
+    All face flatness OK.
+    Cell determinant (wellposedness) : minimum: 0 average: 0
+ ***Cells with small determinant (< 0.001) found, number of cells: 100
+  <<Writing 100 under-determined cells to set underdeterminedCells
+    Concave cell check OK.
+    Face interpolation weight : minimum: 0.4999999999999834 average: 0.4999999999999945
+    Face interpolation weight check OK.
+    Face volume ratio : minimum: 0.99999999999997746 average: 0.99999999999999323
+    Face volume ratio check OK.
+
+Failed 1 mesh checks.
+
+End
+

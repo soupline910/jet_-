@@ -1,0 +1,241 @@
+{
+  "campaign_id": "C6-20261023-initial",
+  "frozen_at_utc": "2026-10-23T15:03:48.892137+00:00",
+  "baseline_commit": "4074f119b0a5ab248ac49bd7eab3a0234c9f9a41",
+  "scope": "existing designs, conditional evaluation, no physical operation",
+  "solver_cumulative_wall_limit_s": 7200,
+  "per_case_wall_limit_s": 1800,
+  "install_compile_mesh_each_limit_s": 1800,
+  "concurrent_heavy_jobs": 1,
+  "first_solver_pilot": {
+    "max_accepted_steps_or_coupling_windows": 200,
+    "max_wall_s": 180,
+    "limit": "whichever first"
+  },
+  "exact_reproduction_per_selected_failure": 1,
+  "targeted_one_change_variants_per_failure": 2,
+  "threads": {
+    "MPI_ranks_initial": 1,
+    "OMP": 1,
+    "BLAS": 1,
+    "cpu_quota": 4.0
+  },
+  "memory": {
+    "limit_bytes": 17179869184,
+    "total_ceiling_bytes": 12884901888.0,
+    "rule": "baseline actual memory.current + conservative incremental job peak <= min(0.75L,L-2GiB), no double counting"
+  },
+  "disk": {
+    "initial_free_bytes": 13595193344,
+    "reserve_bytes": 2147483648,
+    "output_limit_bytes": 8589934592,
+    "formula": "B=max(0,min(8GiB,F-R-D)); already-present archive/raw space is not subtracted again",
+    "future_install_restore_temporary_D": "assessed per job; output/checkpoints separately counted",
+    "two_checkpoint_peak_required": true
+  },
+  "coupling": {
+    "participants_concurrent_launch_within_one_job": true,
+    "job_elapsed_counted_once": true,
+    "synchronized_accepted_checkpoint_required": true,
+    "fluid_subcycling": false,
+    "failure_stops_all_participants": true
+  },
+  "jobs": [
+    {
+      "run_id": "C6_GEOMETRY_FRESH",
+      "kind": "geometry",
+      "wall_s": 31.86099908399774,
+      "returncode": 0,
+      "record": "Shared/C6_Verification/resource_pilot/jobs/C6_GEOMETRY_FRESH.json"
+    },
+    {
+      "run_id": "C6_T_LOW_ORDER_MATCHING",
+      "kind": "solver",
+      "wall_s": 25.295406591,
+      "record": "Turbojet/C6_Verification/logs/matching_execution.json",
+      "scope": "lightweight low-order solver replay, 49,152KiB peak RSS, completed before heavy execution"
+    },
+    {
+      "run_id": "C6_TUBE_UNIFORM50_MESH",
+      "kind": "mesh",
+      "wall_s": 0.4058923560005496,
+      "returncode": 0,
+      "record": "Shared/C6_Verification/resource_pilot/jobs/C6_TUBE_UNIFORM50_MESH.json"
+    },
+    {
+      "run_id": "C6_TUBE_WAVE50_MESH",
+      "kind": "mesh",
+      "wall_s": 0.40586860100302147,
+      "returncode": 0,
+      "record": "Shared/C6_Verification/resource_pilot/jobs/C6_TUBE_WAVE50_MESH.json"
+    },
+    {
+      "run_id": "C6_TUBE_WAVE100_MESH",
+      "kind": "mesh",
+      "wall_s": 0.40577907700208016,
+      "returncode": 0,
+      "record": "Shared/C6_Verification/resource_pilot/jobs/C6_TUBE_WAVE100_MESH.json"
+    },
+    {
+      "run_id": "C6_TUBE_UNIFORM50_SOLVER",
+      "kind": "solver",
+      "wall_s": 3.249453212003573,
+      "returncode": 0,
+      "record": "Shared/C6_Verification/resource_pilot/jobs/C6_TUBE_UNIFORM50_SOLVER.json"
+    },
+    {
+      "run_id": "C6_TUBE_WAVE50_SOLVER",
+      "kind": "solver",
+      "wall_s": 2.3610362649997114,
+      "returncode": 0,
+      "record": "Shared/C6_Verification/resource_pilot/jobs/C6_TUBE_WAVE50_SOLVER.json"
+    },
+    {
+      "run_id": "C6_TUBE_WAVE100_SOLVER",
+      "kind": "solver",
+      "wall_s": 3.155461442998785,
+      "returncode": 0,
+      "record": "Shared/C6_Verification/resource_pilot/jobs/C6_TUBE_WAVE100_SOLVER.json"
+    },
+    {
+      "run_id": "C6_T_NEGT_EXACT",
+      "kind": "solver",
+      "wall_s": 0.20320432799780974,
+      "returncode": 2,
+      "record": "Shared/C6_Verification/resource_pilot/jobs/C6_T_NEGT_EXACT.json"
+    },
+    {
+      "run_id": "C6_T_NEGT_EXACT_RUN1",
+      "kind": "solver",
+      "wall_s": 13.983345243999793,
+      "returncode": -6,
+      "record": "Shared/C6_Verification/resource_pilot/jobs/C6_T_NEGT_EXACT_RUN1.json"
+    },
+    {
+      "run_id": "C6_T_NEGT_DT_HALF",
+      "kind": "solver",
+      "wall_s": 35.52188453700364,
+      "returncode": -6,
+      "record": "Shared/C6_Verification/resource_pilot/jobs/C6_T_NEGT_DT_HALF.json"
+    },
+    {
+      "run_id": "C6_T_NEGT_OUTER4",
+      "kind": "solver",
+      "wall_s": 24.126065219999873,
+      "returncode": -6,
+      "record": "Shared/C6_Verification/resource_pilot/jobs/C6_T_NEGT_OUTER4.json"
+    },
+    {
+      "run_id": "C6_TUBE_WAVE200_MESH",
+      "kind": "mesh",
+      "wall_s": 0.4060536949982634,
+      "returncode": 0,
+      "record": "Shared/C6_Verification/resource_pilot/jobs/C6_TUBE_WAVE200_MESH.json"
+    },
+    {
+      "run_id": "C6_STRUCT_THERMAL_COUPONS",
+      "kind": "solver",
+      "wall_s": 0.2032312669980456,
+      "returncode": 1,
+      "record": "Shared/C6_Verification/resource_pilot/jobs/C6_STRUCT_THERMAL_COUPONS.json"
+    },
+    {
+      "run_id": "C6_LEGACY_DOUBLE_UNIT_READBACK",
+      "kind": "geometry",
+      "wall_s": 3.5495086100054323,
+      "returncode": 0,
+      "record": "Shared/C6_Verification/resource_pilot/jobs/C6_LEGACY_DOUBLE_UNIT_READBACK.json"
+    },
+    {
+      "run_id": "C6_STRUCT_THERMAL_LOADER_FIX",
+      "kind": "solver",
+      "wall_s": 0.4058583650039509,
+      "returncode": 1,
+      "record": "Shared/C6_Verification/resource_pilot/jobs/C6_STRUCT_THERMAL_LOADER_FIX.json"
+    },
+    {
+      "run_id": "C6_TUBE_WAVE200_SOLVER",
+      "kind": "solver",
+      "wall_s": 5.136102297001344,
+      "returncode": 0,
+      "record": "Shared/C6_Verification/resource_pilot/jobs/C6_TUBE_WAVE200_SOLVER.json"
+    },
+    {
+      "run_id": "C6_TUBE_WAVE100_HALF_DT",
+      "kind": "solver",
+      "wall_s": 6.063592581995181,
+      "returncode": 0,
+      "record": "Shared/C6_Verification/resource_pilot/jobs/C6_TUBE_WAVE100_HALF_DT.json"
+    },
+    {
+      "run_id": "C6_TUBE_RESTART_SEGMENT1",
+      "kind": "solver",
+      "wall_s": 1.8418379459981224,
+      "returncode": 0,
+      "record": "Shared/C6_Verification/resource_pilot/jobs/C6_TUBE_RESTART_SEGMENT1.json"
+    },
+    {
+      "run_id": "C6_STRUCT_THERMAL_SYNTAX_FIX",
+      "kind": "solver",
+      "wall_s": 1.2185023659985745,
+      "returncode": 0,
+      "record": "Shared/C6_Verification/resource_pilot/jobs/C6_STRUCT_THERMAL_SYNTAX_FIX.json"
+    },
+    {
+      "run_id": "C6_TUBE_RESTART_SEGMENT2",
+      "kind": "solver",
+      "wall_s": 1.8381656230048975,
+      "returncode": 0,
+      "record": "Shared/C6_Verification/resource_pilot/jobs/C6_TUBE_RESTART_SEGMENT2.json"
+    },
+    {
+      "run_id": "C6_VL_EXACT_COARSE",
+      "kind": "solver",
+      "wall_s": 164.1065126780013,
+      "returncode": 0,
+      "record": "Shared/C6_Verification/resource_pilot/jobs/C6_VL_EXACT_COARSE.json"
+    },
+    {
+      "run_id": "C6_VALVELESS_LOW_ORDER_REPLAY",
+      "kind": "solver",
+      "wall_s": 20.914630216997466,
+      "record": "Valveless/C6_Verification/postprocess/execution_manifest.json",
+      "scope": "low-order system plus thermal/scalar and streaming savedraw replay; aggregatecost conservatively included"
+    },
+    {
+      "run_id": "C6_VALVED_LOW_ORDER_REPLAY",
+      "kind": "solver",
+      "wall_s": 16.35547827499977,
+      "record": "Valved/C6_Verification/postprocess/execution_manifest.json",
+      "scope": "low-order system plus thermal/scalar and streaming savedraw replay; aggregatecost conservatively included"
+    },
+    {
+      "run_id": "C6_TURBO_FLUID_ALL_BVH",
+      "kind": "geometry",
+      "wall_s": 3.610784001997672,
+      "returncode": 0,
+      "record": "Shared/C6_Verification/resource_pilot/jobs/C6_TURBO_FLUID_ALL_BVH.json"
+    },
+    {
+      "run_id": "C6_V_EXACT_COARSE",
+      "kind": "solver",
+      "wall_s": 128.56586836499628,
+      "returncode": 0,
+      "record": "Shared/C6_Verification/resource_pilot/jobs/C6_V_EXACT_COARSE.json"
+    },
+    {
+      "run_id": "C6_PULSE_REGION_SAMPLING",
+      "kind": "geometry",
+      "wall_s": 24.05856672099617,
+      "returncode": 0,
+      "record": "Shared/C6_Verification/resource_pilot/jobs/C6_PULSE_REGION_SAMPLING.json"
+    },
+    {
+      "run_id": "C6_VL_DT_HALF",
+      "kind": "solver",
+      "wall_s": 323.9068061959988,
+      "returncode": 0,
+      "record": "Shared/C6_Verification/resource_pilot/jobs/C6_VL_DT_HALF.json"
+    }
+  ]
+}

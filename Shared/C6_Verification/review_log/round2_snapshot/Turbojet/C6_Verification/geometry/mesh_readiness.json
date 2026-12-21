@@ -1,0 +1,204 @@
+{
+  "engine": "Turbojet",
+  "actual_candidate_geometry_audit": {
+    "execution": "COMPLETED",
+    "numerical": "INSUFFICIENT",
+    "model_applicability": "CONDITIONAL",
+    "experimental_validation": "NOT_AVAILABLE",
+    "PASS_scope_if_any": "Candidate exported oriented-triangle correspondence and readback incidence only; not physical solids/engine readiness"
+  },
+  "actual_3D_CFD_mesh": {
+    "execution": "TOOL_BLOCKED",
+    "numerical": "NOT_ASSESSED",
+    "model_applicability": "UNDETERMINED",
+    "experimental_validation": "NOT_AVAILABLE",
+    "tool_blocker": "Unready production-tool/geometry-to-mesh pipeline for these actual CAD domains; this does not mean all mesh tools are absent.",
+    "input_geometry_missing": false,
+    "resource_admission_denied": false,
+    "prerequisite_verification_missing": [
+      "Source coordinate-degenerate/intersecting surface diagnosis and hardware-preserving reconstruction eligibility",
+      "Exact complete gas-metal boundary/complement classification beyond bounded samples",
+      "Verified per-face wall/opening/interface and material assignment",
+      "Prepared actual-domain mesh/deck pipeline and native quality readback"
+    ],
+    "blockers": [
+      "Original fluid/metal coordinate-degenerate triangles, nonmanifold coordinate incidence and classified crossings must be diagnosed without healing away features",
+      "Independent complete fluid-metal complement/overlap/pocket/leak verification not performed; input geometry is supplied",
+      "Complete source-face boundary/material partition not yet computed and verified; target-domain BC mapping not prepared",
+      "Native mesher/checkMesh execution for these specific actual CAD domains not performed; no actual target mesh/startup pilot",
+      "No positive-cell/skewness/nonorthogonality/layer/y+ readback exists for these actual domains"
+    ]
+  },
+  "actual_native_FE": {
+    "execution": "MISSING_INPUT",
+    "numerical": "NOT_ASSESSED",
+    "model_applicability": "UNDETERMINED",
+    "experimental_validation": "NOT_AVAILABLE"
+  },
+  "self_intersection_audit": {
+    "execution": "COMPLETED",
+    "numerical": "NOT_ASSESSED",
+    "evidence": "intersection_classification.json",
+    "evidence_sha256": "c929b99a727ee1940e8817440bb821a08251d1645dd1996412d3cff1e1d22a70",
+    "scope": "Turbojet local candidate coverage: 6 files, 184 mesh objects; 469/469 nonadjacent BVH candidate pairs classified, 0 unstored. Local fluid files: turbojet::minimal_change::static::fluid: 154/154 pairs; turbojet::performance_candidate::static::fluid: 145/145 pairs. Retained original coverage is separate: 1 file(s), 1/1 pairs classified, 0 unstored. Contact/precision ambiguities remain unclassified; no comprehensive solid-overlap PASS.",
+    "candidate_coverage": [
+      {
+        "id": "turbojet::minimal_change::static::physical",
+        "source_scope": "C5_P5_candidate",
+        "role": "physical",
+        "fresh_evidence": "Turbojet/C6_Verification/geometry/fresh_blend/minimal_change_physical_full360/fresh_blend.json",
+        "fresh_evidence_sha256": "6605d8a3e54f824fb181018d998a6d87455e8723818274dbba04e77f93034b71",
+        "audited_mesh_objects": 43,
+        "BVH_candidate_pairs": 53,
+        "classified_pairs": 53,
+        "unstored_pairs": 0,
+        "classification_counts": {
+          "proper_noncoplanar_crossing": 25,
+          "edge_touch_or_tolerance_unclassified": 20,
+          "shared_geometric_vertex_candidate_unclassified": 8
+        }
+      },
+      {
+        "id": "turbojet::minimal_change::static::cutaway",
+        "source_scope": "C5_P5_candidate",
+        "role": "cutaway",
+        "fresh_evidence": "Turbojet/C6_Verification/geometry/fresh_blend/minimal_change_presentation_cutaway/fresh_blend.json",
+        "fresh_evidence_sha256": "e0c26e0b7b0dcd2e96ba5f55d791885153c33cd8d92cac7716e1a5e7e80cbb22",
+        "audited_mesh_objects": 38,
+        "BVH_candidate_pairs": 24,
+        "classified_pairs": 24,
+        "unstored_pairs": 0,
+        "classification_counts": {
+          "proper_noncoplanar_crossing": 13,
+          "edge_touch_or_tolerance_unclassified": 11
+        }
+      },
+      {
+        "id": "turbojet::minimal_change::static::fluid",
+        "source_scope": "C5_P5_candidate",
+        "role": "fluid",
+        "fresh_evidence": "Turbojet/C6_Verification/geometry/fresh_blend/minimal_change_fluid_full_annulus_all_bvh_pairs/fresh_blend.json",
+        "fresh_evidence_sha256": "3429725d92fa6b41dabe6ae882928363d418c15a8fc474aa87f1f8d4c8faa1f1",
+        "audited_mesh_objects": 2,
+        "BVH_candidate_pairs": 154,
+        "classified_pairs": 154,
+        "unstored_pairs": 0,
+        "classification_counts": {
+          "edge_touch_or_tolerance_unclassified": 144,
+          "proper_noncoplanar_crossing": 9,
+          "shared_geometric_vertex_candidate_unclassified": 1
+        }
+      },
+      {
+        "id": "turbojet::performance_candidate::static::physical",
+        "source_scope": "C5_P5_candidate",
+        "role": "physical",
+        "fresh_evidence": "Turbojet/C6_Verification/geometry/fresh_blend/performance_candidate_physical_full360/fresh_blend.json",
+        "fresh_evidence_sha256": "4321d53bd29e3c14b03cbc7e3d291039f8960b2b066508cdccce9afe828fa9ee",
+        "audited_mesh_objects": 54,
+        "BVH_candidate_pairs": 61,
+        "classified_pairs": 61,
+        "unstored_pairs": 0,
+        "classification_counts": {
+          "proper_noncoplanar_crossing": 48,
+          "edge_touch_or_tolerance_unclassified": 13
+        }
+      },
+      {
+        "id": "turbojet::performance_candidate::static::cutaway",
+        "source_scope": "C5_P5_candidate",
+        "role": "cutaway",
+        "fresh_evidence": "Turbojet/C6_Verification/geometry/fresh_blend/performance_candidate_presentation_cutaway/fresh_blend.json",
+        "fresh_evidence_sha256": "56d8d8445d5473b93ce821e11a89b439da221c7d64e5f6069d247ecdba1d05c4",
+        "audited_mesh_objects": 46,
+        "BVH_candidate_pairs": 32,
+        "classified_pairs": 32,
+        "unstored_pairs": 0,
+        "classification_counts": {
+          "proper_noncoplanar_crossing": 24,
+          "edge_touch_or_tolerance_unclassified": 7,
+          "shared_geometric_vertex_candidate_unclassified": 1
+        }
+      },
+      {
+        "id": "turbojet::performance_candidate::static::fluid",
+        "source_scope": "C5_P5_candidate",
+        "role": "fluid",
+        "fresh_evidence": "Turbojet/C6_Verification/geometry/fresh_blend/performance_candidate_fluid_full_annulus_all_bvh_pairs/fresh_blend.json",
+        "fresh_evidence_sha256": "cf74404e33625903e15da870d6cd235981d1e4c36024a6801462025a0b9b4054",
+        "audited_mesh_objects": 1,
+        "BVH_candidate_pairs": 145,
+        "classified_pairs": 145,
+        "unstored_pairs": 0,
+        "classification_counts": {
+          "edge_touch_or_tolerance_unclassified": 139,
+          "proper_noncoplanar_crossing": 4,
+          "shared_geometric_vertex_candidate_unclassified": 2
+        }
+      }
+    ],
+    "retained_original_coverage": [
+      {
+        "id": "turbojet::legacy_saved_display",
+        "source_scope": "retained_original",
+        "role": "legacy_display_only",
+        "fresh_evidence": "Turbojet/C6_Verification/geometry/fresh_blend/legacy_saved_display_double_unit_scale/fresh_blend.json",
+        "fresh_evidence_sha256": "e8be89e3f151a2f2d2227a76bc79e1e28084dfcc41db6e78f8222b8fd1c46ad5",
+        "audited_mesh_objects": 65,
+        "BVH_candidate_pairs": 1,
+        "classified_pairs": 1,
+        "unstored_pairs": 0,
+        "classification_counts": {
+          "proper_noncoplanar_crossing": 1
+        }
+      }
+    ],
+    "limits": {
+      "BVH_epsilon_m": 0.0,
+      "classification_distance_epsilon_m": 1e-10,
+      "classification_area_floor_m2": 1e-20,
+      "source_vertex_adjacent_pairs_excluded": true,
+      "inter_object_solid_overlap_in_this_audit": false,
+      "scope_note": "Per-object broadphase plus stored triangle-pair classification. Shared geometric vertices, edge/tolerance contacts and solid penetration volumes are not resolved by this audit; zero candidates is not a physical geometry PASS."
+    }
+  },
+  "complete_gas_metal_partition": {
+    "execution": "COMPLETED",
+    "numerical": "INSUFFICIENT",
+    "model_applicability": "CONDITIONAL",
+    "experimental_validation": "NOT_AVAILABLE",
+    "assessment_scope": "Bounded supplied-geometry and region/partition audit; execution completion is not a complete partition proof.",
+    "input_geometry_missing": false,
+    "global_partition_proof_established": false,
+    "resource_admission_denied": false,
+    "reason": "Bounded audit completed and its findings/coverage recorded. Full volumetric/complement and all-face semantic partition proof remains unestablished; no resource-cap exhaustion or admission denial is claimed.",
+    "prerequisite_verification_missing": [
+      "Exact complete gas-metal complement/overlap/pocket/leak verification",
+      "Resolution of ambiguous containment/contact samples",
+      "Complete per-face semantic boundary/material partition"
+    ],
+    "bounded_sampling_evidence": []
+  },
+  "completed_fluid_domain_audit": {
+    "execution": "COMPLETED",
+    "numerical": "INSUFFICIENT",
+    "model_applicability": "CONDITIONAL",
+    "experimental_validation": "NOT_AVAILABLE",
+    "input_geometry_missing": false,
+    "bounded_region_sampling": [],
+    "remaining_work": "Exact complete volume/complement/solid-overlap, unresolved contact intent, source-face semantic partition and actual target mesh quality are unfinished verification, separate from absent hardware material/load inputs."
+  },
+  "minimum_gap_audit": {
+    "execution": "COMPLETED",
+    "numerical": "NOT_ASSESSED",
+    "evidence": "feature_gap_checks.json",
+    "scope": "Targeted plane/feature measurements; global surface minimum/contact remains unassessed"
+  },
+  "thermal_coupons": "Turbojet/C6_Verification/geometry/structure/coupon_manifest.json (separate synthetic verification; no actual engine FE claim)",
+  "eligible_next_steps": [
+    "Diagnose source coordinate degeneracies and classifier findings; create any reconstruction as separate hash/version with all features preserved",
+    "Independent gas-solid complement, opening/deadleg connectivity and per-face patch/material assignment",
+    "Resource-admitted tiny actual mesh and quality readback before solver startup/refinement"
+  ],
+  "all_source_files_preserved": true
+}

@@ -1,0 +1,18 @@
+{
+  "schema": "C6-independent-source-energy-addendum-v1",
+  "frozen_before_source_matched_calculation": true,
+  "parent_contract": "CHECK_CONTRACTS.json; unmodified",
+  "source": "Shared/C6_Verification/sources/OpenFOAM_v1912/applications/solvers/compressible/rhoPimpleFoam/EEqn.H",
+  "observed_equation": "ddt(rho,h)+div(phi,h)+ddt(rho,K)+div(phi,K)-dpdt-laplacian(alphaEff,h)=fvOptions(rho,h)",
+  "branch": "Frozen thermophysicalProperties declares sensibleEnthalpy, hConst ideal gas, Hf=0; no moving boundary or installed source term in these fixed cases",
+  "derivation": "rho*h-p=rho*e, so the stationary integrated h-equation gives storage rho*(e+K) and outward phi*(h+K)-alphaEff*grad(h). The source has no explicit viscous-traction boundary work. Do not insert it into the source-matched ledger.",
+  "source_matched_E_residual_J": "E(tf)-E(t0)+integral(FH+Fq)dt",
+  "source_matched_G_residual_J": "G(tf)-G(t0)+integral(FG+Fq)dt",
+  "denominator_conventional_J": "same gross absolute enthalpy throughput as CHECK_CONTRACTS.json",
+  "denominator_acoustic_J": "same initial positive quadratic A0 as CHECK_CONTRACTS.json",
+  "thresholds": {"conventional": 0.01, "acoustic_scale": 0.01},
+  "historic": "Retain historical ledger including declared mouth normal-viscous-work approximation and its FAIL; source-matched calculation is a separately labelled diagnostic/version, not a retroactive historical gate replacement",
+  "sampling_limit": "Independently reconstructed saved 50us endpoint fluxes do not equal actual solver implicit face-interpolated or substep fluxes; this is source-matched endpoint reconstruction, not exact discrete EEqn residual",
+  "inputs": "Existing independent raw_field_replay output *_history.csv with SHA256; producer history is not used",
+  "experimental_validation": "NOT_AVAILABLE"
+}

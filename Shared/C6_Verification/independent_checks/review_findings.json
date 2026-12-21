@@ -1,0 +1,86 @@
+{
+  "schema": "C6-independent-review-findings-v1",
+  "scope": "Independent raw, source-form and resource review; these findings do not replace the separately requested Astra-high final review",
+  "findings": [
+    {
+      "id": "IVV-R01",
+      "severity": "MEDIUM",
+      "location": "Shared/C6_Verification/resource_pilot/jobs/C6_TUBE_UNIFORM50_SOLVER.json:last_logged_time",
+      "evidence": "Preserved record says0.000388; complete native log ends0.0004 and has200 completed markers. Own native parser reads201 times ending0.0004.",
+      "impact": "Polling metadata could understate final physical time; no effect on verified saved-field QOIs.",
+      "recommended_fix": "Reparse complete log at exit and preserve earlier record with a correction receipt.",
+      "disposition": "CORRECTED_WITH_PRESERVED_RECEIPT",
+      "resolution": "Current supervisor reparses final log; resource_pilot/metadata_corrections.json preserves old record/hash and corrected time. Independent audit confirms both."
+    },
+    {
+      "id": "IVV-R02",
+      "severity": "MEDIUM",
+      "location": "Shared/C6_Verification/tools/run_job.py:live output and primitive-state monitoring",
+      "evidence": "Initial supervisor checked disk reserve but not live per-job/campaign output growth or saved primitive positivity/progress. Current code adds output-budget checks, NaN/Inf log detection, completed-looking positive p/rho/T checks and completed-step stalls.",
+      "impact": "Initial code did not exercise every stop condition required for expanded campaigns.",
+      "recommended_fix": "Add bounded monitoring and state exactly which paths are inspected versus exercised.",
+      "disposition": "MITIGATED_FOR_FUTURE_RUNS",
+      "resolution": "New controls inspected; available actual records stay within measured resource gates. Fault-injection coverage of every termination path remains unclaimed."
+    },
+    {
+      "id": "IVV-R03",
+      "severity": "LOW",
+      "location": "Shared/C6_Verification/resource_pilot/jobs:supervisor/probe/field-monitor provenance",
+      "evidence": "Earlier records lack executed supervisor/probe hashes and --foam-case monitor configuration. Current supervisor captures those values for subsequent jobs.",
+      "impact": "Later code inspection cannot retroactively establish the exact instrumentation version used by earlier jobs.",
+      "recommended_fix": "Capture hashes/configuration before future launches and preserve the earlier provenance limitation.",
+      "disposition": "LIMITATION_PRESERVED",
+      "resolution": "New jobs capture supervisor/probe hashes and field-monitor scope. No retroactive exact-code provenance claim is made for prior jobs."
+    },
+    {
+      "id": "IVV-R04",
+      "severity": "HIGH",
+      "location": "Valveless/C6_Verification/independent_checks:source_h_storage.json and native source-h assessments",
+      "evidence": "Installed raw p/(rho*T) differs from nominal287.05 at approximately1e-12 relative. Substituting nominal cv/R into h-equation storage creates a measurable artifact at1Pa acoustic energy scale.",
+      "impact": "A nominal-EOS storage residual is not exact source h-storage, even if ordinary total enthalpy arithmetic agrees. Half-dt nominal-R native diagnostic FAIL differs from direct-h PASS.",
+      "recommended_fix": "Use literal Cp and G_h=integral[ Cp*rho*(T-T0)-(p-p0)+rho*K ]V, preserve prior diagnostics and unchanged thresholds.",
+      "disposition": "METHOD_CORRECTED_ORIGINAL_RESULTS_PRESERVED",
+      "resolution": "SOURCE_H_STORAGE_ADDENDUM.json frozen before independent direct-h calculations. All8 historical pulse source-h results still FAIL; native source-h energy values use the same1% criterion. Initial missing rho is explicitly nominal-R-derived; full nonlinear-stage residual remains unclaimed."
+    },
+    {
+      "id": "IVV-R05",
+      "severity": "HIGH",
+      "location": "Valveless/C6_Verification/independent_checks/restart_replay.json",
+      "evidence": "Continuous200 versus restarted100+100 violates frozen p/T/U/rho/phi equivalence criteria. Actual checkpoint has p_0/rho_0/U_0/phi_0 but no T_0/h_0. Final G_h difference criterion alone passes.",
+      "impact": "This fixture does not support long checkpoint continuation, actual-engine restart or coupled rollback/restart claims.",
+      "recommended_fix": "Block continuation claim; preserve failure and inspect required thermal oldTime reconstruction before any separately versioned future retry within the campaign budget.",
+      "disposition": "CLAIM_BLOCKED",
+      "resolution": "Strict field FAIL retained. Missing old thermal state is a sufficiency gap and a cause hypothesis, not asserted as a proven sole cause. No repair or stronger restart claim was adopted."
+    },
+    {
+      "id": "IVV-R06",
+      "severity": "MEDIUM",
+      "location": "Native source-h energy refinement and original pulse GCI eligibility",
+      "evidence": "Original pulse acoustic-scale conservation fails across all spatial/time levels. Native source-h energy residual rises0.2454/0.3466/0.6503% across n50/100/200 while pressure/velocity analytic error declines; half-dt changes source-h residual separately.",
+      "impact": "Three grids alone do not prove asymptotic eligibility for every QOI; energy residual trend must not be promoted to an energy GCI result.",
+      "recommended_fix": "Keep spatial, temporal, iterative and conservation assessments separate; use actual axial h and withhold unsupported GCI claims.",
+      "disposition": "UNSUPPORTED_CLAIM_WITHHELD",
+      "resolution": "No energy GCI/engine convergence claim is made. Analytic fixed-tube waveform comparisons are reported within their finite window."
+    },
+    {
+      "id": "IVV-R07",
+      "severity": "LOW",
+      "location": "Shared/C6_Verification/independent_checks/new_case_replay.py:aggregate required gates",
+      "evidence": "Historical acoustic1% gate was calculated and stored but omitted from the adapter relevant-list aggregate, which included direct-h acoustic1%. All observed dt_half and Valveless outer8 historical/direct-h statuses agree.",
+      "impact": "No observed status reversal; a future disagreement could otherwise omit the frozen historical gate.",
+      "recommended_fix": "Require both historical and source-h gates; independently reaggregate all existing saved gate strings, preserve old code/results.",
+      "disposition": "CORRECTED_NO_OBSERVED_STATUS_CHANGE",
+      "resolution": "Current adapter and summary require both acoustic gates. Three prior case JSON files remain intact with old checker SHA resolving to code_history/new_case_replay_before_historical_gate_aggregation.py. Strict ideal initialization FAIL remains separately explicit."
+    },
+    {
+      "id": "IVV-R08",
+      "severity": "LOW",
+      "location": "Shared/C6_Verification/tools/run_job.py:nonfinite log detection",
+      "evidence": "Prior supervisor checked only each polling chunk new, so split tokens or final fast-exit output could be missed. Parent preserved prior supervisor7b5631da... and changed live scan to reconstructed completed lines plus final full log scan.",
+      "impact": "Control-path coverage gap; independently parsed saved native/pulse fields remain finite and positive. No observed numerical status reversal.",
+      "recommended_fix": "Keep full final scan and completed-line carry; independently full-text scan every completed log, retain unexercised fault-injection limit.",
+      "disposition": "CORRECTED_FOR_FINAL_JOB_OLD_SOURCE_PRESERVED",
+      "resolution": "Final Valved outer8 captured new supervisor SHA3d5fd448...; independent resource audit scans complete saved logs without polling-boundary dependence. Other untouched old code provenance limitations remain explicit."
+    }
+  ]
+}

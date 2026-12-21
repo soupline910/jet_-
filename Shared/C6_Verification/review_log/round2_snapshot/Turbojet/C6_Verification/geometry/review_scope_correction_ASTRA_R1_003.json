@@ -1,0 +1,138 @@
+{
+  "review_item": "ASTRA-R1-003",
+  "severity": "LOW",
+  "review_evidence": "Shared/C6_Verification/review_log/astra_round1.json",
+  "reason": "Shared report generator copied Turbojet-only BVH counts into Pulse scope text. Regenerate scope and structured coverage from each engine's own fresh readbacks and pair classification.",
+  "before": [
+    {
+      "path": "Turbojet/C6_Verification/geometry/mesh_readiness.json",
+      "sha256": "0b3580cd2409fcbb2a1c62bd95377b336249c0ab73c4a647d308ea98f1dedeed",
+      "self_intersection_audit": {
+        "execution": "COMPLETED",
+        "numerical": "NOT_ASSESSED",
+        "evidence": "intersection_classification.json",
+        "scope": "All154/145 Turbo fluid BVH pairs classified after separate complete-pair readback; contact ambiguities retained. Other saved candidates also classified. No comprehensive solid-overlap PASS"
+      }
+    },
+    {
+      "path": "Turbojet/C6_Verification/geometry/intersection_classification.json",
+      "sha256": "c929b99a727ee1940e8817440bb821a08251d1645dd1996412d3cff1e1d22a70"
+    },
+    {
+      "path": "Turbojet/C6_Verification/geometry/ARTIFACTS.sha256",
+      "sha256": "2ae8abc6c16f8e2a455c1cc941717b45e27861f2724ce7d27940ff21e7238636"
+    },
+    {
+      "path": "Valveless/C6_Verification/geometry/mesh_readiness.json",
+      "sha256": "e8e030c6c69f5643c0b20b66b28073372c6a5beed89a4b40cbf8e01f65b275f6",
+      "self_intersection_audit": {
+        "execution": "COMPLETED",
+        "numerical": "NOT_ASSESSED",
+        "evidence": "intersection_classification.json",
+        "scope": "All154/145 Turbo fluid BVH pairs classified after separate complete-pair readback; contact ambiguities retained. Other saved candidates also classified. No comprehensive solid-overlap PASS"
+      }
+    },
+    {
+      "path": "Valveless/C6_Verification/geometry/intersection_classification.json",
+      "sha256": "24272e7743cbe3be420febabad2fd9a5438edd61d4326b01d65c8bf782c3cf7e"
+    },
+    {
+      "path": "Valveless/C6_Verification/geometry/ARTIFACTS.sha256",
+      "sha256": "9773c5917110206fffc14db386d3f67940c97acf74ca1673597e0f7d67f0958d"
+    },
+    {
+      "path": "Valved/C6_Verification/geometry/mesh_readiness.json",
+      "sha256": "e9c4fecd561a3e0eb336d68b0aacd057d2610d5411a8b3c1323b1dc1c1a9999a",
+      "self_intersection_audit": {
+        "execution": "COMPLETED",
+        "numerical": "NOT_ASSESSED",
+        "evidence": "intersection_classification.json",
+        "scope": "All154/145 Turbo fluid BVH pairs classified after separate complete-pair readback; contact ambiguities retained. Other saved candidates also classified. No comprehensive solid-overlap PASS"
+      }
+    },
+    {
+      "path": "Valved/C6_Verification/geometry/intersection_classification.json",
+      "sha256": "1d991e3615b9988151420ad84e5048875adb755476d7d42eb94023cc7905e60e"
+    },
+    {
+      "path": "Valved/C6_Verification/geometry/ARTIFACTS.sha256",
+      "sha256": "3181b7b642cb42f64124be10690eb40dbe9b8f10c22dbb1875589dc8c17034a4"
+    },
+    {
+      "path": "Turbojet/C6_Verification/geometry/build_geometry_reports.py",
+      "sha256": "c51784bc0a8bf2fb6c1f2b00e6bcdc5a4518ec6293a3cb8090854a07a4cfa89f"
+    }
+  ],
+  "original_physical_geometry_changed": false,
+  "numerical_geometry_findings_changed": false,
+  "prior_review_record": "Turbojet/C6_Verification/geometry/review_status_correction.json",
+  "prior_record_is_historical": true,
+  "changes_pending": false,
+  "changes": [
+    {
+      "scope": "All three engines /self_intersection_audit",
+      "change": "Generate engine-local scope from inventory, hash-linked fresh readback and classification totals; separate candidate versus retained-original coverage and record per-file classification counts and audit limits.",
+      "status_fields_changed": false
+    },
+    {
+      "scope": "Pulse local scopes",
+      "change": "Remove copied Turbojet154/145 pair count. Valveless current candidates have zero BVH candidate pairs; Valved lifted-fluid candidates have24 pairs each,48 total."
+    },
+    {
+      "scope": "Turbojet local scope",
+      "change": "Preserve own fluid154/145 pair counts, include actual total469 candidate pairs and keep retained original1 pair separate."
+    }
+  ],
+  "after": [
+    {
+      "path": "Turbojet/C6_Verification/geometry/mesh_readiness.json",
+      "sha256": "6203c1dddace6a7b69a2ad0d71b38ffc49e326a66457832014157bb9c1e4d4d9",
+      "self_intersection_scope": "Turbojet local candidate coverage: 6 files, 184 mesh objects; 469/469 nonadjacent BVH candidate pairs classified, 0 unstored. Local fluid files: turbojet::minimal_change::static::fluid: 154/154 pairs; turbojet::performance_candidate::static::fluid: 145/145 pairs. Retained original coverage is separate: 1 file(s), 1/1 pairs classified, 0 unstored. Contact/precision ambiguities remain unclassified; no comprehensive solid-overlap PASS."
+    },
+    {
+      "path": "Valveless/C6_Verification/geometry/mesh_readiness.json",
+      "sha256": "fdddd8c0d4b5deda8010a4ea17505ccb7b346b2e66bf03fc38d93a5716f0749e",
+      "self_intersection_scope": "Valveless local candidate coverage: 6 files, 10 mesh objects; 0/0 nonadjacent BVH candidate pairs classified, 0 unstored. Local fluid files: valveless::minimum_change::open::fluid: 0/0 pairs; valveless::acoustic_layout::open::fluid: 0/0 pairs. Retained original coverage is separate: 1 file(s), 0/0 pairs classified, 0 unstored. Contact/precision ambiguities remain unclassified; no comprehensive solid-overlap PASS."
+    },
+    {
+      "path": "Valved/C6_Verification/geometry/mesh_readiness.json",
+      "sha256": "a41eab5d35b271ed7e7b0d13294e5278de59c43ef8913946724f35024e6bfed8",
+      "self_intersection_scope": "Valved local candidate coverage: 12 files, 166 mesh objects; 48/48 nonadjacent BVH candidate pairs classified, 0 unstored. Local fluid files: valved::minimum_change::closed::fluid: 0/0 pairs; valved::minimum_change::lifted::fluid: 24/24 pairs; valved::acoustic_layout::closed::fluid: 0/0 pairs; valved::acoustic_layout::lifted::fluid: 24/24 pairs. Retained original coverage is separate: 1 file(s), 1/1 pairs classified, 0 unstored. Contact/precision ambiguities remain unclassified; no comprehensive solid-overlap PASS."
+    },
+    {
+      "path": "Turbojet/C6_Verification/geometry/build_geometry_reports.py",
+      "sha256": "257dc45e7b4e8bf6e69fd0f96157000ebba666353282225dff4b34bf913389e2"
+    }
+  ],
+  "engine_results": [
+    {
+      "engine": "Turbojet",
+      "candidate_files": 6,
+      "candidate_mesh_objects": 184,
+      "candidate_BVH_pairs": 469,
+      "candidate_classified_pairs": 469,
+      "candidate_unstored_pairs": 0,
+      "retained_original_BVH_pairs": 1
+    },
+    {
+      "engine": "Valveless",
+      "candidate_files": 6,
+      "candidate_mesh_objects": 10,
+      "candidate_BVH_pairs": 0,
+      "candidate_classified_pairs": 0,
+      "candidate_unstored_pairs": 0,
+      "retained_original_BVH_pairs": 0
+    },
+    {
+      "engine": "Valved",
+      "candidate_files": 12,
+      "candidate_mesh_objects": 166,
+      "candidate_BVH_pairs": 48,
+      "candidate_classified_pairs": 48,
+      "candidate_unstored_pairs": 0,
+      "retained_original_BVH_pairs": 1
+    }
+  ],
+  "classification_evidence_unchanged": true,
+  "artifact_hash_update": "ARTIFACTS.sha256 regenerated after this correction record; final hashes are reported to the root review snapshot to avoid self-reference. Earlier status correction record is retained as historical."
+}

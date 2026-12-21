@@ -1,0 +1,338 @@
+{
+  "recorded_at_utc": "2026-10-23T15:41:30.174969+00:00",
+  "baseline_commit": "4074f119b0a5ab248ac49bd7eab3a0234c9f9a41",
+  "native_versions": {
+    "blender": {
+      "command": [
+        "/usr/bin/blender",
+        "--version"
+      ],
+      "returncode": 0,
+      "stdout": "Blender 4.3.2\n",
+      "stderr": ""
+    },
+    "mpi": {
+      "command": [
+        "/usr/bin/mpirun",
+        "--version"
+      ],
+      "returncode": 0,
+      "stdout": "mpirun (Open MPI) 5.0.7\n\nReport bugs to https://www.open-mpi.org/community/help/\n",
+      "stderr": ""
+    },
+    "foam": {
+      "command": [
+        "bash",
+        "-c",
+        "source /workspace/work/turbojet_c3/02_cfd/tools/foam_env.sh\nrhoPimpleFoam -help"
+      ],
+      "returncode": 0,
+      "stdout": "\nUsage: rhoPimpleFoam [OPTIONS]\nOptions:\n  -case <dir>       Specify case directory to use (instead of the cwd)\n  -decomposeParDict <file>\n                    Use specified file for decomposePar dictionary\n  -dry-run          Check case set-up only using a single time step\n  -dry-run-write    Check case set-up and write only using a single time step\n  -parallel         Run in parallel\n  -postProcess      Execute functionObjects only\n  -doc              Display documentation in browser\n  -help             Display short help and exit\n  -help-full        Display full help and exit\n\nTransient solver for compressible turbulent flow.\nWith optional mesh motion and mesh topology changes.\n\nUsing: OpenFOAM- (1912) - visit www.openfoam.com\nBuild:  (patch=200626)\nArch:  LSB;label=32;scalar=64\n\n",
+      "stderr": ""
+    },
+    "ccx": {
+      "command": [
+        "/workspace/work/turbojet_c3/03_structure/tools/root/usr/bin/ccx",
+        "-v"
+      ],
+      "returncode": 201,
+      "stdout": "\nThis is Version 2.20\n\n",
+      "stderr": ""
+    }
+  },
+  "binary_identities": {
+    "foam_env": {
+      "path": "/workspace/work/turbojet_c3/02_cfd/tools/foam_env.sh",
+      "exists": true,
+      "sha256": "79d8dd5d649dd7c8f11fcda5d10d44231add587a21671cc3463a6424af07a207"
+    },
+    "rhoPimpleFoam": {
+      "path": "/workspace/work/turbojet_c3/02_cfd/tools/openfoam/usr/bin/rhoPimpleFoam",
+      "exists": true,
+      "sha256": "925288f3e89e39b06f66e401542c5985eea0a538e9f9d781f1ef09c39155c586",
+      "ldd": "\tlinux-vdso.so.1 (0x00007fc68490d000)\n\tlibfiniteVolume.so => not found\n\tlibfvOptions.so => not found\n\tlibmeshTools.so => not found\n\tlibcompressibleTransportModels.so => not found\n\tlibfluidThermophysicalModels.so => not found\n\tlibspecie.so => not found\n\tlibturbulenceModels.so => not found\n\tlibcompressibleTurbulenceModels.so => not found\n\tlibdynamicMesh.so => not found\n\tlibdynamicFvMesh.so => not found\n\tlibtopoChangerFvMesh.so => not found\n\tlibsampling.so => not found\n\tlibatmosphericModels.so => not found\n\tlibOpenFOAM.so => not found\n\tlibstdc++.so.6 => /lib/x86_64-linux-gnu/libstdc++.so.6 (0x00007fc68459e000)\n\tlibm.so.6 => /lib/x86_64-linux-gnu/libm.so.6 (0x00007fc6844ae000)\n\tlibgcc_s.so.1 => /lib/x86_64-linux-gnu/libgcc_s.so.1 (0x00007fc684481000)\n\tlibc.so.6 => /lib/x86_64-linux-gnu/libc.so.6 (0x00007fc68428d000)\n\t/lib64/ld-linux-x86-64.so.2 (0x00007fc68490f000)\n\tlibPstream.so => not found\n"
+    },
+    "ccx": {
+      "path": "/workspace/work/turbojet_c3/03_structure/tools/root/usr/bin/ccx",
+      "exists": true,
+      "sha256": "81c2328069d346262e6327941d598f9f5746a5a4d71eda378ea300f35ef4ed5f",
+      "ldd": "\tlinux-vdso.so.1 (0x00007fe31fb96000)\n\tlibspooles.so.2.2 => not found\n\tlibarpack.so.2 => /lib/x86_64-linux-gnu/libarpack.so.2 (0x00007fe31f54e000)\n\tliblapack.so.3 => /lib/x86_64-linux-gnu/liblapack.so.3 (0x00007fe31ee0c000)\n\tlibblas.so.3 => /lib/x86_64-linux-gnu/libblas.so.3 (0x00007fe31ed90000)\n\tlibgfortran.so.5 => /lib/x86_64-linux-gnu/libgfortran.so.5 (0x00007fe31ea8a000)\n\tlibm.so.6 => /lib/x86_64-linux-gnu/libm.so.6 (0x00007fe31e99a000)\n\tlibmvec.so.1 => /lib/x86_64-linux-gnu/libmvec.so.1 (0x00007fe31e8a1000)\n\tlibc.so.6 => /lib/x86_64-linux-gnu/libc.so.6 (0x00007fe31e6ad000)\n\tlibgcc_s.so.1 => /lib/x86_64-linux-gnu/libgcc_s.so.1 (0x00007fe31e680000)\n\t/lib64/ld-linux-x86-64.so.2 (0x00007fe31fb98000)\n"
+    },
+    "blender": {
+      "path": "/usr/bin/blender",
+      "exists": true,
+      "sha256": "0dfe9af0f3e67643ecf15327fa5e14e7315f61d1a81afdcafe76a71b1918e2b4"
+    }
+  },
+  "preferred_production_solver": {
+    "distribution": "OpenCFD",
+    "version_candidate": "v2512",
+    "execution": "TOOL_BLOCKED",
+    "observed": "Official SourceForge catalogue HEAD200; distribution download request failed with proxy403. No install/compile performed. This records the attempted route, not proof that every installation route is impossible.",
+    "evidence": "resource_probe/v2512_distribution_access.json"
+  },
+  "historical_solver": {
+    "distribution": "OpenCFD Debian",
+    "version": "1912 patch200626",
+    "scalar_bits": 64,
+    "label_bits": 32,
+    "scope": "Historical failure reproduction and isolated mathematical diagnostics only; not adopted as modern actual-3D production path",
+    "source_manifest": "sources/OpenFOAM_v1912/source_manifest.json",
+    "Debian_binary_build": "1912.200626-3+b1",
+    "execution_mode": "serial, OMP/BLAS1; systemMPI5.0.7 not tested for legacy linkedMPI ABI; no MPI speedup claim"
+  },
+  "structure_solver": {
+    "name": "CalculiX",
+    "version": "2.20",
+    "scope": "Standalone synthetic conduction/expansion only; no preCICEadapter verified"
+  },
+  "optional_tools": {
+    "preCICE": "NOT_INSTALLED_NOT_VERIFIED",
+    "Cantera": "NOT_INSTALLED; actualfuel/chemistry inputs missing",
+    "Gmsh": "NOT_INSTALLED; nativeblockMesh/simplecouponstructuredmeshes sufficientforperformedbranches",
+    "ParaView": "NOT_REQUIRED for current numericpostprocessing",
+    "SU2": "NOT_REQUIRED; no eligiblecrosscomparison"
+  },
+  "source_equation_use": "Precise legacyEEqn/backwardDdt/RR localtar extractedwithhashes; originaldistributionvsDebianbuildpatch equivalence is limited to code path/readback evidence, not assumed universally.",
+  "active_runtime_dependencies": {
+    "command": [
+      "bash",
+      "-c",
+      "source /workspace/work/turbojet_c3/02_cfd/tools/foam_env.sh\nldd /workspace/work/turbojet_c3/02_cfd/tools/openfoam/usr/bin/rhoPimpleFoam"
+    ],
+    "returncode": 0,
+    "stdout": "\tlinux-vdso.so.1 (0x00007f87e4349000)\n\tlibfiniteVolume.so => /workspace/work/turbojet_c3/02_cfd/tools/openfoam/usr/lib/libfiniteVolume.so (0x00007f87e185c000)\n\tlibfvOptions.so => /workspace/work/turbojet_c3/02_cfd/tools/openfoam/usr/lib/libfvOptions.so (0x00007f87e14fc000)\n\tlibmeshTools.so => /workspace/work/turbojet_c3/02_cfd/tools/openfoam/usr/lib/libmeshTools.so (0x00007f87e0dd2000)\n\tlibcompressibleTransportModels.so => /workspace/work/turbojet_c3/02_cfd/tools/openfoam/usr/lib/libcompressibleTransportModels.so (0x00007f87e0dca000)\n\tlibfluidThermophysicalModels.so => /workspace/work/turbojet_c3/02_cfd/tools/openfoam/usr/lib/libfluidThermophysicalModels.so (0x00007f87e0888000)\n\tlibspecie.so => /workspace/work/turbojet_c3/02_cfd/tools/openfoam/usr/lib/libspecie.so (0x00007f87e03d3000)\n\tlibturbulenceModels.so => /workspace/work/turbojet_c3/02_cfd/tools/openfoam/usr/lib/libturbulenceModels.so (0x00007f87e00f4000)\n\tlibcompressibleTurbulenceModels.so => /workspace/work/turbojet_c3/02_cfd/tools/openfoam/usr/lib/libcompressibleTurbulenceModels.so (0x00007f87dfd8d000)\n\tlibdynamicMesh.so => /workspace/work/turbojet_c3/02_cfd/tools/openfoam/usr/lib/libdynamicMesh.so (0x00007f87df769000)\n\tlibdynamicFvMesh.so => /workspace/work/turbojet_c3/02_cfd/tools/openfoam/usr/lib/libdynamicFvMesh.so (0x00007f87df65d000)\n\tlibtopoChangerFvMesh.so => /workspace/work/turbojet_c3/02_cfd/tools/openfoam/usr/lib/libtopoChangerFvMesh.so (0x00007f87df577000)\n\tlibsampling.so => /workspace/work/turbojet_c3/02_cfd/tools/openfoam/usr/lib/libsampling.so (0x00007f87defab000)\n\tlibatmosphericModels.so => /workspace/work/turbojet_c3/02_cfd/tools/openfoam/usr/lib/libatmosphericModels.so (0x00007f87dee12000)\n\tlibOpenFOAM.so => /workspace/work/turbojet_c3/02_cfd/tools/openfoam/usr/lib/libOpenFOAM.so (0x00007f87de218000)\n\tlibstdc++.so.6 => /lib/x86_64-linux-gnu/libstdc++.so.6 (0x00007f87ddf8d000)\n\tlibm.so.6 => /lib/x86_64-linux-gnu/libm.so.6 (0x00007f87dde9d000)\n\tlibgcc_s.so.1 => /lib/x86_64-linux-gnu/libgcc_s.so.1 (0x00007f87dde70000)\n\tlibc.so.6 => /lib/x86_64-linux-gnu/libc.so.6 (0x00007f87ddc7c000)\n\tlibPstream.so => /workspace/work/turbojet_c3/02_cfd/tools/openfoam/usr/lib/libPstream.so (0x00007f87ddc6b000)\n\tlibfileFormats.so => /workspace/work/turbojet_c3/02_cfd/tools/openfoam/usr/lib/libfileFormats.so (0x00007f87ddb18000)\n\tlibsurfMesh.so => /workspace/work/turbojet_c3/02_cfd/tools/openfoam/usr/lib/libsurfMesh.so (0x00007f87dd8cd000)\n\tlibsolidThermo.so => /workspace/work/turbojet_c3/02_cfd/tools/openfoam/usr/lib/libsolidThermo.so (0x00007f87dd76f000)\n\tlibincompressibleTurbulenceModels.so => /workspace/work/turbojet_c3/02_cfd/tools/openfoam/usr/lib/libincompressibleTurbulenceModels.so (0x00007f87dd417000)\n\tlibthermophysicalProperties.so => /workspace/work/turbojet_c3/02_cfd/tools/openfoam/usr/lib/libthermophysicalProperties.so (0x00007f87dd332000)\n\tlibradiationModels.so => /workspace/work/turbojet_c3/02_cfd/tools/openfoam/usr/lib/libradiationModels.so (0x00007f87dd0e3000)\n\tlibsolidSpecie.so => /workspace/work/turbojet_c3/02_cfd/tools/openfoam/usr/lib/libsolidSpecie.so (0x00007f87dd0ae000)\n\tlibextrudeModel.so => /workspace/work/turbojet_c3/02_cfd/tools/openfoam/usr/lib/libextrudeModel.so (0x00007f87dd082000)\n\tliblagrangian.so => /workspace/work/turbojet_c3/02_cfd/tools/openfoam/usr/lib/liblagrangian.so (0x00007f87dd02d000)\n\tlibincompressibleTransportModels.so => /workspace/work/turbojet_c3/02_cfd/tools/openfoam/usr/lib/libincompressibleTransportModels.so (0x00007f87dcf36000)\n\tlibz.so.1 => /lib/x86_64-linux-gnu/libz.so.1 (0x00007f87dcf14000)\n\t/lib64/ld-linux-x86-64.so.2 (0x00007f87e434b000)\n\tlibmpi.so.40 => /lib/x86_64-linux-gnu/libmpi.so.40 (0x00007f87dcb47000)\n\tlibreactionThermophysicalModels.so => /workspace/work/turbojet_c3/02_cfd/tools/openfoam/usr/lib/libreactionThermophysicalModels.so (0x00007f87dbe4c000)\n\tlibSLGThermo.so => /workspace/work/turbojet_c3/02_cfd/tools/openfoam/usr/lib/libSLGThermo.so (0x00007f87dbe42000)\n\tlibdistributed.so => /workspace/work/turbojet_c3/02_cfd/tools/openfoam/usr/lib/libdistributed.so (0x00007f87dbd9f000)\n\tlibtwoPhaseMixture.so => /workspace/work/turbojet_c3/02_cfd/tools/openfoam/usr/lib/libtwoPhaseMixture.so (0x00007f87dbd73000)\n\tlibpsm2.so.2 => /lib/x86_64-linux-gnu/libpsm2.so.2 (0x00007f87dbd0a000)\n\tlibfabric.so.1 => /lib/x86_64-linux-gnu/libfabric.so.1 (0x00007f87dbb43000)\n\tlibucp.so.0 => /lib/x86_64-linux-gnu/libucp.so.0 (0x00007f87db9aa000)\n\tlibucs.so.0 => /lib/x86_64-linux-gnu/libucs.so.0 (0x00007f87db939000)\n\tlibopen-pal.so.80 => /lib/x86_64-linux-gnu/libopen-pal.so.80 (0x00007f87db7fc000)\n\tlibevent_core-2.1.so.7 => /lib/x86_64-linux-gnu/libevent_core-2.1.so.7 (0x00007f87db7c6000)\n\tlibevent_pthreads-2.1.so.7 => /lib/x86_64-linux-gnu/libevent_pthreads-2.1.so.7 (0x00007f87db7c1000)\n\tlibhwloc.so.15 => /lib/x86_64-linux-gnu/libhwloc.so.15 (0x00007f87db75d000)\n\tlibpmix.so.2 => /lib/x86_64-linux-gnu/libpmix.so.2 (0x00007f87db52c000)\n\tlibdecompositionMethods.so => /workspace/work/turbojet_c3/02_cfd/tools/openfoam/usr/lib/libdecompositionMethods.so (0x00007f87db459000)\n\tlibnuma.so.1 => /lib/x86_64-linux-gnu/libnuma.so.1 (0x00007f87db44a000)\n\tlibrdmacm.so.1 => /lib/x86_64-linux-gnu/librdmacm.so.1 (0x00007f87db42b000)\n\tlibefa.so.1 => /lib/x86_64-linux-gnu/libefa.so.1 (0x00007f87db41d000)\n\tlibibverbs.so.1 => /lib/x86_64-linux-gnu/libibverbs.so.1 (0x00007f87db3fc000)\n\tlibuct.so.0 => /lib/x86_64-linux-gnu/libuct.so.0 (0x00007f87db3af000)\n\tlibucm.so.0 => /lib/x86_64-linux-gnu/libucm.so.0 (0x00007f87db390000)\n\tlibnl-3.so.200 => /lib/x86_64-linux-gnu/libnl-3.so.200 (0x00007f87db36d000)\n\tlibudev.so.1 => /lib/x86_64-linux-gnu/libudev.so.1 (0x00007f87db328000)\n\tlibmunge.so.2 => /lib/x86_64-linux-gnu/libmunge.so.2 (0x00007f87db31c000)\n\tlibnl-route-3.so.200 => /lib/x86_64-linux-gnu/libnl-route-3.so.200 (0x00007f87db287000)\n\tlibcap.so.2 => /lib/x86_64-linux-gnu/libcap.so.2 (0x00007f87db27b000)\n",
+    "stderr": "",
+    "libraries": [
+      {
+        "path": "/workspace/work/turbojet_c3/02_cfd/tools/openfoam/usr/lib/libfiniteVolume.so",
+        "sha256": "5f806491488e220f08162c0597257822064de8309d5120b04f1260b937b3a196"
+      },
+      {
+        "path": "/workspace/work/turbojet_c3/02_cfd/tools/openfoam/usr/lib/libfvOptions.so",
+        "sha256": "f1bf57d0e17a9680e26db316da716200e1cacbcd268d5e502c09594f2cbead4d"
+      },
+      {
+        "path": "/workspace/work/turbojet_c3/02_cfd/tools/openfoam/usr/lib/libmeshTools.so",
+        "sha256": "f6b91102cca7411e72394eb7db6200fad49046bacebf999465348e9731d40759"
+      },
+      {
+        "path": "/workspace/work/turbojet_c3/02_cfd/tools/openfoam/usr/lib/libcompressibleTransportModels.so",
+        "sha256": "4f8c64992bc21865905961b035f9b47b2a7509014311ddda0ed6be4f0da14e38"
+      },
+      {
+        "path": "/workspace/work/turbojet_c3/02_cfd/tools/openfoam/usr/lib/libfluidThermophysicalModels.so",
+        "sha256": "f3b177d8f87a3b703055d1eec9add9782e45e4d40cf6b506c87544972a66ba1b"
+      },
+      {
+        "path": "/workspace/work/turbojet_c3/02_cfd/tools/openfoam/usr/lib/libspecie.so",
+        "sha256": "21fba6ae0583b84ce6b61ffb5dbad5444dd175dc58f769cdf28f216e7046c75d"
+      },
+      {
+        "path": "/workspace/work/turbojet_c3/02_cfd/tools/openfoam/usr/lib/libturbulenceModels.so",
+        "sha256": "2ae5cae582e8c8b0862aaf0a8d9625ab29e621f7af35c522c749882bddba78d8"
+      },
+      {
+        "path": "/workspace/work/turbojet_c3/02_cfd/tools/openfoam/usr/lib/libcompressibleTurbulenceModels.so",
+        "sha256": "47d0b656c184f1dceec8768c76ad6b6b94834f00459ef7bfd0f70ed2b273b5bc"
+      },
+      {
+        "path": "/workspace/work/turbojet_c3/02_cfd/tools/openfoam/usr/lib/libdynamicMesh.so",
+        "sha256": "ec9ba26e741bf04ada454490dd89b929f59581091ae721ff1cf7c850ee4836f6"
+      },
+      {
+        "path": "/workspace/work/turbojet_c3/02_cfd/tools/openfoam/usr/lib/libdynamicFvMesh.so",
+        "sha256": "de3aba2eeb62400236881d25a92865a2e3ae5587252e7592547af1793a67f773"
+      },
+      {
+        "path": "/workspace/work/turbojet_c3/02_cfd/tools/openfoam/usr/lib/libtopoChangerFvMesh.so",
+        "sha256": "a7ef66484b72bcf595691873a404d3b7ad8e7bd2669eebd1abd5fc89a04c909e"
+      },
+      {
+        "path": "/workspace/work/turbojet_c3/02_cfd/tools/openfoam/usr/lib/libsampling.so",
+        "sha256": "55d53fe5b2adfabfcdd5c98652175eed48fa8e3137a2669db4db691503ba28bd"
+      },
+      {
+        "path": "/workspace/work/turbojet_c3/02_cfd/tools/openfoam/usr/lib/libatmosphericModels.so",
+        "sha256": "8debbe0ba1a21984234d1dd425d7b502bc661d1e931354f8feb80ee44cc1e209"
+      },
+      {
+        "path": "/workspace/work/turbojet_c3/02_cfd/tools/openfoam/usr/lib/libOpenFOAM.so",
+        "sha256": "be8b5a0399ef105d0f47fc16d97e3a0668f2b26806d72ded023b31bce3c53ca0"
+      },
+      {
+        "path": "/lib/x86_64-linux-gnu/libstdc++.so.6",
+        "sha256": "972bb2a18b71140dab0240f8a1f68ab3fb1d56bcd4c4f824a91b70888faf5a00"
+      },
+      {
+        "path": "/lib/x86_64-linux-gnu/libm.so.6",
+        "sha256": "6d567d53e895273ca14a1f9dc164fc6c8d39aed2f60aa46a733c2784228915f3"
+      },
+      {
+        "path": "/lib/x86_64-linux-gnu/libgcc_s.so.1",
+        "sha256": "30c61ab012a4241bed033725a09b61f5fdd3bb7df95ee852d0b096520524c7af"
+      },
+      {
+        "path": "/lib/x86_64-linux-gnu/libc.so.6",
+        "sha256": "fa430b8f298f817a266046af84a77533185ad6fc4406c7d3787b5a0a0c207826"
+      },
+      {
+        "path": "/workspace/work/turbojet_c3/02_cfd/tools/openfoam/usr/lib/libPstream.so",
+        "sha256": "b15525be909c353213a9f943cc0dd503bcd922ab6c8fa1477ce5a206b05e045b"
+      },
+      {
+        "path": "/workspace/work/turbojet_c3/02_cfd/tools/openfoam/usr/lib/libfileFormats.so",
+        "sha256": "dec057e3ca2f5f1944b42e7dac8768ed9d052846fa54e4a92b07751a5a65c014"
+      },
+      {
+        "path": "/workspace/work/turbojet_c3/02_cfd/tools/openfoam/usr/lib/libsurfMesh.so",
+        "sha256": "2a8eac9eb62039df0eb69eb33546e915070028b63299fd3299e9dff74956dfb0"
+      },
+      {
+        "path": "/workspace/work/turbojet_c3/02_cfd/tools/openfoam/usr/lib/libsolidThermo.so",
+        "sha256": "bed09ea394992668a815a958f30c22a6a4b2c127a5f63aad61bff14ac7d7f9d0"
+      },
+      {
+        "path": "/workspace/work/turbojet_c3/02_cfd/tools/openfoam/usr/lib/libincompressibleTurbulenceModels.so",
+        "sha256": "8925490e0875d2218a1ff3295ddf8e02511a36629143572e863ea7ef72e43be4"
+      },
+      {
+        "path": "/workspace/work/turbojet_c3/02_cfd/tools/openfoam/usr/lib/libthermophysicalProperties.so",
+        "sha256": "23485c0449023f2f5d0eb3a577c7ea0d1ef3ae79429de6c8a6d0caf5ef751fce"
+      },
+      {
+        "path": "/workspace/work/turbojet_c3/02_cfd/tools/openfoam/usr/lib/libradiationModels.so",
+        "sha256": "8f29d19ae170066d52834b5187a5d790b143dd0e9a49e6a1849bb619bd40f6e8"
+      },
+      {
+        "path": "/workspace/work/turbojet_c3/02_cfd/tools/openfoam/usr/lib/libsolidSpecie.so",
+        "sha256": "b182cad21396c8de528c76eaa34713d24892218f2d32a2358b2b1a9353c0bd78"
+      },
+      {
+        "path": "/workspace/work/turbojet_c3/02_cfd/tools/openfoam/usr/lib/libextrudeModel.so",
+        "sha256": "ded2218c6b85def416dca7522b5f9009a3785c6148c5ee06a49fbae4e793983c"
+      },
+      {
+        "path": "/workspace/work/turbojet_c3/02_cfd/tools/openfoam/usr/lib/liblagrangian.so",
+        "sha256": "5404fdc7a3784c17b4d143814c492acfc0cdc7f9a88f3bc9e85ace5b2f8359e6"
+      },
+      {
+        "path": "/workspace/work/turbojet_c3/02_cfd/tools/openfoam/usr/lib/libincompressibleTransportModels.so",
+        "sha256": "592d54ff674d5b132280a2c705914a3950449f822579f452e2a1c4ba9ea21a5c"
+      },
+      {
+        "path": "/lib/x86_64-linux-gnu/libz.so.1",
+        "sha256": "85590dd58edf5445e18bc7193e5ebc01ac5841f1ae187e97705a662e90c6421e"
+      },
+      {
+        "path": "/lib64/ld-linux-x86-64.so.2",
+        "sha256": "438c546d8e8cc48496bf3a95f753051afd9db66a629a74e31a9ded71586b56e0"
+      },
+      {
+        "path": "/lib/x86_64-linux-gnu/libmpi.so.40",
+        "sha256": "dcca32f78fe6bda5ab10ca9019a3129e1869ffe6bb7a6f5461207563d2cea446"
+      },
+      {
+        "path": "/workspace/work/turbojet_c3/02_cfd/tools/openfoam/usr/lib/libreactionThermophysicalModels.so",
+        "sha256": "996abba904a7fc3dd7c4c5f1337637623ced3384d334c068562195371c543da6"
+      },
+      {
+        "path": "/workspace/work/turbojet_c3/02_cfd/tools/openfoam/usr/lib/libSLGThermo.so",
+        "sha256": "c6cfba019c4dcb5b3f7972704f80c38458117f48fe6846a64edb03356d3a0bae"
+      },
+      {
+        "path": "/workspace/work/turbojet_c3/02_cfd/tools/openfoam/usr/lib/libdistributed.so",
+        "sha256": "7d6651f1da1b32949dc10b4206bb34145d7339e76efc3cde488cf81f6b279ab2"
+      },
+      {
+        "path": "/workspace/work/turbojet_c3/02_cfd/tools/openfoam/usr/lib/libtwoPhaseMixture.so",
+        "sha256": "56be4f31977659a0badc9ce35a4a5aac40f58baba5d25a389dd7c141a994b5e0"
+      },
+      {
+        "path": "/lib/x86_64-linux-gnu/libpsm2.so.2",
+        "sha256": "94e9cb30c6d0d27695bc8520ed7cf237ad0626959b950f99578cf88911a9e063"
+      },
+      {
+        "path": "/lib/x86_64-linux-gnu/libfabric.so.1",
+        "sha256": "41c62646601e14b59f0765683af88520e73202f54003185c00e89b2d74f9eeb7"
+      },
+      {
+        "path": "/lib/x86_64-linux-gnu/libucp.so.0",
+        "sha256": "db98dedb2cfdf88418bf8631085ab6c4eda3705f4ff4b2d0844e4c9b694c6816"
+      },
+      {
+        "path": "/lib/x86_64-linux-gnu/libucs.so.0",
+        "sha256": "c96bce7a9bdbda74e9ef06554452bd1fb0d8224ce3e085aba6d4bfb4b27a34c6"
+      },
+      {
+        "path": "/lib/x86_64-linux-gnu/libopen-pal.so.80",
+        "sha256": "1344ee81331d9bf7f1868ab2a43be0777c149fa5cf33e216d87dd20baf945756"
+      },
+      {
+        "path": "/lib/x86_64-linux-gnu/libevent_core-2.1.so.7",
+        "sha256": "346cce68d348d0ed9246a18e31eb2a7f29328bbd1737d6f9f037801cf2bf25e8"
+      },
+      {
+        "path": "/lib/x86_64-linux-gnu/libevent_pthreads-2.1.so.7",
+        "sha256": "1e5c8340772593d7efa53fca01343690e96453e736926f6023d6c5424863bf8f"
+      },
+      {
+        "path": "/lib/x86_64-linux-gnu/libhwloc.so.15",
+        "sha256": "de5bb4fb2de2b92023d0b0d2b7e157a80cf0ac5c14546b53ab1715432c2bdf3b"
+      },
+      {
+        "path": "/lib/x86_64-linux-gnu/libpmix.so.2",
+        "sha256": "ea2765872dbf29648cea6131f5e32e83aef6bdb819e055c67da05edddcc793c2"
+      },
+      {
+        "path": "/workspace/work/turbojet_c3/02_cfd/tools/openfoam/usr/lib/libdecompositionMethods.so",
+        "sha256": "40c0b31de4d8d8a40000275eae786fbfcf4c97f77b97402e93e6e61e5200108c"
+      },
+      {
+        "path": "/lib/x86_64-linux-gnu/libnuma.so.1",
+        "sha256": "c3c046679e00b24819cc9410f9efb63a402a96ebd7cabf7f787234fc933ced0e"
+      },
+      {
+        "path": "/lib/x86_64-linux-gnu/librdmacm.so.1",
+        "sha256": "7046c7ea771d79c1ef90a33efa667dd44a81048d5d4d7c017dd5529cbfdd6bda"
+      },
+      {
+        "path": "/lib/x86_64-linux-gnu/libefa.so.1",
+        "sha256": "2f884c58441aefb0f82e49af75d47f39f13745e8e9276688b8a7cc8a44ec61b1"
+      },
+      {
+        "path": "/lib/x86_64-linux-gnu/libibverbs.so.1",
+        "sha256": "f03279101ba818e361754126f0877b6d92534561d5e347f1f5a312f6b80d008e"
+      },
+      {
+        "path": "/lib/x86_64-linux-gnu/libuct.so.0",
+        "sha256": "c21bc62433f5a1f503e4cbbca471e081d4243ac5db8294272dac015a73fc21c4"
+      },
+      {
+        "path": "/lib/x86_64-linux-gnu/libucm.so.0",
+        "sha256": "786465287b69ca1c1cfa554f1a6693d6fea4457a6435e47047ba4269e4a86328"
+      },
+      {
+        "path": "/lib/x86_64-linux-gnu/libnl-3.so.200",
+        "sha256": "11639cedd19a9072df31c3e6a7ad6ad674af8543f12202624a883244e79f99ba"
+      },
+      {
+        "path": "/lib/x86_64-linux-gnu/libudev.so.1",
+        "sha256": "902fd5e300dacfd8f8292ce18fb8aca4775d67218cb44414a2a6fd89e09cc9a9"
+      },
+      {
+        "path": "/lib/x86_64-linux-gnu/libmunge.so.2",
+        "sha256": "c3cbe3ea5c3ce95db7eb9aa30484361038c149d9116488371108b1391cfe3066"
+      },
+      {
+        "path": "/lib/x86_64-linux-gnu/libnl-route-3.so.200",
+        "sha256": "5079e4a0efdb25d1ad281f1d5cb11888c9188b2bcc4df79c876a97684609d62b"
+      },
+      {
+        "path": "/lib/x86_64-linux-gnu/libcap.so.2",
+        "sha256": "41217b0af128444f66dee8adda52b2ceaf19da00e5b0b155e2b87b857671286b"
+      }
+    ],
+    "note": "Earlier bare ldd lacked required environment; this section records actual resolved legacy environment."
+  }
+}
