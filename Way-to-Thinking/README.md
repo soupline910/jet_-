@@ -4,6 +4,7 @@
 
 | 읽을 글 | 내용 |
 | --- | --- |
+| [자료 인용과 출처 확인](Citation_KO.md) | 논문·보고서·시트의 표기 예시, 원본과 보관본의 커밋, 근거 파일과 해시 |
 | [추진 설계 검토 기록을 읽는 법](Engine-Reviews_KO.md) | Turbojet·Valved·Valveless의 비교 기준, 검증 단계, 남은 한계와 재현 진입점 |
 | [GitHub 보관 범위와 복원](Repository_Archive_KO.md) | 기준 커밋, 버전별 위치, 직접 게시와 분할 보관, 해시 검사와 게시 예외 |
 

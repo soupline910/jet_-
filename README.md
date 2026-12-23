@@ -1,6 +1,12 @@
-# Rocket Planer
+# Rocket Planer (jet_-)
 
 터보제트·무밸브 펄스제트·밸브 펄스제트의 **Blender 모델, 도면, 설계 계산과 검토 기록**을 모은 저장소입니다. 아래에서 엔진을 선택하면 최신 자료부터 확인할 수 있습니다.
+
+## 자료 인용
+
+> soupline910 (2026). *Rocket Planer* (jet_-, 커밋 `16a580f`). GitHub. [설계 아카이브 고정본](https://github.com/soupline910/jet_-/tree/16a580f7f54305039e2f5fdc2c847fe2e20fd8dd).
+
+[논문·보고서·시트별 인용 예시](Way-to-Thinking/Citation_KO.md)에서 원본 `rocket-planer`와 이 저장소의 커밋 대응, 표별 근거 파일, SHA-256을 확인할 수 있습니다. 환경 계측 시제품을 인용할 때는 [MP-P1 안내](MeasurementPrototype/README.md)를 사용하세요.
 
 ## 작업 기록과 재현 안내
 
